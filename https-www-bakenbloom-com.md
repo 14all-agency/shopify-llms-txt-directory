@@ -8,12 +8,12 @@
 - Contact Email: cre8itmedia@gmail.com
 - Contact Phone: +919741140150
 - Address: residency road
-- Updated At: 2026-12-22T01:13:30.428Z
+- Updated At: 2026-12-29T01:29:56.870Z
 
 ## Products
 
 - [Doraemon Cake - Delightful Treat for Every Celebration - Bake N Bloom](https://www.bakenbloom.com/products/doremon-cake): If you're looking to make your celebrations more special, our Doraemon Cake is the perfect choice. Inspired by the beloved Doraemon character, this cake is loved by both kids and adults and is ideal for birthdays, anniversaries, and festive gatherings. With its unique design, fresh high-quality ingredients, and customizable options, it offers both great taste and visual appeal. Available in flavors like chocolate, vanilla, and red velvet, each Doraemon Cake is handcrafted with care. Perfectly sized for any occasion, it adds joy, fun, and a memorable touch to every celebration. Order your Doraemon Cake today for a delightful experience! - Bake N Bloom
-  Updated: 2026-12-16T20:41:06Z
+  Updated: 2026-12-24T00:18:59Z
   Vendor: Bake N Bloom
   Product Type: Orange
   Availability: Available
@@ -123,7 +123,7 @@
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7129_flo047.jpg?v=1775283863
   Price: ₹549.00 INR
 - [Premium Pineapple Cake - Bake N Bloom](https://www.bakenbloom.com/products/premium-pineapple-cake): Here it is, our deliciously original Premium Pineapple Cake! The light cake, sweet pineapple filling, and rich cream frosting will surely satisfy your taste buds. This cake, made with the highest care and the finest ingredients, is a true masterpiece that will make any event more special. The Premium Pineapple Cake begins with a base of delicate sponge cake that has been baked to perfection. The delicious tastes that follow are well showcased by its light and airy texture. The first bite releases a wave of tropical flavor as the pineapple filling spreads across your taste buds. - Bake N Bloom
-  Updated: 2026-12-16T20:41:07Z
+  Updated: 2026-12-23T14:12:57Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -346,7 +346,7 @@
     Availability: Available
     Price: ₹449.00 INR
 - [Red Velvet Rabbit - Bake N Bloom](https://www.bakenbloom.com/products/red-velvet-rabbit): Craving for Red Velvet cake? Red Velvet is the most welcoming and comforting cake flavour. Made with the natural essence of Red Velvet, topped with fresh cream and designed to a rabbit. Suitable for Birthday, Anniversaries, and loveable occasions. - Bake N Bloom
-  Updated: 2026-12-16T20:41:09Z
+  Updated: 2026-12-23T14:13:00Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -476,14 +476,14 @@
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7587_fruity-vanilla-cake.jpg?v=1775284065
     Price: ₹3,249.00 INR
 - [Hearty Romance - Bake N Bloom](https://www.bakenbloom.com/products/hearty-romance): A designer curation of 50 pieces of fresh and farm picked Roses in the formation of heart. This gift speaks for itself about the love and affection in the language of Roses. It is a delectable presence for a heart whelming present for your loved ones. Gift this for an unmatched experience of love and joy. - Bake N Bloom
-  Updated: 2026-12-16T20:41:11Z
+  Updated: 2026-12-24T01:25:07Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7299_flo064.jpg?v=1775284081
   Price: ₹2,799.00 INR
 - [Black Forest Beauty - Bake N Bloom](https://www.bakenbloom.com/products/black-forest-beauty): Craving for Black forest cake? Black forest is the most loveable and ever green cake flavour. Made with the perfect blend of strawberry and chocolate to meet the black forest flavour and topped with excessive fresh cream, shiny cherries and chocolate rings. Suitable for Birthday, Anniversaries, and more occasions. - Bake N Bloom
-  Updated: 2026-12-16T20:41:11Z
+  Updated: 2026-12-24T01:25:08Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -513,7 +513,7 @@
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6923_cake004.jpg?v=1775284100
     Price: ₹2,449.00 INR
 - [Birthday Wishes Cake - Bake N Bloom](https://www.bakenbloom.com/products/birthday-wishes-cake): 🎉 Perfect Birthday Celebration Cake: Beautifully designed with a “Happy Birthday” theme to make your special day memorable. 🎂 Freshly Baked on Order: Soft, moist sponge with rich cream frosting prepared right before delivery for maximum freshness and taste. ✨ Customizable Message: Add your own name or birthday wish on the cake for a personalized touch. 👌 Premium Ingredients: Made with high-quality flour, butter, cream, and natural flavors for a rich and delightful experience. - Bake N Bloom
-  Updated: 2026-12-16T20:41:11Z
+  Updated: 2026-12-23T06:02:39Z
   Vendor: Bake N Bloom
   Product Type: Vanilla
   Availability: Available
@@ -557,7 +557,7 @@
     Availability: Available
     Price: ₹1,499.00 INR
 - [Vanilla Almond Cake - Bake N Bloom](https://www.bakenbloom.com/products/vanilla-almond-cake): We'd like to introduce you to our mouthwatering Vanilla Almond Cake, a delectable combination of two traditional flavors. This delicious cake is a perfect example of how pure vanilla and the nutty flavor of almonds can work together to create a decadent dessert. The Vanilla Almond Cake is made with care and with the highest quality ingredients, so each mouthful is incredibly soft and delicious. The base of this delicious treat is a velvety batter laced with vanilla, which provides a subtle sweetness to balance the bold flavors of the almonds. - Bake N Bloom
-  Updated: 2026-12-16T20:41:12Z
+  Updated: 2026-12-23T14:13:02Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -697,7 +697,7 @@
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7599_snowy-forest-cake.jpg?v=1775284218
     Price: ₹2,499.00 INR
 - [Choco Glacier Cake - Bake N Bloom](https://www.bakenbloom.com/products/choco-glacier-cake): This Choco Glacier Cake will melt the hearts of your loved ones. Made with premium cocoa chocolate flavour and glazed with lustrous chocolate cream to just make it all perfect. - Bake N Bloom
-  Updated: 2026-12-16T20:41:14Z
+  Updated: 2026-12-28T14:27:52Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -755,7 +755,7 @@
     Availability: Available
     Price: ₹499.00 INR
 - [Choco Rosy Cake - Bake N Bloom](https://www.bakenbloom.com/products/choco-rosy-cake): 🍫 Rich & Decadent Chocolate Flavor: Made with premium cocoa and fresh cream for a smooth, melt-in-mouth chocolate experience. 🌹 Elegant Rose-Themed Design: Beautiful edible roses crafted on top, giving the cake a luxurious and romantic look. 🎂 Perfect Celebration Cake: Ideal for birthdays, anniversaries, romantic events, surprises, and family gatherings. 👌 Freshly Baked on Order: Ensures superior taste, softness, and perfect texture in every slice. 🎁 Premium Packaging: Delivered in a stylish, food-safe box—ready for gifting and celebrations. - Bake N Bloom
-  Updated: 2026-12-16T20:41:15Z
+  Updated: 2026-12-24T23:47:03Z
   Vendor: Bake N Bloom
   Product Type: Valentines Day
   Availability: Available
@@ -769,7 +769,7 @@
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6925_cake006.jpg?v=1775284311
     Price: ₹2,999.00 INR
 - [Barbie Doll Cake Online | Barbie Birthday Cake](https://www.bakenbloom.com/products/barbie-doll-cake): Order Barbie Doll Cake online for birthdays and special celebrations. Choose a beautiful Barbie Cake, Barbie Birthday Cake or Barbie Cake Topper, perfect for girls and Barbie-themed birthday parties. Fresh, delicious and perfect for gifting.
-  Updated: 2026-12-16T20:41:15Z
+  Updated: 2026-12-23T09:43:21Z
   Vendor: Bake N Bloom
   Product Type: Vanilla
   Availability: Available
@@ -818,14 +818,14 @@
 Explore more Indoor Plants for Home & Office or discover our Lucky Bamboo & Plant Collection. For a complete celebration gift, browse Cakes, Flowers & Gifts from Bake N Bloom.
 
 Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch of greenery to any space.
-  Updated: 2026-12-16T20:41:16Z
+  Updated: 2026-12-23T09:43:20Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7302_pla007.jpg?v=1775284362
   Price: ₹899.00 INR
 - [Barbie Cake - Bake N Bloom](https://www.bakenbloom.com/products/products-barbie-cake): Order a delicious Barbie cake online. Choose Barbie doll cakes, pink Barbie cakes, princess designs, customised cakes and 1kg, 2kg & 3kg options
-  Updated: 2026-12-16T20:41:16Z
+  Updated: 2026-12-23T09:43:20Z
   Vendor: Bake N Bloom
   Product Type: White Forest
   Availability: Available
@@ -1010,7 +1010,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Availability: Available
     Price: ₹2,799.00 INR
 - [Teddy Bouquet - Bake N Bloom](https://www.bakenbloom.com/products/teddy-bouquet-01): Make every moment extra special with our Teddy Bear Bouquet — an adorable twist on the classic flower bouquet. Instead of blooms, this unique arrangement features multiple soft, cuddly teddy bears beautifully wrapped together, making it the perfect gift for someone you truly care about. Whether it’s for a birthday, anniversary, Valentine’s Day, proposal, or simply to make someone smile, this teddy bouquet brings warmth, joy, and a whole lot of love. Soft to touch and irresistibly cute, it’s a keepsake your loved one will treasure long after the occasion has passed. - Bake N Bloom
-  Updated: 2026-12-16T20:41:17Z
+  Updated: 2026-12-24T01:25:10Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1047,7 +1047,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7159_cake024.jpg?v=1775284478
     Price: ₹2,849.00 INR
 - [teddy bouquet 02 - Bake N Bloom](https://www.bakenbloom.com/products/teddy-bouquet-02): Make every moment extra special with our Teddy Bear Bouquet — an adorable twist on the classic flower bouquet. Instead of blooms, this unique arrangement features multiple soft, cuddly teddy bears beautifully wrapped together, making it the perfect gift for someone you truly care about. Whether it’s for a birthday, anniversary, Valentine’s Day, proposal, or simply to make someone smile, this teddy bouquet brings warmth, joy, and a whole lot of love. Soft to touch and irresistibly cute, it’s a keepsake your loved one will treasure long after the occasion has passed. - Bake N Bloom
-  Updated: 2026-12-16T20:41:17Z
+  Updated: 2026-12-24T01:25:11Z
   Vendor: Bake N Bloom
   Product Type: Valentines Day
   Availability: Available
@@ -1061,7 +1061,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7810_95.png?v=1783325475
   Price: ₹499.00 INR
 - [Purple Barbie Cake - Bake N Bloom](https://www.bakenbloom.com/products/purple-barbie-cake): This Designer Barbie Cake is a master piece design from the chefs of Bake N Bloom which is an impeccable design choice for birthdays and special occasions. If this will not surprise your loved ones then what will? Made with premium vanilla flavour and layered with creamy wrap for an amazing design. - Bake N Bloom
-  Updated: 2026-12-16T20:41:18Z
+  Updated: 2026-12-24T00:19:01Z
   Vendor: Bake N Bloom
   Product Type: White Forest
   Availability: Available
@@ -1157,7 +1157,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Availability: Available
     Price: ₹3,799.00 INR
 - [Irish Coffee Cake - Bake N Bloom](https://www.bakenbloom.com/products/irish-coffee-cake): Made with Cocoa flavour and Irish fusion, Irish coffee is a 'Hatke' cake flavour and the luxurious choice. We are sure your loved ones will fall in love with this sweet piece. Suitable for Birthday, Anniversaries, and more occasions. - Bake N Bloom
-  Updated: 2026-12-21T08:26:26Z
+  Updated: 2026-12-24T23:47:03Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1267,7 +1267,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7632_delicious-ferrero-rocher-cake.jpg?v=1775284650
     Price: ₹3,499.00 INR
 - [Ferrerocious Kit Gem Cake - Bake N Bloom](https://www.bakenbloom.com/products/ferrerocious-kit-gem-cake): This Ferrerocious Kit Gem Cake is the fusion of topped Ferrero Rocher pieces, bounded with Kit Kat and sprinkled with lots of Gems. Made with premium cocoa chocolate flavour with an intricate chef design from Bake N Bloom chef which will take you aback. - Bake N Bloom
-  Updated: 2026-12-16T20:41:20Z
+  Updated: 2026-12-27T15:35:55Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1297,7 +1297,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7173_cake027.jpg?v=1775284667
     Price: ₹3,999.00 INR
 - [White Teddy Bouquet - Bake N Bloom](https://www.bakenbloom.com/products/teddy-bouquet-04): Make every moment extra special with our Teddy Bear Bouquet — an adorable twist on the classic flower bouquet. Instead of blooms, this unique arrangement features multiple soft, cuddly teddy bears beautifully wrapped together, making it the perfect gift for someone you truly care about. Whether it’s for a birthday, anniversary, Valentine’s Day, proposal, or simply to make someone smile, this teddy bouquet brings warmth, joy, and a whole lot of love. Soft to touch and irresistibly cute, it’s a keepsake your loved one will treasure long after the occasion has passed. - Bake N Bloom
-  Updated: 2026-12-16T20:41:21Z
+  Updated: 2026-12-24T01:25:13Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1334,14 +1334,14 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6929_cake010.jpg?v=1783325474
     Price: ₹3,149.00 INR
 - [Red Velvet Bento Cake - Bake N Bloom](https://www.bakenbloom.com/products/red-velvet-bento-cake): ❤️ Classic Red Velvet Flavor: Soft, moist red velvet sponge layered with rich cream cheese frosting for the perfect indulgent bite. 🎂 Cute Mini Celebration Cake: Ideal for intimate celebrations, personal treats, couple celebrations, office surprises & return gifts. 🍰 Freshly Baked on Order: Ensures premium taste, softness, and bakery-fresh quality every time. 🎁 Bento-Style Premium Packaging: Stylish, compact, and ready-to-gift—perfect for birthdays, anniversaries & special moments. 👌 Made with Premium Ingredients: High-quality cocoa, buttermilk, cream cheese, and natural colors for a rich and authentic red velvet experience. 📦 Hygienic & Safe Delivery: Carefully packed to retain shape, texture, and freshness during transit. - Bake N Bloom
-  Updated: 2026-12-16T20:41:21Z
+  Updated: 2026-12-24T01:25:13Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7819_102.png?v=1783325474
   Price: ₹499.00 INR
 - [Hearty Chocolate - Bake N Bloom](https://www.bakenbloom.com/products/hearty-chocolate): We all know Chocolate is the king flavour. Isn't? This Hearty Chocolate Cake is will melt the hearts of your loved ones. Made with premium cocoa chocolate flavour and iced with extra chocolate essence to just make it all perfect. - Bake N Bloom
-  Updated: 2026-12-16T20:41:21Z
+  Updated: 2026-12-27T15:35:55Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1539,7 +1539,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7820_101.png?v=1783325475
   Price: ₹599.00 INR
 - [Fruity Velvet cake](https://www.bakenbloom.com/products/fruity-velvet-cake): We'd like to introduce you to our mouthwatering Fruity Velvet Cake, a lovely treat that fuses the decadence of a traditional velvet cake with the light, bright flavors of seasonal fruits. This delectable dish is sure to be a hit at any party or celebration. The foundation of our Fruity Velvet Cake is a soft and moist velvet cake base. The layers of cake are so tender and silky because only the finest ingredients are used in their preparation.
-  Updated: 2026-12-16T20:41:23Z
+  Updated: 2026-12-27T15:35:56Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1565,14 +1565,14 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7649_fruity-velvet-cake.jpg?v=1783325476
     Price: ₹2,999.00 INR
 - [Dairy milk Bouquet](https://www.bakenbloom.com/products/dairy-milk-bouquet): If you did not know about a bouquet of chocolates, we have curated a perfect display of 10 Cadbury Dairy Milks into a bouquet for the chocolate lovers. Gift these to your loved ones and they will not regret picking out the chocolates out of the bouquet.
-  Updated: 2026-12-16T20:41:23Z
+  Updated: 2026-12-27T15:35:56Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7314_cho004.jpg?v=1783325475
   Price: ₹899.00 INR
 - [Roses and Cookies](https://www.bakenbloom.com/products/roses-and-cookies): An exuberant bouquet of 20 fresh Roses and a box of Choco chip cookies! Very simple and classic choice filled with bakery delicacy and freshness of Rosy flowers that can never go wrong. Gift this combination to your loved ones and over whelm them with love.
-  Updated: 2026-12-16T20:41:24Z
+  Updated: 2026-12-24T01:25:14Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1637,7 +1637,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7315_cho005.jpg?v=1783325475
   Price: ₹899.00 INR
 - [Chocolate Cake Online | Fresh Chocolate Birthday Cake](https://www.bakenbloom.com/products/3-tier-love-for-chocolate): Order delicious and freshly prepared chocolate cake online for birthdays, celebrations and special occasions. Rich, soft and chocolaty cake with easy delivery.
-  Updated: 2026-12-16T20:41:25Z
+  Updated: 2026-12-24T00:19:02Z
   Vendor: Bake N Bloom
   Product Type: Weddingcake
   Availability: Available
@@ -1652,14 +1652,14 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Availability: Available
     Price: ₹4,499.00 INR
 - [Green Sip Plant Mug](https://www.bakenbloom.com/products/green-sip-plant-mug): ⭐ UNIQUE PLANT MUG DESIGN The Green Sip Plant Mug combines a charming live plant with a stylish eco-friendly ceramic mug, creating a perfect décor and gifting item. ⭐ COMPACT & VERSATILE Ideal for desks, kitchen counters, shelves, coffee tables, or windowsills—adds greenery to any small space. ⭐ AIR-PURIFYING & REFRESHING Helps purify indoor air naturally while bringing freshness and positivity to your home or office. ⭐ LOW-MAINTENANCE INDOOR PLANT Thrives easily with minimal watering and bright indirect light, making it perfect for beginners and busy individuals.
-  Updated: 2026-12-16T20:41:25Z
+  Updated: 2026-12-24T01:25:14Z
   Vendor: Bake N Bloom
   Product Type: Valentines Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7822_96.png?v=1783325475
   Price: ₹549.00 INR
 - [Silky Sweet Roses](https://www.bakenbloom.com/products/silky-sweet-roses): An exuberant bouquet of 20 fresh Roses. Couple of Cadbury Dairy Milk Silk. A pocket sized Teddy. A delicious box of Choco Chip cookie. A combination filled with sweetness of chocolates and rosy romance. This is a combination of grand delights for gifting on any occasion. Make it memorable!
-  Updated: 2026-12-16T20:41:25Z
+  Updated: 2026-12-24T01:25:15Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1696,7 +1696,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6932_cake013.jpg?v=1783325475
     Price: ₹3,149.00 INR
 - [Rosy Kit Kat](https://www.bakenbloom.com/products/rosy-kit-kat): Cuteness overloaded with this arrangement of 8 packed Kit Kats crowned and 5 farm picked fresh Roses with a glass vase . Gift this hand picked fusion of roses and chocolate to your loved one on any occasion for a memorable experience.
-  Updated: 2026-12-16T20:41:26Z
+  Updated: 2026-12-25T11:10:35Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1750,7 +1750,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6933_cake014.jpg?v=1783325476
     Price: ₹3,499.00 INR
 - [Red Rose Bouquet](https://www.bakenbloom.com/products/get-rosed): A classic 15 piece fresh and farm picked Rose bouquet bunched with combination of red and white premium hand made paper for special occasions. This Rose Bouquet is highlighted with lustrous silver ribbon that catches attention in one glimpse. Gift this to your loved ones and Get them Rosed.
-  Updated: 2026-12-16T20:41:27Z
+  Updated: 2026-12-27T15:35:58Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1771,7 +1771,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7658_1-1.png?v=1783325474
   Price: ₹399.00 INR
 - [Lucky Delight](https://www.bakenbloom.com/products/lucky-delight): A classic flavor packed half kilogram Black Forest cake. A 3 layered special lucky bamboo plants. A 16 piece Ferrero Rocher box. Now this is a classical delight filled with chocolaty taste and luck. If this is not a sign of concern for your loved one then what is? Impress your loved one with this classic delightful combination of cake, chocolate and lucky bamboo plant.
-  Updated: 2026-12-16T20:41:28Z
+  Updated: 2026-12-23T06:02:46Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1815,7 +1815,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7318_pot-of-love.jpg?v=1783325475
   Price: ₹1,399.00 INR
 - [Golden Choco Bliss Bouquet](https://www.bakenbloom.com/products/golden-choco-bliss-bouquet): ⭐ PREMIUM CHOCOLATE BOUQUET The Golden Choco Bliss Bouquet features luxurious Ferrero Rocher chocolates arranged in an elegant, handcrafted bouquet for a stunning gift presentation. ⭐ PERFECT FOR ALL OCCASIONS Ideal for birthdays, anniversaries, Valentine’s Day, weddings, festive celebrations, or as a thoughtful surprise for loved ones. ⭐ ELEGANT AND GIFT-READY Wrapped in premium decorative paper with golden ribbons and accents, giving it a luxurious and classy appearance.
-  Updated: 2026-12-16T20:41:29Z
+  Updated: 2026-12-27T15:35:56Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1829,7 +1829,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7659_4-1.png?v=1783325476
   Price: ₹299.00 INR
 - [White Chocolate Fusion](https://www.bakenbloom.com/products/white-chocolate-fusion): A refreshing and delightful half kilogram White Forest Cake. A pocket sized Teddy. A 12 piece Ferrero Rocher box. This is a perfect balance of black and white chocolate overloaded with sweetness. Of course, the Teddy will win the heart undoubtedly and is the secret element to this fusion. Surely does leave a smile making the occasion extremely memorable.
-  Updated: 2026-12-16T20:41:30Z
+  Updated: 2026-12-24T01:25:16Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1880,21 +1880,21 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7826_106.png?v=1783325475
   Price: ₹399.00 INR
 - [Yellow Abundance](https://www.bakenbloom.com/products/yellow-abundance): A grand and vibrant 100 piece fresh and farm picked Yellow Rose bouquet for special occasions. So vibrant that it adds up immense freshness and life to the bunch. Curation kept so grand that wont let the eyes go off. Gift this bouquet to your loved ones to make the occasion more colorful and vibrant.
-  Updated: 2026-12-16T20:41:31Z
+  Updated: 2026-12-27T15:35:57Z
   Vendor: Bake N Bloom
   Product Type: Yellow
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6936_flo002.jpg?v=1783325474
   Price: ₹5,499.00 INR
 - [Flower Pops Mini Bouquet | Pink baby's breath and dried flowers](https://www.bakenbloom.com/products/flower-pops): Discover the charm of our Flower Pops mini bouquet, an elegant bouquet featuring pink gypsophila (baby’s breath), dried florals and premium greenery.
-  Updated: 2026-12-16T20:41:32Z
+  Updated: 2026-12-23T14:13:05Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7660_6-1.png?v=1783325475
   Price: ₹399.00 INR
 - [Premium Chocolaty Fusion](https://www.bakenbloom.com/products/premium-chocolaty-fusion): The most rich and premium half kilogram chocolate cake. A special 3 layered lucky bamboo plant. A pack of Cadbury Celebration box. This is indeed the rich and premium chocolaty fusion overloaded with sweetness and chocolate sprinkled with concern for luck. If chocolate is in the mind, this chocolaty fusion will be an amazing hamper to gift.
-  Updated: 2026-12-16T20:41:32Z
+  Updated: 2026-12-23T06:03:12Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1908,7 +1908,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7350_cake037.jpg?v=1783325475
   Price: ₹599.00 INR
 - [Crunch & Caramel Chocolate Bouquet](https://www.bakenbloom.com/products/crunch-caramel-chocolate-bouquet): Treat someone special to a delightfully rich surprise with our Crunch & Caramel Chocolate Bouquet, crafted for those who love a perfect balance of crunchy bites and creamy caramel goodness.Handmade with love, this bouquet features a premium selection of caramel-filled and crunchy chocolates, wrapped in stylish packaging and arranged like a luxurious floral display. Sweet, fun and irresistibly indulgent—this bouquet is a crowd-pleaser for chocolate lovers of every age.Whether you’re celebrating a birthday, saying thank you, sending love or pampering yourself, Crunch & Caramel delivers joy in every bite. A delicious twist on traditional flowers—and a gift that disappears faster because it’s too tasty to resist! 🎯 Perfect For: Birthdays, appreciation gifting, romantic gestures, festive surprises, kids’ celebrations & sweet cravings.
-  Updated: 2026-12-16T20:41:33Z
+  Updated: 2026-12-27T15:35:58Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1922,14 +1922,14 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7358_15681950821556890881img_8296-800x800-600x600-1.jpg?v=1783325476
   Price: ₹799.00 INR
 - [Pastel Pinks](https://www.bakenbloom.com/products/pastel-pinks): A classic 15 piece fresh and farm picked Pastel Pink Rose Bouquet with a pink ribbon bow for conventional occasions. This Rose Bunch can not get more contrasting enough with colorful and pastel tones. Gift this to your loved ones and share immense joy and pleasure.
-  Updated: 2026-12-21T08:34:26Z
+  Updated: 2026-12-26T23:05:44Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6937_flo003.jpg?v=1783325476
   Price: ₹849.00 INR
 - [Pink Dew Mini Bouquet | Baby's breath, pink and white roses.](https://www.bakenbloom.com/products/pink-drew): Add a touch of timeless beauty with our Pink Dew elegant mini bouquet, featuring gypsophila (baby’s breath), pink and white roses, daisies, and greenery.
-  Updated: 2026-12-16T20:41:33Z
+  Updated: 2026-12-23T14:13:06Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1957,7 +1957,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7828_mango-website.png?v=1774263088
     Price: ₹1,249.00 INR
 - [Rosy Romance](https://www.bakenbloom.com/products/rosy-romance): What gets better than bunch of tempting ferrero rochers guarded by romantic roses in the most loveable form of arrangement? This could be a treat to your loved one. It is as good as it looks and most suitable to anniversaries, proposal and such special occasions.
-  Updated: 2026-12-16T20:41:34Z
+  Updated: 2026-12-24T01:25:17Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -1985,7 +1985,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7200_com012.jpg?v=1774263088
   Price: ₹1,899.00 INR
 - [Floral Magic Cake](https://www.bakenbloom.com/products/floral-magic-cake): 🌸 Elegant Floral Design: Beautifully crafted with edible floral decorations that add a magical and premium touch to any celebration. 🍰 Soft, Moist & Rich Flavour: Baked using high-quality ingredients to ensure a light, fluffy texture and irresistibly delicious taste. 🎉 Perfect for All Occasions: Ideal for birthdays, anniversaries, romantic surprises, festive events, and special celebrations.
-  Updated: 2026-12-16T20:41:36Z
+  Updated: 2026-12-23T14:13:09Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2003,7 +2003,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7831_109.png?v=1774263089
     Price: ₹4,200.00 INR
 - [Lily meets Orchid](https://www.bakenbloom.com/products/lily-meets-orchid): The most vibrant and luxurious bouquet of 6 Avatar Blue Orchids and 10 Blooming Pink Lilies wrapped with premium pink hand made paper and a bow ribbon for special occasions. This is a special story of how Lilies met Orchids into one bunch. Gift this to your loved ones and capture their expressions.
-  Updated: 2026-12-16T20:41:36Z
+  Updated: 2026-12-24T01:25:17Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2049,28 +2049,28 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7835_110.png?v=1774263089
     Price: ₹4,200.00 INR
 - [Vibrant Rose Wrap](https://www.bakenbloom.com/products/vibrant-rose-wrap): A classic 10 piece fresh and farm picked Vibrant Colorful Rose Bouquet wrapped with premium yellow hand made paper and red ribbon bow for conventional occasions. This Rose Bunch can not get more colorful and vibrant. Gift this to your loved ones and share immense joy and pleasure.
-  Updated: 2026-12-16T20:41:38Z
+  Updated: 2026-12-27T15:35:58Z
   Vendor: Bake N Bloom
   Product Type: Yellow
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6940_flo006.jpg?v=1774263089
   Price: ₹549.00 INR
 - [Blooming Orchids](https://www.bakenbloom.com/products/blooming-orchids): A classic 5 piece Blue Orchid Bouquet collated with premium yellow hand made paper and a bow ribbon for special occasions. This Orchid Wrap is simple yet so fancy with vibrant vibes. Gift this to your loved ones and create impeccable memories.
-  Updated: 2026-12-16T20:41:39Z
+  Updated: 2026-12-23T06:02:44Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7361_39451_elegantly-blue.jpg?v=1774263089
   Price: ₹799.00 INR
 - [Pink Blush Mini Bouquet | Pink and White Baby's Breath Bouquet](https://www.bakenbloom.com/products/pink-blush): Delight in the elegance of our Pink Blush mini bouquet, showcasing delicate white and pink gypsophila (baby’s breath) complemented by premium leaves.
-  Updated: 2026-12-16T20:41:39Z
+  Updated: 2026-12-23T06:02:47Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7664_13.png?v=1774263090
   Price: ₹349.00 INR
 - [Buy Floral Love Cake Online | Same Day Cake Delivery Bangalore](https://www.bakenbloom.com/products/floral-love-cake): Buy Floral Love Cake online in Bangalore. Fresh designer cake with same day cake delivery. Order cake online from best cake shop near you.
-  Updated: 2026-12-16T20:41:39Z
+  Updated: 2026-12-23T09:43:20Z
   Vendor: Bake N Bloom
   Product Type: Vanilla
   Availability: Available
@@ -2088,14 +2088,14 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7839_111.png?v=1774263091
     Price: ₹4,200.00 INR
 - [Big Bloom](https://www.bakenbloom.com/products/big-bloom): The Biggest Bunch of Roses commercially sold by Bake N Bloom. A grand and vibrant 500 piece fresh and farm picked Red Rose bouquet for special occasions. So vibrant that it adds up immense freshness and life to the bunch. A special Curation for the rose lovers. If special is what you want to make your loved one feel, then Blooming Dale is there for the rescue. Gift this bouquet to your loved ones to make the occasion extremely special and exclusive.
-  Updated: 2026-12-16T20:41:39Z
+  Updated: 2026-12-24T01:25:18Z
   Vendor: Bake N Bloom
   Product Type: Wedding flowers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6941_flo007.jpg?v=1774263090
   Price: ₹17,999.00 INR
 - [The Orchid Wrap](https://www.bakenbloom.com/products/the-orchid-wrap): An exuberant styled 6 piece Pink Orchid Wrap grouped in premium blue hand made paper for special occasions. This Orchid Wrap stands out of the box any day with a classic touch to it. Gift this to your loved ones and create impeccable memories.
-  Updated: 2026-12-16T20:41:40Z
+  Updated: 2026-12-24T01:25:18Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2109,14 +2109,14 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7202_com014.jpg?v=1774263090
   Price: ₹1,399.00 INR
 - [Mr Bonsai Plant](https://www.bakenbloom.com/products/mr-bonsai-plant): ⭐ ELEGANT MINIATURE BONSAI Meet Mr. Bonsai—a beautifully sculpted live bonsai tree crafted to add calmness, nature, and elegance to any space. ⭐ PREMIUM HANDCRAFTED DESIGN Each bonsai is carefully shaped and placed in a stylish premium pot for a modern, artistic look. ⭐ AIR-PURIFYING & REFRESHING Naturally improves indoor air quality while adding a peaceful, Zen-like feel to homes, offices.
-  Updated: 2026-12-16T20:41:40Z
+  Updated: 2026-12-23T06:02:47Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7843_114.png?v=1774263090
   Price: ₹2,499.00 INR
 - [Charming Whispers](https://www.bakenbloom.com/products/charming-whispers): Caring Tips Cut the stems at an angle to improve water absorption. Change the water every 1-2 days to maintain freshness. Remove any leaves that would be submerged to prevent bacterial growth Keep the bouquet in a cool place away from direct sunlight and heat. Add flower food or sugar to nourish the blooms and prolong their life.
-  Updated: 2026-12-16T20:41:41Z
+  Updated: 2026-12-23T14:13:09Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2130,28 +2130,28 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6942_flo008.jpg?v=1774263091
   Price: ₹6,799.00 INR
 - [Hello Orchid](https://www.bakenbloom.com/products/hello-orchid): An exuberant styled 5 piece Pink Orchid arrangement bunched with white ribbon for special occasions. This Orchid arrangement stands out of the box any day with a classic touch to it. Gift this to your loved ones and create impeccable memories.
-  Updated: 2026-12-16T20:41:41Z
+  Updated: 2026-12-27T15:35:58Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7363_1540624926_6.jpg?v=1774263090
   Price: ₹699.00 INR
 - [Floral Fruity Fusion](https://www.bakenbloom.com/products/floral-fruity-fusion): An exuberant bouquet with the fusion of red carnations and white lilies. To win the heart, this combination includes the sweetness with half kilogram fruity pineapple cake. It does take care of all the elements that will not fail to surprise your loved one. A perfect floral fruity fusion with flowers and cake to gift.
-  Updated: 2026-12-16T20:41:42Z
+  Updated: 2026-12-24T01:25:19Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7203_com015.jpg?v=1774263091
   Price: ₹2,199.00 INR
 - [Zamia Plant in Blue Matt Ceramic](https://www.bakenbloom.com/products/zamia-plant-in-blue-matt-ceramic): The Ultimate Survivor: Famous for its ability to thrive in low-light conditions, making it perfect for office desks, hallways, and corners with no direct sunlight. Minimalist Aesthetic: The deep, waxy green leaves contrast stunningly against the sophisticated Blue Matte finish of the ceramic planter. Natural Air Purifier: Acts as a powerful bio-filter, removing indoor pollutants and keeping your air fresh. Low Water Demand: Its thick, bulbous roots store water, meaning it only needs a drink once every 2–3 weeks.
-  Updated: 2026-12-16T20:41:42Z
+  Updated: 2026-12-23T06:02:49Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7844_116.png?v=1774263091
   Price: ₹899.00 INR
 - [Vintage Carnations](https://www.bakenbloom.com/products/vintage-carnations): Elegant, Classic and Grand. This is a special curation of 12 colorful and vibrant Carnations wrapped decoratively with premium rug cloth. One of the most elegant bunch of carnations with a touch of old school rug element to add character. It is a delightful present for any special occasion. Gift the Vintage Carnations and celebrate it vintage style.
-  Updated: 2026-12-16T20:41:42Z
+  Updated: 2026-12-24T01:25:19Z
   Vendor: Bake N Bloom
   Product Type: Yellow
   Availability: Available
@@ -2172,21 +2172,21 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7666_20.png?v=1774263091
   Price: ₹1,799.00 INR
 - [Gerbera Delicacy](https://www.bakenbloom.com/products/gerbera-delicacy): With the fusion of grand bouquet of 10 colorful Gerberas and 24 piece Ferrero Rocher box, it can't get anymore over whelming as a gift for your loved one. Gift this and make the occasion memorable and the smile to remember.
-  Updated: 2026-12-16T20:41:43Z
+  Updated: 2026-12-24T01:25:19Z
   Vendor: Bake N Bloom
   Product Type: Yellow
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7204_com016.jpg?v=1774263091
   Price: ₹2,099.00 INR
 - [Money Plant in White Ceramic Pot](https://www.bakenbloom.com/products/money-plant-in-white-ceramic-pot): Bring freshness and prosperity to your space with the classic Money Plant paired in a clean and elegant White Ceramic Pot.Known for attracting positivity, good luck and wealth energy, this fast-growing indoor vine is a favourite for homes and workspaces. With lush heart-shaped leaves, the Money Plant is extremely easy to maintain—thriving in low to bright indirect light and requiring minimal watering.Place it on desks, shelves, table tops or let it trail gracefully from a hanging stand to enhance any décor style. This living green companion also purifies indoor air, making your surroundings healthier and visually calming. 🎯 Perfect For: Homes, offices, entrances, gifting, vastu lovers and indoor décor setups.
-  Updated: 2026-12-16T20:41:44Z
+  Updated: 2026-12-23T06:02:50Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7845_128.png?v=1774263092
   Price: ₹749.00 INR
 - [Rosy Land](https://www.bakenbloom.com/products/rosy-land): Elegant, Classic and Grand. This is a special curation of 100 colorful fresh and farm picked roses wrapped all together with premium white hand made paper with a dual color ribbon bow. Each and every Rose radiates immense liveliness and freshness that can never go unnoticed. Undoubtedly, every Rose is going to talk to your loved one and not fail to fall in love with this grand gift. Gift this to your loved one and make the occasion special and loveable.
-  Updated: 2026-12-16T20:41:44Z
+  Updated: 2026-12-24T01:25:20Z
   Vendor: Bake N Bloom
   Product Type: Yellow
   Availability: Available
@@ -2200,14 +2200,14 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6944_flo012.jpg?v=1774263092
   Price: ₹649.00 INR
 - [Petals of Love](https://www.bakenbloom.com/products/petals-of-love): Make a statement with our luxurious bouquet featuring vibrant gerbera, elegant disbud, sprayed carnations, chrysanthemums, classic roses, and fresh eucalyptus leaves. Wrapped in exotic pink paper, this stunning arrangement is perfect for gifting . The blend of bold and delicate flowers, combined with the fresh scent of eucalyptus, creates a captivating and stylish bouquet.
-  Updated: 2026-12-16T20:41:44Z
+  Updated: 2026-12-24T00:19:04Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7667_22.png?v=1774263092
   Price: ₹1,699.00 INR
 - [Suit The Cake](https://www.bakenbloom.com/products/suit-the-cake): This Designer Suit Cake is a master piece design from the chefs of Bake N Bloom which is an impeccable design choice for anniversaries and special occasions. If this will not surprise your loved ones then what will? Made with premium cocoa chocolate flavour and layered with sugar wrap for an amazing design.
-  Updated: 2026-12-16T20:41:45Z
+  Updated: 2026-12-23T06:03:13Z
   Vendor: Bake N Bloom
   Product Type: White Forest
   Availability: Available
@@ -2251,7 +2251,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Availability: Available
     Price: ₹4,999.00 INR
 - [Pink Aglaonema in Pink Ceramic Pot](https://www.bakenbloom.com/products/pink-aglaonema-in-pink-ceramic-pot): ⭐ STUNNING COLORFUL FOLIAGE The Pink Aglaonema features vibrant pink and green leaves that instantly brighten any room and add a stylish pop of color. ⭐ PREMIUM PINK CERAMIC POT Comes in a high-quality pink ceramic planter that enhances the plant’s beauty and complements modern interior décor. ⭐ AIR-PURIFYING INDOOR PLANT Naturally filters and freshens indoor air, making it ideal for bedrooms, living rooms, offices, and study tables.
-  Updated: 2026-12-16T20:41:45Z
+  Updated: 2026-12-23T14:13:10Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2265,7 +2265,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7366_33399_3-layer-lucky-bamboo.jpg?v=1774263092
   Price: ₹849.00 INR
 - [Yellowy Roses](https://www.bakenbloom.com/products/yellowy-roses): A vibrant 10 piece fresh and farm picked Yellow Rose bouquet. So vibrant that it adds up immense freshness and life to the bunch. Curation kept so simple yet so blingy. Gift this bouquet to your loved ones to make the occasion more colorful and vibrant.
-  Updated: 2026-12-16T20:41:46Z
+  Updated: 2026-12-23T14:13:12Z
   Vendor: Bake N Bloom
   Product Type: Yellow
   Availability: Available
@@ -2316,7 +2316,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7847_115.png?v=1774263093
   Price: ₹650.00 INR
 - [Lucky Bamboo Vase](https://www.bakenbloom.com/products/lucky-bamboo-vase): The special 3 layer lucky bamboo is in deed an essential factor for the luck and it can’t get any better for your loved ones. This includes the 3 layered lucky bamboo plant placed very elegantly in an exclusive glass ware perfect for a showcase.
-  Updated: 2026-12-16T20:41:47Z
+  Updated: 2026-12-23T06:03:04Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2330,7 +2330,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6946_flo014.jpg?v=1774263093
   Price: ₹699.00 INR
 - [Haworthia Indoor Plant](https://www.bakenbloom.com/products/haworthia-indoor-plant): The Haworthia: The Low-Maintenance Succulent Growth: Compact and slow-growing; keeps its shape perfectly for small spaces. Appearance: Striking green leaves that add a modern, architectural touch to your décor. Care: Effortless—thrives with minimal attention, bright indirect light, and rare watering. Benefits: Filters indoor air and adds natural beauty to desks, study rooms, or apartments. Best For: Beginners, busy professionals, and as a thoughtful, "hard-to-kill" gift. 🎯 Ideal for: Work desks, apartments, and low-light corners.
-  Updated: 2026-12-16T20:41:47Z
+  Updated: 2026-12-24T01:25:20Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2344,7 +2344,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7388_bamboo-plant.jpg?v=1774263093
   Price: ₹1,049.00 INR
 - [Mango Rush Cake](https://www.bakenbloom.com/products/mango-rush-cake): Craving for Mango? Try this Mango Rush cake topped with choco cards. Made with classic mango essence and topped with excessive fresh cream for the decor and decorative choco cards. This cake is refreshing and mangolicious.
-  Updated: 2026-12-16T20:41:48Z
+  Updated: 2026-12-24T01:25:20Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2381,7 +2381,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7669_25.png?v=1774263093
   Price: ₹2,499.00 INR
 - [Pink Sooths](https://www.bakenbloom.com/products/pink-sooths): All in pastel pink themed 20 piece fresh and farm picked Pastel Pink Rose bouquet bunched with decorated layers of pink premium hand made paper and stylish ribbon bow for special occasions. This Rose Bouquet is an art of pastel sight which sooths and comforts the eyes. Gift this Pink Sooths to your loved ones and share happiness.
-  Updated: 2026-12-16T20:41:49Z
+  Updated: 2026-12-27T15:36:00Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2417,7 +2417,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7863_130.png?v=1774263094
   Price: ₹1,700.00 INR
 - [Yellow Gerberas](https://www.bakenbloom.com/products/yellow-gerberas): The classic curation of 10 Yellow Gerberas wrapped with premium yellow hand made paper for conventional occasions. Blooming Gerberas so huge that radiate exuberance out of each one of them. Gift this to your loved ones and share happiness.
-  Updated: 2026-12-16T20:41:50Z
+  Updated: 2026-12-23T14:13:13Z
   Vendor: Bake N Bloom
   Product Type: Yellow
   Availability: Available
@@ -2460,7 +2460,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7394_butterscotch-almond-cake.jpg?v=1774263095
     Price: ₹2,799.00 INR
 - [White Anthurium Indoor Plant](https://www.bakenbloom.com/products/white-anthurium-indoor-plant): 🌞 Care Requirements – Thrives in bright indirect light with moderate watering. Low-maintenance and ideal for beginners. 🌬️ Air Purification – Naturally filters indoor toxins and improves air quality. 🏡 Best Placement – Perfect for living rooms, bedrooms, office desks, reception spaces, and hallways. 🎁 Perfect For – Home décor lovers, gifting, office setups, interior styling, and anyone looking to add vibrant indoor colour.
-  Updated: 2026-12-16T20:41:51Z
+  Updated: 2026-12-23T14:13:13Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2503,21 +2503,21 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7399_choco-almond.jpg?v=1774263095
     Price: ₹2,899.00 INR
 - [Rose Dil Se](https://www.bakenbloom.com/products/rose-dil-se): 🌹 Romantic Rose-Themed Design: Beautifully decorated with elegant rose patterns that symbolize love, affection, and heartfelt emotions. 🎂 Freshly Baked on Order: Soft, moist sponge paired with smooth cream frosting—prepared only after ordering for maximum freshness. ❤️ Perfect for Romantic Celebrations: Ideal for anniversaries, date nights, proposals, birthdays, Valentine’s Day & heartfelt surprises. 👌 Premium Ingredients Used: High-quality flour, fresh cream, butter, and natural flavors for rich, authentic taste.
-  Updated: 2026-12-16T20:41:52Z
+  Updated: 2026-12-24T01:25:21Z
   Vendor: Bake N Bloom
   Product Type: Valentines Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6949_flo017.jpg?v=1774263095
   Price: ₹4,799.00 INR
 - [Miniature Garden](https://www.bakenbloom.com/products/miniature-garden): Brings nature indoors with a beautifully crafted miniature landscape Adds instant freshness, beauty, and greenery to any space Enhances home and office décor with a charming fairy-tale vibe Low-maintenance and easy to care for, suitable for all users Perfectly sized for desks, shelves, bedside tables, and small corners Ideal for gifting hampers, décor lovers, and special celebrations
-  Updated: 2026-12-16T20:41:52Z
+  Updated: 2026-12-23T14:13:16Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7865_127.png?v=1774263095
   Price: ₹2,499.00 INR
 - [Gerb-Orange](https://www.bakenbloom.com/products/gerb-orange): The classic curation of 10 Orange Gerberas wrapped with premium orange hand made paper for conventional occasions. Blooming Gerberas so huge that radiate exuberance out of each one of them. Gift this to your loved ones and share happiness.
-  Updated: 2026-12-16T20:41:53Z
+  Updated: 2026-12-27T15:35:58Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2531,14 +2531,14 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6980_flo019.jpg?v=1774263095
   Price: ₹1,399.00 INR
 - [Story of Roses](https://www.bakenbloom.com/products/story-of-roses): Indulge in the elegance of our exquisite bouquet featuring 12 light pink Jumelia roses, beautifully complemented by exotic leaves. Wrapped in luxurious premium paper, this bouquet is perfect for expressing love, gratitude, or appreciation on any special occasion. The soft pink hues of the roses create a romantic and charming aesthetic.
-  Updated: 2026-12-16T20:41:53Z
+  Updated: 2026-12-24T01:25:21Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7672_28.png?v=1774263095
   Price: ₹999.00 INR
 - [Chocolate Love](https://www.bakenbloom.com/products/chocolate-love): We all know Chocolate is the king flavour. Isn’t it? This Chocolate Love Cake will melt the hearts of your loved ones. Made with premium cocoa chocolate flavour and topped with extra chocolate crumbles to just make it all perfect.
-  Updated: 2026-12-16T20:41:54Z
+  Updated: 2026-12-28T14:27:53Z
   Vendor: Bake N Bloom
   Product Type: Valentines Day
   Availability: Available
@@ -2606,7 +2606,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7673_30.png?v=1774263096
   Price: ₹1,999.00 INR
 - [Fresh Farm Roses Bouquet](https://www.bakenbloom.com/products/fresh-farm-roses-bouquet): Make every moment unforgettable with our Premium 30 Red Roses Bouquet, beautifully wrapped in elegant white premium packaging. Designed to express deep love and timeless romance, this luxurious arrangement of 30 fresh red roses is perfect for anniversaries, Valentine’s Day, proposals, birthdays, and special celebrations.
-  Updated: 2026-12-16T20:41:55Z
+  Updated: 2026-12-27T15:35:59Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2643,14 +2643,14 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7410_chocolate-cake.jpg?v=1774263097
     Price: ₹2,899.00 INR
 - [White Lilies](https://www.bakenbloom.com/products/white-lilies): The luxurious bunch of 8 Blooming White Lilies for conventional occasions. This is a classic and eye catching floral bouquet with unmatchable aesthetics. Gift this to your loved ones and capture their expressions.
-  Updated: 2026-12-16T20:41:56Z
+  Updated: 2026-12-24T01:25:21Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7242_flo068.jpg?v=1774263096
   Price: ₹2,199.00 INR
 - [Golden Delight Ferrero](https://www.bakenbloom.com/products/golden-delight-ferrero): Indulge in the sweet elegance of our chocolate bouquet, featuring 16 irresistible Ferrero Rocher chocolates artfully arranged and wrapped in luxurious premium paper. This delightful treat is perfect for celebrating special occasions or simply to brighten someone’s day. The combination of rich chocolate and hazelnut flavors makes it a perfect gift for chocolate lovers.
-  Updated: 2026-12-16T20:41:56Z
+  Updated: 2026-12-27T15:35:59Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2671,7 +2671,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7425_peachy-roses.jpg?v=1774263097
   Price: ₹1,499.00 INR
 - [Romantic Red Roses](https://www.bakenbloom.com/products/romantic-red-roses): Make a bold and elegant statement with our Luxury 15 Red Roses Bouquet with Dry Flowers, beautifully wrapped in premium black and white paper packing. This stunning floral arrangement combines 15 fresh red roses with carefully selected dry flowers, creating a modern yet romantic bouquet perfect for special occasions.
-  Updated: 2026-12-16T20:41:57Z
+  Updated: 2026-12-27T15:35:59Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2692,7 +2692,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7675_33.png?v=1774263097
   Price: ₹1,099.00 INR
 - [Big Carnations](https://www.bakenbloom.com/products/big-carnations): The crinkly presence of 10 Red Carnations wrapped with premium red hand made paper for conventional occasions. Red carnations with it's unique floral texture excites the experience of choice for gifts. Gift this to your loved ones for a memorable occasion.
-  Updated: 2026-12-16T20:41:58Z
+  Updated: 2026-12-23T14:13:15Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2720,7 +2720,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7676_14.png?v=1774263098
   Price: ₹499.00 INR
 - [Special 3 Layer Bamboo](https://www.bakenbloom.com/products/special-3-layer-bamboo): Lucky bamboo is a species of flowering plant in the family Asparagaceae, native to Central Africa. It was named after the German–English gardener Henry Frederick Conrad Sander. Common names include Sander's dracaena, ribbon dracaena, lucky bamboo, curly bamboo, Chinese water bamboo, Goddess of Mercy's plant, Belgian evergreen, and ribbon plant. Although the word bamboo occurs in several of this plant's common names, D. sanderiana is of an entirely different taxonomic order from true bamboos – though it is worth noting that this plant and true bamboos both fall under the monocot clade. Despite several of its common names that suggest it is from China or Belgium, it is a native African species. Dracaena sanderiana is often confused with Dracaena braunii, a plant from coastal West Africa with flowers 5 times shorter than those of D. sanderiana.
-  Updated: 2026-12-16T20:41:59Z
+  Updated: 2026-12-23T14:13:16Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2734,7 +2734,7 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6984_flo023.jpg?v=1774263098
   Price: ₹499.00 INR
 - [Supreme Red Velvet](https://www.bakenbloom.com/products/supreme-red-velvet): Craving for Red Velvet cake? Red Velvet is the most welcoming and comforting cake flavour. Made with the natural essence of Red Velvet and coated with powdered red velvet sponges. Suitable for Birthday, Anniversaries, and loveable occasions.
-  Updated: 2026-12-16T20:42:00Z
+  Updated: 2026-12-27T15:36:00Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2764,21 +2764,21 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7427_red-velvet.jpg?v=1774263098
     Price: ₹5,499.00 INR
 - [Luxury 15 Ferrero Rocher Chocolate Bouquet](https://www.bakenbloom.com/products/luxury-15-ferrero-rocher-chocolate-bouquet): Indulge your loved ones with our Luxury 15 Ferrero Rocher Chocolate Bouquet, elegantly arranged in premium red wrapping for a bold and romantic presentation. This stunning chocolate bouquet features 15 Ferrero Rocher chocolates, making it the perfect sweet gift for birthdays, anniversaries, Valentine’s Day, proposals, and special celebrations.
-  Updated: 2026-12-16T20:42:00Z
+  Updated: 2026-12-24T01:25:21Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/8963_145.png?v=1774263098
   Price: ₹2,499.00 INR
 - [Ficus Bonsai](https://www.bakenbloom.com/products/ficus-bonsai): Enhance your living environment with our stunning indoor plant, beautifully housed in a stylish ceramic vase. This versatile plant not only adds a touch of greenery to your personal space but also serves as an ideal gift for loved ones on special occasions. The elegant ceramic vase complements any decor style, making it a wonderful addition to homes, offices, or any indoor setting.
-  Updated: 2026-12-16T20:42:00Z
+  Updated: 2026-12-24T01:25:21Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7677_15.png?v=1774263098
   Price: ₹1,899.00 INR
 - [Rose Princess](https://www.bakenbloom.com/products/rose-princess): A delightful appearance of 25 colorful fresh Roses in to a bouquet wrapped with premium white hand made paper for special occasions. This is a princess themed Rose bunch that grabs all the attention to itself. It is an elegant curation of Roses to gift on anniversaries and loveable occasions.
-  Updated: 2026-12-16T20:42:01Z
+  Updated: 2026-12-23T06:02:53Z
   Vendor: Bake N Bloom
   Product Type: Yellow
   Availability: Available
@@ -2786,21 +2786,21 @@ Order your 2 Layer Lucky Bamboo online in Bangalore and add a refreshing touch o
   Price: ₹1,399.00 INR
 - [Red Roses Delivery Bangalore ,Buy Fresh Red Roses Online Near Me](https://www.bakenbloom.com/products/15-roses): Order fresh red roses online in Bangalore with same day & midnight delivery. Buy red rose bouquet, romantic flowers & gifts near you at best price.
 Looking for 15 red roses near you? Order fresh red rose bouquet online with fast delivery in Bangalore. Best price for love, birthday & anniversary gifts.
-  Updated: 2026-12-16T20:42:01Z
+  Updated: 2026-12-23T09:43:20Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6985_flo024.jpg?v=1774263098
   Price: ₹849.00 INR
 - [Vintage Rose Bunch](https://www.bakenbloom.com/products/vintage-rose-bunch): Elegant, Classic and Grand. This is a special curation of 25 colourful and vibrant roses wrapped decoratively with premium rug cloth. One of the most elegant bunch of roses with a touch of old school rug element to add character. It is a delightful present for any special occasion. Gift the Vintage Rose Bunch and celebrate it vintage style.
-  Updated: 2026-12-16T20:42:01Z
+  Updated: 2026-12-27T15:36:00Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7434_rose-jute-paper.jpg?v=1774263098
   Price: ₹1,499.00 INR
 - [Sweet Surprise Hamper](https://www.bakenbloom.com/products/sweet-surprise-hamper): Make gifting extra special with our Sweet Surprise Hamper, featuring 8 Ferrero Rocher chocolates paired with an adorable teddy, beautifully arranged with decorative fillers inside an elegant white envelope-style packaging. This charming chocolate and teddy hamper is perfect for birthdays, anniversaries, Valentine’s Day, proposals, or cute romantic surprises. The premium white envelope adds a classy and aesthetic touch, while the golden Ferrero Rocher chocolates bring richness and indulgence to the gift. The soft teddy makes it even more heartwarming and memorable.
-  Updated: 2026-12-16T20:42:02Z
+  Updated: 2026-12-24T01:25:21Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2835,7 +2835,7 @@ Looking for 15 red roses near you? Order fresh red rose bouquet online with fast
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7435_snake-plant.jpg?v=1774263099
   Price: ₹649.00 INR
 - [Royal Indulgence Chocolate Hamper](https://www.bakenbloom.com/products/royal-indulgence-chocolate-hamper): Experience the art of gifting with our Royal Indulgence Chocolate Hamper, a premium collection of assorted chocolates beautifully arranged in an elegant red luxury hamper box. Designed for grand celebrations and unforgettable moments, this luxury chocolate gift is perfect for birthdays, anniversaries, Valentine’s Day, festive occasions, corporate gifting, and romantic surprises.Featuring a curated selection of different premium chocolates, this hamper delivers a rich variety of flavors and textures in every bite.
-  Updated: 2026-12-16T20:42:03Z
+  Updated: 2026-12-24T01:25:22Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2849,14 +2849,14 @@ Looking for 15 red roses near you? Order fresh red rose bouquet online with fast
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7699_17.png?v=1774263099
   Price: ₹549.00 INR
 - [Colorful Gerbera](https://www.bakenbloom.com/products/colorful-gerbera): The classic curation of 10 colorful Gerberas wrapped with premium yellow hand made paper for conventional occasions. Blooming Gerberas so huge that radiate exuberance out of each one of them. Gift this to your loved ones and share happiness.
-  Updated: 2026-12-16T20:42:04Z
+  Updated: 2026-12-23T14:13:16Z
   Vendor: Bake N Bloom
   Product Type: Yellow
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7247_flo048.jpg?v=1774263100
   Price: ₹449.00 INR
 - [Strawberry Princess](https://www.bakenbloom.com/products/strawberry-princess): What's better than a refreshing strawberry cake for a perfect princess moment? Design exclusively created for young ones to surprise them both with the design and flavour.
-  Updated: 2026-12-16T20:42:04Z
+  Updated: 2026-12-28T14:27:54Z
   Vendor: Bake N Bloom
   Product Type: White Forest
   Availability: Available
@@ -2881,35 +2881,35 @@ Looking for 15 red roses near you? Order fresh red rose bouquet online with fast
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6987_flo026.jpg?v=1774263100
   Price: ₹1,599.00 INR
 - [Lucky Stems](https://www.bakenbloom.com/products/lucky-stems): Bring tranquility and good fortune into any space with our 3-layer bamboo plant, beautifully arranged in a sleek glass vase. Known for its ability to attract positive energy, this lush bamboo is a thoughtful and meaningful gift for your loved ones.
-  Updated: 2026-12-16T20:42:05Z
+  Updated: 2026-12-23T14:13:18Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7700_34-1.png?v=1774263100
   Price: ₹849.00 INR
 - [Elite Indulgence Luxury Chocolate Hand Bouquet](https://www.bakenbloom.com/products/elite-indulgence-luxury-chocolate-hand-bouquet): Elevate your gifting experience with our Elite Indulgence Luxury Chocolate Hand Bouquet, a beautifully curated assortment of different premium chocolates arranged in a stunning hand bouquet style hamper. Wrapped in elegant maroon and black premium paper packing, this luxury chocolate bouquet is designed to make a bold and sophisticated statement. Perfect for birthdays, anniversaries, Valentine’s Day, festive celebrations, corporate gifting, and romantic surprises, this luxury chocolate hand bouquet combines indulgence with style.
-  Updated: 2026-12-16T20:42:05Z
+  Updated: 2026-12-27T15:36:00Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/8966_141.png?v=1774263100
   Price: ₹8,999.00 INR
 - [2 Layered Bamboo plant](https://www.bakenbloom.com/products/3-layered-bamboo-plant): 2 Layered Bamboo plant
-  Updated: 2026-12-16T20:42:06Z
+  Updated: 2026-12-23T14:13:18Z
   Vendor: Bake N Bloom
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/6988_33398_gift-2-layer-lucky-bamboo.jpg?v=1774263100
   Price: ₹499.00 INR
 - [Lilies and Roses](https://www.bakenbloom.com/products/lilies-and-roses): The luxurious fusion of 15 farm fresh Red Roses and 3 Blooming White Lilies wrapped with premium red hand made paper for special occasions. This is a special combination of roses and lilies into one bunch. Gift this to your loved ones and capture their expressions.
-  Updated: 2026-12-16T20:42:06Z
+  Updated: 2026-12-24T01:25:22Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7248_flo062.jpg?v=1774263100
   Price: ₹1,699.00 INR
 - [Rosy Strawberry](https://www.bakenbloom.com/products/just-strawberries): What's better than a refreshing strawberry cake for a perfect princess moment? Design exclusively created for young ones to surprise them both with the design and flavour.
-  Updated: 2026-12-16T20:42:06Z
+  Updated: 2026-12-24T00:19:04Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -2972,7 +2972,7 @@ Looking for 15 red roses near you? Order fresh red rose bouquet online with fast
     Availability: Available
     Price: ₹3,799.00 INR
 - [Mc Queen Cake](https://www.bakenbloom.com/products/mc-queen-cake): Rev up your celebrations with our 2kg Lightning McQueen customized fondant cake! Perfect for car enthusiasts and fans of the iconic character, this cake is a showstopper at any event. Crafted with rich, moist vanilla sponge and covered in smooth, vibrant fondant, it delivers a delicious taste and stunning design. Ideal for birthdays, themed parties, or special occasions, this cake is sure to make a lasting impression. Order now and let Lightning McQueen race into your heart and home!
-  Updated: 2026-12-16T20:42:06Z
+  Updated: 2026-12-24T01:25:23Z
   Vendor: Bake N Bloom
   Product Type: Vanilla
   Availability: Available
@@ -3016,7 +3016,7 @@ Looking for 15 red roses near you? Order fresh red rose bouquet online with fast
     Availability: Available
     Price: ₹5,099.00 INR
 - [Sweet Cuddle Chocolate & Teddy Basket Hamper](https://www.bakenbloom.com/products/sweet-cuddle-chocolate-teddy-basket-hamper): Delight your loved ones with our Sweet Cuddle Luxury Chocolate & Teddy Basket Hamper, a charming combination of assorted premium chocolates and an adorable teddy, beautifully arranged in an elegant gift basket. This cute and thoughtful hamper is designed to bring smiles and create unforgettable moments. Featuring a variety of delicious chocolates paired with a soft teddy bear, this chocolate and teddy gift basket is perfect for birthdays, anniversaries, Valentine’s Day, baby showers, romantic surprises, and special celebrations.
-  Updated: 2026-12-16T20:42:07Z
+  Updated: 2026-12-24T01:25:23Z
   Vendor: Bake N Bloom
   Product Type: Womens Day
   Availability: Available
@@ -3059,56 +3059,26 @@ Looking for 15 red roses near you? Order fresh red rose bouquet online with fast
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7444_white-forest.jpg?v=1774263101
     Price: ₹2,349.00 INR
-- [Ras Malai Delight](https://www.bakenbloom.com/products/ras-malai-delight): Delight in the luxurious flavors of our Rasmalai Cake, a mouthwatering blend of traditional Indian sweetness and modern cake perfection. This eggless dessert features soft, spongy layers soaked in rich saffron-flavored milk, topped with creamy Rasmalai, and garnished with pistachios and rose petals. Whether you're celebrating a birthday, anniversary, or any special moment, this cake is a  showstopper.
-  Updated: 2026-12-16T20:42:08Z
-  Vendor: Bake N Bloom
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7702_37.png?v=1774263101
-  - [0.5 KG](https://www.bakenbloom.com/products/ras-malai-delight?variant=42809226002509)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7702_37.png?v=1774263101
-    Price: ₹799.00 INR
-  - [1 KG](https://www.bakenbloom.com/products/ras-malai-delight?variant=42809226035277)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7702_37.png?v=1774263101
-    Price: ₹1,599.00 INR
-  - [1.5 KG](https://www.bakenbloom.com/products/ras-malai-delight?variant=42809226068045)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7702_37.png?v=1774263101
-    Price: ₹2,249.00 INR
-  - [2 KG](https://www.bakenbloom.com/products/ras-malai-delight?variant=42809226100813)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7702_37.png?v=1774263101
-    Price: ₹2,999.00 INR
-  - [2.5 KG](https://www.bakenbloom.com/products/ras-malai-delight?variant=42809226133581)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7702_37.png?v=1774263101
-    Price: ₹3,749.00 INR
-  - [3 KG](https://www.bakenbloom.com/products/ras-malai-delight?variant=42809226166349)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0700/0394/9645/files/7702_37.png?v=1774263101
-    Price: ₹4,499.00 INR
-[List Continued](https://www.bakenbloom.com/a/llms-agent/llms.txt?shop=ub0bwi-b2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzQ3NjEwNDQzODUzLCJsYXN0X3ZhbHVlIjoiNzc0NzYxMDQ0Mzg1MyJ9)
+[List Continued](https://www.bakenbloom.com/a/llms-agent/llms.txt?shop=ub0bwi-b2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzQ3NjEwNDExMDg1LCJsYXN0X3ZhbHVlIjoiNzc0NzYxMDQxMTA4NSJ9)
 
 ## Collections
 
 - [Buy Cakes Online in Bangalore | Fresh Eggless Cakes & Same-Day Delivery](https://www.bakenbloom.com/collections/buy-cakes-online): Delight in our delicious range of cakes online in Bangalore — from fresh eggless cakes, designer cakes, birthday cakes, anniversary cakes, wedding cakes, bento cakes to premium celebration cakes. Enjoy same-day cake delivery in Bangalore, easy online ordering, and handcrafted flavors for every special moment.
 
 Whether you’re searching for the perfect birthday cake, a romantic love cake, elegant wedding cake, or fun kids cake, our online cake shop has something for every occasion. Choose from classic favourites, designer cakes, tier cakes, and bento cakes — all available with same-day cake delivery in Bangalore for your convenience.
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-23T09:43:19Z
   Total Products: 103
 - [Order Flowers Online | Fresh Flower Delivery Near You](https://www.bakenbloom.com/collections/online-flower-delivery-in-bangalore): Order flowers online with fast flower delivery near you. Send fresh rose, sunflower, lily & tulip bouquets for birthdays, anniversaries & weddings.
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-23T09:43:19Z
   Total Products: 98
 - [Buy Plants Online | Indoor, Outdoor & Air Purifying Plants Delivery Across Bangalore](https://www.bakenbloom.com/collections/plant-delivery-in-bangalore): Buy plants online from a trusted online plant nursery. Shop indoor plants, air-purifying plants, rose plants, tulsi, rosemary, plant gifts, and healthy live plants with doorstep delivery across Bangalore.
-  Updated: 2026-12-16T21:33:17Z
+  Updated: 2026-12-23T09:43:19Z
   Total Products: 23
 - [Hampers](https://www.bakenbloom.com/collections/hampers): - Bake N Bloom
-  Updated: 2026-12-16T21:33:19Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 36
 - [Minis](https://www.bakenbloom.com/collections/minis): - Bake N Bloom
-  Updated: 2026-12-16T21:33:17Z
+  Updated: 2026-12-23T09:43:19Z
   Total Products: 34
 - [Mothers Day](https://www.bakenbloom.com/collections/mothers-day-1): - Bake N Bloom
   Updated: 2026-12-16T21:33:19Z
@@ -3125,9 +3095,9 @@ Whether you’re searching for the perfect birthday cake, a romantic love cake, 
 - [Black Forest](https://www.bakenbloom.com/collections/black-forest): - Bake N Bloom
   Updated: 2026-12-16T21:33:19Z
   Total Products: 39
-- [Vanilla](https://www.bakenbloom.com/collections/vanilla): - Bake N Bloom
-  Updated: 2026-12-16T21:33:17Z
-  Total Products: 45
+- [Mini Bento Cake](https://www.bakenbloom.com/collections/vanilla): Order delicious **mini bento cakes online** from Bake N Bloom. Discover cute bento cakes, small birthday cakes, mini celebration cakes and personalised cakes, perfect for birthdays, anniversaries, romantic surprises and special occasions. Explore our [Bento Cake Collection](https://www.bakenbloom.com/collections/bento-cake), [Birthday Cakes](https://www.bakenbloom.com/collections/birthday) and [Online Cake Collection](https://www.bakenbloom.com/collections/buy-cakes-online). Make every celebration sweeter with freshly baked cakes and convenient same-day cake delivery in Bangalore.
+  Updated: 2026-12-23T11:10:02Z
+  Total Products: 0
 - [Pineapple](https://www.bakenbloom.com/collections/pineapple): - Bake N Bloom
   Updated: 2026-12-16T21:33:19Z
   Total Products: 48
@@ -3156,7 +3126,7 @@ Whether you’re searching for the perfect birthday cake, a romantic love cake, 
   Updated: 2026-12-16T21:33:19Z
   Total Products: 97
 - [Bento Cakes – Cute Mini Cakes | Order Online Near You](https://www.bakenbloom.com/collections/bento-cake): Discover adorable bento cakes in every flavour. Affordable bento cake price, custom messages & same-day delivery. Order your bento cakery treat today!
-  Updated: 2026-12-16T21:33:18Z
+  Updated: 2026-12-23T09:43:19Z
   Total Products: 19
 - [Designer Cake](https://www.bakenbloom.com/collections/designer-cake): - Bake N Bloom
   Updated: 2026-12-16T21:33:18Z
@@ -3177,7 +3147,7 @@ Whether you’re searching for the perfect birthday cake, a romantic love cake, 
   Updated: 2026-12-21T12:12:00Z
   Total Products: 116
 - [Birthday Cake Online | Birthday Cake Delivery Near Me](https://www.bakenbloom.com/collections/birthday-cake): Buy birthday cake online for your special celebration. Order delicious birthday cakes near me with fast birthday cake delivery. Explore fresh birthday cakes and order online today.
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-23T09:43:19Z
   Total Products: 114
 - [Anniversary Cake](https://www.bakenbloom.com/collections/anniversary-cake): - Bake N Bloom
   Updated: 2026-12-21T12:12:00Z
@@ -3194,13 +3164,13 @@ With our reliable cake delivery Bangalore service, you can enjoy hassle-free ord
 
 Celebrate love and special moments with beautifully designed cakes—now you can easily buy romantic cake online and create unforgettable memories.
 Looking for the best cake shop in Bangalore to make your celebrations extra special? We offer a wide range of online cakes Bangalore customers love, crafted with premium ingredients and designed to suit every occasion. Whether you need fresh cakes Bangalore for birthdays, anniversaries, or surprises, our collection has something perfect for everyone.
-  Updated: 2026-12-16T21:33:18Z
+  Updated: 2026-12-23T09:43:20Z
   Total Products: 40
 - [Type Of Flower](https://www.bakenbloom.com/collections/type-of-flower): - Bake N Bloom
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 109
 - [Roses](https://www.bakenbloom.com/collections/roses): - Bake N Bloom
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 75
 - [Lilies](https://www.bakenbloom.com/collections/lillies): - Bake N Bloom
   Updated: 2026-12-16T21:33:18Z
@@ -3224,13 +3194,13 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
   Updated: 2026-12-16T21:33:18Z
   Total Products: 31
 - [By Colour](https://www.bakenbloom.com/collections/by-colour): - Bake N Bloom
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 106
 - [Red](https://www.bakenbloom.com/collections/red): - Bake N Bloom
-  Updated: 2026-12-16T21:33:21Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 58
 - [Yellow Flowers & Gifts Online | Same-Day Delivery in Bangalore | Bake N Bloom](https://www.bakenbloom.com/collections/yellow): Order fresh yellow flowers, bouquets & gift combos online. Brighten any occasion with Bake N Bloom’s premium collection & fast delivery in Bangalore.
-  Updated: 2026-12-16T21:33:18Z
+  Updated: 2026-12-23T09:43:20Z
   Total Products: 28
 - [Pink](https://www.bakenbloom.com/collections/pink): - Bake N Bloom
   Updated: 2026-12-21T12:12:00Z
@@ -3242,7 +3212,7 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
   Updated: 2026-12-16T21:33:14Z
   Total Products: 15
 - [Orange](https://www.bakenbloom.com/collections/orange): - Bake N Bloom
-  Updated: 2026-12-16T21:33:18Z
+  Updated: 2026-12-23T09:43:20Z
   Total Products: 9
 - [Blue](https://www.bakenbloom.com/collections/blue)
   Updated: 2026-12-16T21:33:13Z
@@ -3251,19 +3221,19 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
   Updated: 2026-12-16T21:33:18Z
   Total Products: 10
 - [By Collection](https://www.bakenbloom.com/collections/by-collection)
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 104
 - [Basket](https://www.bakenbloom.com/collections/basket)
   Updated: 2026-12-16T17:25:39Z
   Total Products: 3
-- [Handbouquet](https://www.bakenbloom.com/collections/handbouquet)
-  Updated: 2026-12-21T12:12:00Z
+- [Small Floral Arrangements](https://www.bakenbloom.com/collections/handbouquet): Surprise your loved ones with beautiful tiny flower bouquets and small floral arrangements. Perfect for birthdays, anniversaries, special occasions, thank-you gifts and thoughtful surprises.
+  Updated: 2026-12-23T10:56:05Z
   Total Products: 99
 - [Mini Bouquet](https://www.bakenbloom.com/collections/mini-bouquet)
   Updated: 2026-12-16T21:33:13Z
   Total Products: 15
 - [Flower In Vase](https://www.bakenbloom.com/collections/flower-in-vase)
-  Updated: 2026-12-16T21:33:18Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 8
 - [Flower In Box](https://www.bakenbloom.com/collections/flower-in-box)
   Updated: 2026-12-16T21:33:18Z
@@ -3278,19 +3248,19 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
   Updated: 2026-12-16T21:33:19Z
   Total Products: 49
 - [By Occasion](https://www.bakenbloom.com/collections/by-occasion)
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 104
 - [Birthday flowers](https://www.bakenbloom.com/collections/birthday-flowers)
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 113
-- [Anniversary Bouquet Online | Anniversary Flower Bouquet](https://www.bakenbloom.com/collections/anniversary-flowers): Celebrate your special day with beautiful anniversary flowers and romantic bouquets. Order a happy anniversary bouquet of fresh flowers online.
-  Updated: 2026-12-21T12:12:00Z
+- [Anniversary Bouquet Online | Anniversary Flower Bouquet](https://www.bakenbloom.com/collections/anniversary-flowers): Celebrate love with a beautiful anniversary flower bouquet. Explore elegant anniversary bouquets of fresh flowers, perfect for surprising your partner and making your special day unforgettable.
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 115
 - [Congratulations](https://www.bakenbloom.com/collections/congratulations)
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 112
 - [Bridal Bouquet | Elegant Wedding & Bridal Flower Bouquets](https://www.bakenbloom.com/collections/wedding-flowers): Shop elegant bridal bouquets and wedding bouquets, including white flower bouquets, dried flower bridal bouquets and beautiful florist wedding bouquets.
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 95
 - [Type Of Plant](https://www.bakenbloom.com/collections/type-of-plant)
   Updated: 2026-12-16T21:33:18Z
@@ -3298,8 +3268,8 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
 - [All Plants](https://www.bakenbloom.com/collections/all-plants)
   Updated: 2026-12-16T21:33:18Z
   Total Products: 27
-- [Indoor Plants](https://www.bakenbloom.com/collections/indoor-plants)
-  Updated: 2026-12-16T21:33:18Z
+- [Indoor Plants](https://www.bakenbloom.com/collections/indoor-plants): Shop beautiful indoor plants to brighten up your home and workspace. Discover stylish indoor plants perfect for home décor, gifting and creating a refreshing green atmosphere.
+  Updated: 2026-12-23T10:47:43Z
   Total Products: 27
 - [Air Purifying](https://www.bakenbloom.com/collections/air-purifying)
   Updated: 2026-12-16T21:33:18Z
@@ -3316,8 +3286,8 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
 - [Bamboo Plant](https://www.bakenbloom.com/collections/bamboo-plant)
   Updated: 2026-12-16T21:33:18Z
   Total Products: 12
-- [Money Plant](https://www.bakenbloom.com/collections/money-plant)
-  Updated: 2026-12-16T21:33:18Z
+- [Money Plant](https://www.bakenbloom.com/collections/money-plant): Bring home positivity and greenery with beautiful money plants. Perfect for home décor, office spaces and thoughtful gifts. Shop money plants online at Bake N Bloom.
+  Updated: 2026-12-23T11:05:56Z
   Total Products: 3
 - [Snake Plant](https://www.bakenbloom.com/collections/snake-plant)
   Updated: 2026-12-16T21:33:19Z
@@ -3335,13 +3305,13 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
   Updated: 2026-12-16T21:33:19Z
   Total Products: 36
 - [Anniversary](https://www.bakenbloom.com/collections/anniversary)
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 251
 - [Bake N Bloom for Birthday Cake](https://www.bakenbloom.com/collections/birthday): Order cake online in Bangalore from Bake N Bloom. Fresh birthday cakes, chocolate & red velvet with same day cake delivery near you.
-  Updated: 2026-12-21T12:12:00Z
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 254
-- [Wedding Gifts - Unique & Thoughtful Gifts for Couples](https://www.bakenbloom.com/collections/collections-wedding-cakes-and-flowers-gifts-online): Shop unique wedding gifts for the perfect couple. Personalized, elegant & thoughtful gift ideas to celebrate their big day. Free shipping available..
-  Updated: 2026-12-21T12:12:00Z
+- [Wedding Gifts - Unique & Thoughtful Gifts for Couples](https://www.bakenbloom.com/collections/collections-wedding-cakes-and-flowers-gifts-online): Explore beautiful wedding gifts and unique wedding gift ideas to make every celebration special. Discover thoughtful wedding anniversary gifts, bridesmaid gifts and memorable 50th wedding anniversary gifts for your loved ones.
+  Updated: 2026-12-25T12:11:50Z
   Total Products: 98
 - [Add On Chocolate](https://www.bakenbloom.com/collections/add-on-chocolate): - Bake N Bloom
   Updated: 2026-12-16T17:25:42Z
@@ -3350,7 +3320,7 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
   Updated: 2026-12-16T17:25:42Z
   Total Products: 92
 - [Same Day Cake Delivery in Bangalore | Bake N Bloom](https://www.bakenbloom.com/collections/same-day-cake-delivery-in-bangalore): Order cakes online in Bangalore with same day cake delivery. Fresh eggless birthday, chocolate, bento & premium cakes delivered across Bangalore.
-  Updated: 2026-12-16T17:25:42Z
+  Updated: 2026-12-23T10:48:23Z
   Total Products: 83
 - [Subscription](https://www.bakenbloom.com/collections/subscription)
   Updated: 2026-12-16T17:25:42Z
@@ -3383,7 +3353,7 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
     Updated: 2026-08-11T09:41:06Z
     Author: Cre8it Media
   - [Top 5 Most Popular Cake Flavors in Bangalore | Order Online at Bake N Bloom](https://www.bakenbloom.com/blogs/news/top-5-cake-flavors-ordered-in-bangalore-what-bangalore-loves-most-🎂): Top 5 Most Popular Cake Flavors in Bangalore | Order Online at Bake N Bloom
-    Updated: 2026-10-30T10:52:56Z
+    Updated: 2026-12-23T09:43:17Z
     Author: Cre8it Media
     Tags: !00% eggless cakes, 100% Eggless Cake, Anniversary Cakes, Bake N bloom, bangalore, Birthday Cakes, Cakes in Bangalore
   - [Cake Shop Near Me | Fresh Cakes & Delivery in Bangalore](https://www.bakenbloom.com/blogs/news/cake-shop-near-me): Cake Shop Near Me | Fresh Cakes & Delivery in Bangalore
@@ -3391,14 +3361,18 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
     Author: Cre8it Media
     Tags: !00% eggless cakes, 100% Eggless Cake, Anniversary Cakes, Anniversary Gifts, Bake N bloom
   - [Valentine Week 2026: Full 7-14 Feb Day-by-Day List & Dates](https://www.bakenbloom.com/blogs/news/valentine-week-2026-full-7-14-feb-day-by-day-list-dates): <p>Valentine week 2026 runs from February 7–14. Get the full day-by-day list — Rose Day to Valentine's Day — plus gift ideas for each day.</p>
-    Updated: 2026-09-26T10:30:11Z
+    Updated: 2026-12-23T09:43:17Z
     Author: Cre8it Media
     Tags: !00% eggless cakes, 100% Eggless Cake, Anniversary Cakes, Anniversary Gifts, Bake N bloom, Fresh Flowers, Luxury Flowers
+  - [Best Christmas Cake in Bangalore | Bake n Bloom](https://www.bakenbloom.com/blogs/news/best-christmas-cake-in-bangalore-plum-log-and-tree-cakes-from-bake-n-bloom): Best Christmas Cake in Bangalore | Bake n Bloom
+    Updated: 2026-12-23T10:19:20Z
+    Author: Cre8it Media
+    Tags: !00% eggless cakes, 100% Eggless Cake, Anniversary Cakes, Anniversary Gifts, Bake N bloom, bangalore, Bangalore Cakes, Bento Cakes, Birthday Cakes, cakes, Cakes in Bangalore, Celebration essentials, celebrations, Designer Cakes
 
 ## Store Pages
 
 - [About Us](https://www.bakenbloom.com/pages/contact): At Bake N Bloom, we believe that every cake, every flower, and every gift carries an emotion. We don’t just deliver cakes and flowers in Bangalore—...
-  Updated: 2026-04-05T15:40:05Z
+  Updated: 2026-12-23T09:43:19Z
 - [Contact Us](https://www.bakenbloom.com/pages/contact-us)
   Updated: 2026-03-26T09:13:50Z
 - [Terms And Conditions](https://www.bakenbloom.com/pages/terms-and-conditions): PRODUCTS AND PRICING All products listed on the website, their descriptions, and their prices are subject to change from time to time. Purchase of ...
@@ -3416,7 +3390,7 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
 - [Same Day Cake & Flower Delivery in Bangalore | Bake N Bloom](https://www.bakenbloom.com/pages/same-day-cake-flower-delivery-in-bangalore-bake-n-bloom): ● Bengaluru only — we don't ship this collection anywhere else Ordered by 4 PM,on their doorstep by evening. Fresh cakes, hand-tied flowers and pot...
   Updated: 2026-08-11T10:30:38Z
 - [Corporate Subscription Plan](https://www.bakenbloom.com/pages/corporate-subscription-plan)
-  Updated: 2026-08-23T15:54:40Z
+  Updated: 2026-12-23T09:43:19Z
 - [Eggless Cakes](https://www.bakenbloom.com/pages/eggless-cakes)
   Updated: 2026-08-12T09:20:13Z
 - [Christmas Delights](https://www.bakenbloom.com/pages/christmas-delights)
@@ -3425,7 +3399,7 @@ Looking for the best cake shop in Bangalore to make your celebrations extra spec
 ## Policies
 
 - [Privacy Policy](https://www.bakenbloom.com/policies/privacy-policy)
-  Updated: 2026-12-15T19:13:10Z
+  Updated: 2026-12-23T09:45:19Z
 - [Shipping Policy](https://www.bakenbloom.com/policies/shipping-policy)
   Updated: 2026-04-14T12:09:51Z
 - [Refund Policy](https://www.bakenbloom.com/policies/refund-policy)
