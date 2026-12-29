@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2023-12-01T15:50:56Z
 - Contact Email: servizioclienti@fantasycalzature.com
-- Updated At: 2026-12-21T00:42:48.147Z
+- Updated At: 2026-12-29T00:41:38.855Z
 
 ## Products
 
@@ -189,7 +189,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/WZXZNlhTVKuIGlqXimg_2D_0001.jpg?v=1721128834
     Price: 110,00 € EUR
 - [Sandalo BIRKENSTOCK Milano BS: Comfort e Stile](https://www.fantasycalzature.com/products/034793-sandalo-birkenstock): Scopri il comfort unico del Sandalo Milano BS BIRKENSTOCK con plantare in sughero, tre cinturini regolabili e suola EVA. Perfetti per ogni occasione.
-  Updated: 2026-12-17T23:04:19Z
+  Updated: 2026-12-22T15:59:21Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -211,7 +211,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/vloOFUqlcpTAtYzzimg_2D_0001.jpg?v=1717016831
     Price: 105,00 € EUR
   - [44 / Nero](https://www.fantasycalzature.com/products/034793-sandalo-birkenstock?variant=45506503147785)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/vloOFUqlcpTAtYzzimg_2D_0001.jpg?v=1717016831
     Price: 105,00 € EUR
   - [45 / Nero](https://www.fantasycalzature.com/products/034793-sandalo-birkenstock?variant=45506503180553)
@@ -625,7 +625,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/iysI4KULEfMs6FTfimg_2D_0001_dcf0da55-3b2c-40e5-aee2-1565b40cb2bd.jpg?v=1758003951
     Price: 110,00 € EUR
 - [147131 Sandalo BIRKENSTOCK](https://www.fantasycalzature.com/products/147131-sandalo-birkenstock): Sandalo Kairo BSMorbido plantare originale BIRKENSTOCK anatomicoTomaia: pelle nabuk oliataSottopiede: pelle scamosciataSuola: EVADettagli: cinturino ad ardiglione in metallo regolabile
-  Updated: 2026-12-17T23:04:25Z
+  Updated: 2026-12-23T06:09:50Z
   Vendor: BIRKENSTOCK
   Product Type: Scarpe
   Availability: Available
@@ -1046,34 +1046,8 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/ZH8VL8va7ylkqStJimg_2D_0001.jpg?v=1760113177
     Price: 168,00 € EUR
-- [Stivale Premium Timberland Waterproof 6"](https://www.fantasycalzature.com/products/tb110061-boot-timberland): Scopri il nostro stivale premium Timberland da 6" waterproof, perfetto per comfort e grip in ogni condizione. Acquista ora!
-  Updated: 2026-12-19T12:01:42Z
-  Vendor: TIMBERLAND
-  Product Type: Scarpe
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
-  - [Giallo / 45](https://www.fantasycalzature.com/products/tb110061-boot-timberland?variant=56757475868937)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
-    Price: 230,00 € EUR
-  - [Giallo / 44](https://www.fantasycalzature.com/products/tb110061-boot-timberland?variant=56757475901705)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
-    Price: 230,00 € EUR
-  - [Giallo / 43](https://www.fantasycalzature.com/products/tb110061-boot-timberland?variant=56757475934473)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
-    Price: 230,00 € EUR
-  - [Giallo / 42](https://www.fantasycalzature.com/products/tb110061-boot-timberland?variant=56757475967241)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
-    Price: 230,00 € EUR
-  - [Giallo / 41](https://www.fantasycalzature.com/products/tb110061-boot-timberland?variant=56757476000009)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/0mQSz9FlrOJDJfVQ4418_001.jpg?v=1768583026
-    Price: 230,00 € EUR
 - [BYPS60A155 Portafoglio BY Byblos](https://www.fantasycalzature.com/products/byps60a155-portafoglio-by-byblos): Portafoglio Pisa in ecopellechiusura con cernieradimensioni 20x10x2 cm Scopri il Portafoglio Pisa, il compagno perfetto per chi non vuole rinunciare a stile e praticità! Realizzato in ecopelle sostenibile, questo wallet compatto è dotato di una comoda chiusura con cerniera che mantiene al sicuro i tuoi essenziali. Con le sue dimensioni smart di 20x10x2 cm, si infilza senza sforzo in tasca, borsa o zaino. Che tu stia correndo per la città o preparandoti per un'avventura, questo portafoglio è il tuo alleato fedele per organizzare carte, monete e documenti con un tocco di eleganza consapevole.
-  Updated: 2026-12-17T23:04:44Z
+  Updated: 2026-12-22T11:09:45Z
   Vendor: BY Byblos
   Product Type: Accessori
   Availability: Available
@@ -1145,7 +1119,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/FZ86gxsM2G9iiWdC4449_001.jpg?v=1769853902
     Price: 45,90 € EUR
 - [VPS9OG47 Portafoglio VALENTINO BAGS](https://www.fantasycalzature.com/products/vps9og47-portafoglio-valentino-bags): Portafoglio Clio in ecopellechiusura con doppia cernieradotato di slot porta cartedimensioni 19x10x3 cm Portafoglio Clio in ecopelle sostenibile, perfetto per chi cerca praticità senza compromessi. La doppia cerniera garantisce sicurezza e facilità d'accesso ai tuoi effetti personali, mentre gli slot porta carte integrati mantengono tutto organizzato e a portata di mano. Compatto nelle dimensioni (19x10x3 cm), si adatta comodamente a borse e tasche. Un accessorio versatile che unisce funzionalità e stile, ideale per la vita quotidiana.
-  Updated: 2026-12-17T23:06:43Z
+  Updated: 2026-12-24T13:34:02Z
   Vendor: VALENTINO BAGS
   Product Type: Accessori
   Availability: Available
@@ -1159,7 +1133,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/QWaNYCZkRxu3ZKgu4450_2520rosso_001.jpg?v=1769853905
     Price: 45,90 € EUR
   - [Nero / Taglia Unica](https://www.fantasycalzature.com/products/vps9og47-portafoglio-valentino-bags?variant=56791812342025)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/mCGYMwjMNzBjEe8K4450_001.jpg?v=1769853905
     Price: 45,90 € EUR
 - [VPS9ON137 Portafoglio VALENTINO BAGS](https://www.fantasycalzature.com/products/vps9on137-portafoglio-valentino-bags): Portafoglio Doris in ecopellechiusura cernieradotato di slot porta cartedimensioni 13x10x3 cm Portafoglio Doris in ecopelle sostenibile, perfetto per chi cerca praticità senza compromessi. La chiusura con cerniera garantisce sicurezza ai tuoi effetti personali, mentre gli slot porta carte integrati ti permettono di organizzare documenti e tessere in modo ordinato. Compatto e versatile, con dimensioni di 13x10x3 cm, si adatta facilmente a borse e tasche. Un accessorio essenziale che unisce funzionalità e stile, ideale per la vita quotidiana.
@@ -1509,7 +1483,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/1YmO68dgYNOmTxIC4527_2520avorio_001.jpg?v=1778923790
     Price: 90,00 € EUR
 - [BIPP9FF215 Portafoglio FRANCESCO BIASIA](https://www.fantasycalzature.com/products/bipp9ff215-portafoglio-francesco-biasia-1): Mini portafoglio Eda in pelle nappa primo fiorechiusura con cerniera e bottone automaticologo frontaledimensioni 11x10x2 cm Scopri il Mini Portafoglio Eda, un accessorio elegante realizzato in pregiata pelle nappa primo fiore. Questo compatto portafoglio combina praticità e stile con una doppia chiusura: cerniera e bottone automatico per una sicurezza ottimale. Il logo frontale del brand aggiunge un tocco di raffinatezza. Perfetto per chi cerca un portafoglio versatile e sofisticato, le sue dimensioni contenute (11x10x2 cm) lo rendono ideale da portare sempre con sé.
-  Updated: 2026-12-17T23:04:32Z
+  Updated: 2026-12-21T18:53:30Z
   Vendor: FRANCESCO BIASIA
   Product Type: Accessori
   Availability: Available
@@ -2250,7 +2224,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/JTtmgDkAOMd1e9sg4724_2520argento_001.jpg?v=1775582744
     Price: 29,00 € EUR
 - [scarpe Timberland allacciate - Allacciato Classic Boat](https://www.fantasycalzature.com/products/tb025071-allacciato-timberland): Scopri le scarpe Timberland allacciate, con chiusura in laccio, sottopiede imbottito in pelle e suola in gomma per comfort e grip affidabile.
-  Updated: 2026-12-20T06:56:01Z
+  Updated: 2026-12-21T22:31:11Z
   Vendor: TIMBERLAND
   Product Type: Scarpe
   Availability: Available
@@ -2334,7 +2308,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/LH49UtXQXg88AkcC4743_2520vinaccio_001.jpg?v=1779698449
     Price: 160,00 € EUR
 - [sandali ecopelle con tacco - FL273 Sandalo GOLD&GOLD](https://www.fantasycalzature.com/products/fl273-sandalo-gold-gold): Scopri i sandali ecopelle con tacco FL273, eleganti e confortevoli. Perfetti per ogni occasione, con sottopiede imbottito per il massimo comfort.
-  Updated: 2026-12-17T23:05:21Z
+  Updated: 2026-12-27T10:16:46Z
   Vendor: GOLD&GOLD
   Product Type: Scarpe
   Availability: Available
@@ -2360,7 +2334,7 @@
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/i755OrbHbUiBSp304740_001.jpg?v=1776186540
     Price: 29,00 € EUR
   - [Camel / 36](https://www.fantasycalzature.com/products/fl273-sandalo-gold-gold?variant=56991660245257)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0710/1877/4793/files/i755OrbHbUiBSp304740_001.jpg?v=1776186540
     Price: 29,00 € EUR
 - [sandali estivi eleganti GU358 Sandalo GOLD&GOLD](https://www.fantasycalzature.com/products/gu358-sandalo-gold-gold): Scopri i sandali estivi eleganti GU358, con cinturino alla caviglia e zeppa alta. Comfort e stile per le tue giornate estive!
@@ -2398,7 +2372,7 @@
 ## Collections
 
 - [UOMO](https://www.fantasycalzature.com/collections/uomo): Scopri la nostra collezione moda uomo eleganza, dove il design si unisce a stile e raffinatezza per un look impeccabile.
-  Updated: 2026-12-16T19:58:47Z
+  Updated: 2026-12-25T12:09:41Z
   Total Products: 113
 - [DONNA](https://www.fantasycalzature.com/collections/donna): Scopri la moda esclusiva collezione donna, per un look elegante e distintivo. Rinnova il tuo guardaroba con i nostri pezzi unici.
   Updated: 2026-12-18T17:26:14Z
@@ -2410,7 +2384,7 @@
   Updated: 2026-12-16T19:58:48Z
   Total Products: 0
 - [Smart Products Filter Index - Do not delete](https://www.fantasycalzature.com/collections/globofilter-best--products-index): Scopri prodotti intelligenti innovativi, progettati per migliorare la tua vita con tecnologia all'avanguardia e design funzionale.
-  Updated: 2026-12-18T17:26:14Z
+  Updated: 2026-12-25T12:09:41Z
   Total Products: 572
 - [OUTLET](https://www.fantasycalzature.com/collections/outlet): Scopri il nostro Outlet Scontato Moda Elettronica. Offerte esclusive ti aspettano, non perdere questa occasione!
   Updated: 2026-12-16T19:58:48Z
@@ -2545,7 +2519,7 @@
   Updated: 2026-12-16T19:58:55Z
   Total Products: 0
 - [Borsa Uomo](https://www.fantasycalzature.com/collections/borsa-uomo): Esplora la nostra collezione di borse da uomo eleganti. Design unico e materiali pregiati per ogni occasione.
-  Updated: 2026-12-16T19:58:55Z
+  Updated: 2026-12-25T12:09:41Z
   Total Products: 35
 - [Zaino Uomo](https://www.fantasycalzature.com/collections/zaino-uomo): Scopri la nostra selezione di zaini uomo eleganti e pratici, perfetti per ogni stile e necessità. Trova il tuo zaino ideale oggi stesso!
   Updated: 2026-12-16T19:58:55Z
@@ -2557,7 +2531,7 @@
   Updated: 2026-12-16T19:58:55Z
   Total Products: 1
 - [Pochette Uomo](https://www.fantasycalzature.com/collections/pochette-uomo): Scopri la nostra collezione di pochette uomo eleganti, ideali per aggiungere un tocco di classe al tuo outfit. Esplora ora le nostre opzioni raffinate!
-  Updated: 2026-12-16T19:58:55Z
+  Updated: 2026-12-25T12:09:41Z
   Total Products: 29
 - [Accessori Uomo](https://www.fantasycalzature.com/collections/accessori-uomo): Scopri la nostra collezione di accessori eleganti per uomo, perfetta per ogni occasione e con un tocco di classe.
   Updated: 2026-12-16T19:58:56Z
@@ -2578,7 +2552,7 @@
   Updated: 2026-12-16T19:58:56Z
   Total Products: 0
 - [Pochette Uomo](https://www.fantasycalzature.com/collections/pochette-uomo-1): Scopri la nostra collezione di pochette uomo elegante, perfette per aggiungere un tocco di classe e stile al tuo look quotidiano.
-  Updated: 2026-12-16T19:58:56Z
+  Updated: 2026-12-25T12:09:41Z
   Total Products: 29
 - [Cinture Uomo](https://www.fantasycalzature.com/collections/cinture-uomo): Scopri la nostra collezione di cinture uomo moda, perfette per ogni outfit e occasione. Scegli il tuo stile unico oggi!
   Updated: 2026-12-16T19:58:57Z
@@ -2593,13 +2567,13 @@
   Updated: 2026-12-16T19:58:57Z
   Total Products: 0
 - [Ultimate Search - Do not delete](https://www.fantasycalzature.com/collections/ultimate-search-do-not-delete): Scopri il nostro best  items app per trovare i prodotti più venduti con Ultimate Search.
-  Updated: 2026-12-18T17:26:14Z
+  Updated: 2026-12-25T12:09:41Z
   Total Products: 572
 - [Valigie e Trolley](https://www.fantasycalzature.com/collections/valigeria): Scopri la nostra collezione di valigie e trolley da viaggio, perfetti per ogni avventura. Scegli il tuo stile e parti con classe!
   Updated: 2026-12-16T19:58:57Z
   Total Products: 0
 - [AI27](https://www.fantasycalzature.com/collections/ai27): Scopri la collezione autunno inverno 2027 di calzature e accessori. Eleganza e comfort per rinnovare il tuo look con stile.
-  Updated: 2026-12-18T17:26:13Z
+  Updated: 2026-12-25T12:09:41Z
   Total Products: 469
 - [BIRKENSTOCK](https://www.fantasycalzature.com/collections/birkenstock): Scopri la nostra collezione di sandali Birkenstock, dove comfort e stile si incontrano per il tuo benessere quotidiano.
   Updated: 2026-12-16T19:58:58Z
@@ -2880,6 +2854,18 @@
     Updated: 2026-12-19T00:04:04Z
     Author: Fantasy
     Tags: calzature, comfort, errori comuni, lựa chon par rê vừa, scarpe, scarpe donna, scarpe giuste, scarpe uomo, scegliere scarpe, suggerimenti per calzature
+  - [I Fashion Statement nella Scelta delle CalzatureScarpe](https://www.fantasycalzature.com/blogs/calzature/i-fashion-statement-nella-scelta-delle-calzaturescarpe): I Fashion Statement nella Scelta delle CalzatureScarpe
+    Updated: 2026-12-22T00:06:51Z
+    Author: Fantasy
+    Tags: acquisto calzature, calzature, calzature per ogni occasione, moda, scarpe, scarpe donna, scarpe uomo, scelta calzature eleganti, stili calzature, tendenze scarpe
+  - [Guida Completa per la Cura delle Scarpe Uomo Questo Inverno](https://www.fantasycalzature.com/blogs/calzature/guida-completa-per-la-cura-delle-scarpe-uomo-questo-inverno): Guida Completa per la Cura delle Scarpe Uomo Questo Inverno
+    Updated: 2026-12-26T00:04:47Z
+    Author: Fantasy
+    Tags: calzature, cura scarpe uomo, manutenzione scarpe invernali, proteggere scarpe dalla pioggia, pulire scarpe pelle, scarpe, scarpe donna, scarpe invernali uomo, scarpe uomo, stivali
+  - [L'Impatto Sociale ed Economico delle Calzature Artigianali.](https://www.fantasycalzature.com/blogs/calzature/limpatto-sociale-ed-economico-delle-calzature-artigianali): L'Impatto Sociale ed Economico delle Calzature Artigianali.
+    Updated: 2026-12-29T00:06:38Z
+    Author: Fantasy
+    Tags: artigianato, artigianato calzaturiero italiano, calzature, calzature artigianali, calzature fatte a mano, economia, impatto sociale, lavoro locale, scarpe, scarpe donna, scarpe uomo
 - [Accessori Moda](https://www.fantasycalzature.com/blogs/accessori-moda): Esplora le ultime tendenze in fatto di accessori moda: borse, cinture, gioielli e molto altro. Consigli di stile e guide all'acquisto dal team di Fantasy Calzature e Accessori.
   - [Borse Moda Occasioni Trendy: Stili Imperdibili per Te](https://www.fantasycalzature.com/blogs/accessori-moda/borse-moda-ogni-occasione-stili-trendy): Borse Moda Occasioni Trendy: Stili Imperdibili per Te
     Updated: 2026-11-06T11:13:32Z
@@ -3017,6 +3003,10 @@
     Updated: 2026-12-17T00:03:48Z
     Author: Fantasy
     Tags: accessori, accessori moda, borse, borse eleganti, idee accessori per trasformare il look, moda, occhiali, occhiali trendy
+  - [Accessori Moda per Viaggiatori: Come Scegliere Borse e Occhiali Pratici e Chic](https://www.fantasycalzature.com/blogs/accessori-moda/accessori-moda-per-viaggiatori-come-scegliere-borse-e-occhiali-pratici-e-chic): Accessori Moda per Viaggiatori: Come Scegliere Borse e Occhiali Pratici e Chic
+    Updated: 2026-12-24T00:04:26Z
+    Author: Fantasy
+    Tags: accessori, accessori moda, borsa da viaggio, borse, borse viaggio, occhiali, occhiali chic, occhiali da sole
 
 ## Store Pages
 
@@ -3059,7 +3049,7 @@
 - [A-Z Brand Directory: Discover Top Brands Effortlessly](https://www.fantasycalzature.com/pages/brands-1): .page-width{ max-width: 90%; } .page-content{ max-width: 1000px; } .page-width--narrow{ padding-left: 0; padding-right: 0; } div#sbp::after { conte...
   Updated: 2026-11-06T11:23:50Z
 - [Brand Directory: Scopri le Migliori Marche](https://www.fantasycalzature.com/pages/brands-2): .page-width{ max-width: 90%; } .page-content{ max-width: 1000px; } .page-width--narrow{ padding-left: 0; padding-right: 0; } div#sbp::after { conte...
-  Updated: 2026-12-18T20:34:17Z
+  Updated: 2026-12-22T09:39:16Z
 - [Rivista Online: Scopri le Ultime Novità e Tendenze](https://www.fantasycalzature.com/pages/magazine): 
   Updated: 2026-11-06T11:23:50Z
 - [Diritto Di Recesso: Tutto Quello Che Devi Sapere](https://www.fantasycalzature.com/pages/diritto-di-recesso): 
