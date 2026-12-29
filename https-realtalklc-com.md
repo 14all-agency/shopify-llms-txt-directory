@@ -6,7 +6,7 @@
 - Timezone: Europe/Madrid
 - Created At: 2026-02-24T14:46:32Z
 - Contact Email: info@realtalklc.com
-- Updated At: 2026-12-21T00:34:06.927Z
+- Updated At: 2026-12-29T00:31:18.326Z
 
 ## Products
 
@@ -2844,11 +2844,11 @@
   Updated: 2026-12-17T05:05:01Z
   Total Products: 33
 - [Funny Mothers Day Gifts](https://realtalklc.com/collections/funny-parenting-gifts): Hilarious parenting gifts for mums, dads & baby showers — funny hoodies, tees & mugs celebrating the beautiful chaos of raising tiny humans.
-  Updated: 2026-12-17T05:05:02Z
-  Total Products: 10
+  Updated: 2026-12-28T09:57:53Z
+  Total Products: 11
 - [Funny Baby Shower Gifts Under €45](https://realtalklc.com/collections/funny-parenting-gifts-under-45): Hilarious parenting & baby shower gifts under €45 — witty tees, hoodies & mugs new parents will love. Free shipping across Europe.
-  Updated: 2026-12-17T05:05:02Z
-  Total Products: 37
+  Updated: 2026-12-28T17:56:03Z
+  Total Products: 40
 - [Courses](https://realtalklc.com/collections/courses)
   Updated: 2026-12-17T05:05:02Z
   Total Products: 4
@@ -2883,7 +2883,7 @@
 - [Your Privacy Choices (because we care )](https://realtalklc.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-07-22T22:24:24Z
 - [Things that help](https://realtalklc.com/pages/things-that-help): Some links on this page are  links. If you buy through them, I may earn a small  at no extra cost to you. As an Amazon Associate...
-  Updated: 2026-12-20T11:05:11Z
+  Updated: 2026-12-22T20:25:31Z
 
 ## Policies
 
