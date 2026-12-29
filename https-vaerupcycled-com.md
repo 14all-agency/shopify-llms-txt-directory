@@ -6,7 +6,7 @@
 - Timezone: Europe/Copenhagen
 - Created At: 2022-06-03T13:54:40Z
 - Contact Email: hello@vaerupcycled.com
-- Updated At: 2026-12-22T00:30:09.155Z
+- Updated At: 2026-12-29T00:32:17.513Z
 
 ## Products
 
@@ -528,7 +528,7 @@
     Availability: Not Available
     Price: kr 500.00 DKK
 - [NEW: Pastel Phoenix Sneakers - Buy online in the VAER webshop](https://vaerupcycled.com/products/new-pastel-phoenix): Made in Portugal from upcycled workwear and tablecloths! Embrace understated elegance with these vegan and circular sneakers, a harmonious blend of dusty tones and conscious craftsmanship. Made from durable materials that are primarily upcycled, recycled or natural - we have designed these shoes to be as sustainable as possible.
-  Updated: 2026-12-18T10:26:57Z
+  Updated: 2026-12-23T05:20:36Z
   Vendor: VAER UPCYCLED
   Product Type: Shoes
   Availability: Available
@@ -719,11 +719,11 @@
 ## Policies
 
 - [Privacy Policy](https://vaerupcycled.com/policies/privacy-policy)
-  Updated: 2026-12-18T10:34:41Z
+  Updated: 2026-12-22T21:05:16Z
 - [Shipping Policy](https://vaerupcycled.com/policies/shipping-policy)
   Updated: 2026-12-18T10:33:44Z
 - [Refund Policy](https://vaerupcycled.com/policies/refund-policy)
-  Updated: 2026-12-18T10:34:24Z
+  Updated: 2026-12-22T21:06:17Z
 - [Terms of Service](https://vaerupcycled.com/policies/terms-of-service)
   Updated: 2026-12-18T10:34:49Z
 - [Contact Information](https://vaerupcycled.com/policies/contact-information)
