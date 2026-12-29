@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2022-04-25T16:37:41Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T01:12:24.252Z
+- Updated At: 2026-12-29T01:18:00.662Z
 
 ## Products
 
@@ -119,7 +119,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Black Checkered Peach Koozie](https://samhuntofficialstore.merchmadeeasy.com/products/black-checkered-peach-koozie): Black 12 oz. koozie with 'Sam Hunt Tour 2022' printed on both sides in a checkered peach.
-  Updated: 2026-12-16T16:20:19Z
+  Updated: 2026-12-23T13:16:00Z
   Vendor: Sam Hunt Official Store
   Product Type: Accessories
   Availability: Available
@@ -168,7 +168,7 @@
   Image: https://cdn.shopify.com/s/files/1/0642/4562/9155/products/scripthat.png?v=1742480763
   Price: $30.00 USD
 - [Take Your Time Ladies Tee](https://samhuntofficialstore.merchmadeeasy.com/products/take-your-time-ladies-tee): White 'Take Your Time' ladies tee Vintage
-  Updated: 2026-12-16T16:20:24Z
+  Updated: 2026-12-23T05:18:17Z
   Vendor: Sam Hunt Official Store
   Product Type: Apparel
   Availability: Available
@@ -180,28 +180,28 @@
     Availability: Available
     Price: $25.00 USD
 - [Montevallo camo hat](https://samhuntofficialstore.merchmadeeasy.com/products/montevallo-camo-hat): Montevallo camo hat
-  Updated: 2026-12-16T16:20:25Z
+  Updated: 2026-12-23T13:16:00Z
   Vendor: Sam Hunt Official Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/4562/9155/products/montevallohat.png?v=1742480866
   Price: $30.00 USD
 - [Montevallo CD](https://samhuntofficialstore.merchmadeeasy.com/products/montevallo-cd): Montevallo CD
-  Updated: 2026-12-16T16:20:26Z
+  Updated: 2026-12-24T23:15:34Z
   Vendor: Sam Hunt
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/4562/9155/products/StudioSession-239.png?v=1666879001
   Price: $12.98 USD
 - [Montevallo Cassette](https://samhuntofficialstore.merchmadeeasy.com/products/montevallo-cassette): Montevallo Cassette tape
-  Updated: 2026-12-16T16:20:26Z
+  Updated: 2026-12-24T23:15:35Z
   Vendor: Sam Hunt
   Product Type: Music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/4562/9155/products/StudioSession-240.png?v=1666879049
   Price: $10.00 USD
 - [Sam Hunt Necklace](https://samhuntofficialstore.merchmadeeasy.com/products/sam-hunt-necklace): Silver 'Sam Hunt' logo necklace vintage
-  Updated: 2026-12-16T16:20:27Z
+  Updated: 2026-12-23T13:16:01Z
   Vendor: Sam Hunt
   Product Type: Accessories
   Availability: Available
@@ -232,7 +232,7 @@
     Availability: Available
     Price: $25.00 USD
 - [Outskirts 2023 White Photo Tee](https://samhuntofficialstore.merchmadeeasy.com/products/white-photo-tour-tee): 100% cotton pre-shrunk jersey Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-16T16:20:28Z
+  Updated: 2026-12-23T05:18:28Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -277,7 +277,7 @@
     Availability: Available
     Price: $35.00 USD
 - [2023 Outskirts Crewneck](https://samhuntofficialstore.merchmadeeasy.com/products/outskirts-crewneck): 50% cotton, 50% polyester Size Chart Size Body Length (in) Chest Width (Laid Flat) Sleeve Length (in) S 27 20 33 1/2 M 28 22 34 1/2 L 29 24 35 1/2 XL 30 26 36 1/2 2XL 31 28 37 1/2
-  Updated: 2026-12-16T16:20:29Z
+  Updated: 2026-12-28T15:25:46Z
   Vendor: Sam Hunt Official Store
   Product Type: Crewneck
   Availability: Available
@@ -298,7 +298,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Outskirts Tank](https://samhuntofficialstore.merchmadeeasy.com/products/outskirts-tank): 100% ring-spun cotton Size Chart Size Body Length (in) Chest Width (Laid Flat) S 26 1/2 17 1/2 M 28 19 1/2 L 29 1/4 21 1/4 XL 30 3/4 23 2XL 31 1/2 25
-  Updated: 2026-12-16T16:20:29Z
+  Updated: 2026-12-28T15:25:46Z
   Vendor: Sam Hunt Official Store
   Product Type: Tank Top
   Availability: Available
@@ -326,7 +326,7 @@
   Image: https://cdn.shopify.com/s/files/1/0642/4562/9155/files/SHPatchSnapback.png?v=1719426795
   Price: $30.00 USD
 - [Las Vegas '23 Black Tee](https://samhuntofficialstore.merchmadeeasy.com/products/las-vegas-23-black-tee): 100% cotton pre-shrunk jersey Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-16T16:20:30Z
+  Updated: 2026-12-23T05:18:17Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -347,7 +347,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Las Vegas '23 Natural Tee](https://samhuntofficialstore.merchmadeeasy.com/products/las-vegas-23-natural-tee): 100% cotton pre-shrunk jersey Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-16T16:20:31Z
+  Updated: 2026-12-23T05:18:20Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -368,7 +368,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Hailey From Toronto Tee](https://samhuntofficialstore.merchmadeeasy.com/products/hailey-from-toronto-tee): 100% cotton pre-shrunk jersey Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-16T16:20:31Z
+  Updated: 2026-12-23T05:18:20Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -389,14 +389,14 @@
     Availability: Available
     Price: $35.00 USD
 - [Outskirts Koozie](https://samhuntofficialstore.merchmadeeasy.com/products/bull-koozie): 12 oz. koozie
-  Updated: 2026-12-16T16:20:31Z
+  Updated: 2026-12-23T13:16:03Z
   Vendor: Sam Hunt Official Store
   Product Type: Koozie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0642/4562/9155/files/bullKoozie.png?v=1742480843
   Price: $5.00 USD
 - [Outskirts 2024 Crewneck](https://samhuntofficialstore.merchmadeeasy.com/products/2024-outskirts-crewneck): 50% cotton, 50% polyester Size Chart Size Body Length (in) Chest Width (Laid Flat) Sleeve Length (in) S 27 20 33 1/2 M 28 22 34 1/2 L 29 24 35 1/2 XL 30 26 36 1/2 2XL 31 28 37 1/2
-  Updated: 2026-12-19T23:23:46Z
+  Updated: 2026-12-23T13:16:04Z
   Vendor: Sam Hunt Official Store
   Product Type: Crewneck
   Availability: Available
@@ -455,7 +455,7 @@
   Image: https://cdn.shopify.com/s/files/1/0642/4562/9155/files/SHRedBlockTrucker.png?v=1719427368
   Price: $30.00 USD
 - [Locked Up 2024 Bull Long Sleeve](https://samhuntofficialstore.merchmadeeasy.com/products/locked-up-2024-bull-long-sleeve): Locked Up 2024 Black Long Sleeve Tee featuring a bull rider in the ring Made of 100% pre-shrunk cotton Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-16T16:20:33Z
+  Updated: 2026-12-23T05:18:28Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -476,7 +476,7 @@
     Availability: Available
     Price: $45.00 USD
 - [Sam Hunt Photo Crewneck](https://samhuntofficialstore.merchmadeeasy.com/products/sam-hunt-photo-crewneck): Rep Sam Hunt in concert, front and center on a black crewneck! Made of a 50/50 poly-cotton blend Size Body Length (in) Chest Width (Laid Flat) Sleeve Length (in) S 27 20 33 1/2 M 28 22 34 1/2 L 29 24 35 1/2 XL 30 26 36 1/2 2XL 31 28 37 1/2
-  Updated: 2026-12-16T16:20:34Z
+  Updated: 2026-12-23T13:16:05Z
   Vendor: Sam Hunt Official Store
   Product Type: Crewneck
   Availability: Available
@@ -497,7 +497,7 @@
     Availability: Not Available
     Price: $55.00 USD
 - [Black Locked Up 2024 Tour Tee](https://samhuntofficialstore.merchmadeeasy.com/products/locked-up-2024-black-tour-tee): This black t-shirt shows a photo of Sam Hunt in concert on the front with Locked Up 2024 Tour dates printed on the back. Pre-shrunk jersey made of 100% cotton. Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-16T16:20:34Z
+  Updated: 2026-12-23T05:18:26Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -521,7 +521,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Locked Up 2024 White Tour Tee](https://samhuntofficialstore.merchmadeeasy.com/products/locked-up-2024-white-tour-tee): This white t-shirt features "Sam Hunt" on the front left breast with a photo of Sam Hunt live in concert on the back alongside Locked Up 2024 Tour dates and cities. Pre-shrunk jersey made of 100% cotton. Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-16T16:20:34Z
+  Updated: 2026-12-23T05:18:33Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -545,7 +545,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Sam Hunt On Stage Tank Top](https://samhuntofficialstore.merchmadeeasy.com/products/sam-hunt-on-stage-tank-top): Dark grey heather tank top featuring Sam Hunt live on stage! Made of 100% pre-shrunk cotton Size Chest to Fit S 34" - 37" M 38" - 41" L 42" - 45" XL 46" - 49" 2XL 50" - 53"
-  Updated: 2026-12-16T16:20:34Z
+  Updated: 2026-12-28T15:25:46Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -566,7 +566,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Hunter & The Dog Locked Up Tour Tee](https://samhuntofficialstore.merchmadeeasy.com/products/hunter-the-dog-locked-up-tour-tee): Sam Hunt Locked Up Tour Tee | Features the Hunter & the Dog Pre-shrunk jersey made of 100% cotton. Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-16T16:20:35Z
+  Updated: 2026-12-23T05:18:29Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -618,7 +618,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Liberty Tee](https://samhuntofficialstore.merchmadeeasy.com/products/liberty-tee): Sam Hunt Liberty Tee in "old gold" with front and back print. 100% cotton Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-16T16:20:37Z
+  Updated: 2026-12-24T00:47:17Z
   Vendor: Sam Hunt Official Store
   Product Type: T-Shirt
   Availability: Available
@@ -645,22 +645,22 @@
 ## Collections
 
 - [Featured Merch](https://samhuntofficialstore.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-16T18:20:20Z
+  Updated: 2026-12-23T12:24:07Z
   Total Products: 15
 - [Apparel](https://samhuntofficialstore.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-16T18:20:20Z
+  Updated: 2026-12-23T12:24:07Z
   Total Products: 45
 - [Accessories](https://samhuntofficialstore.merchmadeeasy.com/collections/accessories)
   Updated: 2026-12-21T16:20:47Z
   Total Products: 16
 - [All](https://samhuntofficialstore.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-21T16:20:47Z
+  Updated: 2026-12-23T12:24:07Z
   Total Products: 99
 - [2022 Tour Collection](https://samhuntofficialstore.merchmadeeasy.com/collections/2022-tour)
-  Updated: 2026-12-16T16:20:17Z
+  Updated: 2026-12-22T12:21:36Z
   Total Products: 7
 - [Vintage](https://samhuntofficialstore.merchmadeeasy.com/collections/vintage)
-  Updated: 2026-12-16T18:20:20Z
+  Updated: 2026-12-22T12:21:36Z
   Total Products: 54
 - [Music](https://samhuntofficialstore.merchmadeeasy.com/collections/music)
   Updated: 2026-12-16T16:20:17Z
@@ -669,7 +669,7 @@
   Updated: 2026-12-16T18:20:20Z
   Total Products: 17
 - [T-Shirts](https://samhuntofficialstore.merchmadeeasy.com/collections/t-shirts)
-  Updated: 2026-12-16T18:20:20Z
+  Updated: 2026-12-23T12:24:07Z
   Total Products: 27
 - [Outerwear](https://samhuntofficialstore.merchmadeeasy.com/collections/outerwear)
   Updated: 2026-12-16T18:20:18Z
@@ -690,10 +690,10 @@
   Updated: 2026-12-21T16:20:47Z
   Total Products: 14
 - [Last Chance](https://samhuntofficialstore.merchmadeeasy.com/collections/last-chance)
-  Updated: 2026-12-16T16:20:17Z
+  Updated: 2026-12-22T12:21:36Z
   Total Products: 10
 - [BUY ONE TEE GET ONE FREE](https://samhuntofficialstore.merchmadeeasy.com/collections/buy-one-tee-get-one-free)
-  Updated: 2026-12-16T16:20:18Z
+  Updated: 2026-12-23T12:24:07Z
   Total Products: 21
 - [UPSELL](https://samhuntofficialstore.merchmadeeasy.com/collections/upsell)
   Updated: 2026-12-21T16:20:47Z
