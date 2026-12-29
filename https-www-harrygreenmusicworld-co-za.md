@@ -6,7 +6,7 @@
 - Timezone: Africa/Johannesburg
 - Created At: 2017-06-22T06:41:36Z
 - Contact Email: online@hgmw.co.za
-- Updated At: 2026-12-22T00:36:15.559Z
+- Updated At: 2026-12-29T00:39:58.202Z
 
 ## Products
 
@@ -62,20 +62,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/NEM-008627_image1.jpg?v=1754638234
   Price: R 16,369.00 ZAR
-- [Parrot Mini Tripod 130mm - Black](https://www.harrygreenmusicworld.co.za/products/mini-tripod-130mm-black): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Parrot Mini Tripod 130mm - Black Description The AL6100 Mini Tripod is a lightweight, portable, and easy-to-use mounting solution, perfect for digital cameras, webcams, and mobile phones (not included). Its compact design makes it ideal for on-the-go use, offering stability and convenience wherever you need it. Features Lightweight & Portable Easy to use Compact mounting solution Suitable for: Digital cameras Webcams Mobile phones (Not included) Specifications Type: Mini Tripod Material: Lightweight, durable construction Mounting Compatibility: Digital cameras Webcams Mobile phones (mounting adapter may be required) Portability: Compact and lightweight for easy transport Adjustability: Provides stable support for various devices Included Accessories: Tripod (Device not included) (Additional adapters may be needed for some devices) Dimensions 200 × 150 × 50 mm Weight 0.3 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-10-26T19:59:21Z
-  Vendor: Parrot Products
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/1_48c24b31-7250-4b1a-b86d-6d11070a259b.jpg?v=1754898087
-  Price: R 169.63 ZAR
-- [Parrot Econo Tripod 1350mm - Black](https://www.harrygreenmusicworld.co.za/products/econo-tripod-1350mm-black): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Parrot Econo Tripod 1350mm - Black Description The AL6100 Mini Tripod offers a versatile, compact mounting solution for digital cameras, webcams, and mobile phones. Featuring a multi-purpose head with quick release, 3-way pan head, and flip lock legs, this lightweight tripod ensures easy setup and stable shots. Telescopic legs, a built-in bubble level, and a secure mounting plate make it perfect for capturing high-quality images and videos. Includes a convenient carry bag for on-the-go use. Ideal for photographers, vloggers, and content creators looking for portability and flexibility. Features Multi-Purpose Head with quick release Secure mounting plate 3-way pan head 3-section telescopic legs Built-in Bubble level Flip lock legs Carry bag included Specifications Type: Full-size tripod Maximum Height: 1350 mm Leg Sections: 3 sections (adjustable) Material: Lightweight aluminum or durable plastic Mounting Plate: Secure, quick-release mounting plate for cameras Leg Locks: Twist or flip-lock leg system Stability Features: Built-in stabilizer (cross-bar or center column support) Weight Capacity: 2-3 kg (based on typical tripod design) Included Accessories: Carry bag, rubber feet for stability Foot Type: Rubberized feet for indoor and outdoor use Dimensions 1400 × 150 × 150 mm Weight 1.5 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-10-26T19:59:15Z
-  Vendor: Parrot Products
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/1_b8e89896-cf90-4aed-bc2e-4006c84952c9.jpg?v=1754898088
-  Price: R 366.85 ZAR
 - [Parrot Deluxe Tripod 1570mm - Black](https://www.harrygreenmusicworld.co.za/products/deluxe-tripod-1570mm-black): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Ideal for Professional use Sturdy & modern design Built-in ball head Secure mounting plate 4-section telescopic legs Tripod legs with twist lock Easily converts to a monopod Carry bag included Follow below link for the YouTube video: https://www.parrot.co.za/product/sku/AL6120&deluxe-tripod-1570mm-black Parrot Deluxe Tripod 1570mm - Black Description The Parrot Deluxe Tripod 1570mm - Black is designed for professional photographers and videographers seeking stability and versatility. With a built-in ball head, quick-release plate, and 4-section telescopic legs, it offers easy adjustments and secure mounting for cameras and devices. The tripod easily converts into a monopod for extra flexibility, and its sturdy design ensures reliability in any environment. A carry bag is included for convenient storage and transport, making it the perfect companion for on-the-go shoots. Features Ideal for Professional use Sturdy & modern design Built-in ball head Secure mounting plate 4-section telescopic legs Tripod legs with twist lock Easily converts to a monopod Carry bag included Specifications Maximum Height: 1570mm Minimum Height: 500mm Leg Sections: 4 adjustable sections Leg Lock: Twist-lock system for easy adjustments Ball Head: Built-in for smooth panning and tilting Quick-Release Plate: Easy camera mounting Monopod Function: Converts into a monopod Weight Capacity: Supports up to 4 kg Material: Lightweight aluminum Carry Bag: Included for portability Dimensions 1600 × 160 × 130 mm Weight 2.5 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
   Updated: 2026-10-26T19:59:16Z
   Vendor: Parrot Products
@@ -90,13 +76,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/1_b8978ec3-be3d-4885-98f4-6804ae090ed1.jpg?v=1754898096
   Price: R 1,610.00 ZAR
-- [Parrot Bluetooth Ear Headphones](https://www.harrygreenmusicworld.co.za/products/parrot-bluetooth-ear-headphones): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Parrot Bluetooth Ear Headphones Description Small omni-directional clip-on microphone for speech and vocal applications. High speech intelligibility. Easy attachment on any clothing. Features HD Sound & Bass – Delivers clear, high-definition sound with deep bass for an enhanced audio experience. Bluetooth 4.1 + EDR – Provides stable wireless connectivity with efficient data transfer and reduced power consumption. Hands-Free – Built-in microphone for hands-free calls and voice commands. Battery Life: +5 Hours of continuous playtime for long-lasting listening. Soft Ear Hooks – Comfortable and secure fit for active use, ensuring they stay in place during sports or exercise. Built-in Microphone – Integrated mic for clear voice calls or communication during workouts or sports. Ideal for Sports – Sweat-resistant and designed for a secure, comfortable fit during physical activity. Specifications Bluetooth Version: 4.1 + EDR for stable wireless connectivity Battery Life: 5+ Hours of continuous playback time Built-in Microphone: For hands-free calls and voice commands Ear Hooks: Soft and ergonomic design for comfort and a secure fit during active use Sound: HD audio quality with enhanced bass for an immersive listening experience Ideal Use: Perfect for sports, gym, running, or other outdoor activities Charging Time: Typically around 1–2 hours for a full charge Dimensions 200 × 80 × 50 mm Weight 0.2 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-10-26T19:59:14Z
-  Vendor: Parrot Products
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/1.png?v=1754898104
-  Price: R 310.50 ZAR
 - [Parrot Mobile Bluetooth Speaker](https://www.harrygreenmusicworld.co.za/products/parrot-mobile-bluetooth-speaker): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Battery Time: 6 - 12 Hours Max Output Power: 16W Bluetooth 4.1 Hands-Free Call Water Resistant - IP67 4500 mAh Built-In Power Bank Charge your mobile 3.5mm Jack Parrot Mobile Bluetooth Speaker Description The Parrot Mobile Bluetooth Speaker delivers powerful 16W sound with up to 12 hours of battery life. Featuring Bluetooth 4.1, it offers wireless music streaming, hands-free calling, and a built-in 4500mAh power bank to charge your devices. With IP67 water resistance, it’s perfect for outdoor use, and a 3.5mm jack lets you connect wired devices. Features Battery Life: 6-12 hours of continuous music playtime, depending on volume and usage. Max Output Power: 16W for powerful sound with clear highs and deep lows. Bluetooth 4.1: Stable wireless connection with efficient power consumption and enhanced range. Hands-Free Call: Built-in microphone for hands-free calling. Water Resistant - IP67: Fully protected against dust and can withstand immersion in water up to 1 meter for 30 minutes, perfect for outdoor and poolside use. 4500 mAh Built-In Power Bank: Charge your mobile device on-the-go with the integrated power bank functionality. 3.5mm Jack: For wired connectivity with non-Bluetooth devices. Specifications Battery Life: 6-12 Hours (depending on usage and volume) Max Output Power: 16W for rich and clear sound Bluetooth Version: Bluetooth 4.1 for seamless wireless connectivity Microphone: Built-in for hands-free calls and voice commands Water Resistance: IP67 rating—dustproof and waterproof up to 1m depth for 30 minutes Power Bank Capacity: 4500 mAh to charge your mobile devices 3.5mm Jack: For wired audio connection Charging Time: Approximately 3-4 hours for a full charge Dimensions 250 × 150 × 80 mm Weight 0.6 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
   Updated: 2026-10-26T19:59:25Z
   Vendor: Parrot Products
@@ -118,13 +97,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/1_050bc321-bed7-4aff-a2ec-2b0c1eae13b0.jpg?v=1754898101
   Price: R 1,061.45 ZAR
-- [Parrot Wired Earphones](https://www.harrygreenmusicworld.co.za/products/parrot-wired-earphones): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Perfect for sports use Ergonomic 45 Design Multi-function three button control Compatible with most devices Parrot Wired Earphones Description The Parrot Wired Earphones are perfect for sports, featuring an ergonomic 45° design for a secure and comfortable fit. With a multi-function three-button control, they allow easy music and call management. Compatible with most devices, these earphones offer great sound quality and are ideal for on-the-go use. Features Perfect for Sports Use – Designed to stay secure and comfortable during workouts and physical activities. Ergonomic 45° Design – The earphones are crafted with an ergonomic 45° angle for a natural fit that helps to reduce strain on your ears, ensuring they stay in place. Multi-function Three-Button Control – Easy-to-use control for music playback and call management (play/pause, volume control, answer/end calls). Compatible with Most Devices – Works with any device that has a 3.5mm headphone jack, including smartphones, tablets, and audio players. Specifications Ergonomic 45° Angle: Designed to fit comfortably and securely for sports or exercise. Button Control: Multi-function three-button control for managing calls, volume, and music. Connectivity: Wired connection with a standard 3.5mm jack for universal compatibility. Sound Quality: High-quality sound with clear treble and deep bass for an immersive audio experience. Comfort: Lightweight and comfortable for long hours of listening without ear fatigue. Dimensions 120 × 80 × 60 mm Weight 0.06 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-10-26T19:59:58Z
-  Vendor: Parrot Products
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/1_95f319f9-a9f1-4dc6-8b71-e3802a715cdd.jpg?v=1754898102
-  Price: R 234.60 ZAR
 - [Parrot Fusion Wired - Wireless Bluetooth Headphones](https://www.harrygreenmusicworld.co.za/products/parrot-fusion-wired-wireless-bluetooth-headphones): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Parrot Fusion Wired - Wireless Bluetooth Headphones Description The Parrot Fusion Wired - Wireless Bluetooth Headphones offer the flexibility of both wired and wireless operation. With 20 hours of talk time and 25 hours of wireless music play, these headphones feature 40mm drivers for high-quality sound. Bluetooth range of 12m, adjustable headband, and a daisy chain system for music sharing make them perfect for both professional and casual use. Features Wired and Wireless Operation – Switch seamlessly between wired and wireless modes for flexibility. Adjustable Design – Customizable fit for comfortable long listening sessions. Jack Lock System – Secure connection for wired mode to ensure stable audio. Daisy Chain System – Share your music by linking multiple headsets together. Talk Time: 20 hours of uninterrupted talk time on a single charge. Bluetooth Music Play Time: 25 hours of music play when connected wirelessly via Bluetooth. Wireless Range: 12m Bluetooth range for extended freedom. Speaker Size: 40mm drivers for clear, high-quality sound. Transmission Frequency: 2402MHz - 2480MHz (standard Bluetooth frequency). Supplied Accessories: Charging Cable for easy recharging. 3.5mm to 6.3mm Jack Cable (3 meters) for wired audio connection. 3.5mm to 3.5mm Jack Cable (1.2 meters) for connecting to compatible devices. Pouch to protect and carry your headphones. Specifications Wired & Wireless Operation: Switch between wired and Bluetooth modes. Talk Time: Up to 20 hours. Music Play Time: Up to 25 hours of Bluetooth music playback. Bluetooth Range: 12 meters. Speaker Size: 40mm for enhanced sound quality. Transmission Frequency: 2402MHz - 2480MHz (Bluetooth). Cable Lengths: 3.5mm to 6.3mm Jack Cable: 3 meters. 3.5mm to 3.5mm Jack Cable: 1.2 meters. Supplied with: Charging cable and carrying pouch for portability. Compatibility: Supports Bluetooth devices, 3.5mm AUX input devices, and can be used with wired or wireless modes. Dimensions 220 x 200 x 100 mm Weight 0.45 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
   Updated: 2026-11-20T09:55:04Z
   Vendor: Parrot Products
@@ -255,13 +227,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/products-DATASTREAM-4.jpg?v=1755008313
   Price: R 2,484.00 ZAR
-- [Chauvet EVE P100WW 100W Warm White COB LED PARCAN](https://www.harrygreenmusicworld.co.za/products/chauvet-eve-p100ww-100w-warm-white-cob-led-parcan): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Chauvet EVE P-100WW is a high-output 100W warm white COB LED PAR designed for both mobile and installation use. With silent, fanless operation, flicker-free performance, and D-Fi USB compatibility for wireless control, it's perfect for video production, events, and theater. Included magnetic lenses allow adjustable beam angles, while the durable cast aluminum housing ensures reliability without added weight. Features High-output warm white (3500 K) LED wash light designed for mobile and installation use 100% silent operation thanks to a fanless design — ideal for quiet environments D-Fi USB compatibility for wireless DMX or master/slave control (USB sold separately) Flicker-free performance makes it great for video and broadcast applications Includes interchangeable magnetic lenses to alter beam angles (35°, 65°, 67°) Built-in gel frame holder and 6.25" accessory slot for barn doors Sturdy cast aluminum housing offers strength without excess weight PowerCON-compatible power input/output for power linking Multiple DMX channel modes (1, 2, or 4) for flexible control No moving parts — reliable and low-maintenance Specifications Light Source: 1 × 100 W COB (warm white), 50,000-hour life expectancy Color Temperature: 3500 K DMX Channels: 1, 2, or 4 DMX Connectors: 3-pin and 5-pin XLR Strobe Rate: 0 to 25 Hz Beam Angles: 35° (lens 1), 65° (lens 2), 67° (no lens) Field Angles: 58° (lens 1), 96° (lens 2), 89° (no lens) Illuminance @ 2 m: 6,085 lux (35°, lens 1) 2,050 lux (65°, lens 2) 2,532 lux (67°, no lens) Illuminance @ 5 m: 974 lux (35°, lens 1) 328 lux (65°, lens 2) 405 lux (67°, no lens) Lumens: 11,322 Power Linking: 7 units @ 120 V; 14 units @ 230 V Input Voltage: 100–240 VAC, 50/60 Hz (auto-ranging) Power and Current: 122 W, 1.2 A @ 120 V, 60 Hz 119 W, 0.5 A @ 230 V, 50 Hz Accessory Holder Size: 6.25 in (158.75 mm) Dimensions(Box) 220 × 245 × 305 mm Weight 3.5 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-12-14T07:39:06Z
-  Vendor: Chauvet
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/Chauvet-EVE-P-100-WW-Warm-White-LED-Wash-Light.webp?v=1755009387
-  Price: R 8,080.00 ZAR
 - [Chauvet P160RGBW 160W RGBW Parcan](https://www.harrygreenmusicworld.co.za/products/chauvet-p160rgbw-160w-rgbw-parcan): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The CHAUVET DJ EVE P-160 RGBW is a high-powered, silent-operating PAR wash light designed for professional stage, studio, and video lighting. Equipped with 61 vibrant RGBW LEDs and delivering up to 4880 lumens of full-spectrum output, this 160-watt fixture offers remarkable flexibility for color mixing and precise white temperature control (2700K to 6500K). Ideal for broadcast or live environments, the EVE P-160 RGBW features a fanless design for completely silent operation and flicker-free performance, thanks to high-frequency PWM dimming. It supports both wired and wireless DMX control via optional D-Fi USB transceiver and includes interchangeable magnetic lenses to quickly adapt the beam angle from 25°, 35°, or 45°, with corresponding field angles. Whether used in standalone mode or linked via DMX, this versatile wash light includes auto programs, strobe effects, sound activation, and Master/Slave control. Its robust cast-aluminum housing and dual-yoke bracket support mounting on truss or use as a floor stand. With powerCON in/out and the ability to daisy-chain up to 11 units (at 120V), the EVE P-160 RGBW is ready for high-demand lighting applications. Features 160W RGBW LED engine with 61 total diodes for intense color and white output Fanless convection cooling for 100% silent operation – perfect for studios or quiet venues Flicker-free operation (2 kHz PWM) ideal for film and video production Adjustable white color temperature: 2700K–6500K to match ambient or fixture lighting Magnetic lens system allows quick change between beam angles (25°, 35°, 45°) Standalone, DMX, Master/Slave, auto, and sound-activated modes 3 DMX channel modes (4, 6, 11) for versatile control Color macros and built-in effects, including variable-speed strobe 0–100% smooth electronic dimming PowerCON I/O and daisy-chain capability (up to 11 units @ 120V or 21 @ 230V) USB port for optional D-Fi USB transceiver – enables wireless DMX or Master/Slave control LED display with 4-button menu for intuitive onboard navigation Dual-yoke bracket for truss or floor use Includes gel frame and supports 6.25" accessories like barn doors (sold separately) Rugged cast aluminum housing with compact, lightweight design Specifications Light Source 61 RGBW LEDs: 14 Red 13 Green 14 Blue 20 White Total Power: 160W (3.8 A) LED Life Expectancy: 50,000 hours Lumen Output: 4880 lumens Color Temperature: Adjustable from 2700K to 6500K Color Rendering Index (CRI): 80 Optics Beam Angles: 25°, 35°, 45° (with included magnetic lenses) Field Angles: 50°, 63°, 85° Photometric Output: 23°: 3442 Lux @ 2m / 319.8 fc 519 Lux @ 5m / 48.2 fc 35°: 2414 Lux @ 2m / 224.3 fc 386 Lux @ 5m / 35.9 fc 48°: 1310 Lux @ 2m / 121.7 fc 211 Lux @ 5m / 19.6 fc Dimming & Effects Dimming: 0–100% electronic dimmer Strobe Rate: 0 to 33 Hz Effects: Variable-speed strobe Color macros Flicker-Free Output: 2 kHz PWM frequency Control Control Modes: DMX Standalone Sound-Active Automatic Master/Slave DMX Channel Modes: 4 / 6 / 11 channels Control Protocol: DMX512 Display: LED screen with 4-button interface Wireless DMX: D-Fi USB compatible (transceiver sold separately) Connectivity DMX In/Out: 1 x 3-pin XLR In 1 x 3-pin XLR Out 1 x 5-pin XLR In 1 x 5-pin XLR Out USB Port: For optional D-Fi USB transceiver Power Connectors: 1 x powerCON input 1 x powerCON output Power Input Voltage: 100–240V AC, 50/60 Hz (auto-ranging) Power Consumption: 122W @ 120V 121W @ 230V Fuse: 2 A, 250 V Power Linking: Up to 11 units @ 120V Up to 21 units @ 230V Physical & Mounting Cooling: Fanless, convection cooled Mounting Options: Dual-yoke bracket for truss or floor use Accessory Mount: 6.25″ accessory slot for gel frame/barn doors Included Accessories: Gel frame Exterior Color: Black Construction: Cast aluminum housing Environmental & Compliance Operating Temperature: Up to 104°F / 40°C IP Rating: None (for dry indoor use) Certifications: CE, MET, RoHS Dimensions(Box) 305 × 245 × 220 mm Weight 3.6 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
   Updated: 2026-12-14T07:39:01Z
   Vendor: Chauvet
@@ -388,13 +353,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/preview.jpg?v=1755856677
   Price: R 5,685.00 ZAR
-- [Wharfedale Delta-X215 Dual 15" Passive PA Speaker 1000W RMS](https://www.harrygreenmusicworld.co.za/products/wharfedale-quasi-3way-2-x-15-1000w-rms-4-ohm-rhino-rock-finish): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Delta-X215 is a powerhouse dual 15" passive loudspeaker, designed for high-output performance in professional sound reinforcement. With 1000W AES (RMS) handling, 137 dB SPL, and rugged birch plywood construction, it's ideal for large venues, touring rigs, and demanding installations. Features Dual 15″ LF drivers with 3″ voice coils 2″ HF compression driver with titanium diaphragm 1000W AES (RMS) / 2000W Program / 4000W Peak Max SPL: 137 dB @ 1 meter 45 Hz – 20 kHz frequency response Bi-amp or Passive switchable operation New crossover design for improved reliability Premium Baltic birch plywood enclosure with Tough-Tone™ finish Routed Wharfedale logo and steel grille Dual angle pole mount (0° or 10°) 2 x NL4 (Speakon compatible) connectors Ideal for full-range front-of-house applications Specifications System Type: Passive (Bi-Amp / Passive modes) Configuration: Quasi 3-way LF Drivers: 2 x 15″ (404 mm), 3″ (77.1 mm) voice coils HF Driver: 2″ titanium compression driver (50.8 mm voice coil) Power Handling: 1000W AES (RMS) 2000W Program 4000W Peak Frequency Response (±3 dB): 45 Hz – 20 kHz Frequency Range (-10 dB): 40 Hz – 20 kHz Sensitivity: 101 dB Max SPL (@1m): 137 dB Nominal Impedance: 4 Ω Nominal Coverage: 90° x 45° Crossover Frequency: 1.8 kHz Connectors: 2 x NL4 (Speakon compatible) Cabinet: 15 mm premium birch plywood Finish: Tough-Tone™ black paint Grille: 1.5 mm steel Dimensions 1135 x 488 x 450 mm Weight 52.9 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-12-14T07:46:57Z
-  Vendor: Wharfedale
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/Delta-X-215-2-430x430.webp?v=1755589076
-  Price: R 9,070.00 ZAR
 - [Wharfedale 3 Pack Microphone with Switch incl mic clip](https://www.harrygreenmusicworld.co.za/products/wharfedale-3-pack-microphone-with-switch-incl-mic-clip): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. A ready-to-go solution for live sound, rehearsals, or studio setups: this package includes three rugged dynamic microphones with built-in mute switches, mic clips, and a protective carry case—perfect for portability and professional use. Features 3-pack of dynamic microphones, ideal for vocals and instruments Comes in a durable tour-style carry case with foam padding Includes 3 mic clips for stand mounting Built-in on/off switch with silent operation during performance Supercardioid pickup pattern for excellent off-axis rejection Designed for high SPL environments with minimal distortion Solid cast-metal construction, steel mesh grille, and internal pop shield Versatile use: great for vocals, drums, guitar cabinets, and more Specifications Type: Dynamic Polar Pattern: Supercardioid Frequency Response: 50 Hz – 12 kHz (some sources up to 16 kHz) Sensitivity: –52 dB (0 dB = 1 V/Pa @ 1 kHz) Impedance: 600 ohms Maximum SPL: ≥135 dB Off-Axis Rejection (180°): >20 dB Connector: Gold-plated 3-pin XLR Switch: On/Off (silent switching) Body Material: Metal alloy Grille: Hardened steel mesh with internal pop filter Weight (per mic): ~300 g Finish: Matte black Dimensions 530 × 340 × 230 mm Weight 1.3 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
   Updated: 2026-12-14T07:46:57Z
   Vendor: Wharfedale
@@ -403,7 +361,7 @@
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/DM5.0S-3pack.webp?v=1755588162
   Price: R 899.00 ZAR
 - [Wharfedale Pro DP-2200 - 2x 3400W 2-Channel Amplifier](https://www.harrygreenmusicworld.co.za/products/wharfedale-1u-amplifier-2x-3400w-4-ohm): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The DP-2200 is a high-powered 2-channel amplifier delivering up to 9520W in bridged mode, with rock-solid stability down to 2 Ohms. Engineered for demanding pro audio setups, it offers superior power efficiency through PFC and is ideal for large-scale, low or high-impedance speaker systems. Features 2-channel amplifier Stable down to 2 Ohms Up to 9520W bridged @ 4 Ohms Supports 100V / 70V Hi-Z systems Power Factor Correction (PFC) Universal AC input (90–260V) High damping factor (≥1000 @ 8Ω) Protection: under-voltage, thermal, DC, overload Low THD+N: 0.05% High SNR: ≥105 dB Specifications 2 x 2000 W @ 8 Ω (Stereo) 2 x 3400 W @ 4 Ω (Stereo) 2 x 4760 W @ 2 Ω (Stereo) 1 x 4000 W @ 16 Ω (Bridged) 1 x 6800 W @ 8 Ω (Bridged) 1 x 9520 W @ 4 Ω (Bridged) 2 x 3400 W @ 100 V Hi-Z 2 x 2400 W @ 70 V Hi-Z Frequency response: +0 / -0.5 dB (20 Hz – 20 kHz, 8 Ω) THD+N: Typical 0.05% (10% rated power, 8 Ω) SNR: ≥105 dB (A-weighted, 20 Hz – 20 kHz, 8 Ω) Crosstalk: ≥90 dB (20 Hz – 1 kHz, below rated power) Damping factor: ≥1000 (20 Hz – 200 Hz, 8 Ω) Input sensitivity: 8.7 Vrms (+21 dBu) Default gain: 24 dB Gain range: 24 dB ~ 42 dB Input impedance: 20 kΩ (balanced), 10 kΩ (unbalanced) Power supply: 90–260 VAC ±10%, 50/60 Hz Power Factor Correction (PFC): Yes Output RMS voltage: 126.5 V Protections: under-voltage, DC output, over-temp, overload, temp-based power control Dimensions 483 × 45 × 370 mm Weight 9.3 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
-  Updated: 2026-12-14T07:46:56Z
+  Updated: 2026-12-23T08:59:36Z
   Vendor: Wharfedale
   Product Type: 
   Availability: Available
@@ -521,12 +479,47 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2118/7275/files/WLA-210XSUB-tourbag1.webp?v=1755777677
   Price: R 899.00 ZAR
-[List Continued](https://www.harrygreenmusicworld.co.za/a/llms-agent/llms.txt?shop=harrygreenmusicworld.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTQ1MzQxODI1MjUwLCJsYXN0X3ZhbHVlIjoiODk0NTM0MTgyNTI1MCJ9)
+- [Wharfedale Tour Bag For T SUB 18 Speaker - BLACK](https://www.harrygreenmusicworld.co.za/products/wharfedale-tour-bag-for-t-sub-18-speaker-black): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. Designed specifically for the T‑SUB‑AX18B active subwoofer, this tour bag offers rugged road protection without sacrificing usability. Its thoughtfully crafted panels and durable padded fabric allow full access to your sub while keeping it safe and stage-ready. Features Tailored fit for T‑SUB‑AX18B active subwoofer Built for touring and heavy-duty use Constructed from durable padded nylon (wear-resistant, weather-resistant) Zippable panels: front, rear, side, and pole mount—access your sub without removing the bag (Removed front layer exposes a mesh panel, offering sound transparency while protecting the speaker. Keeps carry handles and controls accessible during transport and operation Ideal for road crews, DJs, bands, and rental rigs Specifications Model: Tour Bag for Wharfedale Pro T‑SUB‑AX18B Color: Black Material: Padded nylon with mesh front panel Panel Access: Removable front, rear, side, and pole-mount sections via zippers Functionality: Allows full operation and handling with bag in place Protection: Excellent defense against scuffs, dust, and wear for frequent use. Dimensions 800 × 500 × 150 mm Weight 1 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-11-02T14:37:19Z
+  Vendor: Wharfedale
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/Titan-X-Tourbag-5.webp?v=1755247177
+  Price: R 999.00 ZAR
+- [Wharfedale Pro T-SUB-AX18B - 18" Active Subwoofer](https://www.harrygreenmusicworld.co.za/products/wharfedale-900-w-continuous-1800-w-peak-18-active-subwoofer): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The T-SUB-AX18B is the largest and most powerful subwoofer in Wharfedale Pro’s T-SUB series. Designed for deep, punchy bass with reliability in mind, this 18″ active sub features a quad-layer 3.0″ voice coil, convection-cooled Class D amplification, and robust birch plywood construction. Ideal for mobile DJs, live sound setups, or permanent installations needing serious low-end support. Features 18″ quad-layer LF driver with 3.0″ voice coil 900W Continuous / 1800W Peak Class D power Adjustable low pass filter (80–200 Hz) Max SPL: 133 dB Built-in DSP protection (thermal, DC, short, limiter) Balanced XLR inputs & link outputs 0° / 180° polarity switch Convection-cooled – fanless, silent operation Tough-Tone black finish & steel grille 35 mm pole mount & integrated handles Front blue LED logo with rear power indicator Perfect match for Tourus, Typhon, and Titan series active tops Specifications System Type: Active 18″ Subwoofer LF Driver: 18″ quad-layer driver Voice Coil Size: 3.0″ Impedance: 4 Ω Amplifier Type: Class D Power Output: 900 W Continuous 1800 W Peak Frequency Response (±3 dB): 40 Hz – 200 Hz Frequency Range (±10 dB): 35 Hz – 250 Hz Max SPL (Peak @ 1 m): 133 dB Sensitivity (1W / 1m): 97 dB Crossover Frequency: LPF adjustable 80 Hz – 200 Hz Polarity Switch: 0° / 180° Cooling System: Convection cooled (fanless) Input Type: Balanced Input Connectors: 2 x XLR Input Impedance: 47 kΩ balanced Input Sensitivity: -10 dBu Max Input Level: 5 V Link Output Connectors: 2 x XLR Protection Circuits: Power-on mute Thermal shutdown (auto reset) Driver protection DC protection Short circuit protection Limiter with red LED indicator Enclosure Material: 15 mm birch plywood Finish: Tough-Tone black paint Grille: 1.5 mm steel Pole Mount: 35 mm socket Front LED Logo: Blue (illuminated) Rear Power Indicator: Green Dimensions (Unpacked): Height: 650 mm Width: 528 mm Depth: 638.8 mm Dimensions 740 x 730 x 620 mm Weight 44.5 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-12-14T07:47:03Z
+  Vendor: Wharfedale
+  Product Type: Speaker
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/Wharfedale-T-Sub-AX18B-18-inch-SubwooderFR_600x_19bd37b3-01a5-4175-aeda-aca5fffb3788.webp?v=1755777413
+  Price: R 10,999.00 ZAR
+- [Wharfedale Tour Bag For Titan 15 Speaker - Black](https://www.harrygreenmusicworld.co.za/products/wharfedale-tour-bag-for-titan-15-speaker-black): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Wharfedale Tour Bag for Titan 15 is designed to protect your Titan 15 Active or Passive speaker during transport and setup—without compromising usability. Featuring removable front, rear, and side panels, plus a mesh screen for sound transparency, this bag offers all-weather protection while keeping your speaker accessible and performance-ready. Features Compatible with Titan 15 Active or Passive models Durable, road-ready design Removable front, rear, side, and pole mount panels Front panel unzips to reveal protective mesh, allowing full sound output Easy access to controls and handles without removing the bag Designed for gigging musicians, DJs, and rental setups Keeps your Titan speaker looking clean and new Specifications Model Compatibility: Titan 15 (Active or Passive) Material: Heavy-duty fabric with mesh front panel Access Panels: Removable front, rear, side, and pole mount sections Color: Black Brand: Wharfedale Pro Dimensions 800 × 500 × 150 mm Weight 1 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-11-02T14:37:22Z
+  Vendor: Wharfedale
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/Wharfedale-Titan-15-Bag-1-2.webp?v=1755244428
+  Price: R 1,199.00 ZAR
+- [Wharfedale Titan-AX12 - 12" Bi-Amplified Active Loudspeaker](https://www.harrygreenmusicworld.co.za/products/wharfedale-600watt-128db-spl-with-6-position-dsp-active-loudspeaker): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Titan-AX12 is a lightweight yet powerful 12″ active loudspeaker, designed for live sound, DJs, and installations. Featuring Wharfedale's custom IRIS-X drivers, a 6-position DSP, and fanless convection cooling, the AX12 delivers detailed, high-output audio with durability that stands up to the toughest gigs—all in an IP54-rated polypropylene enclosure. Features 600W peak / 300W continuous bi-amplified power 12″ LF driver with 2.5″ voice coil 1.75″ IRIS-X titanium HF compression driver Max SPL: 128dB 6-position DSP with user-defined EQ presets Wide Hybrid Symmetry Horn (100° x 80°) Fanless convection cooling – ultra quiet, highly reliable IP54  – dust- and splash-resistant Durable and lightweight polypropylene enclosure Integrated rigging points and 35mm pole mount Specifications System Type: 12″ 2-way Bi-Amplified Active Loudspeaker Peak Power: 600W (LF: 500W, HF: 100W) Continuous Power (RMS): 300W (LF: 250W, HF: 50W) Maximum SPL: 128dB Frequency Response (±3 dB): 55Hz – 20kHz Frequency Range (–10 dB): 50Hz – 20kHz LF Driver: 12″ with 2.5″ voice coil HF Driver: 1.75″ titanium diaphragm compression driver Nominal Coverage: 100° (H) × 80° (V) DSP: 6 user presets Input Connectors: 2 × XLR & 2 × ¼″ jack (mic/line switchable) Output Connector: Switchable LOOP/MIX balanced XLR Cooling: Fanless (convection cooled) Ingress Protection: IP54  Mounting Options: 10 × M8 rigging points 35mm pole socket with locking screw Handles: 2 side handles Enclosure: Injection-moulded polypropylene Grille: 1.2 mm steel Color Options: Black or White Net Weight: 12.4 kg (27.3 lbs) Dimensions 582 × 384 × 318 mm Weight 16 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-12-14T07:46:57Z
+  Vendor: Wharfedale
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/TITAN-AX12_Black_Front.webp?v=1786086688
+  Price: R 6,185.00 ZAR
+- [Wharfedale Titan-AX15 - Bi-Amplified 15″ Active Loudspeaker](https://www.harrygreenmusicworld.co.za/products/wharfedale-840watt-129db-spl-with-6-position-dsp-active-loudspeaker): Enquire on WhatsApp Stock availability is limited and changes frequently.Please send us a WhatsApp message to confirm availability before placing your order. The Titan-AX15 delivers exceptional clarity and power with a bi-amplified 15″ LF driver and 1.75″ IRIS-X compression HF driver, providing up to 840W peak power and a maximum SPL of 129dB. With an integrated 6-position DSP, IP54-rated durability, and convection-cooled fanless operation, it’s ideal for demanding mobile or installed sound applications—indoors or out. Features 840W peak / 420W continuous bi-amplified power 129dB Max SPL for high-output performance 15″ LF driver with 3.0″ voice coil for deep bass 1.75″ IRIS-X HF compression driver with titanium diaphragm 6-position DSP with user presets for tailored EQ Fanless convection cooling for silent, reliable operation IP54  – splash and dust resistant Hybrid Symmetry Horn (100° x 80°) for wide sound dispersion Rugged polypropylene enclosure with steel grille Multiple rigging options and 35 mm pole mount Specifications System Type: 15″ 2-way Bi-Amplified Active Loudspeaker Peak Power: 840W (LF: 700W, HF: 140W) Continuous Power (RMS): 420W (LF: 350W, HF: 70W) Maximum SPL: 129dB Frequency Response (±3 dB): 50Hz – 20kHz Frequency Range (–10 dB): 40Hz – 20kHz LF Driver: 15″ with 3.0″ voice coil HF Driver: 1.75″ titanium diaphragm compression driver Nominal Coverage: 100° (H) × 80° (V) DSP: 6 selectable presets Input Connectors: 2 × XLR & 2 × ¼″ jack (mic/line switchable) Output Connector: Switchable LOOP/MIX balanced XLR Amplifier Cooling: Fanless (convection cooled) Ingress Protection: IP54 (splash and dust resistant) Mounting Options: 10 × M8 rigging points 35mm pole socket with locking screw Handles: 2 (one on each side) Enclosure: Injection-moulded polypropylene Grille: 1.2 mm steel Color Options: Black or White Dimensions 728 × 480 × 395 mm Weight 28 kg Disclaimer Please note that certain products are supplied directly from international or country-specific suppliers. While we strive to keep our stock levels accurate and updated, there may be instances where an item becomes unavailable due to supplier delays or stock inconsistencies. In such cases, we will promptly contact you to offer suitable alternatives or issue a full refund. We appreciate your understanding and patience, and we're committed to ensuring a smooth and satisfactory experience. Product images, descriptions, and other related content are provided for illustrative purposes only. Actual products may vary slightly in appearance, specifications, or packaging depending on supplier availability and region-specific variations. These differences do not affect the core functionality or quality of the item. We aim to ensure all product details are as accurate as possible, but we reserve the right to make necessary adjustments without prior notice. Contact us on Online@hgmw.co.za or +27 13 752 7725
+  Updated: 2026-12-14T07:47:06Z
+  Vendor: Wharfedale
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/2118/7275/files/Titan-AX15-black-02-207x300.webp?v=1755772293
+  Price: R 8,245.00 ZAR
+[List Continued](https://www.harrygreenmusicworld.co.za/a/llms-agent/llms.txt?shop=harrygreenmusicworld.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTQ1MzQyMTUyOTMwLCJsYXN0X3ZhbHVlIjoiODk0NTM0MjE1MjkzMCJ9)
 
 ## Collections
 
 - [Pre-Owned Items](https://www.harrygreenmusicworld.co.za/collections/pre-owned-items)
-  Updated: 2026-11-24T13:04:54Z
+  Updated: 2026-12-22T09:33:35Z
   Total Products: 13
 - [Refurbished Pianos](https://www.harrygreenmusicworld.co.za/collections/refurbished-pianos)
   Updated: 2026-11-09T09:43:02Z
@@ -535,133 +528,133 @@
   Updated: 2026-10-26T11:02:39Z
   Total Products: 1
 - [Pro Audio](https://www.harrygreenmusicworld.co.za/collections/pro-audio)
-  Updated: 2026-12-18T12:04:34Z
+  Updated: 2026-12-23T10:51:14Z
   Total Products: 1146
 - [Studio](https://www.harrygreenmusicworld.co.za/collections/studio)
-  Updated: 2026-12-18T12:04:34Z
+  Updated: 2026-12-23T09:48:19Z
   Total Products: 704
 - [Headphones](https://www.harrygreenmusicworld.co.za/collections/headphones)
-  Updated: 2026-12-18T12:04:34Z
+  Updated: 2026-12-22T10:04:48Z
   Total Products: 111
 - [Lighting & Stage Effects](https://www.harrygreenmusicworld.co.za/collections/lighting-stage-effects)
-  Updated: 2026-12-01T07:14:14Z
+  Updated: 2026-12-22T10:04:48Z
   Total Products: 41
 - [Guitar](https://www.harrygreenmusicworld.co.za/collections/guitars)
-  Updated: 2026-12-21T08:04:12Z
+  Updated: 2026-12-25T12:03:24Z
   Total Products: 1623
 - [Keys](https://www.harrygreenmusicworld.co.za/collections/keys)
-  Updated: 2026-12-11T12:05:13Z
+  Updated: 2026-12-22T10:04:37Z
   Total Products: 383
 - [Drums](https://www.harrygreenmusicworld.co.za/collections/drums)
-  Updated: 2026-12-19T12:04:58Z
+  Updated: 2026-12-23T09:37:53Z
   Total Products: 821
 - [Orchestra](https://www.harrygreenmusicworld.co.za/collections/strings)
-  Updated: 2026-12-09T13:43:37Z
+  Updated: 2026-12-22T10:05:23Z
   Total Products: 209
 - [Drums Percussion](https://www.harrygreenmusicworld.co.za/collections/percussion)
-  Updated: 2026-12-09T08:26:50Z
+  Updated: 2026-12-23T09:37:53Z
   Total Products: 111
 - [Bags & Cases](https://www.harrygreenmusicworld.co.za/collections/bags-cases)
-  Updated: 2026-12-18T12:54:55Z
+  Updated: 2026-12-23T12:04:03Z
   Total Products: 91
 - [Studio Interfaces](https://www.harrygreenmusicworld.co.za/collections/interfaces)
-  Updated: 2026-12-04T10:27:11Z
+  Updated: 2026-12-22T09:30:46Z
   Total Products: 40
 - [Studio Monitors](https://www.harrygreenmusicworld.co.za/collections/studio-monitors)
   Updated: 2026-11-20T14:07:15Z
   Total Products: 53
 - [Studio Microphones](https://www.harrygreenmusicworld.co.za/collections/studio-microphones)
-  Updated: 2026-12-18T12:04:34Z
+  Updated: 2026-12-23T09:25:41Z
   Total Products: 181
 - [Studio Mixers](https://www.harrygreenmusicworld.co.za/collections/studio-mixers)
-  Updated: 2026-12-04T11:26:46Z
+  Updated: 2026-12-22T10:04:51Z
   Total Products: 95
 - [Studio Recording Gear](https://www.harrygreenmusicworld.co.za/collections/recording-gear)
-  Updated: 2026-12-04T10:27:11Z
+  Updated: 2026-12-22T09:30:46Z
   Total Products: 48
 - [Pro Audio - Microphones & Wireless Systems](https://www.harrygreenmusicworld.co.za/collections/live-microphones)
-  Updated: 2026-12-18T12:04:34Z
+  Updated: 2026-12-23T09:25:41Z
   Total Products: 216
 - [Racks & Cases](https://www.harrygreenmusicworld.co.za/collections/racks-cases)
-  Updated: 2026-12-18T11:04:48Z
+  Updated: 2026-12-22T09:33:33Z
   Total Products: 61
 - [DJ](https://www.harrygreenmusicworld.co.za/collections/dj)
-  Updated: 2026-12-18T12:04:34Z
+  Updated: 2026-12-22T10:04:44Z
   Total Products: 94
 - [Brass & Wind](https://www.harrygreenmusicworld.co.za/collections/wind-brass)
-  Updated: 2026-12-18T12:54:57Z
+  Updated: 2026-12-22T10:04:46Z
   Total Products: 190
 - [Auctions](https://www.harrygreenmusicworld.co.za/collections/auction-today)
   Updated: 2026-08-28T08:31:09Z
   Total Products: 0
 - [Buy](https://www.harrygreenmusicworld.co.za/collections/browse)
-  Updated: 2026-12-21T08:04:12Z
+  Updated: 2026-12-25T12:03:24Z
   Total Products: 5714
 - [Stentor](https://www.harrygreenmusicworld.co.za/collections/stentor)
   Updated: 2026-08-25T07:30:17Z
   Total Products: 11
 - [Acoustic Guitar](https://www.harrygreenmusicworld.co.za/collections/acoustic)
-  Updated: 2026-12-12T12:05:46Z
+  Updated: 2026-12-22T09:30:40Z
   Total Products: 229
 - [Pro Audio Cables](https://www.harrygreenmusicworld.co.za/collections/pro-audio-cables)
-  Updated: 2026-12-08T12:02:44Z
+  Updated: 2026-12-22T10:05:08Z
   Total Products: 157
 - [Keys - MIDI Controllers](https://www.harrygreenmusicworld.co.za/collections/keys-midi)
-  Updated: 2026-12-09T10:44:37Z
+  Updated: 2026-12-22T09:30:39Z
   Total Products: 56
 - [DJ Controllers](https://www.harrygreenmusicworld.co.za/collections/dj-controllers)
-  Updated: 2026-11-26T12:54:47Z
+  Updated: 2026-12-22T09:33:32Z
   Total Products: 14
 - [Drums Electronic](https://www.harrygreenmusicworld.co.za/collections/drums-electric)
   Updated: 2026-12-17T06:51:51Z
   Total Products: 37
 - [Keys - Portable & Arranger Keyboards](https://www.harrygreenmusicworld.co.za/collections/keys-keyboards)
-  Updated: 2026-12-01T07:14:16Z
+  Updated: 2026-12-22T09:30:39Z
   Total Products: 30
 - [Studio Accessories](https://www.harrygreenmusicworld.co.za/collections/accessories-studio)
-  Updated: 2026-12-09T08:27:06Z
+  Updated: 2026-12-22T10:05:11Z
   Total Products: 206
 - [DJ Players & Turntables](https://www.harrygreenmusicworld.co.za/collections/media-player)
   Updated: 2026-11-20T09:55:55Z
   Total Products: 8
 - [Drums Accessories](https://www.harrygreenmusicworld.co.za/collections/drums-accessories)
-  Updated: 2026-12-18T12:54:55Z
+  Updated: 2026-12-22T10:05:18Z
   Total Products: 163
 - [Guitar Accessories](https://www.harrygreenmusicworld.co.za/collections/guitar-accessories)
-  Updated: 2026-12-21T08:04:12Z
+  Updated: 2026-12-23T12:04:03Z
   Total Products: 278
 - [Bass Guitar](https://www.harrygreenmusicworld.co.za/collections/guitar-bass)
-  Updated: 2026-12-09T08:27:21Z
+  Updated: 2026-12-23T08:59:24Z
   Total Products: 132
 - [Electric Guitar](https://www.harrygreenmusicworld.co.za/collections/electric-guitar)
-  Updated: 2026-12-16T12:04:27Z
+  Updated: 2026-12-23T09:17:12Z
   Total Products: 217
 - [Drums - Shell Packs](https://www.harrygreenmusicworld.co.za/collections/acoustic-drums)
-  Updated: 2026-11-20T14:31:26Z
+  Updated: 2026-12-22T09:36:12Z
   Total Products: 47
 - [Classical Guitar](https://www.harrygreenmusicworld.co.za/collections/classical-guitar)
   Updated: 2026-12-18T07:37:45Z
   Total Products: 80
 - [Keys - Keyboard Accessories](https://www.harrygreenmusicworld.co.za/collections/keys-accessories)
-  Updated: 2026-12-11T12:05:13Z
+  Updated: 2026-12-22T10:04:37Z
   Total Products: 110
 - [Violins](https://www.harrygreenmusicworld.co.za/collections/strings-violin)
-  Updated: 2026-12-01T09:23:45Z
+  Updated: 2026-12-22T10:05:23Z
   Total Products: 31
 - [Violas](https://www.harrygreenmusicworld.co.za/collections/strings-viola)
-  Updated: 2026-11-19T14:39:07Z
+  Updated: 2026-12-22T10:04:26Z
   Total Products: 6
 - [Cellos](https://www.harrygreenmusicworld.co.za/collections/strings-cello)
-  Updated: 2026-10-30T14:30:29Z
+  Updated: 2026-12-22T10:05:22Z
   Total Products: 8
 - [Orchestral Bass](https://www.harrygreenmusicworld.co.za/collections/strings-bass)
   Updated: 2026-10-30T14:29:04Z
   Total Products: 2
 - [Orchestral Accessories](https://www.harrygreenmusicworld.co.za/collections/strings-accessories)
-  Updated: 2026-12-09T13:43:24Z
+  Updated: 2026-12-22T10:05:23Z
   Total Products: 85
 - [Pro Audio Accessories](https://www.harrygreenmusicworld.co.za/collections/pro-audio-accessories)
-  Updated: 2026-12-18T11:10:31Z
+  Updated: 2026-12-23T10:51:14Z
   Total Products: 219
 - [Keys - Grand Pianos](https://www.harrygreenmusicworld.co.za/collections/keys-grand)
   Updated: 2026-11-20T09:01:57Z
@@ -676,64 +669,64 @@
   Updated: 2026-11-20T09:01:57Z
   Total Products: 108
 - [Guitar Strings](https://www.harrygreenmusicworld.co.za/collections/guitar-strings)
-  Updated: 2026-12-09T10:44:35Z
+  Updated: 2026-12-22T10:04:44Z
   Total Products: 231
 - [Drums Hardware](https://www.harrygreenmusicworld.co.za/collections/drums-hardware)
-  Updated: 2026-12-09T08:26:52Z
+  Updated: 2026-12-23T08:59:24Z
   Total Products: 133
 - [Pedals & Effects](https://www.harrygreenmusicworld.co.za/collections/pedals-effects)
-  Updated: 2026-12-12T12:05:46Z
+  Updated: 2026-12-25T12:03:24Z
   Total Products: 222
 - [Amps & Cabinets](https://www.harrygreenmusicworld.co.za/collections/amps-cabinets)
-  Updated: 2026-12-03T10:33:52Z
+  Updated: 2026-12-23T09:06:26Z
   Total Products: 54
 - [Guitar Cases & Bags](https://www.harrygreenmusicworld.co.za/collections/guitar-cases-bags)
-  Updated: 2026-12-18T12:54:56Z
+  Updated: 2026-12-23T12:04:03Z
   Total Products: 95
 - [Drum Cymbals](https://www.harrygreenmusicworld.co.za/collections/drums-cymbals)
   Updated: 2026-12-09T10:44:34Z
   Total Products: 27
 - [Drum Heads](https://www.harrygreenmusicworld.co.za/collections/drums-heads)
-  Updated: 2026-12-09T08:21:45Z
+  Updated: 2026-12-22T10:05:20Z
   Total Products: 167
 - [Drum Sticks](https://www.harrygreenmusicworld.co.za/collections/drums-sticks)
-  Updated: 2026-12-19T12:04:58Z
+  Updated: 2026-12-22T10:05:21Z
   Total Products: 30
 - [Drum Parts](https://www.harrygreenmusicworld.co.za/collections/drums-parts)
-  Updated: 2026-12-19T12:04:58Z
+  Updated: 2026-12-22T10:04:41Z
   Total Products: 38
 - [Pro Audio - Signal Processing & DI Boxes](https://www.harrygreenmusicworld.co.za/collections/pro-audio-signal-processing-di-boxes)
-  Updated: 2026-12-10T12:04:10Z
+  Updated: 2026-12-22T10:03:20Z
   Total Products: 31
 - [Pro Audio - Monitoring](https://www.harrygreenmusicworld.co.za/collections/pro-audio-monitoring)
-  Updated: 2026-12-18T12:04:34Z
+  Updated: 2026-12-22T10:03:26Z
   Total Products: 74
 - [Pro Audio - Mixers](https://www.harrygreenmusicworld.co.za/collections/pro-audio-mixers)
-  Updated: 2026-12-04T11:26:46Z
+  Updated: 2026-12-22T10:03:37Z
   Total Products: 118
 - [Pro Audio - PA Speakers & Subwoofers](https://www.harrygreenmusicworld.co.za/collections/pro-audio-pa-speakers-subwoofers)
-  Updated: 2026-12-09T08:27:17Z
+  Updated: 2026-12-23T09:45:14Z
   Total Products: 278
 - [Pro Audio - Power Amplifiers](https://www.harrygreenmusicworld.co.za/collections/pro-audio-power-amplifiers)
-  Updated: 2026-12-08T13:58:16Z
+  Updated: 2026-12-23T09:22:43Z
   Total Products: 45
 - [Guitar Cables & Straps](https://www.harrygreenmusicworld.co.za/collections/guitar-cables-straps)
-  Updated: 2026-12-04T11:26:46Z
+  Updated: 2026-12-22T10:04:43Z
   Total Products: 112
 - [Studio Headphones](https://www.harrygreenmusicworld.co.za/collections/studio-headphones)
   Updated: 2026-12-18T12:04:34Z
   Total Products: 56
 - [Studio MIDI Controllers & Production](https://www.harrygreenmusicworld.co.za/collections/studio-midi-controllers-production)
-  Updated: 2026-12-09T10:44:37Z
+  Updated: 2026-12-22T09:30:34Z
   Total Products: 39
 - [Keys - Synths, Sound Modules & Grooveboxes](https://www.harrygreenmusicworld.co.za/collections/keys-synths-sound-modules-grooveboxes)
-  Updated: 2026-12-04T11:30:23Z
+  Updated: 2026-12-22T09:30:34Z
   Total Products: 46
 - [Keys - Stage Pianos & Performance Keyboards](https://www.harrygreenmusicworld.co.za/collections/keys-stage-pianos-performance-keyboards)
   Updated: 2026-11-17T14:07:37Z
   Total Products: 28
 - [Guitar - Ukuleles](https://www.harrygreenmusicworld.co.za/collections/guitar-ukuleles)
-  Updated: 2026-12-03T12:02:46Z
+  Updated: 2026-12-23T12:04:03Z
   Total Products: 70
 - [Roland Specials](https://www.harrygreenmusicworld.co.za/collections/roland-specials)
   Updated: 2026-11-20T09:07:04Z
@@ -742,19 +735,19 @@
   Updated: 2026-12-10T08:32:14Z
   Total Products: 7
 - [DJ Mixers](https://www.harrygreenmusicworld.co.za/collections/dj-mixers)
-  Updated: 2026-11-20T09:56:02Z
+  Updated: 2026-12-22T09:04:47Z
   Total Products: 16
 - [DJ Headphones](https://www.harrygreenmusicworld.co.za/collections/dj-headphones)
-  Updated: 2026-12-18T12:04:34Z
+  Updated: 2026-12-22T10:04:44Z
   Total Products: 12
 - [Samplers & Performance Controllers](https://www.harrygreenmusicworld.co.za/collections/samplers-performance-controllers)
   Updated: 2026-12-02T10:11:35Z
   Total Products: 6
 - [DJ Cases & Bags](https://www.harrygreenmusicworld.co.za/collections/dj-cases-bags)
-  Updated: 2026-12-03T10:14:35Z
+  Updated: 2026-12-22T09:33:33Z
   Total Products: 19
 - [DJ Accessories](https://www.harrygreenmusicworld.co.za/collections/dj-accessories)
-  Updated: 2026-11-20T09:55:53Z
+  Updated: 2026-12-22T10:03:25Z
   Total Products: 8
 - [DJ Speakers & Monitors](https://www.harrygreenmusicworld.co.za/collections/dj-speakers-monitors)
   Updated: 2026-11-20T09:55:50Z
@@ -763,7 +756,7 @@
   Updated: 2026-11-27T07:00:01Z
   Total Products: 21
 - [Drums - Full Drum Sets](https://www.harrygreenmusicworld.co.za/collections/drums-full-drum-sets)
-  Updated: 2026-11-20T14:31:24Z
+  Updated: 2026-12-22T09:36:12Z
   Total Products: 46
 - [Cyber Monday Special](https://www.harrygreenmusicworld.co.za/collections/cyber-monday-special)
   Updated: 2026-12-01T07:53:20Z
@@ -1036,6 +1029,15 @@
   - [How-To: Choosing Your First Budget Acoustic Guitar as a Beginner](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/how-to-choosing-your-first-budget-acoustic-guitar-as-a-beginner): How-To: Choosing Your First Budget Acoustic Guitar as a Beginner
     Updated: 2026-12-21T01:09:04Z
     Author: HGMW
+  - [Common Questions Beginners Have About Selecting an Affordable Acoustic Guitar](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/common-questions-beginners-have-about-selecting-an-affordable-acoustic-guitar): Common Questions Beginners Have About Selecting an Affordable Acoustic Guitar
+    Updated: 2026-12-23T01:22:20Z
+    Author: HGMW
+  - [Essential Gear Every Beginner Needs for Affordable Acoustic Guitar Playing](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/essential-gear-every-beginner-needs-for-affordable-acoustic-guitar-playing): Essential Gear Every Beginner Needs for Affordable Acoustic Guitar Playing
+    Updated: 2026-12-26T00:23:35Z
+    Author: HGMW
+  - [Beginner's Educational Resource: Exploring Affordable Acoustic Guitars](https://www.harrygreenmusicworld.co.za/blogs/harry-s-picks/beginners-educational-resource-exploring-affordable-acoustic-guitars): Beginner's Educational Resource: Exploring Affordable Acoustic Guitars
+    Updated: 2026-12-28T01:28:55Z
+    Author: HGMW
 
 ## Store Pages
 
@@ -1053,7 +1055,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.harrygreenmusicworld.co.za/policies/privacy-policy)
-  Updated: 2026-12-15T16:09:13Z
+  Updated: 2026-12-22T15:23:31Z
 - [Shipping Policy](https://www.harrygreenmusicworld.co.za/policies/shipping-policy)
   Updated: 2024-09-23T09:52:05Z
 - [Refund Policy](https://www.harrygreenmusicworld.co.za/policies/refund-policy)
