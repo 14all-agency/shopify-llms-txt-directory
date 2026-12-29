@@ -6,7 +6,7 @@
 - Timezone: Africa/Casablanca
 - Created At: 2026-06-20T20:18:48Z
 - Contact Email: gelnext1@gmail.com
-- Updated At: 2026-12-22T01:05:03.884Z
+- Updated At: 2026-12-29T01:19:56.524Z
 
 ## Products
 
@@ -638,7 +638,7 @@
     Availability: Available
     Price: 16 500,00 FCFA XAF
 - [Nike P-6000](https://gelnext.click/products/nike-p-6000)
-  Updated: 2026-12-17T04:33:13Z
+  Updated: 2026-12-23T08:46:23Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -704,7 +704,7 @@
     Availability: Available
     Price: 16 000,00 FCFA XAF
 - [Nike P-6000](https://gelnext.click/products/nike-p-6002)
-  Updated: 2026-12-18T12:37:27Z
+  Updated: 2026-12-23T08:46:31Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -803,7 +803,7 @@
     Availability: Available
     Price: 21 500,00 FCFA XAF
 - [Birkenstock boston](https://gelnext.click/products/birkenstock-boston-1)
-  Updated: 2026-12-20T23:39:39Z
+  Updated: 2026-12-24T03:08:51Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
@@ -1610,7 +1610,7 @@
     Availability: Available
     Price: 13 000,00 FCFA XAF
 - [Nike air force 1](https://gelnext.click/products/nike-air-force-2)
-  Updated: 2026-12-17T04:33:26Z
+  Updated: 2026-12-25T02:22:40Z
   Vendor: GelNext
   Product Type: 
   Availability: Available
