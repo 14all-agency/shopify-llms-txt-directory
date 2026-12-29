@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2022-10-11T13:50:08Z
 - Contact Email: sales@tlztechnologies.com
-- Updated At: 2026-12-22T00:40:11.199Z
+- Updated At: 2026-12-29T00:43:29.651Z
 
 ## Products
 
@@ -67,7 +67,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/products/46518034.jpg?v=1666997557
   Price: $234.51 USD
 - [American Dynamics Illustra Indoor Fisheye PTZ Network Dome](https://tlztechnologies.com/products/american-dynamics-illustra-indoor-fisheye-ptz-network-dome-camera-adci825-f311): Shop American Dynamics Illustra Indoor Fisheye PTZ Network Dome Camera ADCI825-F311. See photos and check the listed condition and model number before ordering.
-  Updated: 2026-12-16T19:23:56Z
+  Updated: 2026-12-24T00:03:15Z
   Vendor: American Dynamics
   Product Type: 
   Availability: Available
@@ -88,7 +88,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/51331961.jpg?v=1691498289
   Price: $56.88 USD
 - [Zebra Symbol TC70 Mobile Computer Handheld Barcode Scanner](https://tlztechnologies.com/products/zebra-symbol-tc70-mobile-computer-handheld-barcode-scanner-with-charging-cradle): Zebra Symbol TC70 Mobile Computer Handheld Barcode Scanner with Charging Cradle. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-12-16T19:23:57Z
+  Updated: 2026-12-23T12:20:06Z
   Vendor: Symbol
   Product Type: 
   Availability: Available
@@ -102,7 +102,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/49918493.jpg?v=1789996127
   Price: $324.82 USD
 - [Citizen CT-E351 Point of  Thermal Receipt Printer](https://tlztechnologies.com/products/citizen-ct-e351-point-of--thermal-receipt-printer-ct-e351etubk): Shop Citizen CT-E351 Point of  Thermal Receipt Printer - CT-E351ETUBK. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-12-16T19:23:58Z
+  Updated: 2026-12-23T12:20:01Z
   Vendor: Citizen
   Product Type: 
   Availability: Available
@@ -144,14 +144,14 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/46516816.jpg?v=1750893437
   Price: $37.11 USD
 - [ID TECH IDRE-334133ABE SecureMag Encrypted Intelligent](https://tlztechnologies.com/products/id-tech-idre-334133abe-securemag-encrypted-intelligent-magstripe-swipe-reader): Shop ID TECH IDRE-334133ABE SecureMag Encrypted Intelligent MagStripe Swipe Reader. Check the part number, item condition, and package contents before ordering.
-  Updated: 2026-12-16T19:24:01Z
+  Updated: 2026-12-23T12:20:03Z
   Vendor: ID TECH
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/51098834.jpg?v=1710496435
   Price: $19.83 USD
 - [SATO WWM845800 Thermal Printhead for SATO M84Pro Thermal](https://tlztechnologies.com/products/sato-wwm845800-thermal-printhead-for-sato-m84pro-thermal-barcode-label-printer): Shop SATO WWM845800 Thermal Printhead for SATO M84Pro Thermal Barcode Label Printer. See photos and check the listed condition and model number before ordering.
-  Updated: 2026-12-16T19:24:02Z
+  Updated: 2026-12-23T12:20:22Z
   Vendor: SATO
   Product Type: 
   Availability: Available
@@ -165,7 +165,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/products/46510372.jpg?v=1667004525
   Price: $242.34 USD
 - [AirTrack SP1 Pocket Laser USB Wireless Bluetooth Barcode](https://tlztechnologies.com/products/airtrack-sp1-pocket-laser-usb-wireless-bluetooth-barcode-scanner-sp1-0114r1982): Shop AirTrack SP1 Pocket Laser USB Wireless Bluetooth Barcode Scanner SP1-0114R1982. See photos and check the listed condition and model number before ordering.
-  Updated: 2026-12-16T19:24:03Z
+  Updated: 2026-12-28T21:46:46Z
   Vendor: AirTrack
   Product Type: 
   Availability: Available
@@ -179,7 +179,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/46517235.jpg?v=1751293674
   Price: $234.17 USD
 - [Epson TM-M10 Point of  Auto Cutter Thermal Receipt M332A](https://tlztechnologies.com/products/epson-tm-m10-point-of--auto-cutter-thermal-receipt-printer-m332a): Shop Epson TM-M10 Point of  Auto Cutter Thermal Receipt Printer M332A. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-12-16T19:24:04Z
+  Updated: 2026-12-23T04:27:33Z
   Vendor: Epson
   Product Type: 
   Availability: Available
@@ -193,7 +193,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/46505642.jpg?v=1747907169
   Price: $280.34 USD
 - [Intermec CK30 Mobile Computer Pistol Grip Kit with Trigger](https://tlztechnologies.com/products/intermec-pistol-grip-kit-with-trigger-203-754-001-for-ck30-ck31-mobile-computer): Shop Intermec CK30 Mobile Computer Pistol Grip Kit with Trigger Genuine 203-754-001. See photos and check the listed condition and model number before ordering.
-  Updated: 2026-12-16T19:24:05Z
+  Updated: 2026-12-23T12:20:06Z
   Vendor: Intermec
   Product Type: 
   Availability: Available
@@ -305,7 +305,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/46506182.jpg?v=1750891513
   Price: $42.34 USD
 - [Sony SNC-EB640 Indoor 1080p IP Network Security Camera](https://tlztechnologies.com/products/sony-snc-eb640-box-type-full-hd-1080p-ip-network-camera-new-in-box): Shop the Sony SNC-EB640 indoor IP security camera. This box-style Full HD 1080p model is listed as new in its original package. Check the model before ordering.
-  Updated: 2026-12-20T17:23:26Z
+  Updated: 2026-12-23T21:46:56Z
   Vendor: Sony
   Product Type: IP Network Camera
   Availability: Available
@@ -375,7 +375,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/46515215.jpg?v=1727440398
   Price: $154.19 USD
 - [Intermec PB50 PW50 Mobile Printers V-Dock AV8 Forklift Cable](https://tlztechnologies.com/products/intermec-v-dock-av8-forklift-cable-236-193-003-for-pb50-pw50-mobile-printers): Intermec PB50 PW50 Mobile Printers V-Dock AV8 Forklift Cable Genuine 236-193-003. Check item condition and compatibility before ordering from TLZ Technologies.
-  Updated: 2026-12-16T19:24:22Z
+  Updated: 2026-12-23T12:20:03Z
   Vendor: Intermec
   Product Type: Cable
   Availability: Available
@@ -662,7 +662,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/47883018.jpg?v=1740063562
   Price: $11.18 USD
 - [Tannoy PCI 7DC RB 7" Dual Concentric In-Ceiling Loudspeaker](https://tlztechnologies.com/products/tannoy-pci-7dc-rb-7-dual-concentric-in-ceiling-loudspeaker-new-sealed-package): Shop Tannoy PCI 7DC RB 7" Dual Concentric In-Ceiling Loudspeaker New Sealed Package. See photos and check the listed condition and model number before ordering.
-  Updated: 2026-12-16T19:24:50Z
+  Updated: 2026-12-24T22:44:49Z
   Vendor: Tannoy
   Product Type: In-Ceiling Loudspeaker
   Availability: Available
@@ -690,7 +690,7 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/products/47949346.jpg?v=1691778460
   Price: $225.31 USD
 - [Zebra TC8000 Handheld Mobile Computer Quick Draw Holster](https://tlztechnologies.com/products/zebra-tc8000-handheld-mobile-computer-quick-draw-holster-sg-tc8x-qdhlst-1): Shop Zebra TC8000 Handheld Mobile Computer Quick Draw Holster SG-TC8X-QDHLST. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-12-16T19:24:53Z
+  Updated: 2026-12-23T12:26:56Z
   Vendor: Zebra
   Product Type: Holster
   Availability: Available
@@ -731,13 +731,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/48440264.jpg?v=1751283257
   Price: $32.97 USD
-- [Honeywell EDA60K Mobile Computer Android EDA60K-0-N223ENEU +](https://tlztechnologies.com/products/honeywell-eda60k-android-mobile-computer-eda60k-0-n223eneu-charging-dock): Shop Honeywell EDA60K Mobile Computer Android EDA60K-0-N223ENEU + Charging Dock. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-12-16T19:24:57Z
-  Vendor: Honeywell
-  Product Type: Mobile Computer
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/51294829.jpg?v=1693244686
-  Price: $280.37 USD
 - [Zebra DS6707 Power Plus Handheld Scanner 7ft Genuine USB](https://tlztechnologies.com/products/zebra-ds6707-power-plus-handheld-scanner-7ft-genuine-usb-cable-cba-u03-s07zar): Shop Zebra DS6707 Power Plus Handheld Scanner 7ft Genuine USB Cable CBA-U03-S07ZAR. Check the part number, item condition, and package contents before ordering.
   Updated: 2026-12-16T19:24:57Z
   Vendor: Zebra
@@ -1180,14 +1173,14 @@
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/54015302.jpg?v=1765200910
   Price: $15.28 USD
 - [Honeywell CT50 CT60 Mobile Computer Holster Carry Case](https://tlztechnologies.com/products/honeywell-ct50-ct60-mobile-computer-holster-carry-case-hsm-825239001-genuine-oem-1): Honeywell CT50 CT60 Mobile Computer Holster Carry Case HSM-825239001 Genuine OEM. Check item condition and compatibility before ordering from TLZ Technologies.
-  Updated: 2026-12-16T19:25:38Z
+  Updated: 2026-12-23T04:27:36Z
   Vendor: Honeywell
   Product Type: Holster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/51616462.jpg?v=1786009389
   Price: $8.97 USD
 - [Verifone MX925 Signature Terminal Pen Holster Assembly](https://tlztechnologies.com/products/verifone-mx925-signature-terminal-pen-holster-assembly-vfn-sub17701401a-genuine): Verifone MX925 Signature Terminal Pen Holster Assembly VFN-SUB17701401A Genuine. See photos, condition, and model details before ordering from TLZ Technologies.
-  Updated: 2026-12-16T19:25:39Z
+  Updated: 2026-12-22T22:54:15Z
   Vendor: Verifone
   Product Type: Holster Assembly
   Availability: Available
@@ -1760,7 +1753,14 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/46512765_3b5fc23a-ac93-4253-81a6-d46a371446d2.jpg?v=1751374391
   Price: $68.61 USD
-[List Continued](https://tlztechnologies.com/a/llms-agent/llms.txt?shop=tlz-technologies.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3Njk1NTU2NzcxODg4LCJsYXN0X3ZhbHVlIjoiNzY5NTU1Njc3MTg4OCJ9)
+- [Yealink Wireless WPP20 Pod Holder Video Conferencing](https://tlztechnologies.com/products/yealink-wireless-wpp20-presentation-pod-holder-video-conferencing): Yealink Wireless WPP20 Presentation Pod Holder Video Conferencing. See model details, product photos, and package contents at TLZ Technologies before ordering.
+  Updated: 2026-12-16T22:42:28Z
+  Vendor: Yealink
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0577/8148/5616/files/49620268_6dda9e70-513d-496f-8cc7-01c825b8be02.jpg?v=1751374966
+  Price: $10.19 USD
+[List Continued](https://tlztechnologies.com/a/llms-agent/llms.txt?shop=tlz-technologies.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3Njk1NTYwMjQ1Mjk2LCJsYXN0X3ZhbHVlIjoiNzY5NTU2MDI0NTI5NiJ9)
 
 ## Collections
 
@@ -1783,17 +1783,17 @@
   Updated: 2026-12-16T21:57:57Z
   Total Products: 15
 - [Super Saver Deals](https://tlztechnologies.com/collections/): Browse  business electronics and surplus equipment at TLZ Technologies. Check current prices, product condition, and model details before ordering.
-  Updated: 2026-12-21T18:26:33Z
+  Updated: 2026-12-24T12:16:02Z
   Total Products: 1143
 - [Security Systems](https://tlztechnologies.com/collections/security-systems): Browse security cameras, surveillance equipment, and related parts at TLZ Technologies. Compare model numbers and specifications for your installation.
   Updated: 2026-12-16T15:38:28Z
   Total Products: 9
 - [Best Sellers](https://tlztechnologies.com/collections/best-sellers): Explore best- business electronics at TLZ Technologies, including scanners, printers, and accessories. Compare model numbers and check current stock.
-  Updated: 2026-12-21T17:55:15Z
-  Total Products: 821
+  Updated: 2026-12-28T22:22:16Z
+  Total Products: 820
 - [Zebra Products](https://tlztechnologies.com/collections/zebra-technologies): Shop Zebra label printers, barcode scanners, mobile computers, and replacement parts at TLZ Technologies. Match each model and part number to your equipment.
-  Updated: 2026-12-21T18:26:33Z
-  Total Products: 1090
+  Updated: 2026-12-28T16:07:21Z
+  Total Products: 1099
 - [Security Systems (Copy)](https://tlztechnologies.com/collections/security-systems-copy): Browse security cameras, surveillance devices, and related equipment from TLZ Technologies. Check model numbers, condition, and included parts before buying.
   Updated: 2026-12-16T15:38:28Z
   Total Products: 9
@@ -2190,6 +2190,15 @@
     Author: Joe Muita
   - [Benefits of Selecting Honeywell for Enterprise Tech Investments](https://tlztechnologies.com/blogs/news/benefits-of-selecting-honeywell-for-enterprise-tech-investments): Benefits of Selecting Honeywell for Enterprise Tech Investments
     Updated: 2026-12-21T00:43:22Z
+    Author: Joe Muita
+  - [Effective Enterprise Hardware Strategies Courtesy of Zebra](https://tlztechnologies.com/blogs/news/effective-enterprise-hardware-strategies-courtesy-of-zebra): Effective Enterprise Hardware Strategies Courtesy of Zebra
+    Updated: 2026-12-23T00:45:01Z
+    Author: Joe Muita
+  - [Comparative Guide: Honeywell vs Competitors for Affordable Enterprise Tech.](https://tlztechnologies.com/blogs/news/comparative-guide-honeywell-vs-competitors-for-affordable-enterprise-tech): Comparative Guide: Honeywell vs Competitors for Affordable Enterprise Tech.
+    Updated: 2026-12-25T00:44:47Z
+    Author: Joe Muita
+  - [Achieve Enterprise Success with Cost-Effective Zebra Solutions](https://tlztechnologies.com/blogs/news/achieve-enterprise-success-with-cost-effective-zebra-solutions): Achieve Enterprise Success with Cost-Effective Zebra Solutions
+    Updated: 2026-12-28T00:49:39Z
     Author: Joe Muita
 
 ## Store Pages
