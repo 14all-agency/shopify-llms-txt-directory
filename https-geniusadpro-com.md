@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-03-14T23:38:05Z
 - Contact Email: support@geniusadvertisingagency.com
-- Updated At: 2026-12-21T00:40:46.152Z
+- Updated At: 2026-12-29T00:38:27.860Z
 
 ## Products
 
@@ -639,6 +639,10 @@
     Updated: 2026-12-18T16:10:36Z
     Author: Genius Ad Pro
     Tags: , Meta Ad Fatigue, Meta Ads
+  - [SEO Content Refresh: Which Pages Are Worth Updating?](https://geniusadpro.com/blogs/news/seo-content-refresh): SEO Content Refresh: Which Pages Are Worth Updating?
+    Updated: 2026-12-25T16:27:23Z
+    Author: Genius Ad Pro
+    Tags: Content Marketing, SEO, SEO Content Refresh
 
 ## Store Pages
 
@@ -658,7 +662,7 @@
 ## Policies
 
 - [Privacy Policy](https://geniusadpro.com/policies/privacy-policy)
-  Updated: 2026-12-15T17:03:17Z
+  Updated: 2026-12-25T06:08:57Z
 - [Refund Policy](https://geniusadpro.com/policies/refund-policy)
   Updated: 2025-03-20T14:09:05Z
 - [Terms of Service](https://geniusadpro.com/policies/terms-of-service)
