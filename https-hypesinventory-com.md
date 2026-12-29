@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2025-04-16T15:55:12Z
 - Contact Email: admin@hypesinventory.com
-- Updated At: 2026-12-22T00:55:00.672Z
+- Updated At: 2026-12-29T01:09:31.818Z
 
 ## Products
 
@@ -247,7 +247,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-setting-powder-04-pressed-powder-phofay-matte-setting-powder-35159630348541.webp?v=1775784835
     Price: $13.99 USD
 - [Lip Liner Pencil – PHOFAY Waterproof Long-Lasting Lip Liner](https://hypesinventory.com/products/phofay-lip-liner-pencil-waterproof): Shop lip liner pencil by PHOFAY. Waterproof, long-lasting formula defines, shapes, and contours lips for smooth, precise, and fade-resistant wear.
-  Updated: 2026-12-18T20:07:02Z
+  Updated: 2026-12-25T02:24:02Z
   Vendor: Hypes Inventory
   Product Type: Lip Liner
   Availability: Available
@@ -265,7 +265,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-lip-liner-silver-lip-liner-pencil-waterproof-long-lasting-lip-liner-by-phofay-35159658103037.webp?v=1775784912
     Price: $17.68 USD
   - [Set](https://hypesinventory.com/products/phofay-lip-liner-pencil-waterproof?variant=46260564689149)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-lip-liner-silver-lip-liner-pencil-waterproof-long-lasting-lip-liner-by-phofay-35159659577597.webp?v=1775784912
     Price: $23.99 USD
   - [8Color Set](https://hypesinventory.com/products/phofay-lip-liner-pencil-waterproof?variant=46260564721917)
@@ -331,7 +331,7 @@
     Image: https://cdn.shopify.com/s/files/1/0753/0378/0605/files/hypes-inventory-liquid-blush-pink-liquid-blush-phofay-mousse-lightweight-blush-35159685595389.webp?v=1775784972
     Price: $19.98 USD
 - [Cream and Powder Blush Duo | PHOFAY Buildable Glow](https://hypesinventory.com/products/phofay-cream-and-powder-blush-duo): Shop cream and powder blush duo by PHOFAY. Buildable cream and powder blush delivers a smooth, radiant glow with long-lasting, lightweight coverage in one compact.
-  Updated: 2026-12-21T02:34:36Z
+  Updated: 2026-12-24T10:19:42Z
   Vendor: Hypes Inventory
   Product Type: Blush Duo
   Availability: Available
@@ -2853,7 +2853,7 @@
   Updated: 2026-12-16T17:07:16Z
   Total Products: 15
 - [Flairé Fashion Collection](https://hypesinventory.com/collections/flaire-fashion-collection): Explore Flairé women’s denim, leggings, workout sets and everyday clothing. Browse individual product details and size charts at Hypes Inventory.
-  Updated: 2026-12-16T17:07:16Z
+  Updated: 2026-12-24T15:52:32Z
   Total Products: 39
 - [Health & Beauty](https://hypesinventory.com/collections/health-beauty): Explore health and beauty products at Hypes Inventory. Compare product details, available options and everyday care accessories before choosing your essentials.
   Updated: 2026-12-18T12:23:05Z
@@ -2868,13 +2868,13 @@
   Updated: 2026-12-16T17:07:17Z
   Total Products: 11
 - [Bag Charms for Purses](https://hypesinventory.com/collections/bag-charms-for-purses): Shop bag charms for purses, keychains, and accessories. Cute, trendy, and gift-ready styles to elevate your bags and everyday look.
-  Updated: 2026-12-19T15:35:09Z
+  Updated: 2026-12-27T12:34:35Z
   Total Products: 29
 - [New Fashion Arrivals ✨](https://hypesinventory.com/collections/new-fashion-arrivals): Shop new fashion arrivals featuring trending women’s activewear, accessories, handbags, jewelry, and stylish everyday fashion.
   Updated: 2026-12-19T15:35:09Z
   Total Products: 10
 - [Women’s Activewear Collection](https://hypesinventory.com/collections/womens-activewear): Shop the Women’s Activewear Collection for leggings, workout sets, gym clothing, and stylish activewear designed for comfort.
-  Updated: 2026-12-16T17:07:17Z
+  Updated: 2026-12-24T15:52:32Z
   Total Products: 35
 - [The Bag Edit](https://hypesinventory.com/collections/bag-edit): Shop The Bag Edit for stylish everyday bags, totes, handbags, and crossbody styles made to elevate your outfits with ease.
   Updated: 2026-12-19T23:51:54Z
@@ -2985,7 +2985,7 @@
 ## Policies
 
 - [Privacy Policy](https://hypesinventory.com/policies/privacy-policy)
-  Updated: 2026-12-15T17:25:15Z
+  Updated: 2026-12-26T02:45:00Z
 - [Shipping Policy](https://hypesinventory.com/policies/shipping-policy)
   Updated: 2026-05-18T02:11:11Z
 - [Refund Policy](https://hypesinventory.com/policies/refund-policy)
