@@ -6,19 +6,19 @@
 - Timezone: America/Chicago
 - Created At: 2026-05-28T20:28:03Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-21T01:13:28.690Z
+- Updated At: 2026-12-29T01:27:59.290Z
 
 ## Products
 
 - [Everybody's Home, Nobody's Happy - Exclusive Ghost Vinyl](https://sawyerhill.merchmadeeasy.com/products/everybodys-home-nobodys-happy-exclusive-vinyl): Everybody's Home, Nobody's Happy Exclusive Ghost Vinyl
-  Updated: 2026-12-20T04:37:46Z
+  Updated: 2026-12-28T22:05:37Z
   Vendor: Sawyer Hill
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1019/5501/0928/files/SHEVERYBODY_SHOMEVINYL.png?v=1780324797
   Price: $34.99 USD
 - [Everybody's Home, Nobody's Happy Tee](https://sawyerhill.merchmadeeasy.com/products/everybodys-home-nobodys-happy-tee): Sawyer Hill Album Tee in black with front and back print. 100% cotton, wide collar, relaxed fit tee. Please note this tee is cropped about an inch shorter than standard tees. See size chart for details.
-  Updated: 2026-12-17T02:01:09Z
+  Updated: 2026-12-27T20:42:46Z
   Vendor: Sawyer Hill
   Product Type: T-Shirt
   Availability: Available
@@ -39,7 +39,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Ozark Boy Tee](https://sawyerhill.merchmadeeasy.com/products/ozark-boy-tee): Sawyer Hill Ozark Boy Tee in burgundy with front and back print. 100% cotton, wide collar, relaxed fit tee. Please note this tee is cropped about an inch shorter than standard tees. See size chart for details.
-  Updated: 2026-12-17T02:01:10Z
+  Updated: 2026-12-24T14:23:52Z
   Vendor: Sawyer Hill
   Product Type: T-Shirt
   Availability: Available
@@ -60,7 +60,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Cult Hoodie](https://sawyerhill.merchmadeeasy.com/products/cult-hoodie): Sawyer Hill Cult Hoodie in black with front and back print. 80/20 cotton/recycled polyester
-  Updated: 2026-12-17T13:27:53Z
+  Updated: 2026-12-28T21:44:58Z
   Vendor: Sawyer Hill
   Product Type: Hoodie
   Availability: Available
@@ -81,28 +81,28 @@
     Availability: Available
     Price: $85.00 USD
 - [Enamel Pin Set](https://sawyerhill.merchmadeeasy.com/products/enamel-pin-set): Set of 4 enamel pins on cardstock backing
-  Updated: 2026-12-17T02:01:10Z
+  Updated: 2026-12-28T21:38:26Z
   Vendor: Sawyer Hill
   Product Type: Pin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1019/5501/0928/files/SHPINSET.png?v=1780496844
   Price: $20.00 USD
 - [Album Poster](https://sawyerhill.merchmadeeasy.com/products/album-poster): 17x11" poster
-  Updated: 2026-12-18T22:59:17Z
+  Updated: 2026-12-24T23:14:12Z
   Vendor: Sawyer Hill
   Product Type: Poster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1019/5501/0928/files/SHPOSTER-2.png?v=1780498908
   Price: $10.00 USD
 - [Heartbreak Hysteria - Deluxe Green Vinyl](https://sawyerhill.merchmadeeasy.com/products/heartbreak-hysteria-deluxe-green-vinyl): Heartbreak Hysteria (Deluxe) on Green Vinyl. Mini poster included with each purchase!
-  Updated: 2026-12-20T23:51:05Z
+  Updated: 2026-12-28T21:41:16Z
   Vendor: Sawyer Hill
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1019/5501/0928/files/SHHEARTBREAKHYSTERIAVINYL_9c4eda63-fa1c-4cce-9e87-5ceb4889203b.png?v=1781030342
   Price: $29.98 USD
 - [Heartbreak Hotline Tee](https://sawyerhill.merchmadeeasy.com/products/heartbreak-hotline-tee): Heartbreak Hotline Tee in black with front and back print.
-  Updated: 2026-12-20T22:57:17Z
+  Updated: 2026-12-24T23:14:16Z
   Vendor: Sawyer Hill
   Product Type: T-Shirt
   Availability: Available
@@ -126,7 +126,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Heartbreak Hysteria Tee](https://sawyerhill.merchmadeeasy.com/products/heartbreak-hysteria-tee): Heartbreak Hysteria Tee in black with front print.
-  Updated: 2026-12-17T04:51:13Z
+  Updated: 2026-12-24T23:14:21Z
   Vendor: Sawyer Hill
   Product Type: T-Shirt
   Availability: Available
@@ -147,7 +147,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Campfire Tee](https://sawyerhill.merchmadeeasy.com/products/campfire-tee): Campfire Tee is black with front and back print.
-  Updated: 2026-12-18T22:59:18Z
+  Updated: 2026-12-27T20:42:45Z
   Vendor: Sawyer Hill
   Product Type: T-Shirt
   Availability: Available
@@ -171,7 +171,7 @@
     Availability: Not Available
     Price: $30.00 USD
 - [Floral Baby Tee](https://sawyerhill.merchmadeeasy.com/products/floral-baby-tee): Floral Sawyer Hill Baby Tee in black with front and back print.
-  Updated: 2026-12-17T02:01:13Z
+  Updated: 2026-12-24T23:14:11Z
   Vendor: Sawyer Hill
   Product Type: T-Shirt
   Availability: Available
@@ -189,7 +189,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Teeth Long Sleeve Tee](https://sawyerhill.merchmadeeasy.com/products/teeth-long-sleeve-tee): Sawyer Hill Baby Teeth Long Sleeve Tee in white with front and sleeve print.
-  Updated: 2026-12-17T02:01:13Z
+  Updated: 2026-12-24T23:14:15Z
   Vendor: Sawyer Hill
   Product Type: T-Shirt
   Availability: Available
@@ -209,15 +209,8 @@
   - [2XL](https://sawyerhill.merchmadeeasy.com/products/teeth-long-sleeve-tee?variant=67841837891952)
     Availability: Available
     Price: $40.00 USD
-- [Temporary Tattoo Sheet](https://sawyerhill.merchmadeeasy.com/products/temporary-tattoo-sheet): Sawyer Hill Temporary Tattoo Sheet - includes 4 tattoos
-  Updated: 2026-12-17T02:01:13Z
-  Vendor: Sawyer Hill
-  Product Type: Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1019/5501/0928/files/SHTEMPTATS.png?v=1792697660
-  Price: $5.00 USD
 - [Teeth Tote](https://sawyerhill.merchmadeeasy.com/products/teeth-tote): Sawyer Hill Teeth Tote in black.
-  Updated: 2026-12-17T02:01:14Z
+  Updated: 2026-12-24T23:14:18Z
   Vendor: Sawyer Hill
   Product Type: Accessories
   Availability: Available
@@ -227,28 +220,28 @@
 ## Collections
 
 - [Home page](https://sawyerhill.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-19T12:20:08Z
+  Updated: 2026-12-28T12:17:18Z
   Total Products: 5
 - [Apparel](https://sawyerhill.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-20T12:17:34Z
+  Updated: 2026-12-28T12:17:18Z
   Total Products: 8
 - [Accessories](https://sawyerhill.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-19T12:20:08Z
+  Updated: 2026-12-28T21:30:31Z
   Total Products: 4
 - [Everybody’s Home, Nobody’s Happy](https://sawyerhill.merchmadeeasy.com/collections/everybody-s-home-nobody-s-happy)
-  Updated: 2026-12-20T12:17:34Z
+  Updated: 2026-12-28T12:17:18Z
   Total Products: 8
 - [All](https://sawyerhill.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-20T12:17:34Z
+  Updated: 2026-12-28T21:30:31Z
   Total Products: 17
 - [Music](https://sawyerhill.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-20T12:17:34Z
+  Updated: 2026-12-27T12:18:25Z
   Total Products: 4
 - [From The Archives](https://sawyerhill.merchmadeeasy.com/collections/from-the-archives)
-  Updated: 2026-12-20T12:17:34Z
+  Updated: 2026-12-28T21:30:31Z
   Total Products: 7
 - [30% Off](https://sawyerhill.merchmadeeasy.com/collections/30-off)
-  Updated: 2026-12-20T12:17:34Z
+  Updated: 2026-12-28T21:30:31Z
   Total Products: 11
 
 ## Store Pages
