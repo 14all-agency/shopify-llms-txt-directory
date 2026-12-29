@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2021-01-09T19:52:42Z
 - Contact Email: opartysrl@gmail.com
-- Updated At: 2026-12-22T00:32:45.659Z
+- Updated At: 2026-12-29T00:36:37.053Z
 
 ## Products
 
@@ -127,7 +127,7 @@
   Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/products/Tiktokimgprodotto.jpg?v=1653238314
   Price: 49,90 € EUR
 - [Cornice Photo Booth a tema Linkedin | Oparty.it](https://www.oparty.it/products/cornice-photo-booth-linkedin): Cornici photo booth a tema Business per fotografie divertenti. Ideali per intrattenere gli ospiti durante le feste ed eventi. Pagamento a rate. Spedizione 24h
-  Updated: 2026-12-15T18:54:12Z
+  Updated: 2026-12-23T03:51:54Z
   Vendor: Oparty
   Product Type: Cornici
   Availability: Available
@@ -752,7 +752,7 @@
     Availability: Available
     Price: 162,00 € EUR
 - [Roll-Up Matrimonio Personalizzato 80x200 cm | Oparty](https://www.oparty.it/products/roll-up-matrimonio-personalizzato-80x200-cm): Roll-up matrimonio 80x200 cm personalizzato con nomi e data. Scegli la grafica per accoglienza ospiti, chiesa o auguri agli sposi. Stampa HD e struttura incluse.
-  Updated: 2026-12-21T11:46:52Z
+  Updated: 2026-12-22T06:57:21Z
   Vendor: Oparty
   Product Type: Accessori
   Availability: Available
@@ -770,7 +770,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/roll-up-matrimonio-80x200-auguri-agli-sposi.png?v=1797853536
     Price: 97,00 € EUR
 - [Roll-Up Matrimonio Personalizzato 100x200 cm | Oparty](https://www.oparty.it/products/roll-up-matrimonio-personalizzato-100x200-cm): Roll-up matrimonio 100x200 cm personalizzato con nomi e data. Scegli la grafica per accoglienza ospiti, chiesa o auguri agli sposi. Stampa HD e struttura incluse.
-  Updated: 2026-12-21T11:46:52Z
+  Updated: 2026-12-22T06:57:50Z
   Vendor: Oparty
   Product Type: Accessori
   Availability: Available
@@ -788,7 +788,7 @@
     Image: https://cdn.shopify.com/s/files/1/0526/0424/0034/files/roll-up-matrimonio-100x200-auguri-agli-sposi.png?v=1797853536
     Price: 119,00 € EUR
 - [Roll-Up Matrimonio Personalizzato 200x200 cm | Oparty](https://www.oparty.it/products/roll-up-matrimonio-personalizzato-200x200-cm): Roll-up matrimonio 200x200 cm personalizzato con nomi e data. Scegli la grafica per accoglienza ospiti, chiesa o auguri agli sposi. Stampa HD e struttura incluse.
-  Updated: 2026-12-21T11:46:53Z
+  Updated: 2026-12-22T06:58:10Z
   Vendor: Oparty
   Product Type: Accessori
   Availability: Available
@@ -886,9 +886,9 @@
 ## Policies
 
 - [Privacy Policy](https://www.oparty.it/policies/privacy-policy)
-  Updated: 2026-12-15T16:11:09Z
+  Updated: 2026-12-22T17:12:40Z
 - [Shipping Policy](https://www.oparty.it/policies/shipping-policy)
-  Updated: 2026-12-08T10:20:30Z
+  Updated: 2026-12-22T17:13:41Z
 - [Refund Policy](https://www.oparty.it/policies/refund-policy)
   Updated: 2026-12-08T10:21:16Z
 - [Terms of Service](https://www.oparty.it/policies/terms-of-service)
