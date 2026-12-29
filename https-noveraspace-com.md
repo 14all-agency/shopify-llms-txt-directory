@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-08-06T15:37:20Z
 - Contact Email: phillipsmichelleevelyn12122000@gmail.com
-- Updated At: 2026-12-22T00:18:02.093Z
+- Updated At: 2026-12-29T00:20:28.656Z
 
 ## Products
 
@@ -65,7 +65,7 @@
     Image: https://cdn.shopify.com/s/files/1/1015/9607/0260/files/Smart_Wireless_Charging_Alarm_Clock-Black-52aca6134be66789.webp?v=1791102388
     Price: $79.90 USD
 - [Astronaut Galaxy Star Projector Nebula Light | Novera Space](https://noveraspace.com/products/astronaut-galaxy-projector): Bring the cosmos indoors with Novera Space Astronaut Galaxy Projector. Featuring 360° magnetic rotating head, nebula effects, timer, and remote control.
-  Updated: 2026-12-17T03:59:36Z
+  Updated: 2026-12-26T16:55:06Z
   Vendor: Novera Space
   Product Type: Star Projectors & Night Lights
   Availability: Available
@@ -144,10 +144,10 @@
   Updated: 2026-12-16T18:53:50Z
   Total Products: 1
 - [Moon Lamps](https://noveraspace.com/collections/moon-lamps)
-  Updated: 2026-12-16T18:53:50Z
+  Updated: 2026-12-27T12:34:41Z
   Total Products: 3
 - [All](https://noveraspace.com/collections/all)
-  Updated: 2026-12-16T18:53:50Z
+  Updated: 2026-12-27T12:34:41Z
   Total Products: 9
 
 ## Blogs
@@ -243,22 +243,22 @@
 - [Contact](https://noveraspace.com/pages/contact)
   Updated: 2026-08-06T15:37:23Z
 - [Your Privacy Choices](https://noveraspace.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
-  Updated: 2026-08-06T15:37:25Z
+  Updated: 2026-12-22T16:37:23Z
 - [About Us](https://noveraspace.com/pages/about-us): Reimagining Modern Living Through Light & Innovation Welcome to Novera Space — where innovative technology meets modern home aesthetics. We believe...
   Updated: 2026-10-04T09:15:20Z
 
 ## Policies
 
 - [Privacy Policy](https://noveraspace.com/policies/privacy-policy)
-  Updated: 2026-12-15T21:39:47Z
+  Updated: 2026-12-22T16:37:24Z
 - [Shipping Policy](https://noveraspace.com/policies/shipping-policy)
-  Updated: 2026-11-30T10:13:57Z
+  Updated: 2026-12-22T16:37:11Z
 - [Refund Policy](https://noveraspace.com/policies/refund-policy)
-  Updated: 2026-11-30T10:13:27Z
+  Updated: 2026-12-22T16:37:06Z
 - [Terms of Service](https://noveraspace.com/policies/terms-of-service)
-  Updated: 2026-11-30T10:13:43Z
+  Updated: 2026-12-22T16:38:07Z
 - [Contact Information](https://noveraspace.com/policies/contact-information)
-  Updated: 2026-11-30T10:14:10Z
+  Updated: 2026-12-22T16:38:06Z
 
 ## Optional
 
