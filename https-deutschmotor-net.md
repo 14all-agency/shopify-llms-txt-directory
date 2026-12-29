@@ -6,33 +6,33 @@
 - Timezone: America/Los_Angeles
 - Created At: 2022-02-24T05:22:45Z
 - Contact Email: bmwmb888@gmail.com
-- Updated At: 2026-12-22T01:00:58.892Z
+- Updated At: 2026-12-29T01:01:43.213Z
 
 ## Products
 
 - [W463 Side Panel LED Light Kit for Mercedes G-Class | Deutschmotor](https://deutschmotor.net/products/w463-g-class-side-step-panel-entrance-led-kit-4-units): W463 Side Panel LED Light Kit for Mercedes G-Class by Deutschmotor. LED upgrade kit for Mercedes G-Class. Ships worldwide.
-  Updated: 2026-12-21T04:32:10Z
+  Updated: 2026-12-26T02:43:16Z
   Vendor: Deutschmotor
   Product Type: LED Light
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/products/IMG_20170705_210950.jpg?v=1788411911
   Price: $359.99 USD
 - [W463 Side Panel LED Light Kit for Mercedes G-Class 1987-2017 | Deutschmotor](https://deutschmotor.net/products/w463-side-panelledlight): W463 Side Panel LED Light Kit for Mercedes G-Class 1987-2017 by Deutschmotor. LED upgrade kit for Mercedes G-Class. Ships worldwide.
-  Updated: 2026-12-21T04:32:10Z
+  Updated: 2026-12-26T02:43:15Z
   Vendor: Deutschmotor
   Product Type: LED Light
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/products/IMG_1783.jpg?v=1788412001
   Price: $369.99 USD
 - [W463 Pillar Trim Replacement for Mercedes G-Class | Deutschmotor](https://deutschmotor.net/products/w463-a-b-moulding-trims-g320-g350-g500-g55-g63-all-g-class-model): W463 Pillar Trim Replacement for Mercedes G-Class by Deutschmotor. Ships worldwide.
-  Updated: 2026-12-21T04:32:10Z
+  Updated: 2026-12-26T02:43:17Z
   Vendor: Deutschmotor
   Product Type: Exterior Trim
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/products/20210720_141651.jpg?v=1788412070
   Price: $229.99 USD
 - [1600 GSM Microfiber Car Drying Towel | Deutschmotor](https://deutschmotor.net/products/1600-gsm-super-fast-drying-towels-signature-product-top--on-amazon): 1600 GSM Microfiber Car Drying Towel by Deutschmotor. Fast-drying microfiber towel for streak-free car washing and detailing. Ships worldwide.
-  Updated: 2026-12-21T04:32:10Z
+  Updated: 2026-12-26T02:43:18Z
   Vendor: Deutschmotor
   Product Type: Car Care
   Availability: Available
@@ -44,7 +44,7 @@
     Availability: Available
     Price: $39.99 USD
 - [W463 G63 5-LED DRL Front Headlight Cover Kit for Mercedes G-Class | Deutschmotor](https://deutschmotor.net/products/w463-g63-drl-front-headlight-cover): W463 G63 5-LED DRL Front Headlight Cover Kit for Mercedes G-Class by Deutschmotor. LED upgrade kit for Mercedes G-Class. Ships worldwide.
-  Updated: 2026-12-21T04:32:10Z
+  Updated: 2026-12-26T02:43:17Z
   Vendor: Deutschmotor
   Product Type: LED Light
   Availability: Available
@@ -58,12 +58,12 @@
   - [White](https://deutschmotor.net/products/w463-g63-drl-front-headlight-cover?variant=45917669195829)
     Availability: Available
     Price: $269.99 USD
-- [Outdoor Car Cover for Mercedes W463 G63 G-Class | Deutschmotor](https://deutschmotor.net/products/deutschmotor-w463-mercedes-full-outdoor-car-cover-storage-g320-g500-g350-g63-g65-water-resistant-protect-uv-rays-w464): Outdoor Car Cover for Mercedes W463 G63 G-Class by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:18Z
+- [Outdoor Car Cover for Mercedes W463 G63 G-Class | Deutschmotor](https://deutschmotor.net/products/deutschmotor-w463-mercedes-full-outdoor-car-cover-storage-g320-g500-g350-g63-g65-water-resistant-protect-uv-rays-w464): Outdoor Car Cover for Mercedes W463 G63 G-Class by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:53:48Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/463_31a808bc-ec96-434d-8efc-11db72d8204d.png?v=1788412739
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/deutschmotor-w463-mercedes-full-outdoor-car-cover--6a8640-thumb.jpg?v=1798358390
   - [Black](https://deutschmotor.net/products/deutschmotor-w463-mercedes-full-outdoor-car-cover-storage-g320-g500-g350-g63-g65-water-resistant-protect-uv-rays-w464?variant=42122487758901)
     Availability: Available
     Price: $199.99 USD
@@ -74,14 +74,14 @@
     Availability: Available
     Price: $199.99 USD
   - [silver](https://deutschmotor.net/products/deutschmotor-w463-mercedes-full-outdoor-car-cover-storage-g320-g500-g350-g63-g65-water-resistant-protect-uv-rays-w464?variant=45917642784821)
-    Availability: Not Available
+    Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Lamborghini Urus 2018-2023 | Deutschmotor](https://deutschmotor.net/products/lamborghini-urus-2018-2023-outdoor-car-cover-rain-snow-sun-uv-dust-gust-straps): Outdoor Car Cover for Lamborghini Urus 2018-2023 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:19Z
+- [Outdoor Car Cover for Lamborghini Urus 2018-2023 | Deutschmotor](https://deutschmotor.net/products/lamborghini-urus-2018-2023-outdoor-car-cover-rain-snow-sun-uv-dust-gust-straps): Outdoor Car Cover for Lamborghini Urus 2018-2023 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:13Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_4l6upj4l6upj4l6u.png?v=1788412857
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/lamborghini-urus-2018-2023-outdoor-car-cover-rain--377061-thumb.jpg?v=1798358106
   - [Black](https://deutschmotor.net/products/lamborghini-urus-2018-2023-outdoor-car-cover-rain-snow-sun-uv-dust-gust-straps?variant=42659651452981)
     Availability: Available
     Price: $199.99 USD
@@ -97,12 +97,12 @@
   - [Silver](https://deutschmotor.net/products/lamborghini-urus-2018-2023-outdoor-car-cover-rain-snow-sun-uv-dust-gust-straps?variant=42659651584053)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Ferrari 458 488 | Deutschmotor](https://deutschmotor.net/products/outdoor-all-weather-car-cover-for-ferrari-458-488-italia-protection-sun-uv-dust): Outdoor Car Cover for Ferrari 458 488 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:14Z
+- [Outdoor Car Cover for Ferrari 458 488 | Deutschmotor](https://deutschmotor.net/products/outdoor-all-weather-car-cover-for-ferrari-458-488-italia-protection-sun-uv-dust): Outdoor Car Cover for Ferrari 458 488 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:53:49Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_939s2g939s2g939s.png?v=1788767579
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/outdoor-all-weather-car-cover-for-ferrari-458-488--f03619-thumb.jpg?v=1798357607
   - [Silver](https://deutschmotor.net/products/outdoor-all-weather-car-cover-for-ferrari-458-488-italia-protection-sun-uv-dust?variant=45979442413621)
     Availability: Available
     Price: $199.99 USD
@@ -115,57 +115,72 @@
   - [Green](https://deutschmotor.net/products/outdoor-all-weather-car-cover-for-ferrari-458-488-italia-protection-sun-uv-dust?variant=45979442511925)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Mercedes W207 E-Class E350 E500 E63 2009-2017 | Deutschmotor](https://deutschmotor.net/products/e-coupe-outdoor-e350-e500-car-cover-mercedes-09-17-gust-strap-e-class-e63-w207): Outdoor Car Cover for Mercedes W207 E-Class E350 E500 E63 2009-2017 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships
-  Updated: 2026-12-21T16:42:20Z
+- [Outdoor Car Cover for Mercedes W207 E-Class E350 E500 E63 2009-2017 | Deutschmotor](https://deutschmotor.net/products/e-coupe-outdoor-e350-e500-car-cover-mercedes-09-17-gust-strap-e-class-e63-w207): Outdoor Car Cover for Mercedes W207 E-Class E350 E500 E63 2009-2017 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:07Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/products/w207_1.jpg?v=1788413063
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/e-coupe-outdoor-e350-e500-car-cover-mercedes-09-17-1ee967-thumb.jpg?v=1798358391
   - [Black](https://deutschmotor.net/products/e-coupe-outdoor-e350-e500-car-cover-mercedes-09-17-gust-strap-e-class-e63-w207?variant=42132002209845)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/e-coupe-outdoor-e350-e500-car-cover-mercedes-09-17-gust-strap-e-class-e63-w207?variant=68547865247797)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Mercedes W221 S-Class 2006-2013 | Deutschmotor](https://deutschmotor.net/products/w221-mercedes-car-cover-2006-2013-s-class-water-repellent-protect-car-paint-s500): Outdoor Car Cover for Mercedes W221 S-Class 2006-2013 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:21Z
+  - [Red](https://deutschmotor.net/products/e-coupe-outdoor-e350-e500-car-cover-mercedes-09-17-gust-strap-e-class-e63-w207?variant=68603689762869)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Mercedes W221 S-Class 2006-2013 | Deutschmotor](https://deutschmotor.net/products/w221-mercedes-car-cover-2006-2013-s-class-water-repellent-protect-car-paint-s500): Outdoor Car Cover for Mercedes W221 S-Class 2006-2013 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:53:52Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/products/w221_2.jpg?v=1788413068
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/w221-mercedes-car-cover-2006-2013-s-class-water-re-c4c643-thumb.jpg?v=1798358393
   - [Black](https://deutschmotor.net/products/w221-mercedes-car-cover-2006-2013-s-class-water-repellent-protect-car-paint-s500?variant=42132007223349)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/w221-mercedes-car-cover-2006-2013-s-class-water-repellent-protect-car-paint-s500?variant=68547866558517)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Mercedes W222 S-Class 2014-2026 | Deutschmotor](https://deutschmotor.net/products/w222-mercedes-car-cover-2014-2019-s-class-uv-protect-car-paint-w221-s500): Outdoor Car Cover for Mercedes W222 S-Class 2014-2026 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:38Z
+  - [Red](https://deutschmotor.net/products/w221-mercedes-car-cover-2006-2013-s-class-water-repellent-protect-car-paint-s500?variant=68603690156085)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Mercedes W222 S-Class 2014-2026 | Deutschmotor](https://deutschmotor.net/products/w222-mercedes-car-cover-2014-2019-s-class-uv-protect-car-paint-w221-s500): Outdoor Car Cover for Mercedes W222 S-Class 2014-2026 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:53:59Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_drs27wdrs27wdrs2.png?v=1788413090
-  Price: $199.99 USD
-- [Outdoor Black Car Cover for Range Rover Sport 2005-2013 | Deutschmotor](https://deutschmotor.net/products/range-rover-sport-2005-2013-car-cover-black-protection-rain-dust-paint-l320): Outdoor Black Car Cover for Range Rover Sport 2005-2013 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:38Z
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/w222-mercedes-car-cover-2014-2019-s-class-uv-prote-f5a71c-thumb.jpg?v=1798358394
+  - [Black](https://deutschmotor.net/products/w222-mercedes-car-cover-2014-2019-s-class-uv-protect-car-paint-w221-s500?variant=42132008435765)
+    Availability: Available
+    Price: $199.99 USD
+  - [Red](https://deutschmotor.net/products/w222-mercedes-car-cover-2014-2019-s-class-uv-protect-car-paint-w221-s500?variant=68622326530101)
+    Availability: Available
+    Price: $199.99 USD
+  - [Silver](https://deutschmotor.net/products/w222-mercedes-car-cover-2014-2019-s-class-uv-protect-car-paint-w221-s500?variant=68622326562869)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Land Rover Defender 90 | Deutschmotor](https://deutschmotor.net/products/defender-90-all-weather-protection-cover-water-land-rover-2020-2023-gust-wind): Outdoor Car Cover for Land Rover Defender 90 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:00Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/products/2012_range_rover_sport-green_2.jpg?v=1788413306
-  Price: $199.99 USD
-- [Outdoor Car Cover for Land Rover Defender 90 | Deutschmotor](https://deutschmotor.net/products/defender-90-all-weather-protection-cover-water-land-rover-2020-2023-gust-wind): Outdoor Car Cover for Land Rover Defender 90 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:46Z
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/defender-90-all-weather-protection-cover-water-lan-bddcd4-thumb.jpg?v=1798358395
+  - [Black](https://deutschmotor.net/products/defender-90-all-weather-protection-cover-water-land-rover-2020-2023-gust-wind?variant=42132017905717)
+    Availability: Available
+    Price: $199.99 USD
+  - [Red](https://deutschmotor.net/products/defender-90-all-weather-protection-cover-water-land-rover-2020-2023-gust-wind?variant=68622327447605)
+    Availability: Available
+    Price: $199.99 USD
+  - [Silver](https://deutschmotor.net/products/defender-90-all-weather-protection-cover-water-land-rover-2020-2023-gust-wind?variant=68622327480373)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Land Rover Defender 110 | Deutschmotor](https://deutschmotor.net/products/defender-110-one-ten-all-weather-protection-sun-uv-dust-car-cover-land-rover): Outdoor Car Cover for Land Rover Defender 110 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:00Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_o6n83co6n83co6n8.jpg?v=1788709539
-  Price: $199.99 USD
-- [Outdoor Car Cover for Land Rover Defender 110 | Deutschmotor](https://deutschmotor.net/products/defender-110-one-ten-all-weather-protection-sun-uv-dust-car-cover-land-rover): Outdoor Car Cover for Land Rover Defender 110 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:28Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_5alwpp5alwpp5alw.jpg?v=1788709447
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/defender-110-one-ten-all-weather-protection-sun-uv-5163ff-thumb.jpg?v=1798358398
   - [Black](https://deutschmotor.net/products/defender-110-one-ten-all-weather-protection-sun-uv-dust-car-cover-land-rover?variant=42659364864053)
     Availability: Available
     Price: $199.99 USD
@@ -175,12 +190,15 @@
   - [Green](https://deutschmotor.net/products/defender-110-one-ten-all-weather-protection-sun-uv-dust-car-cover-land-rover?variant=42659364929589)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for GT-R R35 | Deutschmotor](https://deutschmotor.net/products/outdoor-weather-protection-car-cover-for-gtr-r35-skyline-dash-leather-gust-strap): Outdoor Car Cover for GT-R R35 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:33Z
+  - [Silver](https://deutschmotor.net/products/defender-110-one-ten-all-weather-protection-sun-uv-dust-car-cover-land-rover?variant=68622321909813)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for GT-R R35 | Deutschmotor](https://deutschmotor.net/products/outdoor-weather-protection-car-cover-for-gtr-r35-skyline-dash-leather-gust-strap): Outdoor Car Cover for GT-R R35 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:10Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/products/2-r35-02_1.jpg?v=1788413748
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/outdoor-weather-protection-car-cover-for-gtr-r35-s-c9384f-thumb.jpg?v=1798358399
   - [Black](https://deutschmotor.net/products/outdoor-weather-protection-car-cover-for-gtr-r35-skyline-dash-leather-gust-strap?variant=45917642555445)
     Availability: Available
     Price: $199.99 USD
@@ -191,18 +209,26 @@
     Availability: Available
     Price: $199.99 USD
 - [Outdoor Bike Cover for BMW R9T | Deutschmotor](https://deutschmotor.net/products/bmw-r9t-outdoor-bike-cover): Outdoor Bike Cover for BMW R9T by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T04:32:15Z
+  Updated: 2026-12-26T02:43:22Z
   Vendor: Deutschmotor
   Product Type: Motorcycle Cover
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/products/r9t-01_2.jpg?v=1788413880
-  Price: $95.00 USD
-- [Outdoor Car Cover for Bentley Flying Spur 2005-2013 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-bentley-flying-spur-2005-2013-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays): Outdoor Car Cover for Bentley Flying Spur 2005-2013 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:26Z
+  - [Black](https://deutschmotor.net/products/bmw-r9t-outdoor-bike-cover?variant=42152100397109)
+    Availability: Available
+    Price: $95.00 USD
+  - [Red](https://deutschmotor.net/products/bmw-r9t-outdoor-bike-cover?variant=68622328332341)
+    Availability: Available
+    Price: $95.00 USD
+  - [Silver](https://deutschmotor.net/products/bmw-r9t-outdoor-bike-cover?variant=68622328365109)
+    Availability: Available
+    Price: $95.00 USD
+- [Outdoor Car Cover for Bentley Flying Spur 2005-2013 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-bentley-flying-spur-2005-2013-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays): Outdoor Car Cover for Bentley Flying Spur 2005-2013 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:01Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_3p1jmx3p1jmx3p1j.jpg?v=1788765725
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/deutschmotor-bentley-flying-spur-2005-2013-full-si-14b137-thumb.jpg?v=1798358400
   - [Black](https://deutschmotor.net/products/deutschmotor-bentley-flying-spur-2005-2013-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays?variant=45979365113909)
     Availability: Available
     Price: $199.99 USD
@@ -215,49 +241,49 @@
   - [Silver](https://deutschmotor.net/products/deutschmotor-bentley-flying-spur-2005-2013-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays?variant=45979365212213)
     Availability: Available
     Price: $199.99 USD
-- [Indoor Cotton Stretch Showroom Car Cover for Cullinan 2018-2024 | Deutschmotor](https://deutschmotor.net/products/cullinan-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2018-2024): Indoor Cotton stretch Showroom Car Cover for Cullinan 2018-2024 by Deutschmotor. Soft indoor protection against dust and light scratches for showroom and garage stora
-  Updated: 2026-12-21T16:42:42Z
+- [Indoor Cotton Stretch Showroom Car Cover for Cullinan 2018-2024 | Deutschmotor](https://deutschmotor.net/products/cullinan-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2018-2024): Indoor Cotton Stretch Showroom Car Cover for Cullinan 2018-2024 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Ultra light, easy on and off. US$269.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:04Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_f7o20af7o20af7o2.jpg?v=1788756782
-  Price: $289.99 USD
-- [Indoor Cotton Stretch Car Cover for Phantom 2017-2024 | Deutschmotor](https://deutschmotor.net/products/phantom-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2017-2024): Indoor Cotton stretch Car Cover for Phantom 2017-2024 by Deutschmotor. Soft indoor protection against dust and light scratches for showroom and garage storage. Ships
-  Updated: 2026-12-21T16:42:55Z
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/cullinan-satin-indoor-use-car-cover-tailored-made--0dda6c-thumb.jpg?v=1798358402
+  Price: $269.99 USD
+- [Indoor Cotton Stretch Car Cover for Phantom 2017-2024 | Deutschmotor](https://deutschmotor.net/products/phantom-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2017-2024): Indoor Cotton Stretch Car Cover for Phantom 2017-2024 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Ultra light, easy on and off. US$269.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:17Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_rb8mh6rb8mh6rb8m.jpg?v=1788755802
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/phantom-satin-indoor-use-car-cover-tailored-made-s-cfa725-thumb.jpg?v=1798358404
   - [Silver](https://deutschmotor.net/products/phantom-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2017-2024?variant=45979095892021)
     Availability: Available
-    Price: $289.99 USD
+    Price: $269.99 USD
   - [Black](https://deutschmotor.net/products/phantom-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2017-2024?variant=45979095924789)
     Availability: Available
-    Price: $289.99 USD
+    Price: $269.99 USD
   - [Red](https://deutschmotor.net/products/phantom-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2017-2024?variant=45979095957557)
     Availability: Available
-    Price: $289.99 USD
-- [Indoor Cotton Stretch Car Cover for Wraith 2014-2021 | Deutschmotor](https://deutschmotor.net/products/wraith-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2014-2021): Indoor Cotton stretch Car Cover for Wraith 2014-2021 by Deutschmotor. Soft indoor protection against dust and light scratches for showroom and garage storage. Ships w
-  Updated: 2026-12-21T16:42:37Z
+    Price: $269.99 USD
+- [Indoor Cotton Stretch Car Cover for Wraith 2014-2021 | Deutschmotor](https://deutschmotor.net/products/wraith-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2014-2021): Indoor Cotton Stretch Car Cover for Wraith 2014-2021 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Ultra light, easy on and off. US$269.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:09Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_6ozqm16ozqm16ozq.jpg?v=1788757203
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/wraith-satin-indoor-use-car-cover-tailored-made-sn-803b67-thumb.jpg?v=1798358405
   - [Black](https://deutschmotor.net/products/wraith-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2014-2021?variant=45979141865525)
     Availability: Available
-    Price: $289.99 USD
+    Price: $269.99 USD
   - [Silver](https://deutschmotor.net/products/wraith-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2014-2021?variant=45979141898293)
     Availability: Available
-    Price: $289.99 USD
+    Price: $269.99 USD
   - [Red](https://deutschmotor.net/products/wraith-satin-indoor-use-car-cover-tailored-made-snug-fit-with-elastic-2014-2021?variant=45979141931061)
     Availability: Available
-    Price: $289.99 USD
-- [Outdoor Car Cover for Corvette Stingray | Deutschmotor](https://deutschmotor.net/products/corvette-c8-all-weather-protection-sun-uv-dust-car-cover-land-rover-outdoor-exterior-full-size): Outdoor Car Cover for Corvette Stingray by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:37Z
+    Price: $269.99 USD
+- [Outdoor Car Cover for Corvette Stingray | Deutschmotor](https://deutschmotor.net/products/corvette-c8-all-weather-protection-sun-uv-dust-car-cover-land-rover-outdoor-exterior-full-size): Outdoor Car Cover for Corvette Stingray by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:06Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_v3x8zgv3x8zgv3x8.jpg?v=1788766837
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/corvette-c8-all-weather-protection-sun-uv-dust-car-2a787d-thumb.jpg?v=1798358406
   - [C5 1997–2004 / Black](https://deutschmotor.net/products/corvette-c8-all-weather-protection-sun-uv-dust-car-cover-land-rover-outdoor-exterior-full-size?variant=67831959289909)
     Availability: Available
     Price: $199.99 USD
@@ -318,12 +344,24 @@
   - [C8 2020–present / Green](https://deutschmotor.net/products/corvette-c8-all-weather-protection-sun-uv-dust-car-cover-land-rover-outdoor-exterior-full-size?variant=67832049106997)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Land Rover Defender 130 | Deutschmotor](https://deutschmotor.net/products/defender-130-one-ten-all-weather-protection-sun-uv-dust-car-cover-land-rover): Outdoor Car Cover for Land Rover Defender 130 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:36Z
+  - [C5 1997–2004 / Silver](https://deutschmotor.net/products/corvette-c8-all-weather-protection-sun-uv-dust-car-cover-land-rover-outdoor-exterior-full-size?variant=68622348222517)
+    Availability: Available
+    Price: $199.99 USD
+  - [C6 2005–2013 / Silver](https://deutschmotor.net/products/corvette-c8-all-weather-protection-sun-uv-dust-car-cover-land-rover-outdoor-exterior-full-size?variant=68622348255285)
+    Availability: Available
+    Price: $199.99 USD
+  - [C7 2014–2019 / Silver](https://deutschmotor.net/products/corvette-c8-all-weather-protection-sun-uv-dust-car-cover-land-rover-outdoor-exterior-full-size?variant=68622348288053)
+    Availability: Available
+    Price: $199.99 USD
+  - [C8 2020–present / Silver](https://deutschmotor.net/products/corvette-c8-all-weather-protection-sun-uv-dust-car-cover-land-rover-outdoor-exterior-full-size?variant=68622348320821)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Land Rover Defender 130 | Deutschmotor](https://deutschmotor.net/products/defender-130-one-ten-all-weather-protection-sun-uv-dust-car-cover-land-rover): Outdoor Car Cover for Land Rover Defender 130 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:07Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_p9ylzip9ylzip9yl.jpg?v=1788709312
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/defender-130-one-ten-all-weather-protection-sun-uv-9730a8-thumb.jpg?v=1798358408
   - [Black](https://deutschmotor.net/products/defender-130-one-ten-all-weather-protection-sun-uv-dust-car-cover-land-rover?variant=42659365060661)
     Availability: Available
     Price: $199.99 USD
@@ -336,112 +374,123 @@
   - [Blue](https://deutschmotor.net/products/defender-130-one-ten-all-weather-protection-sun-uv-dust-car-cover-land-rover?variant=42659365158965)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Bentley Bentayga 2016-2023 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-bentley-bentayga-2016-2023-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays): Outdoor Car Cover for Bentley Bentayga 2016-2023 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:36Z
+  - [Silver](https://deutschmotor.net/products/defender-130-one-ten-all-weather-protection-sun-uv-dust-car-cover-land-rover?variant=68622322335797)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Bentley Bentayga 2016-2023 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-bentley-bentayga-2016-2023-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays): Outdoor Car Cover for Bentley Bentayga 2016-2023 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:25Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_47t3aw47t3aw47t3.jpg?v=1788766119
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/deutschmotor-bentley-bentayga-2016-2023-full-size--52989d-thumb.jpg?v=1798358410
   - [black](https://deutschmotor.net/products/deutschmotor-bentley-bentayga-2016-2023-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays?variant=42361881821237)
     Availability: Available
     Price: $199.99 USD
   - [red](https://deutschmotor.net/products/deutschmotor-bentley-bentayga-2016-2023-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays?variant=45920482918453)
-    Availability: Not Available
+    Availability: Available
     Price: $199.99 USD
   - [green](https://deutschmotor.net/products/deutschmotor-bentley-bentayga-2016-2023-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays?variant=45920482951221)
-    Availability: Not Available
+    Availability: Available
     Price: $199.99 USD
   - [silver](https://deutschmotor.net/products/deutschmotor-bentley-bentayga-2016-2023-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays?variant=45920482983989)
-    Availability: Not Available
+    Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for R230 SL500 SL600 | Deutschmotor](https://deutschmotor.net/products/r230-sl-class-outdoor-sl500-sl600-sl63-amg-car-cover-mercedes-gust-strap): Outdoor Car Cover for R230 SL500 SL600 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:41Z
+- [Outdoor Car Cover for R230 SL500 SL600 | Deutschmotor](https://deutschmotor.net/products/r230-sl-class-outdoor-sl500-sl600-sl63-amg-car-cover-mercedes-gust-strap): Outdoor Car Cover for R230 SL500 SL600 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:17Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/products/230-1_2.jpg?v=1788414195
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/r230-sl-class-outdoor-sl500-sl600-sl63-amg-car-cov-eb2eb9-thumb.jpg?v=1798358411
   - [Black](https://deutschmotor.net/products/r230-sl-class-outdoor-sl500-sl600-sl63-amg-car-cover-mercedes-gust-strap?variant=42205318742069)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/r230-sl-class-outdoor-sl500-sl600-sl63-amg-car-cover-mercedes-gust-strap?variant=68547867115573)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Mercedes R129 SL | Deutschmotor](https://deutschmotor.net/products/r129-1990-2002-sl-class-outdoor-sl500-sl600-sl63-amg-car-cover-mercedes-gust-strap): Outdoor Car Cover for Mercedes R129 SL by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:35Z
+  - [Red](https://deutschmotor.net/products/r230-sl-class-outdoor-sl500-sl600-sl63-amg-car-cover-mercedes-gust-strap?variant=68603690287157)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Mercedes R129 SL | Deutschmotor](https://deutschmotor.net/products/r129-1990-2002-sl-class-outdoor-sl500-sl600-sl63-amg-car-cover-mercedes-gust-strap): Outdoor Car Cover for Mercedes R129 SL by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:10Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/products/2-r129-white-01_2.png?v=1788414233
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/r129-1990-2002-sl-class-outdoor-sl500-sl600-sl63-a-1647cc-thumb.jpg?v=1798358413
   - [Black](https://deutschmotor.net/products/r129-1990-2002-sl-class-outdoor-sl500-sl600-sl63-amg-car-cover-mercedes-gust-strap?variant=42205319200821)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/r129-1990-2002-sl-class-outdoor-sl500-sl600-sl63-amg-car-cover-mercedes-gust-strap?variant=68547867476021)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Porsche Taycan 2019-2023 | Deutschmotor](https://deutschmotor.net/products/2019-2023-porsche-taycan-outdoor-car-cover-dust-uv-paint-protection-gts-turbo-4s): Outdoor Car Cover for Porsche Taycan 2019-2023 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:42Z
+  - [Red](https://deutschmotor.net/products/r129-1990-2002-sl-class-outdoor-sl500-sl600-sl63-amg-car-cover-mercedes-gust-strap?variant=68603690516533)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Porsche Taycan 2019-2023 | Deutschmotor](https://deutschmotor.net/products/2019-2023-porsche-taycan-outdoor-car-cover-dust-uv-paint-protection-gts-turbo-4s): Outdoor Car Cover for Porsche Taycan 2019-2023 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:10Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/taycan-bk.png?v=1781936413
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/2019-2023-porsche-taycan-outdoor-car-cover-dust-uv-5f4144-thumb.jpg?v=1798359840
   - [Black](https://deutschmotor.net/products/2019-2023-porsche-taycan-outdoor-car-cover-dust-uv-paint-protection-gts-turbo-4s?variant=42205822189621)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/2019-2023-porsche-taycan-outdoor-car-cover-dust-uv-paint-protection-gts-turbo-4s?variant=68547867770933)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Land Rover Defender 110 | Deutschmotor](https://deutschmotor.net/products/defender-110-outdoor-car-cover): Outdoor Car Cover for Land Rover Defender 110 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:40Z
+  - [Red](https://deutschmotor.net/products/2019-2023-porsche-taycan-outdoor-car-cover-dust-uv-paint-protection-gts-turbo-4s?variant=68603690778677)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Range Rover Sport 2005-2013 | Deutschmotor](https://deutschmotor.net/products/range-rover-sport-2005-2013-car-cover-l320-uv-resistant-waterproof-dustproof): Outdoor Car Cover for Range Rover Sport 2005-2013 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:12Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_vtayvsvtayvsvtay.jpg?v=1788709165
-  - [Black](https://deutschmotor.net/products/defender-110-outdoor-car-cover?variant=42659365388341)
-    Availability: Available
-    Price: $199.99 USD
-  - [Red](https://deutschmotor.net/products/defender-110-outdoor-car-cover?variant=42659365421109)
-    Availability: Available
-    Price: $199.99 USD
-  - [Green](https://deutschmotor.net/products/defender-110-outdoor-car-cover?variant=42659365453877)
-    Availability: Available
-    Price: $199.99 USD
-- [Outdoor Car Cover for Range Rover Sport 2005-2013 | Deutschmotor](https://deutschmotor.net/products/range-rover-sport-2005-2013-car-cover-l320-uv-resistant-waterproof-dustproof): Outdoor Car Cover for Range Rover Sport 2005-2013 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:40Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_d25zuid25zuid25z.jpg?v=1788708736
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/range-rover-sport-2005-2013-car-cover-l320-uv-resi-1870b8-thumb.jpg?v=1798358414
   - [Black](https://deutschmotor.net/products/range-rover-sport-2005-2013-car-cover-l320-uv-resistant-waterproof-dustproof?variant=42205827039285)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/range-rover-sport-2005-2013-car-cover-l320-uv-resistant-waterproof-dustproof?variant=68547868295221)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Lamborghini Gallardo 2004-2014 | Deutschmotor](https://deutschmotor.net/products/lamborghini-gallardo-2004-2014-outdoor-car-cover-rain-snow-sun-uv-dust-waterproof): Outdoor Car Cover for Lamborghini Gallardo 2004-2014 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:42Z
+  - [Red](https://deutschmotor.net/products/range-rover-sport-2005-2013-car-cover-l320-uv-resistant-waterproof-dustproof?variant=68603690909749)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Lamborghini Gallardo 2004-2014 | Deutschmotor](https://deutschmotor.net/products/lamborghini-gallardo-2004-2014-outdoor-car-cover-rain-snow-sun-uv-dust-waterproof): Outdoor Car Cover for Lamborghini Gallardo 2004-2014 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:14Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/gallardo_2.jpg?v=1788414832
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/lamborghini-gallardo-2004-2014-outdoor-car-cover-r-8462b5-thumb.jpg?v=1798358108
   - [Black](https://deutschmotor.net/products/lamborghini-gallardo-2004-2014-outdoor-car-cover-rain-snow-sun-uv-dust-waterproof?variant=42230371844149)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/lamborghini-gallardo-2004-2014-outdoor-car-cover-rain-snow-sun-uv-dust-waterproof?variant=68547868622901)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Lamborghini Huracan 2014-2024 | Deutschmotor](https://deutschmotor.net/products/lamborghini-huracan-2014-2024-outdoor-car-cover-rain-snow-sun-uv-dust-waterproof): Outdoor Car Cover for Lamborghini Huracan 2014-2024 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:55Z
+  - [Red](https://deutschmotor.net/products/lamborghini-gallardo-2004-2014-outdoor-car-cover-rain-snow-sun-uv-dust-waterproof?variant=68603691171893)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Lamborghini Huracan 2014-2024 | Deutschmotor](https://deutschmotor.net/products/lamborghini-huracan-2014-2024-outdoor-car-cover-rain-snow-sun-uv-dust-waterproof): Outdoor Car Cover for Lamborghini Huracan 2014-2024 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:15Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/huracan1_2.jpg?v=1788414838
-  Price: $199.99 USD
-- [Outdoor Car Cover for Lamborghini Aventador 2011-2022 | Deutschmotor](https://deutschmotor.net/products/lamborghini-aventador-2011-2022-outdoor-car-cover): Outdoor Car Cover for Lamborghini Aventador 2011-2022 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:44Z
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/lamborghini-huracan-2014-2024-outdoor-car-cover-ra-654e81-thumb.jpg?v=1798358109
+  - [Black](https://deutschmotor.net/products/lamborghini-huracan-2014-2024-outdoor-car-cover-rain-snow-sun-uv-dust-waterproof?variant=42230376464437)
+    Availability: Available
+    Price: $199.99 USD
+  - [Red](https://deutschmotor.net/products/lamborghini-huracan-2014-2024-outdoor-car-cover-rain-snow-sun-uv-dust-waterproof?variant=68622329380917)
+    Availability: Available
+    Price: $199.99 USD
+  - [Silver](https://deutschmotor.net/products/lamborghini-huracan-2014-2024-outdoor-car-cover-rain-snow-sun-uv-dust-waterproof?variant=68622329413685)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Lamborghini Aventador 2011-2022 | Deutschmotor](https://deutschmotor.net/products/lamborghini-aventador-2011-2022-outdoor-car-cover): Outdoor Car Cover for Lamborghini Aventador 2011-2022 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:18Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_3szob43szob43szo.png?v=1788414883
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/lamborghini-aventador-2011-2022-outdoor-car-cover-f4aa8c-thumb.jpg?v=1798358111
   - [Black](https://deutschmotor.net/products/lamborghini-aventador-2011-2022-outdoor-car-cover?variant=45860836278325)
     Availability: Available
     Price: $199.99 USD
@@ -454,12 +503,12 @@
   - [Silver](https://deutschmotor.net/products/lamborghini-aventador-2011-2022-outdoor-car-cover?variant=45860836376629)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Ferrari California | Deutschmotor](https://deutschmotor.net/products/ferrari-california-car-cover): Outdoor Car Cover for Ferrari California by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:44Z
+- [Outdoor Car Cover for Ferrari California | Deutschmotor](https://deutschmotor.net/products/ferrari-california-car-cover): Outdoor Car Cover for Ferrari California by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:19Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/ca_2.jpg?v=1788415015
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/ferrari-california-car-cover-ea8b11-thumb.jpg?v=1798357617
   - [Red](https://deutschmotor.net/products/ferrari-california-car-cover?variant=45860837720117)
     Availability: Available
     Price: $199.99 USD
@@ -469,12 +518,12 @@
   - [Silver](https://deutschmotor.net/products/ferrari-california-car-cover?variant=45860837785653)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Mercedes AMG GTR 2014-2025 | Deutschmotor](https://deutschmotor.net/products/mercedes-car-cover-2014-2025-amg-gt-gtr-gts-deutschmotor): Outdoor Car Cover for Mercedes AMG GTR 2014-2025 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:45Z
+- [Outdoor Car Cover for Mercedes AMG GTR 2014-2025 | Deutschmotor](https://deutschmotor.net/products/mercedes-car-cover-2014-2025-amg-gt-gtr-gts-deutschmotor): Outdoor Car Cover for Mercedes AMG GTR 2014-2025 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:24Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/amg-gt-1920x1080_2.jpg?v=1782629149
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/mercedes-car-cover-2014-2025-amg-gt-gtr-gts-deutsc-b64e56-thumb.jpg?v=1798358416
   - [Silver](https://deutschmotor.net/products/mercedes-car-cover-2014-2025-amg-gt-gtr-gts-deutschmotor?variant=45982632476725)
     Availability: Available
     Price: $199.99 USD
@@ -487,24 +536,27 @@
   - [Green](https://deutschmotor.net/products/mercedes-car-cover-2014-2025-amg-gt-gtr-gts-deutschmotor?variant=45982632575029)
     Availability: Available
     Price: $199.99 USD
-- [Semi-Custom Outdoor Car Cover for Aston Martin DBX | Deutschmotor](https://deutschmotor.net/products/car-cover-for-aston-martin-dbx-black): Semi-Custom Outdoor Car Cover for Aston Martin DBX by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:44Z
+- [Semi-Custom Outdoor Car Cover for Aston Martin DBX | Deutschmotor](https://deutschmotor.net/products/car-cover-for-aston-martin-dbx-black): Semi-Custom Outdoor Car Cover for Aston Martin DBX by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:25Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_p5wew4p5wew4p5we.jpg?v=1788789398
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/car-cover-for-aston-martin-dbx-black-078e09-thumb.jpg?v=1798358417
   - [Black](https://deutschmotor.net/products/car-cover-for-aston-martin-dbx-black?variant=42234896416821)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/car-cover-for-aston-martin-dbx-black?variant=45778087444533)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Aston Martin Vantage S 2018-2026 | Deutschmotor](https://deutschmotor.net/products/aston-martin-vantage-s-2018-2023): Outdoor Car Cover for Aston Martin Vantage S 2018-2026 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:53Z
+  - [Red](https://deutschmotor.net/products/car-cover-for-aston-martin-dbx-black?variant=68603691368501)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Aston Martin Vantage S 2018-2026 | Deutschmotor](https://deutschmotor.net/products/aston-martin-vantage-s-2018-2023): Outdoor Car Cover for Aston Martin Vantage S 2018-2026 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:24Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_nzgjbinzgjbinzgj.jpg?v=1788842804
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/aston-martin-vantage-s-2018-2023-514155-thumb.jpg?v=1798358419
   - [Silver](https://deutschmotor.net/products/aston-martin-vantage-s-2018-2023?variant=45982012538933)
     Availability: Available
     Price: $199.99 USD
@@ -517,19 +569,27 @@
   - [Red](https://deutschmotor.net/products/aston-martin-vantage-s-2018-2023?variant=45982012637237)
     Availability: Available
     Price: $199.99 USD
-- [Indoor Car Cover for Ferrari 458 488 | Deutschmotor](https://deutschmotor.net/products/ferrari-458-488-italia-protection-sun-uv-dust): Indoor Car Cover for Ferrari 458 488 by Deutschmotor. Soft indoor protection against dust and light scratches for showroom and garage storage. Ships worldwid
-  Updated: 2026-12-21T16:42:49Z
+- [Flagship Indoor Fleece Car Cover for Ferrari 458 488 | Deutschmotor](https://deutschmotor.net/products/ferrari-458-488-italia-protection-sun-uv-dust): Flagship Indoor Fleece Car Cover for Ferrari 458 488 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Italian fabric, factory-equivalent quality, super-soft fleece inner. US$349.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:25Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/488-silver-cover-01_2.jpg?v=1788415537
-  Price: $349.99 USD
-- [Outdoor Car Cover for Rolls-Royce Cullinan | Deutschmotor](https://deutschmotor.net/products/cullinan-car-cover): Outdoor Car Cover for Rolls-Royce Cullinan by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:53Z
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/ferrari-458-488-italia-protection-sun-uv-dust-7cdeae-thumb.jpg?v=1798357626
+  - [Black](https://deutschmotor.net/products/ferrari-458-488-italia-protection-sun-uv-dust?variant=42388198752309)
+    Availability: Available
+    Price: $349.99 USD
+  - [Red](https://deutschmotor.net/products/ferrari-458-488-italia-protection-sun-uv-dust?variant=68622401044533)
+    Availability: Available
+    Price: $349.99 USD
+  - [Silver](https://deutschmotor.net/products/ferrari-458-488-italia-protection-sun-uv-dust?variant=68622401077301)
+    Availability: Available
+    Price: $349.99 USD
+- [Outdoor Car Cover for Rolls-Royce Cullinan | Deutschmotor](https://deutschmotor.net/products/cullinan-car-cover): Outdoor Car Cover for Rolls-Royce Cullinan by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:29Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_y63ti1y63ti1y63t.jpg?v=1788756368
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/cullinan-car-cover-1d3d84-thumb.jpg?v=1798358421
   - [Silver](https://deutschmotor.net/products/cullinan-car-cover?variant=45979111653429)
     Availability: Available
     Price: $229.99 USD
@@ -539,24 +599,27 @@
   - [Red](https://deutschmotor.net/products/cullinan-car-cover?variant=45979111718965)
     Availability: Available
     Price: $229.99 USD
-- [Outdoor Car Cover for BMW 3 Series | Deutschmotor](https://deutschmotor.net/products/deutschmotor-bentley-bentayga-2016-2023-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays-1): Outdoor Car Cover for BMW 3 Series by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:53Z
+- [Outdoor Car Cover for BMW 3 Series | Deutschmotor](https://deutschmotor.net/products/deutschmotor-bentley-bentayga-2016-2023-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays-1): Outdoor Car Cover for BMW 3 Series by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:35Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/bmw-5-black_R.png?v=1694688103
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/deutschmotor-bentley-bentayga-2016-2023-full-size--9f1441-thumb.jpg?v=1798358422
   - [Black](https://deutschmotor.net/products/deutschmotor-bentley-bentayga-2016-2023-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays-1?variant=42576093675573)
     Availability: Available
     Price: $149.99 USD
   - [Silver](https://deutschmotor.net/products/deutschmotor-bentley-bentayga-2016-2023-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays-1?variant=42576430858293)
     Availability: Available
     Price: $149.99 USD
-- [Outdoor Car Cover for Mercedes E-Class | Deutschmotor](https://deutschmotor.net/products/semi-custom-full-size-sedan-for-all-mercedes-e-class-all-model-183-195-465-495-cm): Outdoor Car Cover for Mercedes E-Class by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:46Z
+  - [Red](https://deutschmotor.net/products/deutschmotor-bentley-bentayga-2016-2023-full-size-premium-outdoor-car-cover-storage-water-resistant-protect-uv-rays-1?variant=68603691696181)
+    Availability: Available
+    Price: $149.99 USD
+- [Outdoor Car Cover for Mercedes E-Class | Deutschmotor](https://deutschmotor.net/products/semi-custom-full-size-sedan-for-all-mercedes-e-class-all-model-183-195-465-495-cm): Outdoor Car Cover for Mercedes E-Class by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:34Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/medium-size-mbe.png?v=1694682909
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/semi-custom-full-size-sedan-for-all-mercedes-e-cla-a8e305-thumb.jpg?v=1798358424
   - [Silver](https://deutschmotor.net/products/semi-custom-full-size-sedan-for-all-mercedes-e-class-all-model-183-195-465-495-cm?variant=42576099016757)
     Availability: Available
     Price: $199.99 USD
@@ -566,24 +629,27 @@
   - [Red](https://deutschmotor.net/products/semi-custom-full-size-sedan-for-all-mercedes-e-class-all-model-183-195-465-495-cm?variant=45860843225141)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for BMW 5 Series | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-5-6-series-water-resistant-uv-rays-hail-protection-storage-winter-snow): Outdoor Car Cover for BMW 5 Series by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:05Z
+- [Outdoor Car Cover for BMW 5 Series | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-5-6-series-water-resistant-uv-rays-hail-protection-storage-winter-snow): Outdoor Car Cover for BMW 5 Series by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:28Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/bmw-5-black_R_e0701c63-7c8c-4c72-a940-b13320aa7618.png?v=1694688299
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/deutschmotor-for-all-bmw-5-6-series-water-resistan-a4ef7f-thumb.jpg?v=1798358426
   - [Black](https://deutschmotor.net/products/deutschmotor-for-all-bmw-5-6-series-water-resistant-uv-rays-hail-protection-storage-winter-snow?variant=42576223076405)
     Availability: Available
     Price: $149.99 USD
   - [Silver](https://deutschmotor.net/products/deutschmotor-for-all-bmw-5-6-series-water-resistant-uv-rays-hail-protection-storage-winter-snow?variant=42576266559541)
     Availability: Available
     Price: $149.99 USD
-- [Outdoor Car Cover for BMW 7 Series | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-7-series-water-resistant-uv-rays-hail-protection-storage-winter-snow): Outdoor Car Cover for BMW 7 Series by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:37:05Z
+  - [Red](https://deutschmotor.net/products/deutschmotor-for-all-bmw-5-6-series-water-resistant-uv-rays-hail-protection-storage-winter-snow?variant=68603692056629)
+    Availability: Available
+    Price: $149.99 USD
+- [Outdoor Car Cover for BMW 7 Series | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-7-series-water-resistant-uv-rays-hail-protection-storage-winter-snow): Outdoor Car Cover for BMW 7 Series by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:29Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_3bgbf93bgbf93bgb.jpg?v=1788882691
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/deutschmotor-for-all-bmw-7-series-water-resistant--bee429-thumb.jpg?v=1798358427
   - [Black](https://deutschmotor.net/products/deutschmotor-for-all-bmw-7-series-water-resistant-uv-rays-hail-protection-storage-winter-snow?variant=42576225173557)
     Availability: Available
     Price: $199.99 USD
@@ -596,30 +662,30 @@
   - [Green](https://deutschmotor.net/products/deutschmotor-for-all-bmw-7-series-water-resistant-uv-rays-hail-protection-storage-winter-snow?variant=45982887804981)
     Availability: Available
     Price: $199.99 USD
-- [Indoor Cotton Stretch Car Cover for Mercedes W463 G-Class 1990-2024 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-red-w463-mercedes-full-outdoor-car-cover-storage-g320-g500-g350-g63-g65-water-resistant-protect-uv-rays-w464): Indoor Cotton stretch Car Cover for Mercedes W463 G-Class 1990-2024 by Deutschmotor. Soft indoor protection against dust and light scratches for showroom and garage s
-  Updated: 2026-12-21T16:42:57Z
+- [Indoor Cotton Stretch Car Cover for Mercedes W463 G-Class 1990-2024 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-red-w463-mercedes-full-outdoor-car-cover-storage-g320-g500-g350-g63-g65-water-resistant-protect-uv-rays-w464): Indoor Cotton Stretch Car Cover for Mercedes W463 G-Class 1990-2024 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Ultra light, easy on and off. US$269.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:31Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/w463-silver-cover-01_3_4be2ed90-f408-4e23-b6fa-917a6057bf8c.jpg?v=1788416341
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/deutschmotor-red-w463-mercedes-full-outdoor-car-co-b0f30f-thumb.jpg?v=1798358429
   - [Black](https://deutschmotor.net/products/deutschmotor-red-w463-mercedes-full-outdoor-car-cover-storage-g320-g500-g350-g63-g65-water-resistant-protect-uv-rays-w464?variant=42583547379765)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/1-w463-02_2_e56785b8-c5f0-43d2-bea7-86471f1507f4.jpg?v=1788416369
-    Price: $289.99 USD
+    Price: $269.99 USD
   - [Silver](https://deutschmotor.net/products/deutschmotor-red-w463-mercedes-full-outdoor-car-cover-storage-g320-g500-g350-g63-g65-water-resistant-protect-uv-rays-w464?variant=42583547412533)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/w463-silver-cover-01_3.jpg?v=1788416416
-    Price: $289.99 USD
+    Price: $269.99 USD
   - [Red](https://deutschmotor.net/products/deutschmotor-red-w463-mercedes-full-outdoor-car-cover-storage-g320-g500-g350-g63-g65-water-resistant-protect-uv-rays-w464?variant=42583547445301)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/w463-red-cover-01_2_b8fad18e-0c77-42f8-89bf-8f8631d1a1ff.jpg?v=1788416347
-    Price: $289.99 USD
-- [Outdoor Car Cover for Aston Martin DB9 | Deutschmotor](https://deutschmotor.net/products/weather-car-cover-for-aston-martin-vanquish-dust-repellent-dust-rain-hail-snow-protection): Outdoor Car Cover for Aston Martin DB9 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:42:59Z
+    Price: $269.99 USD
+- [Outdoor Car Cover for Aston Martin DB9 | Deutschmotor](https://deutschmotor.net/products/weather-car-cover-for-aston-martin-vanquish-dust-repellent-dust-rain-hail-snow-protection): Outdoor Car Cover for Aston Martin DB9 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:43Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_bd0cywbd0cywbd0c.jpg?v=1788788806
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/weather-car-cover-for-aston-martin-vanquish-dust-r-42cc89-thumb.jpg?v=1798358430
   - [Black](https://deutschmotor.net/products/weather-car-cover-for-aston-martin-vanquish-dust-repellent-dust-rain-hail-snow-protection?variant=45982005985333)
     Availability: Available
     Price: $199.99 USD
@@ -632,12 +698,12 @@
   - [Green](https://deutschmotor.net/products/weather-car-cover-for-aston-martin-vanquish-dust-repellent-dust-rain-hail-snow-protection?variant=45982006083637)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Aston Martin Vanquish | Deutschmotor](https://deutschmotor.net/products/red-weather-car-cover-for-aston-martin-vanquish-dust-repellent-dust-rain-hail-snow-protection): Outdoor Car Cover for Aston Martin Vanquish by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:04Z
+- [Outdoor Car Cover for Aston Martin Vanquish | Deutschmotor](https://deutschmotor.net/products/red-weather-car-cover-for-aston-martin-vanquish-dust-repellent-dust-rain-hail-snow-protection): Outdoor Car Cover for Aston Martin Vanquish by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:34Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_rwpadxrwpadxrwpa.jpg?v=1788843232
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/red-weather-car-cover-for-aston-martin-vanquish-du-917d0f-thumb.jpg?v=1798358432
   - [Silver](https://deutschmotor.net/products/red-weather-car-cover-for-aston-martin-vanquish-dust-repellent-dust-rain-hail-snow-protection?variant=45980036333621)
     Availability: Available
     Price: $199.99 USD
@@ -650,12 +716,12 @@
   - [Green](https://deutschmotor.net/products/red-weather-car-cover-for-aston-martin-vanquish-dust-repellent-dust-rain-hail-snow-protection?variant=45980036431925)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for BMW X5 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x5-x6-series-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom): Outdoor Car Cover for BMW X5 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:09Z
+- [Outdoor Car Cover for BMW X5 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x5-x6-series-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom): Outdoor Car Cover for BMW X5 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:39Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_iquui9iquui9iquu.jpg?v=1788881180
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/deutschmotor-for-all-bmw-x5-x6-series-water-resist-70ee03-thumb.jpg?v=1798358433
   - [Black](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x5-x6-series-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom?variant=42583768891445)
     Availability: Available
     Price: $199.99 USD
@@ -668,24 +734,27 @@
   - [Green](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x5-x6-series-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom?variant=45982858543157)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for BMW X7 - Black | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x7-series-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom): Outdoor Car Cover for BMW X7 - Black by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:06Z
+- [Outdoor Car Cover for BMW X7 - Black | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x7-series-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom): Outdoor Car Cover for BMW X7 - Black by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:36Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/x7_5843ff5a-ea70-4371-99c2-ad991c2de4d3.png?v=1708089533
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/deutschmotor-for-all-bmw-x7-series-water-resistant-def224-thumb.jpg?v=1798358435
   - [Black](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x7-series-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom?variant=42583774560309)
     Availability: Available
     Price: $199.99 USD
   - [Red](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x7-series-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom?variant=42659646341173)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for BMW X3 X4 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x3-series-silver-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom-700-series): Outdoor Car Cover for BMW X3 X4 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:07Z
+  - [Silver](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x7-series-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom?variant=68622323220533)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for BMW X3 X4 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x3-series-silver-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom-700-series): Outdoor Car Cover for BMW X3 X4 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T14:17:55Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_louhwjlouhwjlouh.jpg?v=1788881317
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/deutschmotor-for-all-bmw-x3-series-silver-water-re-35d94e-thumb.jpg?v=1798358436
   - [Black](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x3-series-silver-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom-700-series?variant=42583788847157)
     Availability: Available
     Price: $199.99 USD
@@ -698,12 +767,12 @@
   - [Red](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x3-series-silver-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom-700-series?variant=45982855757877)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for BMW X7 - Silver | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x7-series-silver-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom-700-series): Outdoor Car Cover for BMW X7 - Silver by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:12Z
+- [Outdoor Car Cover for BMW X7 - Silver | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x7-series-silver-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom-700-series): Outdoor Car Cover for BMW X7 - Silver by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:43Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_kn80wskn80wskn80.jpg?v=1788881056
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/deutschmotor-for-all-bmw-x7-series-silver-water-re-b3f841-thumb.jpg?v=1798358438
   - [Black](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x7-series-silver-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom-700-series?variant=42996410646581)
     Availability: Available
     Price: $199.99 USD
@@ -716,61 +785,70 @@
   - [Green](https://deutschmotor.net/products/deutschmotor-for-all-bmw-x7-series-silver-water-resistant-uv-rays-hail-protection-storage-winter-snow-semi-custom-700-series?variant=42996416708661)
     Availability: Available
     Price: $199.99 USD
-- [Indoor Cotton Stretch Showroom Car Cover 5x8m | Deutschmotor](https://deutschmotor.net/products/satin-showroom-revealing-exhibit-car-cover-deutschmotor): Indoor Cotton stretch Showroom Car Cover 5x8m by Deutschmotor. Soft indoor protection against dust and light scratches for showroom and garage storage. Ships worldwid
-  Updated: 2026-12-21T16:43:11Z
+- [Indoor Cotton Stretch Showroom Car Cover 5x8m | Deutschmotor](https://deutschmotor.net/products/satin-showroom-revealing-exhibit-car-cover-deutschmotor): Indoor Cotton Stretch Showroom Car Cover 5x8m by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Ultra light, easy on and off. US$269.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T14:22:24Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/20230706_161412.jpg?v=1788417703
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/media-generation-create-a-new-product-photo-in-0-e1fc48e7-f715-4e3a-96ff-092d37a1ec81.webp?v=1798296003
   Price: $299.99 USD
-- [Heavy-Duty Outdoor Car Cover for Mercedes W463 G-Wagon | Deutschmotor](https://deutschmotor.net/products/w463-mercedes-car-cover): Heavy-Duty Outdoor Car Cover for Mercedes W463 G-Wagon by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:51Z
+- [Heavy-Duty Outdoor Car Cover for Mercedes W463 G-Wagon | Deutschmotor](https://deutschmotor.net/products/w463-mercedes-car-cover): Heavy-Duty Outdoor Car Cover for Mercedes W463 G-Wagon by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:40Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/463_1.png?v=1781672408
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/w463-mercedes-car-cover-61d7bc-thumb.jpg?v=1798358440
   - [Black](https://deutschmotor.net/products/w463-mercedes-car-cover?variant=43008742948917)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/W463_deb70578-c3c2-4782-94a4-061cae128e4f.png?v=1788417833
     Price: $199.99 USD
   - [British Green](https://deutschmotor.net/products/w463-mercedes-car-cover?variant=43008742981685)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/1-w463-02_ae94a1d1-fbf8-449a-8eb3-82f77d79ebe3.jpg?v=1788417838
     Price: $199.99 USD
   - [Red](https://deutschmotor.net/products/w463-mercedes-car-cover?variant=43008743014453)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/w463-red-cover-01_2_1d71f97d-8abb-44a0-a7e2-2d578e5ec4e2.jpg?v=1788417824
     Price: $199.99 USD
-- [Outdoor Car Cover for Lexus LS400 LS430 | Deutschmotor](https://deutschmotor.net/products/lexus-1990-2002-ls400-430-series-black-premium-tailor-made-dust-repellent-dust-rain): Outdoor Car Cover for Lexus LS400 LS430 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:11Z
+  - [Silver](https://deutschmotor.net/products/w463-mercedes-car-cover?variant=68622324367413)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Lexus LS400 LS430 | Deutschmotor](https://deutschmotor.net/products/lexus-1990-2002-ls400-430-series-black-premium-tailor-made-dust-repellent-dust-rain): Outdoor Car Cover for Lexus LS400 LS430 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:55:00Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/lexus-1990-2002-ls400-430-series-black-premium-tailor-made-dust-repellent-dust-rain-clean.jpg?v=1797684823
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/lexus-1990-2002-ls400-430-series-black-premium-tai-1f7cc2-thumb.jpg?v=1798358442
   - [Black](https://deutschmotor.net/products/lexus-1990-2002-ls400-430-series-black-premium-tailor-made-dust-repellent-dust-rain?variant=43011657170997)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/lexus-1990-2002-ls400-430-series-black-premium-tailor-made-dust-repellent-dust-rain?variant=68547872161845)
-    Availability: Not Available
+    Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Continental GT 2011-2023 | Deutschmotor](https://deutschmotor.net/products/continental-gt-car-cover): Outdoor Car Cover for Continental GT 2011-2023 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:16Z
+  - [Red](https://deutschmotor.net/products/lexus-1990-2002-ls400-430-series-black-premium-tailor-made-dust-repellent-dust-rain?variant=68603692220469)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Continental GT 2011-2023 | Deutschmotor](https://deutschmotor.net/products/continental-gt-car-cover): Outdoor Car Cover for Continental GT 2011-2023 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T14:17:55Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_5m34ka5m34ka5m34.jpg?v=1788765725
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/continental-gt-car-cover-2a69c4-thumb.jpg?v=1798358443
   - [Black](https://deutschmotor.net/products/continental-gt-car-cover?variant=43011659104309)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/continental-gt-car-cover?variant=68547868786741)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Mercedes W463 G-Class Short Wheel Base | Deutschmotor](https://deutschmotor.net/products/w463-car-cover): Outdoor Car Cover for Mercedes W463 G-Class Short Wheel Base by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:49Z
+  - [Red](https://deutschmotor.net/products/continental-gt-car-cover?variant=68603692548149)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Mercedes W463 G-Class Short Wheel Base | Deutschmotor](https://deutschmotor.net/products/w463-car-cover): Outdoor Car Cover for Mercedes W463 G-Class Short Wheel Base by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:42Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/w463-swb.png?v=1788418304
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/w463-car-cover-fe500f-thumb.jpg?v=1798358445
   - [Black](https://deutschmotor.net/products/w463-car-cover?variant=43013234458677)
     Availability: Available
     Price: $199.99 USD
@@ -778,14 +856,14 @@
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/w463-car-cover?variant=45860817207349)
-    Availability: Not Available
+    Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Cadillac Escalade SWB LWB | Deutschmotor](https://deutschmotor.net/products/cadillac-esclade-car-cover): Outdoor Car Cover for Cadillac Escalade SWB LWB by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:37:11Z
+- [Outdoor Car Cover for Cadillac Escalade SWB LWB | Deutschmotor](https://deutschmotor.net/products/cadillac-esclade-car-cover): Outdoor Car Cover for Cadillac Escalade SWB LWB by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:46Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/cadillac-esclade-car-cover-clean.jpg?v=1797684685
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/cadillac-esclade-car-cover-40100d-thumb.jpg?v=1798358447
   - [Black / SWB](https://deutschmotor.net/products/cadillac-esclade-car-cover?variant=45980022964277)
     Availability: Available
     Price: $199.99 USD
@@ -798,12 +876,6 @@
   - [Red / LWB](https://deutschmotor.net/products/cadillac-esclade-car-cover?variant=45980023062581)
     Availability: Available
     Price: $199.99 USD
-  - [Green / SWB](https://deutschmotor.net/products/cadillac-esclade-car-cover?variant=45980023095349)
-    Availability: Available
-    Price: $199.99 USD
-  - [Green / LWB](https://deutschmotor.net/products/cadillac-esclade-car-cover?variant=45980023128117)
-    Availability: Available
-    Price: $199.99 USD
   - [Silver / SWB](https://deutschmotor.net/products/cadillac-esclade-car-cover?variant=45980023160885)
     Availability: Available
     Price: $199.99 USD
@@ -811,7 +883,7 @@
     Availability: Available
     Price: $199.99 USD
 - [Car Headrest Pillows for Mercedes Maybach | Deutschmotor](https://deutschmotor.net/products/luxury-car-headrest-pillows): Car Headrest Pillows for Mercedes Maybach by Deutschmotor. Ships worldwide.
-  Updated: 2026-12-21T04:32:25Z
+  Updated: 2026-12-26T02:43:49Z
   Vendor: Deutschmotor
   Product Type: Car Interior
   Availability: Available
@@ -834,27 +906,27 @@
   - [Gray](https://deutschmotor.net/products/luxury-car-headrest-pillows?variant=43861641134133)
     Availability: Available
     Price: $79.99 USD
-- [Indoor Cotton Stretch Car Cover for AMG GT R | Deutschmotor](https://deutschmotor.net/products/amg-gt-r-indoor-car-cover): Indoor Cotton stretch Car Cover for AMG GT R by Deutschmotor. Soft indoor protection against dust and light scratches for showroom and garage storage. Ships worldwide
-  Updated: 2026-12-21T16:43:22Z
+- [Indoor Cotton Stretch Car Cover for AMG GT R | Deutschmotor](https://deutschmotor.net/products/amg-gt-r-indoor-car-cover): Indoor Cotton Stretch Car Cover for AMG GT R by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Ultra light, easy on and off. US$269.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:47Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/amg-gt-1920x1080_2.jpg?v=1782629149
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/amg-gt-r-indoor-car-cover-2a7098-thumb.jpg?v=1798358448
   - [Gray](https://deutschmotor.net/products/amg-gt-r-indoor-car-cover?variant=45982638047285)
     Availability: Available
-    Price: $289.99 USD
+    Price: $269.99 USD
   - [Red](https://deutschmotor.net/products/amg-gt-r-indoor-car-cover?variant=45982638080053)
     Availability: Available
-    Price: $289.99 USD
+    Price: $269.99 USD
   - [Black](https://deutschmotor.net/products/amg-gt-r-indoor-car-cover?variant=45982638112821)
     Availability: Available
-    Price: $289.99 USD
-- [Outdoor Car Cover for Ferrari Roma | Deutschmotor](https://deutschmotor.net/products/ferrari-roma-car-cover): Outdoor Car Cover for Ferrari Roma by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:56Z
+    Price: $269.99 USD
+- [Outdoor Car Cover for Ferrari Roma | Deutschmotor](https://deutschmotor.net/products/ferrari-roma-car-cover): Outdoor Car Cover for Ferrari Roma by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:52Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_jyw49hjyw49hjyw4.png?v=1788767469
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/ferrari-roma-car-cover-4aac72-thumb.jpg?v=1798357639
   - [Black](https://deutschmotor.net/products/ferrari-roma-car-cover?variant=45920488423477)
     Availability: Available
     Price: $199.99 USD
@@ -864,126 +936,126 @@
   - [Silver](https://deutschmotor.net/products/ferrari-roma-car-cover?variant=45920488489013)
     Availability: Available
     Price: $199.99 USD
-- [Convertible Soft Top Car Cover for 911, Boxster, Miata and More | Deutschmotor](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield): Convertible Soft Top Car Cover for 911, Boxster, Miata and More by Deutschmotor. Waterproof soft top protection against rain, sun and dust. Ships worldwide.
-  Updated: 2026-12-21T16:43:20Z
+- [Convertible Soft Top Car Cover for 911, Boxster, Miata and More | Deutschmotor](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield): Convertible Soft Top Car Cover for 911, Boxster, Miata and More by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Ultra light 210D, protects soft top from UV and fading. US$99.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T14:22:30Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_6xjzou6xjzou6xjz.png?v=1784123477
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_kxckctkxckctkxck.png?v=1788419594
   - [911 all / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45771227496501)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [911 all / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45771227529269)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [Boxster all / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45771227562037)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [Boxster all / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45771227594805)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [MX-5 Miata / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45771227627573)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [MX-5 Miata / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45771227660341)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [Z3 Z4 / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45771227693109)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [Z3 Z4 / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45771227725877)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [R129 SL500 / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45799230406709)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [R129 SL500 / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45799230439477)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [AMG R109 GTR roadster / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45799230472245)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [AMG R109 GTR roadster / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45799230505013)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [Vantage roadster / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45799230537781)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [Vantage roadster / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45799230570549)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [MG Cyberster / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45860796334133)
     Availability: Available
-    Price: $139.99 USD
+    Price: $99.99 USD
   - [MG Cyberster / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-ultimate-waterproof-shield?variant=45860796366901)
     Availability: Available
-    Price: $139.99 USD
-- [Convertible Soft Top Half Cover for R129, Mustang, CLE and More | Deutschmotor](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield): Convertible Soft Top Half Cover for R129, Mustang, CLE and More by Deutschmotor. Waterproof soft top protection against rain, sun and dust. Ships worldwide.
-  Updated: 2026-12-21T16:43:28Z
+    Price: $99.99 USD
+- [Convertible Soft Top Half Cover for R129, Mustang, CLE and More | Deutschmotor](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield): Convertible Soft Top Half Cover for R129, Mustang, CLE and More by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Ultra light 210D, protects soft top from UV and fading. US$99.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T14:22:30Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/convertibletop-hero.png?v=1782628948
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/media-generation-create-a-new-product-photo-in-0-5fc4f046-eed0-4173-b60f-3037bda0afd2.webp?v=1798296233
   - [Mercedes SL500/600 (R129) / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45799258554421)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Mercedes SL500/600 (R129) / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45799258587189)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Mercedes SL500/600 (R129) / Red](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=68094484643893)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Mustang cabriolet / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45771633328181)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Mustang cabriolet / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45771633360949)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Mustang cabriolet / Red](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=68094484676661)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Mercedes CLE / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45771633393717)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Mercedes CLE / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45771633426485)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Mercedes CLE / Red](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=68094484709429)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Lexus LC500 / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45771633524789)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Lexus LC500 / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45771633557557)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Lexus LC500 / Red](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=68094484742197)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [A4 A5 cabriolet / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45771633459253)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [A4 A5 cabriolet / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45771633492021)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [A4 A5 cabriolet / Red](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=68094484774965)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Bentley Continental GT / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45771633590325)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Bentley Continental GT / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45771633623093)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [Bentley Continental GT / Red](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=68094484807733)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [BMW 8 series cabriolet / Black](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45799258619957)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [BMW 8 series cabriolet / Silver](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=45799258652725)
     Availability: Available
-    Price: $159.99 USD
+    Price: $99.99 USD
   - [BMW 8 series cabriolet / Red](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=68094484840501)
     Availability: Available
     Price: $159.99 USD
@@ -1032,12 +1104,12 @@
   - [BMW M4 cab / Red](https://deutschmotor.net/products/weather-protection-for-soft-top-best-waterproof-uv-shield?variant=68094485004341)
     Availability: Available
     Price: $159.99 USD
-- [Outdoor Car Cover for Mercedes-Benz AMG Models - Black/Silver | Deutschmotor](https://deutschmotor.net/products/amg-outdoor-car-cover): Outdoor Car Cover for Mercedes-Benz AMG Models - Black/Silver by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldw
-  Updated: 2026-12-21T16:43:28Z
+- [Outdoor Car Cover for Mercedes-Benz AMG Models - Black/Silver | Deutschmotor](https://deutschmotor.net/products/amg-outdoor-car-cover): Outdoor Car Cover for Mercedes-Benz AMG Models - Black/Silver by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T14:22:32Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/amg.png?v=1788856419
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/media-generation-create-a-new-product-photo-in-0-36ab0251-f6b0-465e-9a8e-05f3aeabf199.webp?v=1798295916
   - [A-class / Black](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=45870673461301)
     Availability: Available
     Price: $199.99 USD
@@ -1146,72 +1218,210 @@
   - [GLS / Silver](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=45982369218613)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Mercedes AMG Models | Deutschmotor](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover): Outdoor Car Cover for Mercedes AMG Models by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:33Z
+  - [A-class / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603740848181)
+    Availability: Available
+    Price: $199.99 USD
+  - [B-class / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603740880949)
+    Availability: Available
+    Price: $199.99 USD
+  - [C-class / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603740913717)
+    Availability: Available
+    Price: $199.99 USD
+  - [E-class / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603740946485)
+    Availability: Available
+    Price: $199.99 USD
+  - [G-class / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603740979253)
+    Availability: Available
+    Price: $199.99 USD
+  - [S-class / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603741012021)
+    Availability: Available
+    Price: $199.99 USD
+  - [V-class / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603741044789)
+    Availability: Available
+    Price: $299.99 USD
+  - [GLA / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603741077557)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLC / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603741110325)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLK / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603741143093)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLE / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603741175861)
+    Availability: Available
+    Price: $199.99 USD
+  - [CLE / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603741208629)
+    Availability: Available
+    Price: $199.99 USD
+  - [CLK / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603741241397)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLB / Red](https://deutschmotor.net/products/amg-outdoor-car-cover?variant=68603741274165)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Mercedes AMG Models | Deutschmotor](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover): Outdoor Car Cover for Mercedes AMG Models by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T14:22:33Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/am-06_b8783769-e69b-4859-b594-7a100701c534.png?v=1788419830
-  - [A-class](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640693301)
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/media-generation-create-a-new-product-photo-in-0-18a6d720-d8a9-431a-9ad0-19359b8121c3.webp?v=1798295920
+  - [A-class / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640693301)
     Availability: Available
     Price: $199.99 USD
-  - [B-class](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640726069)
+  - [B-class / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640726069)
     Availability: Available
     Price: $199.99 USD
-  - [C-class](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640758837)
+  - [C-class / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640758837)
     Availability: Available
     Price: $199.99 USD
-  - [E-class](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640791605)
+  - [E-class / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640791605)
     Availability: Available
     Price: $199.99 USD
-  - [S-class](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640824373)
+  - [S-class / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640824373)
     Availability: Available
     Price: $199.99 USD
-  - [V-class](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640857141)
+  - [V-class / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640857141)
     Availability: Available
     Price: $199.99 USD
-  - [GLA](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640889909)
+  - [GLA / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640889909)
     Availability: Available
     Price: $199.99 USD
-  - [GLC](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640922677)
+  - [GLC / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640922677)
     Availability: Available
     Price: $199.99 USD
-  - [GLK](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640955445)
+  - [GLK / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640955445)
     Availability: Available
     Price: $199.99 USD
-  - [GLE](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640988213)
+  - [GLE / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870640988213)
     Availability: Available
     Price: $199.99 USD
-  - [CLE](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870641020981)
+  - [CLE / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870641020981)
     Availability: Available
     Price: $199.99 USD
-  - [CLK](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870641053749)
+  - [CLK / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870641053749)
     Availability: Available
     Price: $199.99 USD
-  - [CL-class](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870641086517)
+  - [CL-class / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870641086517)
     Availability: Available
     Price: $199.99 USD
-  - [G-class](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870683226165)
+  - [G-class / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870683226165)
     Availability: Available
     Price: $199.99 USD
-  - [SLK/SLC](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870727102517)
+  - [SLK/SLC / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870727102517)
     Availability: Available
     Price: $199.99 USD
-  - [SL-class](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870729723957)
+  - [SL-class / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870729723957)
     Availability: Available
     Price: $199.99 USD
-  - [CLS](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870730608693)
+  - [CLS / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870730608693)
     Availability: Available
     Price: $199.99 USD
-  - [GLS](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870732148789)
+  - [GLS / Black](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=45870732148789)
     Availability: Available
     Price: $199.99 USD
-- [Indoor Car Cover for Ferrari 296 | Deutschmotor](https://deutschmotor.net/products/ferrari-296-custom-car-cover): Indoor Car Cover for Ferrari 296 by Deutschmotor. Soft indoor protection against dust and light scratches for showroom and garage storage. Ships worldwide.
-  Updated: 2026-12-21T16:43:29Z
+  - [A-class / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331543605)
+    Availability: Available
+    Price: $199.99 USD
+  - [A-class / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331576373)
+    Availability: Available
+    Price: $199.99 USD
+  - [B-class / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331609141)
+    Availability: Available
+    Price: $199.99 USD
+  - [B-class / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331641909)
+    Availability: Available
+    Price: $199.99 USD
+  - [C-class / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331674677)
+    Availability: Available
+    Price: $199.99 USD
+  - [C-class / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331707445)
+    Availability: Available
+    Price: $199.99 USD
+  - [E-class / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331740213)
+    Availability: Available
+    Price: $199.99 USD
+  - [E-class / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331772981)
+    Availability: Available
+    Price: $199.99 USD
+  - [S-class / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331805749)
+    Availability: Available
+    Price: $199.99 USD
+  - [S-class / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331838517)
+    Availability: Available
+    Price: $199.99 USD
+  - [V-class / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331871285)
+    Availability: Available
+    Price: $199.99 USD
+  - [V-class / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331904053)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLA / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331936821)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLA / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622331969589)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLC / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332002357)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLC / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332035125)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLK / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332067893)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLK / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332100661)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLE / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332133429)
+    Availability: Available
+    Price: $199.99 USD
+  - [GLE / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332166197)
+    Availability: Available
+    Price: $199.99 USD
+  - [CLE / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332198965)
+    Availability: Available
+    Price: $199.99 USD
+  - [CLE / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332231733)
+    Availability: Available
+    Price: $199.99 USD
+  - [CLK / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332264501)
+    Availability: Available
+    Price: $199.99 USD
+  - [CLK / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332297269)
+    Availability: Available
+    Price: $199.99 USD
+  - [CL-class / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332330037)
+    Availability: Available
+    Price: $199.99 USD
+  - [CL-class / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332362805)
+    Availability: Available
+    Price: $199.99 USD
+  - [G-class / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332395573)
+    Availability: Available
+    Price: $199.99 USD
+  - [G-class / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332428341)
+    Availability: Available
+    Price: $199.99 USD
+  - [SLK/SLC / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332461109)
+    Availability: Available
+    Price: $199.99 USD
+  - [SLK/SLC / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332493877)
+    Availability: Available
+    Price: $199.99 USD
+  - [SL-class / Red](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332526645)
+    Availability: Available
+    Price: $199.99 USD
+  - [SL-class / Silver](https://deutschmotor.net/products/for-mercdes-e-class-amg-outdoor-car-cover?variant=68622332559413)
+    Availability: Available
+    Price: $199.99 USD
+- [Flagship Indoor Fleece Car Cover for Ferrari 296 | Deutschmotor](https://deutschmotor.net/products/ferrari-296-custom-car-cover): Flagship Indoor Fleece Car Cover for Ferrari 296 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Italian fabric, factory-equivalent quality, super-soft fleece inner. US$349.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:53Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/ferrari-296-custom-car-cover-clean.jpg?v=1797684879
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/ferrari-296-custom-car-cover-27638b-thumb.jpg?v=1798357651
   - [Black](https://deutschmotor.net/products/ferrari-296-custom-car-cover?variant=45920491733045)
     Availability: Available
     Price: $349.99 USD
@@ -1221,15 +1431,23 @@
   - [Silver](https://deutschmotor.net/products/ferrari-296-custom-car-cover?variant=45920491798581)
     Availability: Available
     Price: $349.99 USD
-- [Outdoor Car Cover for Mercedes W463 | Deutschmotor](https://deutschmotor.net/products/w463-mercedes-car-cover-custom): Outdoor Car Cover for Mercedes W463 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:36:51Z
+- [Outdoor Car Cover for Mercedes W463 | Deutschmotor](https://deutschmotor.net/products/w463-mercedes-car-cover-custom): Outdoor Car Cover for Mercedes W463 by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:50Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/s-l1600_19725a09-7896-47db-a0aa-a45bcdcb7682.webp?v=1788420259
-  Price: $199.99 USD
-- [Outdoor Car Cover for Ferrari 458, 488, California, Roma and More | Deutschmotor](https://deutschmotor.net/products/ferrari-custom-car-cover): Outdoor Car Cover for Ferrari 458, 488, California, Roma and More by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships wo
-  Updated: 2026-12-21T16:43:28Z
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/w463-mercedes-car-cover-custom-fc20df-thumb.jpg?v=1798358449
+  - [Black](https://deutschmotor.net/products/w463-mercedes-car-cover-custom?variant=45913744244789)
+    Availability: Available
+    Price: $199.99 USD
+  - [Red](https://deutschmotor.net/products/w463-mercedes-car-cover-custom?variant=68622330429493)
+    Availability: Available
+    Price: $199.99 USD
+  - [Silver](https://deutschmotor.net/products/w463-mercedes-car-cover-custom?variant=68622330462261)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Ferrari 458, 488, California, Roma and More | Deutschmotor](https://deutschmotor.net/products/ferrari-custom-car-cover): Outdoor Car Cover for Ferrari 458, 488, California, Roma and More by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T14:22:39Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
@@ -1325,7 +1543,7 @@
     Availability: Available
     Price: $199.99 USD
 - [W463 DRL LED Front-End Light Kit for Mercedes G-Wagen | Deutschmotor](https://deutschmotor.net/products/w463-drl-led-light): W463 DRL LED Front-End Light Kit for Mercedes G-Wagen by Deutschmotor. LED upgrade kit for Mercedes G-Class. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:43:56Z
   Vendor: Deutschmotor
   Product Type: LED Light
   Availability: Available
@@ -1340,42 +1558,42 @@
     Availability: Available
     Price: $359.99 USD
 - [W463 Side LED Panel Lights for Mercedes G-Class | Deutschmotor](https://deutschmotor.net/products/w463-side-led-panel): W463 Side LED Panel Lights for Mercedes G-Class by Deutschmotor. LED upgrade kit for Mercedes G-Class. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:43:57Z
   Vendor: Deutschmotor
   Product Type: LED Light
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/s-l1600_6159a440-d794-464b-a511-e55eb79391a9.webp?v=1788420563
   Price: $350.00 USD
 - [AMG Black Series Wall Art 30x40cm | Deutschmotor](https://deutschmotor.net/products/amg-black-series-wall-art): AMG Black Series Wall Art 30x40cm by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T16:33:03Z
+  Updated: 2026-12-26T02:43:58Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01y3fRTs1hHvbx3F3JH__397424253.png_q50.jpg_cf317d6f-c660-40f2-8f6a-771b30589edd.webp?v=1788420642
   Price: $139.99 USD
 - [Porsche 911 Wall Decor A4 | Deutschmotor](https://deutschmotor.net/products/porsche-wall-decor-911): Porsche 911 Wall Decor A4 by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T21:56:51Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015AH7Gu1hHvWzWm8QS__397424253.webp?v=1788420664
   Price: $139.99 USD
 - [Ferrari F40 Framed Display Shadow Box 15.2x20.3cm | Deutschmotor](https://deutschmotor.net/products/ferrari-f40-supercar-framed-display-shadow-box-15-2x20-3cm): Ferrari F40 Framed Display Shadow Box 15.2x20.3cm by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:43:58Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01Q7ANTq1hHvYGyDzvC_hdr___397424253.heic_q50.jpg_072aab2f-53c2-452a-b5f1-50adae063573.webp?v=1788478515
   Price: $139.99 USD
 - [BMW M3 Evolution Framed Wall Art 30.5x40.6cm | Deutschmotor](https://deutschmotor.net/products/bmw-m3-evolution-dashboard-framed-wall-art-30-5x40-6cm): BMW M3 Evolution Framed Wall Art 30.5x40.6cm by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:43:58Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01KVULgT1hHvY3GUd4G_hdr___397424253.jpg?v=1788420737
   Price: $159.99 USD
 - [Miniature Forged Wheel Ornament | Deutschmotor](https://deutschmotor.net/products/forged-wheel-model-miniature-desk-ornament-display-ccbl2): Miniature Forged Wheel Ornament by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:00Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
@@ -1477,7 +1695,7 @@
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01ltDt9B1l32jyTONbt__85164762.webp?v=1788420986
     Price: $119.99 USD
 - [Porsche Car Model Wall Key Hook Rack | Deutschmotor](https://deutschmotor.net/products/porsche-car-model-wall-key-hook-storage-rack-55879): Porsche Car Model Wall Key Hook Rack by Deutschmotor. Automotive key hook display and storage rack. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:00Z
   Vendor: Deutschmotor
   Product Type: Key Hook
   Availability: Available
@@ -1495,14 +1713,14 @@
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01dobaee1w30wjp7rpT_crop_0_56_3060_3060___2217831086251.webp?v=1788421048
     Price: $99.99 USD
 - [Lamborghini Car Model Wall Key Hook Rack | Deutschmotor](https://deutschmotor.net/products/car-model-wall-key-hook-storage-rack-5587): Lamborghini Car Model Wall Key Hook Rack by Deutschmotor. Automotive key hook display and storage rack. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:02Z
   Vendor: Deutschmotor
   Product Type: Key Hook
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01tmLYxT1w30wsNpqpO_crop_0_510_3060_3060___2217831086251.webp?v=1788699189
   Price: $99.99 USD
 - [Porsche 911 GT2 RS Shadow Box Display | Deutschmotor](https://deutschmotor.net/products/porsche-911-gt2rs-framed-display-shadow-box-15-2x20-3cm): Porsche 911 GT2 RS Shadow Box Display by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:02Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
@@ -1520,63 +1738,63 @@
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01TFCoNf1hHvXeiPPLh_hdr___397424253.jpg?v=1788421155
     Price: $199.00 USD
 - [Ferrari Supercar Framed Wall Art 30x40cm | Deutschmotor](https://deutschmotor.net/products/ferrari-classic-supercar-framed-wall-art-display-30x40cm): Ferrari Supercar Framed Wall Art 30x40cm by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:04Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01qq9Nec1hHvbvo5YUW__397424253.webp?v=1788699212
   Price: $139.99 USD
 - [Porsche Supercar Dial Framed Wall Art 30x20cm | Deutschmotor](https://deutschmotor.net/products/porsche-classic-supercar-dial-framed-wall-art-display-30x20cm): Porsche Supercar Dial Framed Wall Art 30x20cm by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:03Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN011PatbV1hHvbwp1aeu_hdr___397424253.jpg?v=1788421222
   Price: $139.99 USD
 - [Porsche 911 Dashboard Wall Art 30.5x40.6cm | Deutschmotor](https://deutschmotor.net/products/porsche-911-evolution-dashboard-framed-wall-art-30-5x40-6cm): Porsche 911 Dashboard Wall Art 30.5x40.6cm by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:03Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01bLQGgL1hHvYWJw5SV__397424253.webp?v=1788698770
   Price: $139.99 USD
 - [Ferrari LaFerrari Wall Art Display 15x20cm | Deutschmotor](https://deutschmotor.net/products/ferrari-laferrari-supercar-framed-wall-art-display-15x20cm): Ferrari LaFerrari Wall Art Display 15x20cm by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:05Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01ZpfY031hHvbT9yPAw__397424253.png?v=1788698890
   Price: $139.00 USD
 - [Porsche 918 Spyder Wall Art 15x20cm | Deutschmotor](https://deutschmotor.net/products/porsche-918-spyder-supercar-framed-wall-art-display-15x20cm): Porsche 918 Spyder Wall Art 15x20cm by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:05Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01GuAVRq1hHvZPqVygv_hdr_livephoto___397424253.jpg?v=1788421349
   Price: $139.99 USD
 - [Porsche 911 Turbo S Wall Art 30x20cm | Deutschmotor](https://deutschmotor.net/products/porsche-911-turbo-s-evolution-framed-wall-art-display-30x20cm): Porsche 911 Turbo S Wall Art 30x20cm by Deutschmotor. Automotive wall art and decor for garage, office and home. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:05Z
   Vendor: Deutschmotor
   Product Type: Wall Decor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01sxC1DP1hHvc4etdpN__397424253.webp?v=1788699615
   Price: $139.00 USD
 - [Rotating Car Display Stand 1:64 Scale | Deutschmotor](https://deutschmotor.net/products/rotating-car-model-display-stand-1-64-scale): Rotating Car Display Stand 1:64 Scale by Deutschmotor. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:06Z
   Vendor: Deutschmotor
   Product Type: Display Stand
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01sUBEYY1LGcujTdXY2__2207390001272.webp?v=1788745715
   Price: $189.99 USD
 - [Rotating Car Model Display Stand 1:64 Scale | Deutschmotor](https://deutschmotor.net/products/rotating-car-model-display-stand): Rotating Car Model Display Stand 1:64 Scale by Deutschmotor. Ships worldwide.
-  Updated: 2026-12-21T04:32:32Z
+  Updated: 2026-12-26T02:44:07Z
   Vendor: Deutschmotor
   Product Type: Display Stand
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01rTbqrw1LGcwSeG7t7_crop_0_213_1280_1280___2207390001272.webp?v=1788779473
   Price: $199.99 USD
 - [Ferrari 488 Pista Key Hook Display | Deutschmotor](https://deutschmotor.net/products/ferrari-488-pista-tachometer-interactive-key-hook-display): Ferrari 488 Pista Key Hook Display by Deutschmotor. Automotive key hook display and storage rack. Ships worldwide.
-  Updated: 2026-12-21T04:32:30Z
+  Updated: 2026-12-26T02:44:07Z
   Vendor: Deutschmotor
   Product Type: Key Hook
   Availability: Available
@@ -1590,7 +1808,7 @@
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01Ss2Mq61LGcrwS9lRc__2207390001272.jpg_799efbe9-58f7-4262-8a2a-4cde0d8f3776.webp?v=1788421604
     Price: $79.99 USD
 - [Porsche 911 GT3 RS Tachometer Key Hook Display | Deutschmotor](https://deutschmotor.net/products/porsche-911-gt3-rs-tachometer-interactive-key-hook-display): Porsche 911 GT3 RS Tachometer Key Hook Display by Deutschmotor. Automotive key hook display and storage rack. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:08Z
   Vendor: Deutschmotor
   Product Type: Key Hook
   Availability: Available
@@ -1612,7 +1830,7 @@
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01x6EKLD1LGcrZGo1H0__2207390001272.webp?v=1788421663
     Price: $79.99 USD
 - [BMW 3 Series Tachometer Key Hook Display | Deutschmotor](https://deutschmotor.net/products/bmw-3-series-tachometer-interactive-key-hook-display): BMW 3 Series Tachometer Key Hook Display by Deutschmotor. Automotive key hook display and storage rack. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:09Z
   Vendor: Deutschmotor
   Product Type: Key Hook
   Availability: Available
@@ -1626,7 +1844,7 @@
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01K1PKk21LGcqqe38t2__2207390001272.jpg_69a13f4e-fd9c-44b8-9864-4a1be4ac3566.webp?v=1788421716
     Price: $79.99 USD
 - [Exhaust Tips for Porsche Cayenne | Deutschmotor](https://deutschmotor.net/products/porsche-cayenne-quad-sport-exhaust-tailpipe-upgrade-tips): Exhaust Tips for Porsche Cayenne by Deutschmotor. Stainless steel exhaust tip upgrade. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:08Z
   Vendor: Deutschmotor
   Product Type: Exhaust Tips
   Availability: Available
@@ -1720,7 +1938,7 @@
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01VetyY01n7HZ8m73jZ__1734795042.webp?v=1788710245
     Price: $899.99 USD
 - [Exhaust Upgrade for Porsche 911 | Deutschmotor](https://deutschmotor.net/products/porsche-911-quad-sport-exhaust-tailpipe-upgrade-tips): Exhaust Upgrade for Porsche 911 by Deutschmotor. Stainless steel exhaust tip upgrade. Ships worldwide.
-  Updated: 2026-12-21T04:32:31Z
+  Updated: 2026-12-26T02:44:10Z
   Vendor: Deutschmotor
   Product Type: Exhaust Tips
   Availability: Available
@@ -1749,36 +1967,42 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN01MiQl3H1roZVCLNmCL__651095678.webp?v=1788421916
     Price: $699.99 USD
-- [Outdoor Car Cover for Range Rover Evoque | Deutschmotor](https://deutschmotor.net/products/for-all-evoque): Outdoor Car Cover for Range Rover Evoque by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:32Z
+- [Outdoor Car Cover for Range Rover Evoque | Deutschmotor](https://deutschmotor.net/products/for-all-evoque): Outdoor Car Cover for Range Rover Evoque by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:49Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_w98iq2w98iq2w98i.jpg?v=1788708176
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/for-all-evoque-806aee-thumb.jpg?v=1798358451
   - [Black](https://deutschmotor.net/products/for-all-evoque?variant=45978191102005)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/for-all-evoque?variant=45978191134773)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Range Rover Velar | Deutschmotor](https://deutschmotor.net/products/for-all-velar): Outdoor Car Cover for Range Rover Velar by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:45Z
+  - [Red](https://deutschmotor.net/products/for-all-evoque?variant=68603739766837)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Range Rover Velar | Deutschmotor](https://deutschmotor.net/products/for-all-velar): Outdoor Car Cover for Range Rover Velar by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:53Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_74cq4h74cq4h74cq.jpg?v=1788710436
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/for-all-velar-0512af-thumb.jpg?v=1798358520
   - [Black](https://deutschmotor.net/products/for-all-velar?variant=45978239729717)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/for-all-velar?variant=45978239762485)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Range Rover SWB LWB | Deutschmotor](https://deutschmotor.net/products/range-rover-flagship): Outdoor Car Cover for Range Rover SWB LWB by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:39Z
+  - [Red](https://deutschmotor.net/products/for-all-velar?variant=68603739897909)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Range Rover SWB LWB | Deutschmotor](https://deutschmotor.net/products/range-rover-flagship): Outdoor Car Cover for Range Rover SWB LWB by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:55:04Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_ic8355ic8355ic83.jpg?v=1788708571
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/media-generation-recreate-this-exact-product-ph-0-428aabfa-bee2-42b4-a563-e4ab6d174366.webp?v=1798287119
   - [Black / LWB](https://deutschmotor.net/products/range-rover-flagship?variant=45978179272757)
     Availability: Available
     Price: $229.99 USD
@@ -1791,647 +2015,217 @@
   - [Silver / SWB](https://deutschmotor.net/products/range-rover-flagship?variant=45978179371061)
     Availability: Available
     Price: $229.99 USD
-- [Outdoor Car Cover for Range Rover Sport | Deutschmotor](https://deutschmotor.net/products/range-rover-sport): Outdoor Car Cover for Range Rover Sport by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:37:21Z
+  - [Red / LWB](https://deutschmotor.net/products/range-rover-flagship?variant=68603740651573)
+    Availability: Available
+    Price: $229.99 USD
+  - [Red / SWB](https://deutschmotor.net/products/range-rover-flagship?variant=68603740684341)
+    Availability: Available
+    Price: $229.99 USD
+- [Outdoor Car Cover for Range Rover Sport | Deutschmotor](https://deutschmotor.net/products/range-rover-sport): Outdoor Car Cover for Range Rover Sport by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:58Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_f9um4sf9um4sf9um.jpg?v=1789455679
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/range-rover-sport-b0c5e6-thumb.jpg?v=1798358522
   - [Black](https://deutschmotor.net/products/range-rover-sport?variant=45978183204917)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/range-rover-sport?variant=45978183237685)
     Availability: Available
     Price: $199.99 USD
-- [Outdoor Car Cover for Land Rover Discovery | Deutschmotor](https://deutschmotor.net/products/land-rover-discovery): Outdoor Car Cover for Land Rover Discovery by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:39Z
+  - [Red](https://deutschmotor.net/products/range-rover-sport?variant=68603740028981)
+    Availability: Available
+    Price: $199.99 USD
+- [Outdoor Car Cover for Land Rover Discovery | Deutschmotor](https://deutschmotor.net/products/land-rover-discovery): Outdoor Car Cover for Land Rover Discovery by Deutschmotor. Tailored-made fit with mirror pockets and elastic hem. Heavy-duty 410D Oxford nylon, soft inside and out, wheel straps. US$199.99, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:54:56Z
   Vendor: Deutschmotor
   Product Type: Car Cover
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_myfg76myfg76myfg.jpg?v=1788709002
+  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/land-rover-discovery-c019bf-thumb.jpg?v=1798358524
   - [Black](https://deutschmotor.net/products/land-rover-discovery?variant=45978206208053)
     Availability: Available
     Price: $199.99 USD
   - [Silver](https://deutschmotor.net/products/land-rover-discovery?variant=45978206240821)
     Availability: Available
     Price: $199.99 USD
-- [Indoor Car Cover for Ferrari Models | Deutschmotor](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy): Indoor Car Cover for Ferrari Models by Deutschmotor. Soft indoor protection against dust and light scratches for showroom and garage storage. Ships worldwide
-  Updated: 2026-12-21T16:43:40Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_h89n7ih89n7ih89n.jpg?v=1789642162
-  - [Black / F430](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061264949)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / 599](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061297717)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / California](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061330485)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / 458](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061363253)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / FF](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061396021)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / F12](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061428789)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / 488](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061494325)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / GTC4Lusso](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061527093)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / 812](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061559861)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / Portofino](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061592629)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / F8](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061625397)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / Roma](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061658165)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / SF90](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061690933)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / 296](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061723701)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / Purosangue](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061756469)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / 12Cilindri](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061789237)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / F80](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061822005)
-    Availability: Available
-    Price: $349.99 USD
-  - [Black / Icona](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982061854773)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / F430](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062247989)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / 599](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062280757)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / California](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062313525)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / 458](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062346293)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / FF](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062379061)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / F12](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062411829)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / 488](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062477365)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / GTC4Lusso](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062510133)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / 812](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062542901)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / Portofino](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062575669)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / F8](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062608437)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / Roma](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062641205)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / SF90](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062673973)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / 296](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062706741)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / Purosangue](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062739509)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / 12Cilindri](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062772277)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / F80](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062805045)
-    Availability: Available
-    Price: $349.99 USD
-  - [Red / Icona](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982062837813)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / F430](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063231029)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 599](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063263797)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / California](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063296565)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 458](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063329333)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / FF](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063362101)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / F12](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063394869)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 488](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063460405)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / GTC4Lusso](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063493173)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 812](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063525941)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / Portofino](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063558709)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / F8](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063591477)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / Roma](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063624245)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / SF90](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063657013)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 296](https://deutschmotor.net/products/ferrari-custom-car-cover-ultimate-indoor-protection-for-your-luxury-vehicle-copy?variant=45982063689781)
-    Availability: Available
-    Price: $349.99 USD
-- [Outdoor Car Cover for GLS Maybach | Deutschmotor](https://deutschmotor.net/products/for-mercedes-gls-maybach): Outdoor Car Cover for GLS Maybach by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:40Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/for-mercedes-gls-maybach-clean.jpg?v=1797684917
-  - [Black](https://deutschmotor.net/products/for-mercedes-gls-maybach?variant=45982648631349)
+  - [Red](https://deutschmotor.net/products/land-rover-discovery?variant=68603740422197)
     Availability: Available
     Price: $199.99 USD
-  - [British Green](https://deutschmotor.net/products/for-mercedes-gls-maybach?variant=45982648664117)
-    Availability: Available
-    Price: $199.99 USD
-  - [Red](https://deutschmotor.net/products/for-mercedes-gls-maybach?variant=45982648696885)
-    Availability: Available
-    Price: $199.99 USD
-  - [silver](https://deutschmotor.net/products/for-mercedes-gls-maybach?variant=45982648729653)
-    Availability: Available
-    Price: $199.99 USD
-- [Indoor Car Cover for Mercedes-Benz GLS | Deutschmotor](https://deutschmotor.net/products/ultimate-protection-with-the-gls-outdoor-car-cover-copy): Indoor Car Cover for Mercedes-Benz GLS by Deutschmotor. Soft indoor protection against dust and light scratches for showroom and garage storage. Ships worldw
-  Updated: 2026-12-21T16:43:43Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/ultimate-protection-with-the-gls-outdoor-car-cover-copy-clean.jpg?v=1797684932
-  - [Black](https://deutschmotor.net/products/ultimate-protection-with-the-gls-outdoor-car-cover-copy?variant=45982654005301)
-    Availability: Available
-    Price: $289.99 USD
-  - [British Green](https://deutschmotor.net/products/ultimate-protection-with-the-gls-outdoor-car-cover-copy?variant=45982654038069)
-    Availability: Available
-    Price: $289.99 USD
-  - [Red](https://deutschmotor.net/products/ultimate-protection-with-the-gls-outdoor-car-cover-copy?variant=45982654070837)
-    Availability: Available
-    Price: $289.99 USD
-  - [silver](https://deutschmotor.net/products/ultimate-protection-with-the-gls-outdoor-car-cover-copy?variant=45982654103605)
-    Availability: Not Available
-    Price: $289.99 USD
-- [Outdoor Car Cover for BMW 1-7 Series and X1-X7 | Deutschmotor](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover): Outdoor Car Cover for BMW 1-7 Series and X1-X7 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:43Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-  - [BMW X1 / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982811619381)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW X1 / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982811652149)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW X2 / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982811684917)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW X2 / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982811717685)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW X3 Standard Wheelbase (2018-2023) / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982811750453)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW X3 Standard Wheelbase (2018-2023) / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982811783221)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW X4 / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982811881525)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW X4 / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982811914293)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW X5 Standard Wheelbase / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982811947061)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW X5 Standard Wheelbase / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982811979829)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW X6 / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812078133)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW X6 / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812110901)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW X7 / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812143669)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW X7 / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812176437)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW 1 Series / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812209205)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW 1 Series / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812241973)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW 3 Series / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812274741)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW 3 Series / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812307509)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW 4 Series / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812405813)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW 4 Series / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812438581)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW 5 Series / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812471349)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW 5 Series / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812504117)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW 6 Series / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812667957)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW 6 Series / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812700725)
-    Availability: Available
-    Price: $249.99 USD
-  - [BMW 7 Series / Silver [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812733493)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/O1CN015fKao21ss4OEexcnt__2216394805821.jpg_f51de1fe-740c-4c55-bd7f-5501b30a5470.webp?v=1789659746
-    Price: $249.99 USD
-  - [BMW 7 Series / Black [14-Point Buckle Upgrade] Fleece-Lined Oxford](https://deutschmotor.net/products/bmw-1-3-4-5-6-7-series-x1-x7-all-weather-car-cover?variant=45982812766261)
-    Availability: Available
-    Price: $249.99 USD
-- [Outdoor Car Cover for BMW M3 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m3-series-water-resistant-uv-rays-protection-storage-winter-snow-copy): Outdoor Car Cover for BMW M3 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:43Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_wgo8o3wgo8o3wgo8.jpg?v=1788881944
-  - [Black](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m3-series-water-resistant-uv-rays-protection-storage-winter-snow-copy?variant=45982863228981)
-    Availability: Available
-    Price: $199.99 USD
-  - [Silver](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m3-series-water-resistant-uv-rays-protection-storage-winter-snow-copy?variant=45982863261749)
-    Availability: Available
-    Price: $199.99 USD
-  - [Green](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m3-series-water-resistant-uv-rays-protection-storage-winter-snow-copy?variant=45982863294517)
-    Availability: Available
-    Price: $199.99 USD
-  - [Red](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m3-series-water-resistant-uv-rays-protection-storage-winter-snow-copy?variant=45982863327285)
-    Availability: Available
-    Price: $199.99 USD
-- [Outdoor Car Cover for BMW M5 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m3-series-water-resistant-uv-rays-protection-storage-all-weather-copy): Outdoor Car Cover for BMW M5 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:46Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_xpi3gvxpi3gvxpi3.jpg?v=1788882428
-  - [Black](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m3-series-water-resistant-uv-rays-protection-storage-all-weather-copy?variant=45982876631093)
-    Availability: Available
-    Price: $199.99 USD
-  - [Silver](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m3-series-water-resistant-uv-rays-protection-storage-all-weather-copy?variant=45982876663861)
-    Availability: Available
-    Price: $199.99 USD
-  - [Green](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m3-series-water-resistant-uv-rays-protection-storage-all-weather-copy?variant=45982876696629)
-    Availability: Available
-    Price: $199.99 USD
-  - [Red](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m3-series-water-resistant-uv-rays-protection-storage-all-weather-copy?variant=45982876729397)
-    Availability: Available
-    Price: $199.99 USD
-- [Outdoor Car Cover for BMW M4 | Deutschmotor](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m4-series-water-resistant-uv-rays-protection-storage-all-weather-copy): Outdoor Car Cover for BMW M4 by Deutschmotor. Custom-fit all-weather protection against rain, sun, dust and UV. Ships worldwide.
-  Updated: 2026-12-21T16:43:53Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_wgo8o3wgo8o3wgo8.jpg?v=1788881944
-  - [Black](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m4-series-water-resistant-uv-rays-protection-storage-all-weather-copy?variant=67741337026613)
-    Availability: Available
-    Price: $199.99 USD
-  - [Silver](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m4-series-water-resistant-uv-rays-protection-storage-all-weather-copy?variant=67741337059381)
-    Availability: Available
-    Price: $199.99 USD
-  - [Green](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m4-series-water-resistant-uv-rays-protection-storage-all-weather-copy?variant=67741337092149)
-    Availability: Available
-    Price: $199.99 USD
-  - [Red](https://deutschmotor.net/products/deutschmotor-for-all-bmw-m4-series-water-resistant-uv-rays-protection-storage-all-weather-copy?variant=67741337124917)
-    Availability: Available
-    Price: $199.99 USD
-- [Flagship Indoor Fleece Car Cover for Porsche Models | Deutschmotor](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car): Flagship indoor fleece car cover for Porsche 996, 997, 991, 992, 986/987, 718, GT3 RS and GT4 RS. Cotton stretch, soft fleece inner, mirror pockets, storage bag. Free worldwide shipping.
-  Updated: 2026-12-21T16:43:49Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car-clean.jpg?v=1797684945
-  - [Black / 996](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995444969525)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/flagship-fleece_03974299-6afb-42e9-a26e-1819a04a5cd5.png?v=1794826405
-    Price: $349.99 USD
-  - [Black / 997](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445002293)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/flagship-fleece_03974299-6afb-42e9-a26e-1819a04a5cd5.png?v=1794826405
-    Price: $349.99 USD
-  - [Black / 991](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445035061)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/flagship-fleece_03974299-6afb-42e9-a26e-1819a04a5cd5.png?v=1794826405
-    Price: $349.99 USD
-  - [Black / 992](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445067829)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/flagship-fleece_03974299-6afb-42e9-a26e-1819a04a5cd5.png?v=1794826405
-    Price: $349.99 USD
-  - [Black / 986 987](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445100597)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/flagship-fleece_03974299-6afb-42e9-a26e-1819a04a5cd5.png?v=1794826405
-    Price: $349.99 USD
-  - [Black / 718](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445133365)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/flagship-fleece_03974299-6afb-42e9-a26e-1819a04a5cd5.png?v=1794826405
-    Price: $349.99 USD
-  - [Black / 992 GT3 RS](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445166133)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/flagship-fleece_03974299-6afb-42e9-a26e-1819a04a5cd5.png?v=1794826405
-    Price: $349.99 USD
-  - [Black / 718 GT4 RS](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445198901)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/flagship-fleece_03974299-6afb-42e9-a26e-1819a04a5cd5.png?v=1794826405
-    Price: $349.99 USD
-  - [Black / Other (custom available)](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445231669)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/flagship-fleece_03974299-6afb-42e9-a26e-1819a04a5cd5.png?v=1794826405
-    Price: $349.99 USD
-  - [Red / 996](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445264437)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/86ff1d20ac4c4a7306983b28f485eeac.png?v=1794880809
-    Price: $349.99 USD
-  - [Red / 997](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445297205)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/86ff1d20ac4c4a7306983b28f485eeac.png?v=1794880809
-    Price: $349.99 USD
-  - [Red / 991](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445329973)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/86ff1d20ac4c4a7306983b28f485eeac.png?v=1794880809
-    Price: $349.99 USD
-  - [Red / 992](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445362741)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/86ff1d20ac4c4a7306983b28f485eeac.png?v=1794880809
-    Price: $349.99 USD
-  - [Red / 986 987](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445395509)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/86ff1d20ac4c4a7306983b28f485eeac.png?v=1794880809
-    Price: $349.99 USD
-  - [Red / 718](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445428277)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/86ff1d20ac4c4a7306983b28f485eeac.png?v=1794880809
-    Price: $349.99 USD
-  - [Red / 992 GT3 RS](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445461045)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/86ff1d20ac4c4a7306983b28f485eeac.png?v=1794880809
-    Price: $349.99 USD
-  - [Red / 718 GT4 RS](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445493813)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/86ff1d20ac4c4a7306983b28f485eeac.png?v=1794880809
-    Price: $349.99 USD
-  - [Red / Other (custom available)](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=67995445526581)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/86ff1d20ac4c4a7306983b28f485eeac.png?v=1794880809
-    Price: $349.99 USD
-  - [Silver / 996](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=68001056129077)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 997](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=68001056161845)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 991](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=68001056194613)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 992](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=68001056227381)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 986 987](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=68001056260149)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 718](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=68001056292917)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 992 GT3 RS](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=68001056325685)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / 718 GT4 RS](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=68001056358453)
-    Availability: Available
-    Price: $349.99 USD
-  - [Silver / Other (custom available)](https://deutschmotor.net/products/flagship-italian-factory-graded-indoor-car-cover-fleece-for-any-car?variant=68001056391221)
-    Availability: Available
-    Price: $349.99 USD
-- [Convertible Soft Top Half Cover for Mercedes-Benz E-Class Cabriolet A238 | Deutschmotor](https://deutschmotor.net/products/convertible-soft-top-half-cover-for-mercedes-benz-e-class-cabriolet-a238): Convertible soft top half cover for Mercedes-Benz E-Class Cabriolet A238 by Deutschmotor. 410D Oxford waterproof roof protection with soft inner and storage bag. US$99.99 with free worldwide shipping.
-  Updated: 2026-12-21T16:50:07Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/convertible-soft-top-half-cover-for-mercedes-benz-e-class-cabriolet-a238-clean.jpg?v=1797684958
-  - [Black](https://deutschmotor.net/products/convertible-soft-top-half-cover-for-mercedes-benz-e-class-cabriolet-a238?variant=68550116016181)
-    Availability: Available
-    Price: $99.99 USD
-  - [Silver](https://deutschmotor.net/products/convertible-soft-top-half-cover-for-mercedes-benz-e-class-cabriolet-a238?variant=68550116048949)
-    Availability: Available
-    Price: $99.99 USD
-- [Convertible Soft Top Half Cover for Mercedes-Benz SL R129 | Deutschmotor](https://deutschmotor.net/products/convertible-soft-top-half-cover-for-mercedes-benz-sl-r129): Convertible soft top half cover for Mercedes-Benz SL R129 by Deutschmotor. 410D Oxford waterproof roof protection with soft inner and storage bag. US$99.99 with free worldwide shipping.
-  Updated: 2026-12-21T16:50:11Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/Gemini_Generated_Image_5hw5h15hw5h15hw5.jpg?v=1797595844
-  - [Black](https://deutschmotor.net/products/convertible-soft-top-half-cover-for-mercedes-benz-sl-r129?variant=68550116474933)
-    Availability: Available
-    Price: $99.99 USD
-  - [Silver](https://deutschmotor.net/products/convertible-soft-top-half-cover-for-mercedes-benz-sl-r129?variant=68550116507701)
-    Availability: Available
-    Price: $99.99 USD
-- [Convertible Soft Top Half Cover for Mercedes-Benz CLE Cabriolet A236 | Deutschmotor](https://deutschmotor.net/products/convertible-soft-top-half-cover-for-mercedes-benz-cle-cabriolet-a236): Convertible soft top half cover for Mercedes-Benz CLE Cabriolet A236 by Deutschmotor. 410D Oxford waterproof roof protection with soft inner and storage bag. US$99.99 with free worldwide shipping.
-  Updated: 2026-12-21T16:50:18Z
-  Vendor: Deutschmotor
-  Product Type: Car Cover
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0570/1749/9701/files/convertible-soft-top-half-cover-for-mercedes-benz-cle-cabriolet-a236-clean.jpg?v=1797684970
-  - [Black](https://deutschmotor.net/products/convertible-soft-top-half-cover-for-mercedes-benz-cle-cabriolet-a236?variant=68550116671541)
-    Availability: Available
-    Price: $99.99 USD
-  - [Silver](https://deutschmotor.net/products/convertible-soft-top-half-cover-for-mercedes-benz-cle-cabriolet-a236?variant=68550116704309)
-    Availability: Available
-    Price: $99.99 USD
-[List Continued](https://deutschmotor.net/a/llms-agent/llms.txt?shop=deutschmotorshop.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTYxODM4MTU3ODI5MywibGFzdF92YWx1ZSI6IjE1NjE4MzgxNTc4MjkzIn0%3D)
+[List Continued](https://deutschmotor.net/a/llms-agent/llms.txt?shop=deutschmotorshop.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MjMzMzQzNDE4NDIxLCJsYXN0X3ZhbHVlIjoiODIzMzM0MzQxODQyMSJ9)
 
 ## Collections
 
 - [Mercedes R230 SL-Class Car Covers](https://deutschmotor.net/collections/r230-sl-class-2003-2006): Shop Mercedes R230 SL-Class Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-19T05:13:36Z
+  Updated: 2026-12-25T14:33:58Z
   Total Products: 2
 - [Mercedes W212 E-Class Car Covers](https://deutschmotor.net/collections/w212-e-class-2010-2013-sedan): Shop Mercedes W212 E-Class Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:24Z
+  Updated: 2026-12-25T14:33:59Z
   Total Products: 0
 - [Mercedes W463 G-Class Car Covers](https://deutschmotor.net/collections/w463-g-class-wagon-1992-2017): Shop Mercedes W463 G-Class Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:36:41Z
+  Updated: 2026-12-26T14:46:30Z
   Total Products: 12
 - [Mercedes W208 CLK Car Covers](https://deutschmotor.net/collections/w208-1997-2002-clk): Shop Mercedes W208 CLK Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T10:18:47Z
+  Updated: 2026-12-25T14:34:00Z
   Total Products: 1
 - [Mercedes W207 E-Class Coupe Car Covers](https://deutschmotor.net/collections/w207-e-coupe): Shop Mercedes W207 E-Class Coupe Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:24Z
+  Updated: 2026-12-25T14:34:02Z
   Total Products: 1
 - [Mercedes W213 E-Class](https://deutschmotor.net/collections/w213-e-class-2016-2018): Shop Mercedes W213 E-Class at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:24Z
+  Updated: 2026-12-25T14:34:03Z
   Total Products: 0
 - [Mercedes R129 SL-Class](https://deutschmotor.net/collections/r129-sl-class-accessories): Shop Mercedes R129 SL-Class at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T10:18:41Z
+  Updated: 2026-12-25T14:34:03Z
   Total Products: 2
 - [Mercedes W209 CLK 2003-2009](https://deutschmotor.net/collections/w209-2003-2009): Shop Mercedes W209 CLK 2003-2009 at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:24Z
+  Updated: 2026-12-25T14:34:04Z
   Total Products: 0
 - [Car Care Towels](https://deutschmotor.net/collections/towels): Shop Car Care Towels at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-19T13:58:31Z
+  Updated: 2026-12-25T14:34:05Z
   Total Products: 2
 - [Car Clay](https://deutschmotor.net/collections/car-clay): Shop Car Clay at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:24Z
+  Updated: 2026-12-25T14:34:07Z
   Total Products: 0
 - [Mercedes Professional Car Covers](https://deutschmotor.net/collections/car-covers): Shop Mercedes Professional Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:24Z
+  Updated: 2026-12-25T14:34:08Z
   Total Products: 0
 - [Mercedes W463 W465 G-Class Car Covers 2018-2027](https://deutschmotor.net/collections/w464-g-class-2018-2024-all-model): Shop Mercedes W463 W465 G-Class Car Covers 2018-2027 at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:24Z
+  Updated: 2026-12-25T14:34:09Z
   Total Products: 2
-- [Mercedes Car Covers](https://deutschmotor.net/collections/w463-g-class): Shop Mercedes Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:36:41Z
-  Total Products: 25
-- [Lamborghini Car Covers](https://deutschmotor.net/collections/lamborghini): Shop Lamborghini Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:36:32Z
+- [Mercedes Car Covers](https://deutschmotor.net/collections/w463-g-class): Custom-fit Mercedes-Benz car covers for G-Class, SL-Class, C-Class, E-Class, S-Class and AMG models. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T14:20:36Z
+  Total Products: 45
+- [Lamborghini Car Covers](https://deutschmotor.net/collections/lamborghini): Custom-fit Lamborghini car covers for Urus, Huracan, Revuelto, Temerario, Gallardo and Aventador. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-25T14:34:11Z
+  Total Products: 18
+- [Land Rover Car Covers](https://deutschmotor.net/collections/land-rover-car-cover-outdoor-indoor): Custom-fit Range Rover and Land Rover car covers for Defender, Discovery, Evoque and Velar. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-25T14:34:12Z
+  Total Products: 16
+- [Ferrari Car Covers](https://deutschmotor.net/collections/ferrari): Custom-fit Ferrari car covers for Purosangue, Roma, Portofino M, 458, 488, SF90 and 296. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T13:51:56Z
+  Total Products: 29
+- [Range Rover Car Covers](https://deutschmotor.net/collections/range-rover): Tailored Range Rover car covers for Range Rover, Range Rover Sport, Velar and Evoque. Heavy-duty 410D outdoor covers from US$199.99, mirror pockets, wheel straps. Free worldwide shipping, 12-month warranty.
+  Updated: 2026-12-28T02:46:45Z
+  Total Products: 6
+- [Bentley Car Covers](https://deutschmotor.net/collections/bentley-car-cover): Tailored Bentley car covers for Bentayga, Continental GT, Continental GTC and Flying Spur. 410D outdoor from US$199.99, Ultra Light indoor US$269.99, Flagship fleece US$349.99. Free worldwide shipping.
+  Updated: 2026-12-28T02:46:46Z
   Total Products: 10
-- [Land Rover Car Covers](https://deutschmotor.net/collections/land-rover-car-cover-outdoor-indoor): Shop Land Rover Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:36:28Z
-  Total Products: 6
-- [Ferrari Car Covers](https://deutschmotor.net/collections/ferrari): Shop Ferrari Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:36:45Z
-  Total Products: 11
-- [Range Rover Car Covers](https://deutschmotor.net/collections/range-rover): Shop Range Rover Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:36:48Z
-  Total Products: 6
-- [Bentley Car Covers](https://deutschmotor.net/collections/bentley-car-cover): Shop Bentley Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:36:30Z
-  Total Products: 4
 - [Nissan GT-R R35 Car Covers](https://deutschmotor.net/collections/for-r35-gtr-outdoor-car-covers): Shop Nissan GT-R R35 Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:24Z
-  Total Products: 1
-- [Aston Martin Car Covers](https://deutschmotor.net/collections/aston-martin): Shop Aston Martin Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:36:35Z
-  Total Products: 7
-- [Rolls-Royce Car Covers](https://deutschmotor.net/collections/rolls-royce): Shop Rolls-Royce Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-19T12:44:13Z
-  Total Products: 7
-- [Corvette Car Covers](https://deutschmotor.net/collections/corvette-c8-all-weather-protection-sun-uv-dust-car-cover-land-rover-outdoor-exterior-full-size): Shop Corvette Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:24Z
-  Total Products: 1
-- [Porsche Car Covers](https://deutschmotor.net/collections/2012-2019-porsche-991-carrera-outdoor-car-cover-dust-uv-paint-gts-c2-c2s-c4s): Shop Porsche Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T12:25:22Z
-  Total Products: 17
-- [Cadillac Escalade Car Covers](https://deutschmotor.net/collections/escalade): Shop Cadillac Escalade Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:36:43Z
-  Total Products: 3
-- [BMW Car Covers](https://deutschmotor.net/collections/bmw): Shop BMW Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:36:38Z
-  Total Products: 11
-- [Lexus Car Covers](https://deutschmotor.net/collections/lexus-car-cover): Shop Lexus Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T10:18:44Z
+  Updated: 2026-12-26T12:38:26Z
   Total Products: 2
-- [Convertible Soft Top Covers](https://deutschmotor.net/collections/convertible-soft-top-protection): Shop Convertible Soft Top Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T10:27:09Z
-  Total Products: 25
+- [Aston Martin Car Covers](https://deutschmotor.net/collections/aston-martin): Custom-fit Aston Martin car covers for DB12, Vantage, DBX and Vanquish. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-25T14:34:17Z
+  Total Products: 16
+- [Rolls-Royce Car Covers](https://deutschmotor.net/collections/rolls-royce): Custom-fit Rolls-Royce car covers for Cullinan, Ghost, Phantom and Spectre. Heavy-duty 410D outdoor, ultra-light indoor and flagship fleece covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-25T14:34:18Z
+  Total Products: 13
+- [Corvette Car Covers](https://deutschmotor.net/collections/corvette-c8-all-weather-protection-sun-uv-dust-car-cover-land-rover-outdoor-exterior-full-size): Custom-fit Corvette C8 car covers for Stingray, Z06, E-Ray and ZR1. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-25T14:34:19Z
+  Total Products: 9
+- [Porsche Car Covers](https://deutschmotor.net/collections/2012-2019-porsche-991-carrera-outdoor-car-cover-dust-uv-paint-gts-c2-c2s-c4s): Custom-fit Porsche car covers for 911, 718 Boxster, Cayman, Macan, Cayenne and Taycan. Heavy-duty 410D outdoor, ultra-light indoor and soft top half covers. Free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T14:20:34Z
+  Total Products: 30
+- [Cadillac Escalade Car Covers](https://deutschmotor.net/collections/escalade): Tailored Cadillac Escalade car covers for Escalade SWB and Escalade ESV. Heavy-duty 410D outdoor cover, mirror pockets, wheel straps, from US$199.99. Free worldwide shipping, 12-month warranty.
+  Updated: 2026-12-28T02:46:44Z
+  Total Products: 3
+- [BMW Car Covers](https://deutschmotor.net/collections/bmw): Custom-fit BMW car covers for M2, M3, M4, M5, X5, X6, 3 Series, 4 Series and 8 Series. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T11:36:37Z
+  Total Products: 28
+- [Lexus Car Covers](https://deutschmotor.net/collections/lexus-car-cover): Custom-fit Lexus car covers for RX, NX, ES, GX, LX and TX. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-25T14:34:24Z
+  Total Products: 14
+- [Convertible Soft Top Covers](https://deutschmotor.net/collections/convertible-soft-top-protection): Convertible soft top half covers protect the soft top from UV, fading and seam cracking. Ultra light 210D, easy to install, wheel straps x4. US$99.99, free worldwide shipping, 12-month warranty.
+  Updated: 2026-12-28T14:20:36Z
+  Total Products: 36
 - [Mercedes-AMG Car Covers](https://deutschmotor.net/collections/amg): Shop Mercedes-AMG Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T12:06:44Z
+  Updated: 2026-12-25T14:34:26Z
   Total Products: 2
 - [Mercedes Grilles](https://deutschmotor.net/collections/limited-production-grille): Shop Mercedes Grilles at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:25Z
+  Updated: 2026-12-25T14:34:27Z
   Total Products: 21
 - [Limited Products](https://deutschmotor.net/collections/mb-special-project): Shop Limited Products at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:36:47Z
+  Updated: 2026-12-25T14:34:28Z
   Total Products: 8
 - [Limited Production Auto Parts](https://deutschmotor.net/collections/limited-production): Shop Limited Production Auto Parts at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:25Z
+  Updated: 2026-12-25T14:34:29Z
   Total Products: 3
 - [Automotive Wall Art & Decor](https://deutschmotor.net/collections/automotive-art-decor): Shop Automotive Wall Art & Decor at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-21T04:32:57Z
+  Updated: 2026-12-25T14:34:30Z
   Total Products: 19
 - [Driver's Collection](https://deutschmotor.net/collections/drivers-collection): Shop Driver's Collection at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:25Z
+  Updated: 2026-12-25T14:34:31Z
   Total Products: 0
 - [1:64 Scale Model Displays](https://deutschmotor.net/collections/1-64-scale-model-parts): Shop 1:64 Scale Model Displays at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:25Z
+  Updated: 2026-12-25T14:34:32Z
   Total Products: 2
 - [Porsche Exhaust Tips](https://deutschmotor.net/collections/porsche-exhaust-tips): Shop Porsche Exhaust Tips at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T02:44:25Z
+  Updated: 2026-12-25T14:34:34Z
   Total Products: 2
-- [Flagship Indoor Car Covers](https://deutschmotor.net/collections/flagship): Shop Flagship Indoor Car Covers at Deutschmotor. Custom-fit car covers and automotive accessories, shipped worldwide.
-  Updated: 2026-12-18T12:06:52Z
-  Total Products: 11
-- [Ford Car Covers](https://deutschmotor.net/collections/ford-car-covers): Ford Car Covers by Deutschmotor with free worldwide shipping.
-  Updated: 2026-12-18T11:34:21Z
-  Total Products: 2
+- [Flagship Indoor Car Covers](https://deutschmotor.net/collections/flagship): Flagship indoor car covers: Italian fabric and design, factory-equivalent quality, thicker all-cotton stretch with super-soft fleece inner. US$349.99, free worldwide shipping, 12-month warranty.
+  Updated: 2026-12-26T14:48:53Z
+  Total Products: 12
+- [Ford Car Covers](https://deutschmotor.net/collections/ford-car-covers): Tailored car covers for Ford Mustang, Mach-E and Bronco. Indoor, outdoor and flagship fleece. Free worldwide shipping, 30-day returns, 12-month warranty.
+  Updated: 2026-12-26T11:07:53Z
+  Total Products: 7
 - [Audi Car Covers](https://deutschmotor.net/collections/audi-car-covers): Audi Car Covers by Deutschmotor with free worldwide shipping.
-  Updated: 2026-12-18T10:18:48Z
+  Updated: 2026-12-25T14:34:37Z
   Total Products: 3
 - [MINI Car Covers](https://deutschmotor.net/collections/mini-car-covers): MINI Car Covers by Deutschmotor with free worldwide shipping.
-  Updated: 2026-12-18T10:18:46Z
-  Total Products: 2
+  Updated: 2026-12-26T15:02:09Z
+  Total Products: 4
 - [Mazda Car Covers](https://deutschmotor.net/collections/mazda-car-covers): Mazda Car Covers by Deutschmotor with free worldwide shipping.
-  Updated: 2026-12-18T10:18:45Z
+  Updated: 2026-12-25T14:34:39Z
   Total Products: 1
 - [MG Car Covers](https://deutschmotor.net/collections/mg-car-covers): MG Car Covers by Deutschmotor with free worldwide shipping.
-  Updated: 2026-12-18T10:18:45Z
+  Updated: 2026-12-26T11:58:08Z
   Total Products: 1
 - [New Arrivals](https://deutschmotor.net/collections/new-arrivals): The latest Deutschmotor car covers, newest first.
-  Updated: 2026-12-21T04:36:50Z
-  Total Products: 149
+  Updated: 2026-12-28T14:20:36Z
+  Total Products: 354
 - [Car Accessories](https://deutschmotor.net/collections/car-cover-accessories): Car cover accessories by Deutschmotor, including heavy-duty black storage bags in Medium, Large and XL sizes.
-  Updated: 2026-12-19T14:00:48Z
+  Updated: 2026-12-26T10:19:14Z
+  Total Products: 3
+- [Audi Car Covers](https://deutschmotor.net/collections/audi-car-covers-1): Custom-fit Audi car covers for A3, A5, A6, A8, Q3, Q5, Q7, Q8 and e-tron GT. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-28T12:50:20Z
+  Total Products: 28
+- [Tesla Car Covers](https://deutschmotor.net/collections/tesla-car-covers): Custom-fit Tesla car covers for Model 3, Model Y, Model S and Model X. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-25T14:34:43Z
+  Total Products: 10
+- [Ford Mustang Car Covers](https://deutschmotor.net/collections/ford-mustang-car-covers): Custom-fit Ford Mustang car covers for Mustang coupe, convertible and Mustang Mach-E. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-25T14:34:45Z
+  Total Products: 4
+- [Maserati Car Covers](https://deutschmotor.net/collections/maserati-car-covers): Custom-fit Maserati car covers for Grecale, GranTurismo and GranCabrio. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-25T14:34:46Z
+  Total Products: 8
+- [McLaren Car Covers](https://deutschmotor.net/collections/mclaren-car-covers): Custom-fit McLaren car covers for 750S, 720S, Artura and GTS. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-25T14:34:47Z
+  Total Products: 8
+- [Cadillac Car Covers](https://deutschmotor.net/collections/cadillac-car-covers): Custom-fit Cadillac Escalade car covers and covers for CT4, CT5, Lyriq and Escalade IQ. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-25T14:34:48Z
+  Total Products: 12
+- [Classic Car Covers](https://deutschmotor.net/collections/classic-car-covers): Custom-fit Classic car car covers for Porsche 911 Classic, Mercedes 280SL Pagoda, Skyline GT-R R34, Supra MK4 and NSX. Heavy-duty 410D outdoor and ultra-light indoor covers, free worldwide shipping, 30-day free returns, 12-month warranty.
+  Updated: 2026-12-27T12:19:35Z
+  Total Products: 13
+- [Jeep Car Covers](https://deutschmotor.net/collections/jeep-car-covers): Tailored outdoor car cover for Jeep Wrangler JL, 2-door and 4-door. 410D heavy-duty, US$249.99, free worldwide shipping, 12-month warranty.
+  Updated: 2026-12-26T11:06:31Z
+  Total Products: 1
+- [Toyota Car Covers](https://deutschmotor.net/collections/toyota-car-covers): Tailored outdoor car covers for Toyota Land Cruiser, 4Runner and Tacoma. 410D heavy-duty, US$249.99, free worldwide shipping, 12-month warranty.
+  Updated: 2026-12-26T11:33:25Z
+  Total Products: 3
+- [Dodge Car Covers](https://deutschmotor.net/collections/dodge-car-covers): Tailored outdoor car covers for Dodge Challenger and Charger. 410D heavy-duty, US$199.99, free worldwide shipping, 12-month warranty.
+  Updated: 2026-12-26T11:41:33Z
   Total Products: 2
+- [MG Car Covers](https://deutschmotor.net/collections/mg-car-covers-1): Tailored soft top protector half cover for MG Cyberster. US$99.99, free worldwide shipping, 12-month warranty.
+  Updated: 2026-12-26T12:00:38Z
+  Total Products: 2
+- [Chevrolet Car Covers](https://deutschmotor.net/collections/chevrolet-car-covers): Tailored-made outdoor, indoor and convertible half covers for Chevrolet Camaro and Corvette. Free worldwide shipping, 12-month warranty.
+  Updated: 2026-12-27T12:19:21Z
+  Total Products: 12
+- [Volkswagen Car Covers](https://deutschmotor.net/collections/volkswagen-car-covers): Car covers for Volkswagen models, including the T-Roc Cabriolet soft top protector half cover. 12-month warranty, free worldwide shipping, 30-day free returns.
+  Updated: 2026-12-28T13:27:19Z
+  Total Products: 2
+- [Special Classic Car](https://deutschmotor.net/collections/special-classic-car)
+  Updated: 2026-12-28T05:10:12Z
+  Total Products: 1
 
 ## Blogs
 
@@ -2439,6 +2233,10 @@
   - [Car Care Clay Bar User's Guide: Tips for Showroom Shine](https://deutschmotor.net/blogs/car-cover-clay-bar-installation-guide/clay-instruction-guide): Car Care Clay Bar User's Guide: Tips for Showroom Shine
     Updated: 2026-08-24T12:51:28Z
     Author: Eric Kuo
+  - [Convertible Soft Top Care Guide | Deutschmotor](https://deutschmotor.net/blogs/car-cover-clay-bar-installation-guide/convertible-soft-top-care-the-professional-standard): Convertible Soft Top Care Guide | Deutschmotor
+    Updated: 2026-12-26T10:27:37Z
+    Author: Deutschmotor
+    Tags: convertible, half cover, horsehair brush, soft top care
 - [Latest Deutschmotor News: Updates and Announcements](https://deutschmotor.net/blogs/latest-deutschmotor-news): Stay up to date with the latest Deutschmotor news. Explore our newest automotive accessory releases, brand updates, and special announcements.
   - [Custom Car Covers for All Models: Ultimate Protection in 2023](https://deutschmotor.net/blogs/latest-deutschmotor-news/2023-new-product-line-outdoor-and-indoor-car-covers): Custom Car Covers for All Models: Ultimate Protection in 2023
     Updated: 2026-09-03T05:04:59Z
@@ -3097,10 +2895,10 @@
     Updated: 2026-12-16T20:00:24Z
     Author: Deutschmotor
     Tags: car cover, cover for convertible, how to protect your car paint, semi custom car cover, soft top convertible protection, waterproof car cover
-  - [Convertible Soft Top Car Cover Guide: Full Cover vs Half Cover](https://deutschmotor.net/blogs/latest-deutschmotor-news/convertible-soft-top-car-cover-guide-full-cover-vs-half-cover): Full cover or half cover for your convertible? How a fitted soft top cover protects against rain, sun and dust, and what to look for before you buy.
-    Updated: 2026-12-18T02:48:07Z
+  - [Convertible Half Cover vs Full Car Cover | Deutschmotor Guide](https://deutschmotor.net/blogs/latest-deutschmotor-news/convertible-soft-top-car-cover-guide-full-cover-vs-half-cover): Convertible Half Cover vs Full Car Cover | Deutschmotor Guide
+    Updated: 2026-12-28T02:51:52Z
     Author: Deutschmotor
-    Tags: car cover guide, convertible car cover, soft top cover
+    Tags: car cover guide, convertible car cover, faq, soft top cover
   - [Indoor Fleece Car Cover Guide: Why a Soft Inner Fabric Matters](https://deutschmotor.net/blogs/latest-deutschmotor-news/indoor-fleece-car-cover-guide-why-a-soft-inner-fabric-matters): How to choose an indoor car cover for a garaged Porsche, Ferrari or Mercedes: soft fleece inner, stretch cotton outer, mirror pockets and elastic hem, and why indoor covers are not waterproof.
     Updated: 2026-12-18T07:52:40Z
     Author: Deutschmotor
@@ -3114,38 +2912,71 @@
     Author: Deutschmotor
     Tags: car cover, cover for convertible, how to protect your car paint, semi custom car cover, soft top convertible protection, waterproof car cover
   - [Mercedes R129 SL Car Cover Guide: Half Cover vs Full Outdoor Cover](https://deutschmotor.net/blogs/latest-deutschmotor-news/mercedes-r129-sl-car-cover-guide-half-cover-vs-full-outdoor-cover)
-    Updated: 2026-12-21T05:36:45Z
+    Updated: 2026-12-28T05:20:32Z
     Author: Deutschmotor
     Tags: car cover guide, convertible half cover, Mercedes R129, outdoor car cover, SL-Class
   - [Mercedes W463 G-Class Car Cover Guide: Outdoor vs Indoor](https://deutschmotor.net/blogs/latest-deutschmotor-news/mercedes-w463-g-class-car-cover-guide-outdoor-vs-indoor)
-    Updated: 2026-12-21T05:37:26Z
+    Updated: 2026-12-28T02:51:53Z
     Author: Deutschmotor
+    Tags: car cover guide
   - [Porsche 911 Car Cover Guide: Cabriolet Half Cover vs Indoor Cover](https://deutschmotor.net/blogs/latest-deutschmotor-news/porsche-911-car-cover-guide-cabriolet-half-cover-vs-indoor-cover)
-    Updated: 2026-12-21T05:37:27Z
+    Updated: 2026-12-28T02:51:54Z
     Author: Deutschmotor
+    Tags: car cover guide
   - [Ferrari 458 and 488 Car Cover Guide: Indoor vs Outdoor](https://deutschmotor.net/blogs/latest-deutschmotor-news/ferrari-458-and-488-car-cover-guide-indoor-vs-outdoor)
-    Updated: 2026-12-21T05:37:28Z
+    Updated: 2026-12-28T02:51:55Z
     Author: Deutschmotor
+    Tags: car cover guide
+  - [Cadillac Escalade Car Cover Guide: SWB, ESV & Escalade IQ](https://deutschmotor.net/blogs/latest-deutschmotor-news/cadillac-escalade-car-cover-guide-swb-esv-escalade-iq)
+    Updated: 2026-12-27T08:18:54Z
+    Author: Deutschmotor
+    Tags: Cadillac Escalade, car cover guide
+  - [Range Rover Car Cover Guide: Sport, Velar, Evoque & Full-Size](https://deutschmotor.net/blogs/latest-deutschmotor-news/range-rover-car-cover-guide-sport-velar-evoque-full-size)
+    Updated: 2026-12-27T08:18:52Z
+    Author: Deutschmotor
+    Tags: car cover guide, Range Rover
+  - [Bentley Car Cover Guide: Bentayga, Continental GT & Flying Spur](https://deutschmotor.net/blogs/latest-deutschmotor-news/bentley-car-cover-guide-bentayga-continental-gt-flying-spur)
+    Updated: 2026-12-27T08:18:50Z
+    Author: Deutschmotor
+    Tags: Bentley, car cover guide
+  - [Mercedes Car Cover Guide: G-Class, SL, C-Class & AMG](https://deutschmotor.net/blogs/latest-deutschmotor-news/mercedes-car-cover-guide-g-class-sl-c-class-amg)
+    Updated: 2026-12-27T08:18:48Z
+    Author: Deutschmotor
+    Tags: car cover guide, Mercedes
+  - [BMW Car Cover Guide: M3, M4, X5 & 3 Series](https://deutschmotor.net/blogs/latest-deutschmotor-news/bmw-car-cover-guide-m3-m4-x5-3-series)
+    Updated: 2026-12-27T08:18:45Z
+    Author: Deutschmotor
+    Tags: BMW, car cover guide
+  - [Lamborghini Car Cover Guide: Urus, Huracan & Revuelto](https://deutschmotor.net/blogs/latest-deutschmotor-news/lamborghini-car-cover-guide-urus-huracan-revuelto)
+    Updated: 2026-12-27T08:18:43Z
+    Author: Deutschmotor
+    Tags: car cover guide, Lamborghini
+  - [Rolls-Royce Car Cover Guide: Cullinan, Ghost & Spectre](https://deutschmotor.net/blogs/latest-deutschmotor-news/rolls-royce-car-cover-guide-cullinan-ghost-spectre)
+    Updated: 2026-12-27T08:18:40Z
+    Author: Deutschmotor
+    Tags: car cover guide, Rolls-Royce
 
 ## Store Pages
 
-- [Deutschmotor Contact Us | Your Direct Line to Expert Support](https://deutschmotor.net/pages/deutschmotor-contact-us): Get in Touch with Deutschmotor: Your Direct Line to Expert Support Finding the right support for your needs is crucial, and with our Deutschmotor c...
-  Updated: 2026-12-18T07:59:43Z
-- [Premium Car Parts and Accessories: Enhance Your Drive Today](https://deutschmotor.net/pages/about-us): Premium Car Parts and Accessories: Elevate Your Driving ExperienceYour vehicle deserves the finest, and that’s where our premium car parts and acce...
-  Updated: 2026-12-18T07:59:44Z
+- [Deutschmotor Contact Us | Your Direct Line to Expert Support](https://deutschmotor.net/pages/deutschmotor-contact-us): Contact Deutschmotor Questions about fitment, shipping, custom colours or your order? Message us — we reply within 1 business day. Emailbmwmb888@gm...
+  Updated: 2026-12-27T08:47:21Z
+- [About Deutschmotor — Tailored Car Covers, Made for Your Model](https://deutschmotor.net/pages/about-us): Deutschmotor makes tailored car covers for people who actually care about their cars. We started with German cars — Mercedes-Benz, Porsche, BMW, Au...
+  Updated: 2026-12-27T13:00:21Z
 - [Deutschmotor Newsletter Signup: Unlock Exclusive Offers Today!](https://deutschmotor.net/pages/deutschmotor-newsletter-signup): Exclusive Benefits Await with the Deutschmotor Newsletter Signup Join our Deutschmotor Newsletter Signup today and transform your shopping experien...
   Updated: 2026-12-18T07:59:46Z
 - [HTML Sitemap for Easy Navigation: Discover Effortless Shopping](https://deutschmotor.net/pages/html-sitemap-for-easy-navigation): HTML Sitemap for Easy Navigation: Your Gateway to Effortless ShoppingWelcome to our HTML Sitemap for Easy Navigation, where seamless browsing meets...
   Updated: 2026-12-18T07:59:48Z
+- [Shop by Brand](https://deutschmotor.net/pages/shop-by-brand): Choose your brand to see indoor, outdoor and convertible car covers. Every cover includes a 12-month warranty, free worldwide shipping and 30-day f...
+  Updated: 2026-12-28T02:01:32Z
 
 ## Policies
 
 - [Privacy Policy](https://deutschmotor.net/policies/privacy-policy)
   Updated: 2022-03-02T14:17:13Z
 - [Shipping Policy](https://deutschmotor.net/policies/shipping-policy)
-  Updated: 2023-02-23T12:35:54Z
+  Updated: 2026-12-24T11:29:12Z
 - [Refund Policy](https://deutschmotor.net/policies/refund-policy)
-  Updated: 2026-12-19T12:32:49Z
+  Updated: 2026-12-25T14:50:41Z
 - [Terms of Service](https://deutschmotor.net/policies/terms-of-service)
   Updated: 2026-06-30T08:14:19Z
 - [Contact Information](https://deutschmotor.net/policies/contact-information)
