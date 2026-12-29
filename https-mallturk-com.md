@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-02-18T10:06:25Z
 - Contact Email: info@mallturk.com
-- Updated At: 2026-12-22T01:12:13.636Z
+- Updated At: 2026-12-29T01:17:40.582Z
 
 ## Products
 
@@ -557,7 +557,7 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_3.jpg?v=1786825026
   Price: $189.90 USD
 - [Authentic Turkish Floor Lamp – AURALAMP 7 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-floor-lamp-7-globe-authentic-handmade-bohemian-lamp-7): Illuminate your space with our AURALAMP Turkish Mosaic Floor Lamp, featuring intricate handcrafted shades that blend artistry and heritage.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:39Z
   Vendor: AURALAMP
   Product Type: Floor Lamp
   Availability: Available
@@ -585,14 +585,14 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_8.jpg?v=1786824967
   Price: $189.90 USD
 - [Authentic Turkish Floor Lamp - AURALAMP 7 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-floor-lamp-7-globe-authentic-handmade-bohemian-lamp-11): Illuminate your space with the AURALAMP Turkish Mosaic Floor Lamp. Handmade, featuring vibrant colors and exquisite design inspired by Grand Bazaar heritage.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:41Z
   Vendor: AURALAMP
   Product Type: Floor Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_2203d53f-6a36-4aeb-a966-c2d5eb734a82.jpg?v=1786824966
   Price: $189.90 USD
 - [Authentic Turkish AURALAMP Floor Lamp – 7 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-floor-lamp-7-globe-authentic-handmade-bohemian-lamp-12): Illuminate your space with AURALAMP's Turkish Mosaic Floor Lamp, featuring handcrafted shades and vibrant glass designs inspired by Grand Bazaar artistry.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:42Z
   Vendor: AURALAMP
   Product Type: Floor Lamp
   Availability: Available
@@ -606,7 +606,7 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/1_ffab9171-17ef-4cac-a215-232c54c024b7.jpg?v=1786824966
   Price: $269.90 USD
 - [Authentic Turkish Floor Lamp – AURALAMP 9 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-floor-lamp-9-globe-authentic-handmade-bohemian-lamp-1): Illuminate your space with the AURALAMP Turkish Mosaic Floor Lamp. Handmade, featuring 9 vibrant stained glass globes that echo Grand Bazaar elegance.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:44Z
   Vendor: AURALAMP
   Product Type: Floor Lamp
   Availability: Available
@@ -620,14 +620,14 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/turkish-mosaic-floor-lamp-9-globe-3233496.jpg?v=1789243807
   Price: $269.90 USD
 - [Authentic Turkish Floor Lamp – AURALAMP 9 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-floor-lamp-9-globe-authentic-handmade-bohemian-lamp-2): Illuminate your space with the AURALAMP Turkish Mosaic Floor Lamp. Handcrafted stained glass adds vibrant color and unique charm, inspired by Grand Bazaar artistry.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:45Z
   Vendor: AURALAMP
   Product Type: Floor Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/4_79f23e99-b24c-48b7-93b4-67994efa7362.jpg?v=1786824967
   Price: $269.90 USD
 - [Authentic Turkish Floor Lamp – AURALAMP 9 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-floor-lamp-9-globe-authentic-handmade-bohemian-lamp-3): Illuminate your space with the stunning AURALAMP Turkish Mosaic Floor Lamp. Handmade stained glass shades bring authentic Grand Bazaar beauty to any room.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:47Z
   Vendor: AURALAMP
   Product Type: Floor Lamp
   Availability: Available
@@ -641,7 +641,7 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/555555_9723dbab-d93e-40d8-87bd-94ad61bee00b.jpg?v=1786824966
   Price: $269.90 USD
 - [Authentic Turkish Floor Lamp – AURALAMP 9 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-floor-lamp-9-globe-authentic-handmade-bohemian-lamp-5): Illuminate your space with AURALAMP's Turkish Mosaic Floor Lamp. Handcrafted, colorful glass designs bring a touch of Grand Bazaar charm to any room.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:47Z
   Vendor: AURALAMP
   Product Type: Floor Lamp
   Availability: Available
@@ -655,7 +655,7 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed54.jpg?v=1786824967
   Price: $269.90 USD
 - [Authentic Turkish AURALAMP Floor Lamp - 11 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-floor-lamp-11-globe-authentic-handmade-bohemian-lamp): Illuminate your space with the exquisite AURALAMP Turkish Mosaic Floor Lamp. Handcrafted from 11 vibrant stained glass globes, it’s a true art piece.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:48Z
   Vendor: AURALAMP
   Product Type: Floor Lamp
   Availability: Available
@@ -683,14 +683,14 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/3_586b5b13-4601-45df-8df6-0235086b0f87.jpg?v=1786824966
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Wall Lamp for Stunning Décor](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-3): Illuminate your space with AURALAMP's authentic Turkish Mosaic Wall Lamp. Handcrafted beauty meets durable design, perfect for adding warmth and charm.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:49Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/4_ff0a8203-979c-4a89-bbe2-eb691f62d8e2.jpg?v=1786824966
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Wall Lamp - Mosaic Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-4): Illuminate your space with AURALAMP's authentic Turkish Mosaic Wall Lamp. Handmade elegance from the Grand Bazaar, featuring vibrant glass patterns.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:50Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
@@ -711,14 +711,14 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/7_13e5607c-fb0e-4a04-8511-6db84b72637a.jpg?v=1786824966
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Mosaic Wall Lamp - Unique Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-7): Illuminate your space with AURALAMP's handcrafted Turkish mosaic wall lamp. Each unique piece celebrates Grand Bazaar heritage, blending art with durability.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:50Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/8_c291dc2e-a29a-49c5-846c-ab7cf90c0904.jpg?v=1786824966
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Mosaic Wall Lamp for Decor](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-8): Illuminate your space with our AURALAMP Turkish Wall Lamp. Handcrafted mosaic design reflects the charm of Grand Bazaar, adding authentic elegance.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:51Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
@@ -732,28 +732,28 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/65465.jpg?v=1786824966
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Wall Lamp for Stunning Décor](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-10): Illuminate your space with the AURALAMP Turkish Mosaic Wall Lamp, showcasing intricate handcrafted designs and vibrant colors. Authentic Grand Bazaar charm!
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:52Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_5_1a7d3153-ab2f-450c-8340-227cdf9f932f.jpg?v=1786824966
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Mosaic Wall Lamp - Unique Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-11): Illuminate your space with AURALAMP's handcrafted Turkish Mosaic Wall Lamp. Unique patterns and antique brass finish bring Grand Bazaar charm to your home.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:52Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_6_9dfacc7c-3d25-4f9a-91c2-031a3ca916bd.jpg?v=1786824966
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Wall Lamp - Mosaic Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-12): Illuminate your space with AURALAMP's authentic Turkish wall lamp. Handmade mosaic glass artistry blends elegance and heritage for unique lighting.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:53Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_7.jpg?v=1786824966
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Mosaic Wall Lamp for Decor](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-13): Illuminate your space with AURALAMP's stunning handmade Turkish Mosaic Wall Lamp. Crafted from colorful glass, it embodies authentic Grand Bazaar heritage.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:53Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
@@ -767,14 +767,14 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_9.jpg?v=1786824966
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Wall Lamp - Mosaic Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-15): Illuminate your space with AURALAMP's handmade Turkish Mosaic Wall Lamp. Experience authentic craftsmanship and vibrant designs rooted in Grand Bazaar heritage.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:53Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_10.jpg?v=1786824966
   Price: $49.92 USD
 - [Authentic Turkish Wall Lamp - AURALAMP Mosaic Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-16): Illuminate your space with the AURALAMP Turkish Wall Lamp. Handmade with vibrant mosaics, it adds a touch of Grand Bazaar charm to any decor.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:54Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
@@ -802,28 +802,28 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_14.jpg?v=1786824906
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Mosaic Wall Lamp - Elegant Glow](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-20): Illuminate your space with AURALAMP's handcrafted Turkish Wall Lamp, featuring unique mosaic designs inspired by Grand Bazaar traditions. Stylish and durable!
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:54Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_15.jpg?v=1786824907
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Wall Lamp - Mosaic Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-21): Illuminate your space with AURALAMP's authentic Turkish wall lamp. Handcrafted mosaics bring heritage and elegance to any room, blending art with light.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:55Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_16.jpg?v=1786824906
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Wall Lamp - Mosaic Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lightin): Illuminate your space with AURALAMP's authentic Turkish wall lamp, showcasing exquisite mosaic artistry from the Grand Bazaar. A true décor statement!
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:55Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_19.jpg?v=1786824906
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Mosaic Wall Lamp - Handcrafted](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lightin-1): Illuminate your space with AURALAMP's authentic Turkish wall lamp. Handcrafted mosaic glass shines with vibrant colors, showcasing Grand Bazaar heritage.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:57Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
@@ -837,7 +837,7 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed_25.jpg?v=1786824906
   Price: $49.92 USD
 - [Authentic Turkish AURALAMP Wall Lamp for Elegant Lighting](https://mallturk.com/products/auralamp-original-turkish-mosaic-wall-lamp-handmade-bohemian-wall-light-authentic-decorative-lighting-23): Illuminate your space with the authentic charm of AURALAMP's Turkish mosaic wall lamp. Handcrafted elegance that showcases Grand Bazaar artistry.
-  Updated: 2026-10-30T18:27:16Z
+  Updated: 2026-12-24T00:58:56Z
   Vendor: AURALAMP
   Product Type: Wall Lamp
   Availability: Available
@@ -1040,7 +1040,7 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/1_56e1e9e2-c8d4-4301-9520-0be04768e818.jpg?v=1786824846
   Price: $159.90 USD
 - [Authentic Turkish Chandelier - AURALAMP 5 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-5-globe-handmade-decorative-ceiling-lamp-1): Illuminate your space with AURALAMP's stunning Turkish Mosaic Chandelier. Handcrafted from vibrant glass, each piece tells a story of Grand Bazaar heritage.
-  Updated: 2026-11-19T08:07:26Z
+  Updated: 2026-12-25T00:21:02Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
@@ -1054,7 +1054,7 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/3_8775303a-44cc-4d8d-81be-64e562edd612.jpg?v=1786824846
   Price: $159.90 USD
 - [Authentic Turkish Chandelier by AURALAMP – 5 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-5-globe-handmade-decorative-ceiling-lamp-3): Illuminate your space with AURALAMP's stunning Turkish mosaic chandelier. Handcrafted beauty meets tradition, bringing Grand Bazaar charm to your home.
-  Updated: 2026-11-19T08:07:27Z
+  Updated: 2026-12-25T00:21:03Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
@@ -1075,7 +1075,7 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/6_e67fbb70-449d-49bd-939c-9affbacae655.jpg?v=1786824846
   Price: $159.90 USD
 - [Authentic Turkish Chandelier by AURALAMP – 5 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-5-globe-handmade-decorative-ceiling-lamp-6): Illuminate your space with AURALAMP's Turkish Mosaic Chandelier. Handcrafted, unique design inspired by Grand Bazaar heritage—bring authentic elegance home.
-  Updated: 2026-11-19T08:07:29Z
+  Updated: 2026-12-25T00:21:04Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
@@ -1089,7 +1089,7 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/7b94fc74-fd4a-4571-942e-568b2bad3045.jpg?v=1786824846
   Price: $159.90 USD
 - [Authentic Turkish Chandelier by AURALAMP - 5 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-5-globe-handmade-decorative-ceiling-lamp-8): Illuminate your space with AURALAMP's stunning Turkish Mosaic Chandelier. Handcrafted elegance from the Grand Bazaar, this piece showcases exquisite artistry.
-  Updated: 2026-11-19T08:07:30Z
+  Updated: 2026-12-25T00:21:05Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
@@ -1131,28 +1131,28 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/unnamed7.jpg?v=1786824846
   Price: $159.90 USD
 - [Authentic Turkish Chandelier – AURALAMP 5 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-5-globe-handmade-decorative-ceiling-lamp-14): Illuminate your space with AURALAMP's Turkish Mosaic Chandelier. Handmade globes, vibrant patterns, and Grand Bazaar heritage create a unique ambiance.
-  Updated: 2026-11-19T08:07:34Z
+  Updated: 2026-12-24T00:58:56Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/13_f2be1749-133d-4454-a4d9-3d6205ec796b.png?v=1786824846
   Price: $125.95 USD
 - [Authentic Turkish Chandelier – AURALAMP 5 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-5-globe-handmade-decorative-ceiling-lamp-15): Illuminate your space with the stunning AURALAMP Turkish Mosaic Chandelier. Handcrafted with 5 vibrant globes, it blends heritage and elegance seamlessly.
-  Updated: 2026-11-19T08:07:35Z
+  Updated: 2026-12-24T00:58:56Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/14.png?v=1786824846
   Price: $125.95 USD
 - [Authentic Turkish Chandelier – AURALAMP 5 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-5-globe-handmade-decorative-ceiling-lamp-16): Illuminate your space with AURALAMP's handcrafted Turkish Mosaic Chandelier. Experience the vibrant colors and exquisite craftsmanship of the Grand Bazaar.
-  Updated: 2026-11-19T08:07:35Z
+  Updated: 2026-12-24T00:58:57Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/15.png?v=1786824846
   Price: $125.95 USD
 - [Authentic Turkish Chandelier – AURALAMP 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp): Illuminate your space with AURALAMP's handmade Turkish Mosaic Chandelier. Crafted from vibrant glass, it captures Grand Bazaar elegance for timeless beauty.
-  Updated: 2026-11-19T08:07:36Z
+  Updated: 2026-12-24T00:58:57Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
@@ -1180,28 +1180,28 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/4_2d401522-1c33-4957-9687-33177d597a90.jpg?v=1786824787
   Price: $94.42 USD
 - [Authentic Turkish Chandelier - AURALAMP 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-4): Illuminate your space with AURALAMP's Turkish Mosaic Chandelier, showcasing vibrant handcrafted globes. A unique piece steeped in Grand Bazaar heritage.
-  Updated: 2026-11-19T08:07:38Z
+  Updated: 2026-12-24T00:58:58Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/5_75b61890-e3e8-4853-978b-9bd5f81897ca.jpg?v=1786824787
   Price: $94.42 USD
 - [Authentic Turkish Chandelier – AURALAMP 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-5): Illuminate your space with this exquisite Turkish Mosaic Chandelier by AURALAMP, featuring unique handcrafted globes and rich Grand Bazaar heritage.
-  Updated: 2026-11-19T08:07:39Z
+  Updated: 2026-12-24T00:58:58Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/6_a1bf44b0-14a3-4ba7-a5aa-4be1ad874550.jpg?v=1786824787
   Price: $94.42 USD
 - [Authentic Turkish Chandelier by AURALAMP - 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-6): Illuminate your space with this stunning AURALAMP Turkish mosaic chandelier. Handcrafted beauty and vibrant colors reflect authentic Grand Bazaar heritage.
-  Updated: 2026-11-19T08:07:40Z
+  Updated: 2026-12-24T00:58:59Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/7_effad117-a956-463d-a0c8-355aca78e5a3.jpg?v=1786824787
   Price: $94.42 USD
 - [Authentic Turkish AURALAMP Chandelier – 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-7): Illuminate your space with this AURALAMP Turkish Mosaic Chandelier. Handcrafted with exquisite glass globes, it's a piece of Grand Bazaar heritage.
-  Updated: 2026-11-19T08:07:40Z
+  Updated: 2026-12-25T00:21:06Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
@@ -1215,28 +1215,28 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/9_242668d1-1c89-4ca9-b0e9-3634873530a1.jpg?v=1786824786
   Price: $94.42 USD
 - [Authentic Turkish Chandelier - AURALAMP 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-9): Illuminate your space with the exquisite AURALAMP Turkish mosaic chandelier. Handcrafted, vibrant globes showcase authentic Grand Bazaar artistry.
-  Updated: 2026-11-19T08:07:41Z
+  Updated: 2026-12-24T00:58:59Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/10_a16f15cb-b3d2-40b6-be0d-1b81f5c5d749.jpg?v=1786824787
   Price: $94.42 USD
 - [Authentic Turkish Chandelier by AURALAMP – 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-kopya): Illuminate your space with AURALAMP's exquisite Turkish Mosaic Chandelier. Handcrafted elegance meets authentic Grand Bazaar heritage in each stunning globe.
-  Updated: 2026-11-19T08:07:42Z
+  Updated: 2026-12-24T00:58:59Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/11.png?v=1786824786
   Price: $94.42 USD
 - [Authentic Turkish Chandelier - AURALAMP 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-10): Illuminate your space with AURALAMP's stunning Turkish Mosaic Chandelier. Handcrafted with vibrant globes, it showcases authentic Grand Bazaar artistry.
-  Updated: 2026-11-19T08:07:43Z
+  Updated: 2026-12-24T00:58:59Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/12_8a7f30d5-8712-48dc-9d61-f51b1ac27ad1.jpg?v=1786824786
   Price: $94.42 USD
 - [Authentic Turkish Chandelier by AURALAMP – 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-11): Illuminate your space with our AURALAMP Turkish Mosaic Chandelier. Handcrafted with exquisite detail, this stunning piece blends tradition and elegance.
-  Updated: 2026-11-19T08:07:43Z
+  Updated: 2026-12-24T00:58:59Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
@@ -1250,7 +1250,7 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/14_62718464-3bd9-4b29-b34a-b5e8d1a620f5.jpg?v=1786824786
   Price: $94.42 USD
 - [Authentic Turkish Chandelier – AURALAMP 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-13): Illuminate your space with AURALAMP's exquisite Turkish Mosaic Chandelier. Handmade beauty meets authentic Grand Bazaar craftsmanship for a stunning statement.
-  Updated: 2026-11-19T08:07:45Z
+  Updated: 2026-12-24T00:58:59Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
@@ -1271,28 +1271,28 @@
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/17_69f93e88-718b-47a6-b241-15ec22fea36b.jpg?v=1786824786
   Price: $94.42 USD
 - [Authentic Turkish Chandelier – AURALAMP 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-16): Illuminate your space with our AURALAMP Turkish Mosaic Chandelier. Handcrafted elegance from the Grand Bazaar, each piece tells a unique story.
-  Updated: 2026-11-19T08:07:47Z
+  Updated: 2026-12-24T00:59:01Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/18_73c8b853-71b1-458c-8395-31e464ea2846.jpg?v=1786824786
   Price: $94.42 USD
 - [Authentic Turkish Chandelier by AURALAMP – 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-17): Illuminate your space with this AURALAMP Turkish mosaic chandelier. Handcrafted elegance, featuring vibrant glass globes that echo Grand Bazaar charm.
-  Updated: 2026-11-19T08:07:47Z
+  Updated: 2026-12-25T00:21:06Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/19_8bc421e2-9b7b-4407-b9c4-3e5768d1d9fb.jpg?v=1786824786
   Price: $94.42 USD
 - [Authentic Turkish Chandelier by AURALAMP – 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-18): Illuminate your space with AURALAMP's stunning Turkish Mosaic Chandelier. Handmade from exquisite glass, it brings a touch of Grand Bazaar elegance.
-  Updated: 2026-11-19T08:07:48Z
+  Updated: 2026-12-25T00:21:07Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/21_7791959e-c773-4e38-84e1-33ca16b8d550.jpg?v=1786824786
   Price: $94.42 USD
 - [Authentic Turkish Chandelier by AURALAMP – 3 Globe Design](https://mallturk.com/products/auralamp-original-turkish-mosaic-chandelier-3-globe-handmade-decorative-ceiling-lamp-19): Illuminate your space with AURALAMP's stunning Turkish Mosaic Chandelier. Handcrafted with vibrant glass globes, it's a piece of Grand Bazaar heritage.
-  Updated: 2026-11-19T08:07:49Z
+  Updated: 2026-12-25T00:21:06Z
   Vendor: AURALAMP
   Product Type: Chandelier
   Availability: Available
@@ -1878,15 +1878,15 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/110001604187205.jpg?v=1786191450
   Price: $68.59 USD
-- [Kütahya Porselen Snowy 4-Piece Turkish Coffee Cup Set for 2](https://mallturk.com/products/kutahya-porselen-snowy-4-piece-turkish-coffee-cup-set-for-2-hbc00003a857y): A modern 4-piece porcelain coffee set for two, inspired by winter and new beginnings. The patterned design features nature-inspired deer, owl and bear motifs. Includes two handled coffee cups and two saucers. Dishwasher safe.
-  Updated: 2026-11-19T08:08:02Z
+- [Snowy Porcelain Turkish Coffee Cup Set for 2 | Kutahya](https://mallturk.com/products/kutahya-porselen-snowy-4-piece-turkish-coffee-cup-set-for-2-hbc00003a857y): Snowy 4-piece Turkish coffee cup set by Kutahya Porselen with winter deer, owl and bear motifs, 2 cups and 2 saucers. Free express shipping worldwide.
+  Updated: 2026-12-23T23:54:07Z
   Vendor: KUTAHYA PORSELEN
   Product Type: Turkish Coffee Cup Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0750/7637/0484/files/110000312012189.jpg?v=1786191452
   Price: $65.60 USD
-- [Kütahya Porselen Snowy 4-Piece Turkish Coffee Cup Set for 2](https://mallturk.com/products/kutahya-porselen-snowy-4-piece-turkish-coffee-cup-set-for-2-hbc00003a857w): A modern 4-piece porcelain coffee set for two, inspired by winter and new beginnings. The patterned design features nature-inspired deer, owl and bear motifs. Includes two handled coffee cups and two saucers. Dishwasher safe.
-  Updated: 2026-11-19T08:08:02Z
+- [Kutahya Porselen Snowy Turkish Coffee Cup Set for 2](https://mallturk.com/products/kutahya-porselen-snowy-4-piece-turkish-coffee-cup-set-for-2-hbc00003a857w): Kutahya Porselen Snowy Turkish coffee cup set for 2: two porcelain cups and saucers with deer, owl and bear motifs. Free express shipping worldwide.
+  Updated: 2026-12-23T23:54:05Z
   Vendor: KUTAHYA PORSELEN
   Product Type: Turkish Coffee Cup Set
   Availability: Available
@@ -2737,6 +2737,14 @@
     Updated: 2026-12-04T06:38:07Z
     Author: MEHMET OKATAN
     Tags: Bucak Salep, Maras Ice Cream, Salep, Turkish Food, Turkish Ice Cream, Turkish Salep, Winter Drinks
+  - [Turkish Porcelain: Tableware Made for Everyday Life and Special Occasions](https://mallturk.com/blogs/news/turkish-porcelain-tableware-made-for-everyday-life-and-special-occasions): <p>Explore Turkish porcelain from Porland and Gural Porselen, from dinner sets and coffee cups to cookware and decor for every occasion.</p>
+    Updated: 2026-12-24T22:00:08Z
+    Author: MEHMET OKATAN
+    Tags: Dinner Sets, Gural Porselen, Porcelain Cookware, Porcelain Dinnerware, Porland, Turkish Coffee Sets, Turkish Porcelain, Turkish Tableware
+  - [Ottoman Glass Art: Turkish Heritage in Glass](https://mallturk.com/blogs/news/ottoman-glass-art-turkish-heritage-in-glass): <p data-pm-slice="1 1 []"><span>Discover the beauty of Ottoman Glass Art by Pasabahce at MallTurk, where traditional Turkish glassmaking, elegant designs and centuries of cultural heritage come together.</span></p>
+    Updated: 2026-12-26T22:46:07Z
+    Author: MEHMET OKATAN
+    Tags: Cesm-i Bulbul, Decorative Glass, Decorative Glassware, Ottoman Glass Art, Ottoman Heritage, Pasabahce, Turkish Craftsmanship, Turkish Glass Art, Turkish Glassware, Turkish Heritage, Turkish Vases
 
 ## Store Pages
 
