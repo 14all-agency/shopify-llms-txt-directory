@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2017-11-25T02:23:40Z
 - Contact Email: Info@flowformulas.com
-- Updated At: 2026-12-22T00:32:12.234Z
+- Updated At: 2026-12-29T00:32:22.651Z
 
 ## Products
 
 - [Purist Water Bottles | Flow Formulas](https://flowformulas.com/products/water-bottle): Choose Flow Formulas Purist bottles in clear 22 oz, clear 26 oz or insulated 23 oz. MoFlow lids are leak-proof when closed.
-  Updated: 2026-12-19T22:59:25Z
+  Updated: 2026-12-28T18:26:56Z
   Vendor: Flow Formulas
   Product Type: Water Bottle
   Availability: Available
@@ -29,7 +29,7 @@
     Image: https://cdn.shopify.com/s/files/1/2581/8346/products/FF-22OZ-BOTTLE-01.jpg?v=1688133258
     Price: $9.99 USD
 - [Recovery Drink Mix | Flow Formulas](https://flowformulas.com/products/recovery-drink-mix): Chocolate or Vanilla recovery drink powder with carbohydrates, pea protein, brown rice protein and tart cherries. Blend with water or nondairy milk.
-  Updated: 2026-12-21T14:55:16Z
+  Updated: 2026-12-28T19:57:47Z
   Vendor: Flow Formulas
   Product Type: Recovery Drink Mix
   Availability: Available
@@ -114,7 +114,7 @@
     Availability: Available
     Price: $200.00 USD
 - [Carbohydrate Powder for Endurance Gels | Flow Formulas](https://flowformulas.com/products/endurance-gel-mix): Mix Flow carbohydrate powder into your own endurance gel. Customize thickness and calories in a reusable flask for cycling, running, training, and racing.
-  Updated: 2026-12-18T19:44:57Z
+  Updated: 2026-12-28T16:11:41Z
   Vendor: Flow Formulas
   Product Type: Endurance Gel Mix
   Availability: Available
@@ -142,7 +142,7 @@
     Image: https://cdn.shopify.com/s/files/1/2581/8346/products/FF-FLASK-LID-250ML-PREVIEW.jpg?v=1690828595
     Price: $8.99 USD
 - [Recovery Drink Mix, Single Serving | Flow Formulas](https://flowformulas.com/products/recovery-drink-mix-single-serving): Try Chocolate or Vanilla Recovery Drink Mix in a single-serving PLA pouch. A blend of carbohydrates, pea protein and brown rice protein.
-  Updated: 2026-12-10T23:12:36Z
+  Updated: 2026-12-28T19:57:47Z
   Vendor: Flow Formulas
   Product Type: Recovery Drink Mix
   Availability: Available
@@ -163,7 +163,7 @@
   Image: https://cdn.shopify.com/s/files/1/2581/8346/files/FFHeatherGreyHatSm.png?v=1715703323
   Price: $29.99 USD
 - [Endurance Chews Beta 2.0 | Flow Formulas](https://flowformulas.com/products/endurance-chews): Portable Endurance Chews with calories and electrolytes for training, racing and hiking. Five chews per package; choose your flavor.
-  Updated: 2026-12-19T22:59:16Z
+  Updated: 2026-12-28T15:00:26Z
   Vendor: Flow Formulas
   Product Type: Endurance Chews
   Availability: Available
@@ -188,7 +188,7 @@
   Image: https://cdn.shopify.com/s/files/1/2581/8346/files/NavyFFSocksBack.jpg?v=1735058106
   Price: $19.99 USD
 - [Carbohydrate Powder Endurance Drink Mix | Flow Formulas](https://flowformulas.com/products/endurance-drink-mix-new-bag-size-1): Fuel long rides, runs, and races with Flow carbohydrate powder. A research-backed endurance drink mix with electrolytes in a 10-serving bag.
-  Updated: 2026-12-21T21:47:06Z
+  Updated: 2026-12-28T19:24:33Z
   Vendor: Flow Formulas
   Product Type: Endurance Drink Mix
   Availability: Available
@@ -225,7 +225,7 @@
     Availability: Available
     Price: $32.99 USD
 - [Carbohydrate Powder 30-Serving Bulk Bag | Flow Formulas](https://flowformulas.com/products/endurance-drink-mix-new-bag-size-copy): Stock up on Flow carbohydrate powder in a 30-serving bulk bag. Endurance drink mix for cycling, running, and triathlon. Scoop sold separately.
-  Updated: 2026-12-21T14:54:56Z
+  Updated: 2026-12-28T21:20:06Z
   Vendor: Flow Formulas
   Product Type: Endurance Drink Mix
   Availability: Available
@@ -240,7 +240,7 @@
     Availability: Available
     Price: $89.99 USD
 - [Flavorless Carbohydrate Powder & Sodium | Flow Formulas](https://flowformulas.com/products/high-low-sodium-endurance-mix-new-bag-size): Explore Flow flavorless carbohydrate powder with high and low sodium options. Use alone or blend with flavored endurance drink mixes for your fueling plan.
-  Updated: 2026-12-19T22:59:26Z
+  Updated: 2026-12-28T16:11:42Z
   Vendor: Flow Formulas
   Product Type: Endurance Drink Mix
   Availability: Available
@@ -257,21 +257,21 @@
     Availability: Not Available
     Price: $32.99 USD
 - [Endurance Drink Mix Scoop, 53 cc | Flow Formulas](https://flowformulas.com/products/endurance-drink-mix-scoop-53-cc): Add a plastic 53 cc measuring scoop for your Flow Formulas bulk Endurance Drink Mix bag.
-  Updated: 2026-12-10T23:12:39Z
+  Updated: 2026-12-28T15:00:27Z
   Vendor: Flow Formulas
   Product Type: Measuring Scoop
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2581/8346/files/53CCLongHandleScoop.jpg?v=1745946455
   Price: $1.00 USD
 - [Dylan Johnson Carbohydrate Powder | Flow Formulas](https://flowformulas.com/products/dylan-johnson-special-edition): Fuel long rides with Dylan Johnson Special Edition carbohydrate powder. A flavorless endurance drink mix with carbs and sea salt, without citric acid.
-  Updated: 2026-12-16T13:56:18Z
+  Updated: 2026-12-28T19:57:27Z
   Vendor: Flow Formulas
   Product Type: Endurance Drink Mix
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2581/8346/files/EDM-6090-DJ-SE-FRONT.jpg?v=1749654135
   Price: $32.99 USD
 - [Endurance & Recovery Nutrition Starter Pack | Flow Formulas](https://flowformulas.com/products/starter-pack): Explore Flow Formulas with a bundle of Endurance Drink Mix, Recovery Drink Mix and Endurance Chews. Choose your flavor combination.
-  Updated: 2026-12-21T14:55:33Z
+  Updated: 2026-12-28T19:57:57Z
   Vendor: Flow Formulas
   Product Type: Sports Nutrition Bundle
   Availability: Available
@@ -403,14 +403,14 @@
     Availability: Not Available
     Price: $78.48 USD
 - [Apple Cider Carbohydrate Powder | Flow Formulas](https://flowformulas.com/products/endurance-drink-mix-apple-cider-kerry-werner-special-edition-10-serving): Shop Kerry Werner Apple Cider carbohydrate powder from Flow Formulas. A 10-serving endurance drink mix you can prepare hot or cold for your next ride.
-  Updated: 2026-12-21T18:38:13Z
+  Updated: 2026-12-28T19:57:24Z
   Vendor: Flow Formulas
   Product Type: Endurance Drink Mix
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2581/8346/files/EDM-6090-KW-APPLE-CIDER-FRONT.jpg?v=1760027851
   Price: $32.99 USD
 - [Caffeinated Carbohydrate Powder, 10 Servings | Flow Formulas](https://flowformulas.com/products/caffeinated-endurance-drink-mix-10-serving): Shop Flow caffeinated carbohydrate powder in a 10-serving bag. Endurance drink mix with sodium for cycling, running, triathlon, training, and racing.
-  Updated: 2026-12-19T22:59:16Z
+  Updated: 2026-12-28T19:24:15Z
   Vendor: Flow Formulas
   Product Type: Endurance Drink Mix
   Availability: Available
@@ -429,21 +429,21 @@
   Image: https://cdn.shopify.com/s/files/1/2581/8346/files/EDM-6090-HA-SE-FRONT.jpg?v=1778614247
   Price: $32.99 USD
 - [Caffeinated Carbohydrate Powder, 15 Servings | Flow Formulas](https://flowformulas.com/products/caffeine-endurance-drink-mix-15-serving-bag): Shop Flow Raspberry-Lemon carbohydrate powder with caffeine and sodium. A 15-serving endurance drink mix for long training sessions and race preparation.
-  Updated: 2026-12-16T13:56:18Z
+  Updated: 2026-12-24T04:50:28Z
   Vendor: Flow Formulas
   Product Type: Endurance Drink Mix
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2581/8346/files/6090RLCAFF_FRONT_2048_cc4d755d-bc08-4cba-bacf-e6f209addcf6.jpg?v=1790177302
   Price: $45.00 USD
 - [Project L Lactate Nutrition, Lemon Burst | Flow Formulas](https://flowformulas.com/products/project-l-lactate-nutrition-lemon-burst): Mix Project L Lemon Burst into an endurance drink or gel. Each serving provides 100 g of carbohydrates, 10 g of lactate, and 700 mg of sodium.
-  Updated: 2026-12-19T22:59:25Z
+  Updated: 2026-12-28T02:43:43Z
   Vendor: Flow Formulas
   Product Type: Endurance Nutrition
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2581/8346/files/project-l-lemon-burst-front.jpg?v=1793331589
   Price: $34.99 USD
 - [Flow Formulas Arm Warmers](https://flowformulas.com/products/flow-formulas-arm-warmers): Overview: Thermal compression fabric with a brushed fleecy inside. We use a custom silicon gripper at the bicep. Fit: The circumference of our arm warmers is designed to match up with the openings of our jersey sleeves. We'd recommend ordering the same size as your jersey. Ladies should order one size down. Lengths: 2XL: 20" XL: 19 3/8" L: 18 1/2" M: 17 7/8" S: 17" Note: TBB Custom items are made to order with an estimated delivery timeline of 6 weeks and will ship separately from your Flow order. Due to immediate production schedules, orders cannot be canceled once placed. All custom sales are final and non-refundable. Please contact their customer service prior to purchase if you require sizing assistance.
-  Updated: 2026-12-10T23:12:41Z
+  Updated: 2026-12-27T14:23:28Z
   Vendor: The Black Bibs Custom
   Product Type: Flow Ambassadors
   Availability: Available
@@ -507,7 +507,7 @@
     Image: https://cdn.shopify.com/s/files/1/2581/8346/files/FLOWFORMULASBUTTONDOWNSHIRT20275.jpg?v=1794438858
     Price: $65.00 USD
 - [Flow Formulas Wind Vest](https://flowformulas.com/products/flow-formulas-wind-vest): Overview: This light and packable vest uses a durable two way zipper to make it a bit easier to access your jersey pockets. That being said, having two large rear pockets on the vest itself gives you more than enough storage capacity for most rides. Now the Technical Stuff: Wind resistant fabric Breathable stretchy mesh fabric on back Two large rear pockets Zipper guard at neckline to avoid pinching Fit: For guys we would recommend ordering your jersey size. There is enough room underneath for base layers and jerseys. Ladies should order one size smaller. Note: TBB Custom items are made to order with an estimated delivery timeline of 6 weeks and will ship separately from your Flow order. Due to immediate production schedules, orders cannot be canceled once placed. All custom sales are final and non-refundable. Please contact their customer service prior to purchase if you require sizing assistance.
-  Updated: 2026-12-11T21:20:26Z
+  Updated: 2026-12-27T20:51:36Z
   Vendor: The Black Bibs Custom
   Product Type: Flow Ambassadors
   Availability: Available
@@ -699,7 +699,7 @@
     Image: https://cdn.shopify.com/s/files/1/2581/8346/files/FLOWFORMULASROADSUIT20275.jpg?v=1794438858
     Price: $175.00 USD
 - [Flow Formulas Air Speed II](https://flowformulas.com/products/flow-formulas-air-speed-ii): Overview: We took a winning design and gave it a facelift. The sleeves on the Airspeed II are set in meaning the panel doesn't go all the way to the collar. This improves fit, comfort, and aesthetics. We took the aerodynamic ridged fabric from the original design but removed the power band at the arm opening to reduce compression. Now the Technical Stuff: Fully hidden YKK zipper 3 rear pockets with a reflective tab on the left side Body Fabric - lightweight Power Mesh Sleeve Fabric - Italian MITI Speed fabric Low collar Weight (Medium): 132g SPF 35+ Fit: This is one of our most aggressive jerseys. We would categorize it as aero or tight fit. Note: TBB Custom items are made to order with an estimated delivery timeline of 6 weeks and will ship separately from your Flow order. Due to immediate production schedules, orders cannot be canceled once placed. All custom sales are final and non-refundable. Please contact their customer service prior to purchase if you require sizing assistance.
-  Updated: 2026-12-21T06:53:36Z
+  Updated: 2026-12-27T20:51:38Z
   Vendor: The Black Bibs Custom
   Product Type: Flow Ambassadors
   Availability: Available
@@ -761,7 +761,7 @@
     Image: https://cdn.shopify.com/s/files/1/2581/8346/files/FLOWFORMULASAIRSPEEDII20275_3228ca49-9861-4c45-8e42-7cdbbadacdc0.jpg?v=1794438858
     Price: $80.00 USD
 - [Flow Formulas Ultimate Gravel Suit](https://flowformulas.com/products/flow-formulas-ultimate-gravel-suit): Overview: The Ultimate Gravel Suit is the perfect companion for your next gravel race. With side and rear pockets for nutrition and gear storage, you'll have everything you need at your fingertips. Plus, our Ultimate pad provides unbeatable comfort and support, just like our popular Ultimate and Adventure bibs. Take your performance to the next level with the Ultimate Gravel Suit. Now the Technical Stuff: 5cm Italian silicon-infused leg opening Italian MITI Speed fabric body and sleeves Ultimate Pad open collar Side and rear pockets Fit Information: This suit features an aggressive fit. Expect it to be snug or aero fit. We recommend ordering the same size as your bibs. Note: TBB Custom items are made to order with an estimated delivery timeline of 6 weeks and will ship separately from your Flow order. Due to immediate production schedules, orders cannot be canceled once placed. All custom sales are final and non-refundable. Please contact their customer service prior to purchase if you require sizing assistance.
-  Updated: 2026-12-10T23:12:44Z
+  Updated: 2026-12-27T14:23:14Z
   Vendor: The Black Bibs Custom
   Product Type: Flow Ambassadors
   Availability: Available
@@ -947,7 +947,7 @@
     Image: https://cdn.shopify.com/s/files/1/2581/8346/files/FLOWFORMULASLONGSLEEVEJERSEY20275.jpg?v=1794438858
     Price: $85.00 USD
 - [Flow Formulas Air Speed Pro](https://flowformulas.com/products/flow-formulas-air-speed-pro): Overview: Introducing the newest version of our Air Speed, this next-generation jersey takes aerodynamic prowess to new heights. Featuring aerodynamic ridged fabric on the front panels and sleeves, the Air Speed Pro sets a new standard for speed. These advanced materials are placed to reduce drag and enhance airflow, ensuring you slice through the wind. We've extended the sleeves a few cm for a sleeker, more streamlined profile, designed to hug your arms and minimize resistance. This longer sleeve design not only enhances aerodynamics but also matches the modern aesthetic of world tour pro kits. Crafted to fit like a second skin, the Air Speed Pro Jersey boasts a snug yet comfortable fit reminiscent of our skinsuits. If you're looking for a race fit jersey, look no further. Now the Technical Stuff: Fully hidden YKK zipper Elbow length sleeves 3 rear pockets with a reflective tab on the left side Front and side panel fabric - Ridged Italian Speed Fabric Sleeve Fabric - Ridged Italian Speed Fabric Back panel fabric - Compressive Low collar Weight (Medium): 187g SPF 35+ Fit: Crafted to fit like a second skin, the Air Speed Pro Jersey boasts a snug yet comfortable fit reminiscent of our skinsuits. If you're looking for a race fit jersey, look no further. Note: TBB Custom items are made to order with an estimated delivery timeline of 6 weeks and will ship separately from your Flow order. Due to immediate production schedules, orders cannot be canceled once placed. All custom sales are final and non-refundable. Please contact their customer service prior to purchase if you require sizing assistance.
-  Updated: 2026-12-10T23:12:44Z
+  Updated: 2026-12-28T20:15:22Z
   Vendor: The Black Bibs Custom
   Product Type: Flow Ambassadors
   Availability: Available
@@ -1009,7 +1009,7 @@
     Image: https://cdn.shopify.com/s/files/1/2581/8346/files/FLOWFORMULASAIRSPEEDII20275.jpg?v=1794438858
     Price: $90.00 USD
 - [Flow Formulas Ultimate Adventure Bibs](https://flowformulas.com/products/flow-formulas-ultimate-adventure-bibs): Overview: Our Adventure Bibs feature side and rear pockets and use our new Ultimate Italian carbon pad. The stretchy pockets are large enough for an iPhone, banana, or any other cargo you might need to stow. The rear pockets are more gel-sized. The fit on these is tighter than our regular Adventure bibs so size up if you're borderline on size. Note* These bibs are NAVY BLUE Note: TBB Custom items are made to order with an estimated delivery timeline of 6 weeks and will ship separately from your Flow order. Due to immediate production schedules, orders cannot be canceled once placed. All custom sales are final and non-refundable. Please contact their customer service prior to purchase if you require sizing assistance.
-  Updated: 2026-12-21T06:53:35Z
+  Updated: 2026-12-27T20:51:37Z
   Vendor: The Black Bibs Custom
   Product Type: Flow Ambassadors
   Availability: Available
@@ -1235,7 +1235,7 @@
   Updated: 2026-12-10T20:12:51Z
   Total Products: 0
 - [Caffeine-free](https://flowformulas.com/collections/caffeine-free): Shop caffeine-free endurance fueling options from Flow Formulas for training, racing, and long days outside.
-  Updated: 2026-12-19T12:03:38Z
+  Updated: 2026-12-27T12:04:48Z
   Total Products: 2
 - [This is a great drink that gives you enough electrolytes and fuel for short or long rides. -Greg Holick, Golden, CO](https://flowformulas.com/collections/this-is-a-great-drink-that-gives-you-enough-electrolytes-and-fuel-for-short-or-long-rides-greg-holick-golden-co): - Flow Formulas
   Updated: 2026-12-10T20:12:51Z
@@ -1256,7 +1256,7 @@
   Updated: 2026-12-10T20:12:52Z
   Total Products: 0
 - [Products](https://flowformulas.com/collections/all-products): Explore Flow Formulas endurance drink mixes, electrolytes, chews, recovery nutrition, and gear for training and racing.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 26
 - [Individual Race Tubes](https://flowformulas.com/collections/individual-packets): Browse individual endurance nutrition servings from Flow Formulas for race day, travel, and workouts away from home.
   Updated: 2026-12-20T12:02:21Z
@@ -1271,94 +1271,94 @@
   Updated: 2026-12-10T20:12:52Z
   Total Products: 0
 - [Gear](https://flowformulas.com/collections/gear): Shop Flow Formulas water bottles, reusable gel flasks, and accessories for your endurance training and race kit.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 25
 - [Blog](https://flowformulas.com/collections/blog): - Flow Formulas
   Updated: 2026-12-10T20:12:52Z
   Total Products: 0
 - [Collection for  codes](https://flowformulas.com/collections/collection-for--codes): - Flow Formulas
-  Updated: 2026-12-21T12:02:42Z
-  Total Products: 27
+  Updated: 2026-12-28T12:02:31Z
+  Total Products: 30
 - [Endurance Drink Mix](https://flowformulas.com/collections/endurance-drink-mix): Shop carbohydrate powder with electrolytes for cycling, running, and triathlon. Compare flavors, sodium options, and bag sizes.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 9
 - [Best  Products](https://flowformulas.com/collections/best--products): Explore popular Flow Formulas products for endurance fueling, electrolyte hydration, and post-workout recovery.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 60
 - [Newest Products](https://flowformulas.com/collections/newest-products): Explore the latest Flow Formulas releases, including endurance nutrition, hydration mixes, and training accessories.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 60
 - [Endurance Gel Mix](https://flowformulas.com/collections/endurance-gel-mix): Shop Flow Formulas Endurance Gel Mix and reusable flasks. Mix your own gel and adjust the consistency for training or racing.
-  Updated: 2026-12-19T12:03:38Z
+  Updated: 2026-12-23T12:05:19Z
   Total Products: 2
 - [Hydration Electrolyte Mix](https://flowformulas.com/collections/electrolyte-mix): Shop Flow Formulas electrolyte hydration powder for training and active days. Explore Lemonade and Passion Fruit options.
-  Updated: 2026-12-17T12:03:44Z
+  Updated: 2026-12-22T12:06:12Z
   Total Products: 1
 - [Recovery Drink Mix](https://flowformulas.com/collections/recovery-drink-mix): Shop Flow Formulas recovery drink mixes with carbohydrates and plant protein. Explore flavors and serving options for after training.
-  Updated: 2026-12-20T12:02:21Z
+  Updated: 2026-12-27T12:04:48Z
   Total Products: 2
 - [Digital Goods VAT Tax](https://flowformulas.com/collections/digital-goods-vat-tax): - Flow Formulas
   Updated: 2026-12-10T20:12:53Z
   Total Products: 0
 - [Endurance Chews](https://flowformulas.com/collections/endurance-chews): Shop portable Flow Formulas Endurance Chews with carbohydrates and electrolytes for long rides, runs, and races.
-  Updated: 2026-12-18T12:03:40Z
+  Updated: 2026-12-23T12:05:19Z
   Total Products: 2
 - [All Products](https://flowformulas.com/collections/all): Browse the Flow Formulas catalog for endurance nutrition, electrolyte hydration, recovery drink mixes, and training accessories.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 60
 - [Before Activity](https://flowformulas.com/collections/before-activity): Prepare for training with Flow Formulas hydration and fuel. Explore before-activity products, mixing directions and a repeatable preparation routine.
-  Updated: 2026-12-20T12:02:21Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 8
 - [During Activity](https://flowformulas.com/collections/during-activity): Shop endurance fuel for long workouts and races. Compare Flow Formulas drink mixes, gel formats and hydration options for nutrition during activity.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 26
 - [After Activity](https://flowformulas.com/collections/after-activity): Shop post-workout recovery nutrition from Flow Formulas. Explore carbohydrate and plant-protein recovery mixes, hydration and product preparation guides.
-  Updated: 2026-12-20T12:02:21Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 6
 - [Special Edition Nutrition](https://flowformulas.com/collections/special-edition-nutrition): Explore special edition Flow Formulas endurance nutrition, including athlete collaborations and limited-release drink mix flavors.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 8
 - [Running](https://flowformulas.com/collections/running): Shop running nutrition for training miles and race day. Explore electrolyte hydration, drink mixes, gel fuel and recovery from Flow Formulas.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 36
 - [Swimming](https://flowformulas.com/collections/swimming): Shop swimming nutrition for pool and open-water training. Explore hydration, fuel for longer sessions and recovery drink mixes from Flow Formulas.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 28
 - [Trail Running](https://flowformulas.com/collections/trail-running): Shop trail running nutrition for climbs, long routes and ultra training. Find drink mixes, flask-ready gel fuel and recovery nutrition from Flow Formulas.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 36
 - [Cycling](https://flowformulas.com/collections/cycling): Shop cycling nutrition for road, gravel and long rides. Explore endurance drink mixes, hydration, gel fuel and post-ride recovery from Flow Formulas.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 36
 - [Mountain Biking](https://flowformulas.com/collections/mountain-biking): Shop mountain biking nutrition for climbs, singletrack and long laps. Explore hydration, endurance drink mix, gel fuel and recovery from Flow Formulas.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 26
 - [Hiking](https://flowformulas.com/collections/hiking): Shop hiking nutrition for long days outside. Explore electrolyte hydration, endurance drink mixes and portable gel fuel for your next route.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 26
 - [Skiing](https://flowformulas.com/collections/skiing): Shop skiing nutrition for Nordic sessions, touring and mountain days. Explore hydration, endurance drink mixes and recovery nutrition from Flow Formulas.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 28
 - [Triathlon](https://flowformulas.com/collections/triathlon): Shop triathlon nutrition for swim, bike and run training. Build your routine with hydration, endurance drink mix, gel fuel and recovery from Flow Formulas.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 28
 - [Flow+](https://flowformulas.com/collections/flow): Browse Flow+ eligible products and build a recurring delivery of your go-to Flow Formulas training and race nutrition.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 15
 - [Endurance Nutrition](https://flowformulas.com/collections/endurance-nutrition): Build your endurance nutrition plan with Flow Formulas hydration, carbohydrate drink mixes, gels, chews, and recovery options.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 60
 - [Sports Nutrition for Runners](https://flowformulas.com/collections/sports-nutrition-for-runners): Explore Flow Formulas sports nutrition for runners, from electrolyte hydration and portable fuel to post-run recovery mixes.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 60
 - [Fitness](https://flowformulas.com/collections/fitness): Shop workout nutrition for gym sessions, conditioning and longer training. Explore Flow Formulas hydration, endurance fuel and recovery drink mixes.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 11
 - [Halloween ](https://flowformulas.com/collections/halloween-): Halloween SaleSave 20% sitewide October 9–18, 2026. Use code SPOOKY20 at checkout.The only monster is the bonk.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 60
 - [Holiday](https://flowformulas.com/collections/black-friday)
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-28T12:02:31Z
   Total Products: 23
 
 ## Blogs
