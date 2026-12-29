@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2026-09-16T11:40:41Z
 - Contact Email: office.margal24@gmail.com
-- Updated At: 2026-12-21T01:02:26.360Z
+- Updated At: 2026-12-29T01:19:49.296Z
 
 ## Collections
 
@@ -132,6 +132,14 @@
     Updated: 2026-12-18T09:01:29Z
     Author: Galmar Jawellery
     Tags: care, gemstone protection, how to care for jewelry, jewellery, jewelry, jewelry maintenance, ring, ring cleaning, rings, tips for ring preservation
+  - [Ring Care for Beginners: Essential Jewelry Maintenance Tips](https://www.galmar-jewellery.com/blogs/news/ring-care-for-beginners-essential-jewelry-maintenance-tips): Ring Care for Beginners: Essential Jewelry Maintenance Tips
+    Updated: 2026-12-24T09:01:00Z
+    Author: Galmar Jawellery
+    Tags: beginner tips, cleaning, cleaning gold rings, jewellery, jewelry, jewelry maintenance, ring, ring care, ring storage tips, rings
+  - [Quick Repairs and Care Tips for Your Precious Rings and Jewelry](https://www.galmar-jewellery.com/blogs/news/quick-repairs-and-care-tips-for-your-precious-rings-and-jewelry): Quick Repairs and Care Tips for Your Precious Rings and Jewelry
+    Updated: 2026-12-25T09:01:40Z
+    Author: Galmar Jawellery
+    Tags: cleaning, jewellery, jewelry, jewelry care, jewelry cleaning, precious jewelry care, quick ring repairs, ring, ring repair, rings
 
 ## Store Pages
 
