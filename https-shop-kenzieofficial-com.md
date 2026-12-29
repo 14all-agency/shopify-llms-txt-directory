@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2024-09-27T14:55:39Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T01:12:47.141Z
+- Updated At: 2026-12-29T01:25:37.523Z
 
 ## Products
 
 - [Casualty Hoodie](https://shop.kenzieofficial.com/products/casualty-hoodie): 80/20 cotton/polyester hoodie in black with logo print on the front and casualty design on the back
-  Updated: 2026-12-16T16:12:54Z
+  Updated: 2026-12-26T23:20:53Z
   Vendor: Kenzie
   Product Type: Hoodie
   Availability: Available
@@ -109,7 +109,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $50.00 USD
 - [Bow Tee](https://shop.kenzieofficial.com/products/portrait-tee): 100% cotton t-shirt in white with logo design printed on the front. certain tees are printed with tour dates on the back
-  Updated: 2026-12-16T16:12:54Z
+  Updated: 2026-12-26T23:20:52Z
   Vendor: Kenzie
   Product Type: T-Shirt
   Availability: Available
@@ -155,21 +155,21 @@ your agent can transact everywhere.
     Image: https://cdn.shopify.com/s/files/1/0720/2963/4815/files/Kenzie_Bow_Tee_Back.png?v=1749154355
     Price: $20.00 USD
 - [Bow Tote](https://shop.kenzieofficial.com/products/bow-tote): 100% cotton tote bag in natural
-  Updated: 2026-12-16T16:12:55Z
+  Updated: 2026-12-26T23:20:52Z
   Vendor: Kenzie
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0720/2963/4815/files/P1010112.jpg?v=1731946597
   Price: $20.00 USD
 - [Logo Sticker](https://shop.kenzieofficial.com/products/logo-sticker): Black die-cut vinyl sticker featuring Kenzie's logo
-  Updated: 2026-12-16T16:12:55Z
+  Updated: 2026-12-26T23:20:56Z
   Vendor: Kenzie
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0720/2963/4815/files/KNZIE_Logo_Sticker.png?v=1738882332
   Price: $5.00 USD
 - [Cat Crop Tank](https://shop.kenzieofficial.com/products/cat-crop-tank): 100% combed cotton, baby rib cropped tank top in white. stretches up to 2x its original size. made in the USA
-  Updated: 2026-12-16T16:12:55Z
+  Updated: 2026-12-26T23:20:54Z
   Vendor: Kenzie
   Product Type: T-Shirt
   Availability: Available
@@ -190,7 +190,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [Logo Boxer Shorts](https://shop.kenzieofficial.com/products/logo-boxer-shorts): 100% woven cotton shorts in blue stripe with woven label. Single button fly opening.
-  Updated: 2026-12-16T16:12:55Z
+  Updated: 2026-12-26T23:20:54Z
   Vendor: Kenzie
   Product Type: Shorts
   Availability: Available
@@ -211,7 +211,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [Embroidered Dad Hat](https://shop.kenzieofficial.com/products/embroidered-dad-hat): 100% cotton twill dad hat in brown.
-  Updated: 2026-12-16T16:12:56Z
+  Updated: 2026-12-26T23:20:54Z
   Vendor: Kenzie
   Product Type: Hat
   Availability: Available
