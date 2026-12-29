@@ -10,19 +10,19 @@
 - Contact Email: info@thevitaminstore.ca
 - Contact Phone: 2042283321
 - Address: 91 Royal Crest Drive Winnipeg Manitoba R3P 2R1
-- Updated At: 2026-12-21T00:47:35.224Z
+- Updated At: 2026-12-29T00:34:36.315Z
 
 ## Products
 
 - [NFH Chromium SAP 60 Capsules](https://www.healthygrove.ca/products/nfh-chromium-sap-60-capsule): NFH Chromium SAP offers chromium to support glucose metabolism and reduce cravings. 60 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:46:59Z
+  Updated: 2026-12-23T16:08:50Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_9c2ba15c-75c9-401e-95de-2307a79a279a.jpg?v=1731463845
   Price: $23.10 CAD
 - [NFH Cordycepts SAP 60 Capsules](https://www.healthygrove.ca/products/nfh-cordycepts-sap-60-capsule): NFH Cordycepts SAP offers full-spectrum medicinal mushrooms for immune and cognitive support. 60 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:01Z
+  Updated: 2026-12-24T02:26:33Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -57,14 +57,14 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_e2d0f763-46b5-4676-ba90-6228e2857b55.jpg?v=1731464107
   Price: $49.80 CAD
 - [NFH D-Ribose SAP 500g](https://www.healthygrove.ca/products/nfh-d-ribose-sap-500g): NFH D-Ribose SAP provides D-ribose to replenish cellular energy stores. 500 g. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:02Z
+  Updated: 2026-12-24T02:26:42Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/D-RiboseSAPShopifyProductPhoto.jpg?v=1731464156
   Price: $121.90 CAD
 - [NFH EGCG SAP](https://www.healthygrove.ca/products/nfh-egcg-sap-60-90-capsule): NFH EGCG SAP provides green tea EGCG antioxidants for metabolism and cell protection. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:03Z
+  Updated: 2026-12-23T16:08:55Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -78,7 +78,7 @@
     Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_f0f2d5e8-5bb8-49ac-b93a-0dc24f15573d.jpg?v=1731464214
     Price: $114.90 CAD
 - [NFH EPO SAP 90 Softgels](https://www.healthygrove.ca/products/nfh-epo-sap-90-softgel): NFH EPO SAP: Evening primrose oil (EPO) contains essential fatty acids that have several beneficial effects in the body. 90 softgels.
-  Updated: 2026-12-16T17:47:03Z
+  Updated: 2026-12-24T02:26:32Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -92,21 +92,21 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_7ca520c5-3172-4d16-bdc1-525f0788fd35.jpg?v=1731464289
   Price: $44.60 CAD
 - [NFH GLA SAP 90 Softgels](https://www.healthygrove.ca/products/nfh-gla-sap-90-softgel): NFH GLA SAP provides omega-3 EPA and DHA for heart, brain and joint health. 90 softgels. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:05Z
+  Updated: 2026-12-24T02:26:36Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_a2133cbb-26cb-451b-9095-0446e58b9c07.jpg?v=1731464359
   Price: $53.10 CAD
 - [NFH Gluco SAP 60 Capsules](https://www.healthygrove.ca/products/nfh-gluco-sap-60-capsule): NFH Gluco SAP provides nutrients to support metabolism and healthy blood sugar. 60 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:05Z
+  Updated: 2026-12-24T02:26:33Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_6843b268-8f18-479e-b730-346ea71acfb1.jpg?v=1731464386
   Price: $52.30 CAD
 - [NFH Hawthorn SAP 90 Capsules](https://www.healthygrove.ca/products/nfh-hawthorn-sap-90-capsule): NFH Hawthorn SAP provides targeted nutrients for cardiovascular health and circulation. 90 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:06Z
+  Updated: 2026-12-23T16:08:58Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -134,21 +134,21 @@
     Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_44839a9b-3736-44dc-b9c0-7dd8b05f1c7b.jpg?v=1731464478
     Price: $96.10 CAD
 - [NFH I3C SAP 60 Capsules](https://www.healthygrove.ca/products/nfh-i3c-sap-60-capsule): NFH I3C SAP provides DIM and indole-3-carbinol for healthy estrogen metabolism. 60 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:08Z
+  Updated: 2026-12-25T01:30:11Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_684e5bd7-82b1-4330-82e5-2132c09c824b.jpg?v=1731464584
   Price: $42.50 CAD
 - [NFH Inositol SAP 500g](https://www.healthygrove.ca/products/nfh-inositol-sap-500g): NFH Inositol SAP offers myo-inositol for hormonal balance and mood support. 500 g. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:08Z
+  Updated: 2026-12-24T02:26:45Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/InositolSAPShopifyProductPhoto.jpg?v=1731464640
   Price: $75.90 CAD
 - [NFH L-Lysine SAP 90 Capsules](https://www.healthygrove.ca/products/nfh-l-lysine-sap-90-capsule): NFH L-Lysine SAP delivers L-lysine for immune support and collagen formation. 90 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:11Z
+  Updated: 2026-12-23T07:49:39Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -162,28 +162,28 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_198f3b1d-26c8-448d-a4f3-63d41a2569c9.jpg?v=1731464937
   Price: $19.00 CAD
 - [NFH Lavender SAP 60 Softgels](https://www.healthygrove.ca/products/nfh-lavender-sap-60-softgel): NFH Lavender SAP delivers calming botanicals and nutrients to take the edge off stress. 60 softgels. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:11Z
+  Updated: 2026-12-24T02:26:37Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_3db9f6f9-29da-435c-864d-7f19997b3bc1.jpg?v=1731464958
   Price: $40.60 CAD
 - [NFH Liquid Melatonin SAP 50ml](https://www.healthygrove.ca/products/nfh-liquid-melatonin-sap-50ml): NFH Liquid Melatonin SAP promotes falling asleep faster and a restful night. 50 ml liquid. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:12Z
+  Updated: 2026-12-25T01:30:13Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/LiquidMelatoninSAPShopifyProductPhoto.jpg?v=1731465067
   Price: $28.00 CAD
 - [NFH Lupine Seed Protein 300g](https://www.healthygrove.ca/products/nfh-lupin-seed-protein-300g): NFH Lupine Seed Protein delivers clean protein and amino acids for muscle recovery and strength. 300 g. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:13Z
+  Updated: 2026-12-24T02:36:49Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/LupineSeedProteinSAPShopifyProductPhoto.jpg?v=1731466156
   Price: $52.30 CAD
 - [NFH Maca SAP 120 Capsules](https://www.healthygrove.ca/products/nfh-maca-sap-120-capsule): NFH Maca SAP offers natural support for testosterone, vitality and performance. 120 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:13Z
+  Updated: 2026-12-24T02:26:43Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -197,14 +197,14 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_a6d1c13b-9578-4999-b92c-e57f61f90e79.jpg?v=1731466205
   Price: $28.30 CAD
 - [NFH Magnesium L-Threonate SAP 90 Capsules](https://www.healthygrove.ca/products/nfh-magnesium-l-threonate-sap90-capsule): NFH Magnesium L-Threonate SAP provides magnesium L-threonate to support memory and brain health. 90 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:14Z
+  Updated: 2026-12-23T16:09:01Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_999d9e4f-bb92-470f-86b8-af612024828a.png?v=1731466236
   Price: $74.80 CAD
 - [NFH Maitake SAP 60 Capsules](https://www.healthygrove.ca/products/nfh-maitake-sap-60-capsule): NFH Maitake SAP provides full-spectrum medicinal mushrooms for immune and cognitive support. 60 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:14Z
+  Updated: 2026-12-24T02:26:42Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -229,14 +229,14 @@
     Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_ae4e1c41-8c6c-4077-ae70-4760ce8401cf.png?v=1731466387
     Price: $18.50 CAD
 - [NFH Methyl SAP 60 Capsules](https://www.healthygrove.ca/products/nfh-methyl-sap-60-capsule): NFH Methyl SAP delivers targeted nutrients for cardiovascular health and circulation. 60 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:16Z
+  Updated: 2026-12-24T02:26:44Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_30974dd6-90fd-4eaa-91a4-4a207443c68b.jpg?v=1731466434
   Price: $39.70 CAD
 - [NFH Mito SAP 90 Capsules](https://www.healthygrove.ca/products/nfh-mito-sap-90-capsule): NFH Mito SAP offers cranberry and D-mannose to support urinary tract health. 90 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:16Z
+  Updated: 2026-12-24T02:42:01Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -250,14 +250,14 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_1c3832c8-aae7-40fa-86ea-0033f56218c6.jpg?v=1731466476
   Price: $65.50 CAD
 - [NFH Mushroom Complex SAP 90 Capsules](https://www.healthygrove.ca/products/nfh-mushroom-complex-sap-90-capsule): NFH Mushroom Complex SAP offers full-spectrum medicinal mushrooms for immune and cognitive support. 90 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:17Z
+  Updated: 2026-12-24T02:26:40Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_eb68e3b3-c382-446e-9c2c-9ceaee95317b.jpg?v=1731466551
   Price: $67.00 CAD
 - [NFH Oocyte SAP 120 Capsules](https://www.healthygrove.ca/products/nfh-oocyte-sap-120-capsule): NFH Oocyte SAP offers cranberry and D-mannose to support urinary tract health. 120 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:19Z
+  Updated: 2026-12-24T02:26:44Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -285,7 +285,7 @@
     Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_aa6d46bd-85a4-47a6-99ed-e62d80e4e583.jpg?v=1731466736
     Price: $66.40 CAD
 - [NFH Plant Enzymes SAP 90 Capsules](https://www.healthygrove.ca/products/nfh-plant-enzymes-sap-90-capsule): NFH Plant Enzymes SAP provides digestive enzymes to reduce bloating and improve nutrient absorption. 90 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:21Z
+  Updated: 2026-12-23T16:09:02Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -299,7 +299,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_3954a66f-e830-403e-8872-707e9d238e8f.jpg?v=1731466866
   Price: $47.10 CAD
 - [NFH Prebio SAP 300g](https://www.healthygrove.ca/products/nfh-prebio-sap-300g): NFH Prebio SAP offers cranberry and D-mannose to support urinary tract health. 300 g. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:22Z
+  Updated: 2026-12-24T02:36:49Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -334,14 +334,14 @@
     Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_2f0bcdf3-5551-40ae-8d44-f01af830bb33.jpg?v=1731467135
     Price: $83.40 CAD
 - [NFH Resveratrol SAP 60 Capsules](https://www.healthygrove.ca/products/nfh-resveratrol-sap): NFH Resveratrol SAP offers resveratrol polyphenol for healthy aging and heart support. 60 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:29Z
+  Updated: 2026-12-23T16:09:03Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_c1129a5f-3b80-45f3-8edd-657d3a7c8305.jpg?v=1731467194
   Price: $91.00 CAD
 - [NFH Seabuckthorn SAP 30 Softgels](https://www.healthygrove.ca/products/nfh-seabuckthorn-sap): NFH Seabuckthorn SAP offers omega-3 EPA and DHA for heart, brain and joint health. 30 softgels. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:29Z
+  Updated: 2026-12-24T02:26:44Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -355,21 +355,21 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_860f104e-458c-4680-82ff-ddcbc11064eb.jpg?v=1731467284
   Price: $42.60 CAD
 - [NFH St. John's Wort SAP 60 Capsules](https://www.healthygrove.ca/products/st-johns-wort-sap): NFH St. John's Wort SAP provides natural mood support to help you feel like yourself again. 60 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:30Z
+  Updated: 2026-12-24T02:26:47Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_e4f1981b-428c-4c01-9ef3-63e9d8373257.jpg?v=1731467307
   Price: $21.60 CAD
 - [NFH Taurine SAP 120 Capsules](https://www.healthygrove.ca/products/nfh-taurine-sap): NFH Taurine SAP offers botanical support for kidney and urinary health. 120 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:31Z
+  Updated: 2026-12-25T01:30:12Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_3c735194-6cb0-432e-a3b4-fd0e9b55abb9.png?v=1731467371
   Price: $29.90 CAD
 - [NFH Trident 65:10 SAP](https://www.healthygrove.ca/products/nfh-trident-65-10-sap): NFH Trident 65:10 SAP promotes falling asleep faster and a restful night. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:31Z
+  Updated: 2026-12-27T16:31:55Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
@@ -444,21 +444,21 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/Witch-hazelSAPShopifyProductPhoto.jpg?v=1731467727
   Price: $26.30 CAD
 - [NFH Acetylcarnitine SAP 90 Capsules](https://www.healthygrove.ca/products/acetylcarnitine-sap): NFH Acetylcarnitine SAP provides L-carnitine to shuttle fat for energy and support recovery. 90 capsules. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:33Z
+  Updated: 2026-12-23T16:09:03Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_3e2d0bdc-1a28-4b84-baa1-b878da3324fb.jpg?v=1731462820
   Price: $51.40 CAD
 - [NFH Trifibe SAP 340g](https://www.healthygrove.ca/products/trifibe-sap): NFH Trifibe SAP offers gentle daily fiber for regularity and digestive health. 340 g. Shop NFH at The Vitamin Store.
-  Updated: 2026-12-16T17:47:34Z
+  Updated: 2026-12-24T02:37:46Z
   Vendor: Nutritional Fundamentals for Health
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/TrifibeSAP-340ShopifyProductPhoto.jpg?v=1731467535
   Price: $44.90 CAD
 - [Cyto-Matrix Active ACES + Zn](https://www.healthygrove.ca/products/active-a-c-e-s-zn): Cyto-Matrix Active ACES + Zn offers zinc to support immune function, skin repair and hormones. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:07Z
+  Updated: 2026-12-22T03:08:36Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -486,7 +486,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_ecdc17c2-738b-4ca4-ab70-a35d10039a32.png?v=1744917290
   Price: $33.55 CAD
 - [Cyto-Matrix ACES + Zinc](https://www.healthygrove.ca/products/a-c-e-s-zinc): Cyto-Matrix ACES + Zinc offers zinc to support immune function, skin repair and hormones. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-18T16:42:37Z
+  Updated: 2026-12-27T21:10:05Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -535,7 +535,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_0db13d3b-58bd-4dfb-bbfc-c70661e30e53.png?v=1744917669
   Price: $41.71 CAD
 - [Cyto-Matrix Black Walnut Matrix 120 Capsules](https://www.healthygrove.ca/products/black-walnut-matrix): Cyto-Matrix Black Walnut Matrix provides botanical antifungal support for balanced gut flora. 120 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:11Z
+  Updated: 2026-12-25T18:20:42Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -591,7 +591,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_936484f2-b922-43af-83c5-cc1c4c265610.png?v=1744917945
   Price: $39.69 CAD
 - [Cyto-Matrix Curcummatrix](https://www.healthygrove.ca/products/curcummatrix): Cyto-Matrix Curcummatrix provides highly absorbable curcumin to ease joint discomfort and inflammation. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:14Z
+  Updated: 2026-12-23T16:09:08Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -605,7 +605,7 @@
     Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_0b9b6dc4-8a0a-42a3-8ee8-9dd28a0b89ff.png?v=1744917975
     Price: $92.83 CAD
 - [Cyto-Matrix Cyto Theanine 60 Capsules](https://www.healthygrove.ca/products/cyto-theanine): Cyto-Matrix Cyto Theanine provides L-theanine for relaxed focus without drowsiness. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:14Z
+  Updated: 2026-12-23T07:32:58Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -619,21 +619,21 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_856203e0-6f24-42f9-81cb-fa9887e04950.png?v=1744918067
   Price: $33.92 CAD
 - [Cyto-Matrix Cyto-ALA 60 Capsules](https://www.healthygrove.ca/products/cyto-ala): Cyto-Matrix Cyto-ALA offers vitamin A to support vision, skin and immune health. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:15Z
+  Updated: 2026-12-23T16:09:09Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_e2c582e4-3ede-4465-8abe-3fdfb5e7128d.png?v=1744918130
   Price: $39.05 CAD
 - [Cyto-Matrix Cyto-B12 - 500mcg Drops 15ml](https://www.healthygrove.ca/products/cyto-b12-500mcg-drops): Cyto-Matrix Cyto-B12 - 500mcg Drops offers vitamin B12 to support energy, mood and red blood cell formation. 15 ml drops. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:15Z
+  Updated: 2026-12-24T02:26:50Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_32a96845-eae8-417e-9121-b9bbdd8176a2.png?v=1744918151
   Price: $26.41 CAD
 - [Cyto-Matrix Cyto-C 1000mg Ascorbic Acid 240 Capsules](https://www.healthygrove.ca/products/cyto-c-1000mg-ascorbic-acid): Cyto-Matrix Cyto-C 1000mg Ascorbic Acid offers antioxidant vitamin C for immune support and collagen formation. 240 capsules.
-  Updated: 2026-12-16T17:48:16Z
+  Updated: 2026-12-25T01:30:13Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -647,21 +647,21 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_536472bd-fbd5-49be-9247-e993f7de7b0c.png?v=1744918276
   Price: $34.11 CAD
 - [Cyto-Matrix Cyto-D3 1000IU Drops 15ml](https://www.healthygrove.ca/products/cyto-d3-1000iu-drops): Cyto-Matrix Cyto-D3 1000IU Drops offers vitamin D3 to support immune function and strong bones. 15 ml drops. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T21:53:20Z
+  Updated: 2026-12-23T07:32:59Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_d3b64ac2-c95b-4e4e-9619-d477d316e812.png?v=1744918303
   Price: $15.68 CAD
 - [Cyto-Matrix Cyto-Fibre - Powder 325g](https://www.healthygrove.ca/products/cyto-fibre-powder): Cyto-Matrix Cyto-Fibre provides gentle daily fiber for regularity and digestive health. 325 g powder. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:18Z
+  Updated: 2026-12-23T16:09:12Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_291b4c3d-ba92-45f8-a6bd-545bcda95e22.png?v=1744918488
   Price: $38.86 CAD
 - [Cyto-Matrix Cyto-Inositol - Powder 500g](https://www.healthygrove.ca/products/cyto-inositol-powder): Cyto-Matrix Cyto-Inositol offers myo-inositol for hormonal balance and mood support. 500 g powder. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:18Z
+  Updated: 2026-12-23T07:33:04Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -703,21 +703,21 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_6e8465ba-d3c5-4a35-8c95-9837dcc9e555.png?v=1744918759
   Price: $43.61 CAD
 - [Cyto-Matrix Dermal Collagen Peptides - Liquid 450ml](https://www.healthygrove.ca/products/dermal-collagen-peptides-liquid): Cyto-Matrix Dermal Collagen Peptides delivers collagen peptides to support skin elasticity, joints and bones. 450 ml liquid.
-  Updated: 2026-12-16T17:48:20Z
+  Updated: 2026-12-23T07:49:55Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_23fa6c1d-d864-454d-9ec7-8c840056eda3.png?v=1744918733
   Price: $37.91 CAD
 - [Cyto-Matrix Dermal Collagen Peptides - Powder 300g](https://www.healthygrove.ca/products/dermal-collagen-peptides-powder): Cyto-Matrix Dermal Collagen Peptides delivers collagen peptides to support skin elasticity, joints and bones. 300 g powder.
-  Updated: 2026-12-16T17:48:21Z
+  Updated: 2026-12-27T00:43:26Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_dc09c7a9-a08b-49d0-b133-4f79478b0403.png?v=1744918745
   Price: $60.61 CAD
 - [Cyto-Matrix Estro Matrix 90 Capsules](https://www.healthygrove.ca/products/estro-matrix): Cyto-Matrix Estro Matrix delivers botanical hormone balance support for women. 90 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:21Z
+  Updated: 2026-12-24T02:26:55Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -731,7 +731,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_e00afc34-f996-4a31-96c2-66d5b7be59cb.png?v=1744918798
   Price: $36.01 CAD
 - [Cyto-Matrix Fem-Matrix 120 Capsules](https://www.healthygrove.ca/products/fem-matrix): Cyto-Matrix Fem-Matrix delivers botanical hormone balance support for women. 120 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:21Z
+  Updated: 2026-12-27T16:31:53Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -745,21 +745,21 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_0950d3bc-8b34-4d2e-a194-8747de2785f9.png?v=1744918857
   Price: $25.37 CAD
 - [Cyto-Matrix GI Matrix 311g](https://www.healthygrove.ca/products/gi-matrix): Cyto-Matrix GI Matrix delivers soothing gut-repair nutrients for digestive comfort. 311 g. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:22Z
+  Updated: 2026-12-24T02:26:45Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_6017a402-e1af-4490-929d-cc379548f0e7.png?v=1744918875
   Price: $66.29 CAD
 - [Cyto-Matrix GI-Motility Matrix 90 Capsules](https://www.healthygrove.ca/products/gi-motility-matrix): Cyto-Matrix GI-Motility Matrix provides digestive enzymes to reduce bloating and improve nutrient absorption. 90 capsules.
-  Updated: 2026-12-16T17:48:23Z
+  Updated: 2026-12-23T07:33:04Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_8422ed70-70aa-426c-883c-3dba0aac620f.png?v=1744918892
   Price: $59.66 CAD
 - [Cyto-Matrix GI Soothe — DGL, Marshmallow & Slippery Elm | TVS](https://www.healthygrove.ca/products/gi-soothe): Cyto-Matrix GI Soothe combines DGL licorice, marshmallow root & slippery elm to relieve gastritis, acid reflux & IBS. Vegan, 60 or 120 capsules. Free shipping $99+.
-  Updated: 2026-12-16T17:48:23Z
+  Updated: 2026-12-23T10:51:32Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -801,7 +801,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_a9cd9575-277c-41ba-9dc5-bc5becb2580f.png?v=1744919013
   Price: $32.21 CAD
 - [Cyto-Matrix Immune Matrix 60 Capsules](https://www.healthygrove.ca/products/immune-matrix): Cyto-Matrix Immune Matrix offers immune-boosting nutrients and botanicals for cold season. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:25Z
+  Updated: 2026-12-24T01:57:33Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -815,7 +815,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_9ca115b1-bd74-4472-99da-8b710dd27af0.png?v=1744919035
   Price: $74.90 CAD
 - [Cyto-Matrix Iron Matrix 60 Capsules](https://www.healthygrove.ca/products/iron-matrix): Cyto-Matrix Iron Matrix provides gentle, non-constipating iron to restore energy and healthy blood. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:25Z
+  Updated: 2026-12-22T15:09:32Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -912,7 +912,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_ffc9d35b-c021-4cc9-b203-1794389f9bab.png?v=1744919515
   Price: $29.36 CAD
 - [Cyto-Matrix Magnesium Threonate 120 Capsules](https://www.healthygrove.ca/products/magnesium-threonate-1): Cyto-Matrix Magnesium Threonate provides magnesium L-threonate to support memory and brain health. 120 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:31Z
+  Updated: 2026-12-24T02:26:46Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -954,14 +954,14 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_3b418357-c123-4047-994b-4a971567c327.png?v=1744919695
   Price: $59.76 CAD
 - [Cyto-Matrix Multi-Matrix 120 Capsules](https://www.healthygrove.ca/products/multi-matrix): Cyto-Matrix Multi-Matrix provides a complete multivitamin and mineral foundation for daily health. 120 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:33Z
+  Updated: 2026-12-24T02:26:47Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_7cd10c1f-6b76-48ea-afb9-7e116b22d149.png?v=1744919728
   Price: $45.51 CAD
 - [Cyto-Matrix Multi-Strain 11](https://www.healthygrove.ca/products/multi-strain-11): Cyto-Matrix Multi-Strain 11 offers probiotic support for gut flora, digestion and immunity. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:34Z
+  Updated: 2026-12-23T16:09:11Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -975,7 +975,7 @@
     Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_dc024f0c-be96-453e-8b82-7a1cd586d494.png?v=1757788712
     Price: $83.51 CAD
 - [Cyto-Matrix Multi-Strain 50 Advanced Probiotic Formula 60 Veggie Caps](https://www.healthygrove.ca/products/multi-strain-50-advanced-probiotic-formula): Cyto-Matrix Multi-Strain 50 Advanced Probiotic Formula delivers probiotic support for gut flora, digestion and immunity. 60 capsules.
-  Updated: 2026-12-16T17:48:34Z
+  Updated: 2026-12-24T02:26:49Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -989,7 +989,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_e0619331-4a88-49c9-829b-6c159734583c.png?v=1744919907
   Price: $75.94 CAD
 - [Cyto-Matrix Mycelium Complex Powder (Formerly Mushroom Matrix) 360g](https://www.healthygrove.ca/products/mushroom-matrix-powder): Cyto-Matrix Mycelium Complex Powder provides full-spectrum medicinal mushrooms for immune and cognitive support. 360 g powder.
-  Updated: 2026-12-16T17:48:35Z
+  Updated: 2026-12-24T02:26:46Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1003,7 +1003,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_b5fbc5a9-05d6-41d2-9fb8-fd7f5cbe3430.png?v=1744919987
   Price: $27.84 CAD
 - [Cyto-Matrix Omega Matrix 180 Softgels](https://www.healthygrove.ca/products/omega-matrix): Cyto-Matrix Omega Matrix delivers omega-3 EPA and DHA for heart, brain and joint health. 180 softgels. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:36Z
+  Updated: 2026-12-27T16:31:53Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1024,7 +1024,7 @@
     Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_7b1fee33-b61e-4ab6-82bc-e162d66813ee.png?v=1762368627
     Price: $57.48 CAD
 - [Cyto-Matrix Peak-EPA](https://www.healthygrove.ca/products/peak-epa): Cyto-Matrix Peak-EPA delivers omega-3 EPA and DHA for heart, brain and joint health. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-18T20:13:07Z
+  Updated: 2026-12-23T07:33:04Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1038,21 +1038,21 @@
     Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_998cbe0d-61d5-42a9-a3c2-f604d9817a91.png?v=1744920371
     Price: $70.21 CAD
 - [Cyto-Matrix Prostate Matrix 120 Capsules](https://www.healthygrove.ca/products/prostate-matrix): Cyto-Matrix Prostate Matrix delivers saw palmetto and nutrients for prostate and urinary comfort. 120 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:38Z
+  Updated: 2026-12-24T02:26:45Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_75fa86eb-ddf9-4a39-b69a-c3b33fa3bb1b.png?v=1744920453
   Price: $55.96 CAD
 - [Cyto-Matrix Provitalex - Pure Whey Isolate Powder 484g](https://www.healthygrove.ca/products/provitalex-pure-whey-isolate-powder): Cyto-Matrix Provitalex - Pure Whey Isolate Powder provides clean protein and amino acids for muscle recovery and strength. 484 g powder.
-  Updated: 2026-12-16T17:48:39Z
+  Updated: 2026-12-24T02:28:27Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_20f7af52-33ce-4c34-8e11-947bd02be6b3.png?v=1744920472
   Price: $93.78 CAD
 - [Cyto-Matrix Quercetin - 500mg 120 Capsules](https://www.healthygrove.ca/products/quercetin-500mg-1): Cyto-Matrix Quercetin - 500mg provides quercetin bioflavonoid for histamine balance and immune support. 120 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:39Z
+  Updated: 2026-12-23T22:22:20Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1073,7 +1073,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_c726d000-82ba-4090-a73d-9be2025cee1b.png?v=1744920530
   Price: $59.38 CAD
 - [Cyto-Matrix Rhodiola Rosea Extract 90 Capsules](https://www.healthygrove.ca/products/rhodiola-rosea-extract): Cyto-Matrix Rhodiola Rosea Extract provides Rhodiola rosea to fight fatigue and support stress adaptation. 90 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:40Z
+  Updated: 2026-12-23T16:09:10Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1108,7 +1108,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_a61d2041-f3fa-4209-b7e1-ab42c3afcf15.png?v=1744920625
   Price: $32.97 CAD
 - [Cyto-Matrix Sleep-Matrix Ashwagandha 60 Capsules](https://www.healthygrove.ca/products/sleep-matrix-ashwagandha): Cyto-Matrix Sleep-Matrix Ashwagandha offers omega-3 EPA and DHA for heart, brain and joint health. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:42Z
+  Updated: 2026-12-24T02:26:47Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1129,7 +1129,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_67a2c9f5-d914-40fc-bf09-0ccc4123855e.png?v=1744920718
   Price: $75.91 CAD
 - [Cyto-Matrix Testosterone Matrix 90 Capsules](https://www.healthygrove.ca/products/testosterone-matrix): Cyto-Matrix Testosterone Matrix offers natural support for testosterone, vitality and performance. 90 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:43Z
+  Updated: 2026-12-23T16:09:13Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1150,14 +1150,14 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_db97c75a-6ca1-4a36-8363-59ff25d03a9d.png?v=1744920704
   Price: $39.24 CAD
 - [Cyto-Matrix Vitex Matrix 120 Capsules](https://www.healthygrove.ca/products/vitex-matrix): Cyto-Matrix Vitex Matrix delivers botanical hormone balance support for women. 120 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:43Z
+  Updated: 2026-12-24T02:36:13Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_ec6c2463-b60f-4c80-9e49-3730d9c91773.png?v=1744920738
   Price: $56.92 CAD
 - [Cyto-Matrix Women's Multi 120 Capsules](https://www.healthygrove.ca/products/womens-multi-1): Cyto-Matrix Women's Multi delivers a complete multivitamin and mineral foundation for daily health. 120 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:44Z
+  Updated: 2026-12-24T02:36:15Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1220,7 +1220,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_8f51b5cf-af4f-4f30-b225-694095d35a34.png?v=1744917277
   Price: $37.91 CAD
 - [Cyto-Matrix Flora-Matrix IBS 60 Capsules](https://www.healthygrove.ca/products/flora-matrix-ibs): Cyto-Matrix Flora-Matrix IBS offers probiotic support for gut flora, digestion and immunity. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:48:47Z
+  Updated: 2026-12-24T02:26:45Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1241,7 +1241,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_38342386-9dba-4640-bf79-4b2704ac13dd.png?v=1744917016
   Price: $59.95 CAD
 - [Cyto-Matrix Flora-Matrix Vaginal & UTI 40 Capsules](https://www.healthygrove.ca/products/flora-matrix-vaginal-uti): Cyto-Matrix Flora-Matrix Vaginal & UTI offers probiotic and botanical support for vaginal flora and urinary tract health. 40 capsules.
-  Updated: 2026-12-16T17:48:48Z
+  Updated: 2026-12-23T07:32:57Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1262,7 +1262,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_86dfeecc-5984-4ad6-95f6-4bb91dd542f8.png?v=1762366321
   Price: $51.93 CAD
 - [Cyto-Matrix Cyto-D3 2500IU - MCT Base 90 Softgels](https://www.healthygrove.ca/products/cyto-d3-2500iu-mct-base-1): Cyto-Matrix Cyto-D3 2500IU - MCT Base offers vitamin D3 to support immune function and strong bones. 90 softgels. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:49:07Z
+  Updated: 2026-12-24T02:27:27Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1283,7 +1283,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_d05b27ca-acc5-4ece-862e-e5ae4760c0f9.png?v=1762368199
   Price: $51.93 CAD
 - [Cyto-Matrix Reishi 60 Capsules](https://www.healthygrove.ca/products/reishi): Cyto-Matrix Reishi provides full-spectrum medicinal mushrooms for immune and cognitive support. 60 capsules. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-17T15:44:38Z
+  Updated: 2026-12-25T01:30:14Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1311,14 +1311,14 @@
     Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_1357771a-9e24-41f8-abd2-3a164a34c68a.png?v=1766009789
     Price: $49.90 CAD
 - [Cyto-Matrix Creatine - Powder 188g](https://www.healthygrove.ca/products/cyto-matrix-creatine-powder): Cyto-Matrix Creatine delivers pure creatine monohydrate for strength, power and recovery. 188 g powder. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:49:10Z
+  Updated: 2026-12-24T02:37:12Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/5693/9559/files/image_dfd31e63-88b6-4a84-9ca2-a0cd5a704273.png?v=1766077240
   Price: $40.95 CAD
 - [Cyto-Matrix Cycle Matrix - Peach Mango 276g](https://www.healthygrove.ca/products/cyto-matrix-cycle-matrix-formerly-fertility-matrix-peach-mango): Cyto-Matrix Cycle Matrix - Peach Mango offers botanical hormone balance support for women. 276 g. Shop Cyto-Matrix at The Vitamin Store.
-  Updated: 2026-12-16T17:49:10Z
+  Updated: 2026-12-24T02:26:46Z
   Vendor: Cyto-Matrix
   Product Type: 
   Availability: Available
@@ -1339,7 +1339,7 @@
   Updated: 2026-12-16T17:42:01Z
   Total Products: 37
 - [Allergy](https://www.healthygrove.ca/collections/allergy): Allergy supplements aim to reduce allergy symptoms by supporting the immune system. They often contain ingredients like quercetin, bromelain, stinging nettle, and vitamin C, which help reduce inflammation, histamine release, and improve respiratory health, providing natural relief from seasonal and environmental allergies.
-  Updated: 2026-12-16T17:42:01Z
+  Updated: 2026-12-24T12:23:59Z
   Total Products: 20
 - [Amino Acids](https://www.healthygrove.ca/collections/amino-acids): Amino acid supplements provide essential building blocks for protein synthesis, supporting muscle growth, recovery, and overall health. Key ingredients like BCAAs, glutamine, and arginine boost protein synthesis, reduce muscle soreness, and enhance athletic performance. Ideal for athletes and those seeking improved physical and cognitive function.
   Updated: 2026-12-16T17:42:02Z
@@ -1351,7 +1351,7 @@
   Updated: 2026-12-16T17:42:02Z
   Total Products: 29
 - [Bone & Joint](https://www.healthygrove.ca/collections/bone-joint): Bone and joint supplements support skeletal health and joint function. They often contain calcium, vitamin D, glucosamine, chondroitin, and MSM. These ingredients work together to strengthen bones, reduce inflammation, and improve joint flexibility and mobility, making them ideal for individuals seeking to maintain or enhance musculoskeletal health.
-  Updated: 2026-12-17T12:23:24Z
+  Updated: 2026-12-27T12:21:09Z
   Total Products: 149
 - [Cardiovascular](https://www.healthygrove.ca/collections/cardiovascular): Cardiovascular supplements support heart health and circulation. They typically contain omega-3 fatty acids, CoQ10, garlic, and antioxidants. These ingredients help lower cholesterol, reduce blood pressure, and improve overall cardiovascular function. Ideal for those seeking to maintain heart health, enhance circulation, and reduce the risk of heart disease.
   Updated: 2026-12-19T12:20:45Z
@@ -1360,7 +1360,7 @@
   Updated: 2026-12-16T17:42:02Z
   Total Products: 62
 - [Hair, Skin & Nails](https://www.healthygrove.ca/collections/dermatology): Dermatology supplements promote healthy skin, hair, and nails. Key ingredients like biotin, collagen, vitamins A, C, and E, and hyaluronic acid support skin hydration, elasticity, and repair. These supplements reduce signs of aging, strengthen hair and nails, and improve overall dermatological health for a radiant appearance.
-  Updated: 2026-12-16T17:42:02Z
+  Updated: 2026-12-27T12:21:09Z
   Total Products: 47
 - [Detoxification](https://www.healthygrove.ca/collections/detoxification): Detoxification supplements aid in cleansing the body of toxins and supporting liver function. They often contain ingredients like milk thistle, dandelion root, chlorella, and antioxidants. These components enhance the body's natural detox processes, boost energy levels, and promote overall health, making them ideal for detox routines.
   Updated: 2026-12-16T17:42:02Z
@@ -1372,7 +1372,7 @@
   Updated: 2026-12-19T12:20:45Z
   Total Products: 45
 - [Eye Health](https://www.healthygrove.ca/collections/eye-health): Eye health supplements support vision and protect against age-related eye conditions. They often contain ingredients like lutein, zeaxanthin, vitamins A, C, and E, and omega-3 fatty acids. These nutrients enhance visual acuity, reduce oxidative stress, and promote overall eye health, making them ideal for maintaining optimal vision.
-  Updated: 2026-12-19T12:20:45Z
+  Updated: 2026-12-28T12:15:23Z
   Total Products: 20
 - [Fertility](https://www.healthygrove.ca/collections/fertility): Fertility supplements enhance reproductive health and support conception. They often include ingredients like folic acid, zinc, CoQ10, and antioxidants. These nutrients improve egg and sperm quality, regulate hormonal balance, and boost overall reproductive function, making them ideal for individuals or couples trying to conceive.
   Updated: 2026-12-16T17:42:03Z
@@ -1381,13 +1381,13 @@
   Updated: 2026-12-16T17:42:03Z
   Total Products: 4
 - [Gastrointestinal](https://www.healthygrove.ca/collections/gastrointestinal): Gastrointestinal supplements support digestive health and function. They often include probiotics, digestive enzymes, and ingredients like ginger and peppermint. These components help balance gut flora, improve nutrient absorption, and reduce digestive discomfort, making them ideal for maintaining a healthy digestive system and alleviating issues like bloating and indigestion.
-  Updated: 2026-12-16T17:42:03Z
+  Updated: 2026-12-26T12:12:39Z
   Total Products: 114
 - [Herbal Formulations](https://www.healthygrove.ca/collections/herbal-formulations): Herbal formulation supplements harness the power of natural herbs to support overall health. They often include blends like turmeric, echinacea, ashwagandha, and ginseng. These supplements promote immune function, reduce inflammation, enhance energy, and support stress management, making them ideal for those seeking natural, holistic wellness solutions.
   Updated: 2026-12-16T17:42:03Z
   Total Products: 18
 - [Immune Support](https://www.healthygrove.ca/collections/immune-antu-microbial): Immune and antimicrobial supplements boost immune defense and combat infections. They often contain ingredients like vitamin C, zinc, elderberry, and echinacea. These components enhance immune function, reduce the duration of colds, and provide antimicrobial benefits, making them ideal for maintaining overall health and protecting against illnesses.
-  Updated: 2026-12-19T12:20:45Z
+  Updated: 2026-12-28T12:15:23Z
   Total Products: 168
 - [Medicinal Mushrooms](https://www.healthygrove.ca/collections/medicinal-mushrooms): Medicinal mushroom supplements support immune function, cognitive health, and overall wellness. They often contain varieties like reishi, shiitake, lion's mane, and cordyceps. These mushrooms provide antioxidants, enhance brain function, boost energy, and reduce inflammation, making them ideal for individuals seeking natural, holistic health benefits.
   Updated: 2026-12-16T17:42:03Z
@@ -1414,7 +1414,7 @@
   Updated: 2026-12-16T17:42:04Z
   Total Products: 11
 - [SIBO](https://www.healthygrove.ca/collections/sibo): Practitioner-grade supplements for SIBO support: berberine, oregano oil, allicin, biofilm disruptors & gut-healing nutrients. Shipped across Canada.
-  Updated: 2026-12-16T17:42:04Z
+  Updated: 2026-12-26T12:12:39Z
   Total Products: 22
 - [Sleep & Relaxation](https://www.healthygrove.ca/collections/sleep-relaxation): Sleep and relaxation supplements promote restful sleep and stress relief. They often contain ingredients like melatonin, valerian root, magnesium, and L-theanine. These components enhance sleep quality, reduce anxiety, and support relaxation, making them ideal for individuals seeking to improve their sleep patterns and overall well-being.
   Updated: 2026-12-16T17:42:04Z
@@ -1426,7 +1426,7 @@
   Updated: 2026-12-16T17:42:05Z
   Total Products: 19
 - [Vitamins & Minerals](https://www.healthygrove.ca/collections/vitamins-minerals): Vitamin and mineral supplements provide essential nutrients to support overall health. They typically include a blend of vitamins A, C, D, E, B-complex, and minerals like calcium, magnesium, and zinc. These supplements boost immune function, enhance energy, and fill dietary gaps, ensuring optimal nutrition and well-being.
-  Updated: 2026-12-19T12:20:45Z
+  Updated: 2026-12-28T12:15:23Z
   Total Products: 247
 - [Women's Health](https://www.healthygrove.ca/collections/womens-health): Women's health supplements support overall wellness, hormonal balance, and reproductive health. They often include ingredients like folic acid, iron, calcium, and evening primrose oil. These supplements enhance energy, improve bone health, and support menstrual and menopausal health, making them ideal for women seeking comprehensive health and well-being.
   Updated: 2026-12-16T17:42:05Z
@@ -1444,10 +1444,10 @@
   Updated: 2026-12-17T12:23:24Z
   Total Products: 38
 - [Antioxidants](https://www.healthygrove.ca/collections/antioxidants-1): Shop a wide selection of premium antioxidant supplements at The Vitamin Store. Protect your cellular health with high-quality products like CoQ10, Resveratrol, and Turmeric, all available with free shipping on qualifying Canadian orders.
-  Updated: 2026-12-19T12:20:45Z
+  Updated: 2026-12-28T12:15:23Z
   Total Products: 128
 - [Collagen](https://www.healthygrove.ca/collections/collagen): Shop high-quality collagen supplements at The Vitamin Store. Discover a variety of bovine and marine collagen powders and capsules to support healthy skin, hair, nails, and joint health. Enjoy competitive prices and free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:05Z
+  Updated: 2026-12-27T12:21:09Z
   Total Products: 24
 - [Stress Relief](https://www.healthygrove.ca/collections/stress-relief): Find effective stress relief supplements and natural remedies at The Vitamin Store. Shop our curated collection of Ashwagandha, L-Theanine, magnesium, and GABA to support relaxation and mental well-being. Enjoy competitive prices and free shipping on qualifying Canadian orders.
   Updated: 2026-12-16T17:42:06Z
@@ -1462,7 +1462,7 @@
   Updated: 2026-12-16T17:42:06Z
   Total Products: 184
 - [Cyto-Matrix](https://www.healthygrove.ca/collections/cyto-matrix): Shop Cyto-Matrix supplements at The Vitamin Store. Browse our high-quality selection of professional-grade vitamins, minerals, and natural health products designed to support your wellness journey. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-12-19T12:20:45Z
+  Updated: 2026-12-28T12:15:23Z
   Total Products: 153
 - [Orange Naturals](https://www.healthygrove.ca/collections/orange-naturals): Shop the Orange Naturals collection at The Vitamin Store for high-quality, family-friendly supplements. Explore a wide range of vitamins, minerals, and natural remedies designed to support kids, women's wellness, and daily health. Free shipping on qualifying Canadian orders.
   Updated: 2026-12-16T18:05:12Z
@@ -1471,10 +1471,10 @@
   Updated: 2026-12-16T17:42:06Z
   Total Products: 4
 - [Health Topics](https://www.healthygrove.ca/collections/health-topics): Explore a wide range of natural health topics and find the best supplements for your wellness journey at The Vitamin Store. From immune support to skin health, discover high-quality vitamins and minerals with free shipping on qualifying Canadian orders.
-  Updated: 2026-12-19T12:20:45Z
+  Updated: 2026-12-28T12:15:23Z
   Total Products: 982
 - [Acne](https://www.healthygrove.ca/collections/acne): Shop natural acne treatments and supplements at The Vitamin Store. Discover effective, high-quality vitamins and skincare solutions to help clear your skin and promote a healthy complexion. Free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:06Z
+  Updated: 2026-12-23T12:23:05Z
   Total Products: 20
 - [Adrenal Fatigue](https://www.healthygrove.ca/collections/adrenal-fatigue): Support your body's response to stress with adrenal fatigue supplements from The Vitamin Store. Browse our selection of natural vitamins and formulas designed to boost energy and restore balance. Free shipping on qualifying Canadian orders.
   Updated: 2026-12-16T17:42:06Z
@@ -1483,13 +1483,13 @@
   Updated: 2026-12-16T17:42:07Z
   Total Products: 14
 - [Allergies](https://www.healthygrove.ca/collections/allergies): Find natural allergy relief at The Vitamin Store. Browse our selection of high-quality supplements and vitamins designed to help manage seasonal allergies and support your immune system. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:07Z
+  Updated: 2026-12-24T12:23:59Z
   Total Products: 23
 - [Andropause & Low Testosterone](https://www.healthygrove.ca/collections/andropause-low-testosterone): Shop natural supplements for andropause and low testosterone at The Vitamin Store. Discover high-quality vitamins and targeted formulas designed to support male hormonal health and vitality. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-12-19T12:20:45Z
+  Updated: 2026-12-28T12:15:23Z
   Total Products: 24
 - [Anti-aging Supplements](https://www.healthygrove.ca/collections/anti-aging-supplements): Science-backed anti-aging supplements: NAD+ precursors, NR, resveratrol, CoQ10, collagen peptides & cellular health formulas. Shipped across Canada.
-  Updated: 2026-12-16T17:42:07Z
+  Updated: 2026-12-27T12:21:09Z
   Total Products: 19
 - [Anxiety](https://www.healthygrove.ca/collections/anxiety): Shop natural anxiety supplements and herbal remedies at The Vitamin Store. Discover effective solutions like Ashwagandha, L-Theanine, and Magnesium to support mood and stress relief. Enjoy free shipping on qualifying Canadian orders.
   Updated: 2026-12-16T17:42:07Z
@@ -1501,10 +1501,10 @@
   Updated: 2026-12-19T12:20:45Z
   Total Products: 48
 - [Asthma](https://www.healthygrove.ca/collections/asthma): Shop natural asthma supplements and respiratory health solutions at The Vitamin Store. Discover high-quality vitamins and professional-grade formulas to support lung function and manage symptoms. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:07Z
+  Updated: 2026-12-24T12:23:59Z
   Total Products: 7
 - [Candida (Yeast Infection)](https://www.healthygrove.ca/collections/candida-yeast-infection): Shop natural candida and yeast infection supplements at The Vitamin Store. Discover effective, high-quality vitamins, probiotics, and herbal formulas like oregano oil and caprylic acid to help restore balance and support digestive health. Free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:07Z
+  Updated: 2026-12-26T12:12:39Z
   Total Products: 17
 - [Cholesterol](https://www.healthygrove.ca/collections/cholesterol): Support heart health and manage lipid levels with premium cholesterol supplements from The Vitamin Store. Browse our selection of plant sterols, niacin, lecithin, and specialized formulas like red yeast rice and bergamine to maintain healthy cholesterol and triglyceride levels. Enjoy fast shipping on top-quality wellness brands across Canada.
   Updated: 2026-12-17T12:23:24Z
@@ -1516,7 +1516,7 @@
   Updated: 2026-12-16T17:42:08Z
   Total Products: 15
 - [Constipation](https://www.healthygrove.ca/collections/constipation): Shop natural constipation relief supplements and vitamins at The Vitamin Store. Discover high-quality, effective solutions to support healthy digestion and regularity. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:08Z
+  Updated: 2026-12-24T12:23:59Z
   Total Products: 20
 - [Depression](https://www.healthygrove.ca/collections/depression): Shop natural depression supplements and vitamins at The Vitamin Store. Discover high-quality 5-HTP, St. John's Wort, SAM-e, and mood-boosting solutions to support your mental well-being. Enjoy free shipping on qualifying Canadian orders.
   Updated: 2026-12-16T17:42:08Z
@@ -1528,10 +1528,10 @@
   Updated: 2026-12-16T17:42:08Z
   Total Products: 5
 - [Digestive Health](https://www.healthygrove.ca/collections/digestive-health): Support your gut health with premium digestive supplements from The Vitamin Store. Shop our selection of probiotics, digestive enzymes, and fiber formulas to improve digestion and maintain a balanced microbiome. Enjoy high-quality vitamins and natural solutions with fast shipping across Canada.
-  Updated: 2026-12-19T12:20:45Z
+  Updated: 2026-12-28T12:15:23Z
   Total Products: 46
 - [Erectile Dysfunction](https://www.healthygrove.ca/collections/erectile-dysfunction): Shop natural supplements for erectile dysfunction and men's  health at The Vitamin Store. Discover high-quality vitamins and herbal remedies designed to support performance and vitality. Enjoy fast shipping on qualifying Canadian orders.
-  Updated: 2026-12-19T12:20:45Z
+  Updated: 2026-12-28T12:15:23Z
   Total Products: 13
 - [Eye Support](https://www.healthygrove.ca/collections/eye-support): Shop natural eye health supplements and vitamins at The Vitamin Store. Discover high-quality formulas like lutein, zeaxanthin, and omega-3s designed to support vision, reduce eye fatigue, and maintain long-term ocular health. Free shipping on qualifying Canadian orders.
   Updated: 2026-12-16T17:42:08Z
@@ -1546,7 +1546,7 @@
   Updated: 2026-12-16T17:42:09Z
   Total Products: 3
 - [Hair Loss](https://www.healthygrove.ca/collections/hair-loss): Explore a wide selection of hair loss and regrowth products at The Vitamin Store. Shop effective supplements, serums, and treatments from top brands like Nioxin, Viviscal, and Rene Furterer to promote thicker, healthier hair. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:09Z
+  Updated: 2026-12-27T12:21:09Z
   Total Products: 17
 - [Headache & Migraines](https://www.healthygrove.ca/collections/headache-migraines): Shop natural headache and migraine relief supplements at The Vitamin Store. Discover high-quality vitamins, minerals, and herbal remedies like magnesium and riboflavin to reduce frequency and severity. Free shipping on qualifying Canadian orders.
   Updated: 2026-12-16T17:42:09Z
@@ -1558,10 +1558,10 @@
   Updated: 2026-12-16T17:42:09Z
   Total Products: 26
 - [Iron Deficiency & Anemia](https://www.healthygrove.ca/collections/iron-deficiency-anemia): Shop for high-quality iron supplements and vitamins for iron deficiency anemia at The Vitamin Store. Discover gentle, well-absorbed options like iron bisglycinate to boost energy and support red blood cell formation. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:09Z
+  Updated: 2026-12-23T12:23:05Z
   Total Products: 20
 - [Inflammation](https://www.healthygrove.ca/collections/inflammation): Manage inflammation naturally with high-quality supplements from The Vitamin Store. Explore our curated collection of anti-inflammatory vitamins and herbal remedies designed to support joint health and overall wellness. Free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:09Z
+  Updated: 2026-12-24T12:23:59Z
   Total Products: 35
 - [Insomnia / Sleep](https://www.healthygrove.ca/collections/insomnia-sleep): Shop natural insomnia and sleep aids at The Vitamin Store. Discover a wide selection of melatonin, valerian root, and herbal supplements from top brands like Natural Factors and Organika to help you achieve restful sleep. Enjoy free shipping on qualifying Canadian orders.
   Updated: 2026-12-16T17:42:09Z
@@ -1576,7 +1576,7 @@
   Updated: 2026-12-16T17:42:10Z
   Total Products: 15
 - [Menopause & PMS](https://www.healthygrove.ca/collections/menopause-pms): Shop natural menopause and PMS relief supplements at The Vitamin Store. Discover a wide selection of vitamins and herbal remedies designed to balance hormones and ease symptoms. Enjoy high-quality products and free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:10Z
+  Updated: 2026-12-24T12:23:59Z
   Total Products: 19
 - [Nausea](https://www.healthygrove.ca/collections/nausea): Shop natural remedies for nausea at The Vitamin Store. Discover high-quality vitamins, ginger supplements, and digestive enzymes designed to provide relief and support digestive health. Free shipping on qualifying Canadian orders.
   Updated: 2026-12-16T17:42:10Z
@@ -1585,25 +1585,25 @@
   Updated: 2026-12-17T12:23:24Z
   Total Products: 36
 - [Parasites](https://www.healthygrove.ca/collections/parasites): Shop natural parasite cleanses and supplements at The Vitamin Store. Discover effective, high-quality herbal formulas and vitamins to support detoxification and digestive health. Free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:10Z
+  Updated: 2026-12-26T12:12:39Z
   Total Products: 16
 - [Prostate & BPH](https://www.healthygrove.ca/collections/prostate-bph): Explore our collection of natural prostate and BPH supplements at The Vitamin Store. Find high-quality Canadian brands featuring saw palmetto, zinc, and beta-sitosterol to support urinary flow and prostate health. Enjoy Canada's lowest prices and free shipping on qualifying orders.
-  Updated: 2026-12-16T17:42:10Z
+  Updated: 2026-12-24T12:23:59Z
   Total Products: 12
 - [Respiratory Health](https://www.healthygrove.ca/collections/respiratory-health): Support your lung and respiratory health with natural supplements from The Vitamin Store. Browse our selection of NAC, mullein, quercetin, and herbal formulas designed to promote clear breathing and immune defense. Enjoy quality vitamins with free shipping on qualifying Canadian orders.
-  Updated: 2026-12-17T12:23:24Z
+  Updated: 2026-12-24T12:23:59Z
   Total Products: 36
 - [Sinus / Congestion](https://www.healthygrove.ca/collections/sinus-congestion): Find natural relief for sinus congestion at The Vitamin Store. Browse our selection of high-quality supplements and herbal remedies designed to support clear airways and sinus health. Enjoy fast shipping on qualifying orders across Canada.
-  Updated: 2026-12-16T17:42:10Z
+  Updated: 2026-12-24T12:23:59Z
   Total Products: 8
 - [Stress](https://www.healthygrove.ca/collections/sore-throat): Shop natural sore throat relief at The Vitamin Store. Discover a wide selection of herbal sprays, lozenges, and supplements designed to soothe irritation and support immune health. Enjoy free shipping on qualifying Canadian orders.
   Updated: 2026-12-16T17:42:10Z
   Total Products: 43
 - [Thyroid Disorders](https://www.healthygrove.ca/collections/thyroid-disorders): Shop natural thyroid support supplements and vitamins at The Vitamin Store. Discover a wide selection of high-quality products to help regulate hormones, boost metabolism, and improve energy levels. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-12-17T12:23:24Z
+  Updated: 2026-12-23T12:23:05Z
   Total Products: 39
 - [Upset Stomach & IBD](https://www.healthygrove.ca/collections/upset-stomach-ibd): Find relief for upset stomach and IBD with natural supplements at The Vitamin Store. Discover high-quality vitamins, enzymes, and probiotics designed to support digestive health and reduce inflammation. Enjoy free shipping on qualifying Canadian orders.
-  Updated: 2026-12-16T17:42:10Z
+  Updated: 2026-12-24T12:23:59Z
   Total Products: 13
 - [UTIs](https://www.healthygrove.ca/collections/utis): Find effective natural UTI relief and bladder support supplements at The Vitamin Store. Explore our curated selection of high-quality vitamins and herbal remedies designed to support urinary tract health. Enjoy free shipping on qualifying Canadian orders.
   Updated: 2026-12-16T17:42:11Z
@@ -1636,7 +1636,7 @@
   Updated: 2026-12-17T12:23:24Z
   Total Products: 71
 - [Health support](https://www.healthygrove.ca/collections/health-support)
-  Updated: 2026-12-19T12:20:45Z
+  Updated: 2026-12-28T12:15:23Z
   Total Products: 940
 - [Magnesium & Vitamin D](https://www.healthygrove.ca/collections/magnesium-vitamin-d)
   Updated: 2026-12-17T12:23:24Z
