@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2022-02-12T02:53:18Z
 - Contact Email: info@collectionbynp.com
-- Updated At: 2026-12-21T00:51:51.394Z
+- Updated At: 2026-12-29T00:47:19.558Z
 
 ## Products
 
@@ -302,7 +302,7 @@
     Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/LenoreRed1.jpg?v=1780144085
     Price: $20.00 USD
 - [Discover the Isolde Lace Earrings | Percacciolo Collection](https://collectionbynp.com/products/isolde-lace-earrings): Discover the Isolde Lace Earrings from Percacciolo Collection.
-  Updated: 2026-12-20T00:00:02Z
+  Updated: 2026-12-24T00:38:27Z
   Vendor: Percacciolo Collection
   Product Type: Earrings
   Availability: Available
@@ -432,7 +432,7 @@
   Image: https://cdn.shopify.com/s/files/1/0628/7995/7226/files/Sabina1.jpg?v=1779995598
   Price: $20.00 USD
 - [Adele Earrings – Oversized Gold Tone Dangle Hoop Earrings with Pink Bead | Percacciolo Collection](https://collectionbynp.com/products/adele-earrings): Make a statement with the Adele Earrings. Oversized gold tone hoops with a neutral pink bead center. Lightweight, nickel-free, and handmade in the USA.
-  Updated: 2026-12-20T00:07:35Z
+  Updated: 2026-12-23T23:22:49Z
   Vendor: Percacciolo Collection
   Product Type: Earrings
   Availability: Available
