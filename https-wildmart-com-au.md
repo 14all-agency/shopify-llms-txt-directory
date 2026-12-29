@@ -6,7 +6,7 @@
 - Timezone: Australia/Melbourne
 - Created At: 2026-01-21T05:18:30Z
 - Contact Email: ash@heaustralia.com.au
-- Updated At: 2026-12-21T00:38:54.714Z
+- Updated At: 2026-12-29T00:39:30.067Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/1_large_5.jpg?v=1769063957
   Price: $89.95 AUD
 - [Satisfyer Pro 2 – Touch-Free Clitoral Suction Vibrator | Wildmart](https://wildmart.com.au/products/satisfyer-pro-2-clitoral-suction-vibrator): Shop Satisfyer Pro 2 Clitoral Suction Vibrator at Wildmart – touch-free, USB rechargeable, powerful air pulse stimulation. Order now for discreet delivery!
-  Updated: 2026-12-16T19:16:36Z
+  Updated: 2026-12-24T01:26:47Z
   Vendor: Satisfyer
   Product Type: Vibrators
   Availability: Available
@@ -49,7 +49,7 @@
   Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/3_large_1.jpg?v=1769063962
   Price: $80.95 AUD
 - [Satisfyer USB Charging Cable – Compatible with Devices | Wildmart](https://wildmart.com.au/products/satisfyer-usb-charging-cable): Buy Satisfyer USB Charging Cable at Wildmart – fast, reliable replacement for your Satisfyer devices. Order now for quick and discreet delivery!
-  Updated: 2026-12-16T19:16:37Z
+  Updated: 2026-12-24T01:26:34Z
   Vendor: Satisfyer
   Product Type: Lubes & Accessories
   Availability: Available
@@ -70,7 +70,7 @@
   Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/1_large_1.jpg?v=1769063964
   Price: $73.75 AUD
 - [Satisfyer Top Secret+ – Wearable USB Rechargeable Vibrator | Wildmart](https://wildmart.com.au/products/satisfyer-top-secret-wearable-vibrator): Shop Satisfyer Top Secret+ Wearable Vibrator at Wildmart – discreet, USB rechargeable design with powerful vibration modes. Buy now for private delivery!
-  Updated: 2026-12-16T19:16:37Z
+  Updated: 2026-12-24T01:26:37Z
   Vendor: Satisfyer
   Product Type: Anal  Toys
   Availability: Available
@@ -306,7 +306,7 @@
   Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/OU1058SIL.jpg?v=1769074886
   Price: $19.95 AUD
 - [OUCH! Halo Burgundy Thigh Cuffs | Premium Leg Restraints | Wildmart](https://wildmart.com.au/products/ouch-halo-thigh-cuffs-burgundy-leg-restraints): Shop OUCH! Halo Thigh Cuffs Burgundy at Wildmart for stylish leg restraints and playful pleasure. Order now – get yours today from Wildmart!
-  Updated: 2026-12-16T19:16:45Z
+  Updated: 2026-12-25T00:52:56Z
   Vendor: wildmart.com
   Product Type: BONDAGE-TOYS
   Availability: Available
@@ -404,28 +404,28 @@
   Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/WS972.jpg?v=1769074898
   Price: $719.95 AUD
 - [Clone A Willy Kit Molding Powder Refill | Custom Replica Kit | Wildmart](https://wildmart.com.au/products/clone-a-willy-kit-molding-powder-refill): Get Clone A Willy Kit Molding Powder Refill at Wildmart for easy DIY creations and personalized fun. Shop now – order today from Wildmart!
-  Updated: 2026-12-16T19:16:49Z
+  Updated: 2026-12-24T01:26:38Z
   Vendor: Clone a Willy
   Product Type: Dildos & Strapons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/Clone-A-Willy_molding_powder.jpg?v=1781873254
   Price: $26.95 AUD
 - [Clone A Willy Kit Silicone Refill | Custom Replica Refill | Wildmart](https://wildmart.com.au/products/clone-a-willy-kit-silicone-refill): Shop Clone A Willy Kit Silicone Refill at Wildmart for easy refills and personalized pleasure. Order now and create your custom experience – get yours today from Wildmart!
-  Updated: 2026-12-16T19:16:49Z
+  Updated: 2026-12-24T01:26:40Z
   Vendor: Clone a Willy
   Product Type: Dildos & Strapons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/Two_cylindrical_containers_with_lids.jpg?v=1781873192
   Price: $37.95 AUD
 - [Clone A Willy Plus Balls Kit | Vibrating Dildo Set | Wildmart](https://wildmart.com.au/products/clone-a-willy-plus-balls-kit-vibrating-dildo): Get Clone a Willy Plus Balls Kit Vibrating Dildo at Wildmart for personalized fun and ultimate pleasure. Shop now – order today from Wildmart!
-  Updated: 2026-12-16T19:16:49Z
+  Updated: 2026-12-24T01:26:41Z
   Vendor: Clone a Willy
   Product Type: Dildos & Strapons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/Clone-A-Willy_product_packaging.jpg?v=1781872992
   Price: $127.95 AUD
 - [Clone A Pussy Kit | Create a Realistic Custom Replica | Wildmart](https://wildmart.com.au/products/clone-a-pussy): Shop Clone a Pussy Kit at Wildmart for fun and personalized pleasure. Order now and create your custom experience – get yours today from Wildmart!
-  Updated: 2026-12-16T19:16:50Z
+  Updated: 2026-12-25T00:52:58Z
   Vendor: Clone a Willy
   Product Type: Male  Toys
   Availability: Available
@@ -731,7 +731,7 @@
   Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/ENIGMAWAVECyberPurple.png?v=1770626812
   Price: $379.00 AUD
 - [Tor 3 Black | Compact & Powerful Personal Massager | Wildmart](https://wildmart.com.au/products/tor-3-black): Get Tor 3 Black at Wildmart for a sleek design and ultimate pleasure. Shop now and enhance your experience – order today from Wildmart!
-  Updated: 2026-12-16T19:16:59Z
+  Updated: 2026-12-24T01:26:45Z
   Vendor: Lelo
   Product Type: 
   Availability: Available
@@ -829,7 +829,7 @@
   Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/ENIGMAWaveBlack.png?v=1770629689
   Price: $379.00 AUD
 - [Tor 3 Base Blue | Compact & Powerful Personal Massager | Wildmart](https://wildmart.com.au/products/tor-3-base-blue): Shop Tor 3 Base Blue at Wildmart for ultimate control and pleasure. Order now and experience next-level satisfaction – get yours today from Wildmart!
-  Updated: 2026-12-16T19:17:03Z
+  Updated: 2026-12-24T01:26:49Z
   Vendor: Lelo
   Product Type: 
   Availability: Available
@@ -871,7 +871,7 @@
   Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/HUGO2RemoteBlack.png?v=1770635950
   Price: $319.00 AUD
 - [Tor 3 Violet Dusk | Wildmart](https://wildmart.com.au/products/tor-3-violet-dusk): Shop Tor 3 Violet Dusk at Wildmart for an exciting and pleasurable experience. Order now and enjoy ultimate satisfaction – get yours today from Wildmart!
-  Updated: 2026-12-16T19:17:05Z
+  Updated: 2026-12-24T01:27:27Z
   Vendor: Lelo
   Product Type: 
   Availability: Available
@@ -1678,7 +1678,7 @@
     Image: https://cdn.shopify.com/s/files/1/0790/1246/2838/files/duopink2.jpg?v=1769134198
     Price: $296.10 AUD
 - [Womanizer Premium 2 Air Pulse Vibrator | Wildmart](https://wildmart.com.au/products/womanizer-premium-2-air-pulse-clitoral-vibrator): Shop the Womanizer Premium 2 Air Pulse Clitoral Vibrator at Wildmart – intense, gentle & quiet stimulation. Buy now for ultimate pleasure!
-  Updated: 2026-12-16T19:17:32Z
+  Updated: 2026-12-28T14:55:15Z
   Vendor: Womanizer
   Product Type: Vibrators
   Availability: Available
@@ -2283,7 +2283,7 @@
 ## Policies
 
 - [Privacy Policy](https://wildmart.com.au/policies/privacy-policy)
-  Updated: 2026-12-15T18:23:14Z
+  Updated: 2026-12-22T09:11:24Z
 - [Shipping Policy](https://wildmart.com.au/policies/shipping-policy)
   Updated: 2026-03-18T07:18:06Z
 - [Refund Policy](https://wildmart.com.au/policies/refund-policy)
