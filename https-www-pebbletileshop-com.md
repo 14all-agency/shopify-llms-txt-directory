@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2024-07-22T03:32:49Z
 - Contact Email: contact@pebbletileshop.com
-- Updated At: 2026-12-21T01:08:07.194Z
+- Updated At: 2026-12-29T01:02:03.129Z
 
 ## Products
 
@@ -25,14 +25,14 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/ALORBLACKPEBBLESQUAREMOSAICTILE1X1_TH577.png?v=1754262915
   Price: $17.99 USD
 - [Alor Black Pebble Square Mosaic Tile 2x2 | Pebble Tile Shop](https://www.pebbletileshop.com/products/alor-black-pebble-square-mosaic-tile-2x2): Elevate your decor with the Alor Black Pebble Square Mosaic Tile (2x2) from Pebble Tile Shop. Ideal for enhancing any interior or exterior space with its stunning natural beauty. Order yours today!
-  Updated: 2026-12-16T17:55:18Z
+  Updated: 2026-12-21T22:02:57Z
   Vendor: Pebble Tile Shop
   Product Type: Square Cut Stone Mosaic Tiles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/ALORBLACKPEBBLESQUAREMOSAICTILE2X2-TH566.png?v=1754262914
   Price: $17.99 USD
 - [Alor Black XL Sliced Pebble Tiles | Sliced Pebble Tiles | Pebble Tile Shop](https://www.pebbletileshop.com/products/alor-black-xl-sliced-pebble-tiles): Transform your space with Alor Black XL Sliced Pebble Tiles from Pebble Tile Shop. Perfect for creating a striking and unique look, these durable tiles add elegance to any project. Shop now!
-  Updated: 2026-12-16T17:55:18Z
+  Updated: 2026-12-21T19:22:37Z
   Vendor: Pebble Tile Shop
   Product Type: XL Pebble Tile
   Availability: Available
@@ -102,14 +102,14 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/BALICLOUDXLSLICEDPEBBLETILESTH600.jpg?v=1754262902
   Price: $12.99 USD
 - [Bali Ocean Flower Pebble Stone Mosaic Tiles | Pebble Tile Shop](https://www.pebbletileshop.com/products/bali-ocean-flower-pebble-stone-mosaic-tiles): Elevate your design with Bali Ocean Flower Pebble Stone Mosaic Tiles from Pebble Tile Shop. Perfect for adding a unique, coastal charm to any space, these tiles are ideal for both walls and floors. Shop now!
-  Updated: 2026-12-16T17:55:25Z
+  Updated: 2026-12-23T17:21:17Z
   Vendor: Pebble Tile Shop
   Product Type: Flower Stone Mosaic Tiles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/TH587-01-main.jpg?v=1794639173
   Price: $13.99 USD
 - [Bali Ocean Pebble Square Mosaic Tile - 2x2 | Pebble Tile Shop](https://www.pebbletileshop.com/products/bali-ocean-pebble-square-mosaic-tile-2x2): Enhance your design with Bali Ocean Pebble Square Mosaic Tiles (2x2) from Pebble Tile Shop. Ideal for creating stunning patterns, these natural stone tiles bring a refreshing coastal vibe to any space. Shop now!
-  Updated: 2026-12-17T18:52:17Z
+  Updated: 2026-12-27T17:05:47Z
   Vendor: Pebble Tile Shop
   Product Type: Square Cut Stone Mosaic Tiles
   Availability: Available
@@ -137,7 +137,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/bali-ocean-standing-pebble-tile-big_1707599223.webp?v=1754262895
   Price: $7.99 USD
 - [Bali Ocean XL Sliced Pebble Tiles | Pebble Tile Shop](https://www.pebbletileshop.com/products/bali-ocean-xl-sliced-pebble-tiles): Enhance your decor with Bali Ocean XL Sliced Pebble Tiles from Pebble Tile Shop. Ideal for creating striking feature walls and floors, these beautiful tiles bring a touch of coastal elegance to any space. Shop now!
-  Updated: 2026-12-16T17:55:28Z
+  Updated: 2026-12-26T18:05:41Z
   Vendor: Pebble Tile Shop
   Product Type: XL Pebble Tile
   Availability: Available
@@ -186,7 +186,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/MIXBALITURTLEXLSLICEDPEBBLE-TH608.png?v=1754262886
   Price: $12.99 USD
 - [Berry Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/berry-pebble-tile): Discover Berry Pebble Tile at Pebble Tile Shop. Perfect for adding a pop of color and unique texture to your decor, these stunning natural stone tiles elevate any interior or exterior space. Order yours today!
-  Updated: 2026-12-16T17:55:30Z
+  Updated: 2026-12-26T18:36:26Z
   Vendor: Pebble Tile Shop
   Product Type: Natural Pebble Tile
   Availability: Available
@@ -235,7 +235,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/085010_1705096588.webp?v=1754262873
   Price: $17.99 USD
 - [Black and White Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/black-and-white-pebble-tile): Elevate your decor with Black and White Pebble Tile from Pebble Tile Shop. Perfect for adding a classic touch and unique texture to your spaces, these versatile tiles enhance any interior or exterior. Shop today!
-  Updated: 2026-12-16T17:55:32Z
+  Updated: 2026-12-28T03:16:57Z
   Vendor: Pebble Tile Shop
   Product Type: Natural Pebble Tile
   Availability: Available
@@ -340,14 +340,14 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/midnight-black-pebble-tile_1707598717.webp?v=1754262855
   Price: $11.99 USD
 - [Charcoal Black Pebble Tile Border | Pebble Tile Shop](https://www.pebbletileshop.com/products/charcoal-black-pebble-tile-border): Explore Charcoal Black Pebble Tile Border at Pebble Tile Shop. Ideal for framing your designs, these elegant natural stone borders add a unique touch to any space. Shop now!
-  Updated: 2026-12-16T17:55:36Z
+  Updated: 2026-12-21T05:57:56Z
   Vendor: Pebble Tile Shop
   Product Type: Pebble Tile Borders
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/charcoal-black-pebble-tile-border-big_1705010189.webp?v=1754262854
   Price: $6.99 USD
 - [Charcoal Black Standing Pebble Tile | Standing Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/charcoal-black-standing-pebble-tile): Discover Charcoal Black Standing Pebble Tile at Pebble Tile Shop. Perfect for adding a distinctive texture and contemporary style to your decor, these versatile tiles enhance any interior or exterior space. Shop now!
-  Updated: 2026-12-16T17:55:37Z
+  Updated: 2026-12-22T18:05:57Z
   Vendor: Pebble Tile Shop
   Product Type: Standing Pebble Stone Border
   Availability: Available
@@ -655,7 +655,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/084855_1705096232.webp?v=1754262799
   Price: $14.99 USD
 - [Glazed Autumn Mosaic Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/glazed-autumn-mosaic-tile): Explore Glazed Autumn Mosaic Tile at Pebble Tile Shop. Ideal for adding warm, earthy tones to your decor, these vibrant tiles enhance any space with their unique design. Shop now!
-  Updated: 2026-12-16T17:55:49Z
+  Updated: 2026-12-22T18:42:57Z
   Vendor: Pebble Tile Shop
   Product Type: Abstract Stone Mosaic Tiles
   Availability: Available
@@ -669,7 +669,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/glazed-bali-cloud-pebble-tile_1705004257.webp?v=1754262794
   Price: $11.99 USD
 - [Glazed Bali Ocean Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/glazed-bali-ocean-pebble-tile): Explore Glazed Bali Ocean Pebble Tile at Pebble Tile Shop. Ideal for adding a tranquil and coastal vibe to your decor, these stunning tiles enhance any space with their unique beauty. Shop now!
-  Updated: 2026-12-16T17:55:49Z
+  Updated: 2026-12-23T16:04:32Z
   Vendor: Pebble Tile Shop
   Product Type: Glazed Pebble Tiles
   Availability: Available
@@ -683,7 +683,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/glazed-maui-turtle-pebble-tile_1705003574.webp?v=1754262789
   Price: $10.99 USD
 - [Glazed Berry Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/glazed-berry-pebble-tile): Discover the beauty of Glazed Berry Pebble Tile for your home. Perfect for indoor and outdoor spaces, this stylish, durable tile adds a unique touch to any décor. Shop now for quality and elegance!
-  Updated: 2026-12-16T17:55:50Z
+  Updated: 2026-12-22T17:00:10Z
   Vendor: Pebble Tile Shop
   Product Type: Glazed Pebble Tiles
   Availability: Available
@@ -697,7 +697,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/glazed-black-moon-mosaic-tile-big_1705087728.webp?v=1754262786
   Price: $11.99 USD
 - [Glazed Black Mosaic Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/glazed-black-mosaic-tile): Transform your home with Glazed Black Mosaic Tile. Ideal for floors, walls, and backsplashes, this chic and durable tile adds sophistication to any space. Shop now for quality and style!
-  Updated: 2026-12-18T20:33:07Z
+  Updated: 2026-12-22T18:42:58Z
   Vendor: Pebble Tile Shop
   Product Type: Glazed Pebble Tiles
   Availability: Available
@@ -718,14 +718,14 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/glazed-grey-moon-mosaic-tile-big_1705088001.webp?v=1754262781
   Price: $11.99 USD
 - [Glazed Grey Mosaic Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/glazed-grey-mosaic-tile): Enhance your interiors with Glazed Grey Mosaic Tile. Perfect for floors, walls, and backsplashes, this versatile and stylish tile offers a modern touch to any space. Explore our selection today!
-  Updated: 2026-12-18T20:33:05Z
+  Updated: 2026-12-21T23:50:43Z
   Vendor: Pebble Tile Shop
   Product Type: Abstract Stone Mosaic Tiles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/glazed-grey-marble-mosaic-tile_1705141471.webp?v=1754262779
   Price: $11.99 USD
 - [Glazed Java Tan and White Pebble Tile | Glazed Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/glazed-java-tan-and-white-pebble-tile): Bring warmth and elegance to your space with Glazed Java Tan and White Pebble Tile. Perfect for indoor and outdoor applications, this unique tile combines style and durability. Shop now!
-  Updated: 2026-12-16T17:55:51Z
+  Updated: 2026-12-21T21:55:56Z
   Vendor: Pebble Tile Shop
   Product Type: Glazed Pebble Tiles
   Availability: Available
@@ -746,7 +746,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/mmn105-a_1718532859.jpg?v=1765758544
   Price: $11.99 USD
 - [Glazed Mixed Quartz Mosaic Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/glazed-mixed-quartz-mosaic-tile): Transform your space with Glazed Mixed Quartz Mosaic Tile. Ideal for backsplashes and flooring, this beautiful and durable tile adds a touch of luxury and modern style to any area. Explore our collection now!
-  Updated: 2026-12-16T17:55:53Z
+  Updated: 2026-12-26T23:14:25Z
   Vendor: Pebble Tile Shop
   Product Type: Abstract Stone Mosaic Tiles
   Availability: Available
@@ -900,7 +900,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/041319_1705015389.webp?v=1754262741
   Price: $7.99 USD
 - [Java Tan and White Pebble Tile - Pebble Tile Shop](https://www.pebbletileshop.com/products/java-tan-and-white-pebble-tile): Shop the stunning Java Tan and White Pebble Tile at our Pebble Tile Shop for a natural, durable, and stylish transformation of your space!
-  Updated: 2026-12-16T17:55:59Z
+  Updated: 2026-12-23T17:24:49Z
   Vendor: Pebble Tile Shop
   Product Type: Natural Pebble Tile
   Availability: Available
@@ -942,7 +942,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/JAVATANPEBBLESQUARECOVE1X1MOSAICTILETH563.jpg?v=1754262736
   Price: $14.99 USD
 - [Java Tan Pebble Tile Border - Pebble Tile Shop](https://www.pebbletileshop.com/products/java-tan-pebble-tile-border): Shop the Java Tan Pebble Tile Border at Pebble Tile Shop for a natural, durable touch that enhances any space with elegance.
-  Updated: 2026-12-16T17:56:01Z
+  Updated: 2026-12-22T19:33:43Z
   Vendor: Pebble Tile Shop
   Product Type: Pebble Tile Borders
   Availability: Available
@@ -1047,49 +1047,49 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/041542_1705014906.webp?v=1754262718
   Price: $7.99 USD
 - [Milas Lilac Flower Flat Sliced Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-flower-flat-sliced-pebble-tile): Add a touch of elegance with Milas Lilac Flower Flat Sliced Pebble Tile. Perfect for creating unique backsplashes and flooring, these stunning tiles offer a beautiful blend of color and natural texture. Shop now!
-  Updated: 2026-12-16T17:56:05Z
+  Updated: 2026-12-28T17:46:58Z
   Vendor: Pebble Tile Shop
   Product Type: Milas Lilac
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/TH548-01-main.jpg?v=1794372843
   Price: $11.99 USD
-- [Milas Lilac Moon Mosaic | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-moon-mosaic): Elevate your space with Milas Lilac Moon Mosaic. Ideal for backsplashes and flooring, this beautiful tile features a unique pattern and soft lilac tones, adding a stylish touch to any decor. Shop our collection today!
-  Updated: 2026-12-16T17:56:05Z
+- [Milas Lilac Moon Mosaic | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-moon-mosaic): Elevate your space with Milas Lilac Moon Mosaic. Ideal for backsplashes and flooring, this white and grey marble tile features a unique moon pattern, adding a stylish touch to any decor. Shop our collection today!
+  Updated: 2026-12-28T18:13:32Z
   Vendor: Pebble Tile Shop
   Product Type: Milas Lilac
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/th551-a_1718534390.jpg?v=1776732513
   Price: $14.99 USD
-- [Milas Lilac Sliced Oval Ellipse Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-sliced-oval-ellipse-pebble-tile): Transform your decor with Milas Lilac Sliced Oval Ellipse Pebble Tile. Perfect for unique backsplashes and flooring, this elegant tile showcases soft lilac tones and a distinctive shape, adding charm to any space. Shop now!
-  Updated: 2026-12-16T17:56:05Z
+- [Milas Lilac Sliced Oval Ellipse Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-sliced-oval-ellipse-pebble-tile): Transform your decor with Milas Lilac Sliced Oval Ellipse Pebble Tile. Perfect for unique backsplashes and flooring, this elegant white and grey marble tile has a distinctive shape, adding charm to any space. Shop now!
+  Updated: 2026-12-28T18:13:33Z
   Vendor: Pebble Tile Shop
   Product Type: Milas Lilac
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/084640_1705096774.webp?v=1754262715
   Price: $14.99 USD
-- [Milas Lilac Sliced Round Medium Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-sliced-round-medium-pebble-tile): Enhance your space with Milas Lilac Sliced Round Medium Pebble Tile. Ideal for stylish backsplashes and flooring, this beautiful tile features soft lilac hues and a smooth finish, adding a touch of elegance to any decor. Shop our collection today!
-  Updated: 2026-12-16T17:56:05Z
+- [Milas Lilac Sliced Round Medium Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-sliced-round-medium-pebble-tile): Enhance your space with Milas Lilac Sliced Round Medium Pebble Tile. Ideal for stylish backsplashes and flooring, this white and grey marble tile has a smooth finish, adding a touch of elegance to any decor. Shop our collection today!
+  Updated: 2026-12-28T18:13:33Z
   Vendor: Pebble Tile Shop
   Product Type: Milas Lilac
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/084329_1705097354.webp?v=1754262714
   Price: $17.99 USD
-- [Milas Lilac Small Round Sliced Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-small-round-sliced-pebble-tile): Add charm to your decor with Milas Lilac Small Round Sliced Pebble Tile. Perfect for backsplashes and flooring, this tile features delicate lilac tones and a smooth finish, bringing a touch of elegance to any space. Shop now!
-  Updated: 2026-12-16T17:56:06Z
+- [Milas Lilac Small Round Sliced Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-small-round-sliced-pebble-tile): Add charm to your decor with Milas Lilac Small Round Sliced Pebble Tile. Perfect for backsplashes and flooring, this white and grey marble tile has a smooth finish, bringing a touch of elegance to any space. Shop now!
+  Updated: 2026-12-28T18:13:34Z
   Vendor: Pebble Tile Shop
   Product Type: Milas Lilac
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/084420_1705097162.webp?v=1754262714
   Price: $15.99 USD
-- [Milas Lilac Stone Mosaic Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-stone-mosaic-tile): Elevate your interiors with Milas Lilac Stone Mosaic Tile. Perfect for stylish backsplashes and flooring, this elegant tile features soft lilac hues that add a sophisticated touch to any space. Shop our collection today!
-  Updated: 2026-12-16T17:56:06Z
+- [Milas Lilac Stone Mosaic Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-stone-mosaic-tile): Elevate your interiors with Milas Lilac Stone Mosaic Tile. Perfect for stylish backsplashes and flooring, this elegant white and grey marble tile adds a sophisticated touch to any space. Shop our collection today!
+  Updated: 2026-12-28T18:13:34Z
   Vendor: Pebble Tile Shop
   Product Type: Abstract Stone Mosaic Tiles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/084543_1707598092.webp?v=1754262712
   Price: $17.99 USD
 - [Milas Lilac XL Jumbo Sliced Pebble | Pebble Tile Shop](https://www.pebbletileshop.com/products/milas-lilac-xl-jumbo-sliced-pebble): Transform your space with Milas Lilac XL Jumbo Sliced Pebble. Ideal for creating stunning walls and floors, these large, beautifully sliced pebbles add a unique touch of elegance and natural beauty. Shop now!
-  Updated: 2026-12-16T17:56:06Z
+  Updated: 2026-12-28T17:47:02Z
   Vendor: Pebble Tile Shop
   Product Type: Milas Lilac
   Availability: Available
@@ -1145,7 +1145,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/mini-charcoal-black-pebble-tile_1707599703.webp?v=1754262705
   Price: $11.99 USD
 - [Mini Island Mix Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/mini-island-mix-pebble-tile): Enhance your space with Mini Island Mix Pebble Tile. Perfect for backsplashes and flooring, these charming tiles feature a beautiful blend of natural colors, adding warmth and texture to any decor. Shop now!
-  Updated: 2026-12-16T17:56:08Z
+  Updated: 2026-12-28T21:05:46Z
   Vendor: Pebble Tile Shop
   Product Type: Mini Pebble Tile
   Availability: Available
@@ -1166,28 +1166,28 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/polished-amber-mini-pebble-tile_1705006148.webp?v=1754262702
   Price: $12.49 USD
 - [Mini Polished Black Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/mini-polished-black-pebble-tile): Elevate your decor with Mini Polished Black Pebble Tile. Ideal for backsplashes and flooring, these sleek tiles offer a glossy finish and modern elegance, adding a striking contrast to any space. Shop our collection today!
-  Updated: 2026-12-16T17:56:09Z
+  Updated: 2026-12-21T05:57:56Z
   Vendor: Pebble Tile Shop
   Product Type: Mini Pebble Tile
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/polished-black-mini-pebble-tile_1705006276.webp?v=1754262701
   Price: $12.49 USD
 - [Mini Polished Cobblestone Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/mini-polished-cobblestone-pebble-tile): Transform your space with Mini Polished Cobblestone Pebble Tile. Perfect for adding texture and charm to backsplashes and flooring, these stylish tiles feature a smooth finish that enhances any decor. Shop our collection today!
-  Updated: 2026-12-16T17:56:09Z
+  Updated: 2026-12-23T15:25:16Z
   Vendor: Pebble Tile Shop
   Product Type: Mini Pebble Tile
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/polished-cobblestone-mini-pebble-tile_1705005900.webp?v=1754262700
   Price: $12.49 USD
 - [Mini Polished White Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/mini-polished-white-pebble-tile): Enhance your decor with Mini Polished White Pebble Tile. Ideal for backsplashes and flooring, these elegant tiles feature a glossy finish and pure white tones, adding a touch of sophistication to any space. Shop now!
-  Updated: 2026-12-16T17:56:10Z
+  Updated: 2026-12-25T16:15:31Z
   Vendor: Pebble Tile Shop
   Product Type: Mini Pebble Tile
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/polished-mini-white-pebble-tile_1705006392.webp?v=1754262699
   Price: $10.99 USD
 - [Mini Sea Green Pebble Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/mini-sea-green-pebble-tile): Transform your space with Mini Sea Green Pebble Tile. Perfect for backsplashes and flooring, these charming tiles feature soothing green tones that add a refreshing, natural touch to any decor. Shop our collection today!
-  Updated: 2026-12-20T23:05:47Z
+  Updated: 2026-12-27T17:32:01Z
   Vendor: Pebble Tile Shop
   Product Type: Mini Pebble Tile
   Availability: Available
@@ -1537,14 +1537,14 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/PETRIFIEDWOODHONEYCOMBSTONEMOSAICTILETH666.jpg?v=1754262651
   Price: $17.99 USD
 - [Petrified Wood New Antique Stone Mosaic Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/petrified-wood-new-antique-stone-mosaic-tile): Elevate your space with the Petrified Wood New Antique Stone Mosaic Tile. Ideal for backsplashes, floors, and accent walls, this stunning tile features the timeless beauty of petrified wood, adding a rustic yet elegant touch to any room. Shop now at Pebble Tile Shop!
-  Updated: 2026-12-16T17:56:23Z
+  Updated: 2026-12-28T18:05:48Z
   Vendor: Pebble Tile Shop
   Product Type: Petrified Wood Mosaic Tiles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/PETRIFIEDWOODNEWANTIQUESTONEMOSAICTILETH668.jpg?v=1754262650
   Price: $19.99 USD
 - [Petrified Wood Stone Mosaic Tile | Pebble Tile Shop](https://www.pebbletileshop.com/products/petrified-wood-stone-mosaic-tile): Elevate your decor with Petrified Wood Stone Mosaic Tile. Ideal for backsplashes, floors, and accent walls, this beautiful tile captures the natural elegance of petrified wood, adding warmth and character to any space. Shop now at Pebble Tile Shop!
-  Updated: 2026-12-16T17:56:24Z
+  Updated: 2026-12-23T20:03:09Z
   Vendor: Pebble Tile Shop
   Product Type: Abstract Stone Mosaic Tiles
   Availability: Available
@@ -1579,7 +1579,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/polished-black-and-white-pebble-tile_1711363125.webp?v=1754262645
   Price: $10.99 USD
 - [Polished Black Pebble Tile | Polished Pebble Tiles | Pebble Tile Shop](https://www.pebbletileshop.com/products/polished-black-pebble-tile): Transform your space with Polished Black Pebble Tile. Perfect for creating sleek floors and walls, this elegant tile features a rich black finish that adds sophistication and depth to any decor. Shop now at Pebble Tile Shop!
-  Updated: 2026-12-16T17:56:25Z
+  Updated: 2026-12-22T13:05:50Z
   Vendor: Pebble Tile Shop
   Product Type: Polished Pebble Tile
   Availability: Available
@@ -1593,7 +1593,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/polished-black-pebble-tile-border_1705010678.webp?v=1754262643
   Price: $6.99 USD
 - [Polished Cobblestone Pebble Tiles | Pebble Tile Shop](https://www.pebbletileshop.com/products/polished-cobblestone-pebble-tile): Transform your space with Polished Cobblestone Pebble Tile. Perfect for adding a rustic yet elegant touch to floors and walls, this tile features a beautiful cobblestone design that enhances any decor. Shop now at Pebble Tile Shop!
-  Updated: 2026-12-16T17:56:26Z
+  Updated: 2026-12-28T02:41:38Z
   Vendor: Pebble Tile Shop
   Product Type: Polished Pebble Tile
   Availability: Available
@@ -1614,7 +1614,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/polished-cobblestone-standing-pebble-tile_1705012138.webp?v=1754262639
   Price: $7.99 USD
 - [Polished Red Pebble Tiles | Pebble Tile Shop](https://www.pebbletileshop.com/products/polished-red-pebble-tile): Transform your space with Polished Red Pebble Tile. Perfect for adding a vibrant touch to floors and walls, this stunning tile features rich red tones that enhance any decor with warmth and sophistication. Shop now at Pebble Tile Shop!
-  Updated: 2026-12-16T17:56:27Z
+  Updated: 2026-12-23T01:01:11Z
   Vendor: Pebble Tile Shop
   Product Type: Polished Pebble Tile
   Availability: Available
@@ -1635,7 +1635,7 @@
   Image: https://cdn.shopify.com/s/files/1/0889/1557/5098/files/polished-tiger-eye-pebble-tile_1705016706.webp?v=1754262636
   Price: $11.99 USD
 - [Polished White Pebble Tile - Pebble Tile Shop](https://www.pebbletileshop.com/products/polished-white-pebble-tile): Shop Polished White Pebble Tile for a natural, elegant touch in any space—perfect for stylish interiors and durable outdoor designs!
-  Updated: 2026-12-18T20:50:46Z
+  Updated: 2026-12-26T21:38:51Z
   Vendor: Pebble Tile Shop
   Product Type: Polished Pebble Tile
   Availability: Available
@@ -1681,28 +1681,28 @@
 ## Collections
 
 - [Pebble Tile](https://www.pebbletileshop.com/collections/pebble-tile): Shop pebble outdoor tiles, bath tiles, and pebble tile floors. Add natural style and durability to showers, kitchens, and backsplashes with flat pebble designs.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 137
 - [Stone Mosaic Tile](https://www.pebbletileshop.com/collections/stone-mosaic-tile): Discover mosaic tile and stone for floors, walls, and accents. Our stone tile collection features black and stacked designs built for durability and timeless style.
-  Updated: 2026-12-20T12:16:57Z
+  Updated: 2026-12-27T12:22:08Z
   Total Products: 116
 - [All Pebble Tile Borders](https://www.pebbletileshop.com/collections/pebble-tile-borders): Shop pebble tile borders for bathrooms, walls, kitchens, and pools. Our decorative tile borders, mosaics, and stone designs add durable elegance to any space.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-26T12:11:52Z
   Total Products: 29
 - [Strength Stain Protector](https://www.pebbletileshop.com/collections/strength-stain-protector): Protect your tiles with the Strength Stain Protector Collection from Pebble Tile Shop. Our premium stain protection solutions are designed to keep your tiles looking pristine and beautiful. Shop now for effective, high-quality stain protectors.
   Updated: 2026-12-16T17:55:17Z
   Total Products: 8
 - [Glass Tiles](https://www.pebbletileshop.com/collections/glass-tile): Discover a variety of glass tiles for kitchen, floor, and walls at Pebble Tile Shop. Enhance your space with stylish and versatile glass tiles, perfect for creating a modern and sophisticated look in your home.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 105
 - [Greys](https://www.pebbletileshop.com/collections/greys): Explore the Greys Collection at Pebble Tile Shop. Featuring a range of grey pebble tiles in versatile shades, perfect for modern and stylish spaces. Shop now for high-quality, sophisticated designs.
-  Updated: 2026-12-20T12:16:57Z
+  Updated: 2026-12-21T12:14:41Z
   Total Products: 36
 - [Whites](https://www.pebbletileshop.com/collections/whites): Explore the White Mosaic Tiles Collection at Pebble Tile Shop. Find classic and versatile designs in pristine white to brighten up any space. Shop now for elegant and high-quality white tiles that complement any décor style.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 60
 - [Greens](https://www.pebbletileshop.com/collections/greens): Explore our Green Tiles Collection at Pebble Tile Shop. Find fresh and vibrant tile designs that bring a touch of nature and style to your spaces. Shop now for high-quality green tiles perfect for any décor.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 37
 - [Marble Tiles](https://www.pebbletileshop.com/collections/marble): Shop premium marble tiles online at Pebble Tile Shop. Discover a wide selection of high-quality marble tiles for elegant flooring and countertops. Enjoy easy ordering and fast shipping.
   Updated: 2026-12-16T17:55:17Z
@@ -1711,13 +1711,13 @@
   Updated: 2026-12-16T17:55:18Z
   Total Products: 10
 - [Pearl Tiles](https://www.pebbletileshop.com/collections/pearl-tile): Buy pearl tiles and mother-of-pearl tiles from Pebble Tile Shop. Transform your space with their iridescent beauty and timeless elegance, ideal for adding a touch of luxury to your walls or floors
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-22T12:19:50Z
   Total Products: 16
 - [Petrified Wood Mosaic Tiles](https://www.pebbletileshop.com/collections/petrified-wood-mosaic-tiles): Find Petrified Wood mosaic tiles online at Pebble Tile Shop. Shop for stylish and high-quality tiles that bring a distinctive, natural look to your space. Seamless online shopping and prompt shipping are available.
-  Updated: 2026-12-16T17:55:18Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 6
 - [Polished Pebble Tile](https://www.pebbletileshop.com/collections/polished-pebble-tile): Shop pebble outdoor tiles, bath tiles, and pebble tile floors. Add natural style and durability to showers, kitchens, and backsplashes with flat pebble designs.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 9
 - [Pentagon Mosaic Tiles](https://www.pebbletileshop.com/collections/pentagon-mosaic-tiles): Discover a wide selection of pentagon mosaic tiles at Pebble Tile Shop. Shop online for unique designs and high-quality tiles perfect for any project. Enjoy fast shipping and great prices!
   Updated: 2026-12-16T17:55:18Z
@@ -1726,46 +1726,46 @@
   Updated: 2026-12-16T17:55:18Z
   Total Products: 3
 - [Pebble / Stone Mosaic Tiles](https://www.pebbletileshop.com/collections/pebble-stone-mosaic-tiles): Discover and shop for exquisite pebble stone mosaic tiles at Pebble Tile Shop. Enhance your living spaces with the natural beauty and unique textures of our premium pebble stone mosaic tiles.
-  Updated: 2026-12-17T12:13:39Z
+  Updated: 2026-12-24T12:24:09Z
   Total Products: 13
 - [Flower Stone Mosaic Tiles](https://www.pebbletileshop.com/collections/flower-stone-mosaic-tiles): Shop elegant flower mosaic tiles and decorative flower tiles online. Perfect for walls and floors. Order now from Pebble Tile Shop — trusted across the USA.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-24T12:24:09Z
   Total Products: 15
 - [Standing Pebble Tile](https://www.pebbletileshop.com/collections/standing-pebble-tile): Shop standing pebble tiles for walls and interiors. Our stone collection adds durability, texture, and timeless style to kitchens, baths, and living spaces.
-  Updated: 2026-12-18T12:20:17Z
+  Updated: 2026-12-25T12:17:45Z
   Total Products: 14
 - [XL Pebble Tile](https://www.pebbletileshop.com/collections/xl-pebble-tile): Explore XL pebble tiles at Pebble Tile Shop for a stunning and modern look. Shop online for large-format pebble tiles with fast shipping and exceptional quality.
-  Updated: 2026-12-18T12:20:17Z
+  Updated: 2026-12-27T12:22:08Z
   Total Products: 12
 - [Square Cut Stone Mosaic Tiles](https://www.pebbletileshop.com/collections/square-cut-stone-mosaic-tiles): Explore square-cut stone mosaic tiles at Pebble Tile Shop. Perfect for adding a unique touch to your decor, with a wide selection and fast shipping options.
-  Updated: 2026-12-18T12:20:17Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 29
 - [Natural Pebble Tiles](https://www.pebbletileshop.com/collections/natural-pebble-tiles): Explore natural pebble tiles for stylish interiors and shower floors. Our durable collection adds unique design and organic beauty to modern living spaces.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 14
 - [Sliced Pebble Tile](https://www.pebbletileshop.com/collections/sliced-pebble-tile): Shop sliced pebble tile for shower floors: flat-cut river stone that's easy to clean. Great for bathroom floors and walls too. Get 3 free samples.
-  Updated: 2026-12-18T12:20:17Z
+  Updated: 2026-12-24T12:24:09Z
   Total Products: 22
 - [Mini Pebble Tiles](https://www.pebbletileshop.com/collections/mini-pebble-tiles): Shop for mini pebble tiles at Pebble Tile Shop. Discover versatile and charming mini pebble tiles to enhance your home decor with natural beauty and unique textures.
-  Updated: 2026-12-17T12:13:39Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 15
 - [Hexagon Mosaic Tiles](https://www.pebbletileshop.com/collections/hexagon-mosaic-tiles): Shop hexagon mosaic tiles for stylish interiors. Perfect for shower floors, bathrooms, and modern spaces, our hexagon tile collection blends style and durability.
   Updated: 2026-12-20T12:16:57Z
   Total Products: 20
 - [Polished Standing Pebble Border](https://www.pebbletileshop.com/collections/polished-standing-pebble-border): Shop for polished standing pebble borders at Pebble Tile Shop. Discover stylish and durable borders that add elegance to any room. Enjoy easy online shopping and fast delivery.
-  Updated: 2026-12-16T17:55:18Z
+  Updated: 2026-12-25T12:17:45Z
   Total Products: 4
 - [Glazed Pebble Tiles](https://www.pebbletileshop.com/collections/glazed-pebble-tiles): Browse Pebble Tile Shop's wide selection of glazed tiles, featuring a variety of glazed floor tiles. Elevate your interior design with our stylish and durable glazed tile options, perfect for transforming your space with contemporary flair.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-24T12:24:09Z
   Total Products: 18
 - [Subway Mosaic Tile](https://www.pebbletileshop.com/collections/subway-mosaic-tile): Discover subway mosaic tiles with mesh backing for easy wall installs. Stylish blends of stone and mosaic patterns. USA shipping from PebbleTileShop.
-  Updated: 2026-12-16T17:55:19Z
+  Updated: 2026-12-21T12:14:41Z
   Total Products: 20
 - [Pencil / Chevron](https://www.pebbletileshop.com/collections/pencil-chevron): Shop pencil and chevron tiles at Pebble Tile Shop for stylish and high-quality designs. Perfect for creating modern accents and sophisticated looks in any room. Easy online ordering with fast delivery.
   Updated: 2026-12-16T17:55:19Z
   Total Products: 7
 - [Mix Color Tiles](https://www.pebbletileshop.com/collections/mix-color-tiles): Explore our selection of mix color tiles at Pebble Tile Shop. Ideal for creating a bold, dynamic look with a variety of designs and colors. Easy online shopping with prompt delivery.
-  Updated: 2026-12-18T12:20:17Z
+  Updated: 2026-12-27T12:22:08Z
   Total Products: 16
 - [Bianco Dolomite](https://www.pebbletileshop.com/collections/bianco-dolomite): Discover Bianco Dolomite marble tiles at Pebble Tile Shop. Perfect for adding a luxurious touch to your space, our marble tiles offer style and durability. Shop now for fast shipping and excellent service.
   Updated: 2026-12-16T17:55:19Z
@@ -1780,10 +1780,10 @@
   Updated: 2026-12-16T17:55:19Z
   Total Products: 3
 - [Polished Pebble Tiles](https://www.pebbletileshop.com/collections/polished-pebble-tiles): Shop polished pebble tiles at Pebble Tile Shop. Discover elegant and durable options that add a refined touch to your floors and walls. Perfect for enhancing any space with a sophisticated, smooth finish. Buy now for top-quality polished pebble tiles!
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 9
 - [All Glass Pencil Liners](https://www.pebbletileshop.com/collections/all-glass-pencil-liners): Find glass pencil liner tiles for  at Pebble Tile Shop. Explore our stylish and versatile glass pencil liner tiles, ideal for adding a modern touch to your walls or floors.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 11
 - [Pebble Square Mosaic Tile](https://www.pebbletileshop.com/collections/pebble-square-mosaic-tile): Discover high-quality pebble square mosaic tiles at Pebble Tile Shop. Ideal for creating a unique, sophisticated look with easy online ordering and prompt delivery.
   Updated: 2026-12-16T17:55:19Z
@@ -1795,31 +1795,31 @@
   Updated: 2026-12-18T12:20:17Z
   Total Products: 3
 - [Primo Pebble Tile](https://www.pebbletileshop.com/collections/primo-pebble-tile): Purchase top-quality Primo pebble tiles at Pebble Tile Shop. Transform your spaces with the luxurious texture and timeless beauty of Primo pebble tiles, perfect for any design project.
-  Updated: 2026-12-17T12:13:39Z
+  Updated: 2026-12-23T12:22:54Z
   Total Products: 4
 - [Abstract Stone Mosaic Tiles](https://www.pebbletileshop.com/collections/abstract-stone-mosaic-tiles): Explore the Abstract Stone Mosaic Tiles Collection at Pebble Tile Shop. Discover unique and artistic stone mosaic tiles to elevate your interior design creatively and elegantly.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-27T12:22:08Z
   Total Products: 11
 - [Browns](https://www.pebbletileshop.com/collections/browns): Browse the Brown Mosaic Tiles collection at Pebble Tile Shop. Discover elegant earthy tones and versatile designs to bring warmth and sophistication to any room. Shop now for high-quality brown mosaic tiles that blend seamlessly with your décor.
-  Updated: 2026-12-18T12:20:17Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 43
 - [Calacatta Marble Mosaic Tiles](https://www.pebbletileshop.com/collections/calacatta-marble-mosaic-tiles): Discover the Calacatta Marble Mosaic Tiles Collection at Pebble Tile Shop. This collection features luxurious marble designs and timeless elegance and sophistication for any space. Shop now for premium quality and classic style.
   Updated: 2026-12-16T17:55:19Z
   Total Products: 6
 - [All Pebble Tiles](https://www.pebbletileshop.com/collections/all-pebble-tiles): Explore all pebble tile collections featuring natural stone, mosaics, and unique textures. Perfect for flooring, showers, and décor. Browse the full range today.
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 208
 - [Sealent](https://www.pebbletileshop.com/collections/sealent): - Pebble Tile Shop
   Updated: 2026-12-16T17:55:20Z
   Total Products: 8
 - [Best Sellers](https://www.pebbletileshop.com/collections/best-sellers): Our top- pebble, stone, and mosaic tiles across the entire catalog, ranked by actual sales performance. - Pebble Tile Shop
-  Updated: 2026-12-20T12:16:57Z
-  Total Products: 582
+  Updated: 2026-12-28T12:15:25Z
+  Total Products: 651
 - [calc-linear](https://www.pebbletileshop.com/collections/calc-linear)
-  Updated: 2026-12-19T12:20:10Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 56
 - [calc-sqft](https://www.pebbletileshop.com/collections/calc-sqft)
-  Updated: 2026-12-20T12:16:57Z
+  Updated: 2026-12-28T12:15:25Z
   Total Products: 395
 - [Wood Look Porcelain Tile](https://www.pebbletileshop.com/collections/wood-look-porcelain-tile)
   Updated: 2026-12-16T17:55:20Z
@@ -2549,7 +2549,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.pebbletileshop.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:29:58Z
+  Updated: 2026-12-24T01:53:59Z
 - [Shipping Policy](https://www.pebbletileshop.com/policies/shipping-policy)
   Updated: 2026-10-15T20:04:15Z
 - [Refund Policy](https://www.pebbletileshop.com/policies/refund-policy)
