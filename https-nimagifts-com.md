@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2023-12-18T03:39:41Z
 - Contact Email: info@nimagifts.com
-- Updated At: 2026-12-21T00:41:35.041Z
+- Updated At: 2026-12-29T00:29:52.722Z
 
 NIMA Gifts is an Atlanta-based, mother-daughter gift studio creating personalized gift boxes for weddings and special occasions.
 
@@ -72,7 +72,7 @@ NIMA Gifts is an Atlanta-based, mother-daughter gift studio creating personalize
   Image: https://cdn.shopify.com/s/files/1/0848/6197/6868/files/il_fullxfull.4157510523_nm9s_e7cab2e9-8769-49d8-9a25-571d59c085d4.jpg?v=1786812916
   Price: $46.95 USD
 - [Sage Green Flower Girl Proposal Gift Box | Personalized Set with Tumbler, Sunglasses & Scrunchie | NIMA Gifts — FGGB006](https://nimagifts.com/products/flower-girl-proposal-gift-box-sage-green-flower-girl-gift-set-flower-sunglasses-junior-bridesmaid-set-terracotta-flowergirl-gift-fggb006): This personalized Sage Green Flower Girl Proposal Gift Box is designed for the little girl who deserves her own moment — a fully custom gift set featuring a sage green tumbler, flower sunglasses, coordinating scrunchie, and her name on the box. Perfect for sage green, terracotta, and earthy wedding color palettes, this flower girl gift set arrives beautifully packaged and ready to create a memory she will treasure long after the wedding day. Available in three tiers — Basic, Supreme, and Explosion — each box is color-coordinated in sage green and completely personalized with her name, font, and design of your choice. WHAT'S INSIDE Basic Flower Girl Gift Set 8" x 8" x 3" Personalized Gift Box Greeting Card to complement box design 12oz Stainless Steel Skinny Mini Tumbler in white Plastic Straw with Sage Green Satin Bow Flower Sunglasses for girls in coordinating green Sage Green Hair Scrunchie White or Deep Green Foam Rose Cream crunch paper fill Supreme Flower Girl Bracelet Proposal Box Gift 8" x 8" x 3" Personalized Gift Box Greeting Card to complement box design 12oz Stainless Steel Skinny Mini Tumbler in white Plastic Straw with Sage Green Satin Bow Flower Sunglasses for girls in coordinating green Sage Green Hair Scrunchie Sage Green Bow Tie Hair Scrunchie Gold and Diamond Pen White or Deep Green Foam Rose Cream crunch paper fill Explosion Flower Girl Bracelet Proposal Box Gift 8" x 8" x 3" Personalized Gift Box Greeting Card to complement box design 12oz Stainless Steel Skinny Mini Tumbler in white Plastic Straw with Sage Green Satin Bow Flower Sunglasses for girls in coordinating green Sage Green Hair Scrunchie Sage Green Bow Tie Hair Scrunchie Gold and Diamond Pen White Leatherette Compact Mirror with Sage or Dark Green lettering for recipient's name White or Deep Green Foam Rose Cream crunch paper fill WHY SHE'LL LOVE IT Her name is on the box — personalized from the outside in Every detail is color-coordinated in sage green — nothing feels generic or off-theme Three tiers so you can match your budget without sacrificing the moment The Explosion tier includes a leatherette compact mirror — a keepsake she will use for years Arrives photo-ready for the proposal moment and your wedding album Handpacked with love in our Atlanta studio — woman-owned and made for moments that matter PERSONALIZATION In the personalization area at checkout, copy and paste the following and fill it out: For Basic Gift Box: Name: Title: Font # for Tumbler: Box Design: Box Label Color (see Box Design photo): If no options are chosen, we will follow the design and style from the photo. If no font is chosen, we will use Adelia #11. If box design is not chosen, we will use Design 3. If font color is not specified, we will use Rose Gold Foil Shiny. If you are ordering multiple boxes to different addresses, you must place separate transactions — one order per address. Please note: If no gift message is included in your order, a greeting card will NOT be included in your gift box. FREQUENTLY ASKED QUESTIONS Q. Can I personalize the box with any name?A. Yes — every box is custom printed with the recipient's name, title, font, and box design of your choice. Add all details in the personalization field at checkout. Q. Is this only available in sage green?A. This listing is specifically designed for sage green weddings. We also offer flower girl proposal boxes in other color themes including lilac, burgundy, blush pink, and more — see our full collection for all options. Q. Can I order multiple boxes for different girls at different addresses?A. Each order ships to one address. For multiple boxes going to different addresses, please place separate transactions — one per address. Q. How long does production take?A. Standard production is 3-5 business days. Need it sooner? Add our Expedited Production Service at checkout and we will have your gift ready within 48 hours. Q. Can this box also work as a wedding day thank-you gift?A. Absolutely. It is just as beautiful as a thank-you on the wedding day as it is for the proposal moment. The personalization makes it feel intentional either way. Q. What if my item arrives damaged?A. Report damages within the first 48 hours of arrival with 7 photos: 2 of the shipping box outside, 2 of the shipping box inside and 3 of the damaged item. We will replace it with the exact same item once the claim requirements are met. We do not issue refunds or discounts for damaged items. Q. Can I request a custom design or color variation not shown in the photos?A. We love custom requests. Contact us before placing your order and we will do our best to accommodate. For bulk or custom orders, please reach out directly. Q. Can this box work for a junior bridesmaid instead of a flower girl?A. Yes — simply note the title you would like on the box (e.g., Junior Bridesmaid) in the personalization field at checkout. CARE INSTRUCTIONS Tumbler: Hand wash only. Do not put in the dishwasher. Not microwave safe. Names are made with professional premium grade adhesive outdoor vinyl — not engraved or painted. Do not use a sponge over the name. Gently hand wash while avoiding the vinyl name or graphic to preserve longevity. Accessories: Wipe clean with a soft cloth. IDEAL FOR Sage green wedding flower girl proposal gifts Terracotta and earthy wedding color palettes Junior bridesmaid proposal gifts Wedding day thank-you gift for the flower girl Keepsake gift for a little girl in the bridal party Anyone who deserves to feel celebrated and seen on your big day SHIPPING AND HANDLING Shipping addresses cannot be changed after the order has been placed. Report damages within the first 48 hours of arrival. When filing a claim with UPS or ParcelGuard, you must keep all packaging materials and damaged goods exactly as received — carriers require photographs for claims processing. Do not dispose of any shipment materials or goods until the claim is complete. Complete Her Gift: Add-Ons Make her box even more special. Add any of these to the same order, and we'll personalize them and pack them inside her flower girl box at no extra shipping cost: Personalized Flower Girl Tumbler Personalized Flower Girl Pearl Bracelet Personalized Flower Girl Crystal Bracelet Personalized Flower Girl Compact Mirror, Floral Print Personalized Flower Girl Compact Mirror, Color Options Floral Organza Scrunchie Satin Bow Scrunchie Personalized Flower Girl Jelly Bag Add-ons are available only with a NIMA gift box in the same order. Include the add-on personalization in the order notes at checkout. All shipments are insured up to $100 by the carrier. For orders over $100, additional coverage is provided through ParcelGuard. ABOUT NIMA GIFTS At NIMA Gifts, we design luxury gifts and personalized gift boxes with thoughtful curation, meaningful personalization, and soft-luxury presentation — so the experience feels refined from the first glance to the final unboxing. Each gift is finished with keepsake-worthy details and made to feel effortless to give and unforgettable to receive. From bridal party proposals to milestone celebrations, we are here to help you create a keepsake moment. Every gift has a story. Let's create yours. Photo backgrounds are enhanced with AI; the products themselves are shown as they are. Every box is made by hand, so yours may vary slightly.
-  Updated: 2026-12-17T04:10:33Z
+  Updated: 2026-12-24T02:30:50Z
   Vendor: NIMA Gifts
   Product Type: 
   Availability: Available
@@ -217,7 +217,7 @@ Order now to give a gift that brings relaxation and joy, showing your favorite t
     Availability: Available
     Price: $89.95 USD
 - [Personalized Flower Girl Crystal Bracelet | Monogram Beaded Bracelet for Flower Girls - FGBR001](https://nimagifts.com/products/flower-girl-proposal-bracelet-with-crystal-beads-flower-girl-bracelet-personalized-flower-girl-gift-ideas-monogram-girl-bracelet-fgbr001): A personalized flower girl crystal bracelet with a daisy flower charm and gold-plated initial monogram - the sweetest jewelry gift for any little girl in your bridal party. Made with crystal beads and alternating gold-plated accents, this stretchy bracelet fits girls ages 3-12 and arrives beautifully boxed in pink or white. Delicate, sparkly, and made just for her - this crystal beaded bracelet is a keepsake she can wear on your wedding day and keep forever. WHAT'S INSIDE 1 crystal beads flower girl bracelet with daisy flower accent and crystal charm Gold-plated initial monogram charm (available as add-on) Stretchy design - fits most girls ages 3-12 Pink or white gift presentation box (with optional custom text on box) WHY SHE'LL LOVE IT Crystal beads and daisy flower charm make it feel special and sparkly Stretchy band fits comfortably on little wrists without fussing Optional gold-plated initial charm makes it uniquely hers Arrives in a beautiful gift box - ready to present with no extra wrapping needed A timeless keepsake she will wear on the big day and beyond Available with or without initial - perfect at every price point PERSONALIZATION Please choose your option at checkout: Option 1: Bracelet with NO initial, in pink or white box Option 2: Bracelet with NO initial, in pink or white box with custom text on box and inside card Option 3: Bracelet WITH initial, in pink or white box Option 4: Bracelet WITH initial, in pink or white box with custom text on box and inside card In the personalization area, include: recipient's initial (if choosing Option 3 or 4) and any custom text for the box.If ordering for multiple girls at different addresses, please place separate orders - one per shipping address. FREQUENTLY ASKED QUESTIONS Q. Can I get this bracelet without an initial?A. Yes. Option 1 and Option 2 include the bracelet without an initial monogram charm. You can still personalize the box with a name or message. Q. What size is this bracelet? Will it fit my flower girl?A. The bracelet is stretchy and designed to fit most girls ages 3-12. The elastic style ensures a comfortable, secure fit on small wrists. Q. Can I order this for multiple flower girls at different addresses?A. Yes. Please place one order per shipping address - orders cannot be split to multiple locations in a single transaction. Q. How long does it take to process and ship?A. Processing time is typically 3-5 business days. Once shipped, delivery takes 2-5 additional business days depending on your location. Q. Does the bracelet arrive gift-ready?A. Yes - it comes in a pink or white gift box, ready to present to your flower girl with no extra wrapping needed. Q. What if my item arrives damaged?A. Report damages within the first 48 hours of arrival with 7 photos: 2 of the shipping box outside, 2 of the shipping box inside and 3 of the damaged item. We will replace the damaged item exactly as ordered. Q. Can I use this as a birthday gift?A. Absolutely. The crystal bracelet makes a beautiful personalized gift for any occasion - birthdays, flower girl proposals, holidays, or any special celebration. Q. What is your return policy?A. All products are custom-made and personalized, so we do not accept returns or exchanges. Please review all personalization details carefully before placing your order. CARE INSTRUCTIONS Hand wash gently with mild soap and water if needed Avoid prolonged exposure to water - remove before swimming or bathing Do not put in dishwasher or washing machine Store in the gift box to preserve the finish and crystal charm Avoid contact with perfume, lotion, or harsh chemicals IDEAL FOR Flower girl proposal gift and bridal party jewelry Junior bridesmaid gift Birthday gift for girls ages 3-12 Wedding day accessory for flower girls Keepsake jewelry for little girls in the bridal party Anyone who deserves to feel sparkly and celebrated SHIPPING AND HANDLING All NIMA Gifts orders are carefully hand-packed and shipped with care. Processing time is typically 3-5 business days. Once shipped, delivery takes 2-5 additional business days depending on your location. One order per shipping address - if you need multiple gifts shipped to different locations, please place separate orders. ABOUT NIMA GIFTS At NIMA Gifts, we design luxury gifts and personalized gift boxes with thoughtful curation, meaningful personalization, and soft-luxury presentation - so the experience feels refined from the first glance to the final unboxing. Each gift is finished with keepsake-worthy details and made to feel effortless to give and unforgettable to receive. From bridal party proposals to milestone celebrations, we are here to help you create a keepsake moment. Every gift has a story. Let us create yours. Photo backgrounds are enhanced with AI; the products themselves are shown as they are. Every box is made by hand, so yours may vary slightly.
-  Updated: 2026-12-17T04:10:40Z
+  Updated: 2026-12-24T02:27:36Z
   Vendor: NIMA Gifts
   Product Type: 
   Availability: Available
@@ -273,7 +273,7 @@ Order now to give a gift that brings relaxation and joy, showing your favorite t
   Image: https://cdn.shopify.com/s/files/1/0848/6197/6868/files/il_fullxfull.7059681126_pjdr_bfe5e9fd-21c6-43f7-b127-54243a920a80.jpg?v=1786813272
   Price: $41.95 USD
 - [Birthday Gift Box for Mom | Personalized Spa Gift | NIMA Gifts](https://nimagifts.com/products/happy-birthday-gift-box-for-her-with-wine-tumbler-spa-birthday-box-self-care-gift-for-her-birthday-gift-basket-for-women-gift-set-bd01-01): Personalized birthday gift box for mom, wife or mother-in-law: her name on the box inside and out, wine tumbler, initial mirror and pill box in gold, rose gold or silver.
-  Updated: 2026-12-17T04:10:43Z
+  Updated: 2026-12-24T02:00:59Z
   Vendor: NIMA Gifts
   Product Type: Birthday Gift Box for Her
   Availability: Available
@@ -671,7 +671,7 @@ Whether used as a new home celebration gift, welcome home gift, or even a real e
   Image: https://cdn.shopify.com/s/files/1/0848/6197/6868/files/il_fullxfull.3383874008_s38l_f64334fa-4e8e-4327-b310-da7eb1a04815.jpg?v=1786813400
   Price: $66.95 USD
 - [Personalized Flower Girl Gift Set with Tumbler & Sunglasses | Flower Girl Proposal Box - FGGB001](https://nimagifts.com/products/flower-girl-proposal-box-gift-flower-girl-sunglasses-gift-set-jr-bridesmaid-gifts-flower-girl-cup-flower-girl-gift-box-fggb001): A personalized flower girl gift set with a custom tumbler, flower sunglasses, and keepsake details - the complete proposal box to ask your flower girl or junior bridesmaid to walk the aisle with you. This beautifully curated set makes the moment of asking her as special as the day itself. Everything she needs to feel like a princess is included and ready to gift - nothing left for you to do but give it. WHAT'S INSIDE 8" x 8" x 3" personalized flower girl proposal gift box 5" x 7" greeting card to match box design 12oz stainless steel mini tumbler (choice of 4 colors) Plastic straw with color-matching satin bow Flower sunglasses for girls (choice of colors) Pink foam rose (or color chosen to coordinate with your wedding theme) Cream crinkle paper filler for a picture-perfect presentation WHY SHE'LL LOVE IT Her name and title personalized on the tumbler - a keepsake she will use every day Flower sunglasses add a playful, charming touch to her wedding look Complete, gift-ready presentation - arrives ready to give Stainless steel tumbler keeps drinks hot or cold for hours Greeting card included so you can write your special message Handcrafted by women, for the little girls who make the aisle sparkle PERSONALIZATION In the personalization field at checkout, please provide: Recipient's name Title: Flower Girl or Jr. Bridesmaid Font number for tumbler (see photos for options) Color of sunglasses Label color for box (if no label color is chosen, we will default to Blush) If ordering for multiple girls at different addresses, please place separate orders - one per shipping address. FREQUENTLY ASKED QUESTIONS Q. What items are included in this flower girl gift set? A. The set includes a personalized gift box, greeting card, 12oz stainless steel mini tumbler with straw and satin bow, flower sunglasses, a foam rose, and cream crinkle paper filler. Q. Can I choose the color of the sunglasses and tumbler? A. Yes. Please select your preferred sunglasses color and tumbler color from the available options shown in the product photos. Q. Can I add her name and title to the tumbler? A. Yes - the tumbler is personalized with the recipient's name and her title (Flower Girl or Jr. Bridesmaid) in your chosen font. Q. Can I use this set for a junior bridesmaid instead of a flower girl? A. Absolutely. This gift set is perfect for both flower girls and junior bridesmaids - simply indicate Jr. Bridesmaid as the title in your personalization. Q. How long does it take to process and ship? A. Processing time is typically 3-5 business days. Once shipped, delivery takes 2-5 additional business days. Q. Does the box arrive gift-ready? A. Yes. Every NIMA Gifts set arrives safely packaged and ready to present - no additional wrapping needed. Q. Can I order this in bulk for multiple flower girls? A. Yes. For multiple girls shipping to different addresses, please place separate orders. For bulk custom orders, please contact us directly so we can assist. Q. What is your return policy? A. All products are custom-made and personalized, so we do not accept returns or exchanges. Please review all personalization details carefully before placing your order. CARE INSTRUCTIONS Tumbler: Hand wash only - do not put in dishwasher Do NOT use a sponge directly over the vinyl name on the tumbler - this will damage the lettering Gently hand wash the tumbler avoiding the vinyl decal for longevity Sunglasses: Wipe with a soft cloth; keep away from excessive heat Gift box: Store in a cool, dry place to preserve as a keepsake IDEAL FOR Flower girl proposal gift Junior bridesmaid proposal gift Bridal party gift set for girls Wedding day keepsake for flower girls Birthday gift for little girls who love all things sparkly Anyone who deserves to feel truly celebrated on a special day SHIPPING AND HANDLING All NIMA Gifts orders are carefully hand-packed and shipped with care. Processing time is typically 3-5 business days. Once shipped, delivery takes 2-5 additional business days depending on your location. One order per shipping address - if you need multiple gifts shipped to different locations, please place separate orders. ABOUT NIMA GIFTS At NIMA Gifts, we design luxury gifts and personalized gift boxes with thoughtful curation, meaningful personalization, and soft-luxury presentation - so the experience feels refined from the first glance to the final unboxing. Each gift is finished with keepsake-worthy details and made to feel effortless to give and unforgettable to receive. From bridal party proposals to milestone celebrations, we are here to help you create a keepsake moment. Every gift has a story. Let us create yours. Complete Her Gift: Add-Ons Make her box even more special. Add any of these to the same order, and we'll personalize them and pack them inside her flower girl box at no extra shipping cost: Personalized Flower Girl Tumbler Personalized Flower Girl Pearl Bracelet Personalized Flower Girl Crystal Bracelet Personalized Flower Girl Compact Mirror, Floral Print Personalized Flower Girl Compact Mirror, Color Options Floral Organza Scrunchie Satin Bow Scrunchie Personalized Flower Girl Jelly Bag Add-ons are available only with a NIMA gift box in the same order. Include the add-on personalization in the order notes at checkout. Photo backgrounds are enhanced with AI; the products themselves are shown as they are. Every box is made by hand, so yours may vary slightly.
-  Updated: 2026-12-17T04:10:52Z
+  Updated: 2026-12-24T02:44:52Z
   Vendor: NIMA Gifts
   Product Type: 
   Availability: Available
@@ -747,7 +747,7 @@ Unique Keepsakes for Milestone Birthdays
 Give the gift of love, thoughtfulness, and beauty with our handmade and personalized birthday gift sets for women. Perfect for showing how much you care, these gifts are sure to leave her feeling cherished and celebrated.
 
 ✨ Shop now and make her birthday truly unforgettable! ✨
-  Updated: 2026-12-16T17:41:27Z
+  Updated: 2026-12-27T12:18:26Z
   Total Products: 23
 - [Personalized Bridesmaid Gifts for Your DIY Gift Boxes](https://nimagifts.com/collections/bridesmaid-gifts): Find bridesmaid gifts for DIY gift boxes—personalized accessories, spa items, jewelry, and wedding-day essentials to build custom, heartfelt bridesmaid gifts.
   Updated: 2026-12-16T17:41:28Z
@@ -798,7 +798,7 @@ Give the gift of love, thoughtfulness, and beauty with our handmade and personal
   Updated: 2026-12-16T17:41:29Z
   Total Products: 2
 - [All](https://nimagifts.com/collections/all)
-  Updated: 2026-12-18T02:18:40Z
+  Updated: 2026-12-27T12:18:26Z
   Total Products: 158
 - [Mother of the Bride & Mother of the Groom Gifts](https://nimagifts.com/collections/personalized-mother-of-the-bride-mother-of-the-groom-gifts): Honor the woman who taught you love with personalized Mother of the Bride and Mother of the Groom gifts that say what “thank you” never could.
   Updated: 2026-12-16T17:41:29Z
@@ -860,21 +860,21 @@ Give the gift of love, thoughtfulness, and beauty with our handmade and personal
     Author: Marina Shlomov
     Tags: #NIMAGifts #EveryGiftBoxHasAStory #BridesmaidProposalBox #BridesmaidProposal #BridesmaidGifts #PersonalizedBridesmaidGifts #BridalPartyGifts #WeddingGiftIdeas #MaidOfHonorGift #WeddingPlanning, 2026 bridal trends, 2026 trends, bridal party gifts, BridalPartyGifts, bridesmaid proposal box, bridesmaid proposal box ideas, BridesmaidGifts, BridesmaidProposal, BridesmaidProposalBox, EveryGiftBoxHasAStory, MaidOfHonorGift, NIMAGifts, PersonalizedBridesmaidGifts, WeddingGiftIdeas, WeddingPlanning
   - [When to Give Bridesmaid Proposal Gifts | NIMA Gifts](https://nimagifts.com/blogs/nima-gifts-blog/when-to-give-bridesmaid-proposal-gifts-nima-gifts): <p class="FirstParagraph"><span style="font-size: 12.0pt; font-family: 'Aptos',sans-serif; mso-ascii-theme-font: minor-latin; mso-fareast-font-family: 'Times New Roman'; mso-fareast-theme-font: minor-fareast; mso-hansi-theme-font: minor-latin; mso-bidi-font-family: 'Times New Roman'; mso-bidi-theme-font: minor-bidi; mso-ansi-language: EN-US; mso-fareast-language: ZH-CN; mso-bidi-language: AR-SA;">Learn when to give bridesmaid proposal gifts and how to make the moment feel thoughtful, well-timed, and beautifully memorable.</span></p>
-    Updated: 2026-04-01T01:54:04Z
+    Updated: 2026-12-28T12:53:36Z
     Author: Marina Shlomov
     Tags: #NIMAGifts #EveryGiftBoxHasAStory #BridesmaidProposalBox #BridesmaidProposal #BridesmaidGifts #PersonalizedBridesmaidGifts #BridalPartyGifts #WeddingGiftIdeas #MaidOfHonorGift #WeddingPlanning, 2026 bridal trends, Bridal party gift trends 2027, bridal party gifts, bridal party trends 2027, bridesmaid bonding, bridesmaid bonding gifts, bridesmaid gift ideas, bridesmaid proposal 2026, bridesmaid proposal box, bridesmaid proposal box ideas, bridesmaid proposal gift trends 2027, bridesmaid proposal gifts, bridesmaid proposal ideas, BridesmaidGifts, BridesmaidProposal, BridesmaidProposalBox, BridesmaidProposalBoxIdeas, color trends 2027, elevated bachelorette ideas, flower girl proposal gifts, luxury bachelorette inspiration, luxury bridal party gifts, luxury gifts, maid of honor gift trends 2027, MaidOfHonorGift, modern bachelorette trends, modern bridal party trends, NIMAGifts, personalized bachelorette gifts, personalized bridesmaid gifts, personalized gifts, PersonalizedBridesmaidGifts, PersonalizedGifts MaidOfHonorGift, quiet luxury bachelorette, quiet luxury wedding, stylish bridal party weekend, unforgettable gifts, wedding, wedding 2026 trends, Wedding Gift Giving Trends, wedding trends 2027
   - [Bridesmaid Proposal Message Ideas for a Meaningful Ask](https://nimagifts.com/blogs/nima-gifts-blog/bridesmaid-proposal-message-ideas): <p>Discover bridesmaid proposal message ideas that feel heartfelt, elegant, and personal. Find inspiration for notes to pair with a thoughtful bridesmaid proposal box.</p>
-    Updated: 2026-04-07T15:00:06Z
+    Updated: 2026-12-28T12:53:19Z
     Author: Marina Shlomov
     Tags: #NIMAGifts #EveryGiftBoxHasAStory #BridesmaidProposalBox #BridesmaidProposal #BridesmaidGifts #PersonalizedBridesmaidGifts #BridalPartyGifts #WeddingGiftIdeas #MaidOfHonorGift #WeddingPlanning, bridesmaid proposal box message, bridesmaid proposal message ideas, bridesmaid proposal wording, what to write in a bridesmaid proposal card
   - [Flower Girl Gift Box Ideas She’ll Actually Love](https://nimagifts.com/blogs/nima-gifts-blog/flower-girl-gift-box-ideas): <p class="FirstParagraph"><span style="mso-bookmark: final-thoughts;">The <strong>best flower girl gift box ideas</strong> are the ones that make her feel<em> included in a beautiful and memorable way</em>. A thoughtful mix of <em>personalized details,</em> sweet extras, and <em>elegant presentation</em> can turn a simple gift into a <strong>keepsake she will treasure</strong>.</span></p>
 <p class="MsoBodyText"><span style="mso-bookmark: final-thoughts;">It does not have to be complicated. It just has to feel special to her.</span></p>
-    Updated: 2026-04-21T15:00:04Z
+    Updated: 2026-12-28T12:53:18Z
     Author: Marina Shlomov
     Tags: #NIMAGifts #EveryGiftBoxHasAStory #BridesmaidProposalBox #BridesmaidProposal #BridesmaidGifts #PersonalizedBridesmaidGifts #BridalPartyGifts #WeddingGiftIdeas #MaidOfHonorGift #WeddingPlanning, flower girl gift box, flower girl gift box ideas, flower girl keepsake gifts, personalized flower girl gifts
   - [Best Personalized Gifts for the Mother of the Bride](https://nimagifts.com/blogs/nima-gifts-blog/best-personalized-gifts-for-the-mother-of-the-bride): <p class="FirstParagraph"><span style="mso-bookmark: final-thoughts;">The best personalized gifts for the mother of the bride are the ones that reflect gratitude, love, and intention. Whether you choose a curated gift box, a keepsake piece, or a handwritten note paired with something personal, what matters most is making her feel seen and appreciated.</span></p>
 <p class="MsoBodyText"><span style="mso-bookmark: final-thoughts;">This is a beautiful opportunity to thank her for everything she has done and to give her something she will treasure long after the wedding day.</span></p>
-    Updated: 2026-04-28T15:00:02Z
+    Updated: 2026-12-28T12:53:18Z
     Author: Marina Shlomov
     Tags: #NIMAGifts #EveryGiftBoxHasAStory #BridesmaidProposalBox #BridesmaidProposal #BridesmaidGifts #PersonalizedBridesmaidGifts #BridalPartyGifts #WeddingGiftIdeas #MaidOfHonorGift #WeddingPlanning, meaningful wedding gifts for mom, mother of the bride gift box, mother of the bride gift ideas, personalized gifts for the mother of the bride
   - [Mother’s Day Gift Box Ideas That Feel Meaningful | NIMA Gifts](https://nimagifts.com/blogs/nima-gifts-blog/mothers-day-gift-box-ideas): <div class="" data-turn-id-container="request-WEB:eda6cf4f-e27a-433e-8a04-71d7be15a40b-0" data-is-intersecting="true">
@@ -897,35 +897,35 @@ Give the gift of love, thoughtfulness, and beauty with our handmade and personal
 </div>
 </section>
 </div>
-    Updated: 2026-05-05T15:00:04Z
+    Updated: 2026-12-28T12:53:17Z
     Author: Marina Shlomov
     Tags: luxury Mother’s Day gift box, Mother’s Day gift box, Mother’s Day gift box for mom, Mother’s Day gift box ideas, personalized Mother’s Day gifts
   - [Maid of Honor Proposal Box Guide (What to Include) | NIMA Gifts](https://nimagifts.com/blogs/nima-gifts-blog/maid-of-honor-proposal-box-guide): Maid of Honor Proposal Box Guide (What to Include) | NIMA Gifts
-    Updated: 2026-05-12T15:00:04Z
+    Updated: 2026-12-28T12:53:17Z
     Author: Marina Shlomov
     Tags: 2026 bachelorette guide, 2026 bridal trends, 2027 wedding trends, maid of honor proposal box, maid of honor proposal box guide, maid of honor proposal gifts, maid of honor proposal ideas, what to put in a maid of honor proposal box
   - [Your Guide to Creating the Perfect Personalized Gift Box](https://nimagifts.com/blogs/nima-gifts-blog/your-guide-to-creating-the-perfect-personalized-gift-box): Your Guide to Creating the Perfect Personalized Gift Box
-    Updated: 2026-06-17T18:00:02Z
+    Updated: 2026-12-28T12:53:17Z
     Author: Marina & The NIMA Gifts Team
     Tags: box, bridal party gifts, bride to be gifts, bridesmaid proposal gifts, engagement gifts for bride to be, engagement gifts for couple, flower girl proposal gift boxes, gift boxes, gift ideas, gifting, gifts, how to personalize gift boxes, maid of honor proposal gifts, personalized birthday gifts, personalized gift boxes, personalized gifts, pregnancy gifts, ring bearer gifts, ring security proposal gifts, unique gift box creation
   - [Celebrating the Bride-To-Be: Unique Gift Inspirations](https://nimagifts.com/blogs/nima-gifts-blog/celebrating-the-bride-to-be-unique-gift-inspirations): Celebrating the Bride-To-Be: Unique Gift Inspirations
-    Updated: 2026-07-03T18:00:04Z
+    Updated: 2026-12-24T12:48:26Z
     Author: Marina & The NIMA Gifts Team
     Tags: bridal gifts, bridal party gifts, bride, bride to be gifts, bridesmaid proposal gifts, creative gift inspiration for brides-to-, engagement gifts for bride to be, engagement gifts for couple, flower girl proposal gift boxes, gift ideas, gifting, maid of honor proposal gifts, personalized birthday gifts, personalized gift boxes, pregnancy gifts, ring bearer gifts, ring security proposal gifts, thoughtful gifts for brides, unique gifts, wedding
   - [Expecting Someone Special: Thoughtful Pregnancy Gifts for Every Mom-to-Be](https://nimagifts.com/blogs/nima-gifts-blog/expecting-someone-special-thoughtful-pregnancy-gifts-for-every-mom-to-be): Expecting Someone Special: Thoughtful Pregnancy Gifts for Every Mom-to-Be
-    Updated: 2026-10-13T18:35:02Z
+    Updated: 2026-12-28T12:53:16Z
     Author: Marina & The NIMA Gifts Team
     Tags: baby, best gifts for expecting moms, bridal party gifts, bride to be gifts, bridesmaid proposal gifts, engagement gifts for bride to be, engagement gifts for couple, flower girl proposal gift boxes, gifts, gifts for new mothers, maid of honor proposal gifts, maternity, personalized birthday gifts, personalized gift boxes, pregnancy gifts, ring bearer gifts, ring security proposal gifts, thoughtful gifts, unique gifting
   - [Ring Bearer Adventures: Curating Ring Security Proposal Gifts with Love](https://nimagifts.com/blogs/nima-gifts-blog/ring-bearer-adventures-curating-ring-security-proposal-gifts-with-love): Ring Bearer Adventures: Curating Ring Security Proposal Gifts with Love
-    Updated: 2026-10-13T18:35:16Z
+    Updated: 2026-12-24T12:48:13Z
     Author: Marina & The NIMA Gifts Team
     Tags: bridesmaid proposal ideas, bulk personalized gifts, bulk wedding favors, coordinated bridesmaid gifts, custom gift box quote, custom group gift boxes, custom wedding gifts, every gift has a story, flower girl proposal gift boxes, groomsmen gift boxes, matching bridal party gifts, personalized gift boxes, personalized group gifts, proposal gifts, ring bearer, ring bearer gifts, ring security proposal gifts, unique gift ideas, wedding gifts, wedding party coordination, wedding party gifts
   - [A Celebration of Beginnings - Thoughtful Engagement Gifts for Couples](https://nimagifts.com/blogs/nima-gifts-blog/a-celebration-of-beginnings-thoughtful-engagement-gifts-for-couples): <p>Celebrate one of life's most exciting milestones with a thoughtful engagement gift that honors the happy couple. Discover meaningful ideas, personalized keepsakes, and elegant gift boxes designed to mark the beginning of their forever.</p>
-    Updated: 2026-08-05T18:00:05Z
+    Updated: 2026-12-24T12:48:12Z
     Author: Marina & The NIMA Gifts Team
     Tags: best engagement presents, bridal party gifts, bride to be gift, bride to be gifts, bridesmaid proposal gifts, couple gift, couples, custom gift box, engagement, engagement celebration, engagement gift box, engagement gifts for bride to be, engagement gifts for couple, engagement gifts for couples, engagement keepsake, engagement present, flower girl proposal gift boxes, future mr and mrs, gift ideas for couples, gifts, groom gift, maid of honor proposal gifts, memorable engagement gifts, newly engaged gift, personalized birthday gifts, personalized engagement gift, personalized gift boxes, personalized wedding gift, pregnancy gifts, ring bearer gifts, ring security proposal gifts, thoughtful gifts, unique engagement
   - [Enchanting Experiences with Bride-To-Be Gifts that Speak Volumes](https://nimagifts.com/blogs/nima-gifts-blog/enchanting-experiences-with-bride-to-be-gifts-that-speak-volumes): Enchanting Experiences with Bride-To-Be Gifts that Speak Volumes
-    Updated: 2026-07-26T02:32:18Z
+    Updated: 2026-12-24T12:48:12Z
     Author: Marina & The NIMA Gifts Team
     Tags: #NIMAGifts #EveryGiftBoxHasAStory #BridesmaidProposalBox #BridesmaidProposal #BridesmaidGifts #PersonalizedBridesmaidGifts #BridalPartyGifts #WeddingGiftIdeas #MaidOfHonorGift #WeddingPlanning, 2026 bridal trends, best gifts for brides, bridal gifts, bridal party gifts, bride to be gifts, bridesmaid proposal gifts, burgundy wedding, emerald wedding colors, engagement gifts for bride to be, engagement gifts for couple, experiences, fall wedding trends 2026, flower girl proposal gift boxes, gifting, jewel tone wedding colors, maid of honor proposal gifts, memories, personalized birthday gifts, personalized gift boxes, personalized wedding gifts, pregnancy gifts, ring bearer gifts, ring security proposal gifts, thoughtful surprises, unique bride gifts, wedding color palette, wedding gift timeline, wedding presents, winter wedding trends
   - [Elegant Ideas for Personalized Birthday Gifts That Truly Celebrate Them](https://nimagifts.com/blogs/nima-gifts-blog/elegant-ideas-for-personalized-birthday-gifts-that-truly-celebrate-them): Elegant Ideas for Personalized Birthday Gifts That Truly Celebrate Them
@@ -933,43 +933,43 @@ Give the gift of love, thoughtfulness, and beauty with our handmade and personal
     Author: Marina & The NIMA Gifts Team
     Tags: birthday gifts, box, bridal party gifts, bride to be gifts, bridesmaid proposal gifts, engagement gifts for bride to be, engagement gifts for couple, flower girl proposal gift boxes, gift, maid of honor proposal gifts, memories, personalized birthday gifts, personalized gift boxes, personalized gifts, pregnancy gifts, ring bearer gifts, ring security proposal gifts, special occasions, thoughtful gift ideas, unique birthday presents
   - [What to Give a Friend Who Just Got Engaged (2026 Gift Guide)](https://nimagifts.com/blogs/nima-gifts-blog/what-to-give-a-friend-who-just-got-engaged): What to Give a Friend Who Just Got Engaged (2026 Gift Guide)
-    Updated: 2026-11-24T21:30:18Z
+    Updated: 2026-12-24T12:48:11Z
     Author: Marina & Nicole, NIMA Gifts
     Tags: bride to be, engagement gifts, engagement season, gift guide
   - [Winter Wedding Colors 2026: Burgundy, Rust, Sage & Dusty Blue](https://nimagifts.com/blogs/nima-gifts-blog/winter-wedding-colors-bridesmaid-ideas): Winter Wedding Colors 2026: Burgundy, Rust, Sage & Dusty Blue
-    Updated: 2026-11-25T15:18:16Z
+    Updated: 2026-12-24T12:48:11Z
     Author: Marina & Nicole, NIMA Gifts
     Tags: bridesmaid gifts, bridesmaid proposal, wedding colors, winter wedding
   - [Engagement Gift Etiquette: Who Gives, How Much & What to Buy](https://nimagifts.com/blogs/nima-gifts-blog/engagement-gift-etiquette): Engagement Gift Etiquette: Who Gives, How Much & What to Buy
-    Updated: 2026-11-24T21:30:18Z
+    Updated: 2026-12-24T12:48:11Z
     Author: Marina & Nicole, NIMA Gifts
     Tags: engagement gifts, engagement party, etiquette, gift guide
   - [Just Engaged? Your First 30 Days and What Can Wait](https://nimagifts.com/blogs/nima-gifts-blog/just-engaged-first-30-days): Just Engaged? Your First 30 Days and What Can Wait
-    Updated: 2026-11-25T15:18:42Z
+    Updated: 2026-12-24T12:47:46Z
     Author: Marina & Nicole, NIMA Gifts
     Tags: bride to be, engagement, just engaged, wedding planning
   - [Engagement Gifts for Couples: Mr. & Mrs. Ideas](https://nimagifts.com/blogs/nima-gifts-blog/engagement-gifts-for-couples-mr-and-mrs): Engagement Gifts for Couples: Mr. & Mrs. Ideas
-    Updated: 2026-11-17T14:00:03Z
+    Updated: 2026-12-21T12:47:07Z
     Author: NIMA Gifts
     Tags: couples gift ideas, engagement gifts for couples, gift guide, mr and mrs gifts, personalized engagement gifts
   - [Best Friend Birthday Gift Ideas She'll Actually Keep](https://nimagifts.com/blogs/nima-gifts-blog/best-friend-birthday-gift-ideas): Best Friend Birthday Gift Ideas She'll Actually Keep
-    Updated: 2026-11-24T14:00:03Z
+    Updated: 2026-12-21T12:47:02Z
     Author: NIMA Gifts
     Tags: best friend birthday gift, birthday gift box, birthday gift for best friend, gift guide, personalized birthday gifts
   - [Gifts for the Mom Who Has Everything: Christmas Ideas](https://nimagifts.com/blogs/nima-gifts-blog/gifts-for-the-mom-who-has-everything): Gifts for the Mom Who Has Everything: Christmas Ideas
-    Updated: 2026-11-27T14:00:01Z
+    Updated: 2026-12-21T12:47:02Z
     Author: NIMA Gifts
     Tags: gift guide, gifts for mom, gifts for mom who has everything, mom birthday gift, personalized gifts
   - [The Bridal Gifting Map: What to Give and When | NIMA Gifts](https://nimagifts.com/blogs/nima-gifts-blog/bridal-gifting-map-what-to-give-and-when): The Bridal Gifting Map: What to Give and When | NIMA Gifts
-    Updated: 2026-11-11T14:00:02Z
+    Updated: 2026-12-25T18:01:04Z
     Author: Marina & Nicole, NIMA Gifts
     Tags: bridal gifts, bridesmaid proposal gifts, engagement gifts, gift guide, wedding gift timeline
   - [Maid of Honor Duties: The Complete Timeline](https://nimagifts.com/blogs/nima-gifts-blog/maid-of-honor-duties-timeline): Maid of Honor Duties: The Complete Timeline
-    Updated: 2026-12-01T14:00:01Z
+    Updated: 2026-12-21T12:47:02Z
     Author: NIMA Gifts
     Tags: bridal party, bride gifts, maid of honor checklist, maid of honor duties, maid of honor timeline
   - [What to Write in a Gift Card Message](https://nimagifts.com/blogs/nima-gifts-blog/what-to-write-in-a-gift-card-message): What to write in a gift card message: a simple three-part formula, plus short examples for engagements, birthdays, bridesmaids, new moms and thank-yous.
-    Updated: 2026-11-20T14:00:04Z
+    Updated: 2026-12-21T12:47:07Z
     Author: Marina Shlomov
     Tags: birthday card message, engagement card message, gift card message ideas, gift message, what to write in a card
   - [Bridal Shower Etiquette: Who Hosts, Who Pays, Who's Invited](https://nimagifts.com/blogs/nima-gifts-blog/bridal-shower-etiquette): Bridal shower etiquette made simple: who hosts, who pays, who's invited, when to hold it and what guests bring, with today's customs explained.
@@ -977,11 +977,11 @@ Give the gift of love, thoughtfulness, and beauty with our handmade and personal
     Author: Marina Shlomov
     Tags: bridal shower, bridal shower etiquette, bridal shower gifts, who hosts the bridal shower, who pays for the bridal shower
   - [December Birthday Gift Ideas That Don't Feel Like Christmas](https://nimagifts.com/blogs/nima-gifts-blog/december-birthday-gift-ideas): December Birthday Gift Ideas That Don't Feel Like Christmas
-    Updated: 2026-12-08T14:00:04Z
+    Updated: 2026-12-21T12:47:02Z
     Author: NIMA Gifts
     Tags: birthday gift for her, december birth flower, december birthday gift ideas, december birthstone, personalized birthday gifts
   - [Christmas Engagement Gift Ideas for the Bride-to-Be](https://nimagifts.com/blogs/nima-gifts-blog/christmas-engagement-gift-ideas): Christmas Engagement Gift Ideas for the Bride-to-Be
-    Updated: 2026-12-11T14:00:04Z
+    Updated: 2026-12-21T12:46:44Z
     Author: NIMA Gifts
     Tags: bride to be gifts, christmas engagement gift, engagement gift for bride, engagement gift ideas, holiday engagement
   - [January Birthday Gift Ideas: Flower, Birthstone, Colors](https://nimagifts.com/blogs/nima-gifts-blog/january-birthday-gift-ideas): January Birthday Gift Ideas: Flower, Birthstone, Colors
@@ -992,6 +992,14 @@ Give the gift of love, thoughtfulness, and beauty with our handmade and personal
     Updated: 2026-12-18T14:00:01Z
     Author: NIMA Gifts
     Tags: engagement announcement ideas, engagement etiquette, how to announce your engagement, just engaged, who to tell first
+  - [Engagement Gifts for Your Daughter From Mom](https://nimagifts.com/blogs/nima-gifts-blog/engagement-gifts-for-daughter): Engagement Gifts for Your Daughter From Mom
+    Updated: 2026-12-22T14:00:04Z
+    Author: NIMA Gifts
+    Tags: bride to be gifts, engagement gift for daughter, engagement gifts from parents, gift for newly engaged daughter, mother of the bride
+  - [Engagement Gift Thank-You Notes: Wording and Timing](https://nimagifts.com/blogs/nima-gifts-blog/engagement-gift-thank-you-notes): Engagement Gift Thank-You Notes: Wording and Timing
+    Updated: 2026-12-25T17:56:27Z
+    Author: NIMA Gifts
+    Tags: engagement etiquette, engagement gift thank you note, engagement thank you wording, just engaged, thank you note etiquette
 
 ## Store Pages
 
