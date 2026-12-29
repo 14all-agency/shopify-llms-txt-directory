@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-12-16T08:47:57Z
 - Contact Email: whimtock@gmail.com
-- Updated At: 2026-12-21T02:53:50.932Z
+- Updated At: 2026-12-29T00:17:41.335Z
 
 # Whimtock – Watches That Make You Smile
 
@@ -20,12 +20,12 @@ Official website: https://www.whimtock.com/
 
 ## Products
 
-- [Cat and Mouse Wristwatch | 3 AM Zoomies | Whimtock](https://www.whimtock.com/products/cat-and-mouse-wristwatch): A tiny mouse hides beside a gray cat’s whiskers on this 40 mm cat and mouse wristwatch. Yellow hands point to hour marks on a white dial.
-  Updated: 2026-12-21T01:44:33Z
+- [Cat and Mouse Wristwatch | 3 AM Zoomies | Whimtock](https://www.whimtock.com/products/cat-and-mouse-wristwatch): A tiny mouse circles the dial as a gray cat’s eyes move. Explore the 40 mm 3 AM Zoomies cat watch with black leather or silver Milanese mesh.
+  Updated: 2026-12-28T18:52:03Z
   Vendor: Whimtock
   Product Type: Wristwatch
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-3-am-zoomies-cat-mouse-watch-white-background.webp?v=1797661997
+  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/Cat-Hands-whimtock.gif?v=1797738701
   - [Black Leather Strap](https://www.whimtock.com/products/cat-and-mouse-wristwatch?variant=51748222730297)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-3-am-zoomies-cat-mouse-watch-black-leather-strap.webp?v=1797661997
@@ -35,11 +35,11 @@ Official website: https://www.whimtock.com/
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-3-am-zoomies-cat-mouse-watch-milanese-steel-mesh.webp?v=1797661997
     Price: $59.00 USD
 - [Shaggy Dog Wristwatch | He Knows | Whimtock](https://www.whimtock.com/products/dog-wrist-watch): A shaggy dog with yellow eyes has spotted the bone on this 40 mm dog wristwatch. Pick black leather or Milanese steel mesh for the white dial.
-  Updated: 2026-12-21T01:44:33Z
+  Updated: 2026-12-28T18:51:33Z
   Vendor: Whimtock
   Product Type: Wristwatch
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-he-knows-dog-watch-white-background.webp?v=1797662549
+  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/Puppy-whimtock.gif?v=1797738659
   - [Black Leather Strap](https://www.whimtock.com/products/dog-wrist-watch?variant=51749513560121)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-he-knows-dog-watch-black-leather-strap.webp?v=1797662549
@@ -49,11 +49,11 @@ Official website: https://www.whimtock.com/
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-he-knows-dog-watch-milanese-steel-mesh.webp?v=1797662549
     Price: $59.00 USD
 - [Orange Tabby Cat Watch | Sunspot | Whimtock](https://www.whimtock.com/products/tabby-cat-watch): An orange tabby stretches toward a pink butterfly on this green cat watch. The 40 mm design pairs a Japanese Miyota quartz movement with mineral glass.
-  Updated: 2026-12-21T01:44:33Z
+  Updated: 2026-12-28T18:52:03Z
   Vendor: Whimtock
   Product Type: Wristwatch
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-sunspot-tabby-cat-watch-green-dial-front.webp?v=1797660599
+  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/Meadow-whimtock.gif?v=1797738623
   - [Black Leather Strap](https://www.whimtock.com/products/tabby-cat-watch?variant=51749546426425)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-sunspot-tabby-cat-watch-black-leather-strap.webp?v=1797660599
@@ -63,11 +63,11 @@ Official website: https://www.whimtock.com/
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-sunspot-tabby-cat-watch-milanese-steel-mesh.webp?v=1797660599
     Price: $59.00 USD
 - [Yellow Cupcake Watch with a Tiny Cake Truck | Two Forks | Whimtock](https://www.whimtock.com/products/cupcake-watch): Cupcakes and cake slices mark the hours on this yellow 40 mm dessert watch. Look for the tiny delivery truck at six and an ant by the center.
-  Updated: 2026-12-21T01:44:33Z
+  Updated: 2026-12-28T18:51:54Z
   Vendor: Whimtock
   Product Type: Wristwatch
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-two-forks-cupcake-watch-yellow-dial-front.webp?v=1797661812
+  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/Cake-whimtock.gif?v=1797738579
   - [Black Leather Strap](https://www.whimtock.com/products/cupcake-watch?variant=51749546491961)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-two-forks-cupcake-watch-black-leather-strap.webp?v=1797661812
@@ -77,11 +77,11 @@ Official website: https://www.whimtock.com/
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-two-forks-cupcake-watch-milanese-steel-mesh.webp?v=1797661812
     Price: $59.00 USD
 - [Duck Wristwatch with Three Ducklings | Home Safe | Whimtock](https://www.whimtock.com/products/duck-wrist-watch): Count three ducklings among lily pads on this blue 40 mm duck wristwatch. Choose a black leather or stainless steel mesh strap with a safety clasp.
-  Updated: 2026-12-21T01:44:34Z
+  Updated: 2026-12-28T18:51:59Z
   Vendor: Whimtock
   Product Type: Wristwatch
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-home-safe-duck-watch-blue-dial-front.webp?v=1797661506
+  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/Pond-whimtock.gif?v=1797738543
   - [Black Leather Strap](https://www.whimtock.com/products/duck-wrist-watch?variant=51749546590265)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-home-safe-duck-watch-black-leather-strap.webp?v=1797661506
@@ -91,11 +91,11 @@ Official website: https://www.whimtock.com/
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-home-safe-duck-watch-milanese-steel-mesh.webp?v=1797661506
     Price: $59.00 USD
 - [Ice Blue Christmas Tree Wristwatch | First Snow | Whimtock](https://www.whimtock.com/products/christmas-tree-wristwatch): A star-topped tree marks noon on this ice-blue Christmas watch. Black hour marks frame Santa and three reindeer inside a 40 mm case.
-  Updated: 2026-12-21T01:44:34Z
+  Updated: 2026-12-28T18:52:03Z
   Vendor: Whimtock
   Product Type: Wristwatch
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-first-snow-christmas-watch-white-background.webp?v=1797754548
+  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/Frost-whimtock.gif?v=1797738494
   - [Black Leather Strap](https://www.whimtock.com/products/christmas-tree-wristwatch?variant=51749546655801)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-first-snow-christmas-watch-black-leather-lifestyle.webp?v=1797663522
@@ -105,11 +105,11 @@ Official website: https://www.whimtock.com/
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/ChristmasGiftWatches.webp?v=1797642012
     Price: $59.00 USD
 - [Midnight Sleigh | 40 mm Blue Christmas Watch by Whimtock](https://www.whimtock.com/products/christmas-wrist-watch): Santa and three reindeer cross a midnight-blue dial beneath a snowy cabin. Choose black leather or Milanese steel mesh for this 40 mm Japanese quartz watch.
-  Updated: 2026-12-21T01:44:34Z
+  Updated: 2026-12-28T18:52:09Z
   Vendor: Whimtock
   Product Type: Wristwatch
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-midnight-sleigh-christmas-watch-white-background.webp?v=1797754548
+  Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/Midnight-whimtock.gif?v=1797738272
   - [Black Leather Strap](https://www.whimtock.com/products/christmas-wrist-watch?variant=51749546721337)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0849/0159/3145/files/whimtock-midnight-sleigh-christmas-watch-black-leather-strap.webp?v=1797662725
@@ -122,28 +122,32 @@ Official website: https://www.whimtock.com/
 ## Collections
 
 - [Featured Watches](https://www.whimtock.com/collections/frontpage): Explore Whimtock watches featuring cats, a shaggy dog, ducklings, desserts and Christmas scenes. Pick a 40 mm watch with black leather or steel mesh.
-  Updated: 2026-12-21T01:44:33Z
+  Updated: 2026-12-26T06:18:54Z
   Total Products: 7
 
 ## Store Pages
 
 - [Contact Us](https://www.whimtock.com/pages/contact): For help with a watch, an order, or a return, email Whimtock at whimtock@gmail.com or use the form below. For an existing order, include your order...
   Updated: 2026-12-17T12:39:44Z
-- [FAQs](https://www.whimtock.com/pages/faqs): Where do you ship from? We ship from China and offer free standard shipping worldwide on all products, with no minimum purchase. Enter your address...
-  Updated: 2026-12-21T02:36:07Z
+- [Your Privacy Choices](https://www.whimtock.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
+  Updated: 2026-12-23T10:40:16Z
+- [FAQs](https://www.whimtock.com/pages/faqs): Which watch should I give a cat lover? For the cat who races down the hallway at 3 a.m., pick 3 AM Zoomies. A tiny mouse circles the dial as the gr...
+  Updated: 2026-12-28T08:00:29Z
 - [Shipping Policy](https://www.whimtock.com/pages/shipping-policy): Free worldwide standard shipping Whimtock offers free standard shipping on every product with no minimum purchase. Orders ship from China. Enter yo...
   Updated: 2026-12-21T02:36:07Z
 - [Returns & Refunds](https://www.whimtock.com/pages/returns-refunds): United States For U.S. orders, we accept returns only for defective items. We do not accept change-of-mind returns. We accept exchanges subject to ...
   Updated: 2026-12-21T02:36:07Z
-- [Terms of Service](https://www.whimtock.com/pages/terms-of-service): Terms of Service These terms apply when you use the Whimtock website or place an order with us. If you have a question about a purchase, email whim...
-  Updated: 2026-12-21T02:36:07Z
+- [Terms & Conditions](https://www.whimtock.com/pages/terms-conditions): Terms&Conditions These terms apply when you use the Whimtock website or place an order with us. If you have a question about a purchase, email whim...
+  Updated: 2026-12-23T01:37:49Z
 - [About Whimtock | Fun Watches That Make You Smile](https://www.whimtock.com/pages/about-whimtock): About Whimtock Watches That Make You Smile. A cat chasing a butterfly. A dog with its eyes on a bone. Three little ducklings following closely behi...
   Updated: 2026-12-21T01:20:13Z
+- [INTELLECTUAL PROPERTY RIGHTS](https://www.whimtock.com/pages/intellectual-property-rights)
+  Updated: 2026-12-22T10:12:15Z
 
 ## Policies
 
 - [Privacy Policy](https://www.whimtock.com/policies/privacy-policy)
-  Updated: 2026-12-19T07:02:42Z
+  Updated: 2026-12-22T06:09:35Z
 
 ## Shop Whimtock Watches
 - [All Fun Watches](https://www.whimtock.com/collections/all)
