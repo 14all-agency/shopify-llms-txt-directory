@@ -6,12 +6,12 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-05-17T15:18:22Z
 - Contact Email: bliss108love@gmail.com
-- Updated At: 2026-12-22T01:06:21.601Z
+- Updated At: 2026-12-29T01:09:19.831Z
 
 ## Products
 
 - [A19 Circadian Light Bulb: 3 Modes, Flicker-Free | KIND](https://kindlights.co/products/a19-circadian-light-bulb): Shop KIND A19 circadian light bulbs with 6000K, 3300K and 1800K lighting modes. Ideal for compatible everyday lamps and household fixtures.
-  Updated: 2026-12-17T18:02:31Z
+  Updated: 2026-12-28T20:16:51Z
   Vendor: KIND Lights
   Product Type: 
   Availability: Available
@@ -26,7 +26,7 @@
     Availability: Available
     Price: $220.00 USD
 - [E12 Circadian Candelabra Bulb, Flicker-Free | KIND](https://kindlights.co/products/e12-circadian-light-bulb): Upgrade your chandeliers and decorative fixtures with KIND E12 circadian candelabra bulbs featuring three adjustable lighting modes.
-  Updated: 2026-12-17T18:02:31Z
+  Updated: 2026-12-28T19:31:04Z
   Vendor: KIND Lights
   Product Type: 
   Availability: Available
@@ -41,7 +41,7 @@
     Availability: Available
     Price: $220.00 USD
 - [BR30 Circadian Flood Light Bulb | KIND Lights](https://kindlights.co/products/br30-circadian-floodlight): Discover KIND BR30 circadian flood lights for kitchens and living spaces. Enjoy bright daylight, balanced daytime lighting and warm evening tones.
-  Updated: 2026-12-17T18:02:32Z
+  Updated: 2026-12-28T19:31:04Z
   Vendor: KIND Lights
   Product Type: 
   Availability: Available
@@ -56,7 +56,7 @@
     Availability: Available
     Price: $220.00 USD
 - [Circadian Recessed Light, 3-Mode Retrofit | KIND](https://kindlights.co/products/circadian-retrofit-recessed): Upgrade your ceiling fixtures with KIND circadian recessed lights. Enjoy three lighting modes in a compatible retrofit design without an app.
-  Updated: 2026-12-17T18:02:32Z
+  Updated: 2026-12-28T19:31:04Z
   Vendor: KIND Lights
   Product Type: 
   Availability: Available
@@ -71,7 +71,7 @@
     Availability: Available
     Price: $339.00 USD
 - [Amber Night Light for Sleep & Nurseries | KIND](https://kindlights.co/products/amber-night-light): Discover the KIND Amber Night Light for bedrooms, nurseries and hallways. Enjoy a gentle amber glow for evening and nighttime routines.
-  Updated: 2026-12-17T18:02:33Z
+  Updated: 2026-12-28T19:31:05Z
   Vendor: KIND Lights
   Product Type: 
   Availability: Available
@@ -81,41 +81,41 @@
 ## Collections
 
 - [Starter Kits](https://kindlights.co/collections/starter-kits): Every KIND Light Supports Your Entire Day.
-  Updated: 2026-12-17T12:28:30Z
+  Updated: 2026-12-26T12:16:27Z
   Total Products: 6
 - [A19 Circadian Bulb](https://kindlights.co/collections/a19-circadian-bulb)
-  Updated: 2026-12-17T12:28:30Z
+  Updated: 2026-12-24T12:31:36Z
   Total Products: 1
-- [E12 Circadian Bulb](https://kindlights.co/collections/e12-circadian-bulb)
-  Updated: 2026-12-16T20:58:25Z
+- [E12 Circadian Bulb](https://kindlights.co/collections/e12-circadian-bulb): Shop KIND E12 circadian light bulbs with three light modes, low-flicker technology and warm evening lighting.
+  Updated: 2026-12-23T11:04:19Z
   Total Products: 1
 - [BR30 Circadian Floodlight](https://kindlights.co/collections/br30-circadian-floodlight)
   Updated: 2026-12-17T12:28:30Z
   Total Products: 1
 - [Circadian Retrofit Recessed](https://kindlights.co/collections/circadian-retrofit-recessed)
-  Updated: 2026-12-17T12:28:30Z
+  Updated: 2026-12-26T12:16:27Z
   Total Products: 1
 - [Amber Night Light](https://kindlights.co/collections/amber-night-light)
   Updated: 2026-12-17T12:28:30Z
   Total Products: 2
 - [Kind Circadian Light Bulbs](https://kindlights.co/collections/circadian-light-bulbs): Shop KIND circadian light bulbs in A19, E12, BR30 and recessed. One bulb, three modes, from bright daylight to warm evening light.
-  Updated: 2026-12-17T12:28:30Z
+  Updated: 2026-12-26T12:16:27Z
   Total Products: 6
 - [All](https://kindlights.co/collections/all)
-  Updated: 2026-12-17T12:28:30Z
+  Updated: 2026-12-26T12:16:27Z
   Total Products: 6
 
 ## Blogs
 
 - [Guides](https://kindlights.co/blogs/guides): Explore practical lighting guides, buying tips and expert insights to help you choose suitable light bulbs for your home and everyday routine.
   - [Circadian Lighting: Guide to Better Home Lighting](https://kindlights.co/blogs/guides/the-complete-guide-to-circadian-lighting): Circadian Lighting: Guide to Better Home Lighting
-    Updated: 2026-11-17T05:53:50Z
+    Updated: 2026-12-22T12:14:53Z
     Author: Kip A
   - [Color Temperature Explained: 1800K, 3300K, 6000K Options](https://kindlights.co/blogs/guides/color-temperature-explained-1800k-3300k-6000k): Color Temperature Explained: 1800K, 3300K, 6000K Options
     Updated: 2026-12-14T07:15:17Z
     Author: Kip A
   - [Complete Guide to Light and Sleep | Kind Lights](https://kindlights.co/blogs/guides/the-complete-guide-to-light-and-sleep): Complete Guide to Light and Sleep | Kind Lights
-    Updated: 2026-10-26T06:00:02Z
+    Updated: 2026-12-22T12:18:15Z
     Author: Kip A
   - [The Complete Guide to Morning Light and Circadian Rhythm](https://kindlights.co/blogs/guides/the-complete-guide-to-morning-light-and-circadian-rhythm)
     Updated: 2026-12-14T06:28:12Z
@@ -137,13 +137,13 @@
     Updated: 2026-12-14T06:32:55Z
     Author: Kip A
   - [Circadian Lighting for Every Room: A Practical Home Guide](https://kindlights.co/blogs/circadian-home/circadian-lighting-room-by-room-guide): Circadian Lighting for Every Room: A Practical Home Guide
-    Updated: 2026-12-14T06:49:56Z
+    Updated: 2026-12-22T11:59:44Z
     Author: Kip A
   - [Best Lighting for Nighttime Reading: Color Temperature Guide](https://kindlights.co/blogs/circadian-home/nighttime-reading-lighting-guide): Best Lighting for Nighttime Reading: Color Temperature Guide
-    Updated: 2026-12-14T06:40:58Z
+    Updated: 2026-12-22T12:00:28Z
     Author: Kip A
   - [How Should I Use Circadian Lighting Throughout the Day?](https://kindlights.co/blogs/circadian-home/daily-circadian-lighting-schedule)
-    Updated: 2026-12-14T07:21:21Z
+    Updated: 2026-12-22T12:01:01Z
     Author: Kip A
   - [Nighttime Bathroom Lighting: Best Light for Late-Night Visits](https://kindlights.co/blogs/circadian-home/nighttime-bathroom-lighting): Nighttime Bathroom Lighting: Best Light for Late-Night Visits
     Updated: 2026-12-14T06:59:26Z
@@ -170,8 +170,8 @@
   - [Best Color Temperature for Sleep: 1800K vs 2200K vs 2700K](https://kindlights.co/blogs/science/color-temperature-for-sleep): Best Color Temperature for Sleep: 1800K vs 2200K vs 2700K
     Updated: 2026-12-14T07:26:01Z
     Author: Kip A
-  - [Does Blue Light Suppress Melatonin? What Research Says](https://kindlights.co/blogs/science/does-blue-light-suppress-melatonin): Does Blue Light Suppress Melatonin? What Research Says
-    Updated: 2026-12-14T06:44:34Z
+  - [Does Blue Light Suppress Melatonin? | KIND Lights](https://kindlights.co/blogs/science/does-blue-light-suppress-melatonin): Does Blue Light Suppress Melatonin? | KIND Lights
+    Updated: 2026-12-22T11:34:48Z
     Author: Kip A
   - [Bedroom Lighting Guide: Day & Night Color Temperature](https://kindlights.co/blogs/science/best-bedroom-lighting): Bedroom Lighting Guide: Day & Night Color Temperature
     Updated: 2026-12-14T07:23:04Z
@@ -214,7 +214,7 @@
     Updated: 2026-12-14T07:35:43Z
     Author: Kip A
   - [2700K vs 3000K vs 3300K: Which Is Best for Your Home?](https://kindlights.co/blogs/compare/2700k-vs-3000k-vs-3300k)
-    Updated: 2026-12-14T07:32:09Z
+    Updated: 2026-12-22T12:01:30Z
     Author: Kip A
   - [KIND vs. BON CHARGE: Circadian Lighting Comparison 2026](https://kindlights.co/blogs/compare/kind-lights-vs-bon-charge): KIND vs. BON CHARGE: Circadian Lighting Comparison 2026
     Updated: 2026-12-14T07:17:56Z
@@ -243,7 +243,7 @@
 - [Contact Kind Lights | Questions, Orders & Support](https://kindlights.co/pages/contact): 
   Updated: 2026-06-03T11:38:41Z
 - [Your Privacy Choices](https://kindlights.co/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
-  Updated: 2026-05-17T15:18:30Z
+  Updated: 2026-12-24T02:06:13Z
 - [How Circadian Lighting Works for Sleep & Focus](https://kindlights.co/pages/how-it-works): 
   Updated: 2026-09-14T07:16:48Z
 - [Our Story: Lighting Designed Around Your Body](https://kindlights.co/pages/about-us): 
@@ -264,6 +264,14 @@
   Updated: 2026-12-02T23:53:29Z
 - [SLEEP](https://kindlights.co/pages/sleep)
   Updated: 2026-12-10T07:34:46Z
+- [100 light challenge](https://kindlights.co/pages/100-light-challenge)
+  Updated: 2026-12-24T07:27:02Z
+- [Send Us Your Video](https://kindlights.co/pages/send-us-your-video)
+  Updated: 2026-12-24T07:29:21Z
+- [show us the difference](https://kindlights.co/pages/show-us-the-difference)
+  Updated: 2026-12-24T08:13:13Z
+- [100 Light Challenge Terms](https://kindlights.co/pages/100-light-challenge-terms)
+  Updated: 2026-12-24T09:54:37Z
 
 ## Policies
 
@@ -274,7 +282,7 @@
 - [Refund Policy](https://kindlights.co/policies/refund-policy)
   Updated: 2026-11-25T23:22:18Z
 - [Terms of Service](https://kindlights.co/policies/terms-of-service)
-  Updated: 2026-08-19T12:24:58Z
+  Updated: 2026-12-24T02:04:29Z
 - [Contact Information](https://kindlights.co/policies/contact-information)
   Updated: 2026-12-04T01:35:22Z
 
