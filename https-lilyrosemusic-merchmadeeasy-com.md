@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2021-03-05T19:31:22Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T01:12:32.106Z
+- Updated At: 2026-12-29T01:16:15.589Z
 
 ## Products
 
 - [Villain Tee](https://lilyrosemusic.merchmadeeasy.com/products/yeah-ive-heard-thangs-t-shirt): “Yeah I've Heard Thangs" t-shirt inspired from Lily Rose's song, Villain. Black Unisex
-  Updated: 2026-12-20T22:52:56Z
+  Updated: 2026-12-25T19:40:17Z
   Vendor: Lily Rose
   Product Type: Apparel
   Availability: Available
@@ -131,6 +131,27 @@
   - [2X](https://lilyrosemusic.merchmadeeasy.com/products/i-know-what-i-want-tour-tee?variant=45183990661308)
     Availability: Not Available
     Price: $35.00 USD
+- [Seein' Blue Tee](https://lilyrosemusic.merchmadeeasy.com/products/seein-blue-tee): Lily Rose Seein' Blue Tee in indigo with front and back print. 100% Cotton
+  Updated: 2026-12-27T20:10:45Z
+  Vendor: Lily Rose
+  Product Type: T-Shirt
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0551/1666/0924/files/LRSEEINGBLUETEE-2.png?v=1757446129
+  - [S](https://lilyrosemusic.merchmadeeasy.com/products/seein-blue-tee?variant=45184015892668)
+    Availability: Not Available
+    Price: $35.00 USD
+  - [M](https://lilyrosemusic.merchmadeeasy.com/products/seein-blue-tee?variant=45184015925436)
+    Availability: Available
+    Price: $35.00 USD
+  - [L](https://lilyrosemusic.merchmadeeasy.com/products/seein-blue-tee?variant=45184015958204)
+    Availability: Not Available
+    Price: $35.00 USD
+  - [XL](https://lilyrosemusic.merchmadeeasy.com/products/seein-blue-tee?variant=45184015990972)
+    Availability: Available
+    Price: $35.00 USD
+  - [2X](https://lilyrosemusic.merchmadeeasy.com/products/seein-blue-tee?variant=45184016023740)
+    Availability: Not Available
+    Price: $35.00 USD
 - [Lily Hoodie](https://lilyrosemusic.merchmadeeasy.com/products/lily-hoodie): Lily Rose Hoodie in Dark Chocolate with front print only. 100% Cotton
   Updated: 2026-12-17T07:21:07Z
   Vendor: Lily Rose
@@ -181,14 +202,14 @@
   Image: https://cdn.shopify.com/s/files/1/0551/1666/0924/files/LRVILLAINHAT.png?v=1773761870
   Price: $40.00 USD
 - [Camo Logo Hat](https://lilyrosemusic.merchmadeeasy.com/products/camo-logo-hat): Lily Rose two tone Logo Hat in Ivory/Realtree with puff embroidery on the front. One Size Fits Most
-  Updated: 2026-12-17T07:21:08Z
+  Updated: 2026-12-23T21:04:36Z
   Vendor: Lily Rose
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0551/1666/0924/files/LRCAMOHAT.png?v=1773761979
   Price: $40.00 USD
 - [Horse Hoodie](https://lilyrosemusic.merchmadeeasy.com/products/horse-hoodie): Lily Rose I Know What I Want HorseHoodie in black with front and back print. 100% Cotton
-  Updated: 2026-12-17T07:21:09Z
+  Updated: 2026-12-25T19:40:16Z
   Vendor: Lily Rose
   Product Type: Apparel
   Availability: Available
@@ -239,6 +260,27 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0551/1666/0924/files/LRBEERBEFORE10KOOZIE.png?v=1773763146
   Price: $5.00 USD
+- [Album Tee](https://lilyrosemusic.merchmadeeasy.com/products/album-tee): I Know What I Want Tour Album Tee in black with front and back print. 100% Cotton
+  Updated: 2026-12-27T20:10:46Z
+  Vendor: Lily Rose
+  Product Type: T-Shirt
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0551/1666/0924/files/LRIKWIWTEE-2.png?v=1773763331
+  - [S](https://lilyrosemusic.merchmadeeasy.com/products/album-tee?variant=46071901356220)
+    Availability: Available
+    Price: $35.00 USD
+  - [M](https://lilyrosemusic.merchmadeeasy.com/products/album-tee?variant=46071901388988)
+    Availability: Available
+    Price: $35.00 USD
+  - [L](https://lilyrosemusic.merchmadeeasy.com/products/album-tee?variant=46071901421756)
+    Availability: Available
+    Price: $35.00 USD
+  - [XL](https://lilyrosemusic.merchmadeeasy.com/products/album-tee?variant=46071901454524)
+    Availability: Not Available
+    Price: $35.00 USD
+  - [2X](https://lilyrosemusic.merchmadeeasy.com/products/album-tee?variant=46071901487292)
+    Availability: Not Available
+    Price: $35.00 USD
 - [Tequila & Lime Koozie](https://lilyrosemusic.merchmadeeasy.com/products/tequila-lime-koozie): Double sided 12 oz. koozie
   Updated: 2026-12-17T07:21:10Z
   Vendor: Lily Rose
@@ -254,7 +296,7 @@
   Image: https://cdn.shopify.com/s/files/1/0551/1666/0924/files/LRLOGOHAT.png?v=1788461611
   Price: $35.00 USD
 - [Lily Tallboy Koozie](https://lilyrosemusic.merchmadeeasy.com/products/lily-tallboy-koozie): Black tallboy koozie with photo of Lily on both sides.
-  Updated: 2026-12-17T07:21:10Z
+  Updated: 2026-12-23T21:04:36Z
   Vendor: Lily Rose
   Product Type: Accessories
   Availability: Available
@@ -282,7 +324,7 @@
     Availability: Not Available
     Price: $65.00 USD
 - [Lil' Something Like Camo Tee](https://lilyrosemusic.merchmadeeasy.com/products/lil-something-like-camo-tee): Lil' Something Like Tee in darkwood tree camo with front and back print. 100% Cotton Jersey
-  Updated: 2026-12-18T19:09:46Z
+  Updated: 2026-12-23T21:04:36Z
   Vendor: Lily Rose
   Product Type: T-Shirt
   Availability: Available
@@ -303,7 +345,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Fall Tour '26 Tee](https://lilyrosemusic.merchmadeeasy.com/products/fall-tour-26-tee): Lily Rose Fall Tour '26 Tee with front and back print. Tour dates on back! 100% Cotton
-  Updated: 2026-12-17T07:21:11Z
+  Updated: 2026-12-22T22:57:04Z
   Vendor: Lily Rose
   Product Type: T-Shirt
   Availability: Available
@@ -318,34 +360,34 @@
     Availability: Available
     Price: $35.00 USD
   - [XL](https://lilyrosemusic.merchmadeeasy.com/products/fall-tour-26-tee?variant=47402758996156)
-    Availability: Not Available
+    Availability: Available
     Price: $35.00 USD
   - [2X](https://lilyrosemusic.merchmadeeasy.com/products/fall-tour-26-tee?variant=47402759028924)
-    Availability: Not Available
+    Availability: Available
     Price: $35.00 USD
 
 ## Collections
 
 - [Apparel](https://lilyrosemusic.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-21T12:03:12Z
+  Updated: 2026-12-27T20:10:46Z
   Total Products: 34
 - [Accessories](https://lilyrosemusic.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-21T12:03:12Z
+  Updated: 2026-12-24T12:03:22Z
   Total Products: 23
 - [Shop All](https://lilyrosemusic.merchmadeeasy.com/collections/shop-all)
-  Updated: 2026-12-21T12:03:12Z
+  Updated: 2026-12-27T20:10:46Z
   Total Products: 62
 - [I Know What I Want](https://lilyrosemusic.merchmadeeasy.com/collections/i-know-what-i-want)
-  Updated: 2026-12-16T16:28:33Z
+  Updated: 2026-12-27T20:10:46Z
   Total Products: 11
 - [Lily Rose Collection](https://lilyrosemusic.merchmadeeasy.com/collections/lily-rose-collection)
-  Updated: 2026-12-21T12:03:12Z
+  Updated: 2026-12-26T12:01:54Z
   Total Products: 13
 - [All](https://lilyrosemusic.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-21T12:03:12Z
+  Updated: 2026-12-27T20:10:46Z
   Total Products: 61
 - [Fall Tour Collection](https://lilyrosemusic.merchmadeeasy.com/collections/fall-tour-collection)
-  Updated: 2026-12-21T12:03:12Z
+  Updated: 2026-12-24T12:03:22Z
   Total Products: 7
 - [Last Chance](https://lilyrosemusic.merchmadeeasy.com/collections/last-chance)
   Updated: 2026-12-16T16:28:34Z
