@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-10-06T05:57:22Z
 - Contact Email: hello@garimas.com
-- Updated At: 2026-12-21T00:59:23.076Z
+- Updated At: 2026-12-29T01:05:24.095Z
 
 ## Products
 
@@ -23,35 +23,35 @@
   Availability: Available
   Price: ₹499.00 INR
 - [Aqua Green Stone American Diamond Drop Earrings | GARIMAS](https://garimas.in/products/aqua-green-stone-american-diamond-brass-drops): Shop aqua green stone American diamond brass drop earrings at GARIMAS. A colourful accessory for celebrations, parties and stylish everyday looks.
-  Updated: 2026-12-17T11:56:20Z
+  Updated: 2026-12-24T01:21:04Z
   Vendor: GARIMAS
   Product Type: Earrings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/background-editor_output_73821ecd-6446-4aaf-9a1a-a9df2e023ceb-1.png?v=1791478820
   Price: ₹499.00 INR
 - [Aqua Pink Stone American Diamond Earrings | GARIMAS](https://garimas.in/products/aqua-pink-stone-with-american-diamond-earring-1): Shop aqua pink stone earrings with American diamond detailing at GARIMAS. Bring a soft pop of colour to party outfits and special occasions.
-  Updated: 2026-12-17T11:56:20Z
+  Updated: 2026-12-24T01:21:05Z
   Vendor: GARIMAS
   Product Type: Earrings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Screenshot_2025-01-21_151928-1.png?v=1791478820
   Price: ₹499.00 INR
 - [Black Rose Gold American Diamond Necklace Set | GARIMAS](https://garimas.in/products/black-rose-gold-plated-american-diamond-necklace-sets): Shop a black rose gold plated American diamond necklace set at GARIMAS. Complete your festive, party or occasion outfit with coordinated jewellery.
-  Updated: 2026-12-17T11:56:20Z
+  Updated: 2026-12-24T01:21:07Z
   Vendor: GARIMAS
   Product Type: Necklace Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/background-editor_output_97dbcb88-8a35-4f3b-a17f-22fe767ea8b9-1.png?v=1791478821
   Price: ₹1,299.00 INR
 - [Blue Stone American Diamond Brass Drop Earrings | GARIMAS](https://garimas.in/products/blue-stone-american-diamond-brass-drops): Discover blue stone American diamond brass drop earrings at GARIMAS. Add a bright finishing touch to festive outfits, parties and special occasions.
-  Updated: 2026-12-17T11:56:20Z
+  Updated: 2026-12-24T01:21:08Z
   Vendor: GARIMAS
   Product Type: Earrings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/20250108_172001-1.jpg?v=1791478823
   Price: ₹399.00 INR
 - [Blue Stone American Diamond Drop Earrings | GARIMAS](https://garimas.in/products/blue-stone-with-american-diamond-drop-earring): Shop blue stone drop earrings with American diamond detailing at GARIMAS. A sparkling jewellery choice for parties, celebrations and everyday style.
-  Updated: 2026-12-17T11:56:20Z
+  Updated: 2026-12-24T01:21:09Z
   Vendor: GARIMAS
   Product Type: Earrings
   Availability: Available
@@ -65,14 +65,14 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Couple-Bracelet-His-Her-Real-Love-Distance-Stainless-Steel-SmallBox-Gift-Store_42478928691494_7d09ccc3-7413-46da-aac3-34cde7468939.jpg?v=1791478825
   Price: ₹299.00 INR
 - [His and Her Couple Bracelets | GARIMAS](https://garimas.in/products/couple-bracelet-set-his-queen-her-king-titanium-stainless-steel-for-girls-boys-1): Shop a his and her couple bracelet set in titanium stainless steel at GARIMAS. A matching gift for anniversaries, birthdays and couples.
-  Updated: 2026-12-17T11:56:21Z
+  Updated: 2026-12-23T07:00:46Z
   Vendor: GARIMAS
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Couple-Bracelet-Set-His-Queen-Her-King-Titanium-Stainless-Steel-For-Girls-Boys-SmallBox-Gift-Store_42475103125798_2ffdd8ff-903a-4019-bf95-e87dbe579518.jpg?v=1791478827
   Price: ₹299.00 INR
 - [Black White Evil Eye Nazariya Bracelet | GARIMAS](https://garimas.in/products/evil-eye-black-and-white-glass-beads-bracelet-stretchable-nazariya-charms-2-pieces-1): Shop a stretchable black and white glass bead evil eye bracelet with nazariya charms at GARIMAS. A symbolic accessory for everyday wear or gifting.
-  Updated: 2026-12-17T11:56:21Z
+  Updated: 2026-12-24T02:07:16Z
   Vendor: GARIMAS
   Product Type: 
   Availability: Available
@@ -120,6 +120,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Screenshot2025-11-10at10.54.31AM_a37dcb09-1487-4cca-9168-14673152acb5.png?v=1791478840
   Price: ₹199.00 INR
+- [Multicolour Necklace and Bracelet Set for Baby Girls | GARIMAS](https://garimas.in/products/multicolor-necklace-and-bracelet-set-for-baby-girls-1): Shop a multicolour necklace and bracelet set for baby girls at GARIMAS. A cheerful accessory set for dress-up, celebrations and gifting.
+  Updated: 2026-12-27T03:05:06Z
+  Vendor: GARIMAS
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Screenshot_20250924_103333_Gallery.jpg?v=1791478840
+  Price: ₹249.00 INR
 - [Girls Necklace and Bracelet Jewellery Set | GARIMAS](https://garimas.in/products/necklace-and-bracelet-set-for-girls): Shop a necklace and bracelet set for girls at GARIMAS. A coordinated jewellery choice for dress-up, birthdays and special occasions.
   Updated: 2026-12-17T11:56:22Z
   Vendor: GARIMAS
@@ -149,14 +156,14 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/background-editor_output_36fc95c9-46fc-49b7-a725-f8be30d900cf-1.png?v=1791478846
   Price: ₹999.00 INR
 - [Smoky Yellow CZ Pendant Set with Earrings | GARIMAS](https://garimas.in/products/pendant-set-smoky-yellow-and-cz-studded-with-earrings-and-silver-plated-chain-1): Shop a smoky yellow CZ-studded pendant set with earrings and a silver plated chain at GARIMAS. Complete occasion outfits with coordinated jewellery.
-  Updated: 2026-12-17T11:56:23Z
+  Updated: 2026-12-25T00:48:07Z
   Vendor: GARIMAS
   Product Type: Pendants
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/20250521_125539-1.jpg?v=1791478846
   Price: ₹999.00 INR
 - [Pink American Diamond Crystal Brass Drop Earrings | GARIMAS](https://garimas.in/products/pink-american-diamond-studded-crystal-brass-drops-danglers-2): Shop pink crystal brass drop earrings with American diamond detailing at GARIMAS. Add a sparkling accent to party outfits and festive occasions.
-  Updated: 2026-12-17T11:56:23Z
+  Updated: 2026-12-25T00:48:08Z
   Vendor: GARIMAS
   Product Type: Earrings
   Availability: Available
@@ -170,7 +177,7 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/20250108_165809.png?v=1791946468
   Price: ₹999.00 INR
 - [Pink Bow and Flower Hair Clip Set for Girls | GARIMAS](https://garimas.in/products/pink-hair-clip-set-for-girls-adorable-bow-and-flower-designs-hair-pin-soft-with-pearl-beads-lightweight-and-stylish-for-party-and-eremony): Shop pink hair clips for girls with bow and flower designs and pearl bead details at GARIMAS. A playful hair accessory set for parties and ceremonies.
-  Updated: 2026-12-17T11:56:23Z
+  Updated: 2026-12-24T12:19:51Z
   Vendor: GARIMAS
   Product Type: 
   Availability: Available
@@ -191,7 +198,7 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/20250405_125643_fcc7f133-b078-4e87-ba8c-759e5a50c265.png?v=1791478853
   Price: ₹399.00 INR
 - [Purple Bow and Flower Hair Clip Set for Girls | GARIMAS](https://garimas.in/products/purple-hair-clip-set-for-girls-adorable-bow-and-flower-designs-hair-pin-soft-with-pearl-beads-lightweight-and-stylish-for-party): Shop purple hair clips for girls with bow and flower designs and pearl bead details at GARIMAS. A playful finishing touch for parties and ceremonies.
-  Updated: 2026-12-17T11:56:24Z
+  Updated: 2026-12-24T12:19:51Z
   Vendor: GARIMAS
   Product Type: 
   Availability: Available
@@ -226,14 +233,14 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/background-editor_output_13aafc45-c3f3-4896-92c2-c99a7537467c.png?v=1791478862
   Price: ₹2,499.00 INR
 - [Silver Plated American Diamond Necklace Set White Stone | GARIMAS](https://garimas.in/products/silver-plated-american-diamond-necklace-sets-with-white-stone-2): Shop a silver plated American diamond necklace set with white stone at GARIMAS. Style this coordinated jewellery for parties, celebrations and special occasions.
-  Updated: 2026-12-17T11:56:24Z
+  Updated: 2026-12-24T01:21:10Z
   Vendor: GARIMAS
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/background-editor_output_ae07c2e0-9300-4b3d-9987-093f5e44d3fc.png?v=1791478862
   Price: ₹2,999.00 INR
 - [Silver Plated Aqua Green American Diamond Necklace Set | GARIMAS](https://garimas.in/products/silver-plated-american-diamond-necklace-sets-with-aqua-green-stone): Shop a silver plated American diamond necklace set with aqua green stone at GARIMAS. Add a fresh colour accent to party looks and celebrations.
-  Updated: 2026-12-17T11:56:25Z
+  Updated: 2026-12-25T00:48:09Z
   Vendor: GARIMAS
   Product Type: 
   Availability: Available
@@ -247,7 +254,7 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/20250515_131144.jpg?v=1791478871
   Price: ₹999.00 INR
 - [Sky Blue Bow and Flower Hair Clip Set for Girls | GARIMAS](https://garimas.in/products/sky-blue-hair-clip-set-for-girls-adorable-bow-and-flower-designs-hair-pin-soft-with-pearl-beads-lightweight-and-stylish-for-party): Shop sky blue hair clips for girls with bow and flower designs and pearl bead details at GARIMAS. A playful accessory set for parties and ceremonies.
-  Updated: 2026-12-17T11:56:25Z
+  Updated: 2026-12-24T12:19:51Z
   Vendor: GARIMAS
   Product Type: 
   Availability: Available
@@ -268,7 +275,7 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Untitled-25July2026at22.42.25.png?v=1791478878
   Price: ₹299.00 INR
 - [White Bow and Flower Hair Clip Set for Girls | GARIMAS](https://garimas.in/products/white-hair-clip-set-for-girls-adorable-bow-and-flower-designs-hair-pin-soft-with-pearl-beads-lightweight-and-stylish-for-party): Shop white hair clips for girls with bow and flower designs and pearl bead details at GARIMAS. A delicate finishing touch for parties and ceremonies.
-  Updated: 2026-12-17T11:56:25Z
+  Updated: 2026-12-24T12:19:51Z
   Vendor: GARIMAS
   Product Type: 
   Availability: Available
@@ -336,13 +343,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/1791022066649.png?v=1791785992
   Price: ₹299.00 INR
-- [Smoky Grey Floral Drop Earrings | GARIMAS](https://garimas.in/products/smoky-grey-floral-drop-earrings): Shop smoky grey floral drop earrings at GARIMAS. Faceted flower clusters and dangling teardrop details add elegance to festive and evening looks.
-  Updated: 2026-12-17T11:56:27Z
-  Vendor: GARIMAS
-  Product Type: Earrings
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Gemini_Generated_Image_6e3ehk6e3ehk6e3e_copy.png?v=1791828642
-  Price: ₹499.00 INR
 - [Handmade Turkish Earrings – Pastel Floral Drops | GARIMAS](https://garimas.in/products/handmade-turkish-floral-statement-earrings): Shop handmade Turkish floral earrings at GARIMAS. Pastel flowers, gold-tone circular drops and iridescent accents for festive and evening looks.
   Updated: 2026-12-17T11:56:27Z
   Vendor: GARIMAS
@@ -406,187 +406,187 @@
   Availability: Available
   Price: ₹499.00 INR
 - [GARIMAS Taupe Kids Silicone Handbag for Girls](https://garimas.in/products/garimas-kids-silicone-handbag-for-girls-taupe-quilted-fur-handle-bag): Shop the GARIMAS Taupe kids silicone handbag for girls. Cute quilted design with a soft fur handle, ideal for everyday outings and gifting.
-  Updated: 2026-12-17T11:56:29Z
+  Updated: 2026-12-25T15:56:45Z
   Vendor: GARIMAS
   Product Type: Kids Handbags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kids-silicone-handbag-taupe-cleaned_b683b92b-c56a-4aff-8840-f49c1742575d.png?v=1792220897
-  Price: ₹199.00 INR
+  Price: ₹149.00 INR
 - [GARIMAS White Kids Silicone Handbag for Girls](https://garimas.in/products/garimas-kids-silicone-handbag-for-girls-white-quilted-fur-handle-bag): Shop the GARIMAS White kids silicone handbag for girls. Cute quilted design with a soft fur handle, ideal for everyday outings and gifting.
-  Updated: 2026-12-17T11:56:29Z
+  Updated: 2026-12-25T15:56:45Z
   Vendor: GARIMAS
   Product Type: Kids Handbags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kids-silicone-handbag-white-cleaned_1287a5a6-4fdd-4a43-882f-9480e0c3a43d.png?v=1792220897
-  Price: ₹199.00 INR
+  Price: ₹149.00 INR
 - [GARIMAS Fuchsia Pink Kids Silicone Handbag for Girls](https://garimas.in/products/garimas-kids-silicone-handbag-for-girls-fuchsia-pink-fur-handle-bag): Shop the GARIMAS Fuchsia Pink kids silicone handbag for girls. Cute quilted design with a soft fur handle, ideal for everyday outings and gifting.
-  Updated: 2026-12-17T11:56:29Z
+  Updated: 2026-12-25T15:56:44Z
   Vendor: GARIMAS
   Product Type: Kids Handbags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kids-silicone-handbag-fuchsia-pink-cleaned_7a36661c-ef60-45d9-bac8-45db6e2e4c3c.png?v=1792220901
-  Price: ₹199.00 INR
+  Price: ₹149.00 INR
 - [GARIMAS Black Kids Silicone Handbag for Girls](https://garimas.in/products/garimas-kids-silicone-handbag-for-girls-black-quilted-fur-handle-bag): Shop the GARIMAS Black kids silicone handbag for girls. Cute quilted design with a soft fur handle, ideal for everyday outings and gifting.
-  Updated: 2026-12-17T11:56:29Z
+  Updated: 2026-12-25T15:56:44Z
   Vendor: GARIMAS
   Product Type: Kids Handbags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kids-silicone-handbag-black-cleaned_66514a1c-5f6e-40de-b9b5-6ae10dadea16.png?v=1792220903
-  Price: ₹199.00 INR
+  Price: ₹149.00 INR
 - [GARIMAS Peach Pink Kids Silicone Handbag for Girls](https://garimas.in/products/garimas-kids-silicone-handbag-for-girls-peach-pink-fur-handle-bag): Shop the GARIMAS Peach Pink kids silicone handbag for girls. Cute quilted design with a soft fur handle, ideal for everyday outings and gifting.
-  Updated: 2026-12-17T11:56:29Z
+  Updated: 2026-12-25T15:56:44Z
   Vendor: GARIMAS
   Product Type: Kids Handbags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kids-silicone-handbag-peach-pink-cleaned_995d0116-1231-4d4d-a795-aa1e7ad589f7.png?v=1792220906
-  Price: ₹199.00 INR
+  Price: ₹149.00 INR
 - [GARIMAS Lavender Kids Silicone Handbag for Girls](https://garimas.in/products/garimas-kids-silicone-handbag-for-girls-lavender-quilted-fur-handle-bag): Shop the GARIMAS Lavender kids silicone handbag for girls. Cute quilted design with a soft fur handle, ideal for everyday outings and gifting.
-  Updated: 2026-12-17T11:56:29Z
+  Updated: 2026-12-25T15:56:44Z
   Vendor: GARIMAS
   Product Type: Kids Handbags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kids-silicone-handbag-lavender-cleaned_597e39fd-b54a-4820-973d-ad8943ec1ef0.png?v=1792220908
-  Price: ₹199.00 INR
+  Price: ₹149.00 INR
 - [Kids Silicone Handbag for Girls - Blue Quilted Mini Bag | GARIMAS](https://garimas.in/products/garimas-kids-silicone-handbag-for-girls-blue-quilted-fur-handle-bag): Shop the GARIMAS blue kids silicone handbag with a quilted finish, fluffy handle, playful charms and chain strap. A fun mini handbag for girls, parties, outings and gifting. Buy online for ₹199.
-  Updated: 2026-12-17T11:56:30Z
+  Updated: 2026-12-25T15:56:43Z
   Vendor: GARIMAS
   Product Type: Kids Handbags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kids-silicone-handbag-blue-cleaned_0c2ebfa6-0ec0-4573-9d14-66bc527b04c2.png?v=1792220912
-  Price: ₹199.00 INR
+  Price: ₹149.00 INR
 - [Kids Silicone Handbag for Girls - Caramel Brown Mini Bag | GARIMAS](https://garimas.in/products/garimas-kids-silicone-handbag-for-girls-caramel-brown-fur-handle-bag): Shop the GARIMAS caramel brown kids silicone handbag with a quilted finish, fluffy handle, playful charms and chain strap. A warm-toned mini handbag for girls, parties, outings and gifting. Buy online for ₹199.
-  Updated: 2026-12-17T11:56:30Z
+  Updated: 2026-12-25T15:56:44Z
   Vendor: GARIMAS
   Product Type: Kids Handbags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kids-silicone-handbag-caramel-brown-cleaned_6bc90a82-0a86-4a1a-b662-9d09dd525f8e.png?v=1792220917
-  Price: ₹199.00 INR
+  Price: ₹149.00 INR
 - [Kids Silicone Handbag for Girls - Sage Green Quilted Mini Bag | GARIMAS](https://garimas.in/products/garimas-kids-silicone-handbag-for-girls-sage-green-quilted-fur-handle-bag): Shop the GARIMAS sage green kids silicone handbag with a quilted finish, fluffy handle, playful charms and chain strap. A soft-colour mini handbag for girls, parties, outings and gifting. Buy online for ₹199.
-  Updated: 2026-12-17T11:56:30Z
+  Updated: 2026-12-25T15:56:43Z
   Vendor: GARIMAS
   Product Type: Kids Handbags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kids-silicone-handbag-sage-green-cleaned_6122bd12-6207-4eff-8e0a-cd2024a3ae2a.png?v=1792220919
-  Price: ₹199.00 INR
+  Price: ₹149.00 INR
 - [Kids Silicone Handbag for Girls - Red Quilted Mini Bag | GARIMAS](https://garimas.in/products/garimas-kids-silicone-handbag-for-girls-red-quilted-fur-handle-bag): Shop the GARIMAS red kids silicone handbag with a quilted finish, fluffy handle, playful charms and chain strap. A bold mini handbag for girls, parties, outings and gifting. Buy online for ₹199.
-  Updated: 2026-12-17T11:56:30Z
+  Updated: 2026-12-25T15:56:43Z
   Vendor: GARIMAS
   Product Type: Kids Handbags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kids-silicone-handbag-red-cleaned_b6dd4550-d112-46d2-94da-c5a0e5ccd2f7.png?v=1792220919
-  Price: ₹199.00 INR
+  Price: ₹149.00 INR
 - [Taupe Brown Faux Leather Handbag for Girls | GARIMAS](https://garimas.in/products/garimas-taupe-brown-faux-leather-handbag-girls): Shop a taupe brown faux leather handbag for girls at GARIMAS. A neutral fashion accessory for everyday outings, parties and styling with ease.
-  Updated: 2026-12-19T10:35:31Z
+  Updated: 2026-12-25T15:56:43Z
   Vendor: GARIMAS
   Product Type: Satchel Handbag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/image_c6242b9f-ee58-48e1-ac6f-bd67f772b0ab.png?v=1792257388
-  Price: ₹999.00 INR
+  Price: ₹499.00 INR
 - [Blush Pink Faux Leather Handbag for Girls | GARIMAS](https://garimas.in/products/garimas-blush-pink-faux-leather-handbag-girls): Shop a blush pink faux leather handbag for girls at GARIMAS. A versatile fashion bag for outings, parties and adding a soft colour accent to outfits.
-  Updated: 2026-12-19T10:35:25Z
+  Updated: 2026-12-25T15:56:43Z
   Vendor: GARIMAS
   Product Type: Satchel Handbag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/image_a0c7158d-f784-437d-bfc7-79ce46f48647.png?v=1792257275
-  Price: ₹999.00 INR
+  Price: ₹499.00 INR
 - [Sage Green Faux Leather Handbag for Girls | GARIMAS](https://garimas.in/products/garimas-sage-green-faux-leather-handbag-girls): Shop a sage green faux leather handbag for girls at GARIMAS. A fresh, versatile colour for everyday outings, casual looks, parties and gifting.
-  Updated: 2026-12-19T10:35:31Z
+  Updated: 2026-12-25T15:56:43Z
   Vendor: GARIMAS
   Product Type: Satchel Handbag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-handbag-2-main_56410b86-78bd-42f7-a64d-260fce2a8e59.png?v=1792225898
-  Price: ₹999.00 INR
+  Price: ₹499.00 INR
 - [Charcoal Grey Faux Leather Handbag for Girls | GARIMAS](https://garimas.in/products/garimas-charcoal-grey-faux-leather-handbag-girls): Shop a charcoal grey faux leather handbag for girls at GARIMAS. A versatile bag for everyday outings, parties and styling with casual or dressy looks.
-  Updated: 2026-12-19T10:35:25Z
+  Updated: 2026-12-25T15:56:43Z
   Vendor: GARIMAS
   Product Type: Satchel Handbag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/image_494db04c-22c3-4b29-ad8b-9679057146c9.png?v=1792250576
-  Price: ₹999.00 INR
+  Price: ₹499.00 INR
 - [Cognac Brown Faux Leather Handbag for Girls | GARIMAS](https://garimas.in/products/garimas-cognac-brown-faux-leather-handbag-girls): Shop a cognac brown faux leather handbag for girls at GARIMAS. A warm neutral fashion bag for everyday outings, parties and occasion styling.
-  Updated: 2026-12-19T10:35:25Z
+  Updated: 2026-12-25T15:56:42Z
   Vendor: GARIMAS
   Product Type: Satchel Handbag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-handbag-4-main_9553264e-245d-44f9-a42f-a648f10716f4.png?v=1792225904
-  Price: ₹999.00 INR
+  Price: ₹499.00 INR
 - [Cream Beige Faux Leather Handbag for Girls | GARIMAS](https://garimas.in/products/garimas-cream-beige-faux-leather-handbag-girls): Shop a cream beige faux leather handbag for girls at GARIMAS. A versatile neutral accessory for casual outfits, outings, parties and gifting.
-  Updated: 2026-12-19T10:35:25Z
+  Updated: 2026-12-25T15:56:42Z
   Vendor: GARIMAS
   Product Type: Satchel Handbag
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-handbag-5-main_2c9a177e-f99c-496e-a76b-6e44fdf65386.png?v=1792225907
-  Price: ₹999.00 INR
+  Price: ₹499.00 INR
 - [GARIMAS Ivory Sling Bag with Kiss-Lock Mobile Pouch](https://garimas.in/products/garimas-ivory-kiss-lock-mobile-sling-bag): Shop the GARIMAS Ivory faux leather crossbody sling bag with kiss-lock mobile pouch. Stylish stitched detailing and a long strap for everyday essentials.
-  Updated: 2026-12-17T11:56:31Z
+  Updated: 2026-12-25T15:56:42Z
   Vendor: GARIMAS
   Product Type: Sling Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kiss-lock-sling-ivory.jpg?v=1792313079
-  Price: ₹499.00 INR
+  Price: ₹299.00 INR
 - [GARIMAS Chocolate Brown Sling Bag with Kiss-Lock Mobile Pouch](https://garimas.in/products/garimas-chocolate-brown-kiss-lock-mobile-sling-bag): Shop the GARIMAS Chocolate Brown faux leather crossbody sling bag with kiss-lock mobile pouch. Stylish stitched detailing and a long strap for everyday essentials.
-  Updated: 2026-12-17T11:56:31Z
+  Updated: 2026-12-25T15:56:42Z
   Vendor: GARIMAS
   Product Type: Sling Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kiss-lock-sling-chocolate-brown.jpg?v=1792313050
-  Price: ₹499.00 INR
+  Price: ₹299.00 INR
 - [GARIMAS Deep Green Sling Bag with Kiss-Lock Mobile Pouch](https://garimas.in/products/garimas-deep-green-kiss-lock-mobile-sling-bag): Shop the GARIMAS Deep Green faux leather crossbody sling bag with kiss-lock mobile pouch. Stylish stitched detailing and a long strap for everyday essentials.
-  Updated: 2026-12-17T11:56:31Z
+  Updated: 2026-12-25T15:56:41Z
   Vendor: GARIMAS
   Product Type: Sling Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kiss-lock-sling-deep-green.jpg?v=1792313019
-  Price: ₹499.00 INR
+  Price: ₹299.00 INR
 - [GARIMAS Taupe Pink Sling Bag with Kiss-Lock Mobile Pouch](https://garimas.in/products/garimas-taupe-pink-kiss-lock-mobile-sling-bag): Shop the GARIMAS Taupe Pink faux leather crossbody sling bag with kiss-lock mobile pouch. Stylish stitched detailing and a long strap for everyday essentials.
-  Updated: 2026-12-19T10:35:31Z
+  Updated: 2026-12-25T15:56:41Z
   Vendor: GARIMAS
   Product Type: Sling Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/rn-image_picker_lib_temp_e9cbf77d-0360-442f-a56f-10bcedaed66b.png?v=1792312968
-  Price: ₹499.00 INR
+  Price: ₹299.00 INR
 - [GARIMAS Powder Blue Sling Bag with Kiss-Lock Mobile Pouch](https://garimas.in/products/garimas-powder-blue-kiss-lock-mobile-sling-bag): Shop the GARIMAS Powder Blue faux leather crossbody sling bag with kiss-lock mobile pouch. Stylish stitched detailing and a long strap for everyday essentials.
-  Updated: 2026-12-19T10:35:31Z
+  Updated: 2026-12-25T15:56:41Z
   Vendor: GARIMAS
   Product Type: Sling Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/rn-image_picker_lib_temp_e6e2d08a-5b67-4dc7-a46a-84ddfe7a8329.png?v=1792312821
-  Price: ₹499.00 INR
+  Price: ₹299.00 INR
 - [GARIMAS Camel Beige Sling Bag with Kiss-Lock Mobile Pouch](https://garimas.in/products/garimas-camel-beige-kiss-lock-mobile-sling-bag): Shop the GARIMAS Camel Beige faux leather crossbody sling bag with kiss-lock mobile pouch. Stylish stitched detailing and a long strap for everyday essentials.
-  Updated: 2026-12-19T10:35:25Z
+  Updated: 2026-12-25T15:56:41Z
   Vendor: GARIMAS
   Product Type: Sling Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/rn-image_picker_lib_temp_c7757fdd-1e46-4063-aae4-bdee814902b4.png?v=1792312708
-  Price: ₹499.00 INR
+  Price: ₹299.00 INR
 - [GARIMAS Dusty Rose Sling Bag with Kiss-Lock Mobile Pouch](https://garimas.in/products/garimas-dusty-rose-kiss-lock-mobile-sling-bag): Shop the GARIMAS Dusty Rose faux leather crossbody sling bag with kiss-lock mobile pouch. Stylish stitched detailing and a long strap for everyday essentials.
-  Updated: 2026-12-19T10:35:25Z
+  Updated: 2026-12-25T15:56:40Z
   Vendor: GARIMAS
   Product Type: Sling Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/rn-image_picker_lib_temp_21c69003-eb85-44ab-a18a-67afb40ecc66.png?v=1792312502
-  Price: ₹499.00 INR
+  Price: ₹299.00 INR
 - [GARIMAS Sage Green Sling Bag with Kiss-Lock Mobile Pouch](https://garimas.in/products/garimas-sage-green-kiss-lock-mobile-sling-bag): Shop the GARIMAS Sage Green faux leather crossbody sling bag with kiss-lock mobile pouch. Stylish stitched detailing and a long strap for everyday essentials.
-  Updated: 2026-12-19T10:35:31Z
+  Updated: 2026-12-25T15:56:40Z
   Vendor: GARIMAS
   Product Type: Sling Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/rn-image_picker_lib_temp_fc9d0108-6b93-4137-b108-e083bbe56ab8.png?v=1792312449
-  Price: ₹499.00 INR
+  Price: ₹299.00 INR
 - [GARIMAS Lavender Sling Bag with Kiss-Lock Mobile Pouch](https://garimas.in/products/garimas-lavender-kiss-lock-mobile-sling-bag): Shop the GARIMAS Lavender faux leather crossbody sling bag with kiss-lock mobile pouch. Stylish stitched detailing and a long strap for everyday essentials.
-  Updated: 2026-12-19T10:35:25Z
+  Updated: 2026-12-25T15:56:40Z
   Vendor: GARIMAS
   Product Type: Sling Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/image_a72edab3-dea5-40c4-9af9-9740ad1018e7.png?v=1792314199
-  Price: ₹499.00 INR
+  Price: ₹299.00 INR
 - [GARIMAS Light Pink Sling Bag with Kiss-Lock Mobile Pouch](https://garimas.in/products/garimas-light-pink-kiss-lock-mobile-sling-bag): Shop the GARIMAS Light Pink faux leather crossbody sling bag with kiss-lock mobile pouch. Stylish stitched detailing and a long strap for everyday essentials.
-  Updated: 2026-12-19T10:35:25Z
+  Updated: 2026-12-25T15:56:40Z
   Vendor: GARIMAS
   Product Type: Sling Bags
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/rn-image_picker_lib_temp_a514e709-d2a3-4cf9-a325-24f1f14ad5a0.png?v=1792312298
-  Price: ₹499.00 INR
+  Price: ₹299.00 INR
 - [GARIMAS Handmade Jute Necklace Set | ₹299](https://garimas.in/products/garimas-handmade-jute-necklace-set-with-blue-floral-accents): Shop GARIMAS handmade jute necklace set with blue floral accents and shell details. A colourful ethnic jewellery set for festive and boho looks at ₹299.
   Updated: 2026-12-17T11:56:33Z
   Vendor: GARIMAS
@@ -637,12 +637,12 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kolkata-handmade-necklace-set-7.png?v=1793198970
   Price: ₹299.00 INR
 - [Yellow Bead Traditional Necklace Set | GARIMAS](https://garimas.in/products/garimas-yellow-bead-traditional-necklace-set-with-silver-tone-pendant): Shop GARIMAS yellow bead necklace set with silver-tone pendant and matching earrings. A bright traditional-style accessory for ₹299.
-  Updated: 2026-12-19T10:35:31Z
+  Updated: 2026-12-25T17:34:17Z
   Vendor: GARIMAS
   Product Type: Necklace
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/garimas-kolkata-handmade-necklace-set-8.png?v=1793198979
-  Price: ₹299.00 INR
+  Price: ₹249.00 INR
 - [Multicolour Jute Statement Necklace | GARIMAS](https://garimas.in/products/garimas-multicolour-jute-statement-necklace-set-with-shell-drops): Discover GARIMAS multicolour jute statement necklace set with woven-look detail, colourful beads, shell drops and matching earrings for ₹299.
   Updated: 2026-12-17T11:56:34Z
   Vendor: GARIMAS
@@ -749,66 +749,101 @@
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Festive_Red_Bell_Christmas_Earrings.png?v=1797429595
   Price: ₹99.00 INR
 - [Santa Claus Christmas Drop Earrings | GARIMAS](https://garimas.in/products/santa-claus-christmas-drop-earrings): Shop Santa Claus Christmas drop earrings at GARIMAS. A playful festive accessory for Christmas celebrations, holiday outfits and seasonal gifting.
-  Updated: 2026-12-19T10:35:31Z
+  Updated: 2026-12-24T11:10:06Z
   Vendor: GARIMAS
   Product Type: Earrings
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Festive_Santa_Face_Earrings_on_Marble.png?v=1797429899
   Price: ₹99.00 INR
-[List Continued](https://garimas.in/a/llms-agent/llms.txt?shop=yj6rzf-it.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDA0MTIzNjMyNDQwNiwibGFzdF92YWx1ZSI6IjEwMDQxMjM2MzI0NDA2In0%3D)
+- [Pink Butterfly Bow Hair Clips for Girls | GARIMAS](https://garimas.in/products/butterfly-bow-hair-clips-pink): Shop GARIMAS pink butterfly bow hair clips for girls, featuring floral details, pearl strands and ribbon drops.
+  Updated: 2026-12-25T00:18:16Z
+  Vendor: GARIMAS
+  Product Type: Hair Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/file_000000007c649211b4fbd58416160dec.png?v=1798114665
+  Price: ₹199.00 INR
+- [Purple Butterfly Bow Hair Clips for Girls | GARIMAS](https://garimas.in/products/butterfly-bow-hair-clips-purple): Shop GARIMAS purple butterfly bow hair clips for girls, featuring floral details, pearl strands and ribbon drops.
+  Updated: 2026-12-24T23:24:18Z
+  Vendor: GARIMAS
+  Product Type: Hair Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/file_000000007ec09211a13a6b7ea0d65568.png?v=1798111249
+  Price: ₹199.00 INR
+- [Sky Blue Butterfly Bow Hair Clips for Girls | GARIMAS](https://garimas.in/products/butterfly-bow-hair-clips-sky-blue): Shop GARIMAS sky blue butterfly bow hair clips for girls, featuring floral details, pearl strands and ribbon drops.
+  Updated: 2026-12-24T18:17:46Z
+  Vendor: GARIMAS
+  Product Type: Hair Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/file_000000007a609211981aca2465dfa27c.png?v=1798092970
+  Price: ₹199.00 INR
+- [GARIMAS Princess Crown Bow Hair Clips Pink and Lavendor Color Pairs Pearl Ribbon Tassels, No-Slip Alligator Clip, Satin & Organza Finish, Girls Hair Accessory Pack of 2](https://garimas.in/products/garimas-princess-crown-bow-hair-clips-pink-and-lavendor-color-pairs-pearl-ribbon-tassels-no-slip-alligator-clip-satin-organza-finish-girls-hair-accessory-pack-of-2): PACK OF 2 CLIPS: Includes one pink and one lavender bow hair clip, making a charming pair for little girls. ELEGANT DESIGN: Features a satin bow with rhinestone tiara detailing, a floral centre accent, and long flowing ribbon and pearl tassel strands. SECURE HOLD: Fitted with a no-slip alligator clip mechanism that grips hair firmly without causing discomfort or slipping. PREMIUM FINISH: Crafted with satin and organza materials for a soft, lustrous look that adds a princess-like charm to any hairstyle. PERFECT GIFT: Ideal hair accessory for girls, suitable for birthdays, parties, school events, and festive occasions.
+  Updated: 2026-12-25T15:48:12Z
+  Vendor: GARIMAS
+  Product Type: Hair Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Garimas_Pink_and_Purple_Bow_Sets.png?v=1798117690
+  Price: ₹299.00 INR
+- [GARIMAS Princess Crown Bow Hair Clips Pink and Sky Blue Color Pairs Pearl Ribbon Tassels, No-Slip Alligator Clip, Satin & Organza Finish, Girls Hair Accessory Pack of 2](https://garimas.in/products/garimas-princess-crown-bow-hair-clips-pink-and-sky-blue-color-pairs-pearl-ribbon-tassels-no-slip-alligator-clip-satin-organza-finish-girls-hair-accessory-pack-of-2): PACK OF 2 PAIRS: Includes one pink and one sky blue bow hair clip set, perfect for gifting or everyday use for girls. ELEGANT DESIGN: Features satin bow with glitter border, floral centre embellishment with rhinestone, and flowing pearl bead and ribbon tassels. NO-SLIP ALLIGATOR CLIP: Secure alligator clip base ensures the hair accessory stays firmly in place throughout the day. PREMIUM FINISH: Crafted with satin and organza materials for a soft, lustrous look that adds a princess-like charm to any hairstyle. VERSATILE USE: Ideal for birthdays, parties, school, and festive occasions, suitable for toddlers and young girls alike.
+  Updated: 2026-12-25T16:43:09Z
+  Vendor: GARIMAS
+  Product Type: Hair Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0783/1175/1734/files/Pastel_GARIMAS_Bow_Hair_Accessories.png?v=1798118266
+  Price: ₹299.00 INR
+[List Continued](https://garimas.in/a/llms-agent/llms.txt?shop=yj6rzf-it.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDExMTY5MjgwMDA1NCwibGFzdF92YWx1ZSI6IjEwMTExNjkyODAwMDU0In0%3D)
 
 ## Collections
 
 - [Best Seller](https://garimas.in/collections/best-seller): Shop best- jewellery and fashion accessories at GARIMAS. Discover popular earrings, necklace sets, bracelets and gifts for every occasion.
-  Updated: 2026-12-19T10:24:08Z
-  Total Products: 21
+  Updated: 2026-12-27T05:01:03Z
+  Total Products: 23
 - [Bracelets](https://garimas.in/collections/bracelets): Shop beaded, charm and couple bracelets at GARIMAS. Find colourful everyday accessories and thoughtful bracelet gifts for women and girls.
   Updated: 2026-12-19T10:24:08Z
   Total Products: 4
 - [Hair Accessories](https://garimas.in/collections/hair-accessories): Shop hair accessories at GARIMAS, including cute clips, bows and hair pins for girls and women. Find finishing touches for parties and everyday style.
-  Updated: 2026-12-19T10:24:08Z
-  Total Products: 4
+  Updated: 2026-12-25T15:48:13Z
+  Total Products: 9
 - [Kids Jewellery](https://garimas.in/collections/kids-jewellery): Discover kids jewellery at GARIMAS, including colourful necklace sets, bracelets and playful accessories. Find gift ideas for birthdays and celebrations.
-  Updated: 2026-12-19T10:24:08Z
+  Updated: 2026-12-27T05:01:38Z
   Total Products: 5
 - [Necklace Sets](https://garimas.in/collections/necklace-sets-garimas): Shop necklace sets at GARIMAS, from American diamond designs to colourful ethnic styles. Find coordinated jewellery for parties, festive looks and gifting.
-  Updated: 2026-12-19T12:24:14Z
+  Updated: 2026-12-25T17:34:18Z
   Total Products: 24
 - [New Arrivals](https://garimas.in/collections/new-arrivals): Discover new arrivals at GARIMAS, from fresh earrings and necklace sets to handbags and fashion accessories. Shop the latest styles for every occasion.
-  Updated: 2026-12-19T10:24:08Z
-  Total Products: 23
+  Updated: 2026-12-25T15:48:13Z
+  Total Products: 25
 - [Pendants](https://garimas.in/collections/pendants): Shop pendant sets at GARIMAS, including colourful stone and crystal designs with matching chains. Find jewellery for parties, gifting and special occasions.
-  Updated: 2026-12-19T12:24:14Z
+  Updated: 2026-12-25T17:34:18Z
   Total Products: 14
 - [Earrings](https://garimas.in/collections/earrings): Shop fashion earrings at GARIMAS, from sparkling drops and elegant studs to colourful statement designs. Find earrings for everyday wear, parties and gifting.
-  Updated: 2026-12-19T10:36:04Z
+  Updated: 2026-12-26T05:01:05Z
   Total Products: 37
 - [Phone Charms](https://garimas.in/collections/phone-charms-1): Shop cute phone charms at GARIMAS to personalise your phone with playful style. Discover colourful accessories for everyday use and thoughtful gifting.
   Updated: 2026-12-19T10:36:04Z
   Total Products: 4
 - [Handbags](https://garimas.in/collections/handbags): Shop fashion handbags and crossbody sling bags at GARIMAS. Explore versatile bag styles for everyday outings, parties and special occasions.
-  Updated: 2026-12-19T10:24:08Z
+  Updated: 2026-12-25T15:56:55Z
   Total Products: 26
 - [Kids Silicone Handbags](https://garimas.in/collections/kids-silicone-handbags): Shop kids silicone handbags for girls at GARIMAS. Discover colourful mini bags with playful details for outings, parties, dress-up and gifting.
-  Updated: 2026-12-19T10:24:08Z
+  Updated: 2026-12-25T15:56:46Z
   Total Products: 10
 - [Woven Satchel Handbags](https://garimas.in/collections/woven-satchel-handbags): Discover woven satchel handbags at GARIMAS. Explore structured, versatile bag styles for everyday outings, smart-casual looks and special occasions.
-  Updated: 2026-12-19T10:24:08Z
+  Updated: 2026-12-25T15:56:44Z
   Total Products: 6
 - [GARIMAS Crossbody Sling Bags](https://garimas.in/collections/garimas-crossbody-sling-bags): Shop faux leather crossbody sling bags at GARIMAS. Discover compact everyday bags in versatile colours with practical styling and kiss-lock details.
-  Updated: 2026-12-19T10:24:08Z
+  Updated: 2026-12-25T15:56:55Z
   Total Products: 10
 - [Necklace](https://garimas.in/collections/necklace): Discover colourful ethnic necklaces and handmade-style necklace sets at GARIMAS, with jute-inspired textures, shell details and statement designs.
-  Updated: 2026-12-19T10:24:08Z
+  Updated: 2026-12-25T17:34:18Z
   Total Products: 9
 - [Google](https://garimas.in/collections/google)
-  Updated: 2026-12-19T12:24:14Z
+  Updated: 2026-12-25T17:34:18Z
   Total Products: 38
 - [MANGTIKKA](https://garimas.in/collections/mangtikka): Shop maang tikka and mangtikka designs at GARIMAS. Discover traditional-inspired hair jewellery for weddings, festivals, celebrations and gifting.
   Updated: 2026-12-19T10:24:08Z
   Total Products: 2
 - [Christmas](https://garimas.in/collections/christmas): Shop Christmas jewellery and festive accessories at GARIMAS, including seasonal earrings and pendant sets for holiday outfits and gifting.
-  Updated: 2026-12-19T12:24:14Z
+  Updated: 2026-12-23T12:25:36Z
   Total Products: 10
 
 ## Blogs
@@ -903,6 +938,15 @@
     Author: GARIMAS
   - [Unlocking Magical Style: The GARIMAS Unicorn Charms Pendant and Earring Set for Girls Fashion and Jewellery](https://garimas.in/blogs/news/unlocking-magical-style-the-garimas-unicorn-charms-pendant-and-earring-set-for-girls-fashion-and-jewellery): Unlocking Magical Style: The GARIMAS Unicorn Charms Pendant and Earring Set for Girls Fashion and Jewellery
     Updated: 2026-12-19T17:00:39Z
+    Author: GARIMAS
+  - [Discover How GARIMAS Lavender Quilted Silicone Handbag Transforms Girls Fashion into a Playful Art](https://garimas.in/blogs/news/discover-how-garimas-lavender-quilted-silicone-handbag-transforms-girls-fashion-into-a-playful-art): Discover How GARIMAS Lavender Quilted Silicone Handbag Transforms Girls Fashion into a Playful Art
+    Updated: 2026-12-22T17:00:50Z
+    Author: GARIMAS
+  - [The GARIMAS Christmas Tree Pendant Necklace And Earrings Set: Perfect Festive Flair For Girls Jewellery And Kids Fashion](https://garimas.in/blogs/news/the-garimas-christmas-tree-pendant-necklace-and-earrings-set-perfect-festive-flair-for-girls-jewellery-and-kids-fashion): The GARIMAS Christmas Tree Pendant Necklace And Earrings Set: Perfect Festive Flair For Girls Jewellery And Kids Fashion
+    Updated: 2026-12-24T17:00:44Z
+    Author: GARIMAS
+  - [Unwrap Festive Style with the GARIMAS Green Christmas Tree Necklace and Multicolour Stone Earrings Set for Girls Fashion and Jewellery](https://garimas.in/blogs/news/unwrap-festive-style-with-the-garimas-green-christmas-tree-necklace-and-multicolour-stone-earrings-set-for-girls-fashion-and-jewellery): Unwrap Festive Style with the GARIMAS Green Christmas Tree Necklace and Multicolour Stone Earrings Set for Girls Fashion and Jewellery
+    Updated: 2026-12-26T17:00:42Z
     Author: GARIMAS
 
 ## Store Pages
