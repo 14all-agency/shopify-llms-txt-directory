@@ -6,28 +6,28 @@
 - Timezone: America/New_York
 - Created At: 2025-09-11T10:54:23Z
 - Contact Email: neha.kwatra176@gmail.com
-- Updated At: 2026-12-22T00:34:01.646Z
+- Updated At: 2026-12-29T00:39:07.897Z
 
 IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our entire skincare range at Lazy Lizard Skincare. This limited-time  applies automatically at checkout.
 
 ## Products
 
 - [SPF 30 Brightening Lip Balm for Dark Lips | Lazy Lizard](https://lazylizardcare.com/products/luxe-lip-balm-5gm): Fade pigmentation and smoker's lips with our SPF 30 brightening lip balm. Locks in moisture, repairs UV damage, and restores natural lip color. Shop now!
-  Updated: 2026-12-17T19:50:59Z
+  Updated: 2026-12-27T22:28:56Z
   Vendor: LazyLizard-skincare
   Product Type: lip Balm
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Lazy_lizard_-_4.png?v=1788935707
-  Price: ₹175.00 INR
+  Price: ₹165.00 INR
 - [PDRN Barrier Repair Serum India | Lazy Lizard PDRN Serum 30ml](https://lazylizardcare.com/products/pdrn-infused-skin-fuel-serum): Lazy Lizard PDRN Serum with Rose PDRN, Licorice PDRN, Ceramides, Niacinamide & Hyaluronic Acid for hydrated, glowing and healthier-looking skin.
-  Updated: 2026-12-17T19:50:59Z
+  Updated: 2026-12-27T22:28:56Z
   Vendor: LazyLizard-skincare
   Product Type: Serum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Lazy_lizard_-_3_c05b7caf-4d87-49fe-a83e-c7e8304fc2df.png?v=1788935646
   Price: ₹333.00 INR
 - [PDRN Hydrating Face Toner India | Lazy Lizard](https://lazylizardcare.com/products/lazy-twin-fusion-luxe-toner): Refresh and transform your skincare routine with Lazy Lizard Twin Fusion Luxe Toner, a bi-phase toner powered by advanced skincare actives like Rose PDRN, Lactosporin, Niacinamide, Centella Asiatica, Collapant and Rice Water. This unique formula blends science and nature to provide hydration, radiance and skin barrier support
-  Updated: 2026-12-17T19:50:59Z
+  Updated: 2026-12-25T13:47:11Z
   Vendor: LazyLizard-skincare
   Product Type: Face Toner
   Availability: Available
@@ -39,7 +39,7 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
     Availability: Available
     Price: ₹849.00 INR
 - [PDRN Boba Cream for Skin Repair Dark Spots & Anti Aging | Lazy Lizard](https://lazylizardcare.com/products/lazy-lizard-boba-cream-55gm): Fades dark spots, repairs skin barrier & gives 72-hr hydration. Korean PDRN Boba Cream with 10% Niacinamide, Vitamin C & Rice Ferment for glass-skin glow.
-  Updated: 2026-12-21T19:06:26Z
+  Updated: 2026-12-29T00:06:14Z
   Vendor: LazyLizard-skincare
   Product Type: Face cream
   Availability: Available
@@ -51,7 +51,7 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
     Availability: Available
     Price: ₹1,149.00 INR
 - [Lazy Lizard Sip Glow Liposomal Glutathione Effervescent Tablets | Orange Flavour](https://lazylizardcare.com/products/lazy-lizard-sip-glow-liposomal-glutathione-tablets): ✨ Glow From Within, One Sip at a Time Ever wished your skin looked healthier, fresher, and naturally radiant? Turn your daily routine into a refreshing beauty ritual with our delicious orange-flavoured effervescent drink. What Makes Sip Glow So Effective? 🔬 600 mg Liposomal Glutathione Liposomal technology encapsulates glutathione in protective spheres, delivering vastly superior cellular absorption compared to regular pills. 💧 Collagen & Deep Hydration Infused with Vitamin C to activate natural collagen synthesis and Hyaluronic Acid to keep skin supple, plump, and dewy. 🛡️ Super-Antioxidant Shield Astaxanthin, Pomegranate Extract, Zinc, and Vitamins A & E neutralize daily environmental stressors, pollution, and UV exposure. Why You’ll Love It: ✨ 600 mg Liposomal Glutathione 🍊 Zesty Citrus Orange Flavor 💧 Hyaluronic Acid for Bounce 🍎 Astaxanthin & Pomegranate 🌿 Vitamins A, C, E, Beta Carotene & Zinc 🥤 Effervescent – Zero Pill Swallowing 🚫 0g Added Sugar 🥬 100% Vegetarian Formula How to Drink: Drop 1 tablet into a glass of 200 ml chilled or room-temperature water. Watch it fizz and dissolve completely (no stirring needed). Enjoy your refreshing daily beauty drink once a day, or as advised by your  professional.
-  Updated: 2026-12-17T19:51:01Z
+  Updated: 2026-12-25T13:47:10Z
   Vendor: LazyLizard-skincare
   Product Type: Effervescent Tablets
   Availability: Available
@@ -69,7 +69,7 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
     Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/IMG_0564.png?v=1788935647
     Price: ₹870.00 INR
 - [Vegan PDRN Matcha & Ceramides Facewash for Hydrating and Deep Cleansing without Dryness](https://lazylizardcare.com/products/lazy-lizard-aloic-cera-barrier-repair-cleanser): pH-Balanced Barrier Repair Gel-Cream Facewash Best For: Dry, Oily, Combination, Sensitive & Acne-Prone Skin | Texture: Soft, Soap-Free Gel-Cream | Size: 100 ml 💡 Why Your Skin Needs This Facewash The Problem: Harsh foaming cleansers strip away your skin's natural oils—leaving your face feeling tight, dry, red, or extra oily later in the day. Your Everyday Solution: Powered by Vegan PDRN, a 5-Ceramide Complex, and Green Matcha Extract, this pH-5.5 gentle cleanser melts away dirt, excess oil, sunscreen, and city pollution while locking in hydration—leaving your skin soft, calm, and glass-skin fresh after every wash. ✨ Why Your Skin Will Love It 🫧 Deep Yet Non-Drying Cleanse Removes dirt, excess oil, sunscreen & light makeup with zero tightness, dryness, or irritation. 🛡️ 5-Ceramide Barrier Protection Ceramides 1, 2, 3, 4 & 6 II repair and strengthen a weak or damaged skin moisture barrier. 🧬 Cellular Renewal & Bounce Vegan PDRN & Rose Damascena Extract soothe stressed skin and boost a healthy, dewy glow. 🍵 Antioxidant Pollution Calm Green Matcha Extract fights daily pollution damage and calms everyday redness. ⚖️ Skin-Friendly pH 5.5 Protects your skin's natural acid mantle—safe for morning & night use on all skin types. 🌿 Hero Ingredients Inside Vegan PDRN (Sodium DNA) Supports skin repair, healthy elasticity, and a fresh, bouncy glass-skin glow. 5-Ceramide Complex Replenishes essential skin lipids to lock in moisture and stop dry, flaky patches. Green Matcha Extract Rich in soothing antioxidants to calm inflammation and refresh dull, tired skin. Glycerin & N-Acetyl Glucosamine Pulls deep hydration into the skin while gently smoothing rough texture. 💡 How to Use (AM & PM Daily) 1. Lather: Dispense a coin-sized amount onto wet palms and work into a soft, creamy lather. 2. Massage: Gently massage onto a damp face and neck in circular motions for 30–40 seconds. 3. Rinse & Layer: Rinse with lukewarm or cool water, pat dry, and follow with your toner, serum, and moisturizer. ✓ Soap-Free & Non-Drying ✓ pH 5.5 Balanced ✓ 100% Vegan PDRN + 5 Ceramides ✓ Safe for Sensitive & Acne-Prone Skin
-  Updated: 2026-12-17T19:51:02Z
+  Updated: 2026-12-27T22:28:58Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
@@ -151,28 +151,28 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
     Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Gemini_Generated_Image_v3gsbwv3gsbwv3gs.png?v=1788935646
     Price: ₹299.00 INR
 - [Hydrocolloid Acne Pimple Patches (36 Patches) | Lazy Lizard](https://lazylizardcare.com/products/hydrocolloid-acne-pimple-patches): Flatten active pimples overnight without scarring with Lazy Lizard’s 36 Ultra-Thin Hydrocolloid Acne Patches (8mm & 12mm). Waterproof & invisible under makeup.
-  Updated: 2026-12-17T19:50:58Z
+  Updated: 2026-12-27T22:28:57Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Acne_Pimple_patch.png?v=1788935646
   Price: ₹75.00 INR
 - [Overnight Bio-Collagen Real Deep Mask](https://lazylizardcare.com/products/bio-collagen-real-deep-mask): Transform tired, dull skin overnight with the Bio-Collagen Real Deep Mask. Formulated with oligo-hyaluronic acid, low-molecular collagen, and probiotic galactomyces, this hydrogel mask penetrates deeply to boost elasticity, refine enlarged pores, and restore an intense dewy glow while you sleep. 💧 Deep Hydration Oligo-Hyaluronic ✨ Firming & Lift Low-Molecular Collagen 🔬 Pore Minimizing Galactomyces Ferment 🌙 Overnight Care Turns Transparent Key Benefits Visible Ingredient Absorption: Mask gradually turns transparent as active serums absorb completely into the skin. High-Potency Active Complex: Infused with 50,000 ppm Galactomyces, 50,000 ppm Hyaluronic Acid solution, and 50,000 ppm Collagen. Barrier Strengthening: Restores moisture levels and improves skin texture and elasticity. How to Use After cleansing and toning, prepare skin with your regular serum or ampoule. Apply the bottom half of the mask first around the mouth, then align the top half over eyes and forehead. Leave on for 3–4 hours or overnight until the mask becomes completely transparent. Gently remove and pat remaining essence. Net Weight: 34g / 1.19 oz | Single Sheet Hydrogel Mask | Suitable for all skin types.
-  Updated: 2026-12-17T19:50:57Z
+  Updated: 2026-12-27T22:28:52Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/Gemini_Generated_Image_3cs6j73cs6j73cs6.png?v=1788935646
   Price: ₹199.00 INR
 - [Stainless Steel Gua Sha Facial Sculpting Tool](https://lazylizardcare.com/products/stainless-steel-gua-sha-facial-sculpting-tool): Elevate your daily facial massage with our -Grade Stainless Steel Gua Sha. Designed to naturally contour cheekbones, release jaw tension, stimulate lymphatic drainage, and de-puff the face. Unlike traditional jade or quartz, stainless steel is shatterproof, non-porous, and naturally cool to the touch for immediate depuffing results. ❄️ Instant Cooling No Fridge Needed 🛡️ Shatterproof 100% Drop-Safe ✨ Hygienic Non-Porous Steel 📐 Ergonomic Heart Contoured Benefits Facial Sculpting & Jaw Definition: Regular upward gliding strokes lift facial contours and soften fine expression lines. De-Puffing & Circulation: Stimulates lymphatic drainage to drain toxins and relieve morning puffiness. Non-Bacterial & Easy to Sanitize: Completely smooth, non-porous surface prevents product build-up and acne breakouts. How to Use Apply your favourite face oil or serum to provide slip and avoid friction on the skin. Hold the tool flat against the skin at a 15-degree angle. Glide upward and outward along the jawline, cheeks, and forehead. Use the curved cleft for the chin and jawline. Rinse with warm soapy water and wipe dry after every use. Material: 100% -Grade Stainless Steel | Ultra-polished mirror finish.
-  Updated: 2026-12-17T19:51:02Z
+  Updated: 2026-12-25T13:47:11Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0961/4180/3842/files/IMG_1505.png?v=1794981246
   Price: ₹649.00 INR
 - [Pure Cotton Sleep Mask (Grey)](https://lazylizardcare.com/products/pure-silk-sleep-mask-midnight-black): Experience undisturbed, restorative beauty sleep with our Pure Cotton Sleep Mask in Grey. Designed to completely block out ambient light while being gentle on the delicate eye area, it prevents friction, sleep creases, and moisture loss throughout the night. 🌑 100% Blackout Zero Light Leak ✨ Anti-Crease Reduces Wrinkles 💆 Zero Pressure Comfort Eye Fit 🪶 Adjustable Strap Snag-Free Band Why You'll Love It Protects Eye Creams & Serums: Non-absorbent fabric ensures your night skincare stays on your skin, not on your pillow. Deep REM Sleep: Total light blocking triggers melatonin production for faster, deeper sleep. Gentle on Lashes & Skin: Reduces tugging and friction on sensitive under-eye skin and eyelash extensions. Care Instructions Hand wash gently in cold water with mild detergent. Lay flat to air dry in shade. Do not machine tumble dry or bleach. Color: GREY | Includes soft elasticated head strap.
-  Updated: 2026-12-17T19:51:01Z
+  Updated: 2026-12-27T22:28:57Z
   Vendor: LazyLizard-skincare
   Product Type: 
   Availability: Available
@@ -189,41 +189,53 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
 ## Collections
 
 - [Home page](https://lazylizardcare.com/collections/frontpage)
-  Updated: 2026-12-16T18:38:02Z
+  Updated: 2026-12-28T12:15:39Z
   Total Products: 2
-- [Skin Toner](https://lazylizardcare.com/collections/skin-toner)
-  Updated: 2026-12-16T18:38:02Z
+- [Skin Toner](https://lazylizardcare.com/collections/skin-toner): Shop Lazy Lizard Skin Toner featuring Twin Fusion Hydrating Face Toner. Deeply hydrates, preps your skin barrier & restores a fresh, dewy glow.
+  Updated: 2026-12-26T14:31:14Z
+  Total Products: 3
+- [Serum](https://lazylizardcare.com/collections/serum): Shop Lazy Lizard PDRN Glow & Barrier Repair Serum (30ml). Boosts radiance, repairs damaged skin barrier & hydrates deeply for smooth, glass-skin glow.
+  Updated: 2026-12-28T12:15:39Z
   Total Products: 1
-- [Serum](https://lazylizardcare.com/collections/serum)
-  Updated: 2026-12-16T18:38:02Z
+- [MOISTURISING CREAM](https://lazylizardcare.com/collections/moisturising-cream): Shop Lazy Lizard PDRN Glow & Barrier Repair Serum (30ml). Boosts radiance, repairs damaged skin barrier & hydrates deeply for smooth, glass-skin glow.
+  Updated: 2026-12-28T12:15:39Z
   Total Products: 1
-- [MOISTURISING CREAM](https://lazylizardcare.com/collections/moisturising-cream)
-  Updated: 2026-12-16T18:38:02Z
-  Total Products: 1
-- [Lip Balm](https://lazylizardcare.com/collections/lip-balm)
-  Updated: 2026-12-16T18:38:02Z
+- [Lip Care](https://lazylizardcare.com/collections/lip-care): Shop Lazy Lizard Lip Care featuring Brightening Lip Balm SPF 30. Fades dark & smoker's lips, prevents UV damage & locks in moisture with zero white cast.
+  Updated: 2026-12-28T12:15:39Z
   Total Products: 1
 - [Lazy Lizard Products](https://lazylizardcare.com/collections/feature-product-01)
-  Updated: 2026-12-16T18:38:02Z
+  Updated: 2026-12-28T12:15:39Z
   Total Products: 7
 - [Feature Product -02](https://lazylizardcare.com/collections/feature-product-02)
-  Updated: 2026-12-16T18:38:02Z
+  Updated: 2026-12-28T12:15:39Z
   Total Products: 2
-- [Gift Products](https://lazylizardcare.com/collections/gift-products)
-  Updated: 2026-12-16T18:38:02Z
+- [Gift Products](https://lazylizardcare.com/collections/gift-products): Shop curated Lazy Lizard Skincare gift hampers & sets like Glowzilla, Chill Mode On & No Drama Just Glow. Perfect for birthdays, festivals & gifting.
+  Updated: 2026-12-25T14:48:06Z
   Total Products: 8
 - [Mugs](https://lazylizardcare.com/collections/mugs)
-  Updated: 2026-12-16T18:38:02Z
+  Updated: 2026-12-26T14:31:26Z
   Total Products: 1
 - [Skin Care Essentials](https://lazylizardcare.com/collections/skin-care-essentials)
-  Updated: 2026-12-16T18:38:02Z
+  Updated: 2026-12-28T12:15:39Z
   Total Products: 4
 - [Lazy Lizard Products + Skincare essentials](https://lazylizardcare.com/collections/lazy-lizard-products-skincare-essentials)
-  Updated: 2026-12-16T18:38:02Z
+  Updated: 2026-12-28T12:15:39Z
   Total Products: 8
 - [Most loved Collection](https://lazylizardcare.com/collections/most-loved-collection)
-  Updated: 2026-12-16T18:38:02Z
+  Updated: 2026-12-28T12:15:39Z
   Total Products: 10
+- [Cleansers](https://lazylizardcare.com/collections/cleansers): Shop Lazy Lizard Cleansers featuring Vegan PDRN Matcha & Ceramides Facewash. Deeply cleanses, hydrates & protects your skin barrier without dryness.
+  Updated: 2026-12-28T12:15:39Z
+  Total Products: 1
+- [Tools & Mask](https://lazylizardcare.com/collections/tools-mask): Shop Lazy Lizard Tools & Masks featuring the Stainless Steel Gua Sha Sculpting Tool & Pure Silk Sleep Mask. Elevate your self-care & beauty sleep routine.
+  Updated: 2026-12-28T12:15:39Z
+  Total Products: 3
+- [Effervescent](https://lazylizardcare.com/collections/effervescent): Shop Sip Glow Liposomal Glutathione Effervescent Tablets (10 tablets per tube). Drop, fizz & sip for brighter, glowing skin from within every day.
+  Updated: 2026-12-26T14:31:31Z
+  Total Products: 1
+- [Sheet Mask](https://lazylizardcare.com/collections/sheet-mask): Shop Lazy Lizard Bio-Collagen Real Deep Sheet Mask. Deeply hydrates, boosts elasticity, minimizes pores & delivers an instant glass-skin glow.
+  Updated: 2026-12-28T12:15:39Z
+  Total Products: 1
 
 ## Blogs
 
@@ -535,6 +547,9 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
   - [Why Does Your Face Feel Dry After Washing? Choosing a Facewash That Supports Hydration](https://lazylizardcare.com/blogs/news/why-does-your-face-feel-dry-after-washing-choosing-a-facewash-that-supports-hydration)
     Updated: 2026-12-18T22:23:10Z
     Author: NESHVARYA CONSUMER(OPC) PRIVATE LIMITED
+  - [Can a Facewash Actually Help Keep Skin Hydrated?](https://lazylizardcare.com/blogs/news/can-a-facewash-actually-help-keep-skin-hydrated)
+    Updated: 2026-12-25T10:09:09Z
+    Author: NESHVARYA CONSUMER(OPC) PRIVATE LIMITED
 - [Yoga](https://lazylizardcare.com/blogs/yoga)
   - [Solving Common Yoga Injuries and Perfecting Your Practice](https://lazylizardcare.com/blogs/yoga/solving-common-yoga-injuries-and-perfecting-your-practice): Solving Common Yoga Injuries and Perfecting Your Practice
     Updated: 2026-10-09T23:04:29Z
@@ -628,6 +643,8 @@ IMPORTANT: We are currently running a "Buy 1 Get 1 FREE" (BOGO)  across our enti
   Updated: 2026-09-06T00:01:38Z
 - [FIND YOUR ROUTINE](https://lazylizardcare.com/pages/find-your-routine)
   Updated: 2026-10-06T08:45:34Z
+- [Collabs](https://lazylizardcare.com/pages/collab)
+  Updated: 2026-12-24T04:58:01Z
 
 ## Policies
 
