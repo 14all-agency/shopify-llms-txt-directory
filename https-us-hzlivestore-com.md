@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2025-03-17T20:12:10Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-21T01:27:54.873Z
+- Updated At: 2026-12-29T01:20:26.778Z
 
 ## Products
 
@@ -204,7 +204,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/ARENAPOSTER.png?v=1742418909
   Price: $15.00 USD
 - [Sheet Music White Mug](https://us.hzlivestore.com/products/sheet-music-white-mug-zim): 12oz ceramic mug in white, featuring Hans Zimmer sheet music.
-  Updated: 2026-12-19T23:14:06Z
+  Updated: 2026-12-25T15:53:55Z
   Vendor: Hans Zimmer Live
   Product Type: Mug
   Availability: Available
@@ -239,7 +239,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/KOOZIE.png?v=1742418954
   Price: $4.00 USD
 - [Logo Tote Bag](https://us.hzlivestore.com/products/logo-tote-bag-black-zim): 100% cotton tote bag in black
-  Updated: 2026-12-19T23:14:07Z
+  Updated: 2026-12-28T14:14:43Z
   Vendor: Hans Zimmer Live
   Product Type: Tote
   Availability: Available
@@ -253,7 +253,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/HZ_notebook.png?v=1744135068
   Price: $10.00 USD
 - [2025 WOHZ Admat Tour Tee - Black](https://us.hzlivestore.com/products/2025-the-world-of-hans-zimmer-tour-tee): 100% combed cotton t-shirt in black
-  Updated: 2026-12-16T16:59:25Z
+  Updated: 2026-12-28T02:15:46Z
   Vendor: The World of Hans Zimmer
   Product Type: T-Shirt
   Availability: Available
@@ -343,14 +343,14 @@ your agent can transact everywhere.
     Availability: Available
     Price: $70.00 USD
 - [2025 Tour Program](https://us.hzlivestore.com/products/2025-tour-program): 310 × 180 mm tour program
-  Updated: 2026-12-16T16:59:26Z
+  Updated: 2026-12-28T12:18:46Z
   Vendor: The World of Hans Zimmer
   Product Type: Program
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/HZ_BOOK_2025_2.png?v=1756495852
   Price: $15.00 USD
 - [WOHZ Hat](https://us.hzlivestore.com/products/wohz-hat): 100% cotton twill embroidered baseball cap in black with adjustable strap
-  Updated: 2026-12-19T10:25:41Z
+  Updated: 2026-12-28T14:14:47Z
   Vendor: The World of Hans Zimmer
   Product Type: Hat
   Availability: Available
@@ -364,7 +364,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0606/9236/5446/files/WOHZ_0007_165575_1_303918_d.png?v=1755115788
   Price: $20.00 USD
 - [WOHZ Admat Poster](https://us.hzlivestore.com/products/wohz-admat-poster): 11x17" holo-foil poster
-  Updated: 2026-12-16T16:59:28Z
+  Updated: 2026-12-28T12:18:46Z
   Vendor: The World of Hans Zimmer
   Product Type: Poster
   Availability: Available
@@ -374,25 +374,25 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://us.hzlivestore.com/collections/frontpage)
-  Updated: 2026-12-20T12:21:44Z
+  Updated: 2026-12-28T12:23:03Z
   Total Products: 29
 - [HZL Apparel](https://us.hzlivestore.com/collections/apparel)
   Updated: 2026-12-18T12:27:38Z
   Total Products: 5
 - [HZL Accessories](https://us.hzlivestore.com/collections/accessories)
-  Updated: 2026-12-17T12:20:48Z
+  Updated: 2026-12-26T12:26:07Z
   Total Products: 13
 - [All HZL Merch](https://us.hzlivestore.com/collections/all)
-  Updated: 2026-12-18T12:27:38Z
+  Updated: 2026-12-26T12:26:07Z
   Total Products: 18
 - [WOHZ Apparel](https://us.hzlivestore.com/collections/wohz-apparel)
-  Updated: 2026-12-16T16:58:13Z
+  Updated: 2026-12-28T12:23:03Z
   Total Products: 4
 - [WOHZ Accessories](https://us.hzlivestore.com/collections/wohz)
-  Updated: 2026-12-20T12:21:44Z
+  Updated: 2026-12-28T12:23:03Z
   Total Products: 7
 - [All WOHZ Merch](https://us.hzlivestore.com/collections/all-wohz-merch)
-  Updated: 2026-12-20T12:21:44Z
+  Updated: 2026-12-28T12:23:03Z
   Total Products: 11
 
 ## Store Pages
