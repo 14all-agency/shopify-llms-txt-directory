@@ -6,17 +6,17 @@
 - Timezone: America/Santiago
 - Created At: 2026-09-11T04:27:44Z
 - Contact Email: tutiendahomech@gmail.com
-- Updated At: 2026-12-21T00:59:51.215Z
+- Updated At: 2026-12-29T00:47:06.618Z
 
 ## Products
 
-- [Lampara Mata mosquitos e insectos](https://tiendahomech.com/products/lampara-mata-mosquitos-e-insectos): HOMECH · CUIDA DE TI Y DISFRUTA TU HOGAR Más comodidad en tus espacios Lámpara mata insectos $17.990 CLP Precio del producto · Envío calculado al finalizar la compra Para quienes buscan un accesorio eléctrico para el control de insectos voladores en casa. Sistema de luz UV y rejilla eléctrica Alimentación de 220 V Bandeja recolectora extraíble Utiliza solo en lugares permitidos por el fabricante y fuera del alcance de niños y mascotas. No garantiza espacios libres de insectos. Elige tu opción y agrégala al carrito a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; } 🦟 Duerme tranquilo y olvídate de los mosquitos para siempre ¿Cansado de las noches sin dormir por culpa de los mosquitos? ¿Te molestan los insectos mientras cenas, trabajas o disfrutas de tu patio? La Lámpara Eléctrica Mata Mosquitos UV atrae eficazmente mosquitos, moscas y otros insectos voladores mediante su luz ultravioleta, eliminándolos al instante con una descarga eléctrica segura y eficaz. Sin productos químicos, sin olores desagradables y sin necesidad de aerosoles que puedan afectar a tu familia. Ideal para dormitorios, salas de estar, terrazas, quinchos, patios, oficinas y cualquier espacio donde los insectos se conviertan en una molestia. ✅ Beneficios que notarás desde la primera noche Elimina mosquitos e insectos voladores automáticamente. Ayuda a disfrutar de un descanso más tranquilo y sin interrupciones. Funciona tanto en interiores como exteriores. Sin químicos ni repelentes tóxicos. Bajo consumo eléctrico. Fácil limpieza gracias a su bandeja recolectora extraíble. Conexión directa a 220V, lista para usar. 🎯 ¿Por qué la necesitas? Los mosquitos no solo son molestos. Sus picaduras pueden causar irritación, alergias y noches de sueño interrumpido. Si tienes niños, mascotas o simplemente quieres disfrutar de tu hogar sin estar espantando insectos constantemente, esta lámpara es una solución práctica y permanente. Mientras otros métodos requieren recambios, aerosoles o cremas, esta lámpara trabaja por ti las 24 horas del día, protegiendo tus espacios de forma continua. 📦 Especificaciones Tipo: Lámpara Mata Insectos UV Alimentación: 220V Uso: Interior y exterior Sistema: Atracción UV + descarga eléctrica Bandeja recolectora extraíble para fácil limpieza Bajo consumo energético 🌙 Haz que cada noche sea más cómoda Imagina sentarte en tu terraza sin mosquitos rondando o dormir sin despertarte por el zumbido de insectos cerca de tu oído. Instálala, enchúfala y deja que haga el trabajo por ti. Protege tu hogar y disfruta de espacios libres de insectos desde hoy. ✅ Compra Ahora 🔥 Oferta por Tiempo Limitado 🏠 Protege tu Hogar ⏳ Unidades Disponibles Mientras Dure el Stock 🚀 PIDE LA TUYA HOY Y RECÍBELA EN LA PUERTA DE TU CASA
-  Updated: 2026-12-16T23:37:35Z
+- [Lámpara Mata Mosquitos UV 220V | Envío gratis en Chile](https://tiendahomech.com/products/lampara-mata-mosquitos-e-insectos): Lámpara UV con rejilla eléctrica y bandeja extraíble. Sin aerosoles. Envío gratis a todo Chile y pago con Mercado Pago.
+  Updated: 2026-12-27T16:11:38Z
   Vendor: Tienda Homech
   Product Type: Hogar
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0761/1953/9790/files/1770748866D_NQ_NP_2X_633282-MLA96428076820_102025-F.webp?v=1792382261
-  Price: 17.990,00 $ CLP
+  Price: 14.990,00 $ CLP
 - [ALMOHADA PARA ESPALDA Corrector Postura](https://tiendahomech.com/products/almohada-para-espalda-corrector-postura): HOMECH · CUIDA DE TI Y DISFRUTA TU HOGAR Tu silla también puede sentirse más cómoda Cojín de apoyo lumbar $19.990 CLP Precio del producto · Envío calculado al finalizar la compra Añade apoyo a la zona baja de tu espalda durante tus ratos sentado. Malla de ventilación 3D Pieza redonda desmontable Diseño liviano Un accesorio de comodidad para casa, oficina o auto. No sustituye una evaluación ni un tratamiento médico. Elige tu opción y agrégala al carrito 🚗 Si trabajas manejandoTurnos de 8, 10 o 12 horas al volante. Semáforos, tacos, pasajeros y el asiento de siempre, que no se adapta a tu cuerpo. Cuando termina el día, lo último que quieres es seguir pensando en cómo te sentaste. El cojín lumbar de malla 3D se apoya en la zona baja de tu espalda y te da un respaldo firme y ergonómico en el asiento del auto. Su malla de aire abierto es transpirable, algo que se agradece en verano. 🛏️ Si las noches se te hacen largasGiras a la derecha, a la izquierda, acomodas la almohada, vuelves a girar. Una postura cómoda hace diferencia entre un descanso tranquilo y una noche de vueltas. Colócalo bajo la cintura y prueba qué posición te acomoda. La pieza redonda es desmontable, así que tú eliges cuánto apoyo quieres. 💻 Si pasas el día sentadoTeletrabajo, oficina, estudio o largas jornadas frente al computador. Ponlo en tu silla y dale a tu espalda baja un apoyo cómodo mientras trabajas. ✨ Por qué te va a gustar Malla de aire abierto con ventilación 3D, fresca al tacto Apoyo ergonómico y firme Pieza redonda desmontable para ajustarlo a tu gusto Funda de fácil cuidado, lavable en lavadora Liviano: lo llevas del auto a la casa y a la oficina 🧼 Cuidado: lavar a máquina. No usar secadora. 🎁 También es un buen regalo para papá, mamá, abuelos o ese amigo que maneja todo el día. ℹ️ Producto de comodidad y bienestar. No es un producto médico. Si tienes alguna condición de salud, consulta a un profesional. 🚚 Envío a todo Chile ❓ Preguntas frecuentes ¿Sirve para dormir?Muchas personas lo usan bajo la cintura al acostarse. Cada cuerpo es distinto, así que te recomendamos probar la posición que te acomode más. ¿Se puede usar en el auto?Sí, se coloca entre tu espalda baja y el respaldo del asiento. ¿Cómo se lava?En lavadora. No usar secadora. ¿Qué pasa si llega dañado o diferente?Escríbenos con una foto y lo resolvemos. 🚚 Envío a todo Chile👉 Pídelo hoy
   Updated: 2026-12-16T23:37:36Z
   Vendor: Tienda Homech
@@ -64,6 +64,66 @@
   - [XL](https://tiendahomech.com/products/pack-x2-rodilleras-compresion-tejidas?variant=45779878412366)
     Availability: Available
     Price: 14.990,00 $ CLP
+- [Pack x2 Mallas Antimosquitos para Puerta | Envío gratis](https://tiendahomech.com/products/malla-de-puerta-anti-mosquitos): 2 cortinas antimosquitos magnéticas por $14.990. Deja entrar el aire con la puerta abierta. Envío gratis a todo Chile.
+  Updated: 2026-12-27T16:44:39Z
+  Vendor: Tienda Homech
+  Product Type: Otro
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/1953/9790/files/1715622990MM002-1.png?v=1798346675
+  Price: 14.990,00 $ CLP
+- [Escurridor de platos 3 niveles](https://tiendahomech.com/products/escurridor-de-platos-3-niveles): Más orden para tu cocina. Más espacio para tu día a día. Después de cocinar y disfrutar tus comidas, dale a cada pieza su lugar. El escurridor de platos de 3 niveles te permite organizar platos, tazones y vasos mientras se secan, aprovechando el espacio vertical de tu mesón. ¿Por qué elegir este escurridor? Aprovecha el espacio hacia arriba: sus 3 niveles te ayudan a distribuir la vajilla sin extenderla por todo el mesón. Todo más ordenado: reúne platos, tazones y vasos en un solo lugar y tenlos a mano cuando los necesites. Agua recogida, no esparcida: incluye bandejas individuales para recoger el agua que escurre de la vajilla. Una rutina más práctica: lava, acomoda y deja secar cada pieza en su lugar. Del desorden después de comer a una cocina más organizada Imagina terminar de lavar y ver tu vajilla distribuida por niveles, en lugar de ocupar distintos rincones del mesón. Una solución sencilla para mantener el área de lavado ordenada y aprovechar mejor tu cocina. Conoce los detalles antes de comprar Distribución: 3 niveles. Uso: escurrir y organizar platos, tazones y vasos. Incluye: bandejas individuales recolectoras de agua. Medidas informadas: 59 × 23,2 × 42/53 cm. Comprueba el espacio disponible en tu mesón antes de comprar. Dale a tu vajilla un lugar y a tu cocina más orden Agrega tu escurridor de 3 niveles al carrito y empieza a organizar mejor tu espacio de lavado.
+  Updated: 2026-12-27T18:26:27Z
+  Vendor: Flashdrop
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/1953/9790/files/2a71fbdb-65ff-4f35-b239-54fa45031c1a.png?v=1798352453
+  Price: 29.990,00 $ CLP
+- [Cubo de basura multicapa para cocina con tapa](https://tiendahomech.com/products/cubo-de-basura-multicapa-para-cocina-con-tapa): ¡Optimiza tu cocina con este práctico basurero vertical! Además de gestionar tus residuos, cuenta con dos repisas extra para organizar tus productos de limpieza o alimentos, todo en un diseño compacto y fácil de mover gracias a sus ruedas. Es la solución ideal para aprovechar espacios pequeños y mantener todo en orden.
+  Updated: 2026-12-27T11:38:24Z
+  Vendor: Flashdrop
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/1953/9790/files/aa40112e-321d-4593-88ae-ea7c2cd096a0.png?v=1798370892
+  Price: 24.990,00 $ CLP
+- [Pistola para Pintar Inalámbrica 21V con 2 Baterías | Homech](https://tiendahomech.com/products/pistola-pulverizadora-pintura-inalambrica-21v): Pinta paredes, muebles y rejas sin cables. Incluye 2 baterías. $39.990, envío a domicilio y pagas al recibir.
+  Updated: 2026-12-28T11:50:26Z
+  Vendor: Tienda Homech
+  Product Type: Hogar
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/1953/9790/files/pistola-pulverizador-airless-electrica-6.png?v=1798415317
+  Price: 39.990,00 $ CLP
+- [Grifo Articulado Giratorio para Lavamanos y Lavaplatos](https://tiendahomech.com/products/grifo-articulado-giratorio): ¿Cansado de salpicar todo y no alcanzar los rincones? Lleva el agua justo donde la necesitas y renueva tu lavamanos o lavaplatos. Brazo y cabezal giratorios 2 tipos de salida: chorro y ducha Una sola palanca para agua fría y caliente Incluye 2 mangueras de 60 cm Detalles Altura: 34 cm · Base: 5 cm Peso: 1 kg Garantía Garantía legal de 6 meses ante fallas de fábrica: puedes elegir cambio, reparación o devolución del dinero. ⏰ No sigas peleando con tu llave antigua. ¡Pídelo hoy! 🔒 Pago seguro con Mercado Pago · 🚚 Envío gratis a domicilio
+  Updated: 2026-12-28T12:52:46Z
+  Vendor: Tienda Homech
+  Product Type: Hogar
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/1953/9790/files/grifo-lavamano-lava-plato-1.jpg?v=1798419005
+  Price: 19.990,00 $ CLP
+- [Set de Baño 3 Piezas Secado Rápido y Absorbente](https://tiendahomech.com/products/set-bano-3-piezas-secado-rapido): ¿Piso mojado cada vez que sales de la ducha? Este set ayuda a absorber el agua y renueva tu baño en segundos. Incluye 3 piezas Alfombra rectangular para la ducha o lavamanos Alfombra con forma para la base del WC Cubierta para la tapa del WC Por qué te conviene Absorbente y de secado rápido Diseño Morandi a juego, elegante y moderno Peso: 3 kg. Pantuflas, toalla y accesorios de las fotos no incluidos. Garantía legal de 3 meses ante fallas de fábrica. 🔒 Pago seguro con Mercado Pago · 🚚 Envío gratis a todo chile
+  Updated: 2026-12-28T13:30:32Z
+  Vendor: Tienda Homech
+  Product Type: Hogar
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/1953/9790/files/set-de-bano-secado-rapido-y-absorbente-agua-10.jpg?v=1798420983
+  - [Burdeo](https://tiendahomech.com/products/set-bano-3-piezas-secado-rapido?variant=46157757579342)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0761/1953/9790/files/set-de-bano-secado-rapido-y-absorbente-agua-10.jpg?v=1798420983
+    Price: 24.990,00 $ CLP
+  - [Café](https://tiendahomech.com/products/set-bano-3-piezas-secado-rapido?variant=46157757644878)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0761/1953/9790/files/set-de-bano-secado-rapido-y-absorbente-agua-7.jpg?v=1798421066
+    Price: 24.990,00 $ CLP
+  - [Verde oscuro](https://tiendahomech.com/products/set-bano-3-piezas-secado-rapido?variant=46157757677646)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0761/1953/9790/files/set-de-bano-secado-rapido-y-absorbente-agua-6.jpg?v=1798421584
+    Price: 24.990,00 $ CLP
+- [Aspiradora Antiácaros para Colchones y Sofás](https://tiendahomech.com/products/aspiradora-antiacaros-colchones): Duermes cada noche sobre algo que no ves. Los ácaros del polvo viven en colchones, almohadas y sofás, y sus desechos pueden causar estornudos, congestión y otras molestias en personas alérgicas. Esta aspiradora portátil te ayuda a retirar polvo, pelos y suciedad de tus textiles. Para colchones, sofás y textiles Depósito transparente y lavable: ves lo que recoge Medidas: 35 x 40 cm · Peso: 2 kg Para un mejor control de los ácaros, combínala con el lavado semanal de la ropa de cama en agua caliente. No reemplaza un tratamiento médico. Compra tranquilo en Tienda Homech Pago seguro con Mercado Pago Envío a todo Chile incluido Garantía 3 meses ante fallas
+  Updated: 2026-12-28T14:19:29Z
+  Vendor: Tienda Homech
+  Product Type: Hogar
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0761/1953/9790/files/eliminador-de-acaros-para-hogar-1.png?v=1798424080
+  Price: 23.990,00 $ CLP
 
 ## Collections
 
@@ -74,8 +134,8 @@
   Updated: 2026-12-16T21:34:06Z
   Total Products: 0
 - [Hogar](https://tiendahomech.com/collections/hogar-y-cocina): a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; } Productos prácticos para facilitar las tareas diarias del hogar y mejorar tu comodidad.
-  Updated: 2026-12-16T21:34:06Z
-  Total Products: 4
+  Updated: 2026-12-28T02:21:06Z
+  Total Products: 10
 - [Accesorios Tech](https://tiendahomech.com/collections/accesorios-tech): Audífonos, relojes y gadgets para tu día a día.”
   Updated: 2026-12-16T21:34:06Z
   Total Products: 0
@@ -86,8 +146,8 @@
   Updated: 2026-12-16T21:34:06Z
   Total Products: 3
 - [Hogar y Deporte](https://tiendahomech.com/collections/hogar-y-deporte)
-  Updated: 2026-12-16T21:34:07Z
-  Total Products: 7
+  Updated: 2026-12-27T11:58:47Z
+  Total Products: 8
 - [Deporte](https://tiendahomech.com/collections/deporte)
   Updated: 2026-12-16T21:34:07Z
   Total Products: 3
@@ -118,7 +178,7 @@
 ## Policies
 
 - [Privacy Policy](https://tiendahomech.com/policies/privacy-policy)
-  Updated: 2026-12-15T22:16:59Z
+  Updated: 2026-12-27T04:05:26Z
 - [Shipping Policy](https://tiendahomech.com/policies/shipping-policy)
   Updated: 2026-10-27T23:05:07Z
 - [Refund Policy](https://tiendahomech.com/policies/refund-policy)
