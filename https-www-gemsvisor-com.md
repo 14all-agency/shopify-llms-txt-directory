@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2024-02-24T17:17:41Z
 - Contact Email: shfgemspk@gmail.com
-- Updated At: 2026-12-22T01:01:34.289Z
+- Updated At: 2026-12-29T01:22:50.263Z
 
 ## Products
 
@@ -255,7 +255,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/IMG_4301.jpg?v=1712228468
   Price: $225.00 USD
 - [53 carats Morganite fo Faceting| Facet Rough Gemstones](https://www.gemsvisor.com/products/morganite): Check out our beautiful morganite parcel for faceting. Its total weight is 53 carats. This parcel have total number of 10 pieces. The raw loose crystals have different sizes like 2.4 upto 14.8 carats having options for different cutting designs. This parcel is ideal for individuals looking for a small parcel for cutting and collection. Product Details : Origin: Madagascar Gemstone Type: morganite Weight: 53 carats Sizes Available: 2.4 to 14.8 carats Color: Pink , Peach and Orange pink Quality: SI to VS : Non Uses of Morganite: This morganite can be faceted it into different shapes. These shapes can be oval, emerald, round shape or what you want. Beautiful and unique jewellery with natural raw crystals which is very famous now a days can be made through this gemstone. Gemstones lovers and ehnthusiastics can add them into their natural gems collection. Feng Shui uses morganite to attract Morganite is November Birthstone.
-  Updated: 2026-12-16T16:40:33Z
+  Updated: 2026-12-23T22:32:59Z
   Vendor: New-GemsVisor
   Product Type: Morganite
   Availability: Available
@@ -409,7 +409,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/A3C018F9-C715-4405-93E4-AD6881180D82.jpg?v=1772441384
   Price: $435.00 USD
 - [400 Carats Natural Crystals of Aquamarine Rough Gemstones](https://www.gemsvisor.com/products/80-carats-natural-crystals-of-aquamarine-rough-gemstones): This is very nice parcel of 400 carats of rough aquamarine crystals. Most of the crystals have natural hexagonal shape. They are beautiful and have good color of aqua blue. Product Features: Stone: Aquamarine (Blue Beryl) Total Weight: 400 carats : Non Origin: Skrdu - Pakistan Family: Beryl Clarity: SI , VS and Semi-Transparent These beautiful raw crystals source from the mines of Shiger valley skrdu Pakistan. These are best for pendants and cabochon . Shop now and grab the beautiful raw crystals.
-  Updated: 2026-12-16T16:40:40Z
+  Updated: 2026-12-23T22:33:00Z
   Vendor: GemsVisor
   Product Type: Aquamarine
   Availability: Available
@@ -563,7 +563,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/IMG-0747.jpg?v=1772052638
   Price: $950.00 USD
 - [60.25  Carat Loose Natural Nesha Puri Turquoise  Stone.](https://www.gemsvisor.com/products/natural-nesha-puri-tourquise): 60.25 Carat Loose Natural Nesha Puri Turquoise from Iran. Key Features Of Loose Natural Neesha Puri Turquoise. Stone: ___________ TorquiseWeight:___________ 60.25 caratShape:___________ Oval Sizes: ____________22.75ct , 8.75ct , 7.55ct , 6.70ct ,7.45ct , 7.10ctPieces: ____________ 6Demension: ____________ 22.75mmx16.83mm , 26.29mmx8.41mm , 21.03mmx 8.55mm , 17.89mmx9.78mm , 16.13mmx9.46mm , 16.22mmx10.30mmColors: ____________ BlueTreatment:__________ NoOrigin:_______________ Iran
-  Updated: 2026-12-16T16:40:46Z
+  Updated: 2026-12-23T22:33:04Z
   Vendor: GemsVisor
   Product Type: Nesha Puri Tourques Stone
   Availability: Available
@@ -577,28 +577,28 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/tuqoise.jpg?v=1772052772
   Price: $280.00 USD
 - [7.5 carat Turquoise Cabochon](https://www.gemsvisor.com/products/tourquise-1): 7.5 Carat Tourquise Stone from Iran Key Features Of Tourquise Loose Stone. Total weight:- ___________7.50ct Dimensions:- ___________16.10mmx11.48Color:__________________ Sea BlueTreatment:_____________ No Origin:_________________ Iran
-  Updated: 2026-12-16T16:40:47Z
+  Updated: 2026-12-23T22:33:07Z
   Vendor: GemsVisor
   Product Type: Nesha Puri Tourques Stone
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/turquoise_jewelry_near_me.jpg?v=1772052906
   Price: $150.00 USD
 - [38.10 Carat Iran Turquoise Cab For Jewelry](https://www.gemsvisor.com/products/tourquise-2): 38.10 Carat Turquoise Stone From Iran. Key Features Of Turquoise Loose Stones. Total weight :_________________38.10ct Per piece weight:-___________ 15.55ct , 15.60ct , 7.15ctcolor:_________________________ Sea Blue :___________________ No Origin:_______________________ Iran The total weight of the gemstones is 38.When translating this into their respective local languages the pictorials used for translating are:. 10 ct, its price as individual pieces is 15. 55 ct, 15. 60 ct, and 7. 15 ct. Each gemstone has a beautiful sea blue color that creates a glittering effect. These stones are untreated which in other words mean that they are in their raw form. They emerge from Iran that has a diverse geology prospect.
-  Updated: 2026-12-16T16:40:48Z
+  Updated: 2026-12-23T22:33:06Z
   Vendor: GemsVisor
   Product Type: Nesha Puri Tourques Stone
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/FEDBCDCE-CB23-4510-B3B0-33996A9F13CA.jpg?v=1772053057
   Price: $250.00 USD
 - [4.25 Carat Natural Nesha Puri Irani Turquoise Cabochon](https://www.gemsvisor.com/products/tourquise-3): 4.25 Carat Turquoise Stone From Iran. Key Features Of Turquoise Loose stone. Total weight:-______________ 4.25ct Dimensions:________________ 13.95mmx9.73mmColor:________________________ Sea BlueTreatment:__________________ NoORigin:______________________ Iran The total weight of this turquoise stone is 4. 25 ct and dimensions of 13 nowadays seem quite stunned by the brilliant span of technology of the wrist-worn beauty. 95 mm x 9. 73 mm. It naturally glows sea blue colour which makes its natural formation more beautiful. It also means that this stone has not been subjected to treatments of any sort, makes it real and as acquired from the natural state. From the Middle East with an emphasis on Iran, it symbolizes the geological history of the region. This turquoise is naturally beautiful and can be considered excellent for both lovers of collecting and lovers of jewelry.
-  Updated: 2026-12-16T16:40:48Z
+  Updated: 2026-12-23T22:33:08Z
   Vendor: GemsVisor
   Product Type: Nesha Puri Tourques Stone
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/IMG-0796.jpg?v=1772053181
   Price: $165.00 USD
 - [2 Piece Turquoise Cab](https://www.gemsvisor.com/products/tourquise-4): Turquoise Stone From Iran . Key Features Of Turquise Loose stone.Total weight:-______________ Dimensions:________________ Color:________________________ Sea BlueTreatment:__________________ NoORigin:______________________ Iran
-  Updated: 2026-12-16T16:40:48Z
+  Updated: 2026-12-23T22:33:09Z
   Vendor: GemsVisor
   Product Type: Nesha Puri Tourques Stone
   Availability: Available
@@ -674,7 +674,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/rough_emerald_stone.jpg?v=1738161725
   Price: $7,500.00 USD
 - [Raw Epidote Crystals For ](https://www.gemsvisor.com/products/raw-epidote-crystals-for-): Discover the allure of this exceptional epidote crystal from Baluchistan, Pakistan. This natural Crystals boasts a striking terminated fadden green color with a distinct step formation structure, showcasing its fine quality and beauty. Dimensions: 2.84 x 21 x 19.76 x 11.21 cm (L x W) Weight: 25.26 grams Size: Cabinet Size : None Condition: Pristine, damage-free Origin: Bajour Agency, Pakistan Add this remarkable piece to your collection and experience the unique charm of untreated, high-quality epidote.
-  Updated: 2026-12-16T16:40:52Z
+  Updated: 2026-12-23T12:13:07Z
   Vendor: GemsVisor
   Product Type: epidote crystals
   Availability: Available
@@ -856,14 +856,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/pink_spodumene.jpg?v=1772055408
   Price: $250.00 USD
 - [Loose Natural Nesha Puri Turquoise Stone Cabochons](https://www.gemsvisor.com/products/loose-natural-nesha-puri-turquoise-stone-cabochon): This Package of Natural turquoise cabochons 34.15carats with 11 pieces from Iran Key Features Of Loose Natural Neesha Puri Turquoise Stone: ___________ TorquiseWeight:___________ 34.15 caratShape:___________ Oval Sizes: ____________1.65ct to 7.60ct Pieces: ____________ 11Colors: ____________ BlueTreatment:__________ NoOrigin:_______________ Iran
-  Updated: 2026-12-16T16:40:59Z
+  Updated: 2026-12-23T23:56:41Z
   Vendor: GemsVisor
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/dry_creek_turquoise_cabochons.jpg?v=1772055450
   Price: $350.00 USD
 - [Stabilised Turquoise Cabochons](https://www.gemsvisor.com/products/stabilised-turquoise-cabochon): Key Features Of Loose Stabilised Turquoise. Stone: ___________ TorquiseShape:___________ Oval Sizes: ____________9ct to 21ct Pieces: ____________ 7Colors: ____________ BlueTreatment:__________ StabilisedOrigin:_______________ Iran
-  Updated: 2026-12-16T16:41:00Z
+  Updated: 2026-12-23T22:33:03Z
   Vendor: GemsVisor
   Product Type: turquoise
   Availability: Available
@@ -884,7 +884,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/98B234BD-15C5-4ADC-BABF-4BB30F80B927_f2957d63-a61f-4282-a151-977c758c5c6b.jpg?v=1736100666
   Price: $185.00 USD
 - [Rare Yellow Sphene (Titanite) Rough Crystals for Cutting](https://www.gemsvisor.com/products/rare-yellow-sphene-titanite-rough-crystals-for-cutting): This is Parcel of rare untreated yellow sphene titanite originated from FATA-Pakistan. Total Weight: 24 Carats Total Pieces: 14 Size Range: Under 1 to 4.75 carats Clarity: SI to VS : None Origin: Fata, Pakistan
-  Updated: 2026-12-16T16:41:01Z
+  Updated: 2026-12-23T23:56:43Z
   Vendor: GemsVisor
   Product Type: Sphene
   Availability: Available
@@ -919,14 +919,14 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/A72C1ADA-C3A1-4E3E-954B-E1F7226A231A.jpg?v=1736440257
   Price: $250.00 USD
 - [HERKIMAR DIAMOND QUARTZ RAW STONE](https://www.gemsvisor.com/products/herkimar-diamond-quartz-raw-stones): This is package of 1000 grams.natural good quality herkimer diamond quartz raw stone. The herkimer diamond quartz has beautiful natural brilliance and color. Many of the stones are well-formed. The parcel has agood of clarity levels: some pieces are eye-clean, some have small inclusions. Main Features of Raw Stone Katlang Topaz: * Gemstone Name: herkimer diamond quartz * Total Weight: 1000 grams * Weight Per Piece: under 1gram* Clarity: Si to vs With Eye clean* Color: white* Shape: Rough* : natural * Origin: Baluchistan .
-  Updated: 2026-12-16T16:41:02Z
+  Updated: 2026-12-23T23:56:39Z
   Vendor: GemsVisor
   Product Type: Quartz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/herkimer_diamond_deutsch.jpg?v=1740761912
   Price: $985.00 USD
 - [LOOSE YELLOW SPHENE CUT STONE TRIANGULAR SHAPE](https://www.gemsvisor.com/products/loose-yellow-sphene-cut-stone-triangular): This is package of 5 piece and 2.9carats in triangular shape loose sphene. Material: Sphene Total Weight: 2.9carats Size: 1.2ct to 1.6ct : No Origin: Fata Pakistan Type: monoclinic system Shape: triangular Color: yellow Clarity: si to vvs Available Quantity: 1000 carats (available upon request)
-  Updated: 2026-12-16T16:41:02Z
+  Updated: 2026-12-23T23:56:42Z
   Vendor: GemsVisor
   Product Type: Sphene
   Availability: Available
@@ -1017,7 +1017,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/aquamarine_stud_earrings.jpg?v=1748530831
   Price: $215.00 USD
 - [FACET GRADE ROUGH TOURMALINE CRYSTAL- GREEN GEMSTONE](https://www.gemsvisor.com/products/facet-grade-rough-tourmaline-crystal-green-gemstones): Grad this 16 carat facet grade rough tourmaline stone for faceting your art. This big size is good opportunity to the single stone cutters and lapidary artists. This Tourmaline is Sourced from the region of Afghanistan. Its indicolite green color is very appealing and loving in gemstones industry. One can set this crystal in a pendent without touching its natural beauty. Buy now and enjoy the beauty of this natural tourmaline indicolite color 16 Carats Indicolite Facet Grade Raw Tourmaline for Cutting or Seating as Raw in Jewlery. Product Key Features:- Stone Name : Tourmaline Stone Weight: 16 carats Color: Indicolite : Non Clarity: Vs to VVS Origin: Afghanistan
-  Updated: 2026-12-16T16:41:06Z
+  Updated: 2026-12-24T22:41:04Z
   Vendor: GemsVisor
   Product Type: Tourmaline
   Availability: Available
@@ -1087,7 +1087,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/labradorite_crystal.jpg?v=1749910100
   Price: $850.00 USD
 - [500 GRAMS NATURAL TANZANITE RAW STONE || LAPIDARY](https://www.gemsvisor.com/products/natural-rough-tanzanite-gemstone): This is 500 grams natural tanzanite raw gemstone. This is cabs grade material. you can use for cabochons and for carving or beadings. This Tanzanite comes from Tanzania. DETAILS OF TANZANITE RAW STONE: Stone: Tanzanite Sizes: under gram to 5gram Colors: purplish blue , light purplish blue : heated Origin: Tanzania
-  Updated: 2026-12-16T16:41:09Z
+  Updated: 2026-12-24T22:41:10Z
   Vendor: GemsVisor
   Product Type: Tanzanite
   Availability: Available
@@ -1101,7 +1101,7 @@
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/Swat_Emerald_Jewelry.jpg?v=1750865474
   Price: $4,500.00 USD
 - [NATURAL MOONSTONE CABOCHONS  | MOONSTONE CABOCHONE](https://www.gemsvisor.com/products/natural-moonstone-cabochons): Fantastic moonstone cabochon parcel. These are great moonstone cabochons with blue fire in bulk. Details About Moonstone 100 to 1000 carats is the quantity. White is one colour. Nice fire. Dimensions 10 mm to 30 mm or more Quality: There are some that are opaque. Some are clear. Clarity opaque with a hint of transparency
-  Updated: 2026-12-16T16:41:09Z
+  Updated: 2026-12-23T04:20:47Z
   Vendor: GemsVisor
   Product Type: Moonstone
   Availability: Available
@@ -1235,77 +1235,77 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/genuine_raw_aquamarine.jpg?v=1772057853
   Price: $750.00 USD
 - [Raw Chrysoberyl Gemstones for Faceting and Cutting - 500grams](https://www.gemsvisor.com/products/raw-chrysoberyl-gemstones-for-faceting-and-cutting-500grams): Explore the beauty of 500 grams Natural Chrysoberyl for faceting and Lapidary . Details of Product :- Stone: Natural Chrysoberyl Total Weight: 500 grams - 2500 carats Sizes: Average size is under 1 to 5 carats Color: color from yellow to green, red , orange Clarity: Si to VVS : No Origin: Madagascar- Africa Uv Reactive: Yes it change its color under uv light
-  Updated: 2026-12-16T16:41:15Z
+  Updated: 2026-12-23T12:13:09Z
   Vendor: GemsVisor
   Product Type: Crysoberyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/beautiful_chrysoberyl.jpg?v=1740419798
   Price: $1,550.00 USD
 - [60 Carat Rough Emerald From Swat](https://www.gemsvisor.com/products/60-carat-rough-emerald-from-swat): Product Discriptions:- This small unprocessed green emerald batch is suitable for faceting purposes. The rough stones originate from Pakistan as natural and untreated crystals. The Feautures Is Product Given Below. Stone Name___________________ EmeraldTotal Weight __________________ 60 Carat Sizes__________________________ under Carat upto 6 carat Treatmen_____________________ NoOrigin_________________________ Swat PakistanColour ________________________ Rich Green
-  Updated: 2026-12-16T16:41:15Z
+  Updated: 2026-12-23T23:56:44Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/emerald_unpolished_stone.jpg?v=1748513857
   Price: $2,200.00 USD
 - [54.40 Carat Rough Swat Emerald](https://www.gemsvisor.com/products/54-40-carat-rough-swat-emerald): Acquire this minimal selection of uncut green emeralds that functions ideally for faceting purposes. These rough stones originate from Pakistan in their natural state without any . Key Features Of Rough Swat Emerald. Stone Name________________________ EmeraldStone Weight_______________________ 54.40 Carat Sizes _______________________________ 2 Carat Upto 6 CaratTreatment__________________________ NoOrigin ______________________________ Swat Pakistan
-  Updated: 2026-12-16T16:41:16Z
+  Updated: 2026-12-23T23:56:44Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/rough_raw_emerald.jpg?v=1748452977
   Price: $2,750.00 USD
 - [120 Carat Rough Swat Emerald](https://www.gemsvisor.com/products/120-carat-rough-swat-emerald): You can acquire a 120 Carat uncut green emerald fragment meant for faceting uses. The stones originate from Pakistan as natural untreated crystalline rocks which suppliers obtain directly. Key Features Of Rough Emerald. Stone Name ________________________ EmeraldSizes________________________________ Under Carat upto 7 carat Colour_______________________________ Rich GreenOrigin _______________________________ Swat PakistanTreatmen____________________________ no
-  Updated: 2026-12-16T16:41:16Z
+  Updated: 2026-12-23T04:20:28Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/rough_natural_emerald.jpg?v=1748446855
   Price: $3,500.00 USD
 - [25 Carat Good Quality Swat Emerald](https://www.gemsvisor.com/products/25-carat-good-quality-swat-emerald): Buy the 25 Carat parcel of uncut green emeralds suitable for faceting. Rough stones hailing from Pakistan arrive at the location naturally untreated and unaltered. Key Features Of Rough Emerald. Stone Name____________________ EmeraldTotal Weight____________________ 25 CaratSizes ___________________________ 4 carat upto 6.70 CaratTreatmen________________________ NoColour___________________________ Green
-  Updated: 2026-12-16T16:41:16Z
+  Updated: 2026-12-23T23:56:45Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/unpolished_emeralds.jpg?v=1748446598
   Price: $900.00 USD
 - [60 Carat Rough Emerald For Cutting](https://www.gemsvisor.com/products/60-carat-rough-emerald-for-cutting): Acquire this 60 Carat uncut green emerald parcel which is suitable for faceting purposes. The rough stone crystals come from Pakistan and function as natural untreated geological crystals. Key Features Of Rough Emerald. Stone Name____________________ EmeraldTotal Weight____________________ 60 CaratSizes ___________________________ under carat upto 7 caratTreatment_______________________ NoColour __________________________ Rich Green
-  Updated: 2026-12-16T16:41:17Z
+  Updated: 2026-12-23T23:56:45Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/green_emerald_raw_stone.jpg?v=1748370890
   Price: $2,500.00 USD
 - [87 Carat Rough Swat Emerald](https://www.gemsvisor.com/products/87-carat-rough-swat-emerald): You can acquire a 87 Carat uncut parcel of green emerald crystal material which is ideal for craftsmanship. The natural untreated crystals originate from Pakistan's mines to provide these rough stones. Key Features Of Rough Swat Emerald. Stone Name ____________________ EmeraldTotal Weight ____________________ 87 CaratSizes ___________________________ under Carat Upto 8 CaratColour _________________________ Rich Green Treatment______________________ No
-  Updated: 2026-12-16T16:41:17Z
+  Updated: 2026-12-24T22:41:06Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/green_emerald_raw.jpg?v=1748517714
   Price: $3,000.00 USD
 - [300 Carat Rough Emerald For Cutting](https://www.gemsvisor.com/products/300-carat-rough-emerald-for-cutting): A 300 Carat raw gemstone green emerald collection can be purchased for faceting purposes. The stone supplier acquires these rough stones directly from Pakistan where they appear as untreated natural crystals. Key Features Of Rough Emerald Stone Name _____________________ Emerald Total Weight______________________ 300 CaratSizes ____________________________ under carat upto 5 CaratColour___________________________ Rich GreenTreatment______________________ NoOrigin___________________________ Swat Pakistan
-  Updated: 2026-12-16T16:41:17Z
+  Updated: 2026-12-23T04:20:30Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/emerald_unpolished.jpg?v=1748370662
   Price: $6,000.00 USD
 - [50 Carat Swat Rough Emerald](https://www.gemsvisor.com/products/50-carat-swat-rough-emerald): The 50 Carat uncut green emeralds can be purchased as a parcel that works best for faceting. Natural and untreated crystalline stones from Pakistan serve as the origin of these rough stones. Key Features Of Swat Emerald. Stone Name _______________________ EmeraldTotal Weight_______________________ 50Sizes _____________________________ 3 carat upto 10 caratTreatment_________________________ NoColour ____________________________ Rich Green
-  Updated: 2026-12-16T16:41:17Z
+  Updated: 2026-12-23T22:33:10Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/natural_rough_emerald_stone_jewlery.jpg?v=1748370215
   Price: $2,400.00 USD
 - [40 Carat Rough Emerald For Cutting](https://www.gemsvisor.com/products/40-carat-rough-emerald-for-cutting): You can acquire this 40 Carat uncut green emerald collection which serves as an ideal material for faceting purposes. All rough stones originate from Pakistan as untreated natural crystals. Key Features Of Rough Emeralds. Stone Name _______________________ EmeraldTotal Weight_______________________ 400 CaratSizes ______________________________ under carat upto 7 carat Colour_____________________________ Rich GreenTreatment__________________________ NoOrigin ______________________________ Swat
-  Updated: 2026-12-16T16:41:18Z
+  Updated: 2026-12-23T22:33:11Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/emerald_eternity_band.jpg?v=1748369904
   Price: $1,200.00 USD
 - [400 Carat Rough Emerald for Cutting](https://www.gemsvisor.com/products/400-carat-rough-emerald-for-cutting): You can acquire a remarkable hexagonal-shaped 400 Carat Rough Emerald suitable for producing gems ranging from less than under carat to 7 carats. Professional jewelers select this emerald because it shows strong potential for ideal cutting methods that create breathtaking designs. Key Features Of Rough Emeralds. Stone Name _______________________ EmeraldTotal Weight_______________________ 400 CaratSizes ______________________________ under carat upto 7 carat Colour_____________________________ Rich GreenTreatment__________________________ NoOrigin ______________________________ Swat
-  Updated: 2026-12-16T16:41:18Z
+  Updated: 2026-12-23T22:33:12Z
   Vendor: GemsVisor
   Product Type: Emerald
   Availability: Available
@@ -1396,7 +1396,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/prasiolite_amethyst.jpg?v=1772058107
   Price: $165.00 USD
 - [12 Carat Oval Shape Green Prasiolite Gemstone | Natural Loose Gemstones Wholesale](https://www.gemsvisor.com/products/12carat-prasiolite-loose-stone): Check out this beautiful 12-carat cut stone of prasiolite gemstone. The origin is Brazil. This is an untreated natural gemstone. Details About Gemstone Stone Name: Prasiolite (form of Quartz) Carat Weight: 12 carats Dimension: 12.98 x 17.63 mm Cut: Outstanding oval checkerboard cut Color: Green Clarity: Eye Clean Type: Natural Quartz Origin: Brazil Prasiolite: What is it? Prasiolite, a rare green quartz variant, gets its name from the Greek word "prason," which means leek, and alludes to its soft green color. Prasiolite is distinguished from amethyst by its delicate, supernatural hue, which ranges from pale mint to a darker, forest green. The majority of prasiolite available on the market is Brazilian heat-treated amethyst, yet this alteration brings out the stone's inherent beauty and creates a one-of-a-kind gem that exudes grace, balance, and freshness. What is Prasiolite? Iron compounds in prasiolite, a naturally occurring or heat-treated variation of quartz, give the stone its beautiful green color. Green amethyst is another name for prasiolite, a green kind of quartz prized for its earthy and serene color. Why Choose Prasiolite? Elegant Color: Its soft green tone goes well with all skin tones and gold or silver jewelry settings. Size and Presence: Measuring up to 17.58 mm and weighing 12 carats, this gemstone is ideal for a striking ring, necklace, or brooch. Affordable Luxury: Blends the brilliance of quartz with the unique charm of a rare green tint.
-  Updated: 2026-12-16T16:41:21Z
+  Updated: 2026-12-23T22:33:12Z
   Vendor: GemsVisor
   Product Type: Loose Gemstones
   Availability: Available
@@ -1438,7 +1438,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Image: https://cdn.shopify.com/s/files/1/0569/5818/9667/files/apatite_cut_gems_jewelry.jpg?v=1772058369
   Price: $750.00 USD
 - [50 Carats Yellow Citrine | Loose Gemstone](https://www.gemsvisor.com/products/yellow-citrine-loose-gemstone): IntroductionCitrine, with its warm golden tones and timeless appeal, has long been used in both fine and fashion jewelry. Citrine, also known as the "Stone of Success" or "Merchant's Stone," is thought to embody energies of prosperity and positivity. This article features a brilliant collection of natural citrine gemstones totaling 50 carats, with each stone weighing between 1 and 3 carats—ideal for beautiful, wearable pieces or bulk jewelry manufacturing. What is citrine?Citrine is a type of quartz known for its yellow to golden-orange coloring, which varies from gentle lemon tones to deep amber. Natural citrine is uncommon in nature, with the majority of today's gem-quality material coming from Brazil, Madagascar, and portions of Africa. Citrine, a member of the quartz family, is long-lasting (with a Mohs hardness of 7), making it perfect for everyday use as rings, earrings, pendants, and bracelets. Lot OverviewGemstone Type: Yellow CitrineTotal Carat Weight: 50 CaratsIndividual Stone Sizes: 1.8 to 3 Carats eachCut Style: Primarily Oval Faceted, with excellent brillianceClarity: Eye-clean to very slightly included (VS-SI range)Color: Vivid golden-yellow to rich amber huesTreatment: Standard heat  (common and stable in citrine) Visual Appeal and VersatilityAs shown in the image, these stones exhibit consistent color saturation and excellent faceting, maximizing light reflection and enhancing brilliance. The oval cuts are among the most popular for citrine, offering symmetry, sparkle, and easy integration into a variety of jewelry designs. The 1 to 3 carat size range provides flexibility for: Solitaire ringsGemstone earringsCustom pendantsMulti-stone bracelets or necklacesWholesale gemstone lots for designers and retailers Citrine: Symbolism, DemandCitrine represents abundance, optimism, and clarity. It is also the birthstone for November, which makes it ideal for both gifting and personalized jewelry making. Its low cost, along with brilliant color, makes it a popular choice for both high-end and everyday jewelry. Heat  DisclosureMost citrine on the market today, including this lot, has received conventional heat , which is widely  in the gem trade. This  improves the yellow-orange color, is stable, and does not pose any durability issues. Transparency in  enables purchasers to make informed judgments while still experiencing the full brilliance of the gem.
-  Updated: 2026-12-16T16:41:23Z
+  Updated: 2026-12-23T04:20:37Z
   Vendor: GemsVisor
   Product Type: Citrine
   Availability: Available
@@ -1622,11 +1622,11 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
 ## Collections
 
 - [Home page](https://www.gemsvisor.com/collections/frontpage)
-  Updated: 2026-12-16T16:38:09Z
-  Total Products: 187
+  Updated: 2026-12-24T12:12:45Z
+  Total Products: 188
 - [All Rough Gemstones](https://www.gemsvisor.com/collections/raw-crystal-collections): Explore our Rough Gemstones Collection featuring natural crystals perfect for faceting, lapidary. Discover a variety of gemstones in their raw form, ideal for cutting and polishing. Shop now for unique mineral specimens.
-  Updated: 2026-12-16T16:38:09Z
-  Total Products: 225
+  Updated: 2026-12-24T12:12:45Z
+  Total Products: 226
 - [Uncut gemstones | Wholesale Raw Gemstones for ](https://www.gemsvisor.com/collections/buy-uncut-raw-gemstones-wholesale): Variety of Uncut Gemstones Available with us | Buy Wholesale Raw Gemstones Welcome to GemsVisor, where we present wholesale mesmerising collection of raw gemstones in its natural beauty . Our Uncut Gemstones Collection is nature's raw, unfiltered beauty, carefully collected for those who appreciate the genuine appeal of gemstones. As you explore this collection, you'll discover a world of natural taste. We are offering a unique opportunity to acquire these treasures in bulk for your creative endeavours.
   Updated: 2026-12-16T16:38:09Z
   Total Products: 97
@@ -1661,8 +1661,8 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-12-16T16:38:10Z
   Total Products: 42
 - [New Arrivals](https://www.gemsvisor.com/collections/new-arrivals-natural-gemstones)
-  Updated: 2026-12-16T16:38:10Z
-  Total Products: 448
+  Updated: 2026-12-24T12:12:45Z
+  Total Products: 449
 - [Rubies](https://www.gemsvisor.com/collections/rubies-gemstones): Explore our Natural Rubies Gemstones Collection featuring luxury red gemstones. Perfect for those seeking a touch of elegance and allure. Shop now!
   Updated: 2026-12-16T16:38:10Z
   Total Products: 38
@@ -1766,8 +1766,8 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-12-16T16:38:13Z
   Total Products: 0
 - [Discounts on Gemstones Deals](https://www.gemsvisor.com/collections/discounts-on-gemstones-deals)
-  Updated: 2026-12-16T16:38:13Z
-  Total Products: 546
+  Updated: 2026-12-24T12:12:45Z
+  Total Products: 547
 - [Epidote Crystals](https://www.gemsvisor.com/collections/epidote-crystals)
   Updated: 2026-12-16T16:38:13Z
   Total Products: 1
@@ -1976,8 +1976,8 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-12-16T16:38:19Z
   Total Products: 0
 - [Sold Out Gems and Minerals](https://www.gemsvisor.com/collections/sold-out-gems-and-minerals)
-  Updated: 2026-12-16T16:38:19Z
-  Total Products: 81
+  Updated: 2026-12-26T07:46:18Z
+  Total Products: 83
 - [Sold Out Gemstones and Minerals](https://www.gemsvisor.com/collections/sold-out-gemstones-and-minerals)
   Updated: 2026-12-16T16:38:19Z
   Total Products: 0
@@ -2105,8 +2105,8 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
   Updated: 2026-12-16T16:38:22Z
   Total Products: 1
 - [All Gemstones A to Z](https://www.gemsvisor.com/collections/all-gemstones-a-to-z): Explore every gemstone at Gemsvisor, listed from A to Z. Each stone is natural and hand-picked. You will find peridot, ruby, emerald, sapphire, topaz, amethyst and many more. Browse by name, check the details, and choose the stone that suits you. We ship worldwide.
-  Updated: 2026-12-16T16:38:22Z
-  Total Products: 545
+  Updated: 2026-12-24T12:12:45Z
+  Total Products: 546
 
 ## Blogs
 
@@ -2125,7 +2125,7 @@ Ruby is a precious and widely recognized gemstone, known for its beauty and rari
     Updated: 2024-04-24T21:55:54Z
     Author: Robina Gulzar
   - [What is Aquamarine?](https://www.gemsvisor.com/blogs/gemstones-minerals-insider/what-is-aquamarine)
-    Updated: 2024-03-22T14:57:43Z
+    Updated: 2026-12-26T18:04:32Z
     Author: Robina Gulzar
   - [7 Ways to Buy Genuine Gemstones Online](https://www.gemsvisor.com/blogs/gemstones-minerals-insider/7-ways-to-buy-genuine-gemstones-online)
     Updated: 2024-03-22T14:35:38Z
