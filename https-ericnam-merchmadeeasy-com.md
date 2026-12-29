@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2019-05-01T14:39:34Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-21T01:20:37.575Z
+- Updated At: 2026-12-29T01:04:39.899Z
 
 ## Products
 
@@ -85,7 +85,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Photo Tour Tee](https://ericnam.merchmadeeasy.com/products/2022-world-tour-photo-tee): There And Back Again World Tour 2022 Color: Cream
-  Updated: 2026-12-17T04:36:50Z
+  Updated: 2026-12-23T14:46:06Z
   Vendor: Eric Nam
   Product Type: Apparel
   Availability: Available
@@ -272,7 +272,7 @@
     Availability: Not Available
     Price: $10.00 USD
 - [World Tour Tee V.1](https://ericnam.merchmadeeasy.com/products/garden-house-tee): This shirt has a dated back that includes all House on a Hill World Tour dates except for Asia 2024 tour dates! Made of 100% cotton Size Body Length (in) Chest Width (in) S 26 1/2 18 M 28 1/2 20 L 30 1/2 22 XL 31 1/2 24 2XL 32 1/2 26
-  Updated: 2026-12-16T12:42:51Z
+  Updated: 2026-12-26T20:14:35Z
   Vendor: Eric Nam
   Product Type: Apparel
   Availability: Available
@@ -314,7 +314,7 @@
     Availability: Available
     Price: $1.50 USD
 - [World Tour Long Sleeve](https://ericnam.merchmadeeasy.com/products/world-tour-long-sleeve): Made of 100% cotton Size Body Length (in) Chest Width (Laid Flat) Sleeve Length (in) S 28 18 32 1/2 M 29 20 34 L 30 22 35 1/2 XL 31 24 37 2XL 32 26 38 1/2
-  Updated: 2026-12-16T08:14:35Z
+  Updated: 2026-12-22T05:57:06Z
   Vendor: Eric Nam
   Product Type: Apparel
   Availability: Available
@@ -412,7 +412,7 @@
   Image: https://cdn.shopify.com/s/files/1/0091/7454/8577/files/TicketEncore.png?v=1715031566
   Price: $5.00 USD
 - [Eric Nam Poster](https://ericnam.merchmadeeasy.com/products/eric-nam-poster): *LIMITED QUANTITIES AVAILABLE* 18x24
-  Updated: 2026-12-18T23:19:55Z
+  Updated: 2026-12-23T05:30:16Z
   Vendor: Eric Nam
   Product Type: Poster
   Availability: Available
@@ -426,7 +426,7 @@
   Image: https://cdn.shopify.com/s/files/1/0091/7454/8577/files/ENCONFESSIONSOFALONELYHEARTCD-2.png?v=1780430671
   Price: $22.00 USD
 - [Confessions Of A Lonely Heart - Vinyl (SIGNED)](https://ericnam.merchmadeeasy.com/products/confessions-of-a-lonely-heart-vinyl-signed): LIMITED EDITION Eric Nam's upcoming album, Confessions Of A Lonely Heart, SIGNED on Standard Black Vinyl.
-  Updated: 2026-12-16T15:19:56Z
+  Updated: 2026-12-25T16:04:37Z
   Vendor: Eric Nam
   Product Type: Music
   Availability: Available
@@ -440,7 +440,7 @@
   Image: https://cdn.shopify.com/s/files/1/0091/7454/8577/files/ERICNAMCONFESSIONSOFALONELYHEARTLYRICTOTE.png?v=1785950269
   Price: $20.00 USD
 - [Confessions of a Lonely Heart Black Album Photo Tee Eric Nam](https://ericnam.merchmadeeasy.com/products/confessions-photo-tee): Confessions of a Lonely Heart Album Photo Tee in white with front and back print. 100% Cotton
-  Updated: 2026-12-15T03:46:26Z
+  Updated: 2026-12-23T05:30:11Z
   Vendor: Eric Nam
   Product Type: T-Shirt
   Availability: Available
@@ -482,7 +482,7 @@
     Availability: Available
     Price: $70.00 USD
 - [Photo Cards](https://ericnam.merchmadeeasy.com/products/photo-card): Cards are a mystery!
-  Updated: 2026-12-18T18:37:42Z
+  Updated: 2026-12-23T05:30:16Z
   Vendor: Eric Nam
   Product Type: 
   Availability: Available
@@ -500,13 +500,13 @@
 ## Collections
 
 - [Home page](https://ericnam.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-17T12:09:31Z
+  Updated: 2026-12-26T12:10:42Z
   Total Products: 8
 - [Apparel](https://ericnam.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-19T12:09:06Z
+  Updated: 2026-12-27T12:07:33Z
   Total Products: 22
 - [Accessories](https://ericnam.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-19T12:09:06Z
+  Updated: 2026-12-23T12:09:25Z
   Total Products: 16
 - [Digital Albums](https://ericnam.merchmadeeasy.com/collections/digital-albums)
   Updated: 2026-12-10T20:54:59Z
@@ -515,7 +515,7 @@
   Updated: 2026-12-10T20:54:59Z
   Total Products: 0
 - [All](https://ericnam.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-19T12:09:06Z
+  Updated: 2026-12-27T12:07:33Z
   Total Products: 59
 - [Before We Begin](https://ericnam.merchmadeeasy.com/collections/before-we-begin)
   Updated: 2026-12-10T20:54:59Z
@@ -539,40 +539,40 @@
   Updated: 2026-12-10T20:55:00Z
   Total Products: 0
 - [There And Back Again Album Merch](https://ericnam.merchmadeeasy.com/collections/there-and-back-again-album-merch)
-  Updated: 2026-12-19T12:09:06Z
+  Updated: 2026-12-24T12:09:45Z
   Total Products: 11
 - [House On A Hill 2023 World Tour](https://ericnam.merchmadeeasy.com/collections/house-on-a-hill-2023-world-tour)
-  Updated: 2026-12-19T12:09:06Z
+  Updated: 2026-12-27T12:07:33Z
   Total Products: 18
 - [House On A Hill World Tour](https://ericnam.merchmadeeasy.com/collections/house-on-a-hill-world-tour)
-  Updated: 2026-12-19T12:09:06Z
+  Updated: 2026-12-27T12:07:33Z
   Total Products: 18
 - [Cyber Monday](https://ericnam.merchmadeeasy.com/collections/cyber-monday)
-  Updated: 2026-12-19T12:09:06Z
+  Updated: 2026-12-24T12:09:45Z
   Total Products: 13
 - [L.A. Encore](https://ericnam.merchmadeeasy.com/collections/l-a-encore)
   Updated: 2026-12-19T12:09:06Z
   Total Products: 3
 - [Tees](https://ericnam.merchmadeeasy.com/collections/tees)
-  Updated: 2026-12-19T12:09:06Z
+  Updated: 2026-12-27T12:07:33Z
   Total Products: 15
 - [Music](https://ericnam.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-17T12:09:31Z
+  Updated: 2026-12-26T12:10:42Z
   Total Products: 6
 - [](https://ericnam.merchmadeeasy.com/collections/)
-  Updated: 2026-12-19T12:09:06Z
+  Updated: 2026-12-24T12:09:45Z
   Total Products: 14
 - [$5 Posters and Tickets](https://ericnam.merchmadeeasy.com/collections/5-posters-and-tickets)
-  Updated: 2026-12-19T12:09:06Z
+  Updated: 2026-12-23T12:09:25Z
   Total Products: 5
 - [SHOP DISCOUNTED ITEMS](https://ericnam.merchmadeeasy.com/collections/shop-discounted-items)
-  Updated: 2026-12-19T12:09:06Z
+  Updated: 2026-12-24T12:09:45Z
   Total Products: 7
 - [Confessions Of A Lonely Heart](https://ericnam.merchmadeeasy.com/collections/confessions-of-a-lonely-heart)
-  Updated: 2026-12-17T12:09:31Z
+  Updated: 2026-12-26T12:10:42Z
   Total Products: 7
 - [Confessions Of A Lonely Heart Media](https://ericnam.merchmadeeasy.com/collections/confessions-of-a-lonely-heart-media)
-  Updated: 2026-12-17T12:09:31Z
+  Updated: 2026-12-26T12:10:42Z
   Total Products: 3
 - [Confessions Of A Lonely Heart Merch](https://ericnam.merchmadeeasy.com/collections/confessions-of-a-lonely-heart-merch)
   Updated: 2026-12-16T12:09:43Z
