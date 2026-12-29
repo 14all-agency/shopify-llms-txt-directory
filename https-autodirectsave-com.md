@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-10-02T02:47:03Z
 - Contact Email: triciatoussi262@gmail.com
-- Updated At: 2026-12-21T01:02:20.146Z
+- Updated At: 2026-12-29T00:56:52.170Z
 
 ## Products
 
@@ -151,12 +151,12 @@
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/auto-direct-save-2-warm-white-12v-led-lights-100-led-tail-light-bulbs-replacement-1156-1.jpg?v=1794780886
   Price: $4.99 USD
 - [9004 Male and Female Wire Harness | ADS](https://autodirectsave.com/products/9004-male-and-female-wire-harness): 9004 Male and Female Wire Harness is sold by Auto Direct Save. Power connection: 14 gauge wire, male connector on one end and female connector on the
-  Updated: 2026-12-16T23:55:07Z
+  Updated: 2026-12-25T19:48:06Z
   Vendor: 9004 Wire Harness
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/9004-male-and-female-wire-harness-1.jpg?v=1794780900
-  Price: $5.00 USD
+  Price: $11.99 USD
 - [Module LED Lights 009 Wide Angle (10pcs) 3 Watts Red 120](https://autodirectsave.com/products/module-led-lights-009-wide-angle-10pcs-3-watts-red-120-lumens-ad-dc-9-14v): These small LED's are low in power consumption and are very bright. Gives great ambience to all types of different areas.
   Updated: 2026-12-16T23:55:07Z
   Vendor: Auto Direct Save
@@ -207,12 +207,12 @@
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/12-head-euro-led-strobe-red-and-blue-led-strobe-lights-kit-1.jpg?v=1794781059
   Price: $99.99 USD
 - [9006 9006xs Male and Female Wire Harness | ADS](https://autodirectsave.com/products/9006-9006xs-male-and-female-wire-harness): 9006 9006xs Male and Female Wire Harness is sold by Auto Direct Save. Power connection: 14 gauge wire, male connector on one end and female connector on
-  Updated: 2026-12-16T23:55:09Z
+  Updated: 2026-12-25T19:48:06Z
   Vendor: Harness
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/9006-9006xs-male-and-female-wire-harness-1.jpg?v=1794781127
-  Price: $5.00 USD
+  Price: $11.99 USD
 - [5 Function Switch Box with Light, Push Button Actuator,](https://autodirectsave.com/products/auto-direct-save-5-function-switch-box-with-light-push-button-actuator-manual-operation-black): This switch box has 5 functions and Left, Forward, Right Option. Switch illuminates when on. The box has two 15 amp and one 30 amp fuse in the back. 8
   Updated: 2026-12-16T23:55:09Z
   Vendor: 5 Function Switch Box with Light
@@ -477,12 +477,12 @@
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/blue-11-mini-light-bar-emergency-strobe-hazard-warning-light-1.jpg?v=1794782057
   Price: $49.99 USD
 - [H7 Male and Female Wire Harness | ADS](https://autodirectsave.com/products/h7-male-and-female-wire-harness): H7 Male and Female Wire Harness is sold by Auto Direct Save. Power connection: 14 gauge wire, male connector on one end and female connector on the other.
-  Updated: 2026-12-16T23:55:17Z
+  Updated: 2026-12-25T19:48:06Z
   Vendor: H7 Wire Harness
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/h7-male-and-female-wire-harness-1.jpg?v=1794782081
-  Price: $5.00 USD
+  Price: $11.99 USD
 - [Red 12W SMD LED Mini Light Bar with Cigarette Plug Pattern Control](https://autodirectsave.com/products/red-smd-led-mini-light-bar-12-watt-roof-strobe-mini-lightbar): Red 12 w smd led mini light bar Two buttons on cig plug, on/off and pattern change
   Updated: 2026-12-16T23:55:18Z
   Vendor: Autodirectsave.com
@@ -568,12 +568,12 @@
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/5-watt-led-pyramid-strobe-kit-white-1.jpg?v=1794782414
   Price: $79.00 USD
 - [H10 9145 Male and Female Wire Harness | ADS](https://autodirectsave.com/products/h10-9145-male-and-female-wire-harness): H10 9145 Male and Female Wire Harness is sold by Auto Direct Save. Power connection: 14 gauge wire, male connector on one end and female connector on the
-  Updated: 2026-12-16T23:55:20Z
+  Updated: 2026-12-25T19:48:06Z
   Vendor: H10 9145 Wire Harness
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/h10-9145-male-and-female-wire-harness-1.jpg?v=1794782454
-  Price: $5.00 USD
+  Price: $11.99 USD
 - [Tray Dispenser Upgrade for Samsung Refrigerator DA63-05506A](https://autodirectsave.com/products/tray-dispenser-upgrade-for-samsung-refrigerator-da63-05506a-fridge-door-tray): This is a replacement upgrade for Samsung Fridge Dispenser Tray DA63-05506A Give your Fridge a fresh new look with this beautiful new tray! Made in the
   Updated: 2026-12-16T23:55:21Z
   Vendor: B01HKIKH0C
@@ -854,19 +854,19 @@
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/auto-direct-save-oil-filter-wrench-and-plug-for-dodge-ram-05083285aa-mo285-turbo-diesel-5-9l-6-7l-cummins-011099d6.jpg?v=1794795335
   Price: $44.99 USD
 - [H11 Male and Female Wire Harness | ADS](https://autodirectsave.com/products/h11-male-and-female-wire-harness): H11 Male and Female Wire Harness is sold by Auto Direct Save. Power connection: 14 gauge wire, male connector on one end and female connector on the
-  Updated: 2026-12-16T23:55:30Z
+  Updated: 2026-12-25T19:48:06Z
   Vendor: 9003 H4 Wire Harness
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/h11-male-and-female-wire-harness-00e348c6.jpg?v=1794796351
-  Price: $5.00 USD
+  Price: $11.99 USD
 - [9007 Male and Female Wire Harness | ADS](https://autodirectsave.com/products/9007-male-and-female-wire-harness): 9007 Male and Female Wire Harness is sold by Auto Direct Save. Power connection: 14 gauge wire, male connector on one end and female connector on the
-  Updated: 2026-12-16T23:55:30Z
+  Updated: 2026-12-25T19:48:06Z
   Vendor: Unknown
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0779/8875/7720/files/9007-male-and-female-wire-harness-24798900.jpg?v=1794796310
-  Price: $9.98 USD
+  Price: $11.99 USD
 - [Head GASKET SET replacement for SPEEDAIRE MODEL 1WD21,](https://autodirectsave.com/products/head-gasket-set-replacement-for-speedaire-model-1wd21-rv15a-air-compressor-val): Head, Cylinder, and Valve plate gaskets for SPEEDAIRE 1WD21 RV15A
   Updated: 2026-12-16T23:55:31Z
   Vendor: Auto Direct Save
@@ -1237,7 +1237,7 @@
   Updated: 2026-12-16T17:52:48Z
   Total Products: 1
 - [All](https://autodirectsave.com/collections/all): Shop All is the Auto Direct Save catalog: LED light bars, strobe and warning lights, made-in-USA forklift hitches, shift knobs, relays, and harnesses. Every buyer gets the same wholesale price. There is no membership and no minimum order. In-stock parts ship from California. Search by SKU or part number when you already have one, or start from the category pages for light bars, strobes, hitches, and accessories. Each product page lists the LED layout, voltage, mount, and size when the original listing included those details. The store has sold this equipment wholesale since 1999, and the hitch line is made in the USA.
-  Updated: 2026-12-18T12:21:08Z
+  Updated: 2026-12-25T19:48:07Z
   Total Products: 179
 - [Gasket Material](https://autodirectsave.com/collections/gasket-material): Gasket Material
   Updated: 2026-12-18T12:21:08Z
@@ -1258,7 +1258,7 @@
   Updated: 2026-12-16T17:52:48Z
   Total Products: 22
 - [Relays, Sirens & Accessories](https://autodirectsave.com/collections/accessories-relays): Relays, sirens, and accessories are the install parts behind a light bar or a strobe, plus the warning sirens. The collection covers relay harnesses, bulb harnesses for series such as 9004, 9005, 9006, H7, and H11, rocker switch panels, a load resistor, and siren speakers. A relay harness feeds a higher-wattage bulb from the battery instead of the factory headlight connector. Pricing is wholesale, with no membership and no minimum order. In-stock parts ship from California. Match the connector or the siren wattage on the product page to the job before you order. Gaskets, vinyl wrap, and mesh grille panels are not in this collection.
-  Updated: 2026-12-16T17:52:49Z
+  Updated: 2026-12-25T19:48:07Z
   Total Products: 18
 - [Full-Size Roof Light Bars](https://autodirectsave.com/collections/full-size-roof-light-bars): Full-size roof light bars are the 47, 50, and 60 inch amber LED bars for tow trucks, flatbeds, and other work trucks. The group includes bars with take-down and cargo lights and a bar with brake, tail, and turn sections. These are roof bars, not mini bars, visor strobes, or beacons. The product page lists the length, flash patterns, and whether the bar includes a control box or bracket kit. Pricing is wholesale for every buyer, with no membership and no minimum order. In-stock bars ship from California. Confirm the length and the wiring on the product page before you order, and check the warning-light rules for the state where the vehicle is registered.
   Updated: 2026-12-16T17:52:49Z
