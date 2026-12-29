@@ -6,19 +6,19 @@
 - Timezone: America/Chicago
 - Created At: 2019-02-18T18:16:29Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T00:23:29.892Z
+- Updated At: 2026-12-29T00:29:39.998Z
 
 ## Products
 
 - [At Christmas - CD](https://saraevansstore.merchmadeeasy.com/products/at-christmas-cd): Tracklist: At Christmas Have Yourself a Merry Little Christmas The Twelve Days of Christmas Silent Night Winter Wonderland O Holy Night Run Rudolph Run I’ll Be Home for Christmas Go Tell It on the Mountain O Come All Ye Faithful
-  Updated: 2026-12-11T01:08:54Z
+  Updated: 2026-12-23T10:31:33Z
   Vendor: Sara Evans Store
   Product Type: CD
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/products/At_Christmas_CD.png?v=1550856422
   Price: $10.00 USD
 - [Greatest Hits - CD](https://saraevansstore.merchmadeeasy.com/products/greatest-hits-cd): Tracklist: As If Born To Fly I Could Not Ask For More Perfect Cheatin' Suds In The Bucket Saints & Angels You'll Always Be My Baby I Keep Looking No Place That Far A Real Fine Place to Start Love You With All My Heart Pray for You Some Things Never Change
-  Updated: 2026-12-20T04:45:11Z
+  Updated: 2026-12-23T10:31:35Z
   Vendor: SaraEvans
   Product Type: CD
   Availability: Available
@@ -395,7 +395,7 @@
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/SE-JOURNAL.png?v=1742482231
   Price: $10.00 USD
 - [Words Vinyl](https://saraevansstore.merchmadeeasy.com/products/words-vinyl): Tracklist: Long Way Down Marquee Sign Diving in Deep All the Love You Left Me Like the Way You Love Me Rain and Fire Night Light I Need a River I Don't Trust Myself Make Room at the Bottom Words I Want You Letting You Go A Little Bit Stronger (Acoustic)
-  Updated: 2026-12-19T15:02:26Z
+  Updated: 2026-12-23T02:28:55Z
   Vendor: Sara Evans Store
   Product Type: Vinyl
   Availability: Available
@@ -409,7 +409,7 @@
   Image: https://cdn.shopify.com/s/files/1/0078/8837/1778/files/artworka6d9064a-9bd3-4ed1-b3db-50753876e982.png?v=1738866776
   Price: $25.00 USD
 - [Saints & Angels - Angels](https://saraevansstore.merchmadeeasy.com/products/saints-angels-angels): Includes everything from Saints, plus: Exclusive fan merch designed just for Angels One fan chosen each month for (2) tickets and M&Gs to a show of your choice Save 10% on official Sara Evans merch
-  Updated: 2026-12-16T21:45:07Z
+  Updated: 2026-12-27T17:45:36Z
   Vendor: Sara Evans Store
   Product Type: Membership
   Availability: Available
@@ -540,7 +540,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Suds in the Bucket Sketch Tee](https://saraevansstore.merchmadeeasy.com/products/suds-in-the-bucket-sketch-tee): Sara Evans graphic on the front Suds in the Bucket title and sketch graphics on the back Unisex tee in Ivory 100% Cotton
-  Updated: 2026-12-13T21:59:35Z
+  Updated: 2026-12-24T17:49:20Z
   Vendor: Sara Evans Store
   Product Type: T-Shirt
   Availability: Available
@@ -564,7 +564,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Born to Fly Zip Hoodie](https://saraevansstore.merchmadeeasy.com/products/born-to-fly-zip-hoodie): Born to Fly graphic on the front and back in red screen print Zip up hoodie in grey Unisex 80/20 cotton/polyester
-  Updated: 2026-12-11T01:09:24Z
+  Updated: 2026-12-23T22:29:39Z
   Vendor: Sara Evans Store
   Product Type: Hoodie
   Availability: Available
@@ -608,10 +608,10 @@
   Updated: 2026-12-13T12:05:52Z
   Total Products: 65
 - [Apparel](https://saraevansstore.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-12T12:05:38Z
+  Updated: 2026-12-25T12:03:22Z
   Total Products: 56
 - [Music](https://saraevansstore.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-20T12:03:55Z
+  Updated: 2026-12-22T12:03:00Z
   Total Products: 21
 - [Last Chance](https://saraevansstore.merchmadeeasy.com/collections/on-)
   Updated: 2026-12-12T12:05:38Z
@@ -629,7 +629,7 @@
   Updated: 2026-12-10T20:41:23Z
   Total Products: 9
 - [ALL](https://saraevansstore.merchmadeeasy.com/collections/all): Shop all merchandise from the Official Sara Evans store!
-  Updated: 2026-12-20T12:03:55Z
+  Updated: 2026-12-25T12:03:22Z
   Total Products: 55
 - [](https://saraevansstore.merchmadeeasy.com/collections/)
   Updated: 2026-12-12T12:05:38Z
@@ -641,13 +641,13 @@
   Updated: 2026-12-13T12:05:52Z
   Total Products: 15
 - [Lyric Collection](https://saraevansstore.merchmadeeasy.com/collections/lyric-collection)
-  Updated: 2026-12-13T12:05:52Z
+  Updated: 2026-12-25T12:03:22Z
   Total Products: 20
 - [Unbroke Music](https://saraevansstore.merchmadeeasy.com/collections/unbroke-music)
   Updated: 2026-12-10T20:41:23Z
   Total Products: 7
 - [BEST SELLERS](https://saraevansstore.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-12-12T12:05:38Z
+  Updated: 2026-12-25T12:03:22Z
   Total Products: 16
 - [Words Anniversary](https://saraevansstore.merchmadeeasy.com/collections/words-anniversary)
   Updated: 2026-12-20T12:03:55Z
@@ -656,10 +656,10 @@
   Updated: 2026-12-20T12:03:55Z
   Total Products: 15
 - [Restless Anniversary](https://saraevansstore.merchmadeeasy.com/collections/restless)
-  Updated: 2026-12-12T12:05:38Z
+  Updated: 2026-12-25T12:03:22Z
   Total Products: 65
 - [Sticker ](https://saraevansstore.merchmadeeasy.com/collections/sticker-): Due to high volume of orders, sticker  products may take up to a week to ship.
-  Updated: 2026-12-20T12:03:55Z
+  Updated: 2026-12-28T12:03:00Z
   Total Products: 158
 - [Born To Fly](https://saraevansstore.merchmadeeasy.com/collections/born-to-fly)
   Updated: 2026-12-11T12:04:39Z
@@ -668,19 +668,19 @@
   Updated: 2026-12-12T12:05:38Z
   Total Products: 21
 - [We Got The Beat Tour](https://saraevansstore.merchmadeeasy.com/collections/we-got-the-beat-tour)
-  Updated: 2026-12-12T12:05:38Z
+  Updated: 2026-12-25T12:03:22Z
   Total Products: 8
 - [Gifts for Mom](https://saraevansstore.merchmadeeasy.com/collections/gifts-for-mom)
-  Updated: 2026-12-12T12:05:38Z
+  Updated: 2026-12-25T12:03:22Z
   Total Products: 15
 - [Summer Picks](https://saraevansstore.merchmadeeasy.com/collections/summer-picks)
-  Updated: 2026-12-10T20:41:24Z
+  Updated: 2026-12-25T12:03:22Z
   Total Products: 11
 - [Stocking Stuffers](https://saraevansstore.merchmadeeasy.com/collections/stocking-stuffers)
-  Updated: 2026-12-20T12:03:55Z
+  Updated: 2026-12-22T12:03:00Z
   Total Products: 16
 - [Black Friday ](https://saraevansstore.merchmadeeasy.com/collections/black-friday-)
-  Updated: 2026-12-20T12:03:55Z
+  Updated: 2026-12-25T12:03:22Z
   Total Products: 39
 
 ## Blogs
