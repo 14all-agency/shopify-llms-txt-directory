@@ -6,7 +6,7 @@
 - Timezone: Asia/Singapore
 - Created At: 2026-02-16T14:50:54Z
 - Contact Email: customercare@kle.com.sg
-- Updated At: 2026-12-23T00:23:44.697Z
+- Updated At: 2026-12-30T00:27:20.145Z
 
 ## Products
 
@@ -26,14 +26,14 @@
     Availability: Available
     Price: $389.00 SGD
 - [3-Folding Clothes Drying Rack](https://kle.com.sg/products/3-folding-clothes-drying-rack): Installation Kindly note that if you require our installer to come down for installation, there will be an additional $30 installation fee. Otherwise, the product is meant for self-installation by default.
-  Updated: 2026-12-17T06:59:25Z
+  Updated: 2026-12-28T07:53:26Z
   Vendor: KLE-Smart
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0745/9278/0467/files/image.jpg?v=1771329846
   Price: $32.90 SGD
 - [Smart Wifi Ceiling Fan](https://kle.com.sg/products/smart-wifi-ceiling-fan): 🌟 KLE-Smart Smart Ceiling Fan with Light | Modern Home Comfort Upgrade Installation Check List Free Installation on concrete ceiling with light point Dismantle for light and ceiling fan FREE, Installation for each fan $60 . getting 2 or more $55 each Wring $20 per meter Plug $10 each Socket $20 each
-  Updated: 2026-12-17T06:59:25Z
+  Updated: 2026-12-25T00:17:17Z
   Vendor: KLE-Smart
   Product Type: 
   Availability: Available
@@ -60,7 +60,7 @@
     Availability: Not Available
     Price: $125.00 SGD
 - [KLE Electric Standing Desk SG](https://kle.com.sg/products/sg-local-ready-stocks-adjustable-electric-table): Height-adjustable electric sit-stand desk built for home offices in Singapore. Smooth motorized lift, sturdy frame & local ready stock
-  Updated: 2026-12-18T23:21:34Z
+  Updated: 2026-12-26T03:29:11Z
   Vendor: KLE-Smart
   Product Type: 
   Availability: Available
@@ -186,7 +186,7 @@
     Availability: Available
     Price: $259.00 SGD
 - [KLE 6609 6-Fan Voice Laundry Rack](https://kle.com.sg/products/local-ready-stock-free-installation-app-control-automated-laundry-rack-dryer-function-smart-clothes-drying-system): Heavy-duty automated laundry rack with 6 DC fans, English voice commands, Tuya Smart app & UV sterilization. Built for families. Local SG warranty.
-  Updated: 2026-12-17T09:17:39Z
+  Updated: 2026-12-26T03:28:36Z
   Vendor: KLE-Smart
   Product Type: 
   Availability: Available
@@ -198,7 +198,7 @@
     Availability: Available
     Price: $659.00 SGD
 - [KLE Basic 8803 Smart Laundry Rack with Heater & UV Sterilizer | KLE Smart SG](https://kle.com.sg/products/basic-8803-automated-laundry-rack-dryer-local-ready-stock-free-installation): Model Basic 8803 Smart Electric Drying Rack Upgrade your home with the Model 8803 – a smart, powerful, and space-saving ceiling drying solution designed for modern living. Key Features: UV SterilizationBuilt-in UV technology helps eliminate bacteria PTC HeaterEquipped with an advanced PTC heating system for safe, stable, and energy-efficient performance. Heating & Fast DryingAccelerates drying time, perfect for rainy days and humid environments. LED LightingIntegrated bright LED light provides clear illumination for your laundry area. Remote Control OperationEasily control lifting, heating, lighting, and sterilization with a convenient remote. 35kg Large Load CapacityStrong and durable structure supports up to 35kg of laundry. Auto Stop Safety SystemAutomatically stops when encountering obstacles to ensure safety during operation. Extendable DesignAdjustable rods to accommodate different laundry sizes and maximize hanging space. Multiple Hanging RodsDesigned with multiple rods for efficient and organized drying. Installation Check List Standard installation is FREE . This will cover installation on normal concrete ceilings below 3m with existing electrical points. Additional charges appended below may apply as advised by our specialists. A. Standard Installation Installation on normal concrete ceiling below 3m with existing electrical point/light source. FREE B. False Ceiling Reinforcement Installation on a false ceiling requires the installers to create an opening, install a reinforcement structure, secure the cloth rack to the structure, and then patch the hole. *Note that painting works will only cover up the hole. $100 per cloth rack C. Wiring Works and Casing Installation where users would like to install the cloth rack on a position that is away from the original ceiling power point, where additional casing, wirings and plugs are required. The cloth rack does not come with a plug by default. $10 within 1 meter $20 per meter (1.1m onwards) $10 per plug D. New or Additional Socket New socket is required if users do not have an existing switch to control power on and off the cloth rack. Additional sockets are required if users would like to control the cloth rack and existing house lights or electrical appliances separately. $20 per socket E. Dismantle + Disposal An additional fee applies for dismantling and disposing of your old electric / BTO manual clothes rack. Kindly confirm this service is required before we proceed with your new installation. $30 per cloth rack F. L Angle / Outdoor Installation L angles are needed for ceiling height more than 3m. For ceiling heights over 3m that do not require L-angles, an over-height fee of $20 will be charged. The air-conditioning outdoor unit location is considered an outdoor installation. If we are not informed in advance, and our team determines on site that it is unsafe, we may have to decline the installation. $120 per cloth rack G. Selected Time and Date / Installation Next Day After Purchase / Reschedule Within 24 Hours Installation time will be arranged based on dispatch availability. For urgent orders that require next-day installation after purchase or installation at a specific date and time, an additional fee will apply. $20 per trip H. Confirm Installation Address Please confirm that the installation address is the same as the order address. If the address is incorrect, your appointment may be cancelled. Additional travel fees may apply for rescheduling. If the address is incorrect, you can contact us offline to correct it. Condo residents: please apply for installation permission from the management in advance. Please make sure the installer has access. If installation fails due to personal reasons, a second visit will require an extra service fee. If installation cannot be carried out due to personal reasons, or if incorrect information provided results in failed installation, and our installer has already gone down, an additional transport fee will be charged. $30 per trip Important Installation Terms – We are unable to offer free installation services for materials provided by customers. – If you choose to use your own materials, additional labor fees may apply depending on the situation. – We appreciate your understanding that we are unable to accommodate bargaining. – Any damage resulting from third-party or self-provided materials will not be covered under our warranty. – During the dismantling of your existing light, we cannot guarantee that it can be reused. We are not responsible for any damage caused due to the old condition of the light. – We are only responsible for the installation of the cloth rack. Any additional work requested is beyond our scope, and we reserve the right to decline such requests. Warranty Policy – KLE SMART Warranty Coverage Model 8803 & 886: 2-year warranty for the motor and 1-year warranty for parts. Model 3302 & 6609: 5-year warranty for the motor and 2-year warranty for parts. During the warranty period, no labour or parts fee will be charged. However, a transport fee of $40 per trip will still apply. This Warranty DOES NOT Cover: · Normal wear and tear. · Damage directly or indirectly caused by household pests. · Abnormal voltage. · Acts of nature or failure to follow operational instructions. · Products damaged due to tampering, alteration, or repair by unauthorized persons, as well as misuse, negligence, or operation contrary to the product manual. · Remote Control (The replacement remote control is $20.) Please Take Note: 1. The installation location must be agreed upon in advance. If re-installation is required, an additional fee of $130 will be charged for dismantling and re-installation. 2. Please ensure that the power supply to the Automated Laundry Rack is properly connected and switched on before requesting repair service. 3. For any inspection or service trip requested where no product fault is found, a transport fee of $40 per trip will be charged. 4. After installation, if our technician is requested to conduct any inspection or service, a transport fee of $40 per trip will apply. 5. For safe operation, always distribute clothes evenly on both sides of the drying rack. Continuous unbalanced usage may result in tilting or structural issues.
-  Updated: 2026-12-17T09:08:05Z
+  Updated: 2026-12-28T06:29:07Z
   Vendor: KLE-Smart
   Product Type: 
   Availability: Available
@@ -252,7 +252,7 @@
     Availability: Available
     Price: $459.00 SGD
 - [KLE App 3302 Wi-Fi Laundry Rack](https://kle.com.sg/products/3302-app-remote-control-automated-laundry-rack-dryer): Wi-Fi smart automated laundry rack with mobile app control, double-layer poles & heated drying. Perfect for modern HDB BTOs & condos in Singapore.
-  Updated: 2026-12-17T09:12:46Z
+  Updated: 2026-12-28T07:21:58Z
   Vendor: KLE-Smart
   Product Type: 
   Availability: Available
@@ -300,7 +300,7 @@
   Image: https://cdn.shopify.com/s/files/1/0745/9278/0467/files/F27S_DIGITAL_LOCK.webp?v=1797557449
   Price: $463.00 SGD
 - [Smart Camera CM01](https://kle.com.sg/products/smart-camera-cm01)
-  Updated: 2026-12-17T06:59:29Z
+  Updated: 2026-12-24T01:56:01Z
   Vendor: KLE-Smart
   Product Type: 
   Availability: Available
@@ -331,7 +331,7 @@
     Availability: Available
     Price: $40.00 SGD
 - [KLE Premium Max 6609 Laundry Rack](https://kle.com.sg/products/premium-max-6609): Flagship heavy-duty automated laundry rack for large families and king-sized bedding. Full drying, UV & smart controls with local SG installation.
-  Updated: 2026-12-21T03:35:26Z
+  Updated: 2026-12-26T09:44:26Z
   Vendor: KLE-Smart
   Product Type: 
   Availability: Available
@@ -343,7 +343,7 @@
     Availability: Available
     Price: $729.00 SGD
 - [KLE Mini 886 Compact Laundry Rack SG](https://kle.com.sg/products/92cm-mini-886-fan): 80cm compact automated laundry rack built for small HDB BTO service yards. Supports up to 35kg with LED lighting. Installed locally in Singapore.
-  Updated: 2026-12-21T05:10:18Z
+  Updated: 2026-12-23T09:13:16Z
   Vendor: KLE-Smart
   Product Type: 
   Availability: Available
@@ -360,19 +360,19 @@
 ## Collections
 
 - [Smart Laundry Drying Rack](https://kle.com.sg/collections/laundry-rack-dryer): Choosing an automated laundry rack in Singapore? Compare KLE Mini 886, Advance 3302 & Max 6609 by size, load, drying fans & SG warranty.
-  Updated: 2026-12-22T12:25:18Z
+  Updated: 2026-12-28T12:20:16Z
   Total Products: 12
 - [Ceiling Fan](https://kle.com.sg/collections/ceiling-fan)
   Updated: 2026-12-16T17:34:20Z
   Total Products: 1
-- [Electric Standing Desk](https://kle.com.sg/collections/electric-lifting-table)
-  Updated: 2026-12-18T07:57:31Z
+- [Electric Standing Desk](https://kle.com.sg/collections/electric-standing-desk)
+  Updated: 2026-12-26T12:18:40Z
   Total Products: 3
-- [Digital Locks](https://kle.com.sg/collections/digital-locks): Upgrade your home or office with a keyless digital door lock. Easy to use for all ages, backed by KLE Smart's local Singapore warranty and support.
-  Updated: 2026-12-18T07:28:35Z
+- [Smart Digital Lock](https://kle.com.sg/collections/smart-digital-lock): Upgrade your home or office with a keyless digital door lock. Easy to use for all ages, backed by KLE Smart's local Singapore warranty and support.
+  Updated: 2026-12-23T02:36:38Z
   Total Products: 4
 - [All Products](https://kle.com.sg/collections/all-products)
-  Updated: 2026-12-22T12:25:18Z
+  Updated: 2026-12-28T12:20:16Z
   Total Products: 27
 - [KLE- SMART 11.11 Promo Deals](https://kle.com.sg/collections/promotions): Save big on smart home packages in Singapore! Enjoy exclusive deals on smart door locks, auto laundry racks, curtains, ceiling fans & standing desks.
   Updated: 2026-12-16T17:34:20Z
@@ -384,7 +384,7 @@
   Updated: 2026-12-18T03:27:22Z
   Total Products: 1
 - [Smart Home Add-Ons & Laundry Essentials Singapore](https://kle.com.sg/collections/smart-home-essentials): Shop KLE Smart home & laundry essentials in SG: sock hanger clips, YG311 folding drying rack, Smart Camera CM01 & 52" WiFi ceiling fan. Ready SG stock.
-  Updated: 2026-12-21T01:37:11Z
+  Updated: 2026-12-28T12:20:16Z
   Total Products: 4
 
 ## Blogs
@@ -438,11 +438,13 @@
 ## Policies
 
 - [Privacy Policy](https://kle.com.sg/policies/privacy-policy)
-  Updated: 2026-12-15T18:35:47Z
+  Updated: 2026-12-23T01:57:02Z
 - [Refund Policy](https://kle.com.sg/policies/refund-policy)
   Updated: 2026-03-19T05:29:59Z
 - [Terms of Service](https://kle.com.sg/policies/terms-of-service)
   Updated: 2026-03-19T05:31:40Z
+- [Contact Information](https://kle.com.sg/policies/contact-information)
+  Updated: 2026-12-23T01:57:22Z
 
 ## Optional
 
