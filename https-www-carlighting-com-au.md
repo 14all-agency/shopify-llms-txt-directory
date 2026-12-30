@@ -6,7 +6,7 @@
 - Timezone: Australia/Brisbane
 - Created At: 2025-12-12T13:29:26Z
 - Contact Email: info@carlighting.com.au
-- Updated At: 2026-12-23T00:38:38.600Z
+- Updated At: 2026-12-30T00:39:09.437Z
 
 CarLighting.com.au is an Australian supplier of genuine OEM reconditioned headlights, tail lights, modules and automotive lighting components.
 We specialise in Mercedes-Benz, BMW, Audi, Volkswagen, Porsche, Land Rover and other European vehicles.
@@ -261,7 +261,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/ACHHEADLIGHT-2026-10-08T024147.428.png?v=1791392965
     Price: $990.00 AUD
 - [Audi Q7 4M Xenon HID Headlight 2020-2023 | Reconditioned](https://www.carlighting.com.au/products/audi-q7-2020-2023-led-headlight): Genuine Audi Q7 4M 2020-2023 Xenon HID headlight, reconditioned & tested. OEM 4M0941011C / 4M0941011. Australian stock, 180-day warranty.
-  Updated: 2026-12-23T00:11:32Z
+  Updated: 2026-12-23T12:14:00Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -317,7 +317,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
     Image: https://cdn.shopify.com/s/files/1/0713/7352/1046/files/bmw-x3x4-g01g02-2017-2021-reconditioned-led-headlight-rhd-lhd-compatible-7539184.webp?v=1785562477
     Price: $990.00 AUD
 - [BMW X5 X6 F15/F16 LED Headlight 2014-2018 | Reconditioned](https://www.carlighting.com.au/products/bmw-x5-x6-f15-f16-led-headlight): Genuine BMW X5 X6 F15/F16 2014-2018 LED headlight, reconditioned & tested. OEM 63117460617 / 63117317109. Australian stock, 180-day warranty.
-  Updated: 2026-12-16T21:08:06Z
+  Updated: 2026-12-23T06:12:16Z
   Vendor: Car Headlight Australia
   Product Type: 
   Availability: Available
@@ -796,7 +796,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
 ## Collections
 
 - [All Genuine Reconditioned Headlights](https://www.carlighting.com.au/collections/shop-all-car-headlights-australia): Genuine OEM reconditioned headlights for BMW, Mercedes-Benz, Audi & Mazda. Australian stock, tested, free shipping, 180-day warranty.
-  Updated: 2026-12-23T00:10:53Z
+  Updated: 2026-12-23T12:17:19Z
   Total Products: 53
 - [Genuine Mercedes-Benz Reconditioned Headlights](https://www.carlighting.com.au/collections/mercedes-benz-oem-led-headlights): Genuine reconditioned Mercedes-Benz LED & Matrix headlights for A, C, CLA, E, GLA, GLC, GLE & GLS. Australian stock, 180-day warranty.
   Updated: 2026-12-22T12:19:35Z
@@ -805,16 +805,16 @@ Australia-wide shipping is available, with in-store fitment and coding services 
   Updated: 2026-12-17T10:43:23Z
   Total Products: 20
 - [Genuine Audi Reconditioned Headlights](https://www.carlighting.com.au/collections/audi-oem-led-headlights): Genuine reconditioned Audi LED, Matrix & xenon headlights for A3/S3/RS3, A4, A5, Q3, Q5 & Q7. Australian stock, fast shipping, 180-day warranty.
-  Updated: 2026-12-23T00:10:53Z
+  Updated: 2026-12-23T12:17:19Z
   Total Products: 10
 - [Genuine Porsche Reconditioned Headlights](https://www.carlighting.com.au/collections/porsche-oem-led-headlights): Genuine reconditioned Porsche Cayenne and Macan LED headlights, 2019-2023. Australian stock, tested, fast shipping, 180-day warranty.
   Updated: 2026-12-17T11:20:10Z
   Total Products: 2
 - [AVADA - Best Sellers](https://www.carlighting.com.au/collections/avada-best-sellers)
-  Updated: 2026-12-23T00:10:53Z
+  Updated: 2026-12-23T12:17:19Z
   Total Products: 67
 - [All Products (ChatGPT-AI Product Description)](https://www.carlighting.com.au/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-12-23T00:10:53Z
+  Updated: 2026-12-23T12:17:19Z
   Total Products: 67
 - [Mandatory Fees](https://www.carlighting.com.au/collections/mandatory-fees)
   Updated: 2026-12-16T19:53:45Z
@@ -965,7 +965,7 @@ Australia-wide shipping is available, with in-store fitment and coding services 
 ## Policies
 
 - [Privacy Policy](https://www.carlighting.com.au/policies/privacy-policy)
-  Updated: 2026-12-15T18:43:38Z
+  Updated: 2026-12-29T08:19:37Z
 - [Shipping Policy](https://www.carlighting.com.au/policies/shipping-policy)
   Updated: 2026-07-29T15:24:40Z
 - [Refund Policy](https://www.carlighting.com.au/policies/refund-policy)
