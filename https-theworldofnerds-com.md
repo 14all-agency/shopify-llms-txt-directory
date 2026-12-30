@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2023-11-06T10:53:38Z
 - Contact Email: theworldofnerdscustomer@gmail.com
-- Updated At: 2026-12-22T00:57:02.352Z
+- Updated At: 2026-12-30T00:56:18.683Z
 
 ## Products
 
@@ -410,7 +410,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/61RFUwEO1FL._SX466.jpg?v=1771334636
   Price: ₹1,899.00 INR
 - [Majorette Giftpack Limited Edition - Exclusive Collector's Set 9+4](https://theworldofnerds.com/products/majorette-giftpack-9-4-limited-edition): Discover the Majorette Giftpack Limited Edition 9+4 Exclusive Collector's Set. Perfect for enthusiasts and collectors alike, this set offers unique and limited designs. Get yours today!
-  Updated: 2026-02-26T12:21:26Z
+  Updated: 2026-12-23T04:06:58Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1222,28 +1222,28 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/705.jpg?v=1771340940
   Price: ₹299.00 INR
 - [DR.SLUMP ARALE NORIMAKI Q POSKET Figure - Must-Have Collectible Fun](https://theworldofnerds.com/products/drslump-arale-norimaki-q-posket-figure): Discover the DR.SLUMP ARALE NORIMAKI Q POSKET figure, a must-have collectible for fans! Perfect for display or gifting, this charming figure captures Arale's playful spirit.
-  Updated: 2026-02-17T15:10:39Z
+  Updated: 2026-12-23T04:06:59Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03890.jpg?v=1771340997
   Price: ₹399.00 INR
 - [Princess Ariel Figurine - Collectible Disney Princess Q Posket Decor](https://theworldofnerds.com/products/princess-ariel-figurine): Discover the enchanting Princess Ariel Q Posket Figurine, a must-have collectible for Disney fans. This beautifully crafted princess Ariel figurine adds charm to any decor.
-  Updated: 2026-10-31T09:13:45Z
+  Updated: 2026-12-23T04:07:03Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03850.jpg?v=1771341052
   Price: ₹399.00 INR
 - [BELLE Q POSKET Figurine - Collectible Anime Character Decoration](https://theworldofnerds.com/products/belle-q-posket-figurine): Shop the BELLE Q POSKET figurine, a stunning collectible anime character decoration that adds charm to any collection. Perfect for enthusiasts and gift-givers alike!
-  Updated: 2026-02-17T15:12:31Z
+  Updated: 2026-12-23T04:07:08Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03906.jpg?v=1771341108
   Price: ₹399.00 INR
 - [Snow White Princess Q Posket Collectible Figure - Buy Your Favorite Now!](https://theworldofnerds.com/products/snow-white-princess-q-posket): Discover the enchanting Snow White Princess Q Posket Collectible Figure. Perfect for collectors and Disney fans alike, this delightful figure brings magic to your collection!
-  Updated: 2026-10-31T09:13:51Z
+  Updated: 2026-12-26T21:50:03Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1257,14 +1257,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03838.jpg?v=1771341219
   Price: ₹399.00 INR
 - [Harry Potter Q Posket - Enchanting Figurines for Fans' Collection](https://theworldofnerds.com/products/harry-potter-q-posket): Discover the enchanting Harry Potter Q Posket Collection! These magical figurines are perfect for fans looking to celebrate their favorite characters in style. Shop now!
-  Updated: 2026-02-17T15:15:26Z
+  Updated: 2026-12-26T21:50:03Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03910.jpg?v=1771341278
   Price: ₹399.00 INR
 - [Zinetsu Q Posket - Collectible Figure for Enthusiasts and Fans](https://theworldofnerds.com/products/zinetsu-q-posket): Discover the unique Zinetsu Q Posket figure, perfect for collectors and fans alike. Elevate your collection with this stunning design that captures every detail. Order yours today!
-  Updated: 2026-02-17T15:16:16Z
+  Updated: 2026-12-26T21:50:04Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1292,28 +1292,28 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03820-Copy.jpg?v=1771341508
   Price: ₹399.00 INR
 - [Princess Ariel Q Posket - Adorable Collectible Figure for Fans](https://theworldofnerds.com/products/princess-ariel-q-posket-1): Discover the enchanting **Princess Ariel Q Posket** figure! Perfect for collectors and fans, this beautifully crafted figurine brings Disney magic to life. Shop now and elevate your collection!
-  Updated: 2026-10-31T09:13:45Z
+  Updated: 2026-12-26T21:50:05Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03866.jpg?v=1771341565
   Price: ₹399.00 INR
 - [Jane Porter Tarzan Q Posket - Collectible Figure from Classic Movie](https://theworldofnerds.com/products/jane-porter-tarzan-q-posket): Discover the enchanting JANE PORTER TARZAN Q POSKET figure, a must-have for collectors and Disney fans. Perfect for displaying your love for Tarzan and Jane!
-  Updated: 2026-02-17T15:21:04Z
+  Updated: 2026-12-26T21:50:06Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03846.jpg?v=1771341620
   Price: ₹399.00 INR
 - [Bo Peep Q Posket - Cute Collectible Figurine for Disney Fans](https://theworldofnerds.com/products/bo-peep-q-posket): Discover the enchanting Bo Peep Q Posket figurine! Perfect for collectors and fans alike, this charming piece brings whimsical charm to any display. Shop now to elevate your collection!
-  Updated: 2026-02-17T15:21:47Z
+  Updated: 2026-12-26T21:50:06Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03835.jpg?v=1771341678
   Price: ₹399.00 INR
 - [FROZEN ANNA Q POSKET FIGURE - Collectible Frozen Character Figurine](https://theworldofnerds.com/products/frozen-anna-q-posket-figure): Discover the enchanting FROZEN ANNA Q POSKET FIGURE, a must-have collectible Frozen character figurine. Perfect for fans and collectors alike—bring the magic home today!
-  Updated: 2026-02-17T15:22:42Z
+  Updated: 2026-12-26T21:50:06Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1327,21 +1327,21 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03862.jpg?v=1771341775
   Price: ₹399.00 INR
 - [Hermione Granger Q Posket - Collectible Figure for Fans and Collectors](https://theworldofnerds.com/products/hermione-granger-q-posket): Get your HERMIONE GRANGER Q POSKET collectible today! Perfect for fans and collectors alike, this enchanting figure captures Hermione's magic and charm. Don't miss out!
-  Updated: 2026-02-17T15:24:30Z
+  Updated: 2026-12-26T21:50:07Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03829.jpg?v=1771341829
   Price: ₹399.00 INR
 - [Princess Sofia Q Posket - Adorable Collectible Figure for Fans](https://theworldofnerds.com/products/princess-sofia-q-posket): Discover the enchanting Princess Sofia Q Posket figure! Perfect for collectors and fans, this beautifully designed item adds charm to any display. Embrace the magic today!
-  Updated: 2026-10-31T09:13:51Z
+  Updated: 2026-12-23T04:07:03Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03878.jpg?v=1771341883
   Price: ₹399.00 INR
 - [Spider Man Q Posket - Collectible Figure for Fans, Great Gift Idea](https://theworldofnerds.com/products/spider-man-without-mask-q-posket): Discover the SPIDER MAN WITHOUT MASK Q POSKET collectible figure, perfect for fans! Enhance your collection with this stunning Spider Man Q Posket figure today!
-  Updated: 2026-02-17T15:26:21Z
+  Updated: 2026-12-26T21:50:08Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1355,14 +1355,14 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03894.jpg?v=1771341993
   Price: ₹399.00 INR
 - [Shinobu Kocho Q Posket - Exclusive Collectible Figure for Fans](https://theworldofnerds.com/products/shinobu-kocho-q-posket): Discover the Shinobu Kocho Q Posket, a beautifully designed figure perfect for collectors and fans. Enhance your collection today with this exquisite piece!
-  Updated: 2026-02-17T15:28:10Z
+  Updated: 2026-12-26T21:50:08Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03858.jpg?v=1771342048
   Price: ₹399.00 INR
 - [Princess Ariel Q Posket - Enchanting Collectible Figurine for Fans](https://theworldofnerds.com/products/princess-ariel-q-posket-2): Discover the enchanting PRINCESS ARIEL Q POSKET figurine! Perfect for collectors and fans, this beautifully designed figure captures Ariel's charm. Add her to your collection today!
-  Updated: 2026-10-31T09:13:50Z
+  Updated: 2026-12-23T04:07:05Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -1376,7 +1376,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC03898.jpg?v=1771342159
   Price: ₹399.00 INR
 - [Rapunzel Q Posket - Charming Collectible Figurine for Fans and Collectors](https://theworldofnerds.com/products/rapunzel-q-posket): Discover the enchanting Rapunzel Q Posket figure, perfect for collectors and Disney enthusiasts. Elevate your collection with this beautifully designed masterpiece today!
-  Updated: 2026-10-31T09:13:51Z
+  Updated: 2026-12-26T21:50:08Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1390,7 +1390,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/DSC039501copycopy.jpg?v=1771342282
   Price: ₹399.00 INR
 - [Frozen Elsa Q Posket - Adorable Collectible Figure for Fans](https://theworldofnerds.com/products/frozen-elsa-q-posket): Meta Description: Discover the enchanting Frozen Elsa Q Posket. This beautifully crafted figure captures Elsa's magic, perfect for collectors and fans. Elevate your collection today!
-  Updated: 2026-02-17T15:33:10Z
+  Updated: 2026-12-23T04:07:06Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Not Available
@@ -1712,21 +1712,21 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/967.jpg?v=1771345378
   Price: ₹249.00 INR
 - [MAJORETTE MONSTER ROCKERZ BEETLE Diecast Collectible Car for Fans](https://theworldofnerds.com/products/mejorette-monster-rockers-volkswagen-beetle): Discover the MAJORETTE MONSTER ROCKERZ BEETLE diecast collectible car. This stunning Volkswagen Beetle model is perfect for collectors and enthusiasts. Add it to your collection today!
-  Updated: 2026-02-17T16:25:23Z
+  Updated: 2026-12-23T04:07:09Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_9816db80-f3c7-4a8f-81bd-73080f1be7bd.png?v=1771345522
   Price: ₹599.00 INR
 - [Majorette Monster Rockerz Ford Bronco - Wildtrak Adventure Toy](https://theworldofnerds.com/products/majorette-monster-rockerz-ford-bronco-wildtrak): Explore the thrill of off-road adventures with the MAJORETTE MONSTER ROCKERZ FORD BRONCO WILDTRAK. This stunning model combines durability and style, perfect for any collection or playtime!
-  Updated: 2026-02-17T16:25:51Z
+  Updated: 2026-12-23T04:07:07Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/Untitled_6f6a3c8a-c553-450f-8a6f-dbf0bc925dc4.png?v=1771345550
   Price: ₹599.00 INR
 - [Majorette Monster Rockerz FJ Cruiser - Ultimate Off-Road Adventure Fun](https://theworldofnerds.com/products/majerette-monster-rockerz-toyota-fj-cruiser): Experience ultimate off-road fun with the Majorette Monster Rockerz FJ Cruiser! Adventure awaits as you conquer every terrain with this thrilling toy vehicle designed for excitement.
-  Updated: 2026-02-17T16:26:18Z
+  Updated: 2026-12-23T04:07:08Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -2230,7 +2230,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/7599/4704/files/1_26fdc3ae-4431-4e70-95c7-38df8cb23300.jpg?v=1771352194
   Price: ₹149.00 INR
 - [pokemon pikachu keychain with baseball cap - perfect gift for fans](https://theworldofnerds.com/products/pokemon-pikachu-with-baseball-cap-keychain-1): Shop the adorable Pokemon Pikachu Keychain with Baseball Cap! Perfect for fans, this cute keychain adds charm to your collection. Grab yours today and show off your love for Pikachu!
-  Updated: 2026-11-25T01:52:41Z
+  Updated: 2026-12-22T16:40:07Z
   Vendor: The World Of Nerds
   Product Type: 
   Availability: Available
@@ -2391,7 +2391,7 @@
   Updated: 2026-12-05T12:13:52Z
   Total Products: 196
 - [KEYCHAINS](https://theworldofnerds.com/collections/keychains): Add a touch of personality to your keys with our vibrant character keychains! These keychains are made from high-quality, durable material and feature various adorable designs that cater to all ages. Our keychains are lightweight and available in multiple colors and styles, perfect for everyday use or as a charming gift. Explore our collection to find your favorite character and enjoy the perfect blend of functionality and fun. Whether you want to express your unique style or seek the ideal gift, shop now and elevate your key collection game.
-  Updated: 2026-12-20T12:10:20Z
+  Updated: 2026-12-28T12:09:04Z
   Total Products: 277
 - [Q Poskets](https://theworldofnerds.com/collections/q-poskets): Bring your favorite characters to life with Q Poskets! These adorable, highly detailed figures capture the charm and personality of iconic anime and manga characters in a unique, stylized form. Known for their cute, wide-eyed expressions and vibrant colors, Q Poskets are perfect for collectors and fans alike. Each figure is carefully crafted with attention to detail, making them a must-have addition to any collection. Whether you're a fan of classic anime or the latest releases, Q Poskets are the perfect way to display your love for your favorite characters!
   Updated: 2026-12-09T12:12:28Z
@@ -2436,19 +2436,19 @@
   Updated: 2026-11-11T09:18:35Z
   Total Products: 3
 - [MAISTO DIECAST BIKE'S](https://theworldofnerds.com/collections/maisto-diecast-bikes): Discover the thrilling world of motorcycles with Maisto Diecast Bikes! These meticulously crafted models capture the essence of iconic bikes with incredible attention to detail. Whether you’re a fan of sportbikes, cruisers, or choppers, each Maisto diecast bike features realistic designs, from movable parts to intricate engine details, making them perfect for collectors and motorcycle enthusiasts alike. Built with durability and vibrant finishes, these bikes are ideal for display or as a unique gift. Add a Maisto diecast bike to your collection and bring the excitement of the open road into your home!
-  Updated: 2026-12-05T12:13:52Z
+  Updated: 2026-12-24T12:11:31Z
   Total Products: 41
 - [SCALE 1:18](https://theworldofnerds.com/collections/scale-1-18): Gear up with Maisto 1:18 Scale Bikes, where precision and craftsmanship meet in stunning miniature form. These diecast models are designed with incredible attention to detail, from realistic engines to fully functional features like movable wheels and handlebars. Whether you're a motorcycle enthusiast, a collector, or a fan of high-quality miniatures, Maisto’s 1:18 scale bikes are perfect for displaying your passion for two-wheeled machines. With vibrant finishes and intricate designs, these bikes bring the thrill of motorcycling to your collection, making them an ideal addition to any fan’s display.
-  Updated: 2026-12-05T12:13:52Z
+  Updated: 2026-12-24T12:11:31Z
   Total Products: 21
 - [ALL DIECAST CAR'S](https://theworldofnerds.com/collections/diecast-cars): A diecast car toy is a little masterpiece on wheels! Made from metal alloys, these toys are miniature versions of real cars, and they’re built to last. They come with super detailed features like realistic paint jobs, decals, and sometimes even movable parts like doors or wheels. Whether you’re into collecting or just love cars, diecast toys are great for both display and play. They come in different sizes, so you can choose one that fits perfectly on your shelf or in your hands. With their awesome craftsmanship, each car feels like a mini version of the real thing!
-  Updated: 2026-12-15T09:11:22Z
+  Updated: 2026-12-23T12:11:58Z
   Total Products: 647
 - [ANIME](https://theworldofnerds.com/collections/anime): Anime toys are like little pieces of your favorite shows that you can hold in your hands! Whether it’s a cool action figure, a cute plushie, or a stunning statue, these toys are made with awesome attention to detail, capturing the unique style and personality of beloved characters. They’re perfect for showing off your love for a certain anime or just adding a bit of fun to your space. Each one is made to bring a bit of that anime magic into the real world—whether you want to display them on a shelf, keep them close, or even take them on little adventures! If you’re a fan, these toys let you connect with the anime you love in a whole new way.
-  Updated: 2026-12-17T12:13:43Z
+  Updated: 2026-12-25T12:08:22Z
   Total Products: 151
 - [MAISTO DIECAST CAR'S](https://theworldofnerds.com/collections/maisto): Get ready to rev up your collection with Maisto Diecast Cars! Known for their exceptional craftsmanship and attention to detail, Maisto diecast cars offer a perfect blend of realism and durability. From sleek sports cars to classic vintage models, each car is carefully crafted with realistic features, intricate designs, and vibrant finishes. Whether you’re a passionate car collector or simply a fan of fine models, Maisto cars are built to impress and are ideal for display, gifting, or adding to your collection. Start your Maisto journey today and experience the ultimate in diecast car excellence!
-  Updated: 2026-10-30T12:21:06Z
+  Updated: 2026-12-23T12:11:58Z
   Total Products: 14
 - [BBURAGO DIECAST CAR'S](https://theworldofnerds.com/collections/bburago): Step into the world of high-quality craftsmanship with BBURAGO Diecast Cars! Known for their attention to detail and authentic designs, BBURAGO offers a wide range of diecast cars, from classic vintage models to the latest sports cars. Each model is expertly crafted with precision, featuring realistic finishes, detailed interiors, and movable parts, making them perfect for collectors and car enthusiasts alike. Whether you're displaying them on your shelf or racing them on your track, BBURAGO’s diecast cars are built to impress with their stunning design and durability.
   Updated: 2026-10-31T07:09:06Z
@@ -2466,7 +2466,7 @@
   Updated: 2026-10-31T07:04:36Z
   Total Products: 2
 - [MAISTO CAR SCALE 1:24](https://theworldofnerds.com/collections/maisto-car-scale-1-24): Unleash the power of precision with Maisto 1:24 Scale Cars! These highly detailed diecast models capture the essence of your favorite cars in a larger, 1:24 scale. From classic muscle cars to modern sports cars, each model is crafted with intricate details, including opening doors, hoods, and trunks, as well as realistic finishes that showcase the beauty of real-world vehicles. Perfect for collectors, car enthusiasts, or anyone who appreciates fine craftsmanship, Maisto’s 1:24 scale cars are ideal for display or as a standout gift. Start your collection today and add a touch of automotive excellence to your space!
-  Updated: 2026-11-11T09:18:35Z
+  Updated: 2026-12-23T12:11:58Z
   Total Products: 11
 - [F1 CARS](https://theworldofnerds.com/collections/f1-cars)
   Updated: 2026-10-30T12:34:12Z
@@ -2484,7 +2484,7 @@
   Updated: 2026-08-12T11:11:37Z
   Total Products: 38
 - [ALL ACTION FIGURES](https://theworldofnerds.com/collections/action-figures): Action figures are more than just toys—they’re a chance to bring your favorite characters to life. With their detailed designs, movable joints, and cool accessories, these figures let you recreate epic moments or imagine your own adventures. Whether it’s superheroes, villains, or characters from your favorite shows, each figure captures the essence of who they are, making them fun to play with or display. For kids, they’re a tool for creativity and storytelling, and for collectors, they’re a way to hold onto a piece of the worlds we love. Simply put, action figures make playtime and display a lot more exciting!
-  Updated: 2026-12-09T12:12:28Z
+  Updated: 2026-12-25T12:08:22Z
   Total Products: 284
 - [RC](https://theworldofnerds.com/collections/rc): Remote control toys are an awesome way to have some fun and let your imagination run wild. Whether it’s racing cars, flying drones, or even controlling a little robot, these toys let you take charge of the action. They’re not just for kids—adults love them too! You can race around, do tricks, or just enjoy the thrill of controlling something with a simple push of a button. Plus, they’re a great way to practice coordination and problem-solving. With so many cool options out there, there’s a remote control toy for pretty much anyone and any interest.
   Updated: 2026-04-18T11:21:57Z
@@ -2493,22 +2493,22 @@
   Updated: 2025-08-12T11:12:51Z
   Total Products: 3
 - [ALL KEYCHAIN](https://theworldofnerds.com/collections/all-keychain): Unlock your style with our collection of unique and customizable keychains! Whether you’re looking for fun, quirky designs or sleek, minimalist accessories, we have keychains to suit every personality. Perfect for holding your keys, adding a touch of charm to your bags, or giving as thoughtful gifts, our keychains are as functional as they are fashionable. Browse through our wide selection and find the perfect keychain to express your style!
-  Updated: 2026-12-20T12:10:20Z
+  Updated: 2026-12-28T12:09:04Z
   Total Products: 447
 - [CARTOON KEYCHAINS](https://theworldofnerds.com/collections/cartoon-keychains): Add some fun and personality to your keys with our vibrant collection of cartoon keychains! Featuring your favorite animated characters, these keychains are the perfect way to showcase your love for beloved cartoons. Made with high-quality materials and colorful designs, each keychain is a delightful accessory that will brighten up your day. Whether you're a fan of classic cartoons, modern favorites, or quirky characters, our collection has something for everyone. Ideal for gifting, collecting, or adding a playful touch to your everyday essentials, these cartoon keychains are sure to bring a smile wherever you go!
-  Updated: 2026-12-16T12:12:55Z
+  Updated: 2026-12-23T12:11:58Z
   Total Products: 119
 - [DC & MARVEL KEYCHAINS](https://theworldofnerds.com/collections/dc-marvel-keychains): Show off your superhero pride with our epic collection of DC and Marvel keychains! Featuring your favorite characters from both iconic universes, these keychains are perfect for fans of all ages. Whether you're team Batman, Wonder Woman, Spider-Man, or Iron Man, our keychains bring your beloved heroes and villains to life in vibrant, durable designs. Made with high-quality materials, these keychains are not just functional, but a stylish way to express your fandom. Add a heroic touch to your everyday essentials or give the perfect gift to a fellow superhero enthusiast!
   Updated: 2026-11-14T12:10:11Z
   Total Products: 34
 - [ANIME KEYCHAIN](https://theworldofnerds.com/collections/anime-keychain): Show your love for anime with our exclusive collection of Anime Keychains! Featuring your favorite characters from popular anime series, these keychains are the perfect way to carry a piece of your fandom wherever you go. Made with vibrant colors and high-quality materials, each keychain is designed to showcase the iconic heroes, villains, and moments that make anime so unforgettable. Whether you’re looking to add some personality to your bag, keys, or accessories, our anime keychains are the perfect way to express your passion for the world of anime!
-  Updated: 2026-12-20T12:10:20Z
+  Updated: 2026-12-28T12:09:04Z
   Total Products: 272
 - [SPORTS KEYCHAIN](https://theworldofnerds.com/collections/sports-keychain): Show off your love for sports with our collection of Sports Keychains! Whether you're a fan of football, basketball, soccer, or any other sport, these keychains are the perfect way to carry a symbol of your favorite game with you. Crafted with attention to detail and durable materials, each keychain features iconic sports equipment, team logos, or action-packed designs that will make a bold statement. Perfect for athletes, fans, or anyone who loves the thrill of the game, these sports keychains are a great addition to your everyday essentials or make an ideal gift for the sports enthusiast in your life.
   Updated: 2026-09-01T11:10:36Z
   Total Products: 7
 - [ALL DIECAST BIKES](https://theworldofnerds.com/collections/diecast-bikes): Rev up your collection with our detailed Diecast Bikes! These miniature replicas are crafted with precision and attention to detail, capturing the sleek design and power of iconic motorcycles. From classic cruisers to modern superbikes, each diecast bike is built to impress with high-quality materials and realistic features. Whether you're a motorcycle enthusiast or a collector, these diecast bikes are perfect for displaying your love for two-wheelers. Start your collection today and bring home the perfect addition to your garage or display shelf!
-  Updated: 2026-12-05T12:13:52Z
+  Updated: 2026-12-24T12:11:31Z
   Total Products: 57
 - [ACCESSORIES](https://theworldofnerds.com/collections/accessories): Unleash your ninja spirit with our collection of Naruto Rings! Inspired by the iconic symbols and characters from the world of Naruto, these rings are the perfect way to showcase your love for the series. Crafted with intricate details, each ring represents elements from the Hidden Villages, clans, and powerful shinobi, making them a must-have for any true fan. Whether you’re looking for a symbol of the Sharingan, the Akatsuki cloud, or the Leaf Village, our Naruto rings combine style and fandom, letting you carry a piece of the ninja world wherever you go.
   Updated: 2026-12-13T12:10:42Z
@@ -2520,10 +2520,10 @@
   Updated: 2026-02-10T05:44:47Z
   Total Products: 4
 - [ALL HOT WHEELS](https://theworldofnerds.com/collections/all-hot-wheels-1): Rev up your collection with our exciting selection of Hot Wheels cars and accessories! From classic die-cast vehicles to exclusive limited-edition models, our collection brings the thrill of high-speed racing and vibrant designs right to your fingertips. Perfect for collectors and kids alike, each Hot Wheels car is crafted with intricate details and built for fast fun. Explore our range of iconic cars, customizable tracks, and themed sets, and race into action with the ultimate Hot Wheels experience. Fasten your seatbelt and let the adventures begin.
-  Updated: 2026-11-22T12:10:32Z
+  Updated: 2026-12-22T12:13:17Z
   Total Products: 213
 - [SHOP BY MERCHANDISE](https://theworldofnerds.com/collections/anime-action-figures): Explore our exclusive collection of nerd-inspired merchandise, carefully curated for fans of all things geeky! Whether you're into gaming, comics, anime, or pop culture, we have something special for you. Browse through categories like apparel, collectibles, accessories, and home decor to find the perfect addition to your collection. Level up your fandom with high-quality products designed for true enthusiasts. Start shopping now and bring your favorite worlds to life!
-  Updated: 2026-12-16T12:12:55Z
+  Updated: 2026-12-28T12:09:04Z
   Total Products: 571
 - [MAISTO BIKE SCALE 1:6](https://theworldofnerds.com/collections/maisto-scale-1-6): Step up your collection with the impressive Maisto 1:6 Scale Bikes! Known for their exceptional attention to detail and craftsmanship, Maisto offers highly realistic, fully-functional diecast models that are perfect for motorcycle enthusiasts and collectors. With a scale of 1:6, these bikes are larger and packed with intricate features like movable parts, detailed engines, and authentic finishes. From sportbikes to choppers, Maisto’s 1:6 scale bikes are the ultimate way to showcase your love for motorcycles. Whether displayed on a shelf or added to your collection, these models are built to impress.
   Updated: 2026-11-11T09:18:36Z
@@ -2541,10 +2541,10 @@
   Updated: 2026-12-18T12:13:07Z
   Total Products: 74
 - [COLLECTABLES & FIGURES](https://theworldofnerds.com/collections/collectables-figures): "Expand your collection with our latest collectibles & figures! From highly detailed action figures and statues to limited-edition Funko Pop! collectibles, keychains, and more, we have something for every fan. Whether you're into anime, superheroes, gaming, or movie icons, these premium-quality pieces bring your favorite characters to life. Perfect for display, gifting, or adding to your ever-growing collection—grab yours before they’re gone!" 🎮🔥🧩
-  Updated: 2026-12-18T12:13:07Z
+  Updated: 2026-12-25T12:08:22Z
   Total Products: 621
 - [ANIME & POP CULTURE](https://theworldofnerds.com/collections/anime-pop-culture): "Level up your collection with our latest anime and pop culture arrivals! From highly detailed action figures and adorable Funko Pop! collectibles to stylish keychains, posters, and apparel, we have everything a true fan needs. Whether you're looking to decorate your space, accessorize your style, or expand your collection with exclusive finds, these must-have items bring your favorite characters to life. Don't miss out—shop now and celebrate your fandom in the best way possible!" 🚀🔥
-  Updated: 2026-12-20T12:10:20Z
+  Updated: 2026-12-23T12:11:58Z
   Total Products: 433
 - [TOYS & EXPLORERS FAVOURITES](https://theworldofnerds.com/collections/toys-explorers-favourites): "Unleash the fun with our Toys & Explorers' Favorites collection! From action-packed figures and interactive playsets to educational toys and adventure-ready collectibles, there’s something for every young explorer and collector. Whether you're into superheroes, anime, fantasy worlds, or hands-on discovery, our carefully curated selection brings imagination to life. Perfect for kids and the young at heart—shop now and start your next adventure!" 🚀🎮✨
   Updated: 2026-08-12T11:11:37Z
@@ -2565,7 +2565,7 @@
   Updated: 2026-11-11T09:18:37Z
   Total Products: 9
 - [NARUTO](https://theworldofnerds.com/collections/naruto): Naruto Collection – Unleash Your Ninja Spirit! Step into the world of shinobi with our exclusive Naruto merchandise, featuring epic apparel, high-quality hoodies, t-shirts, accessories, collectible figurines, and iconic headbands inspired by the Hidden Leaf Village. Whether you're a die-hard fan of Naruto Uzumaki, Sasuke Uchiha, or the legendary Hokages, our collection lets you showcase your ninja pride in style. Train like a shinobi and represent your favorite anime with officially inspired Naruto gear. Shop now and awaken your inner ninja!
-  Updated: 2026-12-13T12:10:42Z
+  Updated: 2026-12-25T12:08:22Z
   Total Products: 121
 - [DEMON SLAYER](https://theworldofnerds.com/collections/demon-slayer): Demon Slayer Collection – Embrace the way of the blade and immerse yourself in the world of Kimetsu no Yaiba with our exclusive Demon Slayer merchandise. Discover high-quality apparel, hoodies, t-shirts, accessories, collectible figurines, and iconic Nichirin sword replicas. Whether you admire Tanjiro’s determination, Nezuko’s resilience, or the fierce Hashira warriors, our collection lets you showcase your love for the series in style. Gear up like a true demon slayer and bring the spirit of the anime to life. Shop now and join the fight against the demons.
   Updated: 2026-12-12T12:16:05Z
@@ -2580,7 +2580,7 @@
   Updated: 2026-12-16T12:12:55Z
   Total Products: 44
 - [POKEMON](https://theworldofnerds.com/collections/pokemon): Pokemon Collection – Catch ‘em all with our exclusive Pokemon merchandise, perfect for trainers of all ages. Explore a wide range of apparel, hoodies, t-shirts, accessories, collectible figurines, and iconic items featuring Pikachu, Charizard, Eevee, and other beloved Pokemon. Whether you’re a longtime fan or just starting your journey, our collection brings the magic of the Pokemon world to life. Train, battle, and collect your favorites in style. Shop now and become the ultimate Pokemon Master.
-  Updated: 2026-12-01T12:16:21Z
+  Updated: 2026-12-23T12:11:58Z
   Total Products: 63
 - [DEATH NOTE](https://theworldofnerds.com/collections/death-note): Death Note Collection – Enter the world of mystery and mind games with our exclusive Death Note merchandise. Discover a dark and stylish selection of apparel, hoodies, t-shirts, accessories, collectible figurines, and iconic items inspired by Light Yagami, L, Ryuk, and the legendary Death Note itself. Whether you admire Light’s intellect, L’s detective skills, or the thrilling battle of wits, our collection lets you showcase your love for the series. Shop now and embrace the power of Death Note.
   Updated: 2026-11-04T12:10:35Z
@@ -2601,7 +2601,7 @@
   Updated: 2026-11-19T12:10:17Z
   Total Products: 49
 - [SHOP ALL BY MERCHANDISE](https://theworldofnerds.com/collections/shop-all-by-merchandise): New arrivals are here! Explore the latest action figures, Funko Pop! collectibles, keychains, and more—perfect for every fan and collector. Whether you're hunting for rare finds, adding to your collection, or looking for the perfect gift, our newest merchandise has something for everyone. Shop now and grab your favorites before they’re gone!" 🎉🔥
-  Updated: 2026-12-20T12:10:20Z
+  Updated: 2026-12-28T12:09:04Z
   Total Products: 960
 - [MARVEL](https://theworldofnerds.com/collections/marvel): "Unleash the power of the Marvel Universe with our latest collection of action figures, Funko Pop! collectibles, keychains, and more! From legendary heroes like Spider-Man, Iron Man, Thor, and Captain America to iconic villains like Thanos and Loki, these high-quality collectibles bring the epic battles and stories of Marvel to life. Whether you're a die-hard fan or a passionate collector, now’s your chance to assemble your favorite characters and celebrate the legacy of Marvel. Shop now and bring the action home!" 🦸♂️⚡🔥
   Updated: 2026-12-09T12:12:28Z
@@ -2619,13 +2619,13 @@
   Updated: 2026-02-11T09:58:38Z
   Total Products: 1
 - [NEW ARRIVALS 📢](https://theworldofnerds.com/collections/new-arrivals-📢): New arrivals just dropped! Explore a fresh selection of high-quality die-cast cars and collectibles, perfect for expanding your collection or finding that one special piece. Whether you're a passionate collector or just starting out, our latest additions feature stunning details, unique designs, and limited-edition finds that you won’t want to miss. Grab yours now before they  out!" 🚗✨
-  Updated: 2026-12-17T12:13:43Z
+  Updated: 2026-12-28T12:09:04Z
   Total Products: 1128
 - [Light Boxes](https://theworldofnerds.com/collections/light-boxes)
   Updated: 2026-11-30T12:13:13Z
   Total Products: 8
 - [SUPER MARIO](https://theworldofnerds.com/collections/super-mario)
-  Updated: 2026-05-09T11:20:31Z
+  Updated: 2026-12-25T12:08:22Z
   Total Products: 7
 - [ZD Toys](https://theworldofnerds.com/collections/zd-toys)
   Updated: 2026-11-04T12:10:35Z
@@ -2634,7 +2634,7 @@
   Updated: 2026-08-02T11:10:10Z
   Total Products: 17
 - [⚡ ALL ANIME MERCHANDISE ⚔️🔥](https://theworldofnerds.com/collections/all-anime-merchandise)
-  Updated: 2026-12-13T12:10:42Z
+  Updated: 2026-12-25T12:08:22Z
   Total Products: 412
 - [MATCHBOX](https://theworldofnerds.com/collections/matchbox)
   Updated: 2026-09-19T11:10:13Z
@@ -2667,10 +2667,10 @@
   Updated: 2026-11-11T09:18:37Z
   Total Products: 20
 - [Roster](https://theworldofnerds.com/collections/roster)
-  Updated: 2026-10-30T12:23:28Z
+  Updated: 2026-12-23T12:11:58Z
   Total Products: 12
 - [RASTAR](https://theworldofnerds.com/collections/rastar)
-  Updated: 2026-11-11T09:18:38Z
+  Updated: 2026-12-23T12:11:58Z
   Total Products: 12
 - [Soft toy](https://theworldofnerds.com/collections/soft-toy)
   Updated: 2026-09-30T11:11:35Z
@@ -2703,13 +2703,13 @@
   Updated: 2026-08-25T10:23:09Z
   Total Products: 4
 - [Maisto](https://theworldofnerds.com/collections/maisto-1): - The World Of Nerds
-  Updated: 2026-12-05T12:13:52Z
+  Updated: 2026-12-24T12:11:31Z
   Total Products: 59
 - [Bburago](https://theworldofnerds.com/collections/bburago-1): - The World Of Nerds
   Updated: 2026-11-11T09:18:38Z
   Total Products: 67
 - [NARUTO d](https://theworldofnerds.com/collections/naruto-1): - The World Of Nerds
-  Updated: 2026-12-13T12:10:42Z
+  Updated: 2026-12-29T07:22:41Z
   Total Products: 75
 - [JUJUTSU KAISEN ACTION FIGURES](https://theworldofnerds.com/collections/jujutsu-kaisen-action-figures): - The World Of Nerds
   Updated: 2026-11-05T12:10:04Z
@@ -2757,7 +2757,7 @@
   Updated: 2026-03-26T13:14:35Z
   Total Products: 3
 - [NARUTO ACTION FIGURE](https://theworldofnerds.com/collections/naruto-action-figures): - The World Of Nerds
-  Updated: 2026-11-28T12:18:14Z
+  Updated: 2026-12-25T12:08:22Z
   Total Products: 63
 - [NARUTO PREMIUM STATUES](https://theworldofnerds.com/collections/naruto-premium-statues): - The World Of Nerds
   Updated: 2026-02-25T11:38:52Z
@@ -2841,7 +2841,7 @@
   Updated: 2026-02-27T06:16:35Z
   Total Products: 1
 - [ACTION FIGURES ALL](https://theworldofnerds.com/collections/action-figures-1): - The World Of Nerds
-  Updated: 2026-12-09T12:12:28Z
+  Updated: 2026-12-25T12:08:22Z
   Total Products: 394
 - [PREMIUM STATUES](https://theworldofnerds.com/collections/premium-statues): - The World Of Nerds
   Updated: 2026-08-31T12:31:00Z
@@ -2853,7 +2853,7 @@
   Updated: 2026-12-05T12:13:52Z
   Total Products: 41
 - [SILICON KEYCHAIN](https://theworldofnerds.com/collections/keychains-at-149): - The World Of Nerds
-  Updated: 2026-12-20T12:10:20Z
+  Updated: 2026-12-23T12:11:58Z
   Total Products: 244
 - [POKEMON COMBOS](https://theworldofnerds.com/collections/pokemon-combos): - The World Of Nerds
   Updated: 2026-11-05T12:10:04Z
@@ -2865,7 +2865,7 @@
   Updated: 2026-03-13T07:36:14Z
   Total Products: 5
 - [POKEMON KEYCHAINS](https://theworldofnerds.com/collections/pokemon-keychains): - The World Of Nerds
-  Updated: 2026-12-12T12:16:05Z
+  Updated: 2026-12-23T12:11:58Z
   Total Products: 40
 - [POKEMON LIGHT](https://theworldofnerds.com/collections/pokemon-light): - The World Of Nerds
   Updated: 2026-03-13T07:47:59Z
@@ -2880,7 +2880,7 @@
   Updated: 2026-12-11T12:11:24Z
   Total Products: 46
 - [CAR KEYCHAIN](https://theworldofnerds.com/collections/car-keychain): - The World Of Nerds
-  Updated: 2026-12-15T12:12:15Z
+  Updated: 2026-12-27T12:10:06Z
   Total Products: 19
 - [SHADOW LIGHT BOX](https://theworldofnerds.com/collections/shadow-light-box): - The World Of Nerds
   Updated: 2026-11-26T12:11:36Z
@@ -2897,6 +2897,9 @@
 - [key](https://theworldofnerds.com/collections/key): - The World Of Nerds
   Updated: 2026-08-25T10:23:09Z
   Total Products: 4
+- [3D Frames](https://theworldofnerds.com/collections/3d-frames)
+  Updated: 2026-12-29T07:27:51Z
+  Total Products: 10
 
 ## Store Pages
 
@@ -2924,6 +2927,8 @@
   Updated: 2026-09-23T12:14:50Z
 - [The World Of Nerds Gaming](https://theworldofnerds.com/pages/twngaming): /* ========================================================= TWN GAMING / KEYBOARD CAP LINK PAGE ==================================================...
   Updated: 2026-09-23T12:53:26Z
+- [frames](https://theworldofnerds.com/pages/frames)
+  Updated: 2026-12-29T12:50:23Z
 
 ## Policies
 
