@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2023-08-09T20:13:10Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T01:26:27.975Z
+- Updated At: 2026-12-30T01:02:06.274Z
 
 ## Products
 
@@ -111,30 +111,6 @@ your agent can transact everywhere.
   - [3XL](https://dustyslay.merchmadeeasy.com/products/howl-at-the-moon-tee-1?variant=47617930494269)
     Availability: Available
     Price: $30.00 USD
-- [We're Having A Good Time Tee](https://dustyslay.merchmadeeasy.com/products/were-having-a-good-time-tee-1): 100% Cotton Nothing says "We're having a good time" like saying "We're having a good time!" Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 19 17 M 29 20 17 3/4 L 30 21 1/2 18 1/2 XL 31 23 1/2 19 1/4 2XL 32 24 1/2 20 3XL 32 1/2 27 1/2 20 3/4
-  Updated: 2026-12-17T16:44:12Z
-  Vendor: Dusty Slay
-  Product Type: T-Shirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0807/3016/1469/files/DustyGoodTime.png?v=1713537783
-  - [S](https://dustyslay.merchmadeeasy.com/products/were-having-a-good-time-tee-1?variant=46525977985341)
-    Availability: Not Available
-    Price: $15.00 USD
-  - [M](https://dustyslay.merchmadeeasy.com/products/were-having-a-good-time-tee-1?variant=46525978050877)
-    Availability: Not Available
-    Price: $15.00 USD
-  - [L](https://dustyslay.merchmadeeasy.com/products/were-having-a-good-time-tee-1?variant=46525978116413)
-    Availability: Not Available
-    Price: $15.00 USD
-  - [XL](https://dustyslay.merchmadeeasy.com/products/were-having-a-good-time-tee-1?variant=46525978181949)
-    Availability: Not Available
-    Price: $15.00 USD
-  - [2XL](https://dustyslay.merchmadeeasy.com/products/were-having-a-good-time-tee-1?variant=46525978476861)
-    Availability: Not Available
-    Price: $15.00 USD
-  - [3XL](https://dustyslay.merchmadeeasy.com/products/were-having-a-good-time-tee-1?variant=46525978542397)
-    Availability: Available
-    Price: $15.00 USD
 - [Dusty Slay White Racing Tee](https://dustyslay.merchmadeeasy.com/products/racing-tee): This shirt is a satire NASCAR shirt. Dusty used to wear a lot of NASCAR t-shirts growing up and he always wanted one of his own. Now he has it! The shirt has Dusty's jokes listed as the sponsors and his hand is waving out the window! You gotta get this shirt! Made of 100% preshrunk cotton. Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 19 17 M 29 20 17 3/4 L 30 21 1/2 18 1/2 XL 31 23 1/2 19 1/4 2XL 32 24 1/2 20 3XL 32 1/2 27 1/2 20 3/4
   Updated: 2026-12-17T16:44:13Z
   Vendor: Dusty Slay
@@ -198,7 +174,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [Good Time Patch Hat - Navy](https://dustyslay.merchmadeeasy.com/products/were-having-a-good-time-patch-hat-black): We're Having A Good Time! Fabric: Cotton/Poly Blend Closure: Plastic Snapback Fit: One Size Fits Most Panels: 5
-  Updated: 2026-12-17T16:44:15Z
+  Updated: 2026-12-23T02:27:16Z
   Vendor: Dusty Slay
   Product Type: Hat
   Availability: Available
@@ -253,45 +229,21 @@ your agent can transact everywhere.
     Availability: Available
     Price: $30.00 USD
 - [We're Having A Good Time Sticker](https://dustyslay.merchmadeeasy.com/products/were-having-a-good-time-sticker): 3.5 inches wide3.5 inches tall
-  Updated: 2026-12-17T16:44:18Z
+  Updated: 2026-12-22T07:08:46Z
   Vendor: Dusty Slay
   Product Type: Sticker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/3016/1469/files/DSWe_reHavingAGoodTimeSticker.png?v=1736266436
   Price: $5.00 USD
-- [Navy Good Time Tee](https://dustyslay.merchmadeeasy.com/products/navy-good-time-tee): Dusty Slay "We're Having A Good Time" Tee in navy with front print only. Size Body Length (in) Chest Width (Laid Flat) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-17T20:46:02Z
-  Vendor: Dusty Slay
-  Product Type: T-Shirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0807/3016/1469/files/163902_1_299946_d_jpg.png?v=1746111698
-  - [S](https://dustyslay.merchmadeeasy.com/products/navy-good-time-tee?variant=50254431355197)
-    Availability: Not Available
-    Price: $30.00 USD
-  - [M](https://dustyslay.merchmadeeasy.com/products/navy-good-time-tee?variant=50254431387965)
-    Availability: Not Available
-    Price: $30.00 USD
-  - [L](https://dustyslay.merchmadeeasy.com/products/navy-good-time-tee?variant=50254431420733)
-    Availability: Available
-    Price: $30.00 USD
-  - [XL](https://dustyslay.merchmadeeasy.com/products/navy-good-time-tee?variant=50254431453501)
-    Availability: Not Available
-    Price: $30.00 USD
-  - [2XL](https://dustyslay.merchmadeeasy.com/products/navy-good-time-tee?variant=50254431486269)
-    Availability: Not Available
-    Price: $30.00 USD
-  - [3XL](https://dustyslay.merchmadeeasy.com/products/navy-good-time-tee?variant=50254431519037)
-    Availability: Not Available
-    Price: $30.00 USD
 - [Good Time Dad Hat](https://dustyslay.merchmadeeasy.com/products/good-time-dad-hat): We're Having A Good Time Dad Hat in navy with print on the front and Dusty's name on the back! 100% cotton Unstructured, six-panel, low-profile, pre-curved visor
-  Updated: 2026-12-20T20:28:10Z
+  Updated: 2026-12-23T21:06:11Z
   Vendor: Dusty Slay
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0807/3016/1469/files/DSDADHAT.png?v=1760460416
   Price: $35.00 USD
 - [Alright Trucker Hat](https://dustyslay.merchmadeeasy.com/products/alright-trucker-hat): Tricolor embroidered stripes on both side panels. 5-Panel, 3 3/4" Structured Crown Heavy Cotton Twill Front Heavy Mesh Back Snap Closure
-  Updated: 2026-12-20T17:02:46Z
+  Updated: 2026-12-24T21:19:36Z
   Vendor: Dusty Slay
   Product Type: Hat
   Availability: Available
@@ -325,55 +277,55 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://dustyslay.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-21T12:10:44Z
+  Updated: 2026-12-27T20:01:10Z
   Total Products: 33
 - [Apparel](https://dustyslay.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-18T12:14:46Z
+  Updated: 2026-12-27T20:01:10Z
   Total Products: 17
 - [Accessories](https://dustyslay.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-21T12:10:44Z
+  Updated: 2026-12-25T12:10:24Z
   Total Products: 21
 - [](https://dustyslay.merchmadeeasy.com/collections/)
-  Updated: 2026-12-21T12:10:44Z
-  Total Products: 14
+  Updated: 2026-12-27T08:02:10Z
+  Total Products: 12
 - [All](https://dustyslay.merchmadeeasy.com/collections/all-merch)
-  Updated: 2026-12-21T12:10:44Z
+  Updated: 2026-12-27T20:01:10Z
   Total Products: 38
 - [Hats](https://dustyslay.merchmadeeasy.com/collections/hats)
-  Updated: 2026-12-21T12:10:44Z
+  Updated: 2026-12-25T12:10:24Z
   Total Products: 13
 - [Outerwear](https://dustyslay.merchmadeeasy.com/collections/outerwear)
   Updated: 2026-12-16T17:06:49Z
   Total Products: 2
 - [Tees](https://dustyslay.merchmadeeasy.com/collections/t-shirts)
-  Updated: 2026-12-18T12:14:46Z
+  Updated: 2026-12-27T20:01:10Z
   Total Products: 15
 - [New Arrivals](https://dustyslay.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-18T12:14:46Z
+  Updated: 2026-12-27T20:01:10Z
   Total Products: 4
 - [Classics](https://dustyslay.merchmadeeasy.com/collections/classics)
-  Updated: 2026-12-16T17:06:49Z
+  Updated: 2026-12-27T20:01:09Z
   Total Products: 7
 - [Having A Good Time](https://dustyslay.merchmadeeasy.com/collections/having-a-good-time)
-  Updated: 2026-12-17T20:26:44Z
+  Updated: 2026-12-27T20:01:10Z
   Total Products: 12
 - [Dusty's Face On A Shirt](https://dustyslay.merchmadeeasy.com/collections/face-on-a-shirt)
   Updated: 2026-12-16T17:06:49Z
   Total Products: 4
 - [The Night Shift Tour](https://dustyslay.merchmadeeasy.com/collections/the-night-shift-tour)
-  Updated: 2026-12-16T17:06:49Z
+  Updated: 2026-12-22T12:10:51Z
   Total Products: 6
 - [UPSELL](https://dustyslay.merchmadeeasy.com/collections/upsell)
-  Updated: 2026-12-16T17:06:50Z
+  Updated: 2026-12-22T12:10:51Z
   Total Products: 8
 - [Black Friday ](https://dustyslay.merchmadeeasy.com/collections/black-friday-)
-  Updated: 2026-12-21T12:10:44Z
+  Updated: 2026-12-27T20:01:09Z
   Total Products: 20
 - [Last Chance](https://dustyslay.merchmadeeasy.com/collections/last-chance)
-  Updated: 2026-12-16T17:06:50Z
+  Updated: 2026-12-27T20:01:09Z
   Total Products: 8
 - [4/20 BOGO](https://dustyslay.merchmadeeasy.com/collections/4-20-bogo)
-  Updated: 2026-12-16T17:06:50Z
+  Updated: 2026-12-27T20:01:09Z
   Total Products: 5
 
 ## Store Pages
