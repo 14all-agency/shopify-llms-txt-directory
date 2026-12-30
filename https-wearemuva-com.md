@@ -8,33 +8,33 @@
 - Timezone: Europe/London
 - Created At: 2026-02-03T19:02:43Z
 - Contact Email: hello@wearemuva.com
-- Updated At: 2026-12-22T00:31:03.023Z
+- Updated At: 2026-12-30T00:29:29.711Z
 
 ## Products
 
 - [Fushi Vegan Collagen Builder for Hair, Skin & Joints | MUVA](https://wearemuva.com/products/vegan-collagen-builder): Nourish from within. Shop the Fushi Vegan Collagen Builder — to support stronger hair, radiant skin, and healthy joints, naturally.
-  Updated: 2026-12-21T22:04:32Z
+  Updated: 2026-12-29T10:11:52Z
   Vendor: Fushi Wellbeing
   Product Type: Herbal Blend
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/vegan_collagen_builder_fa88f47d-c8ab-4854-bbf5-1c9fd93094ff.webp?v=1780880162
   Price: £30.00 GBP
 - [Sleep Cheat Night Cream for Soft, Fresh-Looking Skin](https://wearemuva.com/products/sleep-cheat-night-cream): Wake up to softer, more hydrated skin. Shop Sleep Cheat Night Cream — curated by MUVA for deep overnight nourishment and a complexion that feels renewed.
-  Updated: 2026-12-21T16:35:37Z
+  Updated: 2026-12-27T17:31:26Z
   Vendor: SKN TO SKN
   Product Type: Moisturiser
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/sleep-cheat-night-cream_d2b242db-5a24-4269-907a-03beac8d1cd4.jpg?v=1777299881
   Price: £30.00 GBP
 - [Multi-Tasking Face Serum | Pregnancy-Safe Hydrating Serum | MUVA](https://wearemuva.com/products/multi-tasking-face-serum): One serum, multiple benefits. Shop the pregnancy-safe multi-tasking face serum for hydration, refined texture, and skin that visibly glows. Suitable for breastfeeding.
-  Updated: 2026-12-21T16:35:35Z
+  Updated: 2026-12-29T08:34:05Z
   Vendor: SKN TO SKN
   Product Type: Serum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Untitled_design-12.png?v=1777299887
   Price: £35.00 GBP
 - [Glow & Go SPF 30 Moisturiser for Daily Sun Protection](https://wearemuva.com/products/glow-go-daily-moisturiser-with-mineral-spf-30): Hydration and sun protection in one. Shop Glow & Go SPF 30 moisturiser. A lightweight, glowing finish you'll actually want to wear every day.
-  Updated: 2026-12-19T05:09:06Z
+  Updated: 2026-12-27T10:22:35Z
   Vendor: SKN TO SKN
   Product Type: Moisturiser
   Availability: Available
@@ -46,14 +46,14 @@
     Availability: Available
     Price: £30.00 GBP
 - [Balancing Act Gel to Oil Cleanser for Fresh Skin](https://wearemuva.com/products/balancing-act-gel-to-oil-cleanser): Makeup, impurities, the day - all of it gone. Shop Balancing Act gel-to-oil cleanser for a thorough, skin-kind cleanse that leaves you balanced.
-  Updated: 2026-12-21T10:06:57Z
+  Updated: 2026-12-27T12:08:02Z
   Vendor: SKN TO SKN
   Product Type: Cleanser
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/balancing-act-gel-to-oil-cleanser-independent.jpg?v=1777299885
   Price: £29.00 GBP
 - [Flow Freedom Period Underwear](https://wearemuva.com/products/flow-freedom-period-underwear): Ruby Cup Flow Freedom: high-absorbency, reusable period underwear for heavy flow days, with no back-up needed. Cold wash, air dry. At MUVA.
-  Updated: 2026-12-20T21:35:13Z
+  Updated: 2026-12-27T20:28:21Z
   Vendor: Ruby Cup
   Product Type: Period Underwear
   Availability: Available
@@ -187,7 +187,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Ruby_Cup_flow_freedom_period_underwear_dusty_rose.jpg?v=1777300478
     Price: £24.95 GBP
 - [Ruby Cup Steriliser for Menstrual Cup Care | MUVA](https://wearemuva.com/products/ruby-steriliser): Keep your Ruby Cup clean and ready. The Ruby Steriliser makes menstrual cup hygiene simple, effective, and built into your routine.
-  Updated: 2026-12-21T10:02:33Z
+  Updated: 2026-12-29T14:30:57Z
   Vendor: Ruby Cup
   Product Type: Menstrual Cup Accessory
   Availability: Available
@@ -213,13 +213,13 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/PURPLE.jpg?v=1777300499
     Price: £13.95 GBP
 - [Fearless Period Underwear](https://wearemuva.com/products/fearless-period-underwear): Ruby Cup Fearless: lightweight, reusable period underwear for light flow days, in place of liners or pads. Cotton lining, cold wash. At MUVA.
-  Updated: 2026-12-18T18:38:11Z
+  Updated: 2026-12-22T15:19:15Z
   Vendor: Ruby Cup
   Product Type: Period Underwear
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/5_41f76b89-46b2-46a8-9fa0-72770199e0b9.jpg?v=1777300498
   - [Lilac / XS](https://wearemuva.com/products/fearless-period-underwear?variant=57140511015243)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/5_41f76b89-46b2-46a8-9fa0-72770199e0b9.jpg?v=1777300498
     Price: £18.95 GBP
   - [Lilac / S](https://wearemuva.com/products/fearless-period-underwear?variant=57140511048011)
@@ -315,7 +315,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/1_5e1573b7-302d-44ef-87e7-9d4c7979f856.jpg?v=1777300499
     Price: £18.95 GBP
 - [Ruby Kegel Trainer | Pelvic Floor Trainer for Pregnancy | MUVA](https://wearemuva.com/products/ruby-kegel-trainer): Train pelvic muscles during and after pregnancy with a discreet kegel trainer designed for targeted workouts and better control. Feel the difference over time.
-  Updated: 2026-12-18T18:38:12Z
+  Updated: 2026-12-22T15:22:26Z
   Vendor: Ruby Cup
   Product Type: Kegel Trainer
   Availability: Available
@@ -329,7 +329,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/PurpleKegelVertical_75042bbe-563f-4faa-b351-1f2987622fef.jpg?v=1777300498
     Price: £12.95 GBP
 - [Ruby Cup Menstrual Cup](https://wearemuva.com/products/ruby-cup-menstrual-cup): The Ruby Cup: a reusable menstrual cup in 100% -grade silicone, trusted since 2011. Swim, travel and get on with your day.
-  Updated: 2026-12-21T10:02:41Z
+  Updated: 2026-12-29T20:41:50Z
   Vendor: Ruby Cup
   Product Type: Menstrual Cup
   Availability: Available
@@ -375,84 +375,84 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/15_25186c61-adf8-49c7-99d0-d7a96bdcbd25.jpg?v=1777300503
     Price: £25.95 GBP
 - [Fushi's Gut Detox Bundle for Digestive Balance & Wellness | MUVA](https://wearemuva.com/products/gut-detox-bundle): Reset from the inside out. Shop the Gut Detox Bundle with targeted ingredients to support digestive balance and internal cleansing.
-  Updated: 2026-12-21T18:17:31Z
+  Updated: 2026-12-29T16:48:47Z
   Vendor: Fushi Wellbeing
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/triphala_aloe_milk.webp?v=1780880287
   Price: £58.00 GBP
 - [Organic Shea Butter 200g for Soft Nourished Skin](https://wearemuva.com/products/organic-shea-butter-200g): Pure, rich, and deeply nourishing. Shop organic shea butter 200g — a skin and hair essential curated by MUVA for lasting moisture and softness.
-  Updated: 2026-12-21T19:08:42Z
+  Updated: 2026-12-29T13:16:17Z
   Vendor: Fushi Wellbeing
   Product Type: Shea Butter
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/shea_butter_45c246e3-9796-45ce-9191-ef6bb85943fc.webp?v=1780880345
   Price: £21.00 GBP
 - [Fushi Muscle & Joints Oil 100ml – Warming Massage Oil | MUVA](https://wearemuva.com/products/really-good-muscle-joints-oil-100ml): A warming Ayurvedic massage oil built on the traditional Mahanarayan blend: 23 herbs, including Fresh-Ground® ashwagandha, tulsi and boswellia, in coconut, almond, jojoba and sesame oils. Naturally scented with eucalyptus, rosemary, camphor, ginger, clove and black pepper. Massage into tired muscles and joints after exercise, morning and night. For tired, achy muscles after exercise, or period-day aches that want a warm massage. Made by Fushi, chosen and sold by MUVA.
-  Updated: 2026-12-21T20:30:30Z
+  Updated: 2026-12-29T23:25:06Z
   Vendor: Fushi Wellbeing
   Product Type: Body Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/rgmjo_9c425017-ad54-4cd3-86d9-e15b81c9af3e.webp?v=1780880357
   Price: £29.00 GBP
 - [Mother & Baby Set for Daily Wellness Support | MUVA](https://wearemuva.com/products/mother-baby-set): Everything you need, thoughtfully paired. Shop mother and baby set for the wellbeing of both of you — from newborn days and beyond.
-  Updated: 2026-12-21T13:15:52Z
+  Updated: 2026-12-29T09:02:06Z
   Vendor: Fushi Wellbeing
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/mother_baby_set_8d7fa187-dd51-46f0-955c-692b4a0606d0.webp?v=1777300778
   Price: £74.00 GBP
 - [Fushi's Skin Support Duo for Balanced, Healthy-Looking Skin | MUVA](https://wearemuva.com/products/skin-support-duo): Two products, one clear goal. Shop the Skin Support Duo curated by Fushi, stocked on MUVA, for balanced complexion, smoother texture, and skin that works in harmony.
-  Updated: 2026-12-21T22:30:37Z
+  Updated: 2026-12-29T10:32:15Z
   Vendor: Fushi Wellbeing
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/skin_support_duo_f9269527-6b03-4f02-a03b-de042bc9cdaf.webp?v=1780880443
   Price: £50.00 GBP
 - [Fushi Turmeric C3 & Bioperine Extract Capsules | MUVA](https://wearemuva.com/products/turmeric-c3-bioperine-extract): High-absorption turmeric, done properly. Shop Fushi Turmeric C3 & Bioperine Extract capsules — for daily anti-inflammatory support and lasting wellness.
-  Updated: 2026-12-21T17:42:25Z
+  Updated: 2026-12-29T11:39:52Z
   Vendor: Fushi Wellbeing
   Product Type: Herbal Blend
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/turmeric_blend_2afc66f9-03f9-4868-8e01-0d8aecf7baba.webp?v=1780880370
   Price: £30.00 GBP
 - [Organic Castor Oil 30ml for Stronger Hair & Skin](https://wearemuva.com/products/organic-castor-oil-30ml): Nourish hair and skin with organic castor oil 30ml. Supports fuller-looking hair and smoother skin with a pure formula. Add it to your routine today.
-  Updated: 2026-12-21T00:17:26Z
+  Updated: 2026-12-29T00:45:55Z
   Vendor: Fushi Wellbeing
   Product Type: Beauty Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/castor_d2950557-5a41-40f3-a9f3-f2e8ed5639e7.webp?v=1780880396
   Price: £8.00 GBP
 - [Really Good Vitamin E Oil 50ml for Skin Nourishment](https://wearemuva.com/products/really-good-vitamin-e-oil-50ml): Nourish skin with vitamin E oil in a 50ml bottle. Helps maintain a smooth, radiant appearance for lasting care. Suitable for daily skin care & skin concerns.
-  Updated: 2026-12-21T22:48:05Z
+  Updated: 2026-12-29T12:19:43Z
   Vendor: Fushi Wellbeing
   Product Type: Beauty Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/vitamin_e_3c45907f-33d5-46e2-8db7-1ab1fbcbe0d1.webp?v=1780880455
   Price: £29.00 GBP
 - [Really Good Stretch Mark Oil 100ml](https://wearemuva.com/products/really-good-stretch-mark-oil-100ml): Nourishing, fast-absorbing, and made with intention. Shop Really Good Stretch Mark Oil 100ml — curated by MUVA for skin that's stretching and shifting.
-  Updated: 2026-12-21T13:30:17Z
+  Updated: 2026-12-29T02:04:45Z
   Vendor: Fushi Wellbeing
   Product Type: Beauty Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/rgsmo_54799be9-094f-4edd-8a57-0007f1ab2683.webp?v=1780880409
   Price: £30.00 GBP
 - [Really Good Cellulite Oil 100ml for Soft and Even Skin](https://wearemuva.com/products/really-good-cellulite-oil-100ml): Discover a cellulite oil formulated to support skin care routines and promote smoother-looking skin through regular use.
-  Updated: 2026-12-21T17:30:37Z
+  Updated: 2026-12-29T11:57:56Z
   Vendor: Fushi Wellbeing
   Product Type: Beauty Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/rgco_d5af4103-4696-40eb-b92a-c6eaf9d920cf.webp?v=1780880435
   Price: £30.00 GBP
 - [Ashwagandha with Vegan MCT Extract for Daily Wellness](https://wearemuva.com/products/ashwagandha-with-vegan-mct-extract): Enhance Calm, focus and balance. Ashwagandha with vegan MCT extract, for daily stress support and a steadier sense of wellbeing.
-  Updated: 2026-12-19T06:36:35Z
+  Updated: 2026-12-29T05:30:35Z
   Vendor: Fushi Wellbeing
   Product Type: Herbal Blend
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/ashwagandha_blend.webp?v=1777300779
   Price: £25.00 GBP
 - [Magnesium Complex for Better Sleep & Muscle Support](https://wearemuva.com/products/magnesium-complex-bisglycinate-taurate): The mineral your body keeps asking for. Shop MUVA Magnesium Complex with bisglycinate and taurate to support restful sleep, a calmer mind, energy and everyday muscle function.
-  Updated: 2026-12-21T19:14:21Z
+  Updated: 2026-12-27T05:09:01Z
   Vendor: Arbor Vitamins
   Product Type: Nutritional Supplement
   Availability: Available
@@ -466,14 +466,14 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/peri-blend-815518.jpg?v=1777550456
   Price: £29.99 GBP
 - [Meno Blend for Menopause Support & Hormonal Balance](https://wearemuva.com/products/meno-blend): Explore Meno Blend, a menopause supplement formulated to support wellbeing, balance, and everyday comfort during menopause.
-  Updated: 2026-12-18T18:38:20Z
+  Updated: 2026-12-23T08:51:49Z
   Vendor: Arbor Vitamins
   Product Type: Nutritional Supplement
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/meno-blend-452241.jpg?v=1777550461
   Price: £29.99 GBP
 - [Multi Nutrient System for Daily Wellness Support](https://wearemuva.com/products/trinity-multi-nutrient-system): Everything your body needs, in one system. Shop Trinity Multi Nutrient System — curated by MUVA for essential vitamins, minerals, and balanced daily nutrition.
-  Updated: 2026-12-21T05:09:35Z
+  Updated: 2026-12-26T05:08:30Z
   Vendor: Arbor Vitamins
   Product Type: Nutritional Supplement
   Availability: Available
@@ -546,7 +546,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/53.jpg?v=1777971201
     Price: £16.00 GBP
 - [Soft Postpartum Boyshorts for Recovery & Daily Wear](https://wearemuva.com/products/postpartum-boyshorts): Gentle, secure, and made for after birth. Shop postpartum boyshorts curated by MUVA for the recovery days that deserve real comfort.
-  Updated: 2026-12-18T18:38:21Z
+  Updated: 2026-12-29T19:58:01Z
   Vendor: Lesh
   Product Type: Postpartum Underwear
   Availability: Available
@@ -612,7 +612,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/45.jpg?v=1777971201
     Price: £17.00 GBP
 - [Clipless Leakproof Nursing Bra With Smooth Fit Support](https://wearemuva.com/products/clipless-comfort-leakproof-nursing-bra): No clips, no fuss. Shop the clipless leakproof nursing bra curated by MUVA for smooth, secure support through every feed.
-  Updated: 2026-12-21T09:59:47Z
+  Updated: 2026-12-29T16:12:01Z
   Vendor: Lesh
   Product Type: Nursing Bra
   Availability: Available
@@ -678,7 +678,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/21.jpg?v=1777971200
     Price: £38.00 GBP
 - [Leakproof Nursing Bra for Easy Feeding & Daily Comfort](https://wearemuva.com/products/lesh-freeflo-2-0-leakproof-nursing-bra): Feeding-ready, leak-managed, and comfortable all day. Shop the Lesh Freeflo 2.0 leakproof nursing bra — curated by MUVA for new mothers who need both function and ease.
-  Updated: 2026-12-21T21:47:56Z
+  Updated: 2026-12-29T20:24:21Z
   Vendor: Lesh
   Product Type: Nursing Bra
   Availability: Available
@@ -748,7 +748,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/31.jpg?v=1777971206
     Price: £39.00 GBP
 - [Anywear Leakproof Nursing Bra for Busy Mums On Go](https://wearemuva.com/products/anywear-leakproof-nursing-bra): From school run to sofa, the Anywear leakproof nursing bra moves with you. Curated by MUVA for feeding mothers who need support that keeps up.
-  Updated: 2026-12-21T22:06:46Z
+  Updated: 2026-12-29T22:35:36Z
   Vendor: Lesh
   Product Type: Nursing Bra
   Availability: Available
@@ -792,7 +792,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/2.jpg?v=1777971206
     Price: £44.00 GBP
   - [L / Beige](https://wearemuva.com/products/anywear-leakproof-nursing-bra?variant=57218351300939)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/7.jpg?v=1777971206
     Price: £44.00 GBP
   - [XL / Matcha](https://wearemuva.com/products/anywear-leakproof-nursing-bra?variant=57988598759755)
@@ -824,49 +824,49 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Health_Club_Web_Assets_Lemon_Stick_Lemons.png?v=1778513826
   Price: £34.99 GBP
 - [Intimate Wipes - Aloe Vera & Chamomile](https://wearemuva.com/products/intimate-wipes-aloe-vera-chamomile): pH-balanced, alcohol-free intimate wipes with aloe vera and chamomile. 10 individually wrapped wipes for period days, the gym or travel.
-  Updated: 2026-12-18T18:38:24Z
+  Updated: 2026-12-28T08:01:26Z
   Vendor: Nila M.
   Product Type: Intimate Wipes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Namnlos_design_33_copy.png?v=1782297772
   Price: £8.95 GBP
 - [Organic Argan Oil 100ml](https://wearemuva.com/products/organic-argan-oil-100ml): Single-ingredient, cold-pressed organic argan oil from Morocco for dry skin, hair, scalp and nails, from period years to menopause. 100ml.
-  Updated: 2026-12-21T08:33:37Z
+  Updated: 2026-12-29T11:03:22Z
   Vendor: Fushi Wellbeing
   Product Type: Beauty Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/argan.webp?v=1779799216
   Price: £35.00 GBP
 - [Fushi Jojoba Oil 100ml – For Sensitive Skin & Scalp | MUVA](https://wearemuva.com/products/organic-jojoba-oil-100ml): 100% Pure & Organic Fresh-Pressed® Jojoba Oil. Jojoba closely mimics the skin's natural sebum — making it one of the most effective and hormonally compatible skin and scalp options across all stages of a woman's life. For skin and scalp that change with your hormones, from your cycle to pregnancy and menopause. Made by Fushi, chosen and sold by MUVA.
-  Updated: 2026-12-21T21:47:08Z
+  Updated: 2026-12-29T22:05:26Z
   Vendor: Fushi Wellbeing
   Product Type: Beauty Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/jojoba_76c5e428-6588-4843-bedb-b51a5922af8c.webp?v=1779799215
   Price: £21.00 GBP
 - [Organic Rosehip Oil 100ml | Vitamin A-Rich Face & Body Oil | MUVA](https://wearemuva.com/products/organic-rosehip-oil-100ml): Vitamin A-rich rosehip oil helps reinforce the skin barrier and reduce moisture loss. A non-greasy oil for daily use on face and body, with vitamin E and carotenoids.
-  Updated: 2026-12-21T17:30:37Z
+  Updated: 2026-12-29T23:48:15Z
   Vendor: Fushi Wellbeing
   Product Type: Beauty Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/rosehip_c5f27e89-a7b1-429e-a3d2-44560ef6153a.webp?v=1779799215
   Price: £27.00 GBP
 - [Fushi Organic Sweet Almond Oil 100ml](https://wearemuva.com/products/organic-sweet-almond-oil-100ml): A do-it-all oil made from 100% pure, organic almonds — cold-pressed and Fresh-Pressed® to lock in freshness and nutrients. Lightweight and fast-absorbing
-  Updated: 2026-12-21T12:02:57Z
+  Updated: 2026-12-29T13:16:26Z
   Vendor: Fushi Wellbeing
   Product Type: Beauty Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/sweet_almond.webp?v=1779799220
   Price: £14.00 GBP
 - [Fushi Holiday Ritual Kit – Skin Radiance Set | MUVA](https://wearemuva.com/products/holiday-ritual-kit): A Fushi skincare kit to boost radiance and smoothness, with natural oils for a glowing summer-ready skin routine.
-  Updated: 2026-12-21T22:03:26Z
+  Updated: 2026-12-29T12:19:46Z
   Vendor: Fushi Wellbeing
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/holiday_ritual_kit.webp?v=1779799221
   Price: £68.00 GBP
 - [Fushi Really Good Hair Oil 100ml – Ayurvedic | MUVA](https://wearemuva.com/products/really-good-hair-oil-100ml): Ayurvedic  oil for hair thinning, breakage and scalp care, often linked to postpartum, perimenopause and menopause hormone changes.
-  Updated: 2026-12-21T20:30:16Z
+  Updated: 2026-12-29T19:32:55Z
   Vendor: Fushi Wellbeing
   Product Type: Hair Oil
   Availability: Available
@@ -880,35 +880,35 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Traditionally_used_to_soothe_monthly_cramps-5.png?v=1779804361
   Price: £48.95 GBP
 - [Cycle-Syncing Tea Collection, 2-Cycle Ritual | MUVA](https://wearemuva.com/products/cycle-syncing-tea-collection-2-cycle-ritual): All four cycle-syncing tea blends in full-size pouches, one for each phase of your cycle. A complete kit for phase-based botanical support.
-  Updated: 2026-12-21T04:22:45Z
+  Updated: 2026-12-25T11:29:11Z
   Vendor: Pour Some More
   Product Type: Herbal Tea
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Traditionally_used_to_soothe_monthly_cramps-6.png?v=1779804361
   Price: £28.95 GBP
 - [Fushi Organic Castor Oil – Cold Fresh-Pressed Multi-Use Oil 250ml](https://wearemuva.com/products/organic-castor-oil-250ml): 100% pure organic castor oil, Cold Fresh-Pressed and hexane-free, for hair, scalp, brows, lashes and dry skin. 250ml bottle.
-  Updated: 2026-12-22T00:30:46Z
+  Updated: 2026-12-29T22:47:11Z
   Vendor: Fushi Wellbeing
   Product Type: Body Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/castor_2.webp?v=1783957387
   Price: £12.00 GBP
 - [Zeus Hydrogel Pads, 30 Pack – Anti-Snoring Refills | MUVA](https://wearemuva.com/products/1-month-supply-hydrogel): -grade replacement hydrogel pads for the Zeus anti-snoring device, for consistent skin contact night after night.
-  Updated: 2026-12-21T20:18:07Z
+  Updated: 2026-12-29T23:09:44Z
   Vendor: Zeus
   Product Type: Sleep Aid
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/SHOPIFY_PRODUCT_IMAGES_8.png?v=1784055870
   Price: £30.00 GBP
 - [Zeus Anti-Snoring TENS Device | MUVA](https://wearemuva.com/products/zeus): A non-invasive anti-snoring device using gentle TENS stimulation to support the tongue and throat muscles while you sleep.
-  Updated: 2026-12-21T20:18:05Z
+  Updated: 2026-12-29T22:45:02Z
   Vendor: Zeus
   Product Type: Sleep Aid
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/SHOPIFY_PRODUCT_IMAGES_6.png?v=1784055870
   Price: £250.00 GBP
 - [DAME Reusable Period Pads – Organic Cotton, 4 Sizes](https://wearemuva.com/products/reusable-period-pads): Washable five-layer period pads with an organic cotton top layer, in Mini, Liner, Regular and Night. Wear for 6–8 hours, wash at 40°C. At MUVA.
-  Updated: 2026-12-21T19:05:57Z
+  Updated: 2026-12-29T21:30:46Z
   Vendor: DAME
   Product Type: Pads
   Availability: Available
@@ -942,7 +942,7 @@
     Availability: Not Available
     Price: £27.99 GBP
 - [DAME Thong Period Pants – Light Flow | MUVA](https://wearemuva.com/products/thong-period-pant): Barely-there organic cotton thong for spotting, light leaks and just-in-case days. Odour control, up to 8 hours' wear, no visible lines.
-  Updated: 2026-12-21T13:45:37Z
+  Updated: 2026-12-29T23:06:33Z
   Vendor: DAME
   Product Type: Period Underwear
   Availability: Available
@@ -972,7 +972,7 @@
     Availability: Available
     Price: £16.99 GBP
 - [DAME High Waist Night Period Pant – Heavy Absorbency](https://wearemuva.com/products/night-period-pant): High-waisted night period pants for heavy flow. Hold 5 tampons' worth, with extra coverage up the back and soft organic cotton. Sleep in peace.
-  Updated: 2026-12-21T16:16:10Z
+  Updated: 2026-12-29T23:06:38Z
   Vendor: DAME
   Product Type: Period Underwear
   Availability: Available
@@ -1002,7 +1002,7 @@
     Availability: Available
     Price: £22.99 GBP
 - [DAME Teen Period Pants – Organic Cotton | MUVA](https://wearemuva.com/products/teen-period-pants): Teen period pants that feel like normal underwear. Hold 3–4 tampons' worth for up to 8 hours. Ideal for first periods, school and sport.
-  Updated: 2026-12-21T20:10:35Z
+  Updated: 2026-12-29T22:58:35Z
   Vendor: DAME
   Product Type: Period Underwear
   Availability: Available
@@ -1023,7 +1023,7 @@
     Availability: Available
     Price: £19.99 GBP
 - [DAME Organic Cotton Tampons Value Pack – 3 Absorbencies](https://wearemuva.com/products/organic-tampons-value-pack): DAME tampons in 100% organic cotton, in Regular, Super and Super Plus. No plastic, bleach or dyes, with a compostable wrapper.
-  Updated: 2026-12-21T15:55:52Z
+  Updated: 2026-12-29T19:09:32Z
   Vendor: DAME
   Product Type: Tampons
   Availability: Available
@@ -1041,7 +1041,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/DAME-Tampons-Super_Plus-56-assembly-stone_48067697-51df-491f-9805-450265310b71.jpg?v=1785771368
     Price: £14.99 GBP
 - [DAME Bikini Period Pant – Organic Cotton, Medium Absorbency](https://wearemuva.com/products/bikini-period-pant): Organic cotton bikini period pants for medium flow. Hold 3–4 tampons' worth, keep you feeling dry for up to 8 hours and wash at 40°C.
-  Updated: 2026-12-21T18:45:36Z
+  Updated: 2026-12-29T21:30:38Z
   Vendor: DAME
   Product Type: Period Underwear
   Availability: Available
@@ -1068,7 +1068,7 @@
     Availability: Available
     Price: £19.99 GBP
 - [DAME High Waist Period Pants – No VPL | MUVA](https://wearemuva.com/products/high-waist-period-pant): High-rise organic cotton period pants with no visible panty line. Hold 3 tampons' worth, with odour control and fast-wicking layers.
-  Updated: 2026-12-21T15:55:41Z
+  Updated: 2026-12-28T11:45:58Z
   Vendor: DAME
   Product Type: Period Underwear
   Availability: Available
@@ -1098,7 +1098,7 @@
     Availability: Available
     Price: £21.99 GBP
 - [DAME Shortie Period Pants – Organic Cotton, High Waist](https://wearemuva.com/products/shortie-period-pant): Thigh-length organic cotton period shorts for medium flow, or as back-up to a tampon or cup. Odour control and up to 8 hours' wear.
-  Updated: 2026-12-18T18:38:44Z
+  Updated: 2026-12-29T23:06:34Z
   Vendor: DAME
   Product Type: Period Underwear
   Availability: Available
@@ -1128,28 +1128,28 @@
     Availability: Available
     Price: £20.99 GBP
 - [Fushi Hair Boosting Trio – Shampoo, Oil & Conditioner | MUVA](https://wearemuva.com/products/hair-boosting-trio): Ayurvedic shampoo, conditioner and Really Good Hair Oil with brahmi and neem. A full routine for thinning hair and scalp care.
-  Updated: 2026-12-21T12:02:42Z
+  Updated: 2026-12-29T22:16:31Z
   Vendor: Fushi Wellbeing
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/hair_boosting_trio.webp?v=1786113162
   Price: £54.60 GBP
 - [Fushi Organic Evening Primrose Oil 100ml | MUVA](https://wearemuva.com/products/organic-evening-primrose-oil-100ml): Cold-pressed, unrefined organic evening primrose oil with minimum 9% GLA, traditionally used to support women's hormonal wellbeing.
-  Updated: 2026-12-20T03:58:36Z
+  Updated: 2026-12-29T12:02:06Z
   Vendor: Fushi Wellbeing
   Product Type: Health Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/evening_primrose.webp?v=1786113162
   Price: £23.00 GBP
 - [Grace & Green Organic Bamboo Panty Liners, 24 Pack | MUVA](https://wearemuva.com/products/organic-bamboo-liners): Thin, breathable organic bamboo liners for spotting, discharge and the lightest days. Fragrance-free and chlorine-free. 24 pack.
-  Updated: 2026-12-19T00:40:36Z
+  Updated: 2026-12-23T10:10:20Z
   Vendor: Grace & Green
   Product Type: Liners
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/1_bd8bd68b-5af5-46f3-9d3f-b032355c83f3.png?v=1787050191
   Price: £3.00 GBP
 - [Grace & Green Bamboo Period Pads, Medium Flow, 10 Pack | MUVA](https://wearemuva.com/products/organic-bamboo-period-pads): Soft, breathable and made with organic bamboo, these winged pads from Grace & Green offer comfortable, leak-conscious protection for medium flow days — without the chlorine, synthetic fragrance or plastic-heavy build of conventional pads. For medium-flow period days. Made by Grace & Green, chosen and sold by MUVA.
-  Updated: 2026-12-19T00:40:36Z
+  Updated: 2026-12-23T10:10:32Z
   Vendor: Grace & Green
   Product Type: Pads
   Availability: Available
@@ -1163,35 +1163,35 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/firstperiodkit_highwaistedboxersbriefs.png?v=1787050191
   Price: £8.99 GBP
 - [Try G&G Non-applicator Bundle](https://wearemuva.com/products/try-g-g-non-applicator-bundle): Liners, Day and Night pads, and Regular and Super organic tampons in one Grace & Green starter box. Your whole cycle covered. At MUVA.
-  Updated: 2026-12-21T07:55:31Z
+  Updated: 2026-12-27T22:26:15Z
   Vendor: Grace & Green
   Product Type: Tampons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/TryGrace_GreenNon-ApplicatorTampons_1.png?v=1787050191
   Price: £13.00 GBP
 - [Medium flow, non-applicator tampon bundle](https://wearemuva.com/products/medium-flow-non-applicator-tampon-bundle): Grace & Green's Regular organic cotton non-applicator tampons plus organic bamboo Day pads, for medium-flow days. No bleach or fragrance.
-  Updated: 2026-12-21T14:45:31Z
+  Updated: 2026-12-29T16:08:21Z
   Vendor: Grace & Green
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/TryGrace_GreenRegular.png?v=1787050191
   Price: £5.45 GBP
 - [Heavy flow, non-applicator tampon bundle](https://wearemuva.com/products/heavy-flow-non-applicator-tampon-bundle): Grace & Green's Super organic cotton non-applicator tampons plus organic bamboo Night pads. Heavy flow covered, day and night. At MUVA.
-  Updated: 2026-12-21T14:45:22Z
+  Updated: 2026-12-26T16:36:36Z
   Vendor: Grace & Green
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/TryGrace_Greenheavy_1.png?v=1787050191
   Price: £5.50 GBP
 - [Try G&G Applicator Bundle](https://wearemuva.com/products/try-g-g-applicator-bundle): Try Grace & Green before you commit: organic bamboo liners and pads plus organic cotton applicator tampons in one box. A whole cycle, sorted.
-  Updated: 2026-12-21T07:55:45Z
+  Updated: 2026-12-27T22:11:36Z
   Vendor: Grace & Green
   Product Type: Applicator Tampons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Try_Grace_Green_Applicator_Tampons_1.png?v=1787050191
   Price: £13.00 GBP
 - [Grace & Green Period Shorts - 3 Pack](https://wearemuva.com/products/period-shorts-3-pack): Three high-waisted bamboo period shorts with a built-in leakproof core, in Medium or Heavy. No pad needed, machine washable. At MUVA.
-  Updated: 2026-12-19T16:56:46Z
+  Updated: 2026-12-24T01:45:52Z
   Vendor: Grace & Green
   Product Type: Period Underwear
   Availability: Available
@@ -1227,7 +1227,7 @@
     Availability: Available
     Price: £45.00 GBP
 - [Grace & Green High Waist Period Briefs - 3 Pack](https://wearemuva.com/products/high-waist-period-briefs-3-pack): Three high-waist bamboo period briefs with a leakproof core. Medium holds up to 3 tampons' worth, Heavy up to 4. Reusable, cycle after cycle.
-  Updated: 2026-12-20T18:39:32Z
+  Updated: 2026-12-25T16:49:35Z
   Vendor: Grace & Green
   Product Type: Period Underwear
   Availability: Available
@@ -1287,56 +1287,56 @@
     Availability: Not Available
     Price: £45.00 GBP
 - [Grace & Green Organic Cotton Tampons, Regular | MUVA](https://wearemuva.com/products/organic-cotton-non-applicator-tampons): Grace & Green - 100% organic cotton, nothing else. No synthetic dyes, no fragrance, no compromise.  A box of 18, regular flow.
-  Updated: 2026-12-21T14:45:02Z
+  Updated: 2026-12-27T17:24:01Z
   Vendor: Grace & Green
   Product Type: Non-applicator Tampons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/RegNonApp1.jpg?v=1787050192
   Price: £3.85 GBP
 - [Grace & Green Organic Non-Applicator Tampons, Super | MUVA](https://wearemuva.com/products/organic-cotton-non-applicator-tampons-1): Grace & Green Super tampons in 100% organic cotton, for heavier flow days. No synthetic dyes or fragrance. Box of 18, no applicator. At MUVA.
-  Updated: 2026-12-18T18:38:50Z
+  Updated: 2026-12-23T10:10:34Z
   Vendor: Grace & Green
   Product Type: Non-applicator Tampons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/SuperNonApp1_6b4a31c0-9dfd-4030-961b-c721af95befb.jpg?v=1787050192
   Price: £3.90 GBP
 - [Grace & Green Bladder Pads – 3 Box Bundle | MUVA](https://wearemuva.com/products/bladder-protection-pads-bundle): Three boxes of organic bamboo bladder pads for light leaks up to 330ml. Charcoal layer for odour control, fragrance-free.
-  Updated: 2026-12-21T10:04:56Z
+  Updated: 2026-12-27T22:26:34Z
   Vendor: Grace & Green
   Product Type: Bladder Care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/GG_BLAD_FEM_MOD_x_3_WEB.png?v=1787050192
   Price: £8.50 GBP
 - [Grace & Green Organic Cotton Applicator Tampons- Super](https://wearemuva.com/products/organic-cotton-applicator-tampons): Organic cotton Super tampons for medium-to-heavy flow, with a biodegradable cardboard applicator. No chlorine bleach or fragrance. At MUVA.
-  Updated: 2026-12-19T00:40:31Z
+  Updated: 2026-12-23T10:10:18Z
   Vendor: Grace & Green
   Product Type: Applicator Tampons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/4_fb4df7e8-e68d-443b-a189-46458a2355a8.png?v=1787050192
   Price: £4.59 GBP
 - [Grace & Green Organic Bamboo Period Pads with Wings](https://wearemuva.com/products/organic-bamboo-period-pads-1): Soft organic bamboo period pads with wings, in Medium and Heavy. No chlorine bleach or fragrance, in a plant-starch wrapper.
-  Updated: 2026-12-19T00:40:35Z
+  Updated: 2026-12-23T10:10:27Z
   Vendor: Grace & Green
   Product Type: Pads
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/HeavyPad1.jpg?v=1787050191
   Price: £3.00 GBP
 - [Grace & Green Organic Cotton Applicator Tampons- Regular](https://wearemuva.com/products/organic-cotton-applicator-tampons-1): Organic cotton Regular tampons for light-to-medium flow, with a biodegradable cardboard applicator. No chlorine bleach or fragrance. At MUVA.
-  Updated: 2026-12-19T00:40:31Z
+  Updated: 2026-12-23T10:10:37Z
   Vendor: Grace & Green
   Product Type: Applicator Tampons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/3_baafdf2f-26ef-4106-bdfd-edb4a78a7c66.png?v=1787050192
   Price: £4.49 GBP
 - [Grace & Green Bladder Liners Light – 3 Box Bundle | MUVA](https://wearemuva.com/products/bladder-protection-liners-bundle): Three boxes of light bladder liners (36 total) for small everyday leaks up to 50ml. Charcoal core for odour control, ultra-thin.
-  Updated: 2026-12-21T07:55:26Z
+  Updated: 2026-12-27T22:26:34Z
   Vendor: Grace & Green
   Product Type: Bladder Care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/GG_BLAD_FEM_LIGHT_x_3_WEB.png?v=1787050192
   Price: £7.00 GBP
 - [Grace & Green Bladder Liners, Light – Up to 50ml | MUVA](https://wearemuva.com/products/bladder-protection-liners): Ultra-thin, breathable bladder liners for everyday light leaks up to 50ml, with a charcoal core to help manage odour naturally.
-  Updated: 2026-12-18T18:38:52Z
+  Updated: 2026-12-23T10:10:24Z
   Vendor: Grace & Green
   Product Type: Bladder Care
   Availability: Available
@@ -1363,91 +1363,91 @@
     Availability: Available
     Price: £15.00 GBP
 - [Grace & Green Heavy Flow Applicator Tampon & Pad Bundle](https://wearemuva.com/products/heavy-flow-applicator-tampon-bundle): Heavy flow sorted: Grace & Green's organic cotton Super applicator tampons plus organic bamboo Heavy/Night pads, for day and night. At MUVA.
-  Updated: 2026-12-21T07:55:21Z
+  Updated: 2026-12-27T22:26:07Z
   Vendor: Grace & Green
   Product Type: Applicator Tampons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/TryGrace_Greenheavy_2.png?v=1787050192
   Price: £5.50 GBP
 - [Grace & Green Postpartum Leaky Kit – Fourth Trimester | MUVA](https://wearemuva.com/products/the-leaky-kit): Everything for the fourth trimester in one kit: protection for post-birth bleeding, bladder leaks and breastfeeding leaks.
-  Updated: 2026-12-18T18:38:54Z
+  Updated: 2026-12-27T05:35:45Z
   Vendor: Grace & Green
   Product Type: Liners
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/ChatGPT_Image_Jun_17_2026_02_44_10_PM.png?v=1787050192
   Price: £29.99 GBP
 - [Grace & Green Medium Flow Applicator Tampon & Pad Bundle](https://wearemuva.com/products/medium-flow-applicator-bundle): Grace & Green's Regular organic cotton applicator tampons plus organic bamboo Medium/Day pads, for medium-flow days. No chlorine bleach.
-  Updated: 2026-12-21T07:55:26Z
+  Updated: 2026-12-27T22:26:15Z
   Vendor: Grace & Green
   Product Type: Applicator Tampons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/TryGrace_GreenRegular_2.png?v=1787050192
   Price: £5.45 GBP
 - [Grace & Green Bladder Pads Plus – 4 Box Bundle | MUVA](https://wearemuva.com/products/bladder-protection-pads-bundle-1): Four boxes (32 pads) of organic bamboo bladder pads for light to medium leaks up to 400ml. Charcoal core, fragrance-free.
-  Updated: 2026-12-21T10:05:26Z
+  Updated: 2026-12-27T22:26:16Z
   Vendor: Grace & Green
   Product Type: Bladder Care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/GG_BLAD_FEM_PLUS_x_4_WEB.png?v=1787050192
   Price: £11.00 GBP
 - [Grace & Green Reusable Bamboo Breast Pads | MUVA](https://wearemuva.com/products/reusable-breast-pads): Soft, reusable organic bamboo breast pads for milk leaks from pregnancy through breastfeeding. Fragrance-free, gentle on skin.
-  Updated: 2026-12-18T18:38:55Z
+  Updated: 2026-12-24T20:58:41Z
   Vendor: Grace & Green
   Product Type: Liners
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/BreastPads1.png?v=1787050193
   Price: £6.00 GBP
 - [Grace & Green Bladder Pads Plus, Up to 400ml | MUVA](https://wearemuva.com/products/bladder-protection-pads): Organic bamboo bladder pads for light to medium leaks up to 400ml. Charcoal core, fragrance-free, compostable wrapper.
-  Updated: 2026-12-19T00:40:35Z
+  Updated: 2026-12-23T10:10:16Z
   Vendor: Grace & Green
   Product Type: Bladder Care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Plus-Pads-High_Res-4-min.png?v=1787050192
   Price: £3.00 GBP
 - [Grace & Green Bladder Pads Moderate, Up to 330ml | MUVA](https://wearemuva.com/products/bladder-protection-pads-1): Organic bamboo bladder pads for light leaks up to 330ml. 3D leak barrier and charcoal core, fragrance-free with a secure wing fit.
-  Updated: 2026-12-18T18:38:56Z
+  Updated: 2026-12-24T00:25:04Z
   Vendor: Grace & Green
   Product Type: Bladder Care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Moderate-Pads-High_Res-5-min.png?v=1787050193
   Price: £3.00 GBP
 - [Fushi Stimulator Herbal Conditioner | MUVA](https://wearemuva.com/products/stimulator-herbal-conditioner-230ml): Volumising Ayurvedic conditioner with Fresh-Ground herbs, bay leaf, rosemary and baobab oil, for hair that feels thin or tired.
-  Updated: 2026-12-21T12:02:52Z
+  Updated: 2026-12-29T22:01:15Z
   Vendor: Fushi Wellbeing
   Product Type: conditioner
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/stimulator_condit..webp?v=1787150654
   Price: £23.00 GBP
 - [Fushi Stimulator Herbal Shampoo | MUVA](https://wearemuva.com/products/stimulator-herbal-shampoo-230ml): Ayurvedic volumising shampoo with Fresh-Ground herbs, bay leaf and rosemary, for hair that feels thin, limp or tired.
-  Updated: 2026-12-21T12:02:56Z
+  Updated: 2026-12-29T22:01:01Z
   Vendor: Fushi Wellbeing
   Product Type: Shampoo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/stimulator_shampoo.webp?v=1787150654
   Price: £23.00 GBP
 - [Fushi Scalp Soother Herbal Shampoo | MUVA](https://wearemuva.com/products/scalp-soother-herbal-shampoo-230ml): Calming Ayurvedic shampoo with chickweed and red clover to soothe an irritated scalp and replenish hair from root to tip.
-  Updated: 2026-12-18T18:38:57Z
+  Updated: 2026-12-29T01:48:25Z
   Vendor: Fushi Wellbeing
   Product Type: Shampoo
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/scalp_shampoo.webp?v=1787150659
   Price: £23.00 GBP
 - [Fushi Organic Calendula Oil 100ml | MUVA](https://wearemuva.com/products/organic-calendula-oil-100ml): Organic calendula flowers infused in sweet almond oil. Traditionally used to soothe dry, irritated or sensitive skin.
-  Updated: 2026-12-21T13:30:17Z
+  Updated: 2026-12-29T17:47:41Z
   Vendor: Fushi Wellbeing
   Product Type: Beauty Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/calendula.webp?v=1787150659
   Price: £23.00 GBP
 - [Fushi MenoHarmony – Ayurvedic Menopause Blend | MUVA](https://wearemuva.com/products/menoharmony): Six Fresh-Ground Ayurvedic botanicals with vitamin B6 in one daily capsule for the menopause transition. 30-day supply.
-  Updated: 2026-12-19T00:02:45Z
+  Updated: 2026-12-29T11:49:17Z
   Vendor: Fushi Wellbeing
   Product Type: Herbal Blend
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/menoharmony_ca0d7991-15b2-4f19-a5c8-a11ca7febb73.webp?v=1787150707
   Price: £28.00 GBP
 - [NIXI Body Carla Cream Light Leakproof Period Pants](https://wearemuva.com/products/the-carla-cream-leakproof-knicker-light): NIXI Carla Light in cream: high-leg leakproof pants for light periods, spotting and bladder leaks. Holds 10ml, 2 tampons' worth. UK 6–20.
-  Updated: 2026-12-19T09:00:36Z
+  Updated: 2026-12-28T18:46:06Z
   Vendor: NIXI Body
   Product Type: Period Underwear
   Availability: Available
@@ -1525,7 +1525,7 @@
     Availability: Available
     Price: £115.00 GBP
 - [NIXI Body Carla Cream Heavy Leakproof Period Pants](https://wearemuva.com/products/the-carla-cream-leakproof-knicker-heavy): NIXI Carla in cream: high-leg leakproof period pants for heavier flow and bladder leaks. Holds 20ml, 4 tampons' worth. UK 6–20. At MUVA.
-  Updated: 2026-12-18T18:39:00Z
+  Updated: 2026-12-28T10:02:46Z
   Vendor: NIXI Body
   Product Type: Period Underwear
   Availability: Available
@@ -1603,7 +1603,7 @@
     Availability: Available
     Price: £115.00 GBP
 - [NIXI Body Sarah Leakproof Period & Bladder Knickers](https://wearemuva.com/products/the-sarah-leakproof-knicker): NIXI Sarah: low-cut, VPL-free leakproof knickers for light periods, spotting and bladder leaks. Holds 10ml. Invisible under leggings. At MUVA.
-  Updated: 2026-12-21T10:57:25Z
+  Updated: 2026-12-29T10:55:44Z
   Vendor: NIXI Body
   Product Type: Period Underwear
   Availability: Available
@@ -1656,11 +1656,11 @@
     Availability: Available
     Price: £18.00 GBP
   - [14 / Black / 3 Pack Save 15%](https://wearemuva.com/products/the-sarah-leakproof-knicker?variant=58323350585675)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/8_2736069a-cd32-4273-89d3-2a322194baf1.png?v=1788261966
     Price: £54.00 GBP
   - [14 / Black / 5 Pack Save 20%](https://wearemuva.com/products/the-sarah-leakproof-knicker?variant=58323350618443)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/10_903dadce-1f24-40f7-9178-5ab8efebb93e.png?v=1788261966
     Price: £90.00 GBP
   - [16 / Black / Single](https://wearemuva.com/products/the-sarah-leakproof-knicker?variant=58323350651211)
@@ -1675,7 +1675,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/10_903dadce-1f24-40f7-9178-5ab8efebb93e.png?v=1788261966
     Price: £90.00 GBP
 - [NIXI Body Gracie Leakproof Period Thong](https://wearemuva.com/products/the-gracie-leakproof-thong): NIXI Gracie: a leakproof thong with zero VPL for light periods, spotting and bladder leaks. Holds 10ml, 1–2 tampons' worth. UK 6–18. At MUVA.
-  Updated: 2026-12-20T05:33:01Z
+  Updated: 2026-12-29T19:51:11Z
   Vendor: NIXI Body
   Product Type: Period Underwear
   Availability: Available
@@ -1758,7 +1758,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/4_06ce5ca7-ef5d-460b-85a5-fb944fea9d89.png?v=1788261966
     Price: £90.00 GBP
 - [NIXI Body Zoe Leakproof Period Swim Bikini Bottoms](https://wearemuva.com/products/the-zoe-leakproof-bikini): NIXI Zoe: leakproof period bikini bottoms for the pool, beach or spa. Holds 15ml, 3 tampons' worth, waterproof inside and out. Swim season, sorted.
-  Updated: 2026-12-18T18:39:01Z
+  Updated: 2026-12-29T18:29:31Z
   Vendor: NIXI Body
   Product Type: Period Swimwear
   Availability: Available
@@ -1827,7 +1827,7 @@
     Availability: Available
     Price: £150.00 GBP
 - [NIXI Body Susie Mid-Rise Leakproof Period Pants](https://wearemuva.com/products/the-susie-black-leakproof-knicker): NIXI Susie: mid-rise, VPL-free period pants for medium flow and bladder leaks. Holds 15ml, 2–3 tampons' worth. Age 9–10 up to UK 20. At MUVA.
-  Updated: 2026-12-21T21:02:33Z
+  Updated: 2026-12-29T23:27:31Z
   Vendor: NIXI Body
   Product Type: Period Underwear
   Availability: Available
@@ -1880,7 +1880,7 @@
     Availability: Available
     Price: £18.00 GBP
   - [S 8 / 3 Pack Save 15%](https://wearemuva.com/products/the-susie-black-leakproof-knicker?variant=58323354124619)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/1_e101a8f1-ba8d-433b-9db4-34add2479710.png?v=1788261967
     Price: £54.00 GBP
   - [S 8 / 5 Pack Save 20%](https://wearemuva.com/products/the-susie-black-leakproof-knicker?variant=58323354157387)
@@ -1902,18 +1902,18 @@
     Availability: Available
     Price: £18.00 GBP
   - [L 12 / 3 Pack Save 15%](https://wearemuva.com/products/the-susie-black-leakproof-knicker?variant=58323354321227)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/1_e101a8f1-ba8d-433b-9db4-34add2479710.png?v=1788261967
     Price: £54.00 GBP
   - [L 12 / 5 Pack Save 20%](https://wearemuva.com/products/the-susie-black-leakproof-knicker?variant=58323354353995)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/2_4ae3b8be-d947-4024-ad61-9ea22d624422.png?v=1788261967
     Price: £90.00 GBP
   - [XL 14 / Single](https://wearemuva.com/products/the-susie-black-leakproof-knicker?variant=58323354386763)
     Availability: Available
     Price: £18.00 GBP
   - [XL 14 / 3 Pack Save 15%](https://wearemuva.com/products/the-susie-black-leakproof-knicker?variant=58323354419531)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/1_e101a8f1-ba8d-433b-9db4-34add2479710.png?v=1788261967
     Price: £54.00 GBP
   - [XL 14 / 5 Pack Save 20%](https://wearemuva.com/products/the-susie-black-leakproof-knicker?variant=58323354452299)
@@ -1954,7 +1954,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/2_4ae3b8be-d947-4024-ad61-9ea22d624422.png?v=1788261967
     Price: £90.00 GBP
 - [NIXI Body Susie Cream Mid-Rise Leakproof Knickers](https://wearemuva.com/products/the-susie-cream-leakproof-knicker): NIXI Susie with a cream gusset that makes your flow easier to read. Mid-rise, VPL-free, holds 15ml, 2–3 tampons' worth. UK 8–20. At MUVA.
-  Updated: 2026-12-19T09:24:16Z
+  Updated: 2026-12-29T21:52:27Z
   Vendor: NIXI Body
   Product Type: Period Underwear
   Availability: Available
@@ -1982,21 +1982,21 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/10_ac128775-d62f-439a-80ff-079ff5ba29c7.png?v=1788261967
     Price: £90.00 GBP
   - [12 / Single](https://wearemuva.com/products/the-susie-cream-leakproof-knicker?variant=58323352322379)
-    Availability: Available
+    Availability: Not Available
     Price: £18.00 GBP
   - [12 / 3 Pack Save 15%](https://wearemuva.com/products/the-susie-cream-leakproof-knicker?variant=58323352355147)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/9_1d21d81c-1353-44d8-a918-dcfb6b29be29.png?v=1788261967
     Price: £54.00 GBP
   - [12 / 5 Pack Save 20%](https://wearemuva.com/products/the-susie-cream-leakproof-knicker?variant=58323352387915)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/10_ac128775-d62f-439a-80ff-079ff5ba29c7.png?v=1788261967
     Price: £90.00 GBP
   - [14 / Single](https://wearemuva.com/products/the-susie-cream-leakproof-knicker?variant=58323352420683)
     Availability: Available
     Price: £18.00 GBP
   - [14 / 3 Pack Save 15%](https://wearemuva.com/products/the-susie-cream-leakproof-knicker?variant=58323352453451)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/9_1d21d81c-1353-44d8-a918-dcfb6b29be29.png?v=1788261967
     Price: £54.00 GBP
   - [14 / 5 Pack Save 20%](https://wearemuva.com/products/the-susie-cream-leakproof-knicker?variant=58323352486219)
@@ -2037,7 +2037,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/10_ac128775-d62f-439a-80ff-079ff5ba29c7.png?v=1788261967
     Price: £90.00 GBP
 - [NIXI Polly High-Waist Leakproof Knickers – Heavy Flow | MUVA](https://wearemuva.com/products/the-polly-leakproof-knicker): NIXI's most absorbent style — high-waisted with delicate lace detailing, built for heavy period flow, heavier bladder leaks, and overnight protection. A wider four-layer gusset than the rest of the range offers extra coverage, while the high-waisted cut adds comfort and support where you need it most. Holds up to 25ml (the equivalent of 4–5 tampons) Wider gusset for added protection High-waisted, VPL-free design with lace detail Washable and reusable Available in UK sizes 8–24, in black. For heavy periods, heavier bladder leaks and overnight. Made by NIXI Body, chosen and sold by MUVA.
-  Updated: 2026-12-21T11:00:26Z
+  Updated: 2026-12-29T18:29:36Z
   Vendor: NIXI Body
   Product Type: Period Underwear
   Availability: Available
@@ -2090,7 +2090,7 @@
     Availability: Available
     Price: £22.00 GBP
   - [16 / Black / 3 Pack Save 15%](https://wearemuva.com/products/the-polly-leakproof-knicker?variant=58323353239883)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/6_d1b28faf-7a64-4fe1-abec-48bcb6ba2d34.png?v=1788261966
     Price: £66.00 GBP
   - [16 / Black / 5 Pack Save 20%](https://wearemuva.com/products/the-polly-leakproof-knicker?variant=58323353272651)
@@ -2142,7 +2142,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/7_98833a60-2219-44a0-9d94-8d1c185f540e.png?v=1788261966
     Price: £110.00 GBP
 - [NIXI Coni Black High-Waist Leakproof Knickers | MUVA](https://wearemuva.com/products/the-coni-black-leakproof-knicker): NIXI Coni: super high-waist, VPL-free leakproof knickers for medium flow and light bladder leaks. Holds 15ml, 3 tampons' worth. UK 8–30. At MUVA.
-  Updated: 2026-12-21T10:11:27Z
+  Updated: 2026-12-29T18:52:32Z
   Vendor: NIXI Body
   Product Type: Period Underwear
   Availability: Available
@@ -2151,7 +2151,7 @@
     Availability: Available
     Price: £22.00 GBP
   - [8 / Black / 3 Pack Save 15%](https://wearemuva.com/products/the-coni-black-leakproof-knicker?variant=58323354812747)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/6_f46edbae-e978-4faa-8629-0ba020096905.png?v=1788261966
     Price: £66.00 GBP
   - [8 / Black / 5 Pack Save 20%](https://wearemuva.com/products/the-coni-black-leakproof-knicker?variant=58323354845515)
@@ -2195,7 +2195,7 @@
     Availability: Available
     Price: £22.00 GBP
   - [16 / Black / 3 Pack Save 15%](https://wearemuva.com/products/the-coni-black-leakproof-knicker?variant=58323355205963)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/6_f46edbae-e978-4faa-8629-0ba020096905.png?v=1788261966
     Price: £66.00 GBP
   - [16 / Black / 5 Pack Save 20%](https://wearemuva.com/products/the-coni-black-leakproof-knicker?variant=58323355238731)
@@ -2280,7 +2280,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/9_675a01d4-a015-4923-b402-04f3a5e42c1d.png?v=1788261966
     Price: £110.00 GBP
 - [NIXI Body Carla Black High-Leg Leakproof Knickers](https://wearemuva.com/products/the-carla-black-leakproof-knicker-heavy): NIXI Carla: high-leg, VPL-free leakproof knickers for heavier periods and light bladder leaks. Holds 20ml, 4 tampons' worth. UK 6–20. At MUVA.
-  Updated: 2026-12-21T01:45:01Z
+  Updated: 2026-12-29T20:55:36Z
   Vendor: NIXI Body
   Product Type: Period Underwear
   Availability: Available
@@ -2308,7 +2308,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/11_70e7d2ed-c97a-4b51-976b-09cbfb166eac.png?v=1788261967
     Price: £115.00 GBP
   - [10 / Single](https://wearemuva.com/products/the-carla-black-leakproof-knicker-heavy?variant=58323356156235)
-    Availability: Available
+    Availability: Not Available
     Price: £23.00 GBP
   - [10 / 3 Pack Save 15%](https://wearemuva.com/products/the-carla-black-leakproof-knicker-heavy?variant=58323356189003)
     Availability: Not Available
@@ -2337,7 +2337,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/5_8a45830a-9326-4c57-a4d4-19900e94cc86.png?v=1788261967
     Price: £69.00 GBP
   - [14 / 5 Pack Save 20%](https://wearemuva.com/products/the-carla-black-leakproof-knicker-heavy?variant=58323356418379)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/11_70e7d2ed-c97a-4b51-976b-09cbfb166eac.png?v=1788261967
     Price: £115.00 GBP
   - [16 / Single](https://wearemuva.com/products/the-carla-black-leakproof-knicker-heavy?variant=58323356451147)
@@ -2374,7 +2374,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/11_70e7d2ed-c97a-4b51-976b-09cbfb166eac.png?v=1788261967
     Price: £115.00 GBP
 - [NIXI Body Coni Cream High-Waist Leakproof Knickers](https://wearemuva.com/products/the-coni-cream-leakproof-knicker): NIXI Coni: super high-waist, VPL-free leakproof knickers for medium flow and light bladder leaks. Holds 15ml, 3 tampons' worth. UK 8–24.
-  Updated: 2026-12-21T06:54:16Z
+  Updated: 2026-12-29T20:25:08Z
   Vendor: NIXI Body
   Product Type: Period Underwear
   Availability: Available
@@ -2416,7 +2416,7 @@
     Availability: Available
     Price: £66.00 GBP
   - [14 / Cream / 3 Pack Save 15%](https://wearemuva.com/products/the-coni-cream-leakproof-knicker?variant=58323357139275)
-    Availability: Not Available
+    Availability: Available
     Price: £66.00 GBP
   - [16 / Cream / 3 Pack Save 15%](https://wearemuva.com/products/the-coni-cream-leakproof-knicker?variant=58323357172043)
     Availability: Available
@@ -2461,49 +2461,49 @@
     Availability: Available
     Price: £110.00 GBP
 - [Fushi Organic Black Seed Oil 250ml | MUVA](https://wearemuva.com/products/organic-black-seed-oil-250ml): Fresh-pressed, food-grade organic Nigella sativa oil, unrefined to keep its natural antioxidants and omega 3, 6 and 9.
-  Updated: 2026-12-21T05:14:06Z
+  Updated: 2026-12-29T20:02:58Z
   Vendor: Fushi Wellbeing
   Product Type: Health Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Packshot_Save_the_Children_Aug2025.jpg?v=1788515706
   Price: £28.00 GBP
 - [Fushi Organic Ashwagandha, 60 Capsules | MUVA](https://wearemuva.com/products/organic-ashwagandha): 100% pure organic Fresh-Ground ashwagandha root, 340mg per capsule. An Ayurvedic adaptogen traditionally used for stress.
-  Updated: 2026-12-21T22:04:42Z
+  Updated: 2026-12-29T21:27:23Z
   Vendor: Fushi Wellbeing
   Product Type: Single Herb
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/ashwagandha_a161b28a-6695-4bb5-902f-280e2967b55c.webp?v=1788515705
   Price: £17.00 GBP
 - [Bloom & Blossom One Hot Mama Face & Body Mist | MUVA](https://wearemuva.com/products/bloom-and-blossom-one-hot-mama-revitalising-face-body-mist): Cooling 4-in-1 face and body mist with gotu kola, aloe vera and lime, for pregnancy, postpartum and hormonal changes.
-  Updated: 2026-12-21T12:20:56Z
+  Updated: 2026-12-28T16:56:15Z
   Vendor: Bloom and Blossom
   Product Type: Face & Body Mist
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/OneHotMamabottle.jpg?v=1788962628
   Price: £18.00 GBP
 - [Pregnancy & New Mum Gift Set | Bloom & Blossom Care](https://wearemuva.com/products/bloom-and-blossom-youve-got-this-mama-pregnancy-new-mum-gift-set): A thoughtful pregnancy and new mum gift set with stretch mark cream, cooling leg and foot spray, and a gentle balm for bump and baby. A lovely baby shower gift.
-  Updated: 2026-12-22T00:09:25Z
+  Updated: 2026-12-29T21:19:58Z
   Vendor: Bloom and Blossom
   Product Type: Gift Set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/YGTMFlatlay.jpg?v=1788962629
   Price: £26.00 GBP
 - [Bloom & Blossom Calming Sleep Spray, 75ml | MUVA](https://wearemuva.com/products/all-night-long-_-calming-sleep-spray): 99% naturally derived pillow spray with frankincense, linden blossom and rose flower water for a calming wind-down before sleep.
-  Updated: 2026-12-21T22:52:26Z
+  Updated: 2026-12-29T08:47:22Z
   Vendor: Bloom and Blossom
   Product Type: Pillow Spray
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/AllNightLongBottle.jpg?v=1788962633
   Price: £20.00 GBP
 - [Bloom & Blossom Multi-Tasking Balm, 25ml | MUVA](https://wearemuva.com/products/bloom-and-blossom-wonder-worker-multi-tasking-balm): Travel-size shea butter, vitamin E and lanolin balm for very dry skin on lips, cuticles, elbows and heels.
-  Updated: 2026-12-21T20:28:46Z
+  Updated: 2026-12-29T07:55:36Z
   Vendor: Bloom and Blossom
   Product Type: Balm
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/WonderWorker-Tube.jpg?v=1788962633
   Price: £16.00 GBP
 - [Bloom & Blossom Nourishing Lip Balm | MUVA](https://wearemuva.com/products/lip-service-_-nourishing-lip-balm): Naturally derived lip balm with pharmaceutical-grade lanolin, coconut and passionflower oil for dry, chapped lips.
-  Updated: 2026-12-21T12:21:02Z
+  Updated: 2026-12-29T13:16:36Z
   Vendor: Bloom and Blossom
   Product Type: Balm
   Availability: Available
@@ -2531,14 +2531,14 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/SmoothMovesbottle.jpg?v=1788962633
   Price: £26.00 GBP
 - [Bloom & Blossom And Stretch Stretch Mark Cream | MUVA](https://wearemuva.com/products/bloom-and-blossom-and-stretch-stretch-mark-cream): 99% naturally derived cream with horsetail, chlorella and organic shea butter to help improve the look of stretch marks.
-  Updated: 2026-12-21T12:20:56Z
+  Updated: 2026-12-27T15:12:33Z
   Vendor: Bloom and Blossom
   Product Type: Body Cream
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/AndStretchbottle.jpg?v=1788962633
   Price: £26.00 GBP
 - [Bloom & Blossom Booty Gains Firming Cream | MUVA](https://wearemuva.com/products/bloom-and-blossom-booty-gains-bum-hips-stomach-firming-cream): Firming body cream for bum, hips, stomach and thighs with guaraná, caffeine and cupuaçu butter to support skin elasticity.
-  Updated: 2026-12-18T18:39:13Z
+  Updated: 2026-12-29T13:09:41Z
   Vendor: Bloom and Blossom
   Product Type: Body Cream
   Availability: Available
@@ -2552,14 +2552,14 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/LegTherapybottle_4c25e543-15f2-4edb-850c-e4af0b7ebad3.jpg?v=1788962634
   Price: £22.00 GBP
 - [Bloom & Blossom Stellar Glow Nourishing Body Oil | MUVA](https://wearemuva.com/products/bloom-and-blossom-stellar-glow-nourishing-body-oil): Nourishing body oil with batana oil for the skin barrier, squalane for elasticity and arnica to calm. Leaves skin soft and supple.
-  Updated: 2026-12-18T18:39:15Z
+  Updated: 2026-12-27T18:50:05Z
   Vendor: Bloom and Blossom
   Product Type: Body Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/StellarGlowWeb.jpg?v=1788962640
   Price: £26.00 GBP
 - [Mooncup Original Menstrual Cup Sizes A & B | MUVA](https://wearemuva.com/products/the-mooncup-original-menstrual-cup): The Mooncup Original: a reusable menstrual cup in  grade silicone. Holds around 29ml, lasts for years. Sizes A and B. Shop reusable period care at MUVA.
-  Updated: 2026-12-21T16:12:56Z
+  Updated: 2026-12-29T11:41:01Z
   Vendor: Mooncup
   Product Type: Menstrual Cup
   Availability: Available
@@ -2573,27 +2573,12 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/RENDERS_CUP_NORMAL__SizeB_FOP.png?v=1790168223
     Price: £23.50 GBP
 - [Mooncup Cleaning Pot](https://wearemuva.com/products/mooncup-cleaning-pot): A collapsible silicone pot that fits every Mooncup size. Clean your cup in the microwave, with sterilising solution or a rinse.
-  Updated: 2026-12-22T00:22:05Z
+  Updated: 2026-12-29T14:51:31Z
   Vendor: Mooncup
   Product Type: Menstrual Cup Accessory
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/RENDERS_CLEANINGPOT_NORMAL_MOOM-CPOT_FOP.png?v=1790168223
   Price: £10.50 GBP
-- [Mooncup Beginner Menstrual Cup](https://wearemuva.com/products/the-mooncup-beginner-menstrual-cup): Mooncup Beginner: a softer menstrual cup in -grade silicone with an easy-grip pull. Sizes A, B and Teen. Empty every 4–8 hours. At MUVA.
-  Updated: 2026-12-21T15:13:26Z
-  Vendor: Mooncup
-  Product Type: Menstrual Cup
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/BeginnerMooncup_MOI_SizeA.png?v=1790168223
-  - [A (Age 30+ or post vaginal birth)](https://wearemuva.com/products/the-mooncup-beginner-menstrual-cup?variant=58577443127627)
-    Availability: Available
-    Price: £23.50 GBP
-  - [B (Age 18-30)](https://wearemuva.com/products/the-mooncup-beginner-menstrual-cup?variant=58577443160395)
-    Availability: Available
-    Price: £23.50 GBP
-  - [TEEN (Age 18 & under)](https://wearemuva.com/products/the-mooncup-beginner-menstrual-cup?variant=58577443193163)
-    Availability: Available
-    Price: £23.50 GBP
 - [Mooncup Organic Cotton Panty Liners | MUVA](https://wearemuva.com/products/panty-liners): Mooncup ultra-thin panty liners with an organic cotton topsheet. No fragrance, dyes or petroleum plastics. 25 per pack. Shop everyday period care at MUVA
   Updated: 2026-12-21T12:18:56Z
   Vendor: Mooncup
@@ -2602,28 +2587,28 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/RENDERS_LINERS_NORMAL_LIN25S_FOP.png?v=1790168223
   Price: £2.50 GBP
 - [Mooncup Pocket Pack - 3 x Pads with Wings](https://wearemuva.com/products/pocket-pack-3-x-pads-with-wings): Try all three Mooncup pads in one pocket pack: Medium/Day, Heavy/Night and Maxi/Night+. Organic cotton topsheet, no SAPs or plastic. At MUVA.
-  Updated: 2026-12-21T12:00:26Z
+  Updated: 2026-12-22T16:52:07Z
   Vendor: Mooncup
   Product Type: Pads
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/RENDERS_PocketPack.png?v=1790168223
   Price: £1.00 GBP
 - [Mooncup Organic Applicator Tampons, Regular | MUVA](https://wearemuva.com/products/mooncup-applicator-tampons-regular): Mooncup Regular tampons in 100% GOTS- organic cotton with a cardboard applicator. No synthetic fibres, fragrance or plastic. Shop period care at MUVA.
-  Updated: 2026-12-18T18:39:19Z
+  Updated: 2026-12-27T19:26:01Z
   Vendor: Mooncup
   Product Type: Tampons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/RENDERS_TAMPONS_APPLICATOR_NORMAL_APPREG16_FOP_NEWRoundal_d5a405d8-f5e8-485d-8f8d-24b46123aed0.png?v=1790168223
   Price: £3.50 GBP
 - [Mooncup Applicator Tampons (Super)](https://wearemuva.com/products/new-applicator-tampons-super): Mooncup Super tampons for heavier days, in organic cotton with a recycled cardboard applicator. No synthetic fibres, fragrance or plastic. At MUVA.
-  Updated: 2026-12-21T08:45:08Z
+  Updated: 2026-12-29T05:46:37Z
   Vendor: Mooncup
   Product Type: Tampons
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/RENDERS_TAMPONS_APPLICATOR_NORMAL_APPSUP16_FOP_NEWRoundal.jpg?v=1790168223
   Price: £3.50 GBP
 - [Mooncup Period Pants - High Waist](https://wearemuva.com/products/period-pants-high-waist): High-waisted Mooncup period pants holding up to 10 tampons' worth. Organic cotton next to skin, 180° coverage, made without PFAS. For heavy days.
-  Updated: 2026-12-21T09:50:21Z
+  Updated: 2026-12-28T20:16:40Z
   Vendor: Mooncup
   Product Type: Period Underwear
   Availability: Available
@@ -2659,7 +2644,7 @@
     Availability: Not Available
     Price: £17.95 GBP
 - [Mooncup Low Waist Period Pants – Heavy Flow | MUVA](https://wearemuva.com/products/period-pants-low-waist): Mooncup low waist period pants with an organic cotton top layer, holding up to 10 tampons' worth. PFAS-free and reusable for 100 washes. Shop at MUVA.
-  Updated: 2026-12-19T08:19:56Z
+  Updated: 2026-12-28T18:41:46Z
   Vendor: Mooncup
   Product Type: Period Underwear
   Availability: Available
@@ -2704,7 +2689,7 @@
     Availability: Not Available
     Price: £17.95 GBP
 - [Mooncup Non-Applicator Tampons](https://wearemuva.com/products/non-applicator-tampons): Mooncup non-applicator tampons in organic cotton, in Light, Medium and Heavy. No synthetic fibres, fragrance or plastic, and less waste.
-  Updated: 2026-12-18T18:39:20Z
+  Updated: 2026-12-24T09:57:47Z
   Vendor: Mooncup
   Product Type: Tampons
   Availability: Available
@@ -2729,7 +2714,7 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/ML_Creatine_1.jpg?v=1790342952
   Price: £28.00 GBP
 - [Meteron Labs Liposomal Vitamin D3 & K2 Liquid | MUVA](https://wearemuva.com/products/liposomal-vitamin-d3-k2-liquid-bone-immune-health-60ml): Vegan liposomal liquid with 4,000 IU vitamin D3 plus K2, for enhanced absorption to support immune function and bone health.
-  Updated: 2026-12-18T18:39:22Z
+  Updated: 2026-12-26T16:01:41Z
   Vendor: Meteron Labs
   Product Type: Nutritional Supplement
   Availability: Available
@@ -2757,14 +2742,14 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/8_d5a72658-4478-46e3-988a-7f3d2c07974e.png?v=1790598733
   Price: £7.99 GBP
 - [DIZZY Daily Flow – Creatine & Electrolytes for Women | MUVA](https://wearemuva.com/products/daily-flow): 3.5g creatine, electrolytes and a targeted vitamin blend in one daily scoop, designed for women who want more from their routine.
-  Updated: 2026-12-21T20:04:36Z
+  Updated: 2026-12-28T10:19:06Z
   Vendor: DIZZY
   Product Type: supplement
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Screenshot_2026-08-12_at_19.29.28.png?v=1790847576
   Price: £38.00 GBP
 - [En-Root Scalp Oil | Pre-Wash Scalp  for Fresh, Clean Hair | MUVA](https://wearemuva.com/products/en-root-scalp-oil): Refresh your scalp with En-Root pre-wash oil. Salicylic acid lifts away build-up, while rosemary, peppermint and nourishing oils leave your scalp feeling clean, fresh and cared for.
-  Updated: 2026-12-18T18:39:24Z
+  Updated: 2026-12-24T08:00:06Z
   Vendor: CENTRED.®
   Product Type: Scalp 
   Availability: Available
@@ -2785,7 +2770,7 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/hairvitamins_1.png?v=1792496199
   Price: £114.00 GBP
 - [CENTRED Tender Love and Hair Menopause Vitamins | MUVA](https://wearemuva.com/products/tender-love-and-hair-menopause-hair-vitamins): Menopause hair vitamins with biotin, zinc and selenium for normal hair, plus vitamin B6 to help regulate hormonal activity.
-  Updated: 2026-12-18T18:39:25Z
+  Updated: 2026-12-28T15:56:57Z
   Vendor: CENTRED.®
   Product Type: Supplement
   Availability: Available
@@ -2820,14 +2805,14 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/rosemaryoilforhair.png?v=1792496200
   Price: £110.00 GBP
 - [CENTRED Tender Love and Hair Original Vitamins | MUVA](https://wearemuva.com/products/tender-love-and-hair-original-hair-vitamins): Vegan hair vitamins with biotin, zinc and selenium for the maintenance of normal hair, plus bamboo extract.
-  Updated: 2026-12-20T11:47:07Z
+  Updated: 2026-12-28T12:39:33Z
   Vendor: CENTRED.®
   Product Type: Supplement
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Hairvitaminsforhairgrowth_e80e33ba-0926-4fda-b0e5-7155b181c7e4.png?v=1792496199
   Price: £32.00 GBP
 - [Sublingual Methylated B-Complex | Liquid B vitamin supplement | MUVA](https://wearemuva.com/products/sublingual-methylated-b-complex): Vitamins B2, B5, B6, folate and B12 contribute to the reduction of tiredness and fatigue. Citrus-flavoured liquid drops with 30 daily 1ml servings. Vegan and sugar-free.
-  Updated: 2026-12-19T23:52:56Z
+  Updated: 2026-12-30T00:08:56Z
   Vendor: Hinnao Technology
   Product Type: Liquid Supplement
   Availability: Available
@@ -2841,35 +2826,35 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/3_4b739cb8-59e4-4f29-81e2-deacf95612b2.png?v=1792498447
   Price: £79.99 GBP
 - [HINNAO Sublingual NAD+ Cellular Energy | MUVA](https://wearemuva.com/products/sublingual-nad-cellular-energy-production): Liposomal NAD+ drops held under the tongue for absorption, a coenzyme every cell uses. A healthy-ageing favourite. 30 daily doses.
-  Updated: 2026-12-21T06:29:46Z
+  Updated: 2026-12-29T23:03:27Z
   Vendor: Hinnao Technology
   Product Type: Liquid Supplement
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/qqqq.png?v=1792498447
   Price: £89.99 GBP
 - [HINNAO Sublingual Turmeric Curcumin | MUVA](https://wearemuva.com/products/sublingual-turmeric-curcumin): 95% standardised turmeric curcumin in a liposomal liquid. Hold under your tongue for a minute. Supports joint health. 30 daily doses.
-  Updated: 2026-12-18T18:39:30Z
+  Updated: 2026-12-29T21:51:17Z
   Vendor: Hinnao Technology
   Product Type: Liquid Supplement
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/23233.png?v=1792498447
   Price: £54.99 GBP
 - [HINNAO Sublingual Vitamin D3 + K2 | MUVA](https://wearemuva.com/products/sublingual-vitamin-d3-k2): Liposomal vitamin D3 and K2 drops. Vitamin D supports normal immune function and bones, ideal for darker winter months.
-  Updated: 2026-12-20T21:56:45Z
+  Updated: 2026-12-29T21:51:11Z
   Vendor: Hinnao Technology
   Product Type: Liquid Supplement
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/2378372.png?v=1792498448
   Price: £49.99 GBP
 - [Sublingual Methyl B12](https://wearemuva.com/products/sublingual-methyl-b12): 1,000µg methylcobalamin B12 in a vegan liquid you hold under your tongue. Vitamin B12 helps reduce tiredness and fatigue. 30 servings, at MUVA.
-  Updated: 2026-12-18T18:39:31Z
+  Updated: 2026-12-24T07:27:36Z
   Vendor: Hinnao Technology
   Product Type: Liquid Supplement
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/32423.png?v=1792498447
   Price: £49.99 GBP
 - [SMOODI Protein & Hormone Support Shake for Women | MUVA](https://wearemuva.com/products/smoodi®): 25g protein and 8 supplements in one scoop for women navigating PCOS, PMS, perimenopause and menopause. Supports energy and hormones.
-  Updated: 2026-12-18T18:39:32Z
+  Updated: 2026-12-29T08:18:45Z
   Vendor: SMOODI
   Product Type: Protein Powder
   Availability: Available
@@ -2891,7 +2876,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/DSC00313_a8ad0cd9-bea1-4d76-9a6f-0b0f71636f8c.jpg?v=1794330374
     Price: £110.00 GBP
 - [Pure Marine Collagen Powder, Unflavoured | KIKI Health](https://wearemuva.com/products/collagen-pure-marine-powder): Unflavoured hydrolysed marine collagen that disappears into coffee, smoothies or water. Over 90% protein, single ingredient.
-  Updated: 2026-12-21T13:56:36Z
+  Updated: 2026-12-28T05:14:15Z
   Vendor: KIKI Health
   Product Type: Powder
   Availability: Available
@@ -2905,42 +2890,42 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/pure-marine-collagen-powder-20g-kik062.png?v=1794833193
     Price: £7.00 GBP
 - [Ionic Electrolytes Liquid Concentrate | KIKI Health](https://wearemuva.com/products/ionic-electrolytes-liquid-concentrate-50ml): Six electrolyte minerals in an unflavoured liquid concentrate. Add 2ml to any drink. Hydration Score™ , 25 servings per bottle.
-  Updated: 2026-12-19T12:47:53Z
+  Updated: 2026-12-29T10:33:58Z
   Vendor: KIKI Health
   Product Type: Liquid
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Ionic_Electrolytes_Certification.png?v=1794833193
   Price: £20.00 GBP
 - [Immunity Capsules with Vitamin D, C & Zinc | KIKI Health](https://wearemuva.com/products/immunity-capsules-60-vegicaps): Vitamins D and C and zinc with reishi, shiitake and elderberry. Vitamin D, vitamin C and zinc contribute to the normal function of the immune system.
-  Updated: 2026-12-21T14:28:51Z
+  Updated: 2026-12-26T12:43:45Z
   Vendor: KIKI Health
   Product Type: Vegicaps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/immunity-60-capsules-kik102.png?v=1794833199
   Price: £26.00 GBP
 - [Creatine Monohydrate Capsules, Creavitalis® | KIKI Health](https://wearemuva.com/products/creatine-monohydrate-120-vegicaps): Pure Creavitalis® creatine in easy capsules, 3.5g creatine per serving. Creatine increases physical performance in short bursts of high-intensity exercise.
-  Updated: 2026-12-21T11:13:06Z
+  Updated: 2026-12-26T20:45:15Z
   Vendor: KIKI Health
   Product Type: Vegicaps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Creatine_Capsules_KIK146.png?v=1794833206
   Price: £28.00 GBP
 - [KIKI Health Organic Castor Oil 250ml, Cold-Pressed | MUVA](https://wearemuva.com/products/castor-oil-organic-250ml): The original multitasker. 100% pure, cold-pressed organic castor oil: thick, unscented and bottled in amber glass. Use it on brows, lashes, hair and dry skin, or warm it up for a castor oil pack when your period is being… a lot. For hair, brows, lashes and dry skin, or a warm castor oil pack on period days. Not for use in pregnancy. Made by KIKI Health, chosen and sold by MUVA.
-  Updated: 2026-12-21T20:01:35Z
+  Updated: 2026-12-29T00:24:02Z
   Vendor: KIKI Health
   Product Type: Body Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/CastorOilOrganic_KIK134.png?v=1794833198
   Price: £9.95 GBP
 - [Pure Marine Collagen Capsules | KIKI Health](https://wearemuva.com/products/collagen-pure-marine-150-capsules): 100% hydrolysed Type I marine collagen in a tasteless capsule. 1,800mg per serving, with a single ingredient and no fillers. A simple way to add marine collagen to your daily routine.
-  Updated: 2026-12-21T16:46:31Z
+  Updated: 2026-12-29T05:12:16Z
   Vendor: KIKI Health
   Product Type: Vegicaps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/pure-marine-collagen-150-capsules-kik070_ade0b06f-0154-48b0-ba89-1002cfad5af6.png?v=1794833198
   Price: £28.00 GBP
 - [Collagen Beauty Blend Marine Collagen Capsules | KIKI Health](https://wearemuva.com/products/collagen-beauty-blend-marine-150-vegicaps): Marine collagen with hyaluronic acid, açaí and camu camu in an easy capsule. 1,740mg collagen per serving, with no fillers or binders. A simple way to add collagen to your daily routine.
-  Updated: 2026-12-21T16:50:35Z
+  Updated: 2026-12-29T12:57:16Z
   Vendor: KIKI Health
   Product Type: Vegicaps
   Availability: Available
@@ -2954,7 +2939,7 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/cognitive-60-capsules-kik101.png?v=1794833200
   Price: £25.00 GBP
 - [Body Biotics Gut Culture Blend | KIKI Health](https://wearemuva.com/products/body-biotics): Eight bacterial cultures, including soil-based organisms, in one vegan capsule. Shelf-stable, filler-free and easy to fit into your day.
-  Updated: 2026-12-21T13:18:05Z
+  Updated: 2026-12-29T20:50:56Z
   Vendor: KIKI Health
   Product Type: Vegicaps
   Availability: Available
@@ -2972,7 +2957,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/body-biotics-120-capsules-nb006.png?v=1794833199
     Price: £52.50 GBP
 - [Collagen Beauty Blend Marine Collagen Powder | KIKI Health](https://wearemuva.com/products/collagen-beauty-blend-marine-powder): 7,500mg marine collagen per serving with hyaluronic acid and vitamin C-rich camu camu. Vitamin C contributes to normal collagen formation for skin.
-  Updated: 2026-12-21T12:12:36Z
+  Updated: 2026-12-28T05:14:15Z
   Vendor: KIKI Health
   Product Type: Powder
   Availability: Available
@@ -2986,35 +2971,35 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/marine-collagen-beauty-blend-powder-20g-kik064.png?v=1794833199
     Price: £9.00 GBP
 - [Vitamin B Complex, Whole-Food Capsules | KIKI Health](https://wearemuva.com/products/vitamin-b-complex-30-vegicaps): All 8 B vitamins from whole-food plant sources in one capsule a day. B vitamins contribute to the reduction of tiredness and fatigue.
-  Updated: 2026-12-21T15:13:47Z
+  Updated: 2026-12-26T20:45:15Z
   Vendor: KIKI Health
   Product Type: Vegicaps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Vitamin-B-complex-50-capsules-kik124.png?v=1794852807
   Price: £30.00 GBP
 - [Organic Vitamin C Capsules, Amla Berry | KIKI Health](https://wearemuva.com/products/vitamin-c-organic-50-vegicaps): 225mg vitamin C per capsule from 100% organic amla berry. Vitamin C contributes to the normal function of the immune system.
-  Updated: 2026-12-21T13:18:02Z
+  Updated: 2026-12-26T20:45:11Z
   Vendor: KIKI Health
   Product Type: Vegicaps
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/VitaminC_Capsules.png?v=1794852834
   Price: £22.50 GBP
 - [Vitamin D3 + K2 Oral Spray, Peppermint | KIKI Health](https://wearemuva.com/products/vitamin-d3-k2): 3,500IU vitamin D3 and 100µg K2 in an easy peppermint oral spray. Vitamin D contributes to the normal function of the immune system.
-  Updated: 2026-12-21T13:18:51Z
+  Updated: 2026-12-23T16:06:36Z
   Vendor: KIKI Health
   Product Type: Liquid
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/VitaminD3K2Spray_KIK158.png?v=1794852838
   Price: £19.95 GBP
 - [Ionic Magnesium Liquid Concentrate Drops | KIKI Health](https://wearemuva.com/products/ionic-magnesium-liquid-concentrate-50ml): 120mg liquid magnesium per serving to add to any drink. Magnesium contributes to normal muscle function and the reduction of tiredness and fatigue.
-  Updated: 2026-12-21T13:18:57Z
+  Updated: 2026-12-26T09:02:35Z
   Vendor: KIKI Health
   Product Type: Liquid
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Ionic-magnesium-50ml-kik126.png?v=1794852931
   Price: £20.00 GBP
 - [Ionic Iron – Liquid Concentrate Drops](https://wearemuva.com/products/ionic-iron-liquid-concentrate-50ml): Liquid iron drops: 14mg iron (100% RI) per 2ml, mixed into water or juice. Iron helps reduce tiredness and fatigue. 25-day bottle, at MUVA.
-  Updated: 2026-12-21T13:18:06Z
+  Updated: 2026-12-29T10:40:58Z
   Vendor: KIKI Health
   Product Type: Liquid Supplement
   Availability: Available
@@ -3028,7 +3013,7 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Menopause_Capsules_KIK160.png?v=1794852935
   Price: £30.00 GBP
 - [Organic Lion's Mane Mushroom Capsules | KIKI Health](https://wearemuva.com/products/lions-mane-extract-organic-60-vegicaps): 100% organic Lion's Mane extract from fruiting bodies, 400mg per vegan capsule. Single ingredient, no grain filler.
-  Updated: 2026-12-21T22:31:05Z
+  Updated: 2026-12-29T05:12:16Z
   Vendor: KIKI Health
   Product Type: Vegicaps
   Availability: Available
@@ -3042,14 +3027,14 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Serenity_KIK161.png?v=1794852935
   Price: £25.00 GBP
 - [Omega 3 Fish Oil, Liquid Lemon 125ml | KIKI Health](https://wearemuva.com/products/omega-3-fish-oil-125ml): 3,700mg omega-3 per teaspoon from wild anchovy oil with natural lemon. EPA and DHA contribute to the normal function of the heart.
-  Updated: 2026-12-21T12:39:03Z
+  Updated: 2026-12-26T12:43:35Z
   Vendor: KIKI Health
   Product Type: Oil
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/Omega_3_Fish_Oil_KIK145.png?v=1794852938
   Price: £29.95 GBP
 - [PMS Support Capsules – Magnesium, B6 & Saffron](https://wearemuva.com/products/pms-support-capsules-60-vegicaps): Magnesium, B6, B5 and zinc with saffron, shatavari and dong quai. Vitamin B6 helps regulate hormonal activity. 60 vegan capsules, at MUVA.
-  Updated: 2026-12-21T13:18:05Z
+  Updated: 2026-12-26T23:06:46Z
   Vendor: KIKI Health
   Product Type: Supplement Capsules
   Availability: Available
@@ -3077,21 +3062,21 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/milk-it-lactation-cookies_ecaff13f-7884-4157-b9c4-3fad3b7e37cf.jpg?v=1795102894
   Price: £44.00 GBP
 - [Menopause Starter Kit – Arbor PERI Blend & Magnesium | MUVA](https://wearemuva.com/products/perimenopause-starter-kit): Night sweats, brain fog, a longer to-do list? Two Arbor Vitamins favourites, PERI Blend and Magnesium Complex, to start your day right.
-  Updated: 2026-12-21T19:14:35Z
+  Updated: 2026-12-27T05:09:15Z
   Vendor: MUVA
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/0001-731231834125242786.png?v=1795199125
   Price: £42.00 GBP
 - [Move & Recover Kit – DIZZY Daily Flow & Fushi Oil | MUVA](https://wearemuva.com/products/move-recover-kit): For pilates at 7 and the school run at 8. DIZZY Daily Flow creatine and electrolytes plus Fushi Muscle & Joints Oil.
-  Updated: 2026-12-21T20:30:41Z
+  Updated: 2026-12-29T23:25:16Z
   Vendor: MUVA
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/0001-6252644978524363277.png?v=1795199272
   Price: £58.00 GBP
 - [Fourth Trimester Kit – Nursing Bra, Vitamins & Pads | MUVA](https://wearemuva.com/products/fourth-trimester-kit): Leaks from places you didn't expect? A Lesh leakproof nursing bra, postpartum vitamins and bladder pads in one postpartum kit.
-  Updated: 2026-12-21T22:06:53Z
+  Updated: 2026-12-29T22:35:41Z
   Vendor: MUVA
   Product Type: Bundle
   Availability: Available
@@ -3130,7 +3115,7 @@
     Availability: Available
     Price: £79.00 GBP
   - [L / Beige](https://wearemuva.com/products/fourth-trimester-kit?variant=59382137061707)
-    Availability: Available
+    Availability: Not Available
     Price: £79.00 GBP
   - [XL / Matcha](https://wearemuva.com/products/fourth-trimester-kit?variant=59382137225547)
     Availability: Available
@@ -3145,21 +3130,21 @@
     Availability: Available
     Price: £79.00 GBP
 - [Period Comfort Kit](https://wearemuva.com/products/period-comfort-kit): KIKI Health PMS Support Capsules plus Grace & Green organic tampons and pads. Worth £40.45, yours for £35. A care package from someone who gets it.
-  Updated: 2026-12-21T13:18:21Z
+  Updated: 2026-12-27T22:26:29Z
   Vendor: MUVA
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/0001-5349673253082981813.png?v=1795199372
   Price: £35.00 GBP
 - [Menopause Intro Kit – KIKI Health & Fushi | MUVA](https://wearemuva.com/products/menopause-intro-kit): Menopause doesn't come with a manual. KIKI Health Menopause Capsules and Fushi Evening Primrose Oil, for less than buying separately.
-  Updated: 2026-12-20T03:58:46Z
+  Updated: 2026-12-29T12:02:23Z
   Vendor: MUVA
   Product Type: Bundle
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/0001-6154691686857127361.png?v=1795198903
   Price: £47.00 GBP
 - [Wind-Down Kit – Magnesium & Sleep Spray | MUVA](https://wearemuva.com/products/wind-down-kit): Lying awake replaying a chat from 2014? Arbor Magnesium Complex and Bloom & Blossom sleep spray for a proper wind-down ritual.
-  Updated: 2026-12-21T22:52:36Z
+  Updated: 2026-12-29T08:47:35Z
   Vendor: MUVA
   Product Type: Bundle
   Availability: Available
@@ -3173,14 +3158,14 @@
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/MUVA_product_images.png?v=1796938321
   Price: £55.00 GBP
 - [HERMOSA Micronised Creatine Monohydrate for Women, 300g | MUVA](https://wearemuva.com/products/pure-micronised-creatine-monohydrate-powder-300g): Pure micronised creatine monohydrate, unflavoured, 60 servings of 5g. Supports high-intensity exercise performance for women who strength train.
-  Updated: 2026-12-21T14:46:22Z
+  Updated: 2026-12-29T22:36:56Z
   Vendor: Live Hermosa
   Product Type: Creatine
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/CREATINE_FRONT.jpg?v=1796237543
   Price: £26.00 GBP
 - [HERMOSA Vegan Protein Powder 480g, Pea & Hemp | MUVA](https://wearemuva.com/products/vegan-protein-powder-480g-pouch): Pea and hemp vegan protein powder with 18–19g protein per serving and all 9 essential amino acids. Dairy, gluten and soy-free. 480g, 16 servings.
-  Updated: 2026-12-20T20:44:47Z
+  Updated: 2026-12-29T15:30:38Z
   Vendor: Live Hermosa
   Product Type: Protein Powder
   Availability: Available
@@ -3192,7 +3177,7 @@
     Availability: Available
     Price: £37.00 GBP
 - [HERMOSA Vegan Protein Powder 420g Refillable Jar | MUVA](https://wearemuva.com/products/vegan-protein-powder-420g-jar-refillable): Pea and hemp vegan protein in a refillable amber glass jar. 18–19g protein and all 9 essential amino acids per serving. Dairy, gluten and soy-free.
-  Updated: 2026-12-21T17:23:56Z
+  Updated: 2026-12-29T16:09:37Z
   Vendor: Live Hermosa
   Product Type: Protein Powder
   Availability: Available
@@ -3204,7 +3189,7 @@
     Availability: Available
     Price: £42.00 GBP
 - [HERMOSA Grass-Fed Whey Protein Powder 1kg for Women | MUVA](https://wearemuva.com/products/grass-fed-whey-protein-powder-1kg-pouch): Grass-fed whey protein with 21–22g protein and 2g sugars per serving. Gluten and soy-free, stevia-sweetened. 1kg pouch, 33 servings.
-  Updated: 2026-12-21T11:04:17Z
+  Updated: 2026-12-30T00:04:11Z
   Vendor: Live Hermosa
   Product Type: Protein Powder
   Availability: Available
@@ -3218,7 +3203,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/WHEY_VANILLA_9ae6a9fc-8b73-4ec0-aa76-b51b24eeff0f.jpg?v=1796237543
     Price: £97.00 GBP
 - [HERMOSA Grass-Fed Whey Protein 420g Refillable Jar | MUVA](https://wearemuva.com/products/grass-fed-whey-protein-powder-420g-jar-refillable): Grass-fed whey protein in a refillable amber glass jar. 21–22g protein and 2g sugars per serving. Gluten and soy-free, 14 servings.
-  Updated: 2026-12-21T17:23:54Z
+  Updated: 2026-12-29T14:23:36Z
   Vendor: Live Hermosa
   Product Type: Protein Powder
   Availability: Available
@@ -3230,7 +3215,7 @@
     Availability: Available
     Price: £55.00 GBP
 - [HERMOSA Vegan Protein Powder 1kg, Pea & Hemp | MUVA](https://wearemuva.com/products/vegan-protein-powder-1kg-pouch): Pea and hemp vegan protein powder with 18–19g protein per serving and all 9 essential amino acids. Dairy, gluten and soy-free. 1kg, 33 servings.
-  Updated: 2026-12-21T14:46:33Z
+  Updated: 2026-12-29T22:36:57Z
   Vendor: Live Hermosa
   Product Type: Protein Powder
   Availability: Available
@@ -3244,7 +3229,7 @@
     Image: https://cdn.shopify.com/s/files/1/1018/5336/4555/files/VEGAN_VANILLA_4ef902df-aa7f-43e8-b498-ec0975cc91fb.jpg?v=1796237548
     Price: £70.00 GBP
 - [HERMOSA Grass-Fed Whey Protein Powder 480g for Women | MUVA](https://wearemuva.com/products/grass-fed-whey-protein-powder-480g-pouch): Grass-fed whey protein with 21–22g protein and 2g sugars per serving. Gluten and soy-free, stevia-sweetened. 480g pouch, 16 servings.
-  Updated: 2026-12-21T14:25:41Z
+  Updated: 2026-12-29T09:06:01Z
   Vendor: Live Hermosa
   Product Type: Protein Powder
   Availability: Available
@@ -3269,10 +3254,10 @@
   Updated: 2026-12-17T06:04:02Z
   Total Products: 4
 - [Period Care Products](https://wearemuva.com/collections/period): Buy selected period products, chosen for all-day comfort, reliable protection, and daily ease. Find what works for you!
-  Updated: 2026-12-21T12:30:23Z
+  Updated: 2026-12-29T12:30:10Z
   Total Products: 77
 - [Wellbeing Products](https://wearemuva.com/collections/wellbeing): Explore the best collagen supplements for women along with premium wellbeing products. Shop women's supplements designed for daily wellness, balance, and vitality.
-  Updated: 2026-12-17T06:04:03Z
+  Updated: 2026-12-23T12:26:32Z
   Total Products: 78
 - [Skin & Body](https://wearemuva.com/collections/pregnancy-skin-body): Your skin changes — your routine should too. Shop pregnancy-safe skincare curated by MUVA for stretch care, hydration, and your changing body.
   Updated: 2026-12-17T06:04:03Z
@@ -3347,7 +3332,7 @@
   Updated: 2026-12-18T12:31:01Z
   Total Products: 33
 - [Period Underwear](https://wearemuva.com/collections/period-underwear): Leak-proof, comfortable, and made to move with you. Shop period underwear curated by MUVA for every flow and every day.
-  Updated: 2026-12-17T06:04:07Z
+  Updated: 2026-12-29T12:30:10Z
   Total Products: 23
 - [Heating Pads](https://wearemuva.com/collections/heating-pads): Heating Pads designed for comfort and support during your cycle, for period cramps and body aches.
   Updated: 2026-12-17T06:04:07Z
@@ -3434,7 +3419,7 @@
   Updated: 2026-12-17T06:04:11Z
   Total Products: 14
 - [Sleep Support](https://wearemuva.com/collections/wellbeing-sleep-support): Premium sleep formulas, magnesium blends and bedtime supplements crafted for restful nights and refreshed mornings that fit modern routines and busy lives.
-  Updated: 2026-12-17T06:04:11Z
+  Updated: 2026-12-23T12:26:32Z
   Total Products: 10
 - [Hydration & Nutrition Basics](https://wearemuva.com/collections/wellbeing-hydration-nutrition): Boost your wellbeing with hydration and nutrition essentials, from electrolytes to supplements chosen for energy, immunity and balanced living and vitality.
   Updated: 2026-12-17T06:04:11Z
@@ -3458,7 +3443,7 @@
   Updated: 2026-12-17T06:04:12Z
   Total Products: 3
 - [Zeus](https://wearemuva.com/collections/zeus): The Zeus collection at MUVA brings together selected essentials from a trusted brand, with considered choices for different stages, preferences, and everyday comfort.
-  Updated: 2026-12-17T06:04:13Z
+  Updated: 2026-12-23T12:26:32Z
   Total Products: 3
 - [The Sabi](https://wearemuva.com/collections/the-sabi): The Sabi collection features thoughtfully selected essentials from MUVA, offering a considered range of everyday choices for women across different stages of life.
   Updated: 2026-12-17T06:04:13Z
@@ -3479,7 +3464,7 @@
   Updated: 2026-12-17T06:04:14Z
   Total Products: 18
 - [Mooncup](https://wearemuva.com/collections/mooncup): Shop the Mooncup collection at MUVA for a considered range of period care essentials, bringing trusted choices together in one convenient place.
-  Updated: 2026-12-18T12:31:01Z
+  Updated: 2026-12-29T12:30:10Z
   Total Products: 12
 - [Meteron Labs](https://wearemuva.com/collections/meteron-labs): Browse Meteron Labs at MUVA for a considered collection of trusted essentials, selected to complement your routine with quality choices for different life stages.
   Updated: 2026-12-17T06:04:14Z
@@ -3512,8 +3497,8 @@
   Updated: 2026-12-17T06:04:15Z
   Total Products: 8
 - [Bestsellers](https://wearemuva.com/collections/bestsellers)
-  Updated: 2026-12-21T12:30:23Z
-  Total Products: 212
+  Updated: 2026-12-29T12:30:10Z
+  Total Products: 211
 - [The One Labs](https://wearemuva.com/collections/the-one-labs)
   Updated: 2026-12-17T06:04:16Z
   Total Products: 1
@@ -3593,6 +3578,9 @@
     Author: SEO Marketers
   - [Heavy Flow Period Pants, Pads & Cups: What to Check First](https://wearemuva.com/blogs/muva-source/non-toxic-period-care-options-for-heavy-flow-cramps-and-long-workdays): Heavy Flow Period Pants, Pads & Cups: What to Check First
     Updated: 2026-12-16T05:44:48Z
+    Author: SEO Marketers
+  - [Perimenopause Remedies: Which Ones Earn Their Price?](https://wearemuva.com/blogs/muva-source/perimenopause-supplements-and-natural-remedies-what-is-worth-buying): Perimenopause Remedies: Which Ones Earn Their Price?
+    Updated: 2026-12-22T11:20:09Z
     Author: SEO Marketers
 
 ## Store Pages
