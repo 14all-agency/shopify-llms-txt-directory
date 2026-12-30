@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-08-25T06:45:00Z
 - Contact Email: momo128885@gmail.com
-- Updated At: 2026-12-22T01:25:13.347Z
+- Updated At: 2026-12-30T00:59:36.748Z
 
 ## Products
 
@@ -18,7 +18,7 @@
   Image: https://cdn.shopify.com/s/files/1/1066/7261/9860/files/Skincare_Set.png?v=1789719061
   Price: $79.91 USD
 - [Flawless Glow BB Cream – Hydrating Skin Tint with Natural Coverage](https://www.kadgolo.com/products/flawless-glow-bb-cream-hydrating-skin-tint-with-natural-coverage-pore-blurring-finish): KadGolo Flawless Glow BB Cream 23 Light Beige Feature Details Type Lightweight BB Cream / Skin Tint Coverage Buildable, Natural-Looking Coverage Finish Fresh
-  Updated: 2026-12-20T14:41:56Z
+  Updated: 2026-12-28T05:35:12Z
   Vendor: Mein Shop
   Product Type: 
   Availability: Available
@@ -116,7 +116,7 @@
   Image: https://cdn.shopify.com/s/files/1/1066/7261/9860/files/KadGolo_sheet_mask_packaging.png?v=1789548813
   Price: $47.91 USD
 - [Men's SPF 50+ Mattifying Sunscreen Stick – Lightweight Face & Body Sun Care](https://www.kadgolo.com/products/mens-spf-50-mattifying-sunscreen-stick): Make sun care easier with the Mattifying Sun Stick SPF 50 PA+++ — a convenient, mess-free way to apply and reapply sunscreen throughout the day
-  Updated: 2026-12-19T00:33:53Z
+  Updated: 2026-12-28T10:00:51Z
   Vendor: Mein Shop
   Product Type: 
   Availability: Available
@@ -179,7 +179,7 @@
   Image: https://cdn.shopify.com/s/files/1/1066/7261/9860/files/KadGolo_Salicylic_Acid_Skincare.png?v=1789452890
   Price: $47.91 USD
 - [Exfoliating Body Scrub – Smoothing & Refreshing Scrub for Soft, Radiant-Looking Skin](https://www.kadgolo.com/products/exfoliating-body-scrub-smoothing-refreshing-scrub-for-soft): Give your body a fresh start with the&nbsp;Exfoliating Body Scrub, a refreshing addition to your everyday shower routine.
-  Updated: 2026-12-19T00:33:57Z
+  Updated: 2026-12-25T09:58:17Z
   Vendor: Mein Shop
   Product Type: 
   Availability: Available
@@ -277,7 +277,7 @@
   Image: https://cdn.shopify.com/s/files/1/1066/7261/9860/files/kadgolo-bb-cream-skincare-ingredients.png?v=1792131093
   Price: $39.91 USD
 - [Fine-Tip Liquid Eyeliner 2-Units – Soft Black or Cool Coffee Brown](https://www.kadgolo.com/products/fine-tip-liquid-eyeliner): Trace a subtle lash line or finish with a wing. Choose from three shade and tip combinations, with two matching eyeliner pens in each pack
-  Updated: 2026-12-19T00:34:03Z
+  Updated: 2026-12-23T01:45:51Z
   Vendor: KadGolo
   Product Type: 
   Availability: Available
@@ -295,7 +295,7 @@
     Image: https://cdn.shopify.com/s/files/1/1066/7261/9860/files/cool-coffee-brown-brush-tip-eyeliner-2-pack_png.png?v=1795054330
     Price: $44.91 USD
 - [Precision Eyeliner – Fine-Tip Liquid Liner or Blendable Eye Pencil - 2 Units](https://www.kadgolo.com/products/precision-eyeliner-fine-tip-liquid-liner): Choose your eyeliner by the look you love. For a crisp wing, trace the upper lash line with the liquid liner’s flexible 0.1 mm brush tip
-  Updated: 2026-12-19T00:34:03Z
+  Updated: 2026-12-23T01:39:03Z
   Vendor: KadGolo
   Product Type: 
   Availability: Available
@@ -317,7 +317,7 @@
     Image: https://cdn.shopify.com/s/files/1/1066/7261/9860/files/01-brown-liquid-eyeliner-swatch.png?v=1795058765
     Price: $44.91 USD
 - [Fine-Tip Liquid Eyeliner Pen – Straight or 18° Angled Tip - 2 Units](https://www.kadgolo.com/products/fine-tip-liquid-eyeliner-pen): Trace the upper lash line for subtle definition, or extend the line at the outer corner for a tapered wing
-  Updated: 2026-12-19T00:34:04Z
+  Updated: 2026-12-23T01:31:53Z
   Vendor: KadGolo
   Product Type: 
   Availability: Available
@@ -365,10 +365,10 @@
 ## Collections
 
 - [Startseite](https://www.kadgolo.com/collections/frontpage)
-  Updated: 2026-12-21T12:35:44Z
+  Updated: 2026-12-28T12:35:43Z
   Total Products: 42
 - [All Products](https://www.kadgolo.com/collections/all-products): All Products
-  Updated: 2026-12-21T12:35:44Z
+  Updated: 2026-12-28T12:35:43Z
   Total Products: 42
 - [Facial Serum](https://www.kadgolo.com/collections/facial-serum)
   Updated: 2026-12-21T03:05:26Z
@@ -380,7 +380,7 @@
   Updated: 2026-12-21T03:05:26Z
   Total Products: 6
 - [BB Cream](https://www.kadgolo.com/collections/bb-cream)
-  Updated: 2026-12-21T12:35:44Z
+  Updated: 2026-12-28T12:35:43Z
   Total Products: 12
 - [Moisturizer](https://www.kadgolo.com/collections/moisturizer)
   Updated: 2026-12-21T03:05:26Z
@@ -954,6 +954,74 @@
     Updated: 2026-12-22T00:30:41Z
     Author: User
     Tags: balm, deep skin nourishment, grass-fed beef, luxurious hydration, natural skin moisturizer, nourishment, skin care, tallow
+  - [Unlock Smoother Firmer Skin: A Comprehensive Guide to 0.1% Retinol Serum Benefits](https://www.kadgolo.com/blogs/neuigkeiten/unlock-smoother-firmer-skin-a-comprehensive-guide-to-0-1-retinol-serum-benefits): Unlock Smoother Firmer Skin: A Comprehensive Guide to 0.1% Retinol Serum Benefits
+    Updated: 2026-12-23T00:46:26Z
+    Author: User
+    Tags: 0.1% retinol serum, firmer skin, retinol, retinol benefits, retinol serum benefits, serum, skincare, smoother skin
+  - [Elevate Your Daily Skin Ritual with KadGolo Hydrating BB Cream and Enjoy a Fresh Luminous Glow](https://www.kadgolo.com/blogs/neuigkeiten/elevate-your-daily-skin-ritual-with-kadgolo-hydrating-bb-cream-and-enjoy-a-fresh-luminous-glow): Elevate Your Daily Skin Ritual with KadGolo Hydrating BB Cream and Enjoy a Fresh Luminous Glow
+    Updated: 2026-12-23T00:47:07Z
+    Author: User
+    Tags: bb cream, daily skin ritual, fresh radiant complexion, hydrating bb cream, hydration, kadgolo, lightweight skin coverage, luminous glow
+  - [How to Elevate Your Eye Makeup Routine with Fine-Tip Liquid Eyeliner in Soft Black and Cool Coffee Brown for All-Day Elegance](https://www.kadgolo.com/blogs/neuigkeiten/how-to-elevate-your-eye-makeup-routine-with-fine-tip-liquid-eyeliner-in-soft-black-and-cool-coffee-brown-for-all-day-elegance): How to Elevate Your Eye Makeup Routine with Fine-Tip Liquid Eyeliner in Soft Black and Cool Coffee Brown for All-Day Elegance
+    Updated: 2026-12-24T00:46:59Z
+    Author: User
+    Tags: all-day eye makeup, coffee brown eyeliner, elegance, eyeliner, fine-tip liquid eyeliner, liquid eyeliner, makeup, soft black
+  - [Discover the Secret to Soft Smooth Skin with Pink Rose Silk Moisturizer](https://www.kadgolo.com/blogs/neuigkeiten/discover-the-secret-to-soft-smooth-skin-with-pink-rose-silk-moisturizer): Discover the Secret to Soft Smooth Skin with Pink Rose Silk Moisturizer
+    Updated: 2026-12-24T00:47:27Z
+    Author: User
+    Tags: hydration, moisturizer, moisturizer for smooth skin, pink rose moisturizer, rose moisturizer, silky skin, skin softness, skincare
+  - [Smoother and Hydrated Skin: The Benefits of 0.3% Retinol Facial Serum with Peptides and Hyaluronic Acid](https://www.kadgolo.com/blogs/neuigkeiten/smoother-and-hydrated-skin-the-benefits-of-0-3-retinol-facial-serum-with-peptides-and-hyaluronic-acid): Smoother and Hydrated Skin: The Benefits of 0.3% Retinol Facial Serum with Peptides and Hyaluronic Acid
+    Updated: 2026-12-25T00:48:32Z
+    Author: User
+    Tags: hyaluronic acid, hydrating facial serum, hydration, peptides, retinol, retinol serum, retinol serum benefits, smoother skin
+  - [Enhance Your Skincare Routine: The Benefits of Niacinamide 10% + Zinc 1% Facial Serum](https://www.kadgolo.com/blogs/neuigkeiten/enhance-your-skincare-routine-the-benefits-of-niacinamide-10-zinc-1-facial-serum): Enhance Your Skincare Routine: The Benefits of Niacinamide 10% + Zinc 1% Facial Serum
+    Updated: 2026-12-25T00:48:58Z
+    Author: User
+    Tags: facial serum, niacinamide, niacinamide 10% serum, niacinamide serum, niacinamide zinc serum, serum, skincare, zinc serum
+  - [Experience the Ultimate Hydration Boost with PDRN Hydrating Gel Cleanser for Radiant Skin](https://www.kadgolo.com/blogs/neuigkeiten/experience-the-ultimate-hydration-boost-with-pdrn-hydrating-gel-cleanser-for-radiant-skin): Experience the Ultimate Hydration Boost with PDRN Hydrating Gel Cleanser for Radiant Skin
+    Updated: 2026-12-26T00:43:29Z
+    Author: User
+    Tags: cleanser, gel cleanser for glowing skin, hydrating gel, hydration, pdrn, pdrn cleanser, pdrn hydrating cleanser, radiant skin cleanser
+  - [Healthy Glow Unveiled Hydrating Power of Green Tea Peel-Off Face Mask](https://www.kadgolo.com/blogs/neuigkeiten/healthy-glow-unveiled-hydrating-power-of-green-tea-peel-off-face-mask): Healthy Glow Unveiled Hydrating Power of Green Tea Peel-Off Face Mask
+    Updated: 2026-12-26T00:43:53Z
+    Author: User
+    Tags: face mask, glow, green tea, green tea mask, hydrating face mask, hydration, peel off, skincare
+  - [Refine Your Skin Texture Naturally with 0.1% Retinol Serum Smoothing Firming Benefits](https://www.kadgolo.com/blogs/neuigkeiten/refine-your-skin-texture-naturally-with-0-1-retinol-serum-smoothing-firming-benefits): Refine Your Skin Texture Naturally with 0.1% Retinol Serum Smoothing Firming Benefits
+    Updated: 2026-12-27T00:44:00Z
+    Author: User
+    Tags: 0.1% retinol serum, firming benefits, natural skin texture, retinol, retinol serum, skin smoothing, skincare, texture
+  - [Discover the Ultimate Skin Cleanse with PDRN Hydrating Gel Cleanser Packed with Ceramides Hyaluronic Acid and LHA](https://www.kadgolo.com/blogs/neuigkeiten/discover-the-ultimate-skin-cleanse-with-pdrn-hydrating-gel-cleanser-packed-with-ceramides-hyaluronic-acid-and-lha): Discover the Ultimate Skin Cleanse with PDRN Hydrating Gel Cleanser Packed with Ceramides Hyaluronic Acid and LHA
+    Updated: 2026-12-27T00:44:31Z
+    Author: User
+    Tags: ceramide gel cleanser, cleanser, gel cleanser, hydrating pdrn cleanser, hydration, pdrn cleanser, skin cleansing, skincare
+  - [Hydrate Dry and Sensitive Skin Naturally with Birch Sap Face Cream Enriched with Hyaluronic Acid](https://www.kadgolo.com/blogs/neuigkeiten/hydrate-dry-and-sensitive-skin-naturally-with-birch-sap-face-cream-enriched-with-hyaluronic-acid): Hydrate Dry and Sensitive Skin Naturally with Birch Sap Face Cream Enriched with Hyaluronic Acid
+    Updated: 2026-12-28T00:05:33Z
+    Author: User
+    Tags: birch, birch sap, dry skin, hyaluronic acid cream, hydration, natural face moisturizer, sensitive skin, skincare
+  - [2nd Item 50% OFF Discover the Benefits of Flawless Glow BB Cream for Hydrating Natural Coverage](https://www.kadgolo.com/blogs/neuigkeiten/2nd-item-50-off-discover-the-benefits-of-flawless-glow-bb-cream-for-hydrating-natural-coverage): 2nd Item 50% OFF Discover the Benefits of Flawless Glow BB Cream for Hydrating Natural Coverage
+    Updated: 2026-12-28T00:47:20Z
+    Author: User
+    Tags: bb cream, flawless coverage, glow, glowing skin, hydrating bb cream, hydration, natural coverage bb cream, natural finish
+  - [KadGolo BB Cream and Makeup Fixer Set Unlock Natural Beauty with Lightweight Coverage and Smooth Finish](https://www.kadgolo.com/blogs/neuigkeiten/kadgolo-bb-cream-and-makeup-fixer-set-unlock-natural-beauty-with-lightweight-coverage-and-smooth-finish): KadGolo BB Cream and Makeup Fixer Set Unlock Natural Beauty with Lightweight Coverage and Smooth Finish
+    Updated: 2026-12-28T00:47:47Z
+    Author: User
+    Tags: bb cream, lightweight coverage, long-lasting makeup setting, makeup, makeup fixer, natural beauty makeup, skincare, smooth finish
+  - [Revitalize Your Skin: The Ultimate Guide to Using Exfoliating Body Scrub for Soft and Radiant Results](https://www.kadgolo.com/blogs/neuigkeiten/revitalize-your-skin-the-ultimate-guide-to-using-exfoliating-body-scrub-for-soft-and-radiant-results): Revitalize Your Skin: The Ultimate Guide to Using Exfoliating Body Scrub for Soft and Radiant Results
+    Updated: 2026-12-29T00:43:56Z
+    Author: User
+    Tags: body scrub, exfoliating body scrub, exfoliation, glowing skin, radiance, radiant skin results, skincare, soft skin
+  - [Unlock Healthier Hair Naturally with Herbal Hair Oil Featuring Rosemary Ginger and Coconut Oil](https://www.kadgolo.com/blogs/neuigkeiten/unlock-healthier-hair-naturally-with-herbal-hair-oil-featuring-rosemary-ginger-and-coconut-oil): Unlock Healthier Hair Naturally with Herbal Hair Oil Featuring Rosemary Ginger and Coconut Oil
+    Updated: 2026-12-29T00:44:21Z
+    Author: User
+    Tags: coconut, coconut oil benefits, haircare, healthier hair, herbal hair oil, natural remedies, rosemary, rosemary ginger oil
+  - [Harness Radiant Complexion: How 0.1% Retinol Serum Refines and Firms Your Skin](https://www.kadgolo.com/blogs/neuigkeiten/harness-radiant-complexion-how-0-1-retinol-serum-refines-and-firms-your-skin): Harness Radiant Complexion: How 0.1% Retinol Serum Refines and Firms Your Skin
+    Updated: 2026-12-30T00:43:23Z
+    Author: User
+    Tags: complexion, radiant skin, retinol, retinol for wrinkles, retinol serum, serum for glowing skin, skin firmness, skincare
+  - [Experience Natural Glow with Our Cream and Makeup Fixer Set for Flawless Hydration and Radiant Coverage](https://www.kadgolo.com/blogs/neuigkeiten/experience-natural-glow-with-our-cream-and-makeup-fixer-set-for-flawless-hydration-and-radiant-coverage): Experience Natural Glow with Our Cream and Makeup Fixer Set for Flawless Hydration and Radiant Coverage
+    Updated: 2026-12-30T00:43:47Z
+    Author: User
+    Tags: flawless makeup set, glowing skin, hydration, makeup, makeup fixer, natural glow cream, radiant coverage, skincare
 
 ## Store Pages
 
