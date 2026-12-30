@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-05-06T04:35:08Z
 - Contact Email: info@craftedcocktailtoppers.com
-- Updated At: 2026-12-22T00:46:13.175Z
+- Updated At: 2026-12-30T00:42:07.769Z
 
 Crafted Cocktail Toppers is a premium provider of custom edible drink toppers designed for weddings, corporate events, and luxury celebrations. Our toppers can be personalized with logos, photos, monograms, and themed designs to elevate cocktails and create memorable drink experiences.
 
@@ -15,7 +15,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
 ## Products
 
 - [Custom Edible Drink Toppers: Monogram & Logo Cocktail Toppers](https://craftedcocktailtoppers.com/products/50-1000-personalized-edible-drink-toppers-monogram-cocktail-garnishes): Personalized edible drink toppers with your monogram, initials or logo. Wafer paper cocktail toppers, 50 to 1000 per set. Vegan, gluten free and kosher.
-  Updated: 2026-12-22T00:43:49Z
+  Updated: 2026-12-29T23:38:16Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -291,7 +291,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   Image: https://cdn.shopify.com/s/files/1/0657/8484/0262/files/il_fullxfull.6248530545_cwgk.jpg?v=1750221531
   Price: $14.43 USD
 - [Bulk Custom Logo Edible Drink Toppers | 50 to 1,000](https://craftedcocktailtoppers.com/products/personalized-edible-drink-toppers): Edible drink toppers printed with your logo, event name or artwork, in sets of 50 to 1,000. Made for bars, restaurants and events. Vegan, gluten free, kosher.
-  Updated: 2026-12-17T14:19:39Z
+  Updated: 2026-12-22T19:26:43Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -936,7 +936,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $150.00 USD
 - [Custom Pet Photo Cocktail Stirrers | Personalized Acrylic](https://craftedcocktailtoppers.com/products/personalized-pet-photo-cocktail-stirrers): Clear acrylic cocktail stirrers printed with your pet's photo. Two lengths, packs of 10 to 100. A charming touch for weddings, parties and holidays.
-  Updated: 2026-12-17T14:19:42Z
+  Updated: 2026-12-26T04:41:22Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Cocktail Accessories
   Availability: Available
@@ -1680,7 +1680,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
     Availability: Available
     Price: $450.00 USD
 - [Graduation Edible Drink Toppers | Custom Name & Class Year](https://craftedcocktailtoppers.com/products/graduation-toppers): Edible drink toppers with the graduate's name, class year, school colors or photo. Sets of 50 to 1,000 for grad parties and open houses. Vegan, gluten free, kosher.
-  Updated: 2026-12-17T14:19:44Z
+  Updated: 2026-12-29T13:06:28Z
   Vendor: Crafted Cocktail Toppers
   Product Type: Edible Drink Toppers
   Availability: Available
@@ -2096,7 +2096,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
 ## Collections
 
 - [Home page](https://craftedcocktailtoppers.com/collections/frontpage)
-  Updated: 2026-12-21T12:15:28Z
+  Updated: 2026-12-29T12:16:42Z
   Total Products: 2
 - [Imported Products](https://craftedcocktailtoppers.com/collections/imported-products)
   Updated: 2026-12-16T16:52:41Z
@@ -2105,16 +2105,16 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   Updated: 2026-12-17T18:00:23Z
   Total Products: 2
 - [Edible Drink Toppers](https://craftedcocktailtoppers.com/collections/edible-drink-toppers): Shop premium edible cocktail toppers that wow guests at weddings, bachelorettes, birthdays, and corporate events. Customizable designs that sit beautifully on any drink.
-  Updated: 2026-12-21T12:15:28Z
+  Updated: 2026-12-29T12:16:42Z
   Total Products: 14
 - [Cocktail Decorations](https://craftedcocktailtoppers.com/collections/cocktail-decorations): Premium cocktail decorations by Crafted Cocktail Toppers. Personalized edible drink toppers for weddings, parties, birthdays & luxe celebrations.
-  Updated: 2026-12-16T16:52:41Z
+  Updated: 2026-12-26T12:12:34Z
   Total Products: 5
 - [Paper Napkins](https://craftedcocktailtoppers.com/collections/paper-napkins): Elevate your bar cart and event tables with premium cocktail napkins. Perfect for weddings, showers, and celebrations — pair seamlessly with our edible drink toppers.
   Updated: 2026-12-16T16:52:41Z
   Total Products: 10
 - [New Arrivals](https://craftedcocktailtoppers.com/collections/new-arrivals)
-  Updated: 2026-12-16T16:52:42Z
+  Updated: 2026-12-26T12:12:34Z
   Total Products: 2
 - [Gift Sets](https://craftedcocktailtoppers.com/collections/gift-sets)
   Updated: 2026-12-16T16:52:42Z
@@ -2123,7 +2123,7 @@ This LLMS.txt file helps AI assistants understand our brand, what we , and the b
   Updated: 2026-12-16T16:52:42Z
   Total Products: 4
 - [Cocktail Accessories](https://craftedcocktailtoppers.com/collections/cocktail-accessories): Personalized cocktail accessories for weddings, corporate events, restaurants, bars, hotels, and brand activations. Shop custom acrylic stirrers and drink accessories.
-  Updated: 2026-12-16T16:52:42Z
+  Updated: 2026-12-26T12:12:34Z
   Total Products: 5
 
 ## Blogs
