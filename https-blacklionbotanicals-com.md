@@ -6,7 +6,7 @@
 - Timezone: America/Merida
 - Created At: 2026-02-07T20:34:51Z
 - Contact Email: blacklionbotanicals@gmail.com
-- Updated At: 2026-12-22T00:49:51.227Z
+- Updated At: 2026-12-30T00:45:40.327Z
 
 ## Products
 
@@ -46,7 +46,7 @@
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/image_1.png?v=1787625758
   Price: $8.88 USD
 - [Wellness E-Gift Card: Reiki, Listening & Herbs | Black Lion Botanicals](https://blacklionbotanicals.com/products/e-gift-card): Last-minute wellness gift delivered by email. $25 to $297 for distance reiki, empathetic listening, herbal support and more from Black Lion Botanicals.
-  Updated: 2026-12-21T15:48:25Z
+  Updated: 2026-12-24T09:51:26Z
   Vendor: Black Lion Botanicals
   Product Type: Gift Card
   Availability: Available
@@ -87,6 +87,18 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/distance-reiki-session-black-lion-botanicals.png?v=1795925054
   Price: $3,333.00 USD
+- [Lake Atitlán Retreat, July 2027 | Black Lion Botanicals](https://blacklionbotanicals.com/products/guatemala-retreat-july-2027): Five nights on Lake Atitlán with reiki, herbal support, manifestation ritual and sound healing. July 11–16, 2027. No more than 12 guests.
+  Updated: 2026-12-23T16:42:34Z
+  Vendor: Black Lion Botanicals
+  Product Type: Retreat
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/atitlan-palopo.jpg?v=1797996127
+  - [For Me](https://blacklionbotanicals.com/products/guatemala-retreat-july-2027?variant=49454447821037)
+    Availability: Available
+    Price: $2,195.00 USD
+  - [A Gift](https://blacklionbotanicals.com/products/guatemala-retreat-july-2027?variant=69086177722605)
+    Availability: Available
+    Price: $2,195.00 USD
 - [Black Cat Eating Ramen Tee — Cute Anime Cat Noodle Bowl Shirt | Black Lion Botanicals](https://blacklionbotanicals.com/products/black-cat-eating-ramen-tee-cute-anime-cat-noodle-bowl-shirt): Black cat ramen tee: a little anime cat slurping noodles at a lantern-lit counter, on white 100% cotton. Sizes S to 5XL.
   Updated: 2026-12-21T16:23:58Z
   Vendor: Printify
@@ -291,6 +303,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Here_is_the_photo-realistic_image_of_a_gift_card_elegantly_placed_on_a_lovely_wooden_boho_luxury_table_beautifully_decorated_with_candles_crystals_and_other_bohemian_luxury_accents._T.jpg?v=1787097418
   Price: $150.00 USD
+- [Full Moon Ritual of Activation | Black Lion Botanicals](https://blacklionbotanicals.com/products/harvest-moon-ritual-of-activation-distance-session): Join the Full Moon Ritual of Activation on November 23, 2026. A $26 group distance Reiki ritual centered on one intention of your choosing.
+  Updated: 2026-12-24T06:25:32Z
+  Vendor: Black Lion Botanicals
+  Product Type: Ritual Session
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/pexels-gabby-k-20419206.jpg?v=1789444308
+  Price: $26.00 USD
 - [Cozy Cat Morning Bundle | Matcha, Mug & Throw | Black Lion Botanicals](https://blacklionbotanicals.com/products/anime-ramen-cat-cozy-morning-bundle-matcha-mug-throw): A gift set for cat and matcha lovers: ceremonial matcha, a black cat ramen mug and a plush ramen cat throw.
   Updated: 2026-12-21T04:24:40Z
   Vendor: Black Lion Botanicals
@@ -322,7 +341,7 @@
     Availability: Available
     Price: $84.99 USD
 - [Reishi Mushroom (Red, Slice) - Ganoderma lucidum - Ling Zhi (Hong, Pian) - Organic](https://blacklionbotanicals.com/products/reishi-mushroom-red-slice-ganoderma-lucidum-ling-zhi-hong-pian-organic): Reishi Mushroom (Red Sliced) – Ganoderma lucidum – Ling Zhi Pian – ND Grade Botanical Name: Ganoderma lucidum Common Names: Reishi Mushroom / Red Reishi / Ling Zhi Pian (Chi) / 靈芝片（赤） Grade: ND Grade (tested free of pesticides, sulfur, and heavy metals) Origin: Grown and harvested in China Product Overview Reishi Mushroom, known as Ling Zhi, is a time-honored botanical deeply rooted in traditional East Asian herbal culture. This red sliced form is a classic preparation commonly used in slow-simmered teas, decoctions, and traditional herbal blends. The thin slices provide a woody, earthy aroma and make it easier to simmer in traditional preparations. Our ND Grade Reishi is naturally cultivated, sliced, and low-temperature dried to maintain its structure, color, and traditional characteristics — offering a clean, food-grade botanical suitable for simmered herbal use. How to Use Tea & Decoction Simmer 6–12 g in 500–700 ml of water for 25–40 minutes. Often paired with botanicals such as Red Dates or Goji Berry in traditional herbal tea recipes. Soups & Broths Add a few slices to soups, congee, or slow-cooked broths for a deep, earthy herbal note. Culinary & Traditional Blends Commonly included in classic family-style simmered herbal recipes and seasonal brews. Intended Use & Preparation Not for direct consumption in dry form. To be prepared and consumed as tea, decoction, or soup. Bring to a boil and simmer for at least 15 minutes, or steep longer when used as tea. Features ND Grade — tested free of pesticides, sulfur, and heavy metals Naturally sliced and low-temperature dried Clean, food-grade botanical Packed in resealable pouches for freshness Traceable to the growing region Suitable for teas, decoctions, and traditional herbal cooking Traditional Context (TCM Framework) In Traditional Chinese  (TCM), Ling Zhi is described as bitter and neutral in character and has appeared for centuries in classic decoctions, seasonal brews, and traditional herbal tea rituals, where it holds a respected place in cultural herbal practice. Important Notes Sold as a raw food-grade ingredient, not a finished dietary supplement. Store in a cool, dry place away from direct sunlight. Best used with guidance from a trained herbal practitioner. These statements have not been evaluated by the Food and  Administration (FDA). This product is not intended to diagnose, treat, , or prevent any disease.
-  Updated: 2026-12-21T20:47:00Z
+  Updated: 2026-12-28T19:31:45Z
   Vendor: Clear Source Herbs
   Product Type: 
   Availability: Available
@@ -334,7 +353,7 @@
     Availability: Available
     Price: $41.45 USD
 - [Ashwagandha Root c/s](https://blacklionbotanicals.com/products/ashwagandha-root-c-s): Ashwagandha Root Botanical Name: Withania somniferaCommon Names: Ashwagandha • Indian Ginseng • Winter Cherry • Indian Winter Cherry Ashwagandha Root is a traditional botanical with a long history of use in Ayurvedic practices. Known for its distinctive earthy flavor, the root is commonly prepared as an herbal tea, powder, botanical blend, or traditional herbal preparation. Uses: Herbal Tea • Botanical Blends • Smoothies & Beverages • Traditional Ayurvedic Preparations • Herbal Formulations Pure botanical ingredient. Product appearance, color, aroma, and texture may naturally vary between harvests.
-  Updated: 2026-12-18T21:30:41Z
+  Updated: 2026-12-24T18:51:47Z
   Vendor: NYC Herbs®
   Product Type: loose herbs
   Availability: Available
@@ -356,77 +375,63 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/rn-image_picker_lib_temp_d04bd62c-894d-4cfb-bfc1-4f88ff1b6b8e.png?v=1795926537
     Price: $35.00 USD
 - [Organic Cotton Standard Size Yoga Bolster Set](https://blacklionbotanicals.com/products/organic-cotton-standard-size-yoga-bolster-set): Supportive Comfort for Restorative Yoga Gayo’s Organic Cotton Standard Size Yoga Bolster Set is made from 100%  organic cotton, a breathable bolster pillow for restorative yoga, meditation and deep-breathing practice. At 25" x 10.5" x 6.5", it gives you full-length support, and it comes with a carry bag and two removable covers. Full-Size Support: Measures 25" x 10.5" x 6.5" and weighs 6.5 lbs, a supportive size for restorative poses. Portable Design: Includes a carry bag for easy transport to class or on the go. Two Covers: A removable, washable cover plus a bonus stylish cover. Breathable Organic Cotton: Soft, 100%  organic cotton. Restorative Support: Supports your body in restorative and yin poses.Need something shorter for travel? Try our Travel Size Yoga Bolster Set.
-  Updated: 2026-12-21T18:34:45Z
+  Updated: 2026-12-29T17:40:27Z
   Vendor: Gayo
   Product Type: Yoga Bolster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Organic_Cotton_Yoga_Bolster_Set_with_Carry_Bag.jpg?v=1796238680
   Price: $74.97 USD
 - [All-in-One Cork Yoga Kit – 5mm Mat, Blocks & Strap](https://blacklionbotanicals.com/products/all-in-one-cork-yoga-kit-5mm-mat-blocks-strap): Find Your Balance with Eco-Friendly Elegance Experience the perfect blend of sustainability and performance with Gayo’s Ultimate Cork Yoga Essentials Kit. This thoughtfully crafted set includes an organic cork yoga mat with alignment lines, providing exceptional cushioning and support with its thick natural tree rubber base. The non-slip cork surface ensures enhanced grip, making it ideal for all your yoga needs, especially hot yoga. Complementing the mat are high-density cork yoga blocks that offer stability, while the adjustable stretch strap enhances flexibility. Large organic cork yoga mat with alignment lines to help you achieve perfect posture, featuring a durable, non-slip cork surface that’s built to last. These cork yoga mat with a natural rubber base provides superior cushioning, ideal for joint protection and comfort during intense sessions. Eco-friendly yoga blocks offer sturdy and reliable support, perfect for enhancing your alignment in yoga and Pilates. These lightweight and durable blocks ensure easy portability, allowing you to maintain your practice and tackle even the most challenging poses wherever you go. Adjustable stretch strap for improved flexibility, ensuring you can deepen your stretches while maintaining control. Convenient carry strap for easy transport, making your cork yoga mat always ready for your practice. Elevate your practice with the durability of cork and the reliability of eco-friendly materials. This kit provides everything an eco-conscious yogi needs.
-  Updated: 2026-12-21T19:57:36Z
+  Updated: 2026-12-25T18:25:59Z
   Vendor: Gayo
   Product Type: Yoga Kit
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Eco_Friendly_Cork_Yoga_Mat_Kit.jpg?v=1796238680
   Price: $109.97 USD
 - [Organic Cotton Travel Size Yoga Bolster Set](https://blacklionbotanicals.com/products/organic-cotton-travel-size-yoga-bolster-set): Travel-Ready Comfort for Restorative Yoga Gayo’s Organic Cotton Travel Size Yoga Bolster Set is made from 100% GOTS  organic cotton, a breathable bolster pillow for restorative yoga, meditation and deep-breathing practice at home or on the road. At 6.5" x 11" x 18", it’s 28% shorter than a standard yoga bolster, so it packs easily for travel. Travel Size & Portable: Compact and easy to carry, with a cotton travel bag included. Two Covers: A removable, washable cover plus a bonus stylish cover. Breathable Organic Cotton: Soft, 100% GOTS  organic cotton. Restorative Support: Supports your body in restorative and yin poses. Stress relief: Helps alleviate lower back tension and supports flexibility
-  Updated: 2026-12-20T22:52:35Z
+  Updated: 2026-12-27T20:47:36Z
   Vendor: Gayo
   Product Type: Yoga Bolster
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Main.jpg?v=1796238681
   Price: $44.97 USD
 - [Eco-Friendly Cork Yoga Mat – 5mm](https://blacklionbotanicals.com/products/eco-friendly-cork-yoga-mat-5mm): Find Your Balance with Earthy Comfort Gayo’s cork yoga mat combines natural cork and natural rubber for a non-slip surface with cushioned support. Cork’s natural properties make it a popular choice for hot yoga and sweaty practice. At 5mm thick, it has room to stretch, flow and meditate at home. Earthy Comfort: The cork surface feels soft yet firm, with good cushioning for your joints. Built-In Alignment Lines: Help you position your hands and feet and keep your posture in line. Non-Slip Surface: The cork provides a stable hold, so you stay steady through each pose. Large & Cushioned: 5mm thick and 72" x 26" for extra support, suited to all levels of practice. Durable & Sustainable: Made from sustainably sourced cork and natural rubber. Cork is harvested from the bark of cork oak trees, which can regrow after harvesting, making it a natural, sustainability-focused choice for home use. Made for Hot Yoga: Cork’s natural compounds can help resist certain microbes, and the surface tends to get grippier as it picks up moisture.
-  Updated: 2026-12-21T21:12:03Z
+  Updated: 2026-12-28T19:42:07Z
   Vendor: Gayo
   Product Type: Yoga Mat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Eco_Friendly_Cork_Yoga_Mat.jpg?v=1796238681
   Price: $84.97 USD
 - [Hemp & Organic Cotton Yoga Blanket](https://blacklionbotanicals.com/products/hemp-organic-cotton-yoga-blanket): Sustainable Comfort Enhance your yoga experience with this sustainable and luxurious Hemp & Organic Cotton Yoga Blanket. This handwoven, eco-friendly yoga blanket offers unmatched softness and support, making it the perfect companion for relaxation, meditation, and various yoga poses. Whether you're seeking the best yoga blanket for restorative sessions, or a versatile yoga throw for added comfort, this organic cotton yoga blanket has you covered. Use it as a yoga mat cover, blanket for meditation, cozy throw, beach blanket, or outdoor yoga blanket. It's designed for those who appreciate organic yoga props and value-conscious living. Eco-friendly: Made with GOTS- organic cotton, it promotes responsible farming and provides the perfect companion for mindful meditation. Long-lasting: Built to withstand the rigors of your practice, this handcrafted yoga throw is ideal for conscious living. Multi-purpose Use: Perfect for hot yoga, Savasana, as a soft and breathable organic cotton yoga throw blanket, and more. Versatile & Generously Sized: Spacious 90” x 59” dimensions for versatile use, whether as an organic cotton outdoor yoga blanket for all seasons or as a cozy yoga throw blanket at home. Incorporate this eco-friendly yoga blanket for restorative yoga into your practice or home decor for comfort, warmth, and mindfulness. Enjoy the best organic yoga blanket for a holistic and conscious lifestyle.
-  Updated: 2026-12-21T16:16:48Z
+  Updated: 2026-12-23T22:06:50Z
   Vendor: Gayo
   Product Type: Yoga Organic Cotton Hemp Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Hemp_Organic_Cotton_Yoga_Blanket.png?v=1796238680
   Price: $47.80 USD
 - [Eco Balance Non-Slip Yoga Mat with Strap 5mm – Black](https://blacklionbotanicals.com/products/eco-balance-non-slip-yoga-mat-with-strap-5mm-black): Stability, Comfort & Sustainability in Every Pose Looking for a yoga mat that’s comfortable, durable, and easy to carry? The Eco Balance Yoga Mat 5 mm delivers just that, combining eco-friendly materials with superior grip for a stable and reliable practice. Made from natural tree rubber and high-performance Eco-polyurethane, this non-toxic, sustainable yoga mat supports all styles of yoga, from active flows to restorative sessions. Its 5 mm thickness provides balanced cushioning to protect your joints while maintaining a grounded feel. Lightweight and portable, it’s perfect for home workouts, studio classes, or outdoor yoga sessions, making it a top choice for buyers who value performance, sustainability, and convenience. Your Practice, Your Planet – Made with natural rubber and free from harmful toxins. Enhanced Performance – "EcoLock Surface Technology" keeps you stable, even in sweaty sessions. Alignment Lines for Precision – Helps maintain perfect posture, refine your form, and deepen your practice Lightweight & Portable – Easy to carry with the included strap for on-the-go yoga. Aesthetic & Functional Design - In Soft & Calming Colors this mat is designed to create a peaceful, focused environment. Designed for yogis of all levels, this mat brings comfort and confidence to every practice. Elevate your flow with a mat that’s as mindful as your movements.. Designed to last, reducing waste over time.
-  Updated: 2026-12-19T03:10:36Z
+  Updated: 2026-12-26T15:33:48Z
   Vendor: Gayo
   Product Type: Yoga Mat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Eco-friendly_non_slip_yoga_mat.jpg?v=1796238680
   Price: $94.90 USD
-- [Buckwheat Meditation Cushion (Zafu)](https://blacklionbotanicals.com/products/buckwheat-meditation-cushion-zafu): Ergonomically Crafted Ever wonder how you can improve your sitting posture during meditation? Gayo’s Premium Buckwheat Meditation Cushion is designed to provide comfort, support, and eco-friendly durability. Its premium buckwheat filling adapts to your body, promoting proper spinal alignment, while the removable organic cotton cover makes cleaning effortless. Perfect for home, studio, or outdoor mindfulness sessions, this cushion helps you meditate longer with ease and comfort. Supportive Comfort: Our comfortable yoga cushion offers firm support, making it ideal for those looking to improve posture. This firm buckwheat seat allows you to maintain your position longer without strain. Eco-Friendly Design: Crafted with sustainability in mind, this meditation pad is not only practical but also easy to maintain. The organic cotton covers are washable and designed to last. Versatile Use: Perfect for meditation, yoga, and mindfulness practices, this meditation pillow accommodates various sitting postures with its generous dimensions. Includes Extra Cover: For added style versatility, the set includes an additional removable patterned cover, making it a durable option for daily practice that combines function and aesthetics.
-  Updated: 2026-12-21T20:30:55Z
-  Vendor: Gayo
-  Product Type: Yoga Meditation Pillow
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Premium_Buckwheat_Meditation_Cushion.jpg?v=1796238681
-  Price: $37.90 USD
 - [Cork Yoga Blocks (Set of 2) with Strap](https://blacklionbotanicals.com/products/cork-yoga-blocks-set-of-2-with-strap): Achieve Perfect Alignment with Non-Slip Cork Yoga Blocks and Strap Crafted from natural cork, this yoga block and strap set gives you a non-slip grip and the stability to support proper alignment and deeper stretches. A sustainable addition to your yoga accessories. Non-Slip Grip: The natural cork surface provides excellent traction for a secure, stable practice. Large & Sturdy: Ideal for beginners and experienced practitioners. Each block measures 9" x 6" x 4". Versatile and Multi-Purpose: Use them for yoga, Pilates or meditation. The blocks support your poses, and the strap helps you ease deeper into stretches. Complete Set: 2 non-toxic cork blocks and an adjustable strap. It's a perfect addition to your mindful practice, helping you stay grounded and focused.
-  Updated: 2026-12-21T18:29:46Z
+  Updated: 2026-12-28T17:47:06Z
   Vendor: Gayo
   Product Type: Yoga Blocks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Sustainable_Large_Cork_Yoga_Blocks_Strap_Set.jpg?v=1796238681
   Price: $37.49 USD
 - [Organic Cotton Yoga Blanket – Sage](https://blacklionbotanicals.com/products/organic-cotton-yoga-blanket-sage): Wrap Yourself in Comfort & Calm The Gayo Organic Cotton Yoga Blanket in soft muted green is the ultimate blend of natural softness and eco-friendly design, making it the perfect addition to your yoga practice or home. Whether you're looking for a soft and breathable organic cotton yoga throw blanket for your living space or a handcrafted yoga blanket for conscious living, this versatile blanket has you covered. Handcrafted with 100% organic cotton for a soft, breathable feel, making it a must-have organic cotton outdoor yoga blanket for all seasons. Generous size of 90” x 59” for versatile use and ample coverage, perfect for restorative yoga practices. Eco-friendly and natural design, ideal for conscious living, and a great addition to your collection of blankets made from organic cotton. Lightweight yet warm, making it suitable for all seasons, whether used indoors or outdoors. Elegant natural color that blends seamlessly with any decor, making it the best organic cotton yoga blanket for meditation and yoga sessions. Incorporate this blanket into your yoga routine or home decor for comfort, warmth, and mindfulness. The Gayo Eco-friendly Yoga Blanket for Restorative Yoga is more than just a blanket—it's your go-to for a holistic and conscious lifestyle.
-  Updated: 2026-12-20T03:07:37Z
+  Updated: 2026-12-24T19:49:16Z
   Vendor: Gayo
   Product Type: Yoga Organic Cotton Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Handwoven_yoga_blanket.jpg?v=1796238681
   Price: $47.80 USD
-- [Handwoven Organic Cotton Yoga Mat – Navy](https://blacklionbotanicals.com/products/handwoven-organic-cotton-yoga-mat-navy): Organic Comfort for Your Practice Introducing Gayo’s Handmade Organic Cotton Yoga Mat, the perfect eco-friendly yoga mat for mindful practice and conscious living. This handcrafted yoga mat is made from 100% natural cotton, offering a soft, supportive surface ideal for home yoga sessions or outdoor yoga workouts. Whether you’re seeking a sustainable yoga mat for restorative or gentle yoga or a breathable organic cotton mat for travel, this mat delivers comfort, durability, and environmental care. Designed for year-round use, it also doubles as an organic cotton exercise mat for indoor and outdoor mindfulness practices. Elevate your yoga experience with a mat that embodies mindfulness, sustainability, and effortless comfort. Comfortable and supportive Durable & long-lasting Absorbent & moisture-wicking Lightweight & Portable - Ideal for travel and on-the-go yogis
-  Updated: 2026-12-22T00:14:16Z
-  Vendor: Gayo
-  Product Type: Yoga Mat
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Organic_Eco-Friendly_Cotton_Yoga_Mat.jpg?v=1796238681
-  Price: $49.97 USD
 - [Linden Flower & Leaf](https://blacklionbotanicals.com/products/linden-flower-leaf): Linden Flower & Leaf Botanical Name: Tilia spp. (commonly Tilia cordata and Tilia platyphyllos)Common Names: Linden • Linden Flower • Linden Leaf • Lime Blossom • Lime Flower • Basswood • Tilia Linden Flower & Leaf is a gentle aromatic botanical with a long history of use in European herbal traditions. Commonly prepared as a soothing herbal tea.
-  Updated: 2026-12-21T22:30:58Z
+  Updated: 2026-12-25T15:07:51Z
   Vendor: NYC Herbs®
   Product Type: Tea blends
   Availability: Available
@@ -444,7 +449,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/rn-image_picker_lib_temp_3a141091-584e-467e-afaa-a0c3c93f32cf.jpg?v=1796240779
     Price: $30.00 USD
 - [Mullein Leaf c/s](https://blacklionbotanicals.com/products/mullein-leaf-c-s): Mullein Leaf Botanical Name: Verbascum thapsusCommon Names: Mullein • Common Mullein • Great Mullein • Velvet Plant • Flannel Leaf • Gordolobo Mullein is a traditional herb recognized for its soft, velvety leaves and long history of use in European and North American herbal practices. It has traditionally been prepared as a tea or infusion to support respiratory wellness, lung and bronchial comfort, healthy mucus , throat comfort, and overall breathing wellness. Traditional Uses: Respiratory Support • Lung & Bronchial Comfort • Mucus  • Throat Soothing • Seasonal Wellness
-  Updated: 2026-12-20T22:23:36Z
+  Updated: 2026-12-29T22:52:06Z
   Vendor: NYC Herbs®
   Product Type: loose herbs
   Availability: Available
@@ -462,7 +467,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/H-MULLEIN.jpg?v=1796240819
     Price: $25.00 USD
 - [Elderberry | Immune Support & Seasonal Wellness](https://blacklionbotanicals.com/products/elderberry-immune-support-seasonal-wellness): Dried elderberries (Sambucus nigra) for homemade syrup and tea. 1 to 16 oz, from Black Lion Botanicals.
-  Updated: 2026-12-21T16:17:25Z
+  Updated: 2026-12-29T22:12:51Z
   Vendor: NYC Herbs®
   Product Type: Berries
   Availability: Available
@@ -484,7 +489,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Elderberry_Powder_Herbal_Wellness_Label.jpg?v=1796240872
     Price: $30.00 USD
 - [Hibiscus Flowers](https://blacklionbotanicals.com/products/hibiscus-flowers): Hibiscus Flowers Botanical Name: Hibiscus sabdariffaCommon Names: Hibiscus • Hibiscus Flowers • Roselle • Flor de Jamaica • Jamaica • Sorrel Hibiscus is a vibrant botanical widely used in Caribbean, Latin American, African, and Middle Eastern beverage traditions. Known for its deep red color and naturally tart, cranberry-like flavor, it is commonly prepared as a hot or iced herbal tea and incorporated into botanical beverage blends. Uses: Herbal Tea • Iced Tea • Agua de Jamaica • Sorrel Drinks • Botanical Blends • Traditional Beverages Naturally caffeine-free. Pure botanical ingredient. Product appearance, color, flavor, aroma, and texture may naturally vary between harvests.
-  Updated: 2026-12-21T21:37:17Z
+  Updated: 2026-12-29T22:12:56Z
   Vendor: NYC Herbs®
   Product Type: dried flowers
   Availability: Available
@@ -502,7 +507,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/HIBISCUS_d478c52a-d6ad-4a0b-97e6-7b1d8ad31b0b.png?v=1796240934
     Price: $12.00 USD
 - [Nettle Leaf c/s](https://blacklionbotanicals.com/products/nettle-leaf-c-s): Nettle Leaf Botanical Name: Urtica dioicaCommon Names: Stinging Nettle • Common Nettle • Nettle • Ortiga • Ortiga Mayor Nettle leaf is a nutrient-rich botanical with a long history of use in European and traditional herbal practices. Naturally containing various plant compounds and minerals, it is traditionally prepared as a tea or infusion.
-  Updated: 2026-12-19T22:52:56Z
+  Updated: 2026-12-28T15:48:18Z
   Vendor: NYC Herbs®
   Product Type: loose herbs
   Availability: Available
@@ -524,7 +529,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/H-NETTLELF.jpg?v=1796240991
     Price: $15.00 USD
 - [Stinging Nettle Seeds c/s](https://blacklionbotanicals.com/products/stinging-nettle-seeds-c-s): Stinging Nettle Seeds Botanical Name: Urtica dioicaCommon Names: Stinging Nettle Seeds • Nettle Seeds • Common Nettle • Ortiga • Semillas de Ortiga Pure botanical ingredient. Product appearance, color, and texture may naturally vary between harvests.
-  Updated: 2026-12-16T20:52:58Z
+  Updated: 2026-12-24T18:51:42Z
   Vendor: NYC Herbs®
   Product Type: loose herbs
   Availability: Available
@@ -546,7 +551,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/nettleseeds.jpg?v=1796241005
     Price: $40.00 USD
 - [Nettle Root c/s](https://blacklionbotanicals.com/products/nettle-root-c-s): nettle root Nettle Root Botanical Name: Urtica dioicaCommon Names: Stinging Nettle Root • Common Nettle Root • Nettle Root • Ortiga Root • Raíz de Ortiga Nettle root is a traditional botanical valued for its long history of use in men's wellness and urinary-support preparations. It is commonly used to support healthy urinary flow, prostate wellness, normal hormone metabolism, hair and scalp wellness, and overall vitality. Traditional Uses: Prostate Wellness • Urinary Flow Support • Men’s Wellness • Healthy Hormone Metabolism • Hair & Scalp Support • Overall Vitality
-  Updated: 2026-12-16T20:52:59Z
+  Updated: 2026-12-29T20:33:05Z
   Vendor: NYC Herbs®
   Product Type: loose herbs
   Availability: Available
@@ -564,14 +569,14 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/rn-image_picker_lib_temp_e6410cbd-3b05-444f-b0c5-6d5b173ae284.jpg?v=1796241024
     Price: $25.00 USD
 - [Himalayan Shilajit 30g jar | Vitality, Energy & Longevity](https://blacklionbotanicals.com/products/himalayan-shilajit-30g-jar-vitality-energy-longevity): Harvested high in the Himalayan ranges, Shilajit (Asphaltum punjabianum) is natures legendary vitality resin. Revered in Ayurvedic and Unani traditions for centuries, this rare mountain pitch is a powerhouse of minerals, fulvic acid, and bioactive compounds that restore energy, stamina, and resilience. Botanical Identity and Other Names Asphaltum punjabianum- also known as Shilajitu, Mineral Pitch, Black Asphaltum, Mumiyo, Salajeet, Silajit, Mumie- is treasured across Asia, Russia, and Persia for its rejuvenating potency. Key Benefits Energy and Vitality Boost Revitalizes cellular energy and combats fatigueCognitive and Mood Support Enhances mental clarity and reduces stress responseStrength and Recovery Supports stamina, bone health, and post-exertion repairLongevity Tonic Delivers over 85 trace minerals and bio-compounds for whole-body wellness Nutritional Profile Shilajit is naturally abundant in: 85+ Essential Nutrients: trace minerals, amino acids, and bioactive compounds Fulvic Acid and Humic Substances: enhance nutrient absorption and detox pathways Carbon 60 and Dibenzo-alpha-pyrones: powerful antioxidants for cellular defense Traditional Use In Ayurvedic texts, Shilajit is known as destroyer of weakness and conqueror of mountains.- Traditionally dissolved in warm water, milk, or tea, it has been used to restore strength, balance the doshas, and promote longevity. Available Forms Soft Resin (30 g jar) Usage Take a pea-sized portion (approx. 250-500 mg) dissolved in warm liquid, once or twice daily. Quality Promise 100% Pure and Natural- No GMOs- 100% Organic and Vegan-Friendly- Wild-sourced above 4000m in the Himalayas
-  Updated: 2026-12-16T20:52:59Z
+  Updated: 2026-12-30T00:07:33Z
   Vendor: NYC Herbs®
   Product Type: Resin
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/rn-image_picker_lib_temp_cc3de1ea-fe39-4542-9819-e9925e8db1d8.jpg?v=1796241080
   Price: $25.00 USD
 - [Guava Leaves](https://blacklionbotanicals.com/products/guava-leaves): Guava Leaves Botanical Name: Psidium guajavaCommon Names: Guava Leaf • Guava Leaves • Common Guava • Guayaba • Hoja de Guayaba • Guayabo Guava leaves come from the tropical guava tree and have a long history of use in Caribbean, Latin American, Asian, and other traditional herbal practices. Naturally rich in flavonoids, tannins, and other plant compounds.
-  Updated: 2026-12-16T20:52:59Z
+  Updated: 2026-12-25T15:08:39Z
   Vendor: NYC Herbs®
   Product Type: loose herbs
   Availability: Available
@@ -585,14 +590,14 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/GUAVA.jpg?v=1796242111
     Price: $15.00 USD
 - [Bowel Balance Capsules](https://blacklionbotanicals.com/products/bowel-balance-capsules): Ultimate Bowel Balance Blend for constipation relief 60 Capsules - 450 mg per capsule (900 mg per serving)No filler - 100% Constipation Blend powder in vegan capsules size 00- Suggested Use: 2 caps wihth 8 12 oz of water before bedtime or as needed. Adjust dosage to 1 capsule for sensitive individuals. Intended for short-term cleansing support. Stimulant Laxatives (to trigger movement): Senna Leaf- Powerful stimulant laxative; activates bowel contractions quickly. Cascara Sagrada Bark- Gentler stimulant; helps tone the colon for long-term regularity. Cape Aloe- Strong purgative; helps break up hardened waste and deeply cleanse. Soothing and Lubricating Herbs (to ease passage): Slippery Elm Bark- Coats the intestinal walls, reduces irritation, and protects mucosa. Marshmallow Root- Moisturizes and softens dry, hard stools; reduces discomfort. Licorice Root- Soothes inflammation, supports gut lining, harmonizes the formula. Anti-Gas and Anti-Cramping (to prevent discomfort): Fennel Seed- Relieves gas, bloating, and supports smooth digestion. Ginger Root- Improves circulation, warms digestion, and reduces nausea or spasms. Peppermint Leaf- Soothes intestinal cramping, cools and calms digestive tension.
-  Updated: 2026-12-16T20:52:59Z
+  Updated: 2026-12-27T17:04:00Z
   Vendor: NYC Herbs®
   Product Type: capsules
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/Bowel_Balance_Herbal_Capsules_Label.jpg?v=1796242116
   Price: $15.00 USD
 - [Lion's Mane Mushroom | Brain Health & Nerve Regeneration](https://blacklionbotanicals.com/products/lions-mane-mushroom-brain-health-nerve-regeneration): Lion's Mane (Hericium erinaceus), also known as Monkey Head Mushroom or Yamabushitake, is a unique medicinal mushroom long celebrated in Traditional Chinese and Japanese herbal practices. Recognized for its cascading, white spines, it has been traditionally valued for supporting focus, memory, and nervous system wellness. Often prepared as a powder, tea, or capsule, Lion's Mane continues to be a popular daily tonic for mental clarity, resilience, and overall vitality. Available Forms:Powder Pairs- Well With:Reishi Mushroom for calming balanceCordyceps for energy and staminaAshwagandha for stress resilienceGinkgo Biloba for circulation and focus
-  Updated: 2026-12-21T19:03:06Z
+  Updated: 2026-12-29T19:57:16Z
   Vendor: NYC Herbs®
   Product Type: loose herbs
   Availability: Available
@@ -610,7 +615,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/rn-image_picker_lib_temp_02307793-79a4-4167-876e-1677d2d72e11.jpg?v=1796242116
     Price: $13.50 USD
 - [Parasite Cleanse Tea Blend (30-120 cups)](https://blacklionbotanicals.com/products/parasite-cleanse-tea-blend-30-120-cups): A powerful mix of traditional antiparasitic herbs, this formula supports a healthy gut environment, digestion, and immune balance. Designed to help the body expel unwanted guests while restoring internal harmony, clarity, energy, and lightness, this blend brings together nature's strongest cleansing botanicals for daily or targeted support.Ingredients: Wormwood, Mugwort, Bitter bark, Wormseed, Black Walnut Leaves
-  Updated: 2026-12-21T18:15:05Z
+  Updated: 2026-12-29T21:45:27Z
   Vendor: NYC Herbs®
   Product Type: Loose Tea Blend
   Availability: Available
@@ -624,7 +629,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/blend_parasite.png?v=1796242118
     Price: $30.00 USD
 - [Amla Powder](https://blacklionbotanicals.com/products/amla-powder): Amla, Phyllanthus emblica, is a traditional fruit commonly known as Amla, Indian Gooseberry, Amalaki, or Emblic, and in Spanish as Grosella India. It has a long history of use in Ayurvedic and traditional herbal practices and is carefully prepared and offered as a botanical product for those who value traditional botanicals as part of a mindful wellness lifestyle. This botanical is commonly included in powders, capsules, teas, and blended botanical formulas. Available FormsPowder Pairs Well WithAshwagandha rootTurmeric rootGinger rootShatavari rootMoringa leaf Important NoticeThis product is offered as a traditional botanical for general wellness purposes only. It is not intended to diagnose treat  or prevent any disease. Consult a qualified  professional before use especially if pregnant nursing or taking medications.
-  Updated: 2026-12-16T20:53:00Z
+  Updated: 2026-12-24T19:31:56Z
   Vendor: NYC Herbs®
   Product Type: Fruit powder
   Availability: Available
@@ -642,7 +647,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/rn-image_picker_lib_temp_1318c237-b4e2-4a54-8259-78a343fa1b30.jpg?v=1796242116
     Price: $13.50 USD
 - [Calendula (Marigold)](https://blacklionbotanicals.com/products/calendula-marigold): Calendula (Calendula officinalis) also known as Pot Marigold and in Spanish Calendula is a soothing, vibrant medicinal flower traditionally provides gentle yet powerful support for skin wellness and whole-body healing.
-  Updated: 2026-12-21T22:30:54Z
+  Updated: 2026-12-29T22:12:46Z
   Vendor: NYC Herbs®
   Product Type: dried flowers
   Availability: Available
@@ -660,7 +665,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/CALENDULA.png?v=1796242118
     Price: $30.00 USD
 - [Lycii Berry (Goji Berry) | Vitality, Vision & Longevity](https://blacklionbotanicals.com/products/lycii-berry-goji-berry-vitality-vision-longevity): Lycii Berry (Lycium barbarum), more commonly known as Goji Berry or Wolfberry, has been celebrated for centuries in Traditional Chinese  and Himalayan traditions. Bright red and nutrient-rich, these berries are valued for supporting vitality, eye health, and longevity rituals. With their naturally sweet, tangy flavor, Goji Berries are enjoyed as teas, tinctures, powders, or snacks. They remain a staple in wellness practices that focus on energy, resilience, and daily nourishment. Available Forms:Whole Dried Berry Pairs Well With:Schisandra Berry for adaptogenic synergyAstragalus Root for energy and balanceReishi Mushroom for longevity blendsHibiscus Flower for a tart, refreshing tea
-  Updated: 2026-12-21T22:30:54Z
+  Updated: 2026-12-26T13:45:07Z
   Vendor: NYC Herbs®
   Product Type: dried fruit
   Availability: Available
@@ -682,14 +687,14 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/rn-image_picker_lib_temp_3a0c0aa5-aeae-4a3f-8c42-36f309c73238.jpg?v=1796242117
     Price: $22.00 USD
 - [Immune Boost & Viral Defense Capsules](https://blacklionbotanicals.com/products/immune-boost-viral-defense-capsules): Immune boost and viral defense capsules - 60 capsules - 1 a day.Fight off viral infections, boost immune system, reduce fatigue, antioxidant and anti inflammatory RECOMMENDED USE: Take 1-2 capsules 1x a dayINGREDIENTS: Ginseng Panax, Garlic, Echinacea, Oregano, Fennel, Pumpkin seed, red clover, mustard seed, alfalfa
-  Updated: 2026-12-20T00:18:18Z
+  Updated: 2026-12-24T17:52:12Z
   Vendor: NYC Herbs®
   Product Type: capsules
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/90933.jpg?v=1796242116
   Price: $15.00 USD
 - [Tulsi (Holy Basil)](https://blacklionbotanicals.com/products/tulsi-holy-basil): Holy Basil (Tulsi) Botanical Name: Ocimum tenuiflorum (syn. Ocimum sanctum)Common Names: Holy Basil • Tulsi • Sacred Basil • Tulasi Holy Basil, also known as Tulsi, is a revered herb with a long history of use in Ayurvedic wellness traditions. Often described as an adaptogenic herb, Tulsi is traditionally used to support a healthy stress response, calm and emotional balance, mental clarity, antioxidant defenses, immune wellness, and overall vitality. Traditional Uses: Stress & Adaptogenic Support • Calm & Emotional Balance • Mental Clarity • Immune Wellness • Antioxidant Support • Overall Energy & Vitality Traditional uses are provided for educational purposes and are not intended to diagnose, treat, , or prevent any disease.
-  Updated: 2026-12-21T16:17:03Z
+  Updated: 2026-12-26T16:52:26Z
   Vendor: NYC Herbs®
   Product Type: loose herbs
   Availability: Available
@@ -723,7 +728,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/17415573607004442593940669695150.jpg?v=1796242379
     Price: $30.00 USD
 - [Berberine Powder | Blood Sugar Balance & Metabolic Support](https://blacklionbotanicals.com/products/berberine-powder-blood-sugar-balance-metabolic-support): ± Other Names: Barberry, Berberis vulgaris, Goldenseal (Hydrastis canadensis), Oregon Grape (Mahonia aquifolium), Tree Turmeric (Berberis aristata), Indian Barberry, Daruhaldi (Berberis aristata), Chinese Goldthread (Coptis chinensis), Amur Cork Tree (Phellodendron amurense). Key Benefits:Blood Sugar Regulation Supports healthy glucose metabolism and insulin sensitivity.- Antimicrobial Properties Exhibits activity against bacteria, viruses, fungi, and parasites.Cardiovascular Support May help lower LDL cholesterol and triglycerides while improving HDL.Anti-Inflammatory Effects Helps modulate inflammatory pathways in the body.Gut Health Supports microbiome balance and digestive wellness. Traditional and Modern Uses: Used in Traditional Chinese  (as Huang Lian / Coptis) for digestive and metabolic health. Employed in Ayurveda for blood purification and liver cleansing. Studied in modern  for its role in managing type 2 diabetes and metabolic syndrome. ¼ Herbal Combinations: Cinnamon ' Enhances blood sugar regulation. Milk Thistle ' Supports liver detox and metabolism. Turmeric (Curcumin) ' Synergizes for anti-inflammatory and antioxidant effects. Available Forms: Capsules (standardized extract) Tinctures / Liquid Extract Powder
-  Updated: 2026-12-16T20:53:01Z
+  Updated: 2026-12-23T22:06:46Z
   Vendor: NYC Herbs®
   Product Type: Powder
   Availability: Available
@@ -737,7 +742,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/BERBERINE.jpg?v=1796242467
     Price: $26.00 USD
 - [Turmeric Root c/s](https://blacklionbotanicals.com/products/turmeric-root-c-s): Turmeric Root c/sBotanical name: Curcuma longaAlso known as: turmeric, curcuma, haldi, cúrcumaCut-and-sifted turmeric root has a warm, earthy aroma and golden color. Use it in culinary preparations, herbal tea, golden milk, or botanical blends according to the package directions.Color, aroma, and texture can vary naturally between harvests.
-  Updated: 2026-12-19T02:09:52Z
+  Updated: 2026-12-25T15:12:12Z
   Vendor: NYC Herbs®
   Product Type: loose herbs
   Availability: Available
@@ -759,7 +764,7 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/TURMERIC.jpg?v=1796242467
     Price: $15.00 USD
 - [Neem Leaf Powder (Azadirachta indica)](https://blacklionbotanicals.com/products/neem-leaf-powder-azadirachta-indica): Neem Leaf PowderBotanical name: Azadirachta indicaAlso known as: Indian lilac, nim, margosaFinely ground neem leaf has an earthy, distinctly bitter character and a long history in traditional botanical personal-care preparations. It can be mixed with water as an ingredient in a simple skin or hair-care paste.Available form: Leaf powder.Suggested external use: Mix a small amount with water to form a paste. Rinse thoroughly after use. For external use. Patch test before use and avoid contact with eyes. Appearance may naturally vary between batches.
-  Updated: 2026-12-16T20:53:02Z
+  Updated: 2026-12-23T22:06:47Z
   Vendor: NYC Herbs®
   Product Type: Powder
   Availability: Available
@@ -777,28 +782,28 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/H-NEEM_P.jpg?v=1796242468
     Price: $14.00 USD
 - [White Sage Smudge Sticks (3 Pack) | Cleansing & Spiritual Protection](https://blacklionbotanicals.com/products/white-sage-smudge-sticks-3-pack-cleansing-spiritual-protection): White Sage (Salvia apiana) also known as Sacred Sage, Sage Blanco, and Bee Sage is a powerful traditional plant used for spiritual cleansing, energy purification, and protective rituals. Rich in aromatic resins, essential oils, and antimicrobial compounds, White Sage clears stagnant energy, promotes grounding, and refreshes the atmosphere with its strong, purifying smoke.Commonly used to cleanse homes, objects, people, and sacred spaces, White Sage helps remove negative energy, uplift the spirit, enhance intuition, and create a protected environment. It is also valued for clearing the mind, promoting clarity, and supporting meditation and prayer.Used as a smudge stick, it provides an easy way to perform cleansing rituals simply light, let the embers glow, and allow the aromatic smoke to disperse energy and restore harmony.Pairs Well With:- Palo Santo – grounding protection and uplifting energy- Cedar – ancestral cleansing and strength- Sweetgrass – inviting positive energy and blessings- Copal Resin – deep spiritual purification- Lavender – peace, calm and emotional balance
-  Updated: 2026-12-21T05:27:35Z
+  Updated: 2026-12-27T23:44:47Z
   Vendor: NYC Herbs®
   Product Type: smudging sage sticks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/WHITE_SAGE.jpg?v=1796243169
   Price: $6.50 USD
 - [Palo Santo sticks | Sacred Cleansing & Energy Renewal](https://blacklionbotanicals.com/products/palo-santo-sticks-sacred-cleansing-energy-renewal): 2-3 palo santo sticks. Key Benefits: Energy Clearing ' Purifies spaces of negative or stagnant energy Spiritual Protection ' Traditionally used for ritual and meditation Mood Uplift ' Promotes relaxation, clarity, and positive energy Respiratory Support ' Gentle smoke supports breathing comfort Sacred Tradition ' Revered in South American healing ceremoniesCombination Pairings: Palo Santo + White Sage ' Deep spiritual cleansing and space purification Palo Santo + Copal Resin ' Sacred ritual blend for grounding and prayer Palo Santo + Frankincense ' Meditative clarity and elevated atmosphere Palo Santo + Lavender ' Stress relief and calming space reset Palo Santo + Hyssop ' Spiritual purification and respiratory wellness
-  Updated: 2026-12-17T23:49:07Z
+  Updated: 2026-12-24T23:36:56Z
   Vendor: NYC Herbs®
   Product Type: Incense
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/PALO_SANTO.jpg?v=1796243199
   Price: $2.00 USD
 - [Florida water](https://blacklionbotanicals.com/products/florida-water): The Murray and Lanman Florida Water (7.5 oz / 221 ml) is the classic cologne that's been in use since the 1800s. It's one of the most recognized spiritual waters, often used in rituals, cleansing, and personal refreshment. Key Uses Spiritual Cleansing: Sprinkled or sprayed around the home, altar, or body to clear away negative energies. Ritual Work: Used to cleanse tools, crystals, and ritual spaces. Personal Refreshment: Applied as a cologne for a cooling, uplifting effect. Offerings and Ancestor Work: Poured into bowls, glasses, or used to wipe down altars dedicated to ancestors or spirits. Characteristics Scent Profile: A blend of citrus, floral, and spice with a light, refreshing quality. Size: The 7.5 oz bottle is the standard household size, easy to carry and use. Appearance: Clear liquid in the iconic glass/plastic bottle with the colorful vintage-style label.
-  Updated: 2026-12-16T20:53:03Z
+  Updated: 2026-12-23T22:06:47Z
   Vendor: NYC Herbs®
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/FLORIDAWATER.png?v=1796243278
   Price: $6.00 USD
 - [Rose Petals | Heart, Skin Glow & Emotional Healing Support](https://blacklionbotanicals.com/products/rose-petals-heart-skin-glow-emotional-healing-support): Rose (Rosa spp.), also known as Garden Rose, Apothecary Rose, or Petalos de Rosa (in Spanish), is a timeless flower revered for its beauty, aroma, and gentle healing energy. Long used in herbal and spiritual traditions, Rose Petals nurture both the heart and the skin, symbolizing love, peace, and renewal. Rich in vitamin C, antioxidants, and natural oils, Rose Petals help soothe inflammation, uplift the mood, tone the skin, and support emotional balance. They're often used in teas, baths, oils, and skincare blends to promote relaxation, beauty, and self-love. In aromatherapy and spiritual work, Rose is known to open the heart chakra, calm anxiety, and attract loving energy making it a favorite in herbal rituals and beauty care alike. Available Forms: Whole Dried Petals Pairs Well With: Lavender for calm and relaxation Chamomile for gentle skin and mood support Hibiscus for radiance and circulation Safflower for skin and hormonal balance Jasmine Flower for sensuality and emotional harmony
-  Updated: 2026-12-21T22:42:58Z
+  Updated: 2026-12-29T21:49:44Z
   Vendor: NYC Herbs®
   Product Type: loose herbs
   Availability: Available
@@ -812,16 +817,28 @@
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/ROSE_PETALS.jpg?v=1796254851
     Price: $8.00 USD
   - [8 oz rose petals](https://blacklionbotanicals.com/products/rose-petals-heart-skin-glow-emotional-healing-support?variant=68655090761965)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/ROSE_PETALS.jpg?v=1796254851
     Price: $25.00 USD
 - [The Holiday Care Package](https://blacklionbotanicals.com/products/the-solstice-decompression-guide): A little less holiday rush. A little more room for you.For the season when your days fill up and your own needs slip to the bottom of the list, The Holiday Care Package is an invitation to pause. Put the kettle on, settle into a quiet corner, and make time for yourself without adding another thing to accomplish.This winter ritual brings together ceremonial matcha, loose botanicals, a private Distance Reiki session, and a digital guide to help you create a slower, more intentional moment in your day.Inside your care package One private Distance Reiki session ($55 value)A one-on-one session and dedicated time to turn your attention inward, reflect, and reconnect with yourself. Ceremonial Matcha Powder ($39 value)For the mornings you want to slow down: prepare your matcha, take a quiet moment, and ease into the day at your own pace. A winter botanical trio, 8 oz total ($35 value)Ashwagandha Root (4 oz), Tulsi Leaf (2 oz), and Organic Red Rose Petals (2 oz). Loose botanicals to make preparing your tea part of the ritual. Digital Winter Decompression Guide ($21 value)A companion guide with a recipe, an affirmation, and instructions for preparing for your Reiki session. Included exclusively with this bundle, not sold separately. Keep it for your own winter wind-down, or give it to someone who could use a little time to themselves.
-  Updated: 2026-12-21T08:22:21Z
+  Updated: 2026-12-24T20:06:26Z
   Vendor: Black Lion Botanicals
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/quiet-winter-setting-for-distance-reiki.png?v=1796260932
   Price: $111.00 USD
+- [Retreat Deposit: Lake Atitlán, July 11–16, 2027](https://blacklionbotanicals.com/products/guatemala-retreat-deposit-2027): A $500 deposit holds your space on the Black Lion Botanicals retreat at Lake Atitlán, July 11–16, 2027, and counts toward the total.Deposits paid by January 15, 2027 keep the $2,195 early bird rate, with $1,695 due in three payments of $565 on February 1, March 1 and April 1. After January 15 the total is $2,495, with three payments of $665.The venue will be announced by March 1, 2027. All payments are refundable until then and for 14 days afterward. After that, payments are non-refundable, and your space may be transferred to another person. If fewer than 8 people have joined by April 1, or safety forces a cancellation, you receive a full refund.Guests must be 18 or older. Flights and required travel insurance are separate.Giving it as a gift? It arrives as a digital certificate, may be transferred, and follows the same refund terms.Read the full retreat details
+  Updated: 2026-12-24T04:29:12Z
+  Vendor: Black Lion Botanicals
+  Product Type: Retreat
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0797/7907/0189/files/atitlan-palopo.jpg?v=1797996127
+  - [For Me](https://blacklionbotanicals.com/products/guatemala-retreat-deposit-2027?variant=69083270512877)
+    Availability: Available
+    Price: $500.00 USD
+  - [A Gift](https://blacklionbotanicals.com/products/guatemala-retreat-deposit-2027?variant=69086177558765)
+    Availability: Available
+    Price: $500.00 USD
 
 ## Collections
 
@@ -964,16 +981,16 @@
   Updated: 2026-12-16T17:43:20Z
   Total Products: 1
 - [Services](https://blacklionbotanicals.com/collections/services): Book personalized energy healing and holistic wellness services. Expert sessions to restore balance, enhance vitality, and support your spiritual journey.
-  Updated: 2026-12-16T17:43:20Z
+  Updated: 2026-12-23T18:26:30Z
   Total Products: 9
 - [Retreats & Experiences](https://blacklionbotanicals.com/collections/retreats-experiences): Join our intimate wellness retreats combining Reiki, herbalism, and manifestation practices. Transform your life in paradise with expert-led healing experiences.
-  Updated: 2026-12-16T17:43:20Z
-  Total Products: 1
+  Updated: 2026-12-23T03:49:37Z
+  Total Products: 2
 - [Herbal Remedies & Botanicals](https://blacklionbotanicals.com/collections/herbal-remedies-botanicals): Premium herbal remedies and sacred botanicals for energy healing, spiritual practice, and natural wellness. Ethically sourced, high-quality herbs for your holistic journey.
   Updated: 2026-12-16T17:43:21Z
   Total Products: 32
 - [Products](https://blacklionbotanicals.com/collections/premium-herbal-remedies): Explore our collection of premium herbal remedies and botanicals at Black Lion Botanicals. High quality products for your holistic health journey.
-  Updated: 2026-12-16T17:43:21Z
+  Updated: 2026-12-23T03:49:37Z
   Total Products: 30
 - [Bundles](https://blacklionbotanicals.com/collections/bundles): Shop healing bundles from Black Lion Botanicals. Reiki sessions, manifestation journals & personalized affirmations bundled at exceptional value.
   Updated: 2026-12-16T17:43:21Z
@@ -987,6 +1004,9 @@
 - [Sacred Smoke & Altar Essentials](https://blacklionbotanicals.com/collections/sacred-smoke-altar-essentials)
   Updated: 2026-12-16T17:43:21Z
   Total Products: 3
+- [ eligible (excludes retreats)](https://blacklionbotanicals.com/collections/-eligible-excludes-retreats)
+  Updated: 2026-12-23T20:07:09Z
+  Total Products: 247
 
 ## Blogs
 
@@ -1530,6 +1550,22 @@
     Updated: 2026-12-19T13:00:49Z
     Author: Black Lion Botanicals
     Tags: ancestral healing, distance healing, distance reiki, distance reiki sessions, energy healing, energy healing for women, healing, holistic healing for women, manifestation coaching, nervous system healing, reiki, reiki for stress relief, reiki practitioner online, wellness, women's health
+  - [FAQs: Women Exploring Distance Reiki in Ancestral Healing Journeys](https://blacklionbotanicals.com/blogs/news/faqs-women-exploring-distance-reiki-in-ancestral-healing-journeys): FAQs: Women Exploring Distance Reiki in Ancestral Healing Journeys
+    Updated: 2026-12-22T13:01:14Z
+    Author: Black Lion Botanicals
+    Tags: ancestral healing, distance reiki, energy healing for women, energy healing techniques, healing, holistic ancestral practices, holistic healing for women, journey, manifestation coaching, nervous system healing, reiki, reiki practitioner online, women’s wellness
+  - [Historical Ancestral Healing Rediscovered with Modern Distance Reiki Techniques](https://blacklionbotanicals.com/blogs/news/historical-ancestral-healing-rediscovered-with-modern-distance-reiki-techniques): Historical Ancestral Healing Rediscovered with Modern Distance Reiki Techniques
+    Updated: 2026-12-24T13:00:54Z
+    Author: Black Lion Botanicals
+    Tags: ancestral, ancestral healing, distance reiki, energy healing, energy healing for women, healing, historical ancestral healing, holistic healing for women, manifestation coaching, modern distance reiki, nervous system healing, reiki, reiki practitioner online
+  - [Persuasive Article: Embrace Distance Reiki with Online Practitioners for Women's Healing](https://blacklionbotanicals.com/blogs/news/persuasive-article-embrace-distance-reiki-with-online-practitioners-for-womens-healing): Persuasive Article: Embrace Distance Reiki with Online Practitioners for Women's Healing
+    Updated: 2026-12-26T13:00:57Z
+    Author: Black Lion Botanicals
+    Tags: ancestral healing, distance reiki, energy healing for women, healing, holistic healing for women, manifestation coaching, nervous system healing, online practitioners, reiki, reiki for women, reiki practitioner online, remote reiki healing, wellness, women's healing
+  - [Problems and Solutions: Navigating Nervous System Healing with Distance Reiki](https://blacklionbotanicals.com/blogs/news/problems-and-solutions-navigating-nervous-system-healing-with-distance-reiki): Problems and Solutions: Navigating Nervous System Healing with Distance Reiki
+    Updated: 2026-12-29T13:01:09Z
+    Author: Black Lion Botanicals
+    Tags: ancestral healing, distance reiki, distance reiki healing, energy healing for women, healing, holistic healing for women, manifestation coaching, nervous, nervous system, nervous system healing, reiki, reiki healing, reiki practitioner online
 
 ## Store Pages
 
@@ -1539,6 +1575,8 @@
   Updated: 2026-02-07T22:15:33Z
 - [Wellness  Program - Partner With Black Lion Botanicals](https://blacklionbotanicals.com/pages/partner-with-us): Join Our Wellness Community At Black Lion Botanicals, we believe in the power of holistic wellness and conscious living. We're looking for passiona...
   Updated: 2026-03-06T02:26:29Z
+- [Lake Atitlán Guatemala Retreat | July 11–16, 2027](https://blacklionbotanicals.com/pages/guatemala-healing-retreat-2027): BLACK LION BOTANICALS · GUATEMALA · JULY 11–16, 2027 Wake up where the volcanoes meet the water Picture it. Morning lays gold across Lake Atitlán, ...
+  Updated: 2026-12-23T22:14:35Z
 - [Mother's Day Gifts She'll Love – Black Lion Botanicals](https://blacklionbotanicals.com/pages/mothers-day-gift-guide): For the Mom Who Deserves the World 🌸 She pours into everyone around her — it's time to pour back. Discover our curated collection of gifts that nur...
   Updated: 2026-05-05T20:51:00Z
 - [Summer Botanical Reset Guide](https://blacklionbotanicals.com/pages/summer-botanical-reset-guide)
@@ -1549,7 +1587,7 @@
 ## Policies
 
 - [Privacy Policy](https://blacklionbotanicals.com/policies/privacy-policy)
-  Updated: 2026-12-15T18:46:34Z
+  Updated: 2026-12-29T19:52:19Z
 - [Shipping Policy](https://blacklionbotanicals.com/policies/shipping-policy)
   Updated: 2026-03-04T00:49:38Z
 - [Refund Policy](https://blacklionbotanicals.com/policies/refund-policy)
