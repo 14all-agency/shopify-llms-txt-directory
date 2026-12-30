@@ -6,26 +6,26 @@
 - Timezone: America/Los_Angeles
 - Created At: 2021-01-20T20:40:19Z
 - Contact Email: customerservice@glassybaby.com
-- Updated At: 2026-12-22T00:25:14.461Z
+- Updated At: 2026-12-30T00:25:04.128Z
 
 ## Products
 
 - [cabo | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/cabo): cabo is an ocean blue hand-blown glass votive candle holder, made in the USA. A serene birthday, thank-you, or thinking-of-you gift.
-  Updated: 2026-12-21T19:13:29Z
+  Updated: 2026-12-29T03:45:33Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/cabo-aquamarine-sassy-votive_l-2.jpg?v=1744747705
   Price: $70.00 USD
 - [gratitude | green hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/gratitude): gratitude is a green hand-blown glass votive candle holder, made in the USA. A thank-you or Thanksgiving gift for coworkers, friends, and hosts.
-  Updated: 2026-12-21T19:44:26Z
+  Updated: 2026-12-30T00:12:40Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/gratitude26_WEB_120126_lit.jpg?v=1796165434
   Price: $90.00 USD
 - [e-gift card | glassybaby](https://www.glassybaby.com/products/e-gift-card): send a little light and kindness, or a last-minute gift with a glassybaby e-gift card.
-  Updated: 2026-12-22T00:10:16Z
+  Updated: 2026-12-29T14:28:36Z
   Vendor: glassybaby
   Product Type: gift card
   Availability: Available
@@ -52,147 +52,175 @@
     Availability: Available
     Price: $250.00 USD
 - [a million bucks | aqua hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/a-million-bucks): a million bucks is an aqua hand-blown glass votive candle holder, made in the USA. A thank-you gift for anyone who makes you feel like a million bucks.
-  Updated: 2026-12-21T18:15:05Z
+  Updated: 2026-12-28T22:14:45Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/a-million-bucks-candle-holder-votive_l-1.jpg?v=1744742664
   Price: $70.00 USD
 - [awesome ain't easy | cream glass votive | glassybaby](https://www.glassybaby.com/products/awesome-aint-easy): "awesome ain't easy" is a creamy yellow hand-blown glass votive candle holder, made in the USA. A gift for grads and colleagues who make hard things look easy.
-  Updated: 2026-12-22T00:15:35Z
+  Updated: 2026-12-29T21:50:37Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/awesome-ain_t-easy_beauty3.jpg?v=1744647331
   Price: $70.00 USD
 - [palm wax tea light candles | glassybaby](https://www.glassybaby.com/products/8-pack-palm-wax-tealights): our palm wax tea light candles are 100% palm wax, paraffin- and lead-free, and non-toxic. this set contains 8 tea light candles.
-  Updated: 2026-12-21T18:23:44Z
+  Updated: 2026-12-26T19:48:20Z
   Vendor: glassybaby
   Product Type: tea light candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/TealightCandles_WEB_palm_8_1.jpg?v=1794601257
   Price: $4.00 USD
 - [amore | red hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/amore): amore is a hand-made red glass candle holder that demands attention. give this candle holder as a gift so others can enjoy its beautiful red hues.
-  Updated: 2026-12-20T00:53:03Z
+  Updated: 2026-12-29T08:12:31Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/amore_beauty_4.jpg?v=1769807185
   Price: $70.00 USD
 - [angel | yellow hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/angel): angel is a soft yellow hand-blown glass votive candle holder, made in the USA. A comforting sympathy or remembrance gift in memory of someone special.
-  Updated: 2026-12-22T00:14:56Z
+  Updated: 2026-12-30T00:12:39Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/angel_beauty1.jpg?v=1744651621
   Price: $70.00 USD
 - [azalea | pink hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/azalea): 'azalea' is a hand-blown pink glass votive candle holder that has a soft faint glow. Our votive is 100% made in the USA.
-  Updated: 2026-12-20T02:12:24Z
+  Updated: 2026-12-29T23:33:16Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/azalea_beauty2.jpg?v=1744745929
   Price: $70.00 USD
 - [little girl pink | baby pink glass votive | glassybaby](https://www.glassybaby.com/products/little-girl-pink): little girl pink is an opaque baby pink hand-blown glass votive candle holder, made in the USA. A new baby girl or baby shower gift.
-  Updated: 2026-12-21T23:50:54Z
+  Updated: 2026-12-29T22:13:35Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/littlegirlpink-beauty1.jpg?v=1744746500
   Price: $70.00 USD
 - [baby train™ clear, acrylic multi candle holder (5) | glassybaby](https://www.glassybaby.com/products/baby-train-5-well): display 5 glassybaby votives at once with our baby train™ multi candle holder. light up a room with glassybaby.
-  Updated: 2026-12-17T04:18:04Z
+  Updated: 2026-12-24T18:02:31Z
   Vendor: glassybaby
   Product Type: acrylic stand
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/babytrain5-main.png?v=1634153489
   Price: $250.00 USD
+- [bark | dark brown hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/bark): bark is a hand-made rich dark brown glass votive. this glass candle holder reveals dark brown hues when a candle is added.
+  Updated: 2026-12-29T22:12:07Z
+  Vendor: glassybaby
+  Product Type: core
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/bark_beauty_3.jpg?v=1772035976
+  Price: $70.00 USD
 - [beach | sand-colored glass candle holder | glassybaby](https://www.glassybaby.com/products/beach): beach is a sandcastle tan hand-blown glass candle holder with stunning hues of brown and beige. this votive is perfect for your shore house.
-  Updated: 2026-12-20T08:42:45Z
+  Updated: 2026-12-27T06:19:07Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/beach_beauty_4.jpg?v=1748876591
   Price: $70.00 USD
 - [beeswax tea light candles - box of 100 | glassybaby](https://www.glassybaby.com/products/beeswax-tea-light-candles-box-of-100): Our beeswax tealight candles burn for 5 hours and are hand-poured in the Pacific Northwest with all-natural wick for cleaner burn. Contains 100 tea lights.
-  Updated: 2026-12-20T12:46:57Z
+  Updated: 2026-12-29T21:58:15Z
   Vendor: glassybaby
   Product Type: tea light candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/Tealight_Candles_WEB_bee_100.jpg?v=1794605316
   Price: $130.00 USD
 - [beeswax tealight candles - box of 12 | glassybaby](https://www.glassybaby.com/products/beeswax-tea-light-candles-box-of-12): Our beeswax tealight candles burn for 5 hours, individually hand-poured in the Pacific Northwest with all-natural wick for cleaner burn. Comes in a box of 12 tealight candles.
-  Updated: 2026-12-22T00:16:29Z
+  Updated: 2026-12-30T00:15:14Z
   Vendor: glassybaby
   Product Type: tea light candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/Tealight_Candles_WEB_bee_12.jpg?v=1794605340
   Price: $16.00 USD
 - [begin again | aqua hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/begin-again): begin again is a clear aqua hand-blown glass votive candle holder, made in the USA. A gift of renewal for new beginnings, weddings, and the new year.
-  Updated: 2026-12-21T19:30:00Z
+  Updated: 2026-12-29T02:16:34Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/begin_again_beauty.jpg?v=1744342904
   Price: $70.00 USD
 - [belle | Purple hand-crafted glass candle holder | glassybaby](https://www.glassybaby.com/products/belle): 'belle' is a regal purple glass candle holder that portrays a translucent glow. This special votive illuminates a room with a beautiful, soft radiance.
-  Updated: 2026-12-18T18:13:31Z
+  Updated: 2026-12-26T21:29:11Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/belle-beauty3.jpg?v=1745464525
   Price: $70.00 USD
 - [bff | pink & purple hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/bff): bff is a pink and purple hand-blown glass votive candle holder, made in the USA. A birthday or just-because gift for your best friend.
-  Updated: 2026-12-21T22:44:51Z
+  Updated: 2026-12-29T22:30:35Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/bff_beauty_5.jpg?v=1748876251
   Price: $70.00 USD
 - [big sky | sky blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/big-sky): big sky is a hand-made light sky blue glass candle holder. this luxury glass candle holder makes a great unique gift for those who enjoy the view up above.
-  Updated: 2026-12-18T21:12:22Z
+  Updated: 2026-12-25T13:40:41Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/bigsky-beauty2.jpg?v=1763442313
   Price: $70.00 USD
 - [birthday suit | clear blown glass candle holder | glassybaby](https://www.glassybaby.com/products/birthday-suit): birthday suit is a clear glass candle holder with a small touch of green. this candle holder is bare, like a birthday suit, but exhibits a stunning glow.
-  Updated: 2026-12-18T20:30:00Z
+  Updated: 2026-12-29T18:34:42Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/birthday-suit-candle-holder-votive_l-2.jpg?v=1754283352
   Price: $70.00 USD
 - [blue eyes | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/blue-eyes): blue eyes is a hand-made crystal blue glass candle holder with a charming, transparent display. give as a unique gift gift to a loved one.
-  Updated: 2026-12-20T19:13:41Z
+  Updated: 2026-12-27T06:03:02Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/blue-eyes_beauty1_0f6ec4d1-be3c-43ab-916c-672f14e1e631.jpg?v=1763442388
   Price: $70.00 USD
+- [brave | royal blue blown glass candle holder | glassybaby](https://www.glassybaby.com/products/brave): brave is a hand-blown glass candle holder that radiates beautiful hues of royal blue. give as a gift to someone special.
+  Updated: 2026-12-29T18:14:17Z
+  Vendor: glassybaby
+  Product Type: core
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/brave-main.png?v=1633444308
+  Price: $70.00 USD
 - [breathe | sea green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/breathe): breathe is a hand-made sea green glass candle holder with charm. let this candle holder be a keepsake to remind you to take a beathe and take in the view.
-  Updated: 2026-12-08T06:08:16Z
+  Updated: 2026-12-24T20:56:50Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/breathe-candle-holder-votive_l-2.jpg?v=1767703218
   Price: $70.00 USD
 - [brother | gray hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/brother): brother is a hand-made gray glass votive that only displays a soft glow. this candle holder portrays beautiful hues of gray.
-  Updated: 2026-12-21T19:29:45Z
+  Updated: 2026-12-27T06:28:11Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/brother_beauty2.jpg?v=1744343452
   Price: $70.00 USD
 - [butterscotch | yellow blown glass candle holder | glassybaby](https://www.glassybaby.com/products/butterscotch): butterscotch is a yellow golden glass candle holder that portrays beautiful golden brown hues. 100% made in the usa in our hot shop.
-  Updated: 2026-12-22T00:14:29Z
+  Updated: 2026-12-29T15:45:50Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/butterscotch-candle-holder-votive_l-1.jpg?v=1634080852
   Price: $70.00 USD
+- [canary | yellow hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/canary): canary is a hand-made canary yellow glass candle holder with beautiful bright yellow hues. this candle holder will be an amazing addition to your home.
+  Updated: 2026-12-29T04:07:14Z
+  Vendor: glassybaby
+  Product Type: core
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/canary-main.png?v=1634080959
+  Price: $70.00 USD
+- [cashmere | white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/cashmere): cashmere is a hand-made pure white glass candle holder that also includes a touch of blue. this votive adds a little personality to your home.
+  Updated: 2026-12-28T22:12:04Z
+  Vendor: glassybaby
+  Product Type: core
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/cashmere-main.png?v=1634081138
+  Price: $70.00 USD
 - [celebrate | white hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/celebrate): celebrate is a white hand-blown glass votive candle holder, made in the USA. A best- gift for birthdays, weddings, graduations, and milestones.
-  Updated: 2026-12-21T23:16:05Z
+  Updated: 2026-12-30T00:22:25Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -213,7 +241,7 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/chatham-main.png?v=1634081230
   Price: $70.00 USD
 - [cherish | white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/cherish): cherish is a white hand-blown glass votive candle holder, made in the USA. A gift of love for anniversaries, weddings, or remembering someone dear.
-  Updated: 2026-12-21T22:13:44Z
+  Updated: 2026-12-30T00:13:44Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -227,7 +255,7 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/chesapeake-main.png?v=1634081281
   Price: $90.00 USD
 - [cloud | light blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/cloud): cloud is a hand-made light blue glass candle holder. when a tea light candle is lit, cloud reveals beautiful blue and white hues.
-  Updated: 2026-12-08T18:17:34Z
+  Updated: 2026-12-27T06:15:07Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -248,28 +276,21 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/coal-candle-holder-votive_l-1.jpg?v=1757275777
   Price: $70.00 USD
 - [comfort | orange & cream glass votive | glassybaby](https://www.glassybaby.com/products/comfort): comfort is a warm orange and cream hand-blown glass votive candle holder, made in the USA. A comforting sympathy, get well, or thinking-of-you gift.
-  Updated: 2026-12-22T00:14:29Z
+  Updated: 2026-12-29T21:00:14Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/comfort_beauty3.jpg?v=1744647693
   Price: $70.00 USD
 - [compassion | light blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/compassion): 'compassion' is a hand-crafted soft light blue glass votive candle holder with gorgeous blue hues. It makes a perfect gift for those you enjoy being with.
-  Updated: 2026-12-20T19:30:33Z
+  Updated: 2026-12-26T11:43:32Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/compassion_beauty.jpg?v=1744741812
   Price: $70.00 USD
-- [courage | dark red blown glass candle holder | glassybaby](https://www.glassybaby.com/products/courage): courage is a hand-made mahogany red glass candle holder. while many have courage, it's humans that have the ability to feel fear and act upon it.
-  Updated: 2026-12-17T20:14:55Z
-  Vendor: glassybaby
-  Product Type: core
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/courage-candle-holder-votive_l-1.jpg?v=1763442412
-  Price: $70.00 USD
 - [cozy | orange & cream hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/cozy): cozy is a warm orange and cream hand-blown glass votive candle holder, made in the USA. A cozy autumn, housewarming, or just-because gift.
-  Updated: 2026-12-21T20:59:47Z
+  Updated: 2026-12-29T22:12:54Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -283,98 +304,98 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/creamsicle-beauty2.jpg?v=1763442154
   Price: $70.00 USD
 - [crème brulee | caramel hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/creme-brulee): creme brulee is a hand-made caramel glass votive. when this glassybay candle holder is lit, it reveals gorgeous golden ambers and orange hues.
-  Updated: 2026-12-16T03:41:43Z
+  Updated: 2026-12-29T22:12:03Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/creme-brulee-candle-holder-votive_l-1.jpg?v=1757206917
   Price: $70.00 USD
 - [crush | orange hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/crush): crush is a hand-made bright orange glass votive. this candle holder displays stunning shades of bright orange when a candle is lit.
-  Updated: 2026-12-21T23:19:14Z
+  Updated: 2026-12-29T18:15:52Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/crush-candle-holder-votive_l-1.jpg?v=1763442535
   Price: $70.00 USD
 - [dad | brown hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/dad): dad is a hand-made rich dark brown glass candle holder that represents papa.  show him how much you care or just to say thanks with this special gift.
-  Updated: 2026-12-22T00:14:54Z
+  Updated: 2026-12-29T21:44:25Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/dad_beauty2.jpg?v=1744645060
   Price: $70.00 USD
 - [daffodil | yellow hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/daffodil): daffodil is a golden yellow hand-blown glass candle holder that portrays a sunshine glow. our votive is inspired by the daffodil flower.
-  Updated: 2026-12-20T19:28:46Z
+  Updated: 2026-12-29T20:15:02Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/daffodil_beauty1_763294f0-c00c-49c1-a557-992926d65b3b.jpg?v=1763442632
   Price: $70.00 USD
 - [daisy | yellow hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/daisy): daisy is a transparent yellow hand-blown glass votive candle holder, made in the USA. A bright spring, birthday, or Mother's Day gift.
-  Updated: 2026-12-10T18:13:22Z
+  Updated: 2026-12-23T20:18:20Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/daisy_beauty.jpg?v=1744747417
   Price: $70.00 USD
 - [dance party | red hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/dance-party): dance party is a ginger red glass candle holder. this candle holder makes for a great time, so be sure to get up on the dance floor and let it loose.
-  Updated: 2026-12-19T22:53:39Z
+  Updated: 2026-12-25T14:01:46Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/dance_party-beauty5.jpg?v=1745464207
   Price: $70.00 USD
 - [determined | sapphire blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/determined): determined is a hand-made sapphire blue glass votive. let this candle holder be a reminder to stay hungry and determined reaching your goals.
-  Updated: 2026-12-17T19:27:11Z
+  Updated: 2026-12-29T22:14:20Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/determined-main.png?v=1634159615
   Price: $70.00 USD
 - [diva | pink, red & gold hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/diva): diva is a red, pink and gold hand-blown glass candle holder. this beautiful candle holder makes a great gift for that special diva in your life.
-  Updated: 2026-12-20T20:09:21Z
+  Updated: 2026-12-30T00:14:40Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/diva_beauty_4.jpg?v=1769864757
   Price: $90.00 USD
 - [dream | white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/dream): dream is a white hand-blown glass votive candle holder, made in the USA. A gift for birthdays, graduations, weddings, and new year dreams.
-  Updated: 2026-12-21T21:02:30Z
+  Updated: 2026-12-29T23:14:29Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/dream_beauty_4.jpg?v=1766064157
   Price: $70.00 USD
 - [dubs | dark purple hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/dubs): dubs is a hand-made dark purple glass votive. as a tea light candle is lit, a radiant purple light glow slowly appears. 100% made in the usa.
-  Updated: 2026-12-11T12:54:10Z
+  Updated: 2026-12-29T23:30:35Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/dubs-main_d51ec348-2ef5-478e-8380-9c74728c0119.png?v=1677440207
   Price: $124.00 USD
 - [eggplant | purple hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/eggplant): eggplant is a hand-made deep purple glass votive with a charming soft glow. this glass candle holder displays beautiful purple streaks and hues to enjoy.
-  Updated: 2026-12-20T21:24:59Z
+  Updated: 2026-12-29T23:24:10Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/eggplant-candle-holder-votive_l-2.jpg?v=1771509686
   Price: $70.00 USD
 - [elephant | gray hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/elephant): elephant is a soft gray hand-blown glass votive candle holder, made in the USA. A birthday, new beginnings, or thinking-of-you gift.
-  Updated: 2026-12-20T00:53:04Z
+  Updated: 2026-12-29T22:12:04Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/elephant-candle-holder-votive_l-2.jpg?v=1744651903
   Price: $70.00 USD
 - [emerald | green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/emerald): emerald is a green hand-blown glass candle holder crafted to honor the beautiful evergreen city of seattle. a perfect gift.
-  Updated: 2026-12-20T08:45:45Z
+  Updated: 2026-12-23T18:21:26Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/emerald-beauty2.jpg?v=1744342005
   Price: $70.00 USD
 - [enchanted | green hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/enchanted): enchanted is a green hand-blown glass votive candle holder, made in the USA. A magical holiday, housewarming, or birthday gift.
-  Updated: 2026-12-21T21:11:30Z
+  Updated: 2026-12-29T06:32:56Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
@@ -388,77 +409,77 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/evergreen-candle-holder-votive_l-1.jpg?v=1763442797
   Price: $70.00 USD
 - [rudolph | red hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/rudolph): rudolph is a red hand-blown glass votive candle holder, made in the USA. A Christmas gift and holiday accent.
-  Updated: 2026-12-22T00:15:29Z
+  Updated: 2026-12-30T00:14:14Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/rudolph-beauty2.jpg?v=1761072134
   Price: $70.00 USD
 - [faith | soft white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/faith): 'faith' is a beautiful hand-made soft white glass votive. With included tea light candle, faith reveals a soft white enchanting light.
-  Updated: 2026-12-21T21:57:35Z
+  Updated: 2026-12-27T07:34:52Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/faith_beauty_shot_1_v2.jpg?v=1744746863
   Price: $70.00 USD
 - [fearless | bright yellow hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/fearless): 'fearless' is a bright yellow glass votive candle holder that is full of life. When a tealight candle is added it illuminates even the darkest of rooms.
-  Updated: 2026-12-20T19:25:46Z
+  Updated: 2026-12-24T20:55:33Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/fearless-main.png?v=1634235297
   Price: $70.00 USD
 - [fertile | green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/fertile): fertile is a spring green hand-blown glass votive candle holder, made in the USA. A gift of growth for housewarmings, birthdays, and spring.
-  Updated: 2026-12-17T17:21:50Z
+  Updated: 2026-12-28T22:12:35Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/fertile-candle-holder-votive_l-1.jpg?v=1770737636
   Price: $70.00 USD
 - [festival of lights | blue glass votive | glassybaby](https://www.glassybaby.com/products/festival-of-lights): festival of lights is a blue and aqua hand-blown glass votive candle holder, made in the USA. A Hanukkah or holiday gift that celebrates light.
-  Updated: 2026-12-21T21:38:29Z
+  Updated: 2026-12-29T20:16:05Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/festivaloflights-beauty1.jpg?v=1761072103
   Price: $124.00 USD
 - [fizz | white hand-blown drinking glass | glassybaby](https://www.glassybaby.com/products/fizz): fizz is a clear, white hand-blown drinking glass that's all about fun and a good time. imagine the fizz as we speak with our hand blown glass drinkware.
-  Updated: 2026-12-15T23:08:59Z
+  Updated: 2026-12-28T22:25:50Z
   Vendor: glassybaby
   Product Type: drinker
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/gb_fizzdrinkerproductshot.png?v=1750954760
   Price: $75.00 USD
 - [flawless | clear hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/flawless): flawless is a clear and white hand-blown glass votive candle holder, made in the USA. An elegant anniversary, thank-you, or birthday gift.
-  Updated: 2026-12-21T05:18:44Z
+  Updated: 2026-12-30T00:14:37Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/flawless-candle-holder-votive_l-1.jpg?v=1772032832
   Price: $70.00 USD
 - [forever | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/forever): forever is an opaque blue hand-blown glass votive candle holder, made in the USA. A wedding, anniversary, or memorial gift for a forever kind of love.
-  Updated: 2026-12-21T18:14:05Z
+  Updated: 2026-12-29T22:11:32Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/forever_beauty_5.jpg?v=1771475211
   Price: $70.00 USD
 - [friendship | cream hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/friendship): friendship is an opaque cream hand-blown glass votive candle holder, made in the USA. A best- friendship gift for birthdays, thanks, or just because.
-  Updated: 2026-12-22T00:23:46Z
+  Updated: 2026-12-30T00:18:49Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/friendship_beauty2.jpg?v=1744646322
   Price: $70.00 USD
 - [frog hunting | green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/frog-hunting): frog hunting reveals a soft moss green glow. shop our carefully-crafted hand-blown glass candle holder here.
-  Updated: 2026-12-14T20:19:26Z
+  Updated: 2026-12-29T22:33:51Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/frog-hunting-candle-holder-votive_l-1.jpg?v=1754283371
   Price: $70.00 USD
 - [gem | green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/gem): gem is a jewel green hand-blown glass votive candle holder, made in the USA. A thank-you, wedding, or spring gift for someone who's a gem.
-  Updated: 2026-12-20T00:38:14Z
+  Updated: 2026-12-27T00:26:18Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -472,49 +493,49 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/gin-fizz-drinker_l-2.jpg?v=1634236291
   Price: $75.00 USD
 - [given to fly | cream blown glass candle holder | glassybaby](https://www.glassybaby.com/products/given-to-fly): given to fly is a hand-made sea salt glass candle holder. light up a tea light candle and let it be an inspirational reminder that you are born to fly.
-  Updated: 2026-12-22T00:16:38Z
+  Updated: 2026-12-29T22:14:56Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/given_to_fly_beauty4.jpg?v=1770834582
   Price: $70.00 USD
 - [tea light candle matches - 50 count | glassybaby](https://www.glassybaby.com/products/glassybaby-matches): shop glassybaby tea light candle matches. our matches are 4 inches long, made in japan, and come 50 to a box.
-  Updated: 2026-12-21T19:27:10Z
+  Updated: 2026-12-27T19:19:12Z
   Vendor: glassybaby
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/matches-main_bc901ac4-e14f-4e9d-8b0c-e90dd3600338.png?v=1643307157
   Price: $8.00 USD
 - [godmother | peach hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/godmother): Give the gift of this beautiful peach-colored hand-blown glass votive candle holder. Every purchase gives back to our glassybaby foundation.
-  Updated: 2026-12-16T19:15:42Z
+  Updated: 2026-12-23T01:49:09Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/godmother-candle-holder-votive_l-1.jpg?v=1744662353
   Price: $70.00 USD
 - [goodness | pink hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/goodness): goodness is a pink hand-blown glass votive with beautiful hues of pink when lit. there's a little goodness in everything, if you pay close attention.
-  Updated: 2026-12-09T20:34:41Z
+  Updated: 2026-12-26T21:19:16Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/goodness_beauty1.jpg?v=1759790369
   Price: $70.00 USD
 - [grace | white & gold hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/grace): grace is a white shimmering hand-blown glass votive candle holder, made in the USA. A best- gift of gratitude, sympathy, or thanks.
-  Updated: 2026-12-22T00:15:07Z
+  Updated: 2026-12-30T00:14:14Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/gb_grace_beauty_shot_1_v2_main.jpg?v=1772553553
   Price: $90.00 USD
 - [grammy | lilac hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/grammy): 'grammy' is a lilac-colored hand-blown glass candle holder. This votive makes a perfect keepsake for the special grammy in your life.
-  Updated: 2026-12-22T00:22:34Z
+  Updated: 2026-12-28T23:44:54Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/grammy_beauty2_4f040823-ecdd-42ca-99ef-d76a4f55b7e1.jpg?v=1744683279
   Price: $70.00 USD
 - [grateful red | red hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/grateful-red): grateful red is a red hand-blown glass votive candle holder, made in the USA. A thank-you gift for coworkers, hosts, and Thanksgiving.
-  Updated: 2026-12-22T00:15:29Z
+  Updated: 2026-12-30T00:14:06Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -528,130 +549,137 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/greenlake-candle-holder-votive_l-1.jpg?v=1775601187
   Price: $70.00 USD
 - [happiness | red hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/happiness): happiness is a scarlet red hand-blown glass candle holder. let this candle holder symbolize all the little and big things that make you happy.
-  Updated: 2026-12-14T07:45:27Z
+  Updated: 2026-12-25T14:04:45Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/happiness-candle-holder-votive_l-2.jpg?v=1772036265
   Price: $70.00 USD
 - [happy birthday | red hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/happy-birthday): happy birthday is a red hand-blown glass votive candle holder, made in the USA. A birthday gift that glows long after the candles are out.
-  Updated: 2026-12-22T00:14:58Z
+  Updated: 2026-12-29T20:14:40Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/happy_birthday_beauty_1.jpg?v=1773767207
   Price: $70.00 USD
 - [harvest | orange hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/harvest): harvest is an orange hand-blown glass votive candle holder, made in the USA. An autumn and Thanksgiving gift for hosts and loved ones.
-  Updated: 2026-12-22T00:15:59Z
+  Updated: 2026-12-29T20:28:05Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/harvest-candle-holder-votive_l-1.jpg?v=1634239704
   Price: $70.00 USD
 - [hero | brown & yellow hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/hero): hero is a brown, cream and yellow hand-blown glass votive candle holder, made in the USA. A thank-you gift for parents, mentors, and everyday heroes.
-  Updated: 2026-12-22T00:15:54Z
+  Updated: 2026-12-30T00:14:43Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/hero_beauty.jpg?v=1744645044
   Price: $70.00 USD
 - [hidden moss | green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/hidden-moss): 'hidden moss' is a hand-made pear green glass votive. This glassybaby candle holder reveals beautiful green hues and shades when lit.
-  Updated: 2026-12-14T07:33:02Z
+  Updated: 2026-12-22T19:49:11Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/hidden_moss.jpg?v=1744341363
   Price: $70.00 USD
 - [home | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/home): home is a blue, aqua and metallic hand-blown glass votive candle holder, made in the USA. A housewarming gift for a new home or someone far from home.
-  Updated: 2026-12-21T06:12:55Z
+  Updated: 2026-12-29T22:13:36Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/home_beauty_5.jpg?v=1772078662
   Price: $90.00 USD
 - [home sweet home | blue hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/home-sweet-home): this stunning hand-blown glass candle holder makes a great housewarming gift for a new homeowner. shop the home sweet home votive here.
-  Updated: 2026-12-21T22:43:25Z
+  Updated: 2026-12-29T22:45:44Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/home_sweet_home_beauty.jpg?v=1744304172
   Price: $70.00 USD
 - [hope | white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/hope): hope is an opaque white hand-blown glass votive candle holder, made in the USA. A gift of hope for sympathy, get well, and hard times.
-  Updated: 2026-12-22T00:15:00Z
+  Updated: 2026-12-27T22:13:09Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/hope_beauty_final_2.jpg?v=1744746769
   Price: $70.00 USD
 - [horoscope | red hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/horoscope): horoscope is a red hand-blown glass votive candle holder, made in the USA. A birthday or anniversary gift for the stargazer in your life.
-  Updated: 2026-12-21T23:06:59Z
+  Updated: 2026-12-30T00:14:43Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/horoscope-beauty1.jpg?v=1744398683
   Price: $90.00 USD
 - [hugs | off white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/hugs): hugs is a hand-blown off white glass votive that is calming and caring. this luxury glass candle holder makes for a perfect way to send a "hug" to someone as a gift for him or her.
-  Updated: 2026-12-20T09:33:41Z
+  Updated: 2026-12-26T18:11:50Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/hugs.jpg?v=1744650914
   Price: $70.00 USD
 - [hyacinth | amethyst blown glass candle holder | glassybaby](https://www.glassybaby.com/products/hyacinth): 'hyacinth' is a hand-made amethyst glass candle holder that displays many streaks of purple. Inspired by the flower, new beginnings and life blooms.
-  Updated: 2026-12-21T23:56:13Z
+  Updated: 2026-12-30T00:14:07Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/hyacinth-beauty1.jpg?v=1744742700
   Price: $70.00 USD
 - [imagine | green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/imagine): 'imagine' is a green glass votive candle holder with beautiful lime green hues. This luxury candle holder is a perfect gift for those who imagine big things.
-  Updated: 2026-12-20T00:13:19Z
+  Updated: 2026-12-29T02:45:10Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/imagine_beauty1.jpg?v=1756950916
   Price: $70.00 USD
 - [jane's caramel | caramel glass votive | glassybaby](https://www.glassybaby.com/products/janes-caramel): jane's caramel is a caramel amber hand-blown glass votive candle holder, made in the USA. A warm autumn, birthday, or thank-you gift.
-  Updated: 2026-12-22T00:14:35Z
+  Updated: 2026-12-28T22:50:55Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/jane_s-caramel_beauty2.jpg?v=1757096666
   Price: $70.00 USD
 - [joy | red hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/joy): joy is an opaque red hand-blown glass votive candle holder, made in the USA. A holiday, birthday, or Valentine's gift that spreads joy.
-  Updated: 2026-12-22T00:14:58Z
+  Updated: 2026-12-29T21:17:06Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/joy_beauty3.jpg?v=1761168768
   Price: $70.00 USD
 - [kindness | cream hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/kindness): kindness is a hand-made soft cream glass candle holder that matches the internal glow of soul. a candle holder to give just because I'm thinking of you.
-  Updated: 2026-12-21T20:36:15Z
+  Updated: 2026-12-29T21:23:52Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/kindness_beauty_shot_1_final.jpg?v=1744746901
   Price: $70.00 USD
 - [express yourself | royal blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/express-yourself): express yourself is an admiral blue hand-blown glass candle holder with stunning hues of deep dark blue. remember to express yourself in all that you do.
-  Updated: 2026-12-17T23:44:49Z
+  Updated: 2026-12-25T14:01:46Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/express_yourself_beauty_4_7f6f7dd6-9853-465a-a59b-3bef23b018cf.jpg?v=1748877782
   Price: $70.00 USD
 - [lavender | lavender hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/lavender): lavender is a lavender purple hand-blown glass votive candle holder, made in the USA. A calming thank-you or thinking-of-you gift.
-  Updated: 2026-12-14T20:05:35Z
+  Updated: 2026-12-28T22:13:15Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/lavender-candle-holder-votive_l-2.jpg?v=1744747797
   Price: $70.00 USD
 - [lemon drop | soft yellow hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/lemon-drop): lemon drop is a hand-made soft yellow glass candle holder with a calming soft hue when lit. makes for a perfect gift to a loved one or friend.
-  Updated: 2026-12-20T19:25:46Z
+  Updated: 2026-12-27T05:54:02Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/lemondrop-main.png?v=1634241288
+  Price: $70.00 USD
+- [lifeguard | cherry red blown glass candle holder | glassybaby](https://www.glassybaby.com/products/lifeguard): lifeguard is a hand-made cherry red glass candle holder. light up a tea light candle and enjoy its charming red hues and streaks.
+  Updated: 2026-12-29T22:12:21Z
+  Vendor: glassybaby
+  Product Type: core
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/lifegaurd-product-1.png?v=1706226245
   Price: $70.00 USD
 - [little bear | brown hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/little-bear): little bear is a hand-made deep brown glass candle holder. this glass candle holder displays charming dark brown hues when lit.
   Updated: 2026-10-29T18:44:06Z
@@ -661,56 +689,56 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/littlebear-main.png?v=1634241328
   Price: $70.00 USD
 - [little boy blue | baby blue glass votive | glassybaby](https://www.glassybaby.com/products/little-boy-blue): little boy blue is an opaque baby blue hand-blown glass votive candle holder, made in the USA. A new baby boy or baby shower gift.
-  Updated: 2026-12-21T22:50:30Z
+  Updated: 2026-12-29T22:11:24Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/littleboyblue-beauty2.jpg?v=1744742651
   Price: $70.00 USD
 - [lollypop | purple hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/lollypop): lollypop is a hand-made dark purple glass candle holder that's vibrant, alive and mysterious. a candle holder is sure to attract attention from afar.
-  Updated: 2026-12-19T20:51:06Z
+  Updated: 2026-12-23T22:54:11Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/lollypop-main.png?v=1634241436
   Price: $70.00 USD
 - [love | brick red hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/love): 'love' is a hand-made brick red glass candle votive holder where care has no bounds. A great reminder why love is one of the greatest gifts we can give.
-  Updated: 2026-12-20T21:02:42Z
+  Updated: 2026-12-26T21:34:40Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/love-candle-holder-votive_l-1.jpg?v=1744748088
   Price: $70.00 USD
 - [luxury | grey-blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/luxury): luxury is a blue glass candle holder with beautiful shades of blue. this is the perfect candle to signify those who live a life of luxury.
-  Updated: 2026-12-21T19:13:26Z
+  Updated: 2026-12-29T23:01:44Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/luxury-candle-holder-votive_l-2.jpg?v=1744343388
   Price: $70.00 USD
 - [master of the universe | hand-blown silver black votive | glassybaby](https://www.glassybaby.com/products/master-of-the-universe): master of the universe is a hand-made silver black glass votive. when this glass candle holder is lit, it reveals exotic silver and black hues.
-  Updated: 2026-11-04T19:05:20Z
+  Updated: 2026-12-29T10:10:53Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/masteroftheuniverse-main.png?v=1634241989
   Price: $90.00 USD
 - [miracle | pink & cream hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/miracle): miracle is a pink, cream and multicolor hand-blown glass votive candle holder, made in the USA. A gift for life's miracles: thanks, comfort, and celebration.
-  Updated: 2026-12-22T00:22:38Z
+  Updated: 2026-12-30T00:14:55Z
   Vendor: glassybaby
   Product Type: Lavish
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/miracle-beauty1.jpg?v=1744746736
   Price: $124.00 USD
 - [mom | pink & purple hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/mom): mom is a pink and purple hand-blown glass votive candle holder, made in the USA. A Mother's Day, birthday, or remembrance gift for mom.
-  Updated: 2026-12-21T23:20:19Z
+  Updated: 2026-12-29T04:13:34Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/mom_beauty2.jpg?v=1743479190
   Price: $70.00 USD
 - [mother earth | earth toned hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/mother-earth): 'mother earth' is a hand-crafted earth-toned glass candle holder that's both stunning and breathtaking. Reconnect your bond with nature and mother earth.
-  Updated: 2026-12-20T19:25:46Z
+  Updated: 2026-12-29T08:13:14Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -724,63 +752,70 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/mountainlake_beauty1.jpg?v=1771958510
   Price: $70.00 USD
 - [muse | gray hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/muse): muse is a hand-blown gray glass votive with a charming soft glow. when lit, this glassybaby candle holder gives off beautiful gray and peach hues.
-  Updated: 2026-12-19T17:43:00Z
+  Updated: 2026-12-29T22:13:00Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/muse-candle-holder-votive_l-2.jpg?v=1772033102
   Price: $70.00 USD
 - [baby | green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/baby): baby is a soft green hand-blown glass votive candle holder, made in the USA. A sweet new baby, baby shower, or spring gift.
-  Updated: 2026-12-20T19:19:46Z
+  Updated: 2026-12-29T18:12:45Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/baby_beauty1.jpg?v=1772552464
   Price: $70.00 USD
+- [night cap | dark blue hand-blown drinking glass | glassybaby](https://www.glassybaby.com/products/night-cap): night cap is a hand-made dark blue glass drinker you can use when you need an escape. gorgeous dark shades of blue that embodies your free spirit.
+  Updated: 2026-12-24T22:27:03Z
+  Vendor: glassybaby
+  Product Type: drinker
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/gb_nightcapdrinkerproductshot.png?v=1678139008
+  Price: $75.00 USD
 - [ocean | light blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/ocean): ocean is an opaque, light blue glass candle holder that is an ode to our oceans. this votive makes the perfect addition to your shore house.
-  Updated: 2026-12-22T00:04:49Z
+  Updated: 2026-12-29T23:39:19Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/ocean-candle-holder-votive_l-1.jpg?v=1744304450
   Price: $70.00 USD
 - [palm wax tealight candles - box of 100 | glassybaby](https://www.glassybaby.com/products/palm-wax-tea-light-candles-box-of-100): Our palm wax tealight candles are 100% palm wax, paraffin- and lead-free, and non-toxic. Contains 100 tealight candles.
-  Updated: 2026-12-21T20:26:45Z
+  Updated: 2026-12-29T22:25:55Z
   Vendor: glassybaby
   Product Type: tea light candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/TealightCandles_WEB_palm_100_1.jpg?v=1794601332
   Price: $30.00 USD
 - [palm wax tealight candles - box of 16 | glassybaby](https://www.glassybaby.com/products/palm-wax-tea-light-candles-box-of-16): Our palm wax tealight candles are 100% palm wax, paraffin- and lead-free, and non-toxic. Contains 16 tealight candles.
-  Updated: 2026-12-22T00:15:56Z
+  Updated: 2026-12-29T22:14:31Z
   Vendor: glassybaby
   Product Type: tea light candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/Tealight_Candles_WEB_palm_16_1.jpg?v=1794605373
   Price: $8.00 USD
 - [peace | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/peace): peace is a blue and aqua hand-blown glass votive candle holder, made in the USA. A calming housewarming or thinking-of-you gift.
-  Updated: 2026-12-21T19:39:20Z
+  Updated: 2026-12-29T21:17:08Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/peace_beauty6.jpg?v=1759155410
   Price: $70.00 USD
 - [forever young | blue blown glass candle holder | glassybaby](https://www.glassybaby.com/products/forever-young): 'forever young' is a hand-made true blue glass votive candle holder full of life and energy. Let this candle holder be a reminder to stay "forever young."
-  Updated: 2026-12-21T16:16:18Z
+  Updated: 2026-12-29T23:17:34Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/foreveryoung_beauty1.jpg?v=1744653731
   Price: $70.00 USD
 - [petunia | pink hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/petunia): petunia is a pink hand-blown glass votive candle holder, made in the USA. A spring, birthday, or thank-you gift.
-  Updated: 2026-12-21T19:26:23Z
+  Updated: 2026-12-29T22:40:10Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/petunia_beauty.jpg?v=1744747601
   Price: $70.00 USD
 - [pond | dark green hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/pond): pond is a hand-blown dark evergreen glass candle holder with a gorgeous transparent glow. light a candle and enjoy the beautiful green hues and shades.
-  Updated: 2026-11-30T19:04:55Z
+  Updated: 2026-12-29T18:58:12Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -794,196 +829,217 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/poppy-main.png?v=1634243445
   Price: $70.00 USD
 - [princess | pink hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/princess): princess is a pink hand-blown glass votive candle holder, made in the USA. A birthday or Valentine's gift for the princess in your life.
-  Updated: 2026-12-22T00:22:34Z
+  Updated: 2026-12-29T22:13:33Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/princess_beauty3.jpg?v=1770756146
   Price: $70.00 USD
+- [promise | cream hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/promise): 'promise' is a hand-crafted cream glass votive. Let this candle holder be a gift to someone that always kept their promise.
+  Updated: 2026-12-29T01:39:28Z
+  Vendor: glassybaby
+  Product Type: core
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/promise-main.png?v=1634243707
+  Price: $70.00 USD
 - [pumpkin | orange hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/pumpkin): pumpkin is a hand-made pumpkin orange glass votive with beautiful vibrant orange hues. this glass candle holder is the perfect ode to fall.
-  Updated: 2026-12-20T19:31:45Z
+  Updated: 2026-12-29T23:50:08Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/pumpkin_beauty3.jpg?v=1757275260
   Price: $70.00 USD
 - [remember | white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/remember): 'remember' is a hand-made soft white glass votive candle holder that will light up your heart and soul. Remember that special someone you hold in your heart.
-  Updated: 2026-12-21T23:58:39Z
+  Updated: 2026-12-29T03:42:14Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/remember-candle-holder-votive_l-1.jpg?v=1744651897
   Price: $70.00 USD
 - [olive branch | olive green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/olive-branch): olive branch is a hand-blown olive green glass candle holder. this glass candle holder reveals an olive green hue when lit with included tea light.
-  Updated: 2026-12-18T22:29:26Z
+  Updated: 2026-12-29T20:14:36Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/olivebranch-beauty-1.jpg?v=1634242899
   Price: $70.00 USD
 - [roots | gold hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/roots): meet roots: a one-of-a-kind chartreuse gold hand-blown glass candle holder with a radiant soft glow. roots grow and thrive through anything, and you can too.
-  Updated: 2026-12-21T22:27:05Z
+  Updated: 2026-12-30T00:13:39Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/roots-candle-holder-votive_l-2.jpg?v=1744651510
   Price: $70.00 USD
 - [rubber ducky | yellow hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/rubber-ducky): rubber ducky exudes beautiful yellow colors, just like your favorite childhood memory. meet our special hand-blown glass candle holder.
-  Updated: 2026-12-20T19:31:45Z
+  Updated: 2026-12-27T06:55:17Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/rubber_ducky_beauty_4.jpg?v=1748867688
   Price: $70.00 USD
+- [safe | teal blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/safe): let safe light up the room with its unique, bright teal blue colors. every purchase of our hand-blown glass candle holders donates to our foundation.
+  Updated: 2026-12-29T20:13:46Z
+  Vendor: glassybaby
+  Product Type: core
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/safe-candle-holder-votive_l-2.jpg?v=1763442284
+  Price: $70.00 USD
 - [sassy | orange hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/sassy): sassy is an orange hand-blown glass votive candle holder, made in the USA. A bold thank-you or thinking-of-you gift.
-  Updated: 2026-12-21T18:43:46Z
+  Updated: 2026-12-29T19:02:26Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/sassy-candle-holder-votive_l-2.jpg?v=1745462535
   Price: $70.00 USD
 - [scented tealight candle | glassybaby](https://www.glassybaby.com/products/scented-tea-light-candle): Scented tealights bring a calming energy with the scent of vanilla beans, natural jasmine, gardenia & fresh tuberose. Add to one of our glassybaby votives.
-  Updated: 2026-12-22T00:16:07Z
+  Updated: 2026-12-29T23:52:05Z
   Vendor: glassybaby
   Product Type: tea light candles
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/Tealight_Candles_WEB_scented_main.jpg?v=1794601466
   Price: $20.00 USD
 - [seattle sunset | orange hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/seattle-sunset): seattle sunset is a sunset orange hand-blown glass votive candle holder, made in the USA. A Seattle gift and summery housewarming present.
-  Updated: 2026-12-21T23:47:26Z
+  Updated: 2026-12-29T18:12:58Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/seattle-sunset-candle-holder-votive_l-1.jpg?v=1744747767
   Price: $70.00 USD
 - [silver lining | silver & white glass votive | glassybaby](https://www.glassybaby.com/products/silver-lining): silver lining is a gray, white and metallic hand-blown glass votive candle holder, made in the USA. A get well or encouragement gift to find the silver lining.
-  Updated: 2026-12-21T19:34:05Z
+  Updated: 2026-12-29T00:22:16Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/silverlining-beauty-2.png?v=1744747729
   Price: $90.00 USD
 - [sister | mauve purple hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/sister): sister is a mauve purple glass candle holder that adds instant personality. Light a tealight candle to watch the beautiful pink and purple hues.
-  Updated: 2026-12-21T22:18:54Z
+  Updated: 2026-12-29T22:22:36Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/sister_beauty4.jpg?v=1744662314
   Price: $70.00 USD
 - [skinny dip | dark teal hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/skinny-dip): skinny dip is a hand-made dark teal glass candle holder. light up a tea light candle and let it be a cue to take a skinny dip every now and then.
-  Updated: 2026-12-20T20:20:00Z
+  Updated: 2026-12-25T13:31:32Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/skinnydip_beauty2.jpg?v=1744651887
   Price: $70.00 USD
 - [smile | bright red hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/smile): smile is a hand-made bold red glass candle holder. this glass candle votive is full of life, so don't forget to smile every now and then.
-  Updated: 2026-12-21T02:13:25Z
+  Updated: 2026-12-28T22:50:59Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/smile_beauty1.jpg?v=1763441055
   Price: $70.00 USD
 - [smooch | deep pink hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/smooch): 'smooch' is a hand-made deep pink luxury glass votive candle holder that displays a soft elegant glow when lit. It makes a great gift for a child, parent or relative.
-  Updated: 2026-12-19T23:27:50Z
+  Updated: 2026-12-26T21:19:16Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/smooch_beauty3.jpg?v=1770737514
   Price: $70.00 USD
 - [snuggle | light coral hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/snuggle): snuggle is a hand-made light coral glass candle holder with a soft pink glow. Let this candle holder be a reminder to snuggle a little more.
-  Updated: 2026-12-16T19:36:30Z
+  Updated: 2026-12-29T20:38:51Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/snuggle-candle-holder-votive_l-1.jpg?v=1763442268
   Price: $70.00 USD
 - [soul | yellow & cream hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/soul): soul is a warm yellow and cream hand-blown glass votive candle holder, made in the USA. A comforting sympathy, remembrance, or get well gift.
-  Updated: 2026-12-22T00:15:05Z
+  Updated: 2026-12-29T21:34:11Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/soul_beauty_5.jpg?v=1771443071
   Price: $90.00 USD
 - [stormy | foggy blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/stormy): stormy is a hand-made foggy blue glass votive. when the candle is lit, stunning blue hues and streaks are displayed, perfect for those stormy nights.
-  Updated: 2026-12-21T18:23:51Z
+  Updated: 2026-12-29T18:53:45Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/stormy-candle-holder-votive_l-2.jpg?v=1763442863
   Price: $70.00 USD
 - [strength | green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/strength): strength is a green hand-blown glass votive candle holder, made in the USA. A best- gift of strength for get well, sympathy, and hard times.
-  Updated: 2026-12-21T23:52:26Z
+  Updated: 2026-12-30T00:13:29Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/strength_beauty1.jpg?v=1744342550
   Price: $70.00 USD
 - [night out | aqua hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/night-out): night out is a hand-blown dark aqua blue glass candle holder with a transparent glow. light a tea light candle and celebrate, you deserve a night out.
-  Updated: 2026-12-20T19:07:39Z
+  Updated: 2026-12-29T22:14:20Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/nightout-beauty1.jpg?v=1745463514
   Price: $70.00 USD
 - [sunshine | bright yellow hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/sunshine): 'sunshine' is a luxury hand-made bright yellow glass candle holder. Light a tealight candle and let a little sunshine in your life. This candle holder is the perfect gift or addition to brighten your home decor.
-  Updated: 2026-12-20T21:19:25Z
+  Updated: 2026-12-28T20:13:54Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/10.jpg?v=1784326831
   Price: $70.00 USD
 - [sweet patootie | orange hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/sweet-patootie): sweet patootie is an opaque orange hand-blown glass votive candle holder, made in the USA. An autumn, birthday, anniversary, or new baby gift.
-  Updated: 2026-12-21T18:14:35Z
+  Updated: 2026-12-29T18:13:17Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/sweet_patootie_v1.jpg?v=1757275532
   Price: $70.00 USD
 - [sweetheart | soft pink hand-blown candle holder | glassybaby](https://www.glassybaby.com/products/sweetheart): sweetheart is a hand-made soft pink glass votive with a soft, beautiful glow. give this one-of-a-kind gift to your sweetheart and the many lessons learned.
-  Updated: 2026-12-20T19:28:46Z
+  Updated: 2026-12-25T13:34:36Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/sweetheart_beauty3.jpg?v=1769185986
   Price: $70.00 USD
 - [thank you | green hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/thank-you): thank you is a green hand-blown glass votive candle holder, made in the USA. A best- thank-you gift for coworkers, teachers, and friends.
-  Updated: 2026-12-22T00:14:58Z
+  Updated: 2026-12-29T23:27:17Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/thank_you_beauty4.jpg?v=1775854746
   Price: $70.00 USD
+- [tradition | garnet red hand-blown candle holder | glassybaby](https://www.glassybaby.com/products/tradition): tradition is a hand-made garnet red glass votive. this glass candle holder is a perfect keepsake for those traditions you hold dear.
+  Updated: 2026-12-29T18:52:31Z
+  Vendor: glassybaby
+  Product Type: core
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/tradition-main.png?v=1634247709
+  Price: $70.00 USD
 - [true blue | steel blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/true-blue): true blue is a hand-made blue glass votive with beautiful hues of blue and white when lit. this candle holder makes for a great one-of-a-kind treasure to a special friend.
-  Updated: 2026-12-20T22:30:34Z
+  Updated: 2026-12-28T21:13:44Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/true_blue_v1.jpg?v=1756950600
   Price: $70.00 USD
 - [true white | pinkish white hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/true-white): 'true white' is a hand-made pinky white glass votive. When a candle is lit, it reveals gorgeous white and pink hues.
-  Updated: 2026-12-20T20:54:32Z
+  Updated: 2026-12-29T00:58:24Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/true-white_beauty1_3ad62a80-6f14-4403-a9de-f10360d1b08c.jpg?v=1744746753
   Price: $70.00 USD
 - [tulip | hand-blown dark purple metallic votive | glassybaby](https://www.glassybaby.com/products/tulip): 'tulip' is a hand-made dark purple glass votive candle holder with a silver metallic interior.
-  Updated: 2026-12-19T00:34:55Z
+  Updated: 2026-12-27T00:32:25Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/tulip-beauty1.jpg?v=1744650667
   Price: $90.00 USD
 - [beach bum | tawny brown hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/beach-bum): beach bum is a hand-made tawny brown glass votive. this candle holder is transformed when lit, portraying golden amber colored hues.
-  Updated: 2026-12-20T01:11:13Z
+  Updated: 2026-12-29T22:12:07Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/beach-bum_beauty1_c7fd8ad7-6448-404f-ba3c-191472f9cf6a.jpg?v=1763441613
   Price: $70.00 USD
 - [twilight | purple hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/twilight): twilight is a hand-made purple rhapsody glass votive. light a tea light candle and watch this precious gift reveal her beautiful shades of purple.
-  Updated: 2026-11-25T12:30:42Z
+  Updated: 2026-12-28T20:13:16Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -997,35 +1053,35 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/unconditional_beauty1.jpg?v=1744746844
   Price: $70.00 USD
 - [robins egg | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/robins-egg): robins egg is a hand-made blue glass candle holder that's inviting and comforting. enjoy the calming blue colors as a tealight burns within.
-  Updated: 2026-12-13T22:13:00Z
+  Updated: 2026-12-29T14:41:14Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/robinsegg-beauty1.jpg?v=1744741567
   Price: $70.00 USD
 - [wet dog | brown hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/wet-dog): wet dog is a luxury hand-made glass candle holder with two toned shades of brown. it is the perfect gift for the dog dad or dog mom in your life.
-  Updated: 2026-12-20T00:12:49Z
+  Updated: 2026-12-29T22:33:42Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/wet_dog_beauty4.jpg?v=1744647297
   Price: $70.00 USD
 - [whiskey | amber hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/whiskey): whiskey is a transparent whiskey amber hand-blown glass votive candle holder, made in the USA. A Father's Day, birthday, or housewarming gift.
-  Updated: 2026-12-19T07:31:26Z
+  Updated: 2026-12-29T21:40:23Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/gb_whiskey_beauty_shot_2020_v4.jpg?v=1744399502
   Price: $70.00 USD
 - [wicked | black hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/wicked): wicked is a black hand-blown glass votive candle holder, made in the USA. A Halloween decor accent and spooky birthday gift.
-  Updated: 2026-12-21T01:18:39Z
+  Updated: 2026-12-29T18:13:46Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/wicked_beauty3.jpg?v=1757073637
   Price: $70.00 USD
 - [wingman | gray hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/wingman): wingman is a hand-made harbor gray glass votive with gorgeous gray streaks and hues. give this candle holder to your best wingman, glad I'm on your team.
-  Updated: 2026-12-19T17:27:56Z
+  Updated: 2026-12-29T22:12:21Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -1039,26 +1095,33 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/wise_beauty.jpg?v=1744305273
   Price: $90.00 USD
 - [wish | white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/wish): wish is a white hand-blown glass votive candle holder, made in the USA. A birthday or thank-you gift full of good wishes.
-  Updated: 2026-12-20T02:33:10Z
+  Updated: 2026-12-29T19:16:55Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/wish_v2.jpg?v=1763442489
   Price: $70.00 USD
 - [xo | pink hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/xo): xo is a pink hand-blown glass votive candle holder, made in the USA. A Valentine's, wedding, or birthday gift of hugs and kisses.
-  Updated: 2026-12-20T06:29:21Z
+  Updated: 2026-12-29T21:50:37Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/xo_v1_1.jpg?v=1763442355
   Price: $124.00 USD
 - [yes | white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/yes): yes is a white hand-blown glass votive candle holder, made in the USA. A wedding, engagement, or anniversary gift.
-  Updated: 2026-12-22T00:22:39Z
+  Updated: 2026-12-30T00:15:14Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/yes_beauty.jpg?v=1744653497
   Price: $90.00 USD
+- [zen | midnight blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/zen): zen is a hand-made midnight blue glass candle holder with dark blue hues. A reminder to find your zen mindset in all that you do.
+  Updated: 2026-12-29T19:08:35Z
+  Vendor: glassybaby
+  Product Type: core
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/zen_v2.jpg?v=1634250192
+  Price: $70.00 USD
 - [maid of honor | hand-blown glass wedding votives | glassybaby](https://www.glassybaby.com/products/maid-of-honor): 'maid of honor' includes two glass candle holders: 'cherish' and 'friendship'. These beautiful wedding votives are a perfect gift for your maid of honor.
   Updated: 2026-12-20T20:48:26Z
   Vendor: glassybaby
@@ -1074,49 +1137,49 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/kiss_the_bride_beauty1.jpg?v=1753716741
   Price: $120.00 USD
 - [precious cargo | gold & brown glass votive set | glassybaby](https://www.glassybaby.com/products/precious-cargo): precious cargo is a set of brown, yellow and metallic hand-blown glass votive candle holders, made in the USA. A holiday gift for hosts and housewarmings.
-  Updated: 2026-12-20T20:10:20Z
+  Updated: 2026-12-24T01:55:23Z
   Vendor: glassybaby
   Product Type: set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/preciouscargo-beauty1.jpg?v=1760037266
   Price: $270.00 USD
 - [holy night | cream & gold glass votive | glassybaby](https://www.glassybaby.com/products/holy-night): holy night is a cream shimmering hand-blown glass votive candle holder, made in the USA. A peaceful Christmas gift and holiday accent.
-  Updated: 2026-12-22T00:23:14Z
+  Updated: 2026-12-29T20:16:06Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/holy-night-candle-holder-votive_l-2.jpg?v=1761078595
   Price: $90.00 USD
 - [mistletoe | green hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/mistletoe): mistletoe is a green hand-blown glass votive candle holder, made in the USA. A Christmas gift and festive holiday accent.
-  Updated: 2026-12-22T00:14:24Z
+  Updated: 2026-12-29T21:39:10Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/mistletoe-beauty1.jpg?v=1761071677
   Price: $70.00 USD
 - [starry night | white & silver glass votive | glassybaby](https://www.glassybaby.com/products/starry-night): starry night is a white and metallic hand-blown glass votive candle holder, made in the USA. A Christmas gift of comfort, love, and encouragement.
-  Updated: 2026-12-22T00:23:09Z
+  Updated: 2026-12-29T20:15:56Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/starry-night_beauty2.jpg?v=1761072552
   Price: $90.00 USD
 - [everlasting | red hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/everlasting): everlasting is a red hand-blown glass candle holder. this special votive displays stunning shades of red when a candle is lit.
-  Updated: 2026-12-21T18:14:45Z
+  Updated: 2026-12-29T04:13:06Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/everlasting-beauty1.jpg?v=1763442832
   Price: $70.00 USD
 - [elf | green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/elf): elf is a green hand-blown glass votive candle holder, made in the USA. A playful Christmas gift and holiday mantel accent.
-  Updated: 2026-12-22T00:15:11Z
+  Updated: 2026-12-29T20:15:37Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/elf_beauty_4.jpg?v=1764969917
   Price: $70.00 USD
 - [ice, ice, baby set | winter glass votive set | glassybaby](https://www.glassybaby.com/products/ice-ice-baby): ice, ice, baby set is a set of wintry hand-blown glass votive candle holders, made in the USA. A cool holiday gift for winter celebrations.
-  Updated: 2026-12-21T19:40:44Z
+  Updated: 2026-12-29T19:09:55Z
   Vendor: glassybaby
   Product Type: set
   Availability: Available
@@ -1130,14 +1193,14 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/triskelion.png?v=1623350243
   Price: $20.00 USD
 - [baby train™ clear, acrylic multi candle holder (9) | glassybaby](https://www.glassybaby.com/products/baby-train-9-well): this elegant candle holder display holds up to 9 votives, making for a show-topping presentation of your favorite glassybaby products.
-  Updated: 2026-12-16T00:16:19Z
+  Updated: 2026-12-29T21:46:16Z
   Vendor: glassybaby
   Product Type: acrylic stand
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/baby_train_-_9_well_main.png?v=1623869848
   Price: $400.00 USD
 - [valentine | red hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/valentine): valentine is a hand-blown red glass votive. this glass candle holder reveals pink and red hues with a tea light candle.
-  Updated: 2026-12-05T18:57:21Z
+  Updated: 2026-12-25T13:40:41Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -1151,91 +1214,91 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/leprechaun-main.png?v=1646331545
   Price: $70.00 USD
 - [keepsake | amber hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/keepsake): keepsake is an amber-toned hand-blown glass candle holder. this luxury glass-blown candle holder is the perfect addition for your home decor, or a gift for someone special.
-  Updated: 2026-12-17T22:30:23Z
+  Updated: 2026-12-29T18:36:00Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/keepsake_pdp_beautyshot_updated_img.jpg?v=1763442434
   Price: $90.00 USD
-- [WSU | washington state university hand-blown  votive | glassybaby](https://www.glassybaby.com/products/wsu): show your school spirit with the officially-licensed washington state university glassybaby hand-blown in Seattle, WA or Livingston MT.
-  Updated: 2026-12-22T00:15:59Z
-  Vendor: glassybaby
-  Product Type: Treasure
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/WSU-main.png?v=1634249795
-  Price: $90.00 USD
 - [UO | University of Oregon hand-crafted candle holder | glassybaby](https://www.glassybaby.com/products/uo): show your college pride with our University of Oregon glassybaby, hand-crafted in the USA. go ducks.
-  Updated: 2026-12-21T00:46:51Z
+  Updated: 2026-12-24T21:31:09Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/Oregon_WEB_1_aba747fc-1e54-4cc0-8a80-92cd1f09c908.jpg?v=1794422058
   Price: $90.00 USD
 - [daphne | purple hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/daphne): 'daphne' is a hand-made purple glass votive. This hand-blown glass votive candle holder reveals dark purple hues when a candle is added.
-  Updated: 2026-12-21T20:22:36Z
+  Updated: 2026-12-29T20:12:00Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/daphne_beauty.jpg?v=1744742881
   Price: $124.00 USD
+- [wisteria | white purple hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/wisteria): wisteria is a hand-made white glass votive with purple petals. this glass candle holder reveals white and purple hues when a candle is added.
+  Updated: 2026-12-29T01:39:10Z
+  Vendor: glassybaby
+  Product Type: Treasure
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/wisteria_beauty4.jpg?v=1744815886
+  Price: $90.00 USD
 - [ZAGS | Gonzaga University hand-crafted candle holder | glassybaby](https://www.glassybaby.com/products/zags): show your college pride with our Gonzaga University glassybaby, hand-crafted in the USA. go zags.
-  Updated: 2026-12-19T00:02:37Z
+  Updated: 2026-12-24T23:52:18Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/Gonzaga.png?v=1715311841
   Price: $90.00 USD
 - [day one | blue & aqua hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/day-one): day one is a blue and aqua hand-blown glass votive candle holder, made in the USA. A gift for new beginnings and the people there since day one.
-  Updated: 2026-12-21T06:09:31Z
+  Updated: 2026-12-30T00:14:06Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/dayone_v2.jpg?v=1744746890
   Price: $124.00 USD
 - [to the moon | silver and white glass candle holder | glassybaby](https://www.glassybaby.com/products/to-the-moon): Meet 'to the moon' - a silver and white hand-blown glass votive candle holder, perfect for the one you'd go to the moon for. Enjoy the glow with included tealight candle.
-  Updated: 2026-12-20T20:49:26Z
+  Updated: 2026-12-29T20:16:37Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/tothemoon-beauty1.jpg?v=1744343476
   Price: $90.00 USD
 - [music and peace | rainbow glass candle holder | glassybaby](https://www.glassybaby.com/products/music-and-peace): music and peace is a hand-blown colorful glass candle holder representing the translation of emotion into voice, song and music
-  Updated: 2026-12-21T19:31:21Z
+  Updated: 2026-12-30T00:15:44Z
   Vendor: glassybaby
   Product Type: Lavish
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/musicpeace_l1_v2.jpg?v=1744651858
   Price: $200.00 USD
 - [lucky penny | amber blown glass candle holder | glassybaby](https://www.glassybaby.com/products/lucky-penny): lucky penny is a handmade amber glass candle holder. did you find the lucky penny, or did it find you?
-  Updated: 2026-12-20T22:29:31Z
+  Updated: 2026-12-27T06:19:07Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/luckypenny_WEB_lit.jpg?v=1789146153
   Price: $124.00 USD
 - [give | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/give): give is a blue hand-blown glass votive candle holder, made in the USA. A thank-you gift for volunteers, coworkers, and generous friends.
-  Updated: 2026-12-21T22:49:04Z
+  Updated: 2026-12-30T00:15:23Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/give-beauty2.jpg?v=1744739708
   Price: $90.00 USD
 - [gather close | orange-pink glass candle holder | glassybaby](https://www.glassybaby.com/products/gather-close): take time to gather close with this pink and orange hand-blown glass candle holder. enjoy the glow with included tea light candle.
-  Updated: 2026-12-21T21:14:01Z
+  Updated: 2026-12-29T23:23:58Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/gather_close_beauty4.jpg?v=1757275981
   Price: $124.00 USD
 - [thoughtful | green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/thoughtful): thoughtful is a green hand-blown glass candle holder. perfect for your most thoughtful friends and family. light a tea candle and enjoy.
-  Updated: 2026-12-22T00:15:45Z
+  Updated: 2026-12-29T20:16:35Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/thoughtful_beautyshot2_2.jpg?v=1761078578
   Price: $90.00 USD
 - [shipping & handling - home delivery](https://www.glassybaby.com/products/shipping-ground): shipping - ground
-  Updated: 2026-12-20T21:09:56Z
+  Updated: 2026-12-29T16:02:59Z
   Vendor: glassybaby
   Product Type: shipping
   Availability: Available
@@ -1259,14 +1322,14 @@
   Availability: Available
   Price: $60.00 USD
 - [embrace | white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/embrace): 'embrace' the glow with this unique, white hand-blown glass votive candle holder. It is the perfect gift, or addition to your home decor.
-  Updated: 2026-12-21T16:15:16Z
+  Updated: 2026-12-30T00:15:40Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/embrace-beauty02.jpg?v=1744312370
   Price: $90.00 USD
 - [candy cane | red & white glass votive | glassybaby](https://www.glassybaby.com/products/candy-cane): candy cane is a red and white hand-blown glass votive candle holder, made in the USA. A festive Christmas gift and holiday table accent.
-  Updated: 2026-12-21T23:31:09Z
+  Updated: 2026-12-29T20:16:55Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
@@ -1280,28 +1343,28 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/whisper-main.png?v=1678070192
   Price: $70.00 USD
 - [nishino | purple hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/nishino): nishino
-  Updated: 2026-12-15T20:00:35Z
+  Updated: 2026-12-27T06:22:11Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/nishino_hideseek_beauty.jpg?v=1771965220
   Price: $70.00 USD
 - [wisdom | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/wisdom): wisdom is a blue hand-blown glass candle holder with a unique design. perfect for those that share all of their wisdom. light a tea light candle and enjoy.
-  Updated: 2026-12-19T19:41:05Z
+  Updated: 2026-12-29T22:14:54Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/wisdom_beauty_4.jpg?v=1744650703
   Price: $90.00 USD
 - [glassybaby candle lighter | glassybaby](https://www.glassybaby.com/products/glassybaby-lighter): this candle lighter pairs perfectly with your favorite glassybaby votives. illuminate your candles to restore hope and healing.
-  Updated: 2026-12-22T00:10:15Z
+  Updated: 2026-12-26T21:46:53Z
   Vendor: glassybaby
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/lighter_main.jpg?v=1623350514
   Price: $8.00 USD
 - [16 pack shipping box fee](https://www.glassybaby.com/products/16-pack-shipping-box-fee): 16 pack shipping box fee
-  Updated: 2026-12-02T21:05:38Z
+  Updated: 2026-12-29T18:52:24Z
   Vendor: glassybaby
   Product Type: packaging
   Availability: Available
@@ -1314,14 +1377,14 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/blessings_WEB_lit.jpg?v=1795212773
   Price: $180.00 USD
 - [sleigh bells set | hand-blown glass candle holders | glassybaby](https://www.glassybaby.com/products/sleigh-bells): The sleigh bells set includes a 'silver lining' and 'grace' glassybaby that comes package together in a beautiful white box with a bow.
-  Updated: 2026-12-19T21:29:38Z
+  Updated: 2026-12-28T19:05:30Z
   Vendor: glassybaby
   Product Type: set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/sleigh_bells_beauty5.jpg?v=1762141919
   Price: $180.00 USD
 - [WSU rocker | Washington State University hand-blown lowball drinking glass | glassybaby](https://www.glassybaby.com/products/washington-state-rocker): Show your college pride with our Washington State University rocker. go cougs. Rockers should be hand-washed only and are not suitable for extra hot drinks.
-  Updated: 2026-12-21T02:29:20Z
+  Updated: 2026-12-29T21:24:09Z
   Vendor: glassybaby
   Product Type: rocker
   Availability: Available
@@ -1335,14 +1398,14 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/osu_votive.png?v=1623350590
   Price: $90.00 USD
 - [kindfull | blue & green glass candle holder | glassybaby](https://www.glassybaby.com/products/kindfull): kindfull is a blue, green and brown hand-blown glass candle holder. perfect for those who bring kindness to your life. light a tea light candle and enjoy.
-  Updated: 2026-12-22T00:15:29Z
+  Updated: 2026-12-29T22:28:56Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/kindfullproductcopy.jpg?v=1757274261
   Price: $124.00 USD
 - [your love | pink hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/your-love): your love is a pink hand-blown glass votive candle holder, made in the USA. A Valentine's Day or anniversary gift.
-  Updated: 2026-12-21T18:46:52Z
+  Updated: 2026-12-29T22:31:35Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -1356,20 +1419,20 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/cupid_beauty_1.jpg?v=1770833889
   Price: $70.00 USD
 - [Woodinville Whiskey rocker](https://www.glassybaby.com/products/r-one-of-a-kindness): r-one of a kindness
-  Updated: 2026-12-19T18:28:45Z
+  Updated: 2026-12-23T23:51:08Z
   Vendor: glassybaby
   Product Type: rocker
   Availability: Available
   Price: $90.00 USD
 - [melchior | transparent glass candle holder | glassybaby](https://www.glassybaby.com/products/melchior): melchior is a transparent glass candle holder. enjoy the glow with included tea light.
-  Updated: 2026-11-12T05:39:46Z
+  Updated: 2026-12-27T06:37:12Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/melchior-votive-pdp.jpg?v=1623350639
   Price: $124.00 USD
 - [survivor | textured blue hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/survivor): survivor is a hand-made glass candle holder designed for every kind of survivor. when you live for something beyond yourself, each moment is a gift.
-  Updated: 2026-12-22T00:16:29Z
+  Updated: 2026-12-29T23:26:50Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -1411,7 +1474,7 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/humble_beauty_1.jpg?v=1763441255
   Price: $110.00 USD
 - [snowglobe | clear & white glass votive | glassybaby](https://www.glassybaby.com/products/snowglobe): snowglobe is a clear and white hand-blown glass votive candle holder, made in the USA. A wintry Christmas gift and holiday accent.
-  Updated: 2026-12-22T00:08:56Z
+  Updated: 2026-12-29T22:14:54Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -1425,14 +1488,14 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/glass-sipper-main-02.jpg?v=1627594476
   Price: $275.00 USD
 - [living color | colorful hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/living-color): 'living color' is a hand-blown glass votive candle holder with swirling colors. Shop our unique glass gift that gives back to provide hope and healing to those in need.
-  Updated: 2026-12-22T00:18:34Z
+  Updated: 2026-12-29T21:59:15Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/livingcolor-beauty1.jpg?v=1744645085
   Price: $90.00 USD
 - [evensong | green & blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/evensong): evensong is a green and blue hand-blown glass candle holder that features a red flame with tea light candle. 100% made in the usa.
-  Updated: 2026-12-22T00:14:42Z
+  Updated: 2026-12-30T00:12:05Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -1446,28 +1509,28 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/bepatient_1-v2.jpg?v=1634078439
   Price: $70.00 USD
 - [diamond in the rough | pink textured glass candle holder | glassybaby](https://www.glassybaby.com/products/diamond-in-the-rough): 'diamond in the rough' is a transparent light pink hand-blown glass votive candle holder. This luxury glass-blown candle holder is the perfect pop of pink, and the perfect gift for him or her.
-  Updated: 2026-12-16T22:59:35Z
+  Updated: 2026-12-25T18:29:46Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/diamondintherough_beauty02.jpg?v=1744662332
   Price: $90.00 USD
 - [hide & seek | neutral hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/hide-seek): hide & seek is a hand-blown neutral-toned glass candle holder. this glass candle holder shows a red flame with a tea light burning inside.
-  Updated: 2026-12-20T20:48:26Z
+  Updated: 2026-12-28T07:00:42Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/hide-and-seek_beauty3.jpg?v=1744647452
   Price: $70.00 USD
 - [true love | pink hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/true-love): true love is a transparent pink hand-blown glass votive candle holder, made in the USA. A romantic anniversary, wedding, or Valentine's Day gift.
-  Updated: 2026-12-22T00:18:35Z
+  Updated: 2026-12-29T22:43:45Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/truelove_beauty3.jpg?v=1744650679
   Price: $70.00 USD
 - [warm & fuzzy | cream and brown hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/warm-fuzzy): warm & fuzzy is a cream and brown hand-blown glass candle holder. this candle holder presents a radiant peace and white glow when a candle is lit.
-  Updated: 2026-12-20T20:48:26Z
+  Updated: 2026-12-29T21:27:02Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -1488,14 +1551,14 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/gb_book-vol-1.png?v=1706223584
   Price: $50.00 USD
 - [naughty & nice set | red & white votive set | glassybaby](https://www.glassybaby.com/products/naughty-nice): naughty & nice set is a set of red and white hand-blown glass votive candle holders, made in the USA. A playful Christmas gift set.
-  Updated: 2026-12-21T18:18:16Z
+  Updated: 2026-12-29T22:15:35Z
   Vendor: glassybaby
   Product Type: set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/naughtynice_beauty1.jpg?v=1753114046
   Price: $140.00 USD
 - [quietude | white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/quietude): quietude is a hand-blown creamy white glass candle holder. this candle holder reveals gorgeous transparent shades of white with included tea light candle.
-  Updated: 2026-12-21T22:13:49Z
+  Updated: 2026-12-29T22:12:54Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -1526,55 +1589,55 @@
   Availability: Available
   Price: $750.00 USD
 - [felt bag](https://www.glassybaby.com/products/felt-bag): felt bag
-  Updated: 2026-12-11T18:50:00Z
+  Updated: 2026-12-29T19:24:33Z
   Vendor: glassybaby
   Product Type: accessories
   Availability: Available
   Price: $8.00 USD
 - [nuzzle | light gray glass candle holder | glassybaby](https://www.glassybaby.com/products/nuzzle): nuzzle is an opaque, light gray hand-blown glass candle holder that is a unique glass gift crafted to honor our four-legged friends.
-  Updated: 2026-12-20T20:38:15Z
+  Updated: 2026-12-29T22:59:12Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/nuzzle_penny_beauty.jpg?v=1752609018
   Price: $70.00 USD
 - [healing light | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/healing-light): healing light is a translucent blue hand-blown glass candle holder. crafted to help you heal.
-  Updated: 2026-12-22T00:16:30Z
+  Updated: 2026-12-29T19:16:56Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/healing_light_WEB_1.jpg?v=1795117390
   Price: $70.00 USD
 - [gentle wings set | hand-blown glass candle holder set | glassybaby](https://www.glassybaby.com/products/gentle-wings): comfort and angel make up this beautiful set, crafted to help you heal. two hand-blown glass candle holders that showcase soft, comforting hues. made in the pacific northwest.
-  Updated: 2026-12-20T19:37:55Z
+  Updated: 2026-12-28T19:00:45Z
   Vendor: glassybaby
   Product Type: set
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/gentlewings-beauty2.jpg?v=1744747828
   Price: $140.00 USD
 - [looking up | teal blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/looking-up): looking up is a hand-made teal blue glass candle holder that can highlight any room. this candle holder displays beautiful teal blue and green hues.
-  Updated: 2026-12-12T22:11:49Z
+  Updated: 2026-12-29T20:38:51Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/lookingup-beautyshot-1.jpg?v=1632432755
   Price: $70.00 USD
 - [over the river | brown & cream glass votive | glassybaby](https://www.glassybaby.com/products/over-the-river): over the river is a brown and cream hand-blown glass votive candle holder, made in the USA. A Thanksgiving and holiday gift for family gatherings.
-  Updated: 2026-12-21T22:25:36Z
+  Updated: 2026-12-29T22:55:24Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/overtheriver-beauty2.jpg?v=1759146979
   Price: $90.00 USD
 - [boho | olive green hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/boho): boho is a olive green glass candle holder that can light the deepest depths of a soul. this beautiful votive holder has a heavenly glow.
-  Updated: 2026-12-22T00:16:59Z
+  Updated: 2026-12-29T21:32:18Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/boho-beauty2.jpg?v=1744342079
   Price: $90.00 USD
 - [through the woods | green & white glass votive | glassybaby](https://www.glassybaby.com/products/through-the-woods): through the woods is a green and white hand-blown glass votive candle holder, made in the USA. A holiday thank-you gift and wintry accent.
-  Updated: 2026-12-21T23:58:15Z
+  Updated: 2026-12-29T23:52:15Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -1587,7 +1650,7 @@
   Availability: Available
   Price: $0.00 USD
 - [above the clouds again | hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/above-the-clouds-again): above the clouds is a deep grey and white textured hand-blown glass candle holder. every purchase donates toward our glassybaby foundation.
-  Updated: 2026-12-21T23:18:10Z
+  Updated: 2026-12-30T00:07:35Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -1608,7 +1671,7 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/triskelion_422477f7-7c66-443f-93b1-9a97081dd7d7.png?v=1634690201
   Price: $12.00 USD
 - [t-one of a kindness | hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/t-one-of-a-kindness): each one of a kindness is unique, no two are alike. please note there are a limited amount and they are final . some small black marks that are naturally occurring from the frit making process are scattered throughout this piece.
-  Updated: 2026-12-21T21:59:05Z
+  Updated: 2026-12-29T22:48:19Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -1628,7 +1691,7 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/baby_stand_7d5e27c3-2c64-40d5-a8e9-e0f08c69aaf9.png?v=1635373624
   Price: $60.00 USD
 - [baby stand | clear round acrylic candle holder stand | glassybaby](https://www.glassybaby.com/products/baby-stand-round): the acrylic round candle holder baby stand lets you display one glassybaby votive. elevate your favorite glassybaby in your collection with our mini stand here.
-  Updated: 2026-12-07T18:16:00Z
+  Updated: 2026-12-22T20:16:20Z
   Vendor: glassybaby
   Product Type: acrylic stand
   Availability: Available
@@ -1641,14 +1704,14 @@
   Availability: Available
   Price: $45.00 USD
 - [evenstar |  pink and gold hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/evenstar): evenstar is a hand-made pink and gold glitter glass candle holder that can highlight any room. this candle holder is a unique gift that will last forever.
-  Updated: 2026-12-17T20:19:31Z
+  Updated: 2026-12-28T23:49:03Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/evenstar-main.png?v=1636577360
   Price: $90.00 USD
 - [beyond the stars | multicolor glass votive | glassybaby](https://www.glassybaby.com/products/beyond-the-stars): beyond the stars is a multicolor hand-blown glass votive candle holder, made in the USA. A comforting sympathy and remembrance gift for someone who is missed.
-  Updated: 2026-12-21T20:17:51Z
+  Updated: 2026-12-30T00:21:24Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -1662,33 +1725,26 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/triskelion_6_6989a33a-8952-426d-ba8f-a797e1b02dc8.png?v=1637776738
   Price: $10.00 USD
 - [north star | green hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/north-star): north star is a green hand-blown glass votive candle holder, made in the USA. A guiding-light gift for graduations and the holidays.
-  Updated: 2026-12-21T18:28:15Z
+  Updated: 2026-12-29T23:05:10Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/north_star_WEB_1.jpg?v=1794434602
   Price: $90.00 USD
 - [allure | deep brown hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/allure): allure is a hand-made deep brown with gold and yellow luster inside. this luxury hand-blown glass candle holder is the perfect gift for him or her.
-  Updated: 2026-12-17T23:30:35Z
+  Updated: 2026-12-29T22:15:24Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/allure-beauty1.jpg?v=1763442610
   Price: $110.00 USD
 - [dawn star | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/dawn-star): dawn star is a blue hand-blown glass votive candle holder, made in the USA. A holiday, Hanukkah, or new year gift of hope and renewal.
-  Updated: 2026-12-21T23:45:40Z
+  Updated: 2026-12-30T00:18:45Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/dawn_star_beauty.jpg?v=1744741441
   Price: $90.00 USD
-- [c-one of a kindness](https://www.glassybaby.com/products/c-one-of-a-kindness): c-one of a kindness
-  Updated: 2026-12-16T20:16:46Z
-  Vendor: glassybaby
-  Product Type: core
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/v-one-of-a-kindness--beauty1.jpg?v=1688158370
-  Price: $70.00 USD
 - [seconds - treasure](https://www.glassybaby.com/products/seconds-glimmers)
   Updated: 2026-10-29T17:01:07Z
   Vendor: glassybaby
@@ -1714,28 +1770,28 @@
   Availability: Available
   Price: $70.00 USD
 - [eye of the storm |  multi-color hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/eye-of-the-storm): eye of the storm is a hand-made multi colored glass candle holder thats made from a custom group of colors we created. eye of the storm will bring bright colors to any room. this candle holder is a unique gift that will last forever.
-  Updated: 2026-12-19T21:14:03Z
+  Updated: 2026-12-29T20:17:06Z
   Vendor: glassybaby
   Product Type: Lavish
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/eye_of_the_storm.png?v=1785029817
   Price: $200.00 USD
 - [chocolate covered cherry | brown glass votive | glassybaby](https://www.glassybaby.com/products/chocolate-covered-cherry): chocolate covered cherry is a chocolate brown hand-blown glass votive candle holder, made in the USA. A sweet Valentine's Day or birthday gift.
-  Updated: 2026-12-20T22:02:10Z
+  Updated: 2026-12-27T14:45:59Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/chocolate_covered_cherry_beauty3.jpg?v=1770736888
   Price: $70.00 USD
 - [tiara | amber textured hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/tiara): tiara is an amber hand-blown glass candle holder with a unique bubble pattern that spreads across the entire glass. this luxury glass-blown candle holder is the perfect gift for him or her.
-  Updated: 2026-12-22T00:17:01Z
+  Updated: 2026-12-29T22:15:24Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/tiara_beauty3.jpg?v=1761099703
   Price: $90.00 USD
 - [magnetic | teal and white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/magnetic): magnetic is a hand-blown glass candle holder with a beautiful teal and white pattern. the beautiful contrast in colors is sure to be the perfect accent to any room.
-  Updated: 2026-12-21T06:03:31Z
+  Updated: 2026-12-29T20:21:25Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -1761,14 +1817,14 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/keepcool-beauty1.jpg?v=1748867986
   Price: $70.00 USD
 - [intuition | multicolor hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/intuition): intuition is an aqua, pink, yellow and white hand-blown glass votive candle holder, made in the USA. A spring, birthday, or Mother's Day gift.
-  Updated: 2026-12-18T01:49:13Z
+  Updated: 2026-12-29T00:27:24Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/intuition_beauty5.jpg?v=1772677248
   Price: $90.00 USD
 - [d-one of a kindness](https://www.glassybaby.com/products/one-of-a-kindness-1): each glassybaby drinker is a handblown drinking glass made in the usa. drinkers hold up to 12 oz. of liquid and stand around 3.25” tall.
-  Updated: 2026-12-21T22:09:05Z
+  Updated: 2026-12-28T22:15:05Z
   Vendor: glassybaby
   Product Type: drinker
   Availability: Available
@@ -1815,14 +1871,14 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/the_wise_ones_beauty1.jpg?v=1764705688
   Price: $372.00 USD
 - [blessing | aqua hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/blessing): blessing is a soft aqua hand-blown glass votive candle holder, made in the USA. A meaningful wedding gift to celebrate love and new beginnings.
-  Updated: 2026-12-21T22:16:19Z
+  Updated: 2026-12-30T00:16:49Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/blessing-beauty1.jpg?v=1744311063
   Price: $90.00 USD
 - [acrylic christmas tree | clear acrylic candle-holder glassybaby tree | glassybaby](https://www.glassybaby.com/products/small-acrylic-christmas-tree): this 100% acrylic christmas tree is made exclusively and assembled in redmond, wa, and holds 16 of your favorite holiday glassybaby. perfect for your living room, dining area and more. weighs 30 lbs, glassybaby sold separately.
-  Updated: 2026-12-21T20:17:52Z
+  Updated: 2026-12-29T21:46:20Z
   Vendor: glassybaby
   Product Type: acrylic stand
   Availability: Available
@@ -1855,7 +1911,7 @@
   Availability: Available
   Price: $90.00 USD
 - [become one set | hand-blown glass candle holder set | glassybaby](https://www.glassybaby.com/products/become-one): the 'become one' set includes an 'embrace' and 'yes' glassybaby, two beautiful glass-blown votive candle holders that are made here in Seattle and in Montana.
-  Updated: 2026-12-21T16:18:06Z
+  Updated: 2026-12-27T06:37:11Z
   Vendor: glassybaby
   Product Type: set
   Availability: Available
@@ -1876,14 +1932,14 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/canvastote_WEB_livingston_1.jpg?v=1796859636
   Price: $48.00 USD
 - [true self | teal hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/true-self): 'true self' is a teal hand-blown glass votive candle holder which takes on a subtle transparency when lit with a tealight. The perfect gift to commemorate our true selves.
-  Updated: 2026-12-20T19:28:46Z
+  Updated: 2026-12-29T23:33:15Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/ture_self_beauty4.jpg?v=1744311658
   Price: $70.00 USD
 - [deep breath | grey hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/deep-breath): deep breath is an earthy gray brown hand-blown glass votive candle holder, that glows with warm light when lit.
-  Updated: 2026-12-19T17:37:01Z
+  Updated: 2026-12-27T22:15:10Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -1896,14 +1952,21 @@
   Availability: Available
   Price: $50.00 USD
 - [stay gold | gold & brown glass votive | glassybaby](https://www.glassybaby.com/products/stay-gold): stay gold is a metallic gold and brown hand-blown glass votive candle holder, made in the USA. A best- anniversary and holiday gift.
-  Updated: 2026-12-22T00:17:01Z
+  Updated: 2026-12-29T21:37:37Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/staygold-beauty1.jpg?v=1744645077
   Price: $90.00 USD
+- [turbulence | grey & white mottled hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/turbulence): turbulence is a hand-blown glass candle holder with beautiful grey and blue tones that would perfectly complement any fall or halloween home decor at home.
+  Updated: 2026-12-29T08:13:11Z
+  Vendor: glassybaby
+  Product Type: Treasure
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/turbulence_WEB_lit.jpg?v=1793052874
+  Price: $90.00 USD
 - [for keeps | pewter & white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/for-keeps): 'for keeps' glassybaby is a pewter and white hand-blown glass votive candle holder that has a beautiful shimmer. Show someone they are for keeps by gifting them this one-of-a-kind piece of art.
-  Updated: 2026-12-16T20:18:12Z
+  Updated: 2026-12-27T06:49:16Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -1929,13 +1992,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/gb_book-vol-3.png?v=1706223533
   Price: $50.00 USD
-- [glassybaby menorah | acrylic 9 well menorah glassybaby stand | glassybaby](https://www.glassybaby.com/products/glassybaby-menorah): our glassybaby menorah includes the acrylic baby train™ - 9 well and round acrylic baby stand. it is the perfect holiday addition for any tablescape or living room decor. dimensions: 35 l X 3.5 w X 2 h
-  Updated: 2026-12-09T22:09:34Z
-  Vendor: glassybaby
-  Product Type: acrylic stand
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/glassybaby-menorah1_a50f1bd0-d47b-4dd0-98fc-d00361be3c25.jpg?v=1720728013
-  Price: $400.00 USD
 - [glassybaby book, set](https://www.glassybaby.com/products/glassybaby-book-set): the glassybaby volume book set are bright and colorful coffee table book additions to your living space. the books include 374 poems and glass blown candle holders that have been made between 2010 and 2022.
   Updated: 2026-12-16T20:18:16Z
   Vendor: glassybaby
@@ -1944,7 +2000,7 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/glassybaby-book-set-2.png?v=1667929725
   Price: $125.00 USD
 - [magnificent | green & white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/magnificent): magnificent is a beautiful green & white hand-blown glass candle holder. this beautiful shimmering green votive makes the perfect gift for him or her.
-  Updated: 2026-12-21T22:05:50Z
+  Updated: 2026-12-29T23:27:17Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
@@ -1957,49 +2013,56 @@
   Availability: Available
   Price: $40.00 USD
 - [doe, a deer | brown & white glass votive | glassybaby](https://www.glassybaby.com/products/doe-a-deer): doe, a deer is a brown, white and clear hand-blown glass votive candle holder, made in the USA. A gentle Christmas gift and woodland holiday accent.
-  Updated: 2026-12-22T00:16:46Z
+  Updated: 2026-12-30T00:16:43Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/doe_a_deer_WEB_1.jpg?v=1794428294
   Price: $90.00 USD
 - [fruitcake | red & green hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/fruitcake): fruitcake is a red, green and white hand-blown glass votive candle holder, made in the USA. A festive Christmas gift with a sense of humor.
-  Updated: 2026-12-21T23:22:54Z
+  Updated: 2026-12-29T20:17:20Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/fruitcake_WEB_1.jpg?v=1794343130
   Price: $90.00 USD
 - [sugar plum fairy | hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/sugar-plum-fairy): sugar plum fairy is a red, green and white hand-blown glass votive candle holder, made in the USA. A whimsical Christmas gift for hosts and loved ones.
-  Updated: 2026-12-21T23:30:59Z
+  Updated: 2026-12-29T22:15:41Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/sugar_plum_fairy_beauty_1.jpg?v=1753114006
   Price: $90.00 USD
 - [hibernate | smoky hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/hibernate): glassybaby hibernate is a black glass-blown candle holder, perfect addition to your home decor.
-  Updated: 2026-12-21T19:47:28Z
+  Updated: 2026-12-29T22:15:35Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/hibernate-triskelion.png?v=1668556417
   Price: $90.00 USD
+- [so much fun | multi-color hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/so-much-fun): 'so much fun' is a glassybaby with a cream base and colorful hues of pink, purple, green and yellow, that are hand-blown in Seattle and Montana. Every luxury glass-blown glass votive candle holder gives back to non-profits.
+  Updated: 2026-12-29T16:28:56Z
+  Vendor: glassybaby
+  Product Type: Treasure
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/somuchfun-beauty1.jpg?v=1744662404
+  Price: $90.00 USD
 - [bambi | brown & white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/bambi): bambi is a hand-blown white glass votive with a beautiful strip of a soft tan color. every glass-blown votive gives back.
-  Updated: 2026-12-22T00:15:24Z
+  Updated: 2026-12-29T22:13:05Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/bambi-beauty1.jpg?v=1676844130
   Price: $70.00 USD
 - [tenderness | light purple pink hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/tenderness): 'tenderness' is a beautiful cross between purple and pink. It adds the perfect soft touch of color to any room.
-  Updated: 2026-12-18T15:50:25Z
+  Updated: 2026-12-29T22:15:35Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/tenderness_beauty3.jpg?v=1770737115
   Price: $70.00 USD
 - [I see you | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/i-see-you): I see you is a blue and aqua hand-blown glass votive candle holder, made in the USA. A thank-you or encouragement gift for someone who deserves to be seen.
-  Updated: 2026-12-21T22:55:16Z
+  Updated: 2026-12-29T22:15:41Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
@@ -2030,7 +2093,7 @@
   Availability: Available
   Price: $0.00 USD
 - [come together rocker | amber hand-blown lowball glass | glassybaby](https://www.glassybaby.com/products/come-together-rocker): come together rocker is a hand-made lowball glass that reminds us we're always better together. enjoy your beverage in our hand-blown drinkware.
-  Updated: 2026-12-20T02:14:15Z
+  Updated: 2026-12-23T20:23:39Z
   Vendor: glassybaby
   Product Type: rocker
   Availability: Available
@@ -2042,33 +2105,40 @@
     Availability: Not Available
     Price: $75.00 USD
 - [come together | amber hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/come-together): come together is a hand-made amber glass votive. when lit, this glass candle holder unveils beautiful shades of yellow and amber. this luxury glass-blown candle holder is the perfect gift for him or her.
-  Updated: 2026-12-21T22:35:41Z
+  Updated: 2026-12-23T21:01:00Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/cometogether-beauty1.jpg?v=1677766945
   Price: $70.00 USD
+- [beach house | blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/beach-house): beach house is a hand-blown deep blue glass candle holder. this candle holder is a double overlay, meaning two colors are layered on top of each other to create a beautiful depth of color.
+  Updated: 2026-12-28T22:16:30Z
+  Vendor: glassybaby
+  Product Type: exotic
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/beachhouse-beauty_2.jpg?v=1678997649
+  Price: $124.00 USD
 - [lady | textured purple hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/lady): 'lady' is a beautiful hand-blown glass votive with a bubble pattern in purple. It offers a sophisticated ambiance to any room, the perfect gift for any lady in your life.
-  Updated: 2026-12-21T22:14:19Z
+  Updated: 2026-12-30T00:17:20Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/lady_beauty4.jpg?v=1744658122
   Price: $90.00 USD
 - [prima | pink marbled hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/prima): 'prima' is a beautiful marbled pink, green & white hand-blown glass votive candle holder that adds a graceful glow to any space.
-  Updated: 2026-12-16T22:59:34Z
+  Updated: 2026-12-29T20:08:36Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/prima-beauty1.jpg?v=1744739483
   Price: $90.00 USD
-- [lemonade | yellow hand-blown drinking glass | glassybaby](https://www.glassybaby.com/products/lemonade): this beautiful two-toned yellow drinking glass provides multiple perspectives on the same beverage. adding an element of surprise to every sip.
-  Updated: 2026-12-21T21:17:45Z
+- [pirouette | pink striped hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/pirouette): pirouette is a beautiful multi-colored hand-blown glass candle holder. it's beautiful ribbons of pink, white and bright green twist beautifully to create this one-of-a-kind glassybaby.
+  Updated: 2026-12-29T23:50:26Z
   Vendor: glassybaby
-  Product Type: drinker
+  Product Type: Treasure
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/lemonade_main_1302b962-6f5d-4bc0-b33c-fbbdc49fbcfe.png?v=1729624994
-  Price: $75.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/products/pirouette_prima-beauty2.jpg?v=1744739471
+  Price: $90.00 USD
 - [dark and stormy | white & blue hand-blown drinking glass | glassybaby](https://www.glassybaby.com/products/dark-and-stormy): a swirling mix of dark blue and white creates this beautiful hand-blown drinking glass. elevate any moment by sipping your beverage out of this one-of-a-kind glass.
   Updated: 2026-12-18T23:03:11Z
   Vendor: glassybaby
@@ -2077,14 +2147,14 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/darkandstormy-beauty1.jpg?v=1767813043
   Price: $75.00 USD
 - [good choice | blue & aqua glass votive | glassybaby](https://www.glassybaby.com/products/good-choice): good choice is a blue and aqua hand-blown glass votive candle holder, made in the USA. A wedding, anniversary, or housewarming gift.
-  Updated: 2026-12-22T00:16:54Z
+  Updated: 2026-12-28T21:35:36Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/good_choice_beauty.jpg?v=1744305684
   Price: $90.00 USD
 - [propose a toast | deep brown hand-blown drinking glass | glassybaby](https://www.glassybaby.com/products/propose-a-toast): a beautiful deep brown hand-blown drinking glass. the perfect gift to make new memories and propose a toast to dads and grads this season.
-  Updated: 2026-12-17T18:14:50Z
+  Updated: 2026-12-29T18:14:50Z
   Vendor: glassybaby
   Product Type: drinker
   Availability: Available
@@ -2097,85 +2167,92 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/newmemories_main2.png?v=1685628380
   Price: $75.00 USD
+- [pride | rainbow hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/pride-1): this limited edition glassybaby uses very advanced techniques in a multiple step process. to create this our artists must first craft a custom murrini color bar using multiple colors of the rainbow, each encased in clear glass to preserve the vibrancy of each hue. the wrap will stretch differently according to each artisans application. this glassybaby is truly a unique work of art and no two are alike. due to the advanced process, we have only made a limited quantity.
+  Updated: 2026-12-29T18:56:17Z
+  Vendor: glassybaby
+  Product Type: Lavish
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/pride-4.gif?v=1686167792
+  Price: $275.00 USD
 - [maverick | white and red hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/maverick): maverick is a beautiful white and red patterned hand-blown glass candle holder. a perfect addition to any fourth of july celebration
-  Updated: 2026-12-13T23:08:51Z
+  Updated: 2026-12-29T08:13:59Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/maverick-beauty2.jpg?v=1747833976
   Price: $90.00 USD
 - [free bird | blue and white hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/free-bird): free bird is a beautiful blue and white patterned hand-blown glass candle holder. a perfect addition to any fourth of july celebration
-  Updated: 2026-11-18T04:14:24Z
+  Updated: 2026-12-28T13:42:29Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/freebird-beauty2.jpg?v=1747833946
   Price: $90.00 USD
 - [coming home | dark blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/coming-home): a beautiful deep blue hand-blown glass candle holder. the perfect way to celebrate coming home to your loved ones.
-  Updated: 2026-12-21T08:57:41Z
+  Updated: 2026-12-27T06:09:02Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/cominghome-beauty1.jpg?v=1748877330
   Price: $70.00 USD
 - [in real life | purple swirled hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/in-real-life): a beautiful swirling pattern of purple comes to life in every in real life hand-blown glass candle holder.
-  Updated: 2026-12-21T22:46:56Z
+  Updated: 2026-12-30T00:16:57Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/inreallife-beauty2.jpg?v=1744650656
   Price: $110.00 USD
 - [heartshine | red hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/heartshine): heartshine is a red hand-blown glass votive candle holder, made in the USA. A gift of love for Valentine's Day, the holidays, or birthdays.
-  Updated: 2026-12-21T23:11:24Z
+  Updated: 2026-12-29T06:47:49Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/heartshine-beauty2.jpg?v=1753113806
   Price: $90.00 USD
 - [wintergreen | green & white glass votive | glassybaby](https://www.glassybaby.com/products/wintergreen): wintergreen is a green and white hand-blown glass votive candle holder, made in the USA. A wintry holiday gift of comfort and renewal.
-  Updated: 2026-12-19T22:46:54Z
+  Updated: 2026-12-29T20:17:56Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/wintergreen_beauty_1.jpg?v=1753115191
   Price: $110.00 USD
 - [tote - 4 pack | glass candle holder and drinker carrier | glassybaby](https://www.glassybaby.com/products/tote-4-pack): tote - 4 pack is a carrier that allows you to carry up to 4 glass candle holders or drinking glasses at once.
-  Updated: 2026-12-06T17:25:41Z
+  Updated: 2026-12-22T18:31:21Z
   Vendor: glassybaby
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/gb_tote-4packproductshot.png?v=1701321820
   Price: $25.00 USD
 - [off the leash | translucent mossy green glass candle holder | glassybaby](https://www.glassybaby.com/products/off-the-leash): for too long, it’s been come, sit, down, stay... be calm and quiet while you wait. but now, the sun is out, the grass is green - it’s time to zoom and wag and sniff and leap and play in freedom, off leash.
-  Updated: 2026-12-19T00:18:24Z
+  Updated: 2026-12-28T22:16:09Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/offtheleash-beauty2.jpg?v=1752608995
   Price: $70.00 USD
 - [castle in the sky | dark grey hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/castle-in-the-sky): castle in the sky is a grey hand-blown glass candle-holder that sparks magic in any room.
-  Updated: 2026-12-19T17:24:55Z
+  Updated: 2026-12-26T02:06:10Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/catleinthesky-beauty1.jpg?v=1691676443
   Price: $70.00 USD
 - [haunted | black double overlay hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/haunted): a deep black color on the outside with a stark white inside creates a beautiful depth of color in this hand-blown glass candle holder.
-  Updated: 2026-12-19T17:24:56Z
+  Updated: 2026-12-27T06:31:11Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/haunted-beauty2_9e74d29e-3b26-4b55-9084-d17b95d29228.jpg?v=1757275491
   Price: $124.00 USD
 - [in the moment  | soft blue hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/in-the-moment): give this hand-blown glass gift to someone special in the moment. beautiful blue hues light up a room when a tea candle is added, revealing a subtle double overlay finish on the inside.
-  Updated: 2026-12-21T19:38:50Z
+  Updated: 2026-12-29T20:46:42Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/in_the_moment_beauty_4.jpg?v=1773631491
   Price: $90.00 USD
 - [good winter | white hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/good-winter): good winter is a white hand-blown glass votive candle holder, made in the USA. A wintry holiday gift and seasonal home accent.
-  Updated: 2026-12-21T21:32:54Z
+  Updated: 2026-12-29T22:25:49Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
@@ -2188,29 +2265,29 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/makingwaves-beauty1.jpg?v=1748867453
   Price: $90.00 USD
-- [wavelength | sandy grey hand-blown glass candle holder with metallic wrap | glassybaby](https://www.glassybaby.com/products/wavelength): a beautiful sandy grey hand-blown glass candle holder with a metallic wrap. the perfect way to commemorate the people on your wavelength.
-  Updated: 2026-12-20T22:47:31Z
-  Vendor: glassybaby
-  Product Type: exotic
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/wavelength-beauty1.jpg?v=1763442707
-  Price: $110.00 USD
 - [granny smith | green hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/granny-smith): granny smith is an apple green hand-blown glass votive candle holder, made in the USA. A fall, Thanksgiving, or teacher thank-you gift.
-  Updated: 2026-12-22T00:15:28Z
+  Updated: 2026-12-30T00:13:39Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/grannysmith-beauty1_068cb3fb-3633-4426-b183-d87efa3237c3.jpg?v=1757274234
   Price: $124.00 USD
 - [red delicious | red hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/red-delicious): red delicious is an apple red hand-blown glass votive candle holder, made in the USA. A fall, Thanksgiving, or teacher thank-you gift.
-  Updated: 2026-12-19T06:13:49Z
+  Updated: 2026-12-29T22:26:56Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/reddelicious-beauty1.jpg?v=1757274225
   Price: $124.00 USD
+- [pursuit | white hand-blown drinking glass | glassybaby](https://www.glassybaby.com/products/pursuit): Each glassybaby drinker is a handblown drinking glass made in the usa. Drinkers hold up to 12 oz. of liquid and stand around 3.25” tall. Drinkers should be hand-washed only and are not suitable for extra hot drinks.
+  Updated: 2026-12-29T04:11:23Z
+  Vendor: glassybaby
+  Product Type: drinker
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/IMG_6040_c8dd0c64-9d3e-456a-af1c-fe4eb355f750.png?v=1728668558
+  Price: $75.00 USD
 - [patience | indigo hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/patience): it will make peace. it will heal wounds. and when mixed with work, it rewards us beyond what we deserve. oh, if only life didn’t take so long to teach us patience.
-  Updated: 2026-12-16T04:59:37Z
+  Updated: 2026-12-26T22:53:32Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
@@ -2259,42 +2336,42 @@
   Availability: Available
   Price: $0.00 USD
 - [ice cream | pink & gold hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/ice-cream): a sherbet pink hand-blown glass candle holder topped in a decadent gold frit. a delicious gift to receive, who doesn't love ice cream?
-  Updated: 2026-12-05T05:40:26Z
+  Updated: 2026-12-29T18:15:20Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/ice_cream_beauty_5.jpg?v=1748867965
   Price: $90.00 USD
 - [red holly | crimson hand-blown glass candle holder etched with holly | glassybaby](https://www.glassybaby.com/products/red-holly): a deep crimson hand-blown glass candle holder with an etched holly leaf. the perfect addition to any holiday gathering.
-  Updated: 2026-12-21T21:57:06Z
+  Updated: 2026-12-28T22:24:50Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/gb_hollyproductshot.png?v=1701893570
   Price: $90.00 USD
 - [red ribbon | red & white glass votive | glassybaby](https://www.glassybaby.com/products/red-ribbon): red ribbon is a red, white and clear hand-blown glass votive candle holder, made in the USA. A holiday thank-you gift for hosts, teachers, and friends.
-  Updated: 2026-12-22T00:10:24Z
+  Updated: 2026-12-29T21:32:18Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/redribbon-beauty1.jpg?v=1761072162
   Price: $110.00 USD
 - [gold leaf | gold leaf hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/goldleaf): Introducing the first glassybaby to ever feature genuine gold leaf, crafted by the legendary Giusto Manetti workshop in Florence, Italy. Only 300 of these precious pieces have been made.
-  Updated: 2026-11-01T18:40:55Z
+  Updated: 2026-12-29T22:16:15Z
   Vendor: glassybaby
   Product Type: Lavish
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/goldleaf_beauty2.jpg?v=1763442133
   Price: $300.00 USD
 - [paradise | multicolor hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/paradise): paradise is an aqua, pink and yellow hand-blown glass votive candle holder, made in the USA. A housewarming or thinking-of-you gift with tropical color.
-  Updated: 2026-12-20T20:13:55Z
+  Updated: 2026-12-26T14:47:31Z
   Vendor: glassybaby
   Product Type: Lavish
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/paradise-beauty1_4bc11e5e-8ea0-47a8-8a5c-ce05d8186365.jpg?v=1763442179
   Price: $275.00 USD
 - [fabulous | shimmering layered pink hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/fabulous): 'fabulous' is a shimmering pink layered and textured votive. The prefect hand-made gift for a fabulous friend.
-  Updated: 2026-12-21T20:48:02Z
+  Updated: 2026-12-28T22:16:44Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
@@ -2314,28 +2391,21 @@
   Availability: Available
   Price: $124.00 USD
 - [heavenly | blue & green hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/heavenly): heavenly is an opaque blue, green and white hand-blown glass votive candle holder, made in the USA. A comforting sympathy and remembrance gift.
-  Updated: 2026-12-22T00:17:34Z
+  Updated: 2026-12-29T22:55:29Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/heavenly_beauty.jpg?v=1744343248
   Price: $110.00 USD
 - [playdate | light blue with chartreuse stripe hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/playdate): when we were kids, we had to ask. now, our hours are our own, and we should give ourselves permission to go for a play date together.
-  Updated: 2026-12-20T18:55:36Z
+  Updated: 2026-12-29T22:43:44Z
   Vendor: glassybaby
   Product Type: core
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/play_date_beauty_5.jpg?v=1752782947
   Price: $70.00 USD
-- [lucky green](https://www.glassybaby.com/products/lucky-green): Each glassybaby drinker is a handblown drinking glass made in the usa. Drinkers hold up to 12 oz. of liquid and stand around 3.25” tall. Drinkers should be hand-washed only and are not suitable for extra hot drinks.
-  Updated: 2026-12-19T06:15:20Z
-  Vendor: glassybaby
-  Product Type: drinker
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/luckygreen.png?v=1709577600
-  Price: $75.00 USD
 - [forest walk](https://www.glassybaby.com/products/forest-walk): after a long time on the grind, we need softer light and curving lines. when we slow down to the speed of plants, our thoughts grow up like a healthy branch. let's go out for a forest walk, to help us remember that birds can talk.
-  Updated: 2026-12-21T20:41:06Z
+  Updated: 2026-12-27T00:23:18Z
   Vendor: glassybaby
   Product Type: exotic
   Availability: Available
@@ -2349,157 +2419,73 @@
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/exquisite_beauty1.jpg?v=1754283425
   Price: $124.00 USD
 - [water lilies | multicolor glass votive | glassybaby](https://www.glassybaby.com/products/water-lilies): water lilies is an opaque green, yellow and brown hand-blown glass votive candle holder, made in the USA. A spring, birthday, or thank-you gift.
-  Updated: 2026-12-22T00:17:26Z
+  Updated: 2026-12-30T00:17:07Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/waterlilies_beauty2.jpg?v=1771528880
   Price: $90.00 USD
 - [friday night | white blue green hand-blown candle holder | glassybaby](https://www.glassybaby.com/products/friday-night): Light up 'friday night', a lively green sprinkle atop a hand-blown glass votive candle holder.
-  Updated: 2026-12-09T18:56:55Z
+  Updated: 2026-12-29T22:16:00Z
   Vendor: glassybaby
   Product Type: Treasure
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/friday_night_beauty4.jpg?v=1747689691
   Price: $90.00 USD
-- [saturday | white red orange hand-blown glass candle holder | glassybaby](https://www.glassybaby.com/products/saturday): Feel all of the warmth and freedom 'saturday' has to offer, the warm and fiery topped hand-blown glass votive candle holder.
-  Updated: 2026-12-09T18:56:59Z
-  Vendor: glassybaby
-  Product Type: Treasure
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/saturday_beauty5.jpg?v=1747689636
-  Price: $90.00 USD
-- [nurture | pink & orange hand-blown glass votive | glassybaby](https://www.glassybaby.com/products/nurture): nurture is an opaque pink and orange hand-blown glass votive candle holder, made in the USA. A thank-you gift for caregivers, nurses, and nurturers.
-  Updated: 2026-12-21T22:42:51Z
-  Vendor: glassybaby
-  Product Type: core
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/nurture_WEB_1.jpg?v=1795117064
-  Price: $70.00 USD
-- [melody | white and soft blue hand-blown candle holder | glassybaby](https://www.glassybaby.com/products/melody): behind the scenes, somebody has to arrange all the little parts one after another, into harmony, to create the story where the melody can play, so our life stories can sing together as beautiful music.
-  Updated: 2026-11-29T14:26:11Z
-  Vendor: glassybaby
-  Product Type: exotic
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/melody_beauty1_2721363e-8c20-4bcf-9844-16fe01384206.jpg?v=1744304379
-  Price: $110.00 USD
-- [Rental Fee - Core](https://www.glassybaby.com/products/rental-fee-core): Rental Fee - Core $7.00 per $60.00 core glassybaby
-  Updated: 2026-12-10T20:37:08Z
-  Vendor: glassybaby
-  Product Type: rental
-  Availability: Available
-  Price: $7.00 USD
-- [Rental Fee - Treasure & Exotic](https://www.glassybaby.com/products/rental-fee-treasure): Rental Fee - Treasure & Exotic $10.00 per $90.00 Treasure glassybaby $10.00 per $125.00 Exotic glassybaby
-  Updated: 2026-12-08T17:53:36Z
-  Vendor: glassybaby
-  Product Type: rental
-  Availability: Available
-  Price: $10.00 USD
-- [Rental Fee - Cleaning](https://www.glassybaby.com/products/rental-fee-late-cleaning): Rental Fee - Cleaning
-  Updated: 2026-12-07T21:27:05Z
-  Vendor: glassybaby
-  Product Type: rental
-  Availability: Available
-  Price: $7.00 USD
-- [flourish | blue flower hand-blown candle holder | glassybaby](https://www.glassybaby.com/products/flourish): 'flourish' is adorned with blue murrini flowers. This hand-crafted glass votive candle holder is made in the USA by a team of skilled artisans.
-  Updated: 2026-12-21T19:27:18Z
-  Vendor: glassybaby
-  Product Type: Lavish
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/flourish_blue_beauty5.jpg?v=1778034714
-  Price: $300.00 USD
-- [places you'll go | multicolor glass votive | glassybaby](https://www.glassybaby.com/products/places-youll-go): places you'll go is a rainbow multicolor hand-blown glass votive candle holder, made in the USA. A graduation, retirement, or new baby gift for the road ahead.
-  Updated: 2026-12-21T20:59:41Z
-  Vendor: glassybaby
-  Product Type: Treasure
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/placesyoullgo-beauty3.jpg?v=1744311807
-  Price: $90.00 USD
-- [inner circle | translucent blue and white murrini hand-crafted glass candle holder | glassybaby](https://www.glassybaby.com/products/inner-circle): they say “love all, trust few.” I know all my secrets are safe with you,so you’re in my inner circle,because even thoughyou’re not always right,you always tell the truth.
-  Updated: 2026-12-21T22:29:39Z
-  Vendor: glassybaby
-  Product Type: Treasure
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/innercircle-beauty2.jpg?v=1763442576
-  Price: $90.00 USD
-- [fruit punch rocker | dark pink hand-blown lowball glass | glassybaby](https://www.glassybaby.com/products/fruit-punch-rocker-set): fruit punch rocker is a hand-made deep pink lowball glass that add the perfect pop of color to any table. enjoy your cocktail in our hand-blown drinkware.
-  Updated: 2026-12-19T01:13:04Z
-  Vendor: glassybaby
-  Product Type: rocker
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/fruit_punch_rocker_productshot_set.png?v=1779383512
-  - [Single](https://www.glassybaby.com/products/fruit-punch-rocker-set?variant=53892146069867)
-    Availability: Available
-    Price: $75.00 USD
-  - [Pair](https://www.glassybaby.com/products/fruit-punch-rocker-set?variant=53892146102635)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0533/6137/7475/files/fruit_punch_rocker_productshot_set.png?v=1779383512
-    Price: $140.00 USD
-- [petunia rocker| pink hand-blown lowball glass | glassybaby](https://www.glassybaby.com/products/petunia-rocker-set): petunia rocker is a hand-made pink lowball glasses that add the perfect pop of color to any table. enjoy your cocktail in our hand-blown drinkware.
-  Updated: 2026-10-29T17:02:14Z
-  Vendor: glassybaby
-  Product Type: rocker
-  Availability: Available
-  - [single](https://www.glassybaby.com/products/petunia-rocker-set?variant=53892917625195)
-    Availability: Available
-    Price: $75.00 USD
-  - [pair](https://www.glassybaby.com/products/petunia-rocker-set?variant=53892917657963)
-    Availability: Not Available
-    Price: $120.00 USD
-[List Continued](https://www.glassybaby.com/a/llms-agent/llms.txt?shop=glassybabytest.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3OTE0NzIwMDY3Nzc5LCJsYXN0X3ZhbHVlIjoiNzkxNDcyMDA2Nzc3OSJ9)
+[List Continued](https://www.glassybaby.com/a/llms-agent/llms.txt?shop=glassybabytest.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzQ4NTM5MDIzNTU1LCJsYXN0X3ZhbHVlIjoiNzc0ODUzOTAyMzU1NSJ9)
 
 ## Collections
 
 - [Candle Holders](https://www.glassybaby.com/collections/glassybaby): Shop hand-crafted glass candle holders and drinking glasses made in the USA that make the perfect gift for any occasion. Every glassybaby gives back.
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:10:06Z
   Total Products: 862
 - [Coming Back Soon](https://www.glassybaby.com/collections/coming-back-soon): these glassybaby favorites are currently being hand-blown by our artisans as we speak. view our coming back soon items here.
   Updated: 2026-12-17T12:36:53Z
   Total Products: 7
 - [Accessories](https://www.glassybaby.com/collections/accessories): Enhancing your one of a kindness experience.
-  Updated: 2026-12-21T12:24:35Z
+  Updated: 2026-12-29T12:10:01Z
   Total Products: 115
 - [Tealight Candles](https://www.glassybaby.com/collections/tea-light-candles-glassybaby): Our tealight candles pair perfectly with glass tealight candle holders and votive candle holders. Chemical-free tealight candles that burn safely in our hand-crafted glass candle holders.
-  Updated: 2026-12-21T12:26:52Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 20
 - [Luster](https://www.glassybaby.com/collections/luster): this group of glass votives has a gorgeous luster that is unmatched.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:53Z
   Total Products: 4
 - [Translucent](https://www.glassybaby.com/collections/translucent): our beautiful translucent candle holders and drinkers make for a great one-of-a-kind gift.
-  Updated: 2026-12-21T12:29:19Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 129
 - [Transparent](https://www.glassybaby.com/collections/transparent): our radiant transparent candle holders and drinkers are a one-of-a-kind treasure to enjoy for years to come.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 53
 - [opaque](https://www.glassybaby.com/collections/opaque): discover beautiful opaque glass candle holders in all colors.
-  Updated: 2026-12-21T12:28:03Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 218
 - [Glass Sipper](https://www.glassybaby.com/collections/glass-sipper): Shop hand-crafted glass carafes made in the USA.
-  Updated: 2026-11-10T12:21:08Z
+  Updated: 2026-12-26T12:07:09Z
   Total Products: 10
 - [shipping](https://www.glassybaby.com/collections/shipping)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 4
 - [Drinkers](https://www.glassybaby.com/collections/drinker): View our collection of hand-crafted drinking glasses in a variety of colors from glassybaby. Our blown glass drinkware is made in the USA.
-  Updated: 2026-12-21T12:28:06Z
-  Total Products: 83
+  Updated: 2026-12-29T12:09:56Z
+  Total Products: 85
 - [Rockers](https://www.glassybaby.com/collections/rocker): Shop our collection of low ball glasses that are hand-blown and individually crafted in the USA. Pair a tasteful old fashioned with our drinkware or gift as a gift to the host.
-  Updated: 2026-12-21T12:25:03Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 148
 - [Treasure](https://www.glassybaby.com/collections/treasure): Treasure colors are crafted metal frit, multiple colors or other glassblowing techniques to achieve a metallic shine.
-  Updated: 2026-12-21T15:54:37Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 307
 - [Fresh From The Oven](https://www.glassybaby.com/collections/new): Shop our selection that we just pulled out of the oven. These recently stocked hand-crafted glass candle holders and drinking glasses are made in the USA and make the perfect gift for any occasion. Every glassybaby gives back to non-profit organizations.
-  Updated: 2026-12-21T12:07:38Z
-  Total Products: 56
+  Updated: 2026-12-29T12:09:59Z
+  Total Products: 53
 - [Most Popular](https://www.glassybaby.com/collections/)
   Updated: 2026-10-27T19:20:39Z
   Total Products: 0
 - [Acrylic Stands](https://www.glassybaby.com/collections/acrylic-stands): the acrylic candle holder stands let you display hand-blown glassybaby candle holder votives. elevate your favorite glassybaby in your collection with our stands.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-25T12:10:16Z
   Total Products: 7
 - [Exotic](https://www.glassybaby.com/collections/exotic): Exotic colors can only be crafted by our highest-skilled glassblowers, using frit, double-overlay color techniques, custom color bars, and special molds to create unique patterns of color and light.
-  Updated: 2026-12-21T16:23:53Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 124
 - [Delayed Glassification](https://www.glassybaby.com/collections/delayed-glassification): In addition to the glass drop, you may order any glassybaby color from our  “delayed glassification” collection for yourself or as a gift. These glassybaby may take 3 to 14 business days to ship. One business day after you have made your online purchase, we will send a hand-written note with words of your choice to whomever will be patiently waiting for their glassybaby.
   Updated: 2026-11-01T12:20:09Z
@@ -2508,58 +2494,58 @@
   Updated: 2026-10-27T19:20:40Z
   Total Products: 6
 - [Light Your glassybaby](https://www.glassybaby.com/collections/light-your-glassybaby): Hand-crafted glass votive candle holders made in the USA, giving back to healing people, animals, and the planet.
-  Updated: 2026-12-21T12:27:01Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 7
 - [Bon Air seconds ](https://www.glassybaby.com/collections/seconds-)
   Updated: 2026-11-14T12:23:16Z
   Total Products: 7
 - [the charm of spring](https://www.glassybaby.com/collections/the-charm-of-spring)
-  Updated: 2026-12-21T12:07:32Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 4
 - [redmond events](https://www.glassybaby.com/collections/redmond-events)
   Updated: 2026-11-01T12:21:18Z
   Total Products: 9
 - [block 21/madrona events](https://www.glassybaby.com/collections/block-21-madrona-events)
-  Updated: 2026-12-18T12:28:28Z
+  Updated: 2026-12-22T12:22:36Z
   Total Products: 148
 - [shop blues](https://www.glassybaby.com/collections/shop-blues): shop our selection of uplifting blues. these hand-blown glass candle holders and drinking glasses are made in the pacific northwest and make the perfect gift for any occasion. every glassybaby gives back to non-profit organizations.
-  Updated: 2026-12-21T12:07:35Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 3
 - [labor day white](https://www.glassybaby.com/collections/shop-whites): a custom collection of hand-picked white votives, handmade in seattle by our glassblowers.
   Updated: 2026-10-27T19:20:39Z
   Total Products: 0
 - [keep falling collection](https://www.glassybaby.com/collections/fall-collection): candle season is here and these glass-blown luxury candle holders are the perfect addition to your wfh setup and self-care routines. our eco-friendly tea lights also make for a safe candle burn.
-  Updated: 2026-12-12T12:15:31Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 1
 - [holiday reds](https://www.glassybaby.com/collections/holiday-reds): these holiday red candle holders are perfect for your tablescape, christmas decor and more. our eco-friendly tea lights also ensure a safe candle burn for the whole family.
-  Updated: 2026-12-21T12:07:35Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 3
 - [Books](https://www.glassybaby.com/collections/glassybaby-books): our glassybaby books include a total of 385 poems of all of our glass blown candle votives since 2010.
   Updated: 2026-12-18T12:09:03Z
   Total Products: 9
 - [Holiday Accessories](https://www.glassybaby.com/collections/holiday-accessories): holiday accessories including glassybaby, volume books, acrylic christmas tree and a glass-blown drinking decanter.
-  Updated: 2026-12-21T12:29:42Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 16
 - [for every moment, there is a color (pink)](https://www.glassybaby.com/collections/for-every-moment-there-is-a-color-pink): introducing our new glassybaby t-shirts... for every moment, there is a color.
-  Updated: 2026-12-14T12:09:23Z
+  Updated: 2026-12-29T12:09:53Z
   Total Products: 6
 - [for every moment, there is a color (blue)](https://www.glassybaby.com/collections/for-every-moment-there-is-a-color-blue): introducing our new glassybaby t-shirts... for every moment, there is a color.
   Updated: 2026-10-27T19:20:40Z
   Total Products: 5
 - [holiday colors](https://www.glassybaby.com/collections/holiday-colors): glassybaby sugar plum fairy and fruitcake are our newest holiday additions. these colorful glass-blown candle holders are the perfect addition to your tablescape and more. each one includes a palm wax tea light.
-  Updated: 2026-12-21T12:07:35Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 7
 - [Canvas Bags](https://www.glassybaby.com/collections/tote-bags): glassybaby seattle and livingston tote bags are perfect for grocery shopping, gifts and more.
   Updated: 2026-11-11T12:09:19Z
   Total Products: 7
 - [Evie Tealights](https://www.glassybaby.com/collections/evie-tea-lights): evie tea lights provide a warm or cool flicker with the simple push of a button. flameless, rechargeable, and remote operated.
-  Updated: 2026-12-21T12:07:35Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 4
 - [shop glassybaby](https://www.glassybaby.com/collections/shopglassybaby): shop these luxury glass-blown candle holders. Made in Seattle and Montana.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 6
 - [transparents](https://www.glassybaby.com/collections/shop-transparents-collection): our transparents collection is a handpicked selection of some of our brightest and boldest colors. these luxury hand-blown glass candle holders and drinking glasses are a perfect gift that will add a beautiful pop of color to any home.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 38
 - [store etching](https://www.glassybaby.com/collections/store-etching)
   Updated: 2026-12-20T12:09:56Z
@@ -2568,55 +2554,55 @@
   Updated: 2026-11-14T12:21:48Z
   Total Products: 19
 - [Valentine's Day Favorites](https://www.glassybaby.com/collections/valentines-day-favorites): shop these Valentine's Day favorites as a gift for him or her.
-  Updated: 2026-12-21T12:27:07Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 61
 - [transparent Rockers](https://www.glassybaby.com/collections/transparent-rockers)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-24T12:09:38Z
   Total Products: 30
 - [transparent Drinkers](https://www.glassybaby.com/collections/transparent-drinkers)
-  Updated: 2026-12-20T12:22:37Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 20
 - [transparent votives](https://www.glassybaby.com/collections/transparent-votives)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-28T12:08:31Z
   Total Products: 9
 - [spring ballet](https://www.glassybaby.com/collections/custom-collection)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:53Z
   Total Products: 8
 - [Early Spring Collection](https://www.glassybaby.com/collections/early-spring-collection): A custom collection curated to welcome spring. These six hand-crafted glass candle holders prepare any household for the transition out of the cold & dark months and into the light days ahead.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 6
 - [pirouette & prima](https://www.glassybaby.com/collections/pirouette-prima)
   Updated: 2026-12-20T12:09:58Z
   Total Products: 2
 - [Mother's Day](https://www.glassybaby.com/collections/gifts-for-mom): Collection of gorgeous gifts for mom. Hand-crafted glass candle holders made in the USA. Every glassybaby gives back.
-  Updated: 2026-12-21T12:22:41Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 50
 - [etched fizz drinkers](https://www.glassybaby.com/collections/etched-drinkers)
   Updated: 2026-11-01T12:20:26Z
   Total Products: 4
 - [Wedding](https://www.glassybaby.com/collections/wedding-collection): Something new, something blue, and always something giving. glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T12:25:03Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 83
 - [complimentary custom-etched gifts](https://www.glassybaby.com/collections/custom-etched-gifts): we'd like to propose a toast,to the dads who propose the toasts, and to the grads who earn the milestonesthat elevate our moments togetherinto new memories that last lifelong. cheers to limited-edition gifts: new drinkers and rockers with complimentary custom-etching
   Updated: 2026-11-01T12:20:47Z
   Total Products: 4
 - [light the rainbow](https://www.glassybaby.com/collections/light-the-rainbow)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 9
 - [Party in the USA](https://www.glassybaby.com/collections/party-in-the-usa): Collection of hand-blown glass votive candle holders, made in the USA, giving back to healing people, animals, and our planet.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 12
 - [Birthday](https://www.glassybaby.com/collections/birthday-collection): glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 218
 - [Sympathy](https://www.glassybaby.com/collections/sympathy): Hand-crafted glass votive candle holders made in the USA, giving back to healing people, animals, and the planet.
-  Updated: 2026-12-21T12:27:53Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 52
 - [this little light](https://www.glassybaby.com/collections/this-little-light): shop our holiday in july collection that will be available for purchase  july 20th-23rd.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 10
 - [a midsummer day’s dream](https://www.glassybaby.com/collections/a-midsummer-days-dream): 'twas late afternoon, and the heat was so cruel that all through the city, no-one could keep cool. but down at the beach, the water was fine, so we all went swimming in the sunshine. until the tangerine sun began to descend, and in living color, the people came alive again. an unexpected dance party had us all shaking a hip, until midnight, when we all went for a skinny dip.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 8
 - [cloud collection](https://www.glassybaby.com/collections/cloud-collection)
   Updated: 2026-12-08T12:41:08Z
@@ -2632,43 +2618,43 @@ because even when haunted houses collapse into mold,
 these autumn memories will stay gold.
 the allure of warm love is a light in the darkness,
 so we’re ready to celebrate a colorful harvest.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 28
 - [good winter collection](https://www.glassybaby.com/collections/a-winter-collection): first snowfall, at the end of frosty fall.the people go out, dodging snowballs, wearing lovely shawls.amid children’s laughter, the people call:good winter, good winter, to all!
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 7
 - [Collection of Pinks](https://www.glassybaby.com/collections/collection-of-pinks): Complimentary shipping on all orders.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:53Z
   Total Products: 14
 - [glows well with campfire collection](https://www.glassybaby.com/collections/glows-well-with-campfire-collection)
-  Updated: 2026-12-20T12:09:56Z
+  Updated: 2026-12-28T12:08:31Z
   Total Products: 6
 - [Holiday Collection](https://www.glassybaby.com/collections/holiday-collection): Gorgeous gifts that give back.
-  Updated: 2026-12-21T12:27:12Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 79
 - [glorious & precious cargo](https://www.glassybaby.com/collections/glorious-precious-cargo): like a morning dawn, a noble shining gold glimmers over a white as soft and powdery as fresh snow or ocean waves, giving this glassybaby a hint of mother nature’s glorious majesty.
-  Updated: 2026-12-21T12:07:35Z
+  Updated: 2026-12-24T12:09:33Z
   Total Products: 1
 - [bubbles collection](https://www.glassybaby.com/collections/bubble-collection)
-  Updated: 2026-12-21T12:28:28Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 20
 - [Tickets](https://www.glassybaby.com/collections/tickets)
   Updated: 2026-10-27T19:20:40Z
   Total Products: 0
 - [New Years Collection](https://www.glassybaby.com/collections/new-years-collection): Hand-crafted glass votive candle holders made in the USA, giving back to healing people, animals, and the planet.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 24
 - [Pink Party](https://www.glassybaby.com/collections/pink-party): Collection of pink hand-blown glass votive candle holders made in the USA. Every glassybaby gives back.
-  Updated: 2026-12-21T12:27:09Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 12
 - [Refined Accessory Collection](https://www.glassybaby.com/collections/refined-accessory-collection): Accessories to complement your glow.
-  Updated: 2026-12-21T12:07:35Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 7
 - [baby stands](https://www.glassybaby.com/collections/baby-stands)
   Updated: 2026-12-08T12:32:30Z
   Total Products: 2
 - [Paws and Claws 24](https://www.glassybaby.com/collections/dog-cat-etching): We are offering complimentary etching on the side or the bottom of 'special treat', 'four paws', 'off the leash', 'wet dog', or 'nuzzle' until the end of August. Each glassybaby is hand-crafted in the USA and gives back to healing animals, people, and our planet.
-  Updated: 2026-12-21T12:07:35Z
+  Updated: 2026-12-29T12:09:53Z
   Total Products: 3
 - [4 seconds 4 paws](https://www.glassybaby.com/collections/4-seconds-4-paws): With each purchase, you will donate $60 to be split between American Humane and Best Friends Animal Society.
   Updated: 2026-11-01T12:21:07Z
@@ -2677,43 +2663,43 @@ so we’re ready to celebrate a colorful harvest.
   Updated: 2026-11-01T12:21:45Z
   Total Products: 6
 - [Good Luck Collection](https://www.glassybaby.com/collections/good-luck-collection): A collection for good luck. Made in the USA.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 11
 - [great weekend set](https://www.glassybaby.com/collections/great-weekend-set): all the hard workhas earned us a great weekend,so let’s light up friday night,and give saturday a dancing glow,and relive it all over sunday brunch.
-  Updated: 2026-12-03T12:25:25Z
+  Updated: 2026-12-28T12:07:26Z
   Total Products: 4
 - [Spring Collection](https://www.glassybaby.com/collections/spring-collection): Collection of lively spring colors, hand-blown glass votive candle holders made in the USA. Every glassybaby gives to non-profits healing animals, people, and our planet.
-  Updated: 2026-12-21T12:27:21Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 80
 - [Epic Flower Collection](https://www.glassybaby.com/collections/epic-flower-collection): Spring has sprung, and we have a flower for every moment. Each piece is hand-crafted in the USA and gives back to non-profits healing people, animals, and the planet.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 15
 - [Collegiate](https://www.glassybaby.com/collections/collegiate): Express your school spirit with candle holders that glow with color and light.
-  Updated: 2026-12-21T12:28:08Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 151
 - [out of season](https://www.glassybaby.com/collections/archive): A collection of all the glassybaby that are not currently in season.
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 300
 - [Dynamic Duos](https://www.glassybaby.com/collections/dynamic-duos)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 18
 - [Summer Collection](https://www.glassybaby.com/collections/summer): Vibrant colors that help you accentuate summer’s glorious light.
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 51
 - [Lavish](https://www.glassybaby.com/collections/lavish): Lavish colors expand the boundaries of the art of glassblowing, while offering our community an unprecented level of unique beauty. These are often limited-edition products with particular prices that reflect that.
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 77
 - [Core](https://www.glassybaby.com/collections/core): Core colors are the classics-made from a single layer of colored glass hand-blown between two layers of clear glass. The vast majority of our colors are core.
-  Updated: 2026-12-21T12:25:21Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 302
 - [Holidays in July 24](https://www.glassybaby.com/collections/holidays-in-july): Available July 18th - 21st.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 13
 - [Best Sellers](https://www.glassybaby.com/collections/best-seller)
-  Updated: 2026-12-21T12:28:21Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 34
 - [Fall Collection](https://www.glassybaby.com/collections/fall)
-  Updated: 2026-12-21T12:28:40Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 61
 - [summer seconds ](https://www.glassybaby.com/collections/online-seconds-)
   Updated: 2026-10-27T19:20:41Z
@@ -2722,31 +2708,31 @@ so we’re ready to celebrate a colorful harvest.
   Updated: 2026-11-01T12:20:22Z
   Total Products: 3
 - [Bloomette Vases](https://www.glassybaby.com/collections/bloomettes): Hand-crafted vases that finally match the delicate beauty of the flowers they hold.
-  Updated: 2026-12-21T12:26:51Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 42
 - [Holiday Gifts](https://www.glassybaby.com/collections/holiday-collection-1)
-  Updated: 2026-12-21T12:29:05Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 58
 - [Collegiate Drinkers](https://www.glassybaby.com/collections/collegiate-drinkers)
-  Updated: 2026-12-19T12:09:27Z
+  Updated: 2026-12-24T12:09:29Z
   Total Products: 29
 - [Collegiate Rockers](https://www.glassybaby.com/collections/collegiate-rockers)
-  Updated: 2026-12-18T22:08:10Z
+  Updated: 2026-12-24T12:09:33Z
   Total Products: 29
 - [The Apples](https://www.glassybaby.com/collections/the-apples): $50 from the  of each granny smith and red delicious glassybaby will be donated back to Northwest Harvest through the end of November.
-  Updated: 2026-12-20T12:09:56Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 2
 - [tumblers](https://www.glassybaby.com/collections/tumblers): A beautiful, substantial hand-crafted cylinder glass for long, tall drinks.
-  Updated: 2026-12-21T12:29:07Z
+  Updated: 2026-12-28T12:08:33Z
   Total Products: 28
 - [Auctions](https://www.glassybaby.com/collections/auctions): This is your chance to bring home a truly unique, totally one-of-a-kind piece of glass art - and even, for those who love glassybaby, a piece of history. A portion of each purchase will go towards The B+ Foundation.
   Updated: 2026-11-14T12:23:04Z
   Total Products: 28
 - [in-stock candle holders](https://www.glassybaby.com/collections/in-stock): Shop hand-crafted glass votive candle holders and candle holders made in the USA. Our votive candles and glass candle holders make perfect gifts. Every glassybaby gives back.
-  Updated: 2026-12-22T00:18:12Z
-  Total Products: 238
+  Updated: 2026-12-29T22:12:40Z
+  Total Products: 239
 - [in-stock rockers and drinkers](https://www.glassybaby.com/collections/in-stock-rockers-and-drinkers)
-  Updated: 2026-12-21T12:23:56Z
+  Updated: 2026-12-29T17:53:22Z
   Total Products: 40
 - [Core 6-pack seconds](https://www.glassybaby.com/collections/core-6-pack-seconds): perfectly imperfect  2025 When you shop our 2025 seconds , you will support vital disaster relief for people and animals affected by the Los Angeles wildfires.
   Updated: 2026-11-01T12:19:47Z
@@ -2761,55 +2747,55 @@ so we’re ready to celebrate a colorful harvest.
   Updated: 2026-11-01T12:20:06Z
   Total Products: 10
 - [all products](https://www.glassybaby.com/collections/all-products)
-  Updated: 2026-12-21T19:29:54Z
-  Total Products: 943
+  Updated: 2026-12-30T00:01:36Z
+  Total Products: 953
 - [Seconds  2025](https://www.glassybaby.com/collections/seconds--2025): Support vital disaster relief for people and animals affected by the Los Angeles wildfires. Our “perfectly imperfect” Seconds  will offer three different product boxes:
   Updated: 2026-11-01T12:20:12Z
   Total Products: 3
 - [March Birthdays](https://www.glassybaby.com/collections/march-birthdays)
-  Updated: 2026-12-21T12:25:12Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 9
 - [Admin Professionals Day](https://www.glassybaby.com/collections/admin-professionals-day): For the hard work that doesn't go unnoticed. Some thank-yous deserve more than an email.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 7
 - [Anniversary](https://www.glassybaby.com/collections/anniversary): glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T12:26:47Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 76
 - [appreciation](https://www.glassybaby.com/collections/appreciation): glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T12:26:14Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 17
 - [Celebration](https://www.glassybaby.com/collections/celebration): glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 479
 - [friendship](https://www.glassybaby.com/collections/friendship): glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T12:26:44Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 24
 - [Graduation](https://www.glassybaby.com/collections/graduation): glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T12:26:56Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 197
 - [Love and Romance](https://www.glassybaby.com/collections/love): glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 143
 - [New Baby](https://www.glassybaby.com/collections/new-baby): glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T12:23:55Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 52
 - [Housewarming](https://www.glassybaby.com/collections/new-home): glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T16:28:23Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 99
 - [new job](https://www.glassybaby.com/collections/new-job): glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 8
 - [](https://www.glassybaby.com/collections/): glassybaby hand-crafted glass votive candle holders.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 6
 - [spring break](https://www.glassybaby.com/collections/spring-break)
-  Updated: 2026-12-21T12:27:47Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 12
 - [Floral Collection](https://www.glassybaby.com/collections/floral-collection): All the beauty of flowers that never wilt, our candle holders are sustainably crafted in the USA.
-  Updated: 2026-12-21T12:24:10Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 16
 - [Earth Month Collection](https://www.glassybaby.com/collections/earth-day)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 14
 - [magnets](https://www.glassybaby.com/collections/magnets)
   Updated: 2026-12-14T12:09:23Z
@@ -2818,79 +2804,79 @@ so we’re ready to celebrate a colorful harvest.
   Updated: 2026-11-01T12:21:23Z
   Total Products: 7
 - [Glass House](https://www.glassybaby.com/collections/glass-house): Hand-crafted glass hurricane is the most elegant way to keep your glassybaby lit, for gorgeous evenings outside. Just add your glassybaby.
-  Updated: 2026-12-20T12:09:58Z
+  Updated: 2026-12-25T12:11:52Z
   Total Products: 7
 - [Father's Day Collection](https://www.glassybaby.com/collections/fathers-day-collection): Timeless gifts for a one-of-a-kind Dad — explore collection.
-  Updated: 2026-12-21T12:25:15Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 52
 - [4th of July Collection](https://www.glassybaby.com/collections/4th-of-july-collection): Celebrate the 4th of July with these red, white and blue hand-blown glass candle holders to light up night's sky.
-  Updated: 2026-12-21T12:26:34Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 41
 - [Holidays in July](https://www.glassybaby.com/collections/holidays-in-july-1): the warmth of sunshine meets holiday cheer: it’s the ‘most summerful time of the year.’ Get our limited edition holiday ornament. A special gift with purchase available during Holidays in July. *purchase of $250 or more. while supplies last.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 20
 - [Special Summer Collection](https://www.glassybaby.com/collections/special-summer-collection)
-  Updated: 2026-12-21T12:07:35Z
+  Updated: 2026-12-25T12:10:12Z
   Total Products: 5
 - [$70 glassybaby](https://www.glassybaby.com/collections/70): Classic favorites, meaningful messages, hand-crafted colors. Candle holders made in the USA.
-  Updated: 2026-12-21T12:22:26Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 63
 - [EasyGift All Products](https://www.glassybaby.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-30T00:10:13Z
   Total Products: 1908
 - [$90 glassybaby](https://www.glassybaby.com/collections/90-glassybaby): Gorgeous glimmers and shimmering shine come from precious metals and expert craftsmanship to make these candle holders one of a kind.
-  Updated: 2026-12-21T12:29:26Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 71
 - [$124 glassybaby](https://www.glassybaby.com/collections/125-glassybaby): Only the best glassblowers can create these spectacular candle holders with skilled techniques.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 9
 - [Color Club Double Points](https://www.glassybaby.com/collections/all-that-glitters-collection)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 5
 - [Paws and Claws](https://www.glassybaby.com/collections/paws-and-claws): Celebrate your furry friends with "paws and claws" collection.
-  Updated: 2026-12-21T12:07:35Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 3
 - [Back to School](https://www.glassybaby.com/collections/back-to-school): Gratitude: the best school supply. Kick off the year with teacher appreciation.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 8
 - [Seahawks](https://www.glassybaby.com/collections/seahawks)
-  Updated: 2026-12-21T12:28:16Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 21
 - [Get Well](https://www.glassybaby.com/collections/get-well): When words feel small, a little light can say the rest—thinking of you, hoping for brighter days.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 71
 - [light it forward](https://www.glassybaby.com/collections/light-it-forward): Select a glassybaby below and use your code to send a complimentary glassybaby to someone touched by cancer. We will send your chosen glassybaby with a handwritten note conveying your sentiments. And with your gift, we will provide a code for them to send a glassybaby and light it forward to someone they know — lighting it forward once more. no returns or exchanges.
-  Updated: 2026-12-19T12:09:24Z
+  Updated: 2026-12-23T12:10:26Z
   Total Products: 2
 - [Apple Cup](https://www.glassybaby.com/collections/apple-cup): To kick off the Apple Cup, we are offering free shipping on University of Washington and Washington State University votives, drinkers and rockers now through Sunday.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 13
 - [babushkas glass tree](https://www.glassybaby.com/collections/babushkas-glass-tree)
-  Updated: 2026-12-18T12:08:59Z
+  Updated: 2026-12-22T12:09:22Z
   Total Products: 4
 - [White](https://www.glassybaby.com/collections/white)
-  Updated: 2026-12-21T12:25:09Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 275
 - [Pedestals](https://www.glassybaby.com/collections/pedestals): Pedestals elevate your colors. Hand-crafted, richly colorful, and highly elevating.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 12
 - [$110 glassybaby](https://www.glassybaby.com/collections/110-collection): These gorgeous glassybaby are now $110. Complimentary shipping now through Monday, Dec. 18
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 24
 - [Holiday Blues](https://www.glassybaby.com/collections/holiday-blues): Winter blues that bring cheer.
-  Updated: 2026-12-21T12:23:46Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 13
 - [Elephant Collection](https://www.glassybaby.com/collections/elephant-collection): Choose your own adventure with the elephant collection. These 10 stunning glassybaby candle holders are no longer just sold as a complete set - now you can split them up and hand pick your favorites to build your own collection.
-  Updated: 2026-12-21T12:28:59Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 11
 - [Lee's Collection](https://www.glassybaby.com/collections/lees-collection): This collection of candle holders is a love letter to the season's true spirit: the wonder of 'spirited away,' the promise of 'new horizons,' and those precious 'fingerprints' left by the year behind us. These votives capture what the holidays really mean to me - moments of 'miracle' found in everyday light, the 'splendor' that comes from gathering together, and the warmth that glows long after the last gift is unwrapped. Shop full Holiday Collection
-  Updated: 2026-12-21T12:27:23Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 11
 - [Ornaments](https://www.glassybaby.com/collections/ornaments): Glass doesn't grow on trees...but now you can hang it there.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 2
 - [ornament promo](https://www.glassybaby.com/collections/ornament-promo)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 2
 - [Grey's Anatomy + glassybaby](https://www.glassybaby.com/collections/greys-anatomy-glassybaby): Return to the halls of Seattle Grace — today known as Grey Sloan Memorial — the place where it all began. For over twenty years, Grey’s Anatomy has shaped and comforted millions through its extraordinary stories of , ambition, resilience, love, and friendship. These halls have held our tears, our hope, and our healing. Thank you for continuing this journey with us. $3.00 from the purchase of each 'Seattle Grace' will be donated to Starlight Children's Foundation starting December 16, 2025 through April 30, 2026.
   Updated: 2026-12-21T12:07:38Z
@@ -2899,103 +2885,103 @@ so we’re ready to celebrate a colorful harvest.
   Updated: 2026-10-27T19:20:42Z
   Total Products: 18
 - [January Birthdays](https://www.glassybaby.com/collections/january-birthdays)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 9
 - [To New Beginnings](https://www.glassybaby.com/collections/to-new-beginnings)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 16
 - [one-of-a-kindness Collection](https://www.glassybaby.com/collections/one-of-a-kindness-collection): We call these limited runs ‘one-of-a-kindness’ — there’s more than one, but we can never repeat this limited edition again.
-  Updated: 2026-12-20T12:09:58Z
+  Updated: 2026-12-25T12:10:16Z
   Total Products: 3
 - [Shadow Catcher](https://www.glassybaby.com/collections/shadow-catcher)
   Updated: 2026-12-19T12:09:27Z
   Total Products: 2
 - [Lunar New Year](https://www.glassybaby.com/collections/chinese-new-year)
-  Updated: 2026-12-21T12:24:23Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 9
 - [Staff Favorites](https://www.glassybaby.com/collections/staff-favorites)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 23
 - [Yellow](https://www.glassybaby.com/collections/yellow)
-  Updated: 2026-12-21T12:24:12Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 99
 - [Red](https://www.glassybaby.com/collections/red)
-  Updated: 2026-12-21T12:23:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 148
 - [Pink](https://www.glassybaby.com/collections/pink)
-  Updated: 2026-12-21T12:26:43Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 131
 - [Purple](https://www.glassybaby.com/collections/purple)
-  Updated: 2026-12-21T12:25:35Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 97
 - [Orange](https://www.glassybaby.com/collections/orange)
-  Updated: 2026-12-21T12:26:21Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 90
 - [Green](https://www.glassybaby.com/collections/green)
-  Updated: 2026-12-21T16:28:23Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 228
 - [Blue](https://www.glassybaby.com/collections/blue-1)
-  Updated: 2026-12-21T17:29:29Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 285
 - [Brown](https://www.glassybaby.com/collections/brown)
-  Updated: 2026-12-21T12:27:34Z
-  Total Products: 119
+  Updated: 2026-12-29T23:03:31Z
+  Total Products: 120
 - [Cream](https://www.glassybaby.com/collections/cream)
-  Updated: 2026-12-21T12:26:38Z
+  Updated: 2026-12-29T22:26:14Z
   Total Products: 51
 - [Gold](https://www.glassybaby.com/collections/gold): These candle holders are perfect decor to make any situation simply glamorous.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 11
 - [Black](https://www.glassybaby.com/collections/black)
-  Updated: 2026-12-21T12:27:40Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 51
 - [Clear](https://www.glassybaby.com/collections/clear-1)
-  Updated: 2026-12-21T12:30:14Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 151
 - [Gray](https://www.glassybaby.com/collections/gray-1)
-  Updated: 2026-12-21T12:26:07Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 85
 - [Multicolor](https://www.glassybaby.com/collections/multicolor)
-  Updated: 2026-12-21T12:26:50Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 32
 - [Just Because](https://www.glassybaby.com/collections/just-because): A Tuesday. A quiet afternoon. The ordinary moments deserve a little light too.
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 250
 - [Seconds ](https://www.glassybaby.com/collections/seconds--1): Perfectly Imperfect Seconds
   Updated: 2026-11-01T12:21:38Z
   Total Products: 7
 - [Retirement](https://www.glassybaby.com/collections/retirement): Years of hard work deserve a well-earned close, and a light to carry into all the good that's ahead.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 17
 - [Pokémon | glassybaby Collection](https://www.glassybaby.com/collections/pokemon-glassybaby-collection): Pokémon is celebrating 30 years! To celebrate, Pokémon and glassybaby are partnering to craft three unique, limited-edition votives. Each one is etched with an iconic Pokémon.
-  Updated: 2026-12-18T12:26:59Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 4
 - [ReFresh Drinkware](https://www.glassybaby.com/collections/refresh-drinkware): Made from 100% recycled glassybaby glass
-  Updated: 2026-12-18T12:09:06Z
+  Updated: 2026-12-22T12:09:25Z
   Total Products: 3
 - [June Birthdays](https://www.glassybaby.com/collections/june-birthdays): pearl birthstone
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 10
 - [Pride](https://www.glassybaby.com/collections/pride)
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 29
 - [Soccer Collection](https://www.glassybaby.com/collections/soccer-collection): Celebrating the World's Game
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 7
 - [Soccer Collection product page](https://www.glassybaby.com/collections/soccer-collection-copy): Celebrating the World's Game
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 7
 - [etchable](https://www.glassybaby.com/collections/etchable)
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 584
 - [etching](https://www.glassybaby.com/collections/etching)
-  Updated: 2026-12-21T22:17:34Z
-  Total Products: 408
+  Updated: 2026-12-29T22:35:34Z
+  Total Products: 421
 - [Lee's Holiday Preview](https://www.glassybaby.com/collections/lees-holiday-preview)
   Updated: 2026-10-27T19:20:43Z
   Total Products: 0
 - [Events](https://www.glassybaby.com/collections/events)
-  Updated: 2026-12-03T19:54:05Z
+  Updated: 2026-12-29T12:08:24Z
   Total Products: 6
 - [Soccer House Pop-Up](https://www.glassybaby.com/collections/soccer-house-pop-up)
   Updated: 2026-10-27T19:20:43Z
@@ -3013,146 +2999,149 @@ so we’re ready to celebrate a colorful harvest.
   Updated: 2026-11-01T12:21:28Z
   Total Products: 2
 - [the complete glow](https://www.glassybaby.com/collections/the-complete-glow)
-  Updated: 2026-12-21T12:27:33Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 226
 - [dorm](https://www.glassybaby.com/collections/dorm)
-  Updated: 2026-12-21T12:24:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 39
 - [the complete glow 90](https://www.glassybaby.com/collections/the-complete-glow-copy)
-  Updated: 2026-12-21T15:54:37Z
+  Updated: 2026-12-29T22:26:14Z
   Total Products: 456
 - [The rarest light online auction](https://www.glassybaby.com/collections/the-rarest-light-online-auction)
   Updated: 2026-11-14T12:30:35Z
   Total Products: 10
 - [Samples](https://www.glassybaby.com/collections/samples)
-  Updated: 2026-12-12T12:30:56Z
+  Updated: 2026-12-27T12:15:01Z
   Total Products: 9
 - [earth tone study](https://www.glassybaby.com/collections/earth-tone-study)
   Updated: 2026-10-27T19:20:43Z
   Total Products: 0
 - [glassybaby gifts](https://www.glassybaby.com/collections/glassybaby-gifts)
-  Updated: 2026-12-21T12:26:28Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 618
 - [Julia Quinn Collection](https://www.glassybaby.com/collections/julia-quinn-collection)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 12
 - [Sultry Collection](https://www.glassybaby.com/collections/sultry-collection)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-24T12:09:29Z
   Total Products: 2
 - [Halloween](https://www.glassybaby.com/collections/halloween)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 18
 - [Jeffry Mitchell Collection](https://www.glassybaby.com/collections/jeffry-mitchell-collection)
-  Updated: 2026-11-20T12:08:57Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 2
 - [Strength](https://www.glassybaby.com/collections/strength): For the days that ask more of us. A steady glow to remind someone how strong they already are.
-  Updated: 2026-12-21T12:25:20Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 87
 - [Comfort](https://www.glassybaby.com/collections/comfort): Like a warm hand to hold. Something soft and bright for the harder days.
-  Updated: 2026-12-21T17:29:29Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 156
 - [Gratitude](https://www.glassybaby.com/collections/gratitude): For the people who show up, lift you up, and make life better. Let them see it every time it's lit.
-  Updated: 2026-12-21T12:28:56Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 172
 - [Renew](https://www.glassybaby.com/collections/renew): A fresh start deserves a fresh glow—for letting go, beginning again, and growing into something new.
-  Updated: 2026-12-21T12:23:49Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 184
 - [Serenity](https://www.glassybaby.com/collections/serenity): Breathe in, slow down, and let the day soften. A calm glow for peaceful moments.
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 111
 - [Remembrance](https://www.glassybaby.com/collections/remembrance): For the ones who stay with us always. Light it whenever you want to keep their memory close.
-  Updated: 2026-12-21T12:27:43Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 50
 - [Employee Appreciation](https://www.glassybaby.com/collections/employee-appreciation)
-  Updated: 2026-12-21T12:30:10Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 43
 - [Thinking of You](https://www.glassybaby.com/collections/thinking-of-you): Some feelings don't need an occasion at all—just someone to know they're on your mind.
-  Updated: 2026-12-21T17:29:29Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 193
 - [Thank You](https://www.glassybaby.com/collections/thank-you)
-  Updated: 2026-12-21T12:28:58Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 154
 - [Cyan](https://www.glassybaby.com/collections/cyan)
-  Updated: 2026-12-21T12:22:14Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 58
 - [Metallic](https://www.glassybaby.com/collections/metallic)
-  Updated: 2026-12-21T12:25:31Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 81
 - [Multiple](https://www.glassybaby.com/collections/multiple)
-  Updated: 2026-12-21T19:29:54Z
-  Total Products: 65
+  Updated: 2026-12-29T23:03:31Z
+  Total Products: 64
 - [Drinkware](https://www.glassybaby.com/collections/drinkware)
-  Updated: 2026-12-21T12:27:32Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 361
 - [Etched](https://www.glassybaby.com/collections/etched)
-  Updated: 2026-12-21T16:23:53Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 39
 - [Collaboration](https://www.glassybaby.com/collections/collaboration)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 14
 - [Sports](https://www.glassybaby.com/collections/sports)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 36
 - [Beeswax Tea Lights](https://www.glassybaby.com/collections/beeswax-tea-lights)
-  Updated: 2026-12-21T12:07:32Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 7
 - [Palm Wax Tea Lights](https://www.glassybaby.com/collections/palm-wax-tea-lights)
-  Updated: 2026-12-21T12:07:35Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 6
 - [Shop the Brand](https://www.glassybaby.com/collections/shop-the-brand)
-  Updated: 2026-12-21T12:25:01Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 50
 - [Apparel](https://www.glassybaby.com/collections/apparel)
-  Updated: 2026-12-21T12:25:26Z
+  Updated: 2026-12-24T12:09:36Z
   Total Products: 30
 - [Products](https://www.glassybaby.com/collections/product)
-  Updated: 2026-12-21T19:29:54Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 1399
 - [Events](https://www.glassybaby.com/collections/events-1)
-  Updated: 2026-12-20T12:22:02Z
+  Updated: 2026-12-29T12:07:21Z
   Total Products: 269
 - [Mica Collection](https://www.glassybaby.com/collections/mica-collection)
-  Updated: 2026-12-19T12:09:29Z
+  Updated: 2026-12-25T12:10:59Z
   Total Products: 3
 - [Mint Gardener Collection](https://www.glassybaby.com/collections/mint-gardener-collection)
-  Updated: 2026-12-21T12:07:35Z
+  Updated: 2026-12-28T12:08:33Z
   Total Products: 4
 - [Color Collection](https://www.glassybaby.com/collections/color-collection)
-  Updated: 2026-12-22T00:18:13Z
-  Total Products: 594
+  Updated: 2026-12-29T23:30:23Z
+  Total Products: 605
 - [Favorite Person](https://www.glassybaby.com/collections/favorite-person)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 15
 - [Etchable Collection](https://www.glassybaby.com/collections/etchable-collection)
-  Updated: 2026-12-21T20:19:56Z
-  Total Products: 370
+  Updated: 2026-12-30T00:19:56Z
+  Total Products: 384
 - [Ornament Collection](https://www.glassybaby.com/collections/ornament-collection)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 10
 - [Full Table Collection](https://www.glassybaby.com/collections/full-table-collection): Shop the glassybaby that make the table glow, inspired by a gathering with Seattle’s iconic Serafina. Bring warm candlelight home this holiday season.
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 8
 - [Gift Sets](https://www.glassybaby.com/collections/gift-sets)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-25T12:10:17Z
   Total Products: 6
 - [Pins](https://www.glassybaby.com/collections/pins)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-27T12:15:03Z
   Total Products: 3
 - [Stocking Stuffers](https://www.glassybaby.com/collections/stocking-stuffers)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:56Z
   Total Products: 22
 - [Hanukkah Collection](https://www.glassybaby.com/collections/hanukkah-collection)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 15
 - [Add to Their Glow](https://www.glassybaby.com/collections/add-to-their-glow)
-  Updated: 2026-12-21T12:07:38Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 24
 - [Live Collection](https://www.glassybaby.com/collections/live-collection)
   Updated: 2026-12-21T15:54:51Z
   Total Products: 50
 - [Online Store](https://www.glassybaby.com/collections/online-store)
-  Updated: 2026-12-22T00:17:54Z
-  Total Products: 611
+  Updated: 2026-12-30T00:20:35Z
+  Total Products: 621
+- [Lingering Light Collection](https://www.glassybaby.com/collections/lingering-light-collection)
+  Updated: 2026-12-29T12:09:56Z
+  Total Products: 5
 
 ## Blogs
 
