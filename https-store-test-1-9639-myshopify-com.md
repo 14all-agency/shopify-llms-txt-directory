@@ -6,7 +6,7 @@
 - Timezone: Asia/Almaty
 - Created At: 2025-10-22T09:54:10Z
 - Contact Email: nhatco.it@gmail.com
-- Updated At: 2026-12-22T00:40:24.673Z
+- Updated At: 2026-12-30T00:38:04.428Z
 
 ## Products
 
@@ -190,7 +190,7 @@
 ## Policies
 
 - [Privacy Policy](https://store-test-1-9639.myshopify.com/policies/privacy-policy)
-  Updated: 2026-12-15T18:54:29Z
+  Updated: 2026-12-29T01:41:07Z
 
 ## Optional
 
