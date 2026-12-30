@@ -11,12 +11,12 @@
 - Contact Email: yaren@trefir.com
 - Contact Phone: +905016341171
 - Address: YAKUPLU MERMERCİLER SAN. SİTESİ 8. CAD.NO.13 KAT.3
-- Updated At: 2026-12-22T00:30:24.702Z
+- Updated At: 2026-12-30T00:30:58.572Z
 
 ## Products
 
 - [Dr. Klompa Womens Sabo‎‏‎ 1541054‎ㅤ](https://trefir.com/products/comfort-clogs-women-1541054): Comfortable women’s clogs with a nurse illustration, designed for all-day wear. Lightweight, slip-on design with supportive sole, ideal for nurses and  professionals.
-  Updated: 2026-12-17T11:36:31Z
+  Updated: 2026-12-28T13:23:16Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -30,7 +30,7 @@
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womans_Sabo_1541054_Print--Synthetic-Pranetta_1.jpg?v=1767946257
     Price: ₺930,00 TRY
   - [Print : Synthetic Pranetta / 39](https://trefir.com/products/comfort-clogs-women-1541054?variant=42727376519216)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womans_Sabo_1541054_Print--Synthetic-Pranetta_1.jpg?v=1767946257
     Price: ₺930,00 TRY
   - [Print : Synthetic Pranetta / 40](https://trefir.com/products/comfort-clogs-women-1541054?variant=42727376551984)
@@ -83,7 +83,7 @@
     Availability: Available
     Price: ₺739,00 TRY
 - [Dr. Klompa Mens Sabo 154553](https://trefir.com/products/work-clogs-for-men-154553): Designed for those looking for soft-soled men’s slippers, this men’s clog offers lightweight comfort for everyday use. Explore now.
-  Updated: 2026-12-17T13:22:05Z
+  Updated: 2026-12-28T18:45:25Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -91,197 +91,197 @@
   - [Mink : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375994928)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Mink--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154553?variant=42727376027696)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Mink--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154553?variant=42727376060464)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Mink--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154553?variant=42727376093232)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Mink--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154553?variant=42727376126000)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Mink--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154553?variant=42727376158768)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Mink--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154553?variant=42727374815280)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154553?variant=42727374848048)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 43](https://trefir.com/products/work-clogs-for-men-154553?variant=42727374880816)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 44](https://trefir.com/products/work-clogs-for-men-154553?variant=42727374913584)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 45](https://trefir.com/products/work-clogs-for-men-154553?variant=42727374946352)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 46](https://trefir.com/products/work-clogs-for-men-154553?variant=42727374979120)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375011888)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_White--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375044656)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_White--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 43](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375077424)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_White--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 44](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375110192)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_White--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 45](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375142960)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_White--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 46](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375175728)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_White--Synthetic-Fanetta_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375208496)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375241264)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375274032)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375306800)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375339568)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375372336)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Black--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375405104)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Brown--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375437872)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Brown--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375470640)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Brown--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375503408)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Brown--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375536176)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Brown--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375568944)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Brown--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Dark Navy : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375601712)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Dark-Navy--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Dark Navy : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375634480)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Dark-Navy--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Dark Navy : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375667248)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Dark-Navy--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Dark Navy : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375700016)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Dark-Navy--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Dark Navy : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375732784)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Dark-Navy--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Dark Navy : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375765552)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Dark-Navy--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375798320)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Grey--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375831088)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Grey--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375863856)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Grey--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375896624)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Grey--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375929392)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Grey--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154553?variant=42727375962160)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Grey--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Tobacco : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154553?variant=42727376191536)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Tobacco--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Tobacco : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154553?variant=42727376224304)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Tobacco--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Tobacco : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154553?variant=42727376257072)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Tobacco--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Tobacco : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154553?variant=42727376289840)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Tobacco--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Tobacco : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154553?variant=42727376322608)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Tobacco--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
   - [Tobacco : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154553?variant=42727376355376)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154553_Tobacco--Synthetic-Nubuck_1.jpg?v=1773388477
-    Price: ₺825,00 TRY
+    Price: ₺990,00 TRY
 - [Cloud Cushion Sandals Men 154483](https://trefir.com/products/cloud-cushion-sandals-men-154483): Designed for those seeking soft-soled men’s sandals, this black DR KLOMPA men’s sandal delivers lightweight comfort for everyday wear. Explore now.
-  Updated: 2026-12-17T11:36:35Z
+  Updated: 2026-12-26T21:23:14Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -289,87 +289,87 @@
   - [Navy : Synthetic Nubuck / 40](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42846023548976)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Navy--Synthetic-Nubuck_1.jpg?v=1766643059
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Navy : Synthetic Nubuck / 41](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42115457187888)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Navy--Synthetic-Nubuck_1.jpg?v=1766643059
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Navy : Synthetic Nubuck / 42](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42115457220656)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Navy--Synthetic-Nubuck_1.jpg?v=1766643059
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Navy : Synthetic Nubuck / 43](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42115457253424)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Navy--Synthetic-Nubuck_1.jpg?v=1766643059
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Navy : Synthetic Nubuck / 44](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42115457286192)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Navy--Synthetic-Nubuck_1.jpg?v=1766643059
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Navy : Synthetic Nubuck / 45](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42115457318960)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Navy--Synthetic-Nubuck_1.jpg?v=1766643059
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Navy : Synthetic Nubuck / 46](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42834401919024)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Navy--Synthetic-Nubuck_1.jpg?v=1766643059
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Black : Synthetic Nubuck / 40](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42846023614512)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Black--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Black : Synthetic Nubuck / 41](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42115456794672)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Black--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Black : Synthetic Nubuck / 42](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42115456827440)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Black--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Black : Synthetic Nubuck / 43](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42115456860208)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Black--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Black : Synthetic Nubuck / 44](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42115456892976)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Black--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Black : Synthetic Nubuck / 45](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42115456925744)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Black--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Black : Synthetic Nubuck / 46](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42834401951792)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Black--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Mink : Synthetic Nubuck / 40](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42846023647280)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Mink--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Mink : Synthetic Nubuck / 41](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42832041672752)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Mink--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Mink : Synthetic Nubuck / 42](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42832041705520)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Mink--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Mink : Synthetic Nubuck / 43](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42832041738288)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Mink--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Mink : Synthetic Nubuck / 44](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42832041771056)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Mink--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Mink : Synthetic Nubuck / 45](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42832041803824)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Mink--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
   - [Mink : Synthetic Nubuck / 46](https://trefir.com/products/cloud-cushion-sandals-men-154483?variant=42832041836592)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sandals_154483_Mink--Synthetic-Nubuck_1.jpg?v=1773388200
-    Price: ₺1.020,00 TRY
+    Price: ₺903,00 TRY
 - [Dr. Klompa Mens Sandals 154478](https://trefir.com/products/cloud-cushion-sandals-men-154478): From our men's sandal collection, the DR KLOMPA men's sandal is suitable for everyday use with its lightweight and comfortable construction. Explore now.
   Updated: 2026-12-17T11:36:35Z
   Vendor: drklompa
@@ -1037,7 +1037,7 @@
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Slippers_154401_Mink--Synthetic-Nubuck_1.jpg?v=1750150019
     Price: ₺749,00 TRY
 - [Plush Memory Foam Slippers Men 154400](https://trefir.com/products/plush-memory-foam-slippers-men-154400): Designed for everyday use, these men's sandals provide all-day comfort with their lightweight construction and supportive soles. Explore now.
-  Updated: 2026-12-17T11:36:38Z
+  Updated: 2026-12-22T19:35:21Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -1059,7 +1059,7 @@
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Slippers_154400_White--Synthetic-Fanetta_1.jpg?v=1773149725
     Price: ₺934,00 TRY
   - [White : Synthetic Fanetta / 45](https://trefir.com/products/plush-memory-foam-slippers-men-154400?variant=42115466035248)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Slippers_154400_White--Synthetic-Fanetta_1.jpg?v=1773149725
     Price: ₺934,00 TRY
   - [White : Synthetic Fanetta / 46](https://trefir.com/products/plush-memory-foam-slippers-men-154400?variant=42115466068016)
@@ -1536,7 +1536,7 @@
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Slippers_154349_Tobacco--Synthetic-Nubuck_1.jpg?v=1750148968
     Price: ₺739,00 TRY
 - [Dr. Klompa Mens Sabo 154332](https://trefir.com/products/work-clogs-for-men-154332): Designed with a focus on comfort, men’s clogs are suitable for both work use and everyday wear, offering long-lasting comfort thanks to their soft sole. Explore now.
-  Updated: 2026-12-21T15:12:12Z
+  Updated: 2026-12-29T10:30:09Z
   Vendor: drklompa
   Product Type: Clogs
   Availability: Available
@@ -1544,203 +1544,203 @@
   - [Navy : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373209648)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Navy--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373242416)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Navy--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Fanetta / 43](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373275184)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Navy--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Fanetta / 44](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373307952)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Navy--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Fanetta / 45](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373340720)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Navy--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Fanetta / 46](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373373488)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Navy--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154332?variant=42727372816432)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154332?variant=42727372849200)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 43](https://trefir.com/products/work-clogs-for-men-154332?variant=42727372881968)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 44](https://trefir.com/products/work-clogs-for-men-154332?variant=42727372914736)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 45](https://trefir.com/products/work-clogs-for-men-154332?variant=42727372947504)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 46](https://trefir.com/products/work-clogs-for-men-154332?variant=42727372980272)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373013040)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373045808)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Fanetta / 43](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373078576)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Fanetta / 44](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373111344)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Fanetta / 45](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373144112)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Fanetta / 46](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373176880)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373406256)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_White--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373439024)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_White--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 43](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373471792)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_White--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 44](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373504560)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_White--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 45](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373537328)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_White--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 46](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373570096)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_White--Synthetic-Fanetta_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373602864)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373635632)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373668400)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373701168)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373733936)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373766704)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Black--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373799472)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373832240)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373865008)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373897776)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373930544)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373963312)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Brown--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154332?variant=42727373996080)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Grey--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374028848)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Grey--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374061616)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Grey--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374094384)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Grey--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374127152)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Grey--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374159920)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Grey--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Khaki : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374192688)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Khaki--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Khaki : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374225456)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Khaki--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Khaki : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374258224)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Khaki--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Khaki : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374290992)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Khaki--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Khaki : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374323760)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Khaki--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Khaki : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374356528)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Khaki--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374389296)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Mink--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154332?variant=42727374422064)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154332_Mink--Synthetic-Nubuck_1.jpg?v=1773388590
-    Price: ₺935,00 TRY
+    Price: ₺990,00 TRY
 - [Dr. Klompa Womens Slippers 154316](https://trefir.com/products/plush-memory-foam-slippers-women-154316): beige taban beige insole-beige taban beige insole
   Updated: 2026-12-17T11:36:39Z
   Vendor: drklompa
@@ -1924,7 +1924,7 @@
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Slippers_154314_Black--Synthetic-Nubuck-Rugan_1.jpg?v=1750149513
     Price: ₺739,00 TRY
 - [Comfort Clogs Women 154312](https://trefir.com/products/comfort-clogs-women-154312): Combining comfort with understated elegance, our women’s clogs are suitable for both work use and everyday wear, offering long-lasting comfort thanks to their soft sole. Explore now.
-  Updated: 2026-12-21T07:10:33Z
+  Updated: 2026-12-29T07:47:46Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -1932,185 +1932,185 @@
   - [Khaki : Synthetic Fanetta / 37](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371472944)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Khaki--Synthetic-Fanettta_1.jpg?v=1772794964
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Khaki : Synthetic Fanetta / 38](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371505712)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Khaki--Synthetic-Fanettta_1.jpg?v=1772794964
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Khaki : Synthetic Fanetta / 39](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371538480)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Khaki--Synthetic-Fanettta_1.jpg?v=1772794964
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Khaki : Synthetic Fanetta / 40](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371571248)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Khaki--Synthetic-Fanettta_1.jpg?v=1772794964
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Khaki : Synthetic Fanetta / 41](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371604016)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Khaki--Synthetic-Fanettta_1.jpg?v=1772794964
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Black : Synthetic Pisa / 37](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372455984)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Black--Synthetic-Pisa_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Black : Synthetic Pisa / 38](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372488752)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Black--Synthetic-Pisa_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Black : Synthetic Pisa / 39](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372521520)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Black--Synthetic-Pisa_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Black : Synthetic Pisa / 40](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372554288)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Black--Synthetic-Pisa_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Black : Synthetic Pisa / 41](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372587056)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Black--Synthetic-Pisa_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [White : Synthetic Fanetta / 37](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371636784)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_White--Synthetic-Fanetta_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [White : Synthetic Fanetta / 38](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371669552)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_White--Synthetic-Fanetta_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [White : Synthetic Fanetta / 39](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371702320)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_White--Synthetic-Fanetta_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [White : Synthetic Fanetta / 40](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371735088)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_White--Synthetic-Fanetta_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [White : Synthetic Fanetta / 41](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371767856)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_White--Synthetic-Fanetta_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Navy : Synthetic Nubuck / 37](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371964464)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Navy--Synthetic-Nubuck_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Navy : Synthetic Nubuck / 38](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371997232)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Navy--Synthetic-Nubuck_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Navy : Synthetic Nubuck / 39](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372030000)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Navy--Synthetic-Nubuck_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Navy : Synthetic Nubuck / 40](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372062768)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Navy--Synthetic-Nubuck_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Navy : Synthetic Nubuck / 41](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372095536)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Navy--Synthetic-Nubuck_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Beige : Synthetic Fanetta / 37](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371309104)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Beige--Synthetic-Pisa-1.jpg?v=1778061260
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Beige : Synthetic Fanetta / 38](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371341872)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Beige--Synthetic-Pisa-1.jpg?v=1778061260
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Beige : Synthetic Fanetta / 39](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371374640)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Beige--Synthetic-Pisa-1.jpg?v=1778061260
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Beige : Synthetic Fanetta / 40](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371407408)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Beige--Synthetic-Pisa-1.jpg?v=1778061260
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Beige : Synthetic Fanetta / 41](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371440176)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Beige--Synthetic-Pisa-1.jpg?v=1778061260
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Powder : Synthetic Nubuck / 37](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372128304)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Powder--Synthetic-Nubuck_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Powder : Synthetic Nubuck / 38](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372161072)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Powder--Synthetic-Nubuck_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Powder : Synthetic Nubuck / 39](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372193840)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Powder--Synthetic-Nubuck_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Powder : Synthetic Nubuck / 40](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372226608)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Powder--Synthetic-Nubuck_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Powder : Synthetic Nubuck / 41](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372259376)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Powder--Synthetic-Nubuck_1.jpg?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Black : Synthetic Nubuck / 37](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371800624)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Black--Synthetic-Nubuck_1.webp?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Black : Synthetic Nubuck / 38](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371833392)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Black--Synthetic-Nubuck_1.webp?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Black : Synthetic Nubuck / 39](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371866160)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Black--Synthetic-Nubuck_1.webp?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Black : Synthetic Nubuck / 40](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371898928)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Black--Synthetic-Nubuck_1.webp?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Black : Synthetic Nubuck / 41](https://trefir.com/products/comfort-clogs-women-154312?variant=42727371931696)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Black--Synthetic-Nubuck_1.webp?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Red : Synthetic Nubuck / 37](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372292144)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Red--Synthetic-Nubuck_1.webp?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Red : Synthetic Nubuck / 38](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372324912)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Red--Synthetic-Nubuck_1.webp?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Red : Synthetic Nubuck / 39](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372357680)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Red--Synthetic-Nubuck_1.webp?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Red : Synthetic Nubuck / 40](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372390448)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Red--Synthetic-Nubuck_1.webp?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Red : Synthetic Nubuck / 41](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372423216)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Red--Synthetic-Nubuck_1.webp?v=1773387176
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Navy : Synthetic Fanetta / 37](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372619824)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Navy--Synthetic-Fanetta_2.jpg?v=1791271840
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Navy : Synthetic Fanetta / 38](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372652592)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Navy--Synthetic-Fanetta_2.jpg?v=1791271840
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Navy : Synthetic Fanetta / 39](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372685360)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Navy--Synthetic-Fanetta_2.jpg?v=1791271840
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Navy : Synthetic Fanetta / 40](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372718128)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Navy--Synthetic-Fanetta_2.jpg?v=1791271840
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
   - [Navy : Synthetic Fanetta / 41](https://trefir.com/products/comfort-clogs-women-154312?variant=42727372750896)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Womens_Sabo_154312_Navy--Synthetic-Fanetta_2.jpg?v=1791271840
-    Price: ₺920,00 TRY
+    Price: ₺949,00 TRY
 - [Dr. Klompa Mens Sabo 154304](https://trefir.com/products/work-clogs-for-men-154304): -
-  Updated: 2026-12-18T13:10:54Z
+  Updated: 2026-12-27T20:34:48Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -2118,125 +2118,125 @@
   - [Brown : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481370672)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481403440)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Fanetta / 43](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481436208)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Fanetta / 44](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481468976)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Fanetta / 45](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481501744)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Fanetta / 46](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481534512)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481174064)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Synthetic-Fanetta_1.jpg?v=1750148930
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481206832)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Synthetic-Fanetta_1.jpg?v=1750148930
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 43](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481239600)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Synthetic-Fanetta_1.jpg?v=1750148930
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 44](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481272368)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Synthetic-Fanetta_1.jpg?v=1750148930
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 45](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481305136)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Synthetic-Fanetta_1.jpg?v=1750148930
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Fanetta / 46](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481337904)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Synthetic-Fanetta_1.jpg?v=1750148930
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481567280)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481600048)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Fanetta / 43](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481632816)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Fanetta / 44](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481665584)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Fanetta / 45](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481698352)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Fanetta / 46](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481731120)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Synthetic-Fanetta_1.jpg?v=1750148931
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481763888)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Synthetic-Fanetta_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481796656)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Synthetic-Fanetta_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 43](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481829424)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Synthetic-Fanetta_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 44](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481862192)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Synthetic-Fanetta_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 45](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481894960)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Synthetic-Fanetta_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 46](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481927728)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Synthetic-Fanetta_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Marlow / 41](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481960496)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Marlow_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Marlow / 42](https://trefir.com/products/work-clogs-for-men-154304?variant=42115481993264)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Marlow_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Marlow / 43](https://trefir.com/products/work-clogs-for-men-154304?variant=42115482026032)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Marlow_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Marlow / 44](https://trefir.com/products/work-clogs-for-men-154304?variant=42115482058800)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Marlow_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Marlow / 45](https://trefir.com/products/work-clogs-for-men-154304?variant=42115482091568)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Marlow_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Marlow / 46](https://trefir.com/products/work-clogs-for-men-154304?variant=42115482124336)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Synthetic-Marlow_1.jpg?v=1750149653
-    Price: ₺889,00 TRY
+    Price: ₺990,00 TRY
 - [Dr. Klompa Mens Sabo 154304 Action Leather](https://trefir.com/products/work-clogs-for-men-154304-action-leather): 06 black taban beige insole-black taban beige insole
-  Updated: 2026-12-18T13:11:23Z
+  Updated: 2026-12-28T21:30:36Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
@@ -2244,321 +2244,321 @@
   - [Brown : Action Leather / 40](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482157104)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Action-Leather_1.jpg?v=1750149950
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Brown : Action Leather / 41](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482189872)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Action-Leather_1.jpg?v=1750149950
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Brown : Action Leather / 42](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482222640)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Action-Leather_1.jpg?v=1750149950
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Brown : Action Leather / 43](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482255408)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Action-Leather_1.jpg?v=1750149950
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Brown : Action Leather / 44](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482288176)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Action-Leather_1.jpg?v=1750149950
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Brown : Action Leather / 45](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482320944)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Action-Leather_1.jpg?v=1750149950
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Brown : Action Leather / 46](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482353712)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Brown--Action-Leather_1.jpg?v=1750149950
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Black : Genuine Leather / 40](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482845232)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Black : Genuine Leather / 41](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482878000)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Black : Genuine Leather / 42](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482910768)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Black : Genuine Leather / 43](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482943536)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Black : Genuine Leather / 44](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482976304)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Black : Genuine Leather / 45](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115483009072)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Black : Genuine Leather / 46](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115483041840)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Black--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Navy : Action Leather / 40](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482386480)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Navy : Action Leather / 41](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482419248)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Navy : Action Leather / 42](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482452016)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Navy : Action Leather / 43](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482484784)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Navy : Action Leather / 44](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482517552)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Navy : Action Leather / 45](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482550320)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [Navy : Action Leather / 46](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482583088)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_Navy--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [White : Action Leather / 40](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482615856)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [White : Action Leather / 41](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482648624)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [White : Action Leather / 42](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482681392)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [White : Action Leather / 43](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482714160)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [White : Action Leather / 44](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482746928)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [White : Action Leather / 45](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482779696)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
   - [White : Action Leather / 46](https://trefir.com/products/work-clogs-for-men-154304-action-leather?variant=42115482812464)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154304_White--Action-Leather_1.jpg?v=1773135853
-    Price: ₺929,00 TRY
+    Price: ₺1.029,00 TRY
 - [Everyday Comfort Mens Clogs 154303](https://trefir.com/products/work-clogs-for-men-154303): Ideal for everyday use, these men's clogs feature a simple, stylish design, leather look, and lightweight construction, making them suitable for both indoor and outdoor use. Explore now.
-  Updated: 2026-12-21T21:10:26Z
+  Updated: 2026-12-28T21:30:32Z
   Vendor: drklompa
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Marlow_1.jpg?v=1766643183
   - [Brown : Synthetic Marlow / 41](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369703472)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Marlow_1.jpg?v=1766643183
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Marlow / 42](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369736240)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Marlow_1.jpg?v=1766643183
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Marlow / 43](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369769008)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Marlow_1.jpg?v=1766643183
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Marlow / 44](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369801776)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Marlow_1.jpg?v=1766643183
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Marlow / 45](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369834544)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Marlow_1.jpg?v=1766643183
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Marlow / 46](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369867312)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Marlow_1.jpg?v=1766643183
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Marlow / 41](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369506864)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Marlow_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Marlow / 42](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369539632)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Marlow_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Marlow / 43](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369572400)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Marlow_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Marlow / 44](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369605168)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Marlow_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Marlow / 45](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369637936)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Marlow_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Marlow / 46](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369670704)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Marlow_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Marlow / 41](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369900080)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Navy--Synthetic-Marlow_1.jpg?v=1773049679
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Marlow / 42](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369932848)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Navy--Synthetic-Marlow_1.jpg?v=1773049679
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Marlow / 43](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369965616)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Navy--Synthetic-Marlow_1.jpg?v=1773049679
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Marlow / 44](https://trefir.com/products/work-clogs-for-men-154303?variant=42727369998384)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Navy--Synthetic-Marlow_1.jpg?v=1773049679
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Marlow / 45](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370031152)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Navy--Synthetic-Marlow_1.jpg?v=1773049679
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Navy : Synthetic Marlow / 46](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370063920)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Navy--Synthetic-Marlow_1.jpg?v=1773049679
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370293296)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370326064)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370358832)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370391600)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370424368)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Brown : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370457136)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Brown--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370096688)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370129456)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370162224)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370194992)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370227760)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Black : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370260528)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Black--Synthetic-Nubuck_1.jpg?v=1773049625
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370489904)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Grey--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370522672)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Grey--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370555440)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Grey--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370588208)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Grey--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370620976)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Grey--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Grey : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370653744)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Grey--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 41](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370686512)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Mink--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 42](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370719280)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Mink--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 43](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370752048)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Mink--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 44](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370784816)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Mink--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 45](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370817584)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Mink--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Mink : Synthetic Nubuck / 46](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370850352)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Mink--Synthetic-Nubuck_1.jpg?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370883120)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_White--Synthetic-Fanetta_1.webp?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370915888)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_White--Synthetic-Fanetta_1.webp?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 43](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370948656)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_White--Synthetic-Fanetta_1.webp?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 44](https://trefir.com/products/work-clogs-for-men-154303?variant=42727370981424)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_White--Synthetic-Fanetta_1.webp?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 45](https://trefir.com/products/work-clogs-for-men-154303?variant=42727371014192)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_White--Synthetic-Fanetta_1.webp?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [White : Synthetic Fanetta / 46](https://trefir.com/products/work-clogs-for-men-154303?variant=42727371046960)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_White--Synthetic-Fanetta_1.webp?v=1773388937
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Tobacco : Synthetic Fanetta / 41](https://trefir.com/products/work-clogs-for-men-154303?variant=42727371079728)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Tobacco--Synthetic-Fanetta_1.webp?v=1797338411
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
   - [Tobacco : Synthetic Fanetta / 42](https://trefir.com/products/work-clogs-for-men-154303?variant=42727371112496)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0596/9005/7776/files/Mens_Sabo_154303_Tobacco--Synthetic-Fanetta_1.webp?v=1797338411
-    Price: ₺946,00 TRY
+    Price: ₺990,00 TRY
 - [Dr. Klompa Womens Sabo 154301](https://trefir.com/products/comfort-clogs-women-154301): Designed with a focus on comfort, our women’s clogs are suitable for both work use and everyday wear, providing long-lasting comfort thanks to their soft sole. Explore now.
   Updated: 2026-12-17T11:36:41Z
   Vendor: drklompa
@@ -3119,22 +3119,22 @@
   Updated: 2026-12-18T05:13:24Z
   Total Products: 1
 - [Mens](https://trefir.com/collections/mens-footwear): Discover men's orthopedic clogs, slippers, and sandals! 🦶✨ Experience superior comfort and support with our stylish footwear. Perfect for all-day wear! 👟💼
-  Updated: 2026-12-21T12:11:18Z
-  Total Products: 73
+  Updated: 2026-12-29T12:14:57Z
+  Total Products: 74
 - [Sandals](https://trefir.com/collections/sandals): Explore our collection of orthopedic sandals designed for superior comfort and support. Shop now and find your perfect pair for happier, healthier feet 👟💼
-  Updated: 2026-12-19T12:17:15Z
+  Updated: 2026-12-26T21:23:15Z
   Total Products: 29
 - [Women's Footwear](https://trefir.com/collections/womens-footwear): Discover fully anatomic women's clogs, sandals, and daily slipper models offering all-day comfort. Buy high quality designs today with Trefir assurance!
-  Updated: 2026-12-21T12:11:18Z
+  Updated: 2026-12-29T12:14:57Z
   Total Products: 84
 - [Men's Sandals](https://trefir.com/collections/mens-sandals): Shop stylish men's sandals designed for comfort and support! 🌞🦶 Perfect for any occasion, our collection offers the ideal blend of style and durability. 👟✨
-  Updated: 2026-12-19T12:17:15Z
+  Updated: 2026-12-26T21:23:15Z
   Total Products: 10
 - [Men's Slippers](https://trefir.com/collections/mens-slippers): Discover orthopedic slippers designed for comfort and support! 🦶✨ Perfect for soothing tired feet with cushioning and stability. Shop now for happier feet! 🛒
-  Updated: 2026-12-21T12:11:18Z
+  Updated: 2026-12-28T12:12:29Z
   Total Products: 26
 - [Women's Slippers](https://trefir.com/collections/womens-slippers): Indulge in our stylish women's slippers for cozy comfort at home! 🛋️💕 Soft and supportive, they're perfect for relaxing after a long day. Shop your favorites now! 👡✨
-  Updated: 2026-12-20T12:13:38Z
+  Updated: 2026-12-29T12:14:57Z
   Total Products: 43
 - [Women's Sandals](https://trefir.com/collections/womens-sandals): Explore our stylish women's sandals for ultimate comfort and flair! 🌼👡 Perfect for any occasion, enjoy chic designs that support your every step. Shop now! ✨
   Updated: 2026-12-19T12:17:15Z
@@ -3146,86 +3146,86 @@
   Updated: 2026-12-16T15:49:20Z
   Total Products: 0
 - [Men's Clogs - Sabo Slippers](https://trefir.com/collections/mens-clogs-sabo-slippers): Discover our collection of men's clogs for unmatched comfort and style! 🦶✨ Perfect for everyday wear, enjoy support and durability with every step. Shop now! 👟
-  Updated: 2026-12-20T12:13:38Z
-  Total Products: 13
+  Updated: 2026-12-29T12:14:57Z
+  Total Products: 14
 - [Women's Clogs - Sabo Slippers](https://trefir.com/collections/womens-clogs-sabo-slippers): Step into style with our women's clogs designed for comfort and support! 🦶✨ Perfect for any occasion, enjoy trendy designs that keep your feet happy. Shop now! 👟💖
-  Updated: 2026-12-21T12:11:18Z
+  Updated: 2026-12-29T12:14:57Z
   Total Products: 23
 - [Men's Casual Shoes](https://trefir.com/collections/mens-casual-shoes)
-  Updated: 2026-12-18T01:24:05Z
+  Updated: 2026-12-28T12:12:29Z
   Total Products: 17
 - [Clogs - Sabo Slippers](https://trefir.com/collections/clogs): Shop stylish orthopedic clogs for all-day comfort. Enjoy superior arch support and cushioning for healthier feet—perfect for those on their feet!
-  Updated: 2026-12-21T12:11:18Z
-  Total Products: 94
+  Updated: 2026-12-29T13:24:52Z
+  Total Products: 95
 - [Loafers](https://trefir.com/collections/loafers)
   Updated: 2026-12-16T15:49:20Z
   Total Products: 0
 - [Slippers](https://trefir.com/collections/slippers): High quality, anatomic Trefir slippers designed to pamper your feet in daily life. Discover our extra-cushioned, comfortable models with free shipping!
-  Updated: 2026-12-21T12:11:18Z
+  Updated: 2026-12-29T12:14:57Z
   Total Products: 75
 - [Boots](https://trefir.com/collections/boots)
   Updated: 2026-12-18T01:24:05Z
   Total Products: 7
 - [Casual Shoes](https://trefir.com/collections/casual-shoes)
-  Updated: 2026-12-18T01:24:05Z
+  Updated: 2026-12-28T12:12:29Z
   Total Products: 19
 - [Best Sellers](https://trefir.com/collections/best-sellers)
-  Updated: 2026-12-20T12:13:38Z
-  Total Products: 16
+  Updated: 2026-12-29T12:14:57Z
+  Total Products: 17
 - [Winter Footwear](https://trefir.com/collections/winter-footwear): Trefir winter footwear combines warmth for winter and support for long days for you. Explore your new favorite pair for winter!
-  Updated: 2026-12-21T12:11:18Z
+  Updated: 2026-12-29T12:14:57Z
   Total Products: 10
 - [Winter Women's Footwear](https://trefir.com/collections/winter-womens-footwear): Trefir winter women's footwear combines warmth for winter and support for long days for you. Explore your new favorite pair for winter!
-  Updated: 2026-12-20T12:13:38Z
+  Updated: 2026-12-29T12:14:57Z
   Total Products: 8
 - [Winter Men's](https://trefir.com/collections/winter-mens)
-  Updated: 2026-12-21T12:11:18Z
+  Updated: 2026-12-28T12:12:29Z
   Total Products: 1
 - [Full Catalog](https://trefir.com/collections/full-collection): Explore our orthopedic clogs, slippers, and sandals! 🦶✨ Enjoy unmatched comfort and support for your feet. Shop now for stylish footwear that cares! 🛒
-  Updated: 2026-12-21T12:11:18Z
+  Updated: 2026-12-29T12:14:57Z
   Total Products: 111
 - [Sabo Best Sellers](https://trefir.com/collections/sabo-best-sellers)
-  Updated: 2026-12-20T12:13:38Z
-  Total Products: 7
+  Updated: 2026-12-29T12:14:57Z
+  Total Products: 8
 - [Buy 2 Get 3!](https://trefir.com/collections/buy-2-get-3): This  is valid only for the products displayed on this page. When you add 3 units of the same or different products from this page to your cart, 1 item will be automatically free. This offer cannot be combined with other active promotions. However, if the products displayed on this page meet the conditions of other active campaigns, you can still benefit from those promotions when adding 1 or 2 items to your cart.
-  Updated: 2026-12-21T12:11:18Z
+  Updated: 2026-12-29T12:14:57Z
   Total Products: 10
 - [Kadın Konfor Terlikleri](https://trefir.com/collections/kadin-konfor-terlikleri): Kadınlar için en rahat terlik modelleri Trefir'de. Destekleyici, yumuşak tabanlı kadın konfor terlikleri ile her adımda rahatlık hissedin.
-  Updated: 2026-12-20T12:13:38Z
+  Updated: 2026-12-29T12:14:57Z
   Total Products: 43
 - [Erkek Konfor Terlikleri](https://trefir.com/collections/erkek-konfor-terlikleri): Erkekler için en rahat terlik modelleri Trefir'de. Yumuşak tabanlı, hafif ve dayanıklı erkek konfor terlikleri ile günlük rahatlığınızı artırın.
-  Updated: 2026-12-21T12:11:18Z
+  Updated: 2026-12-28T12:12:29Z
   Total Products: 26
 - [Dr Klompa Footwear](https://trefir.com/collections/dr-klompa-footwear): Discover Dr. Klompa's fully anatomic clogs and sandal models with carefully designed soles. Buy these supreme comfortable designs with Trefir assurance!
-  Updated: 2026-12-21T12:11:18Z
-  Total Products: 153
+  Updated: 2026-12-29T13:24:52Z
+  Total Products: 154
 - [Comfortable Summer Sandals and Slippers for Women](https://trefir.com/collections/comfortable-summer-sandals-and-slippers-for-women): Discover Trefir women's summer sandals and slippers with cushioned soles that refresh your feet in the summer heat. Order comfortable and anatomic models securely!
-  Updated: 2026-12-19T12:17:15Z
+  Updated: 2026-12-26T12:12:02Z
   Total Products: 45
 - [Comfortable Summer Sandals and Slippers for Men](https://trefir.com/collections/comfortable-summer-sandals-and-slippers-for-men): Discover Trefir anatomic men's sandals and slippers that let your feet breathe in summer. Order sweat-proof, lightweight, and comfortable designs today!
-  Updated: 2026-12-19T12:17:15Z
+  Updated: 2026-12-27T20:48:09Z
   Total Products: 19
 - [Genuine Leather Collection](https://trefir.com/collections/genuine-leather-collection): Explore the 100% genuine leather Trefir men's collection! Shop our premium sandals, slippers, and casual shoes for timeless elegance. Order today!
-  Updated: 2026-12-18T01:24:05Z
+  Updated: 2026-12-28T12:12:29Z
   Total Products: 28
 - [New Products](https://trefir.com/collections/new-products)
-  Updated: 2026-12-20T12:13:38Z
-  Total Products: 17
+  Updated: 2026-12-29T12:14:57Z
+  Total Products: 18
 - [Summer Collection](https://trefir.com/collections/summer-collection): Discover Trefir Spring/Summer ! Shop stylish, breathable, and orthopedic men's & women's sandals and slippers. 35 years of comfort in every step.
-  Updated: 2026-12-19T12:17:15Z
+  Updated: 2026-12-27T20:48:09Z
   Total Products: 66
 - [Home & Lifestyle Comfort](https://trefir.com/collections/home-lifestyle-comfort): Bring home comfort to the streets. Explore our Home & Lifestyle Comfort collection featuring high quality clogs and slippers designed for both indoor and outdoor wear.
-  Updated: 2026-12-21T12:11:18Z
-  Total Products: 54
+  Updated: 2026-12-29T12:14:57Z
+  Total Products: 55
 - [Best Sellers New](https://trefir.com/collections/best-sellers-new)
-  Updated: 2026-12-19T12:17:15Z
+  Updated: 2026-12-26T21:23:15Z
   Total Products: 29
 - [Outlet Collection](https://trefir.com/collections/outlet-collection)
-  Updated: 2026-12-18T12:16:50Z
+  Updated: 2026-12-27T20:48:09Z
   Total Products: 46
-- [Fall-Winter Products](https://trefir.com/collections/fall-winter-products)
-  Updated: 2026-12-21T12:11:18Z
-  Total Products: 34
+- [Fall-Winter Products](https://trefir.com/collections/fall-winter-products): Explore Trefir's Fall Winter Collection of cozy slippers, clogs, suede styles and genuine leather shoes. Discover versatile everyday footwear for men and women.
+  Updated: 2026-12-29T12:14:57Z
+  Total Products: 35
 
 ## Blogs
 
