@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-01-04T18:48:03Z
 - Contact Email: kunwarjadaorganics@gmail.com
-- Updated At: 2026-12-23T00:23:03.055Z
+- Updated At: 2026-12-30T00:29:51.717Z
 
 # Kodand Honey
 
@@ -625,6 +625,14 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
     Updated: 2026-12-22T12:00:29Z
     Author: Kodand Honey Team
     Tags: benefits, health benefits, honey, honey benefits, indian honey, jamun, jamun honey, jamun honey uses, kodand honey, natural honey, pure honey, raw honey, refreshing summer drinks, summer recipes
+  - [Ayurvedic Well-being: Jamun Honey’s Role in a Balanced Diet](https://iamkodand.in/blogs/news/ayurvedic-well-being-jamun-honey-s-role-in-a-balanced-diet): Ayurvedic Well-being: Jamun Honey’s Role in a Balanced Diet
+    Updated: 2026-12-23T12:04:01Z
+    Author: Kodand Honey Team
+    Tags: ayurveda, ayurvedic diet support, balanced diet, health benefits, honey, honey benefits, indian honey, jamun, jamun honey, jamun honey benefits, kodand honey, natural honey, pure honey, raw honey
+  - [Is Jamun Honey the Perfect Gift for Diwali Celebrations?](https://iamkodand.in/blogs/news/is-jamun-honey-the-perfect-gift-for-diwali-celebrations): Is Jamun Honey the Perfect Gift for Diwali Celebrations?
+    Updated: 2026-12-29T12:00:37Z
+    Author: Kodand Honey Team
+    Tags: diwali, diwali gift ideas, diwali gifts, honey, honey benefits, indian honey, jamun, jamun honey, jamun honey benefits, kodand honey, natural honey, pure honey, raw honey
 - [Benefits of Raw Honey – Why KODAND Raw Honey is a Daily Superfood](https://iamkodand.in/blogs/benefits-of-raw-honey-why-kodand-raw-honey-is-a-daily-superfood)
   - [Honey: Your Complete Guide to Pure, Raw & Natural Honey](https://iamkodand.in/blogs/benefits-of-raw-honey-why-kodand-raw-honey-is-a-daily-superfood/honey-the-ultimate-guide-to-pure-raw-natural-honey-benefits-uses-buying-guide): Honey: Your Complete Guide to Pure, Raw & Natural Honey
     Updated: 2026-08-19T11:23:29Z
@@ -1104,7 +1112,7 @@ Welcome to the official knowledge file for Kodand Honey. We are an Indian premiu
 ## Policies
 
 - [Privacy Policy](https://iamkodand.in/policies/privacy-policy)
-  Updated: 2026-12-15T18:35:12Z
+  Updated: 2026-12-29T00:26:24Z
 - [Shipping Policy](https://iamkodand.in/policies/shipping-policy)
   Updated: 2026-05-13T07:16:35Z
 - [Refund Policy](https://iamkodand.in/policies/refund-policy)
