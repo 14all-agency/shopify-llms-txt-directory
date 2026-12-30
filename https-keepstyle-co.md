@@ -6,12 +6,12 @@
 - Timezone: Europe/Kyiv
 - Created At: 2023-11-30T11:57:17Z
 - Contact Email: its@keepstyle.co
-- Updated At: 2026-12-22T01:39:03.324Z
+- Updated At: 2026-12-30T01:22:46.973Z
 
 ## Products
 
 - [худі " idol" у чорному кольорі | Keepstyle](https://keepstyle.co/products/худі--idol-у-чорному-кольорі): Худі " idol" у чорному кольорі від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T23:35:13Z
+  Updated: 2026-12-28T14:21:12Z
   Vendor: keepstyle
   Product Type: Худі
   Availability: Available
@@ -99,7 +99,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/e02b3b184ee6074b6d95a93c7493b060_6cd6914c-8415-44e0-928f-52fa4664905e.jpg?v=1703266387
     Price: 3 489,00 ₴ UAH
 - [Топ mesh подвійний у блакитному кольорі | Keepstyle](https://keepstyle.co/products/double-mesh-top-1): Топ mesh подвійний у блакитному кольорі Keepstyle. Склад: поліамід 81%, еластан 19%. Розміри XS–L.
-  Updated: 2026-12-22T00:35:45Z
+  Updated: 2026-12-27T14:42:05Z
   Vendor: keepstyle
   Product Type: Топи
   Availability: Available
@@ -205,7 +205,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/7e9eb4ec28dc726d39ca3a56d3ae9c2c.jpg?v=1703272495
     Price: 3 199,00 ₴ UAH
 - [худі "unbrushed" у кольорі bubble | Keepstyle](https://keepstyle.co/products/hoodie-unbrushed-1): Худі "unbrushed" у кольорі bubble від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T23:34:36Z
+  Updated: 2026-12-25T11:19:30Z
   Vendor: keepstyle
   Product Type: Худі
   Availability: Available
@@ -223,7 +223,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/1d188a2490dc2c1b5e24c605e56280e3_f35020a0-b265-4858-95c8-37f4eb533da4.jpg?v=1774862608
     Price: 2 469,00 ₴ UAH
   - [L / bubble](https://keepstyle.co/products/hoodie-unbrushed-1?variant=48091838153039)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/1d188a2490dc2c1b5e24c605e56280e3_f35020a0-b265-4858-95c8-37f4eb533da4.jpg?v=1774862608
     Price: 2 469,00 ₴ UAH
 - [світшот "kvity" у кольорі сірий меланж | Keepstyle](https://keepstyle.co/products/kvity-sweatshirt-1): Світшот "kvity" у кольорі сірий меланж від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
@@ -274,7 +274,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/6edf3cbbe25273a30e2e512c73100c22.jpg?v=1703277434
     Price: 1 789,00 ₴ UAH
 - [мінісукня "lace" | Keepstyle](https://keepstyle.co/products/lace-mini-dress): Мінісукня lace з еластичного мережива: приталений фасон, подовжені рукави, потайна блискавка ззаду. Чорний колір, розміри XS–L. Доставка по Україні.
-  Updated: 2026-12-21T21:51:03Z
+  Updated: 2026-12-22T22:05:20Z
   Vendor: keepstyle
   Product Type: Сукні
   Availability: Available
@@ -295,8 +295,30 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/58ccec5365ddd7791733b0d50670617f.jpg?v=1703277692
     Price: 2 159,00 ₴ UAH
+- [*топ "lilith" у чорному кольорі special selection](https://keepstyle.co/products/lilith-top): ця річ входить в категорію "Речі, що потребують уваги" — виробничі зразки в ідеальному стані та партійні вироби із незначними дефектами, які при додатковому мінімальному догляді залишаться у гарному стані. категорія НЕ містить речей, які мають неносибельний стан або потребують складного догляду. просимо звернути увагу, що "Речі, що потребують уваги" не підлягають поверненню та обміну. кожна річ детально описана нижче. топ lilith у чорному кольорі:перед першим використанням рекомендуємо ретельно випрати виріб окремо, оскільки тканина може линяти та залишати сліди барвника кроп топ обтислий чорного кольору - відмінне доповнення до вечірнього образу. ідеальна посадка топа по фігурі забезпечується еластичним біфлексом, який дозволяє вільно рухатися і гарантує комфорт під час танців, а також надає виробу розкішний блискучий вигляд, завдяки чому ви неодмінно опинитеся в центрі уваги. рукав комфортно переходить у рукавичку, яка легко знімається і перетворюється в аксесуартоп на довгий рукав - ідеальний елемент для творення різноманітних образів та вираження свого стилю. він прекрасно поєднується зі спідницями різної довжини, спортивними штанами, футболками або джинсами, відкриваючи широкі можливості для експериментів ОСНОВНІ ДЕТАЛІ ▪ облягає фігуру▪ насичений яскравий колір▪ еластичний блискучик матеріал▪ знімна рукавичка ПАРАМЕТРИ МОДЕЛІ зріст моделі 170 см, 77-56-85, на ній розмір S
+  Updated: 2026-12-29T08:15:04Z
+  Vendor: keepstyle
+  Product Type: Tops
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/969cc67b5396f941f037535757aa1aad.jpg?v=1709125165
+  - [XS / black](https://keepstyle.co/products/lilith-top?variant=48104943288655)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/969cc67b5396f941f037535757aa1aad.jpg?v=1709125165
+    Price: 1 949,00 ₴ UAH
+  - [S / black](https://keepstyle.co/products/lilith-top?variant=48104943485263)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/969cc67b5396f941f037535757aa1aad.jpg?v=1709125165
+    Price: 1 949,00 ₴ UAH
+  - [M / black](https://keepstyle.co/products/lilith-top?variant=48104943616335)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/969cc67b5396f941f037535757aa1aad.jpg?v=1709125165
+    Price: 1 949,00 ₴ UAH
+  - [L / black](https://keepstyle.co/products/lilith-top?variant=48104943747407)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/969cc67b5396f941f037535757aa1aad.jpg?v=1709125165
+    Price: 1 949,00 ₴ UAH
 - [топ "lilith" у кольорі електрик | Keepstyle](https://keepstyle.co/products/lilith-top-1): Топ "lilith" у кольорі електрик від Keepstyle: облягаючий фасон. Розміри XS–XXL, доставка по Україні.
-  Updated: 2026-12-22T00:35:44Z
+  Updated: 2026-12-28T19:36:05Z
   Vendor: keepstyle
   Product Type: Топи
   Availability: Available
@@ -324,7 +346,7 @@
     Availability: Not Available
     Price: 2 389,00 ₴ UAH
 - [топ "lilith" у кольорі фуксія | Keepstyle](https://keepstyle.co/products/lilith-top-2): Топ "lilith" у кольорі фуксія від Keepstyle: облягаючий фасон. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-22T00:35:38Z
+  Updated: 2026-12-29T22:39:05Z
   Vendor: keepstyle
   Product Type: Топи
   Availability: Available
@@ -346,7 +368,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/28c5980c3ed6e77a8c09c5e5351cf389_a1e2355b-75c5-4a9a-9453-534dd95360b5.jpg?v=1763631495
     Price: 2 389,00 ₴ UAH
 - [топ із грубого рубчика у кольорі фуксія | Keepstyle](https://keepstyle.co/products/rough-ribbed-top): Топ із грубого рубчика у кольорі фуксія від Keepstyle: облягаючий фасон. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-22T00:35:43Z
+  Updated: 2026-12-28T14:43:07Z
   Vendor: keepstyle
   Product Type: Топи
   Availability: Available
@@ -368,13 +390,13 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/008cbc5ed64d70c6e6d731b429a28bb0.jpg?v=1703592584
     Price: 489,00 ₴ UAH
 - [топ із грубого рубчика у чорному кольорі | Keepstyle](https://keepstyle.co/products/rough-ribbed-top-1): Топ із грубого рубчика у чорному кольорі від Keepstyle: облягаючий фасон. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-22T00:35:44Z
+  Updated: 2026-12-22T14:06:30Z
   Vendor: keepstyle
   Product Type: Топи
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/e5510ed5f8207b41f64038736bb953e3.jpg?v=1703678113
   - [XS / black](https://keepstyle.co/products/rough-ribbed-top-1?variant=48108074369359)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/745940cb8f74867a46b122a2adaffc77_c88406ca-86d9-4a35-a1be-1d1f18d9d813.jpg?v=1746446879
     Price: 489,00 ₴ UAH
   - [S / black](https://keepstyle.co/products/rough-ribbed-top-1?variant=48108074467663)
@@ -390,7 +412,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/745940cb8f74867a46b122a2adaffc77_c88406ca-86d9-4a35-a1be-1d1f18d9d813.jpg?v=1746446879
     Price: 489,00 ₴ UAH
 - [топ із грубого рубчика у кольорі сірий меланж | Keepstyle](https://keepstyle.co/products/rough-ribbed-top-2): Топ із грубого рубчика у кольорі сірий меланж від Keepstyle: облягаючий фасон. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-22T00:35:46Z
+  Updated: 2026-12-28T14:43:07Z
   Vendor: keepstyle
   Product Type: Топи
   Availability: Available
@@ -433,8 +455,30 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/0ba1a92c7b5d4eaa930253b4d79478ac_ad0be18f-bddd-4ace-839e-94cc91f3a557.jpg?v=1703681133
     Price: 2 339,00 ₴ UAH
+- [*лонгслів "lilith" у чорному кольорі special selection](https://keepstyle.co/products/long-sleeve-lilith): ця річ входить в категорію "Речі, що потребують уваги" — виробничі зразки в ідеальному стані та партійні вироби із незначними дефектами, які при додатковому мінімальному догляді залишаться у гарному стані. категорія НЕ містить речей, які мають неносибельний стан або потребують складного догляду. просимо звернути увагу, що "Речі, що потребують уваги" не підлягають поверненню та обміну. кожна річ детально описана нижче. лонгслів lilith у чорному кольорі:перед першим використанням рекомендуємо ретельно випрати виріб окремо, оскільки тканина може линяти та залишати сліди барвника чорний лонгслів "lilith" - відмінне доповнення до вечірнього образу. лонгслів ідеально сідає по фігурі завдяки еластичному біфлексу, який добре тягнеться, не сковує рухи і надає виробу розкішного і блискучого зовнішнього вигляду, тому в ньому можна танцювати, робити селфі та бути у центрі уваги. рукав комфортно переходить у рукавичку, яка легко знімається і перетворюється в аксесуарз цим лонгслівом можна робити безліч експериментів при створенні своїх образів, від мінімалістичних до супер яскравих, комбінуючи його зі спідницями різної довжини, спортивними штанами, футболками чи джинсами ОСНОВНІ ДЕТАЛІ ▪ облягає фігуру▪ насичений колір▪ еластичний блискучий матеріал▪ знімна рукавичка ПАРАМЕТРИ МОДЕЛІ зріст 170 см, 77-56-85, на моделі розмір S
+  Updated: 2026-12-29T17:28:46Z
+  Vendor: keepstyle
+  Product Type: Longsleeves
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/2ca02675e836ff1c1991128ba1e6f028.jpg?v=1746164615
+  - [XS / black](https://keepstyle.co/products/long-sleeve-lilith?variant=48108493013327)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/2ca02675e836ff1c1991128ba1e6f028.jpg?v=1746164615
+    Price: 2 099,00 ₴ UAH
+  - [S / black](https://keepstyle.co/products/long-sleeve-lilith?variant=48108493177167)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/2ca02675e836ff1c1991128ba1e6f028.jpg?v=1746164615
+    Price: 2 099,00 ₴ UAH
+  - [M / black](https://keepstyle.co/products/long-sleeve-lilith?variant=48108493341007)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/2ca02675e836ff1c1991128ba1e6f028.jpg?v=1746164615
+    Price: 2 099,00 ₴ UAH
+  - [L / black](https://keepstyle.co/products/long-sleeve-lilith?variant=48108493504847)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/2ca02675e836ff1c1991128ba1e6f028.jpg?v=1746164615
+    Price: 2 099,00 ₴ UAH
 - [лонгслів "lilith" у блакитному кольорі | Keepstyle](https://keepstyle.co/products/long-sleeve-lilith-1): Лонгслів "lilith" у блакитному кольорі від Keepstyle: облягаючий фасон. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T21:53:56Z
+  Updated: 2026-12-28T07:40:35Z
   Vendor: keepstyle
   Product Type: Лонгсліви
   Availability: Available
@@ -444,7 +488,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/ea57c2bbe753b5f8ee48ffbb2a54c508.jpg?v=1743860645
     Price: 2 849,00 ₴ UAH
   - [S / blue](https://keepstyle.co/products/long-sleeve-lilith-1?variant=48108502221135)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/ea57c2bbe753b5f8ee48ffbb2a54c508.jpg?v=1743860645
     Price: 2 849,00 ₴ UAH
   - [M / blue](https://keepstyle.co/products/long-sleeve-lilith-1?variant=48108502352207)
@@ -456,7 +500,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/ea57c2bbe753b5f8ee48ffbb2a54c508.jpg?v=1743860645
     Price: 2 849,00 ₴ UAH
 - [лонгслів "lilith" у кольорі фуксія | Keepstyle](https://keepstyle.co/products/long-sleeve-lilith-3): Лонгслів "lilith" у кольорі фуксія від Keepstyle: облягаючий фасон. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T21:54:10Z
+  Updated: 2026-12-22T14:01:56Z
   Vendor: keepstyle
   Product Type: Лонгсліви
   Availability: Available
@@ -578,7 +622,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/5e7b885564f6ee18ee8f0294a403ed61_3e80967a-5c96-401e-9fc5-d59d126a7a66.jpg?v=1703769783
     Price: 1 569,00 ₴ UAH
 - [бомбер атласний у кольорі електрик | Keepstyle](https://keepstyle.co/products/satin-bomber-in-electric-color): Атласний бомбер у кольорі електрик від Keepstyle: супер oversize, утеплювач, трикотажні манжети, витримує до -5℃. Доставка по Україні.
-  Updated: 2026-12-21T21:54:05Z
+  Updated: 2026-12-29T14:01:56Z
   Vendor: keepstyle
   Product Type: Бомбери
   Availability: Available
@@ -596,7 +640,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/672a8a4b27a007ffdb58adfdec54f71b_7d677668-a9cf-4092-8d42-803f0a7620f3.jpg?v=1703799916
     Price: 4 869,00 ₴ UAH
 - [бомбер атласний у молочному кольорі | Keepstyle](https://keepstyle.co/products/satin-bomber-in-milky-color): Атласний бомбер у молочному кольорі від Keepstyle: супер oversize, утеплювач, трикотажні манжети, витримує до -5℃. Доставка по Україні.
-  Updated: 2026-12-21T21:54:04Z
+  Updated: 2026-12-22T04:57:34Z
   Vendor: keepstyle
   Product Type: Бомбери
   Availability: Available
@@ -632,7 +676,7 @@
     Availability: Available
     Price: 1 569,00 ₴ UAH
 - [бомбер oversize у чорному кольорі | Keepstyle](https://keepstyle.co/products/oversize-bomber-in-black-color): Бомбер oversize у чорному кольорі від Keepstyle: утеплювач слімптекс, капюшон, глибокі кишені, до -10℃. Доставка по Україні.
-  Updated: 2026-12-21T21:54:11Z
+  Updated: 2026-12-25T00:56:41Z
   Vendor: keepstyle
   Product Type: Бомбери
   Availability: Available
@@ -650,7 +694,7 @@
     Availability: Not Available
     Price: 5 019,00 ₴ UAH
 - [Бомбер oversize у чорному кольорі | Keepstyle](https://keepstyle.co/products/oversize-bomber-in-black-color-1): Бомбер oversize у чорному кольорі від Keepstyle: утеплювач, капюшон, манжети, до -10℃, під замовлення. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T21:53:56Z
+  Updated: 2026-12-25T00:56:41Z
   Vendor: keepstyle
   Product Type: Bombers
   Availability: Available
@@ -730,24 +774,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/8e7277cddee445d87d21339e3fce8ac6_52e0b50d-65fd-40fd-8ed5-ff648be37f3b.jpg?v=1703946166
     Price: 2 329,00 ₴ UAH
-- [світшот "destroyed" у чорному кольорі | Keepstyle](https://keepstyle.co/products/destroyed-sweatshirt-in-black-color): Світшот "destroyed" у чорному кольорі від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T23:34:28Z
-  Vendor: keepstyle
-  Product Type: Світшоти
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/75459736995b21a4430597fb6d9f9653.jpg?v=1703946932
-  - [XS / black](https://keepstyle.co/products/destroyed-sweatshirt-in-black-color?variant=48118874931535)
-    Availability: Available
-    Price: 2 889,00 ₴ UAH
-  - [S / black](https://keepstyle.co/products/destroyed-sweatshirt-in-black-color?variant=48118874997071)
-    Availability: Not Available
-    Price: 2 889,00 ₴ UAH
-  - [M / black](https://keepstyle.co/products/destroyed-sweatshirt-in-black-color?variant=48118875062607)
-    Availability: Not Available
-    Price: 2 889,00 ₴ UAH
-  - [L / black](https://keepstyle.co/products/destroyed-sweatshirt-in-black-color?variant=48118875128143)
-    Availability: Not Available
-    Price: 2 889,00 ₴ UAH
 - [світшот "destroyed" у кольорі forest | Keepstyle](https://keepstyle.co/products/destroyed-sweatshirt-in-forest-color): Світшот "destroyed" у кольорі forest від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
   Updated: 2026-12-21T23:35:55Z
   Vendor: keepstyle
@@ -894,20 +920,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/73933464603dbbf13bdd1c98033620d1_4ab4bd20-e4fe-4abe-b873-03a745f0a6bd.jpg?v=1749988242
     Price: 2 589,00 ₴ UAH
-- [Брюки "a la cargo" у кольорі galaxy | Keepstyle](https://keepstyle.co/products/pants-a-la-cargo-in-galaxy-color): Брюки "a la cargo" у кольорі galaxy від Keepstyle: глянцева плащова тканина, що не промокає, гумки з фіксаторами. Розміри XS-S та M-L, доставка по Україні.
-  Updated: 2026-12-21T21:54:07Z
-  Vendor: keepstyle
-  Product Type: Trousers
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/3dc6f209535014c3571e449eed45f78d_1.jpg?v=1704447436
-  - [XS-S / galaxy](https://keepstyle.co/products/pants-a-la-cargo-in-galaxy-color?variant=48143561359695)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/509e4a9a18dd1dd878823ad0e3f5c222_1_78c6049a-18ee-40bc-a75e-08e9110fdd3a.jpg?v=1704447436
-    Price: 2 659,00 ₴ UAH
-  - [M-L / galaxy](https://keepstyle.co/products/pants-a-la-cargo-in-galaxy-color?variant=48143561457999)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/509e4a9a18dd1dd878823ad0e3f5c222_1_78c6049a-18ee-40bc-a75e-08e9110fdd3a.jpg?v=1704447436
-    Price: 2 659,00 ₴ UAH
 - [брюки "a la cargo" у кольорі forest | Keepstyle](https://keepstyle.co/products/pants-a-la-cargo-in-forest-color): Брюки "a la cargo" у кольорі forest від Keepstyle: глянцева плащова тканина. Розміри XS-S та M-L, доставка по Україні.
   Updated: 2026-12-21T23:08:46Z
   Vendor: keepstyle
@@ -923,7 +935,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/a2777c0e724a9fb31dfb1e2567394b4f_1.jpg?v=1704447568
     Price: 2 129,00 ₴ UAH
 - [шорти "a la cargo" у кольорі forest | Keepstyle](https://keepstyle.co/products/shorts-a-la-cargo-in-forest-color): Шорти "a la cargo" у кольорі forest від Keepstyle: глянцева плащова тканина. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T22:43:28Z
+  Updated: 2026-12-29T23:37:41Z
   Vendor: keepstyle
   Product Type: Шорти
   Availability: Available
@@ -963,7 +975,7 @@
     Availability: Available
     Price: 4 598,00 ₴ UAH
 - [Футболка "fuck that world" у чорному кольорі | Keepstyle](https://keepstyle.co/products/t-shirt-fuck-that-world-in-black-color): Футболка "fuck that world" у чорному кольорі від Keepstyle: oversize, спущене плече, 100% бавовна. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T21:57:51Z
+  Updated: 2026-12-24T02:11:40Z
   Vendor: keepstyle
   Product Type: T-shirts
   Availability: Available
@@ -985,7 +997,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/92eafad29c0de558ad4b388a77d553b2.jpg?v=1704816624
     Price: 2 199,00 ₴ UAH
 - [футболка "fuck that world" у білому кольорі | Keepstyle](https://keepstyle.co/products/t-shirt-fuck-that-world-in-white-color): Футболка "fuck that world" у білому кольорі від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T21:57:51Z
+  Updated: 2026-12-29T12:42:37Z
   Vendor: keepstyle
   Product Type: Футболки
   Availability: Available
@@ -1067,24 +1079,6 @@
   - [XXL / white](https://keepstyle.co/products/t-shirt-guardians-in-white-color-1?variant=57814227288399)
     Availability: Available
     Price: 2 249,00 ₴ UAH
-- [Футболка "i would fuck me" у чорному кольорі | Keepstyle](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-black-color): Футболка "i would fuck me" у чорному кольорі від Keepstyle: oversize, спущене плече, 100% бавовна. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T21:57:49Z
-  Vendor: keepstyle
-  Product Type: T-shirts
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/i_would_fuck_black_site_de0ab7a6-9b19-4561-abf5-62133716ff2c.jpg?v=1746435787
-  - [XS / black](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-black-color?variant=48162794045775)
-    Availability: Not Available
-    Price: 2 029,00 ₴ UAH
-  - [S / black](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-black-color?variant=48162794111311)
-    Availability: Not Available
-    Price: 2 029,00 ₴ UAH
-  - [M / black](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-black-color?variant=48162794176847)
-    Availability: Available
-    Price: 2 029,00 ₴ UAH
-  - [L / black](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-black-color?variant=48162794242383)
-    Availability: Not Available
-    Price: 2 029,00 ₴ UAH
 - [Футболка "i would fuck me" у червоному кольорі | Keepstyle](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-red-color-1): Футболка "i would fuck me" у червоному кольорі від Keepstyle: oversize, бавовна 95%, еластан 5%. Розміри XS–L, доставка по Україні.
   Updated: 2026-12-21T21:57:51Z
   Vendor: keepstyle
@@ -1121,24 +1115,6 @@
   - [L / red](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-red-color-2?variant=48162910044495)
     Availability: Available
     Price: 1 669,00 ₴ UAH
-- [футболка "i would fuck me" у чорному кольорі | Keepstyle](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-black-color-1): Футболка "i would fuck me" у чорному кольорі від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T21:57:51Z
-  Vendor: keepstyle
-  Product Type: Футболки
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/ee1f5c238ee2f23b37c479f495570d13.jpg?v=1704819507
-  - [XS / black](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-black-color-1?variant=48162965455183)
-    Availability: Not Available
-    Price: 2 029,00 ₴ UAH
-  - [S / black](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-black-color-1?variant=48162965520719)
-    Availability: Not Available
-    Price: 2 029,00 ₴ UAH
-  - [M / black](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-black-color-1?variant=48162965586255)
-    Availability: Available
-    Price: 2 029,00 ₴ UAH
-  - [L / black](https://keepstyle.co/products/t-shirt-i-would-fuck-me-in-black-color-1?variant=48162965651791)
-    Availability: Not Available
-    Price: 2 029,00 ₴ UAH
 - [футболка "above pose" у кольорі vanilla | Keepstyle](https://keepstyle.co/products/t-shirt-above-pose-in-vanilla-color): Футболка "above pose" у кольорі vanilla від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
   Updated: 2026-12-21T21:57:51Z
   Vendor: keepstyle
@@ -1493,7 +1469,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/a6c51409d457bde79ceef42ad19cba92.jpg?v=1704904293
     Price: 1 579,00 ₴ UAH
 - [світшот "basic" у кольорі bubble | Keepstyle](https://keepstyle.co/products/basic-sweatshirt-in-bubble-color): Світшот "basic" у кольорі bubble від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T23:34:28Z
+  Updated: 2026-12-29T08:42:55Z
   Vendor: keepstyle
   Product Type: Світшоти
   Availability: Available
@@ -1537,7 +1513,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/066c485875d2aa3f7ff87595c426a64a_798c0640-85a3-4009-8508-71fc6692d513.png?v=1750249689
     Price: 1 549,00 ₴ UAH
 - [світшот "basic" у червоному кольорі | Keepstyle](https://keepstyle.co/products/basic-sweatshirt-in-red-color): Світшот "basic" у червоному кольорі від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T23:35:56Z
+  Updated: 2026-12-29T12:17:36Z
   Vendor: keepstyle
   Product Type: Світшоти
   Availability: Available
@@ -1551,7 +1527,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/767529289002ea56c31a0f90bf20944f_db05e176-918b-4f54-9258-747253756a5e.jpg?v=1704906020
     Price: 1 579,00 ₴ UAH
   - [M / red](https://keepstyle.co/products/basic-sweatshirt-in-red-color?variant=48168365982031)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/767529289002ea56c31a0f90bf20944f_db05e176-918b-4f54-9258-747253756a5e.jpg?v=1704906020
     Price: 1 579,00 ₴ UAH
   - [L / red](https://keepstyle.co/products/basic-sweatshirt-in-red-color?variant=48168366178639)
@@ -1719,7 +1695,7 @@
     Availability: Not Available
     Price: 2 349,00 ₴ UAH
 - [Штани "groove" у червоному кольорі | Keepstyle](https://keepstyle.co/products/pants-groove-in-red-color): Штани "groove" у червоному кольорі від Keepstyle: oversize, бічні кишені, шнурки, 100% бавовняний футер. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T22:09:01Z
+  Updated: 2026-12-25T17:13:46Z
   Vendor: keepstyle
   Product Type: Trousers
   Availability: Available
@@ -1848,7 +1824,7 @@
     Availability: Not Available
     Price: 3 339,00 ₴ UAH
 - [Лонгслів "lilith" у блакитному кольорі | Keepstyle](https://keepstyle.co/products/long-sleeve-lilith-in-blue-color): Лонгслів "lilith" у блакитному кольорі від Keepstyle: еластичний біфлекс, обтислий фасон, вечірній образ. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T22:09:01Z
+  Updated: 2026-12-22T14:01:38Z
   Vendor: keepstyle
   Product Type: Longsleeves
   Availability: Available
@@ -1866,7 +1842,7 @@
     Availability: Available
     Price: 2 849,00 ₴ UAH
 - [Лонгслів "lilith" у кольорі фуксія | Keepstyle](https://keepstyle.co/products/long-sleeve-lilith-in-fuchsia-color): Лонгслів "lilith" у кольорі фуксія від Keepstyle: еластичний біфлекс, обтислий фасон, вечірній образ. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T22:09:02Z
+  Updated: 2026-12-29T12:48:06Z
   Vendor: keepstyle
   Product Type: Longsleeves
   Availability: Available
@@ -1875,7 +1851,7 @@
     Availability: Available
     Price: 2 849,00 ₴ UAH
   - [S / fuchsia](https://keepstyle.co/products/long-sleeve-lilith-in-fuchsia-color?variant=48234259644751)
-    Availability: Available
+    Availability: Not Available
     Price: 2 849,00 ₴ UAH
   - [M / fuchsia](https://keepstyle.co/products/long-sleeve-lilith-in-fuchsia-color?variant=48234259677519)
     Availability: Not Available
@@ -2100,7 +2076,7 @@
     Availability: Available
     Price: 1 939,00 ₴ UAH
 - [футболка "woman" у білому кольорі | Keepstyle](https://keepstyle.co/products/t-shirt-woman-in-white-color): Футболка "woman" у білому кольорі від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T22:09:01Z
+  Updated: 2026-12-24T11:33:26Z
   Vendor: keepstyle
   Product Type: Футболки
   Availability: Available
@@ -2154,7 +2130,7 @@
     Availability: Not Available
     Price: 1 619,00 ₴ UAH
 - [футболка "eyes don't lie" у білому кольорі | Keepstyle](https://keepstyle.co/products/t-shirt-eyes-don-t-lie-in-white-color): Футболка "eyes don't lie" у білому кольорі від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T22:09:01Z
+  Updated: 2026-12-24T02:11:42Z
   Vendor: keepstyle
   Product Type: Футболки
   Availability: Available
@@ -2190,7 +2166,7 @@
     Availability: Available
     Price: 3 473,00 ₴ UAH
 - [Боді smooth у чорному кольорі | Keepstyle](https://keepstyle.co/products/smooth-bodysuit-in-black-color): Боді smooth у чорному кольорі Keepstyle. Склад: поліамід 80%, еластан 20%. Розміри XS–L.
-  Updated: 2026-12-22T00:35:52Z
+  Updated: 2026-12-28T10:20:51Z
   Vendor: keepstyle
   Product Type: Боді
   Availability: Available
@@ -2199,7 +2175,7 @@
     Availability: Available
     Price: 989,00 ₴ UAH
   - [S](https://keepstyle.co/products/smooth-bodysuit-in-black-color?variant=48597948105039)
-    Availability: Not Available
+    Availability: Available
     Price: 989,00 ₴ UAH
   - [M](https://keepstyle.co/products/smooth-bodysuit-in-black-color?variant=48597948137807)
     Availability: Not Available
@@ -2208,7 +2184,7 @@
     Availability: Not Available
     Price: 989,00 ₴ UAH
 - [Боді smooth у білому кольорі | Keepstyle](https://keepstyle.co/products/smooth-bodysuit-in-white-color): Боді smooth у білому кольорі Keepstyle. Склад: поліамід 80%, еластан 20%. Розміри XS–L.
-  Updated: 2026-12-22T00:35:52Z
+  Updated: 2026-12-24T02:11:43Z
   Vendor: keepstyle
   Product Type: Боді
   Availability: Available
@@ -2226,7 +2202,7 @@
     Availability: Available
     Price: 989,00 ₴ UAH
 - [велосипедки "lace" у білому кольорі | Keepstyle](https://keepstyle.co/products/lace-biker-shorts-in-white-color): Велосипедки "lace" у білому кольорі від Keepstyle: обтислий фасон. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T22:44:16Z
+  Updated: 2026-12-24T02:11:43Z
   Vendor: keepstyle
   Product Type: Велосипедки
   Availability: Available
@@ -2262,7 +2238,7 @@
     Availability: Available
     Price: 1 669,00 ₴ UAH
 - [штани "lace" у чорному кольорі | Keepstyle](https://keepstyle.co/products/pants-lace-in-black-color): Штани "lace" у чорному кольорі від Keepstyle: обтислий фасон. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T23:08:47Z
+  Updated: 2026-12-27T00:24:24Z
   Vendor: keepstyle
   Product Type: Штани
   Availability: Available
@@ -2403,7 +2379,7 @@
     Availability: Not Available
     Price: 2 753,00 ₴ UAH
 - [піджак "Vivienne" | Keepstyle](https://keepstyle.co/products/піджак-vivienne): Піджак "Vivienne" від Keepstyle: oversize фасон, широке плече, внутрішня підкладка, принт у клітинку. Доставка по Україні.
-  Updated: 2026-12-21T22:15:11Z
+  Updated: 2026-12-22T04:57:35Z
   Vendor: keepstyle
   Product Type: Піджаки
   Availability: Available
@@ -2414,18 +2390,6 @@
   - [M-L](https://keepstyle.co/products/піджак-vivienne?variant=54581819408719)
     Availability: Available
     Price: 4 129,00 ₴ UAH
-- [светр буклє | Keepstyle](https://keepstyle.co/products/светр-буклє): Светр буклє від Keepstyle: фасон oversize. Розміри XS-S та M-L, доставка по Україні.
-  Updated: 2026-12-21T23:35:11Z
-  Vendor: keepstyle
-  Product Type: Светри
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/883f8b15015675880604d74fa8874cd4.jpg?v=1741135940
-  - [XS-S](https://keepstyle.co/products/светр-буклє?variant=54581867217231)
-    Availability: Not Available
-    Price: 2 539,00 ₴ UAH
-  - [M-L](https://keepstyle.co/products/светр-буклє?variant=54581867249999)
-    Availability: Available
-    Price: 2 539,00 ₴ UAH
 - [світшот "life" у сірому кольорі | Keepstyle](https://keepstyle.co/products/світшот-life-у-сірому-кольорі): Світшот "life" у сірому кольорі від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
   Updated: 2026-12-21T23:35:56Z
   Vendor: keepstyle
@@ -2445,7 +2409,7 @@
     Availability: Available
     Price: 1 369,00 ₴ UAH
 - [сукня dark silver | Keepstyle](https://keepstyle.co/products/сукня-dark-silver): Сукня dark silver (темне срібло) з блискучого трикотажу: облягаючий фасон, довжина міді, довгі рукави. Вечірня сукня, розміри XS–L. Keepstyle.
-  Updated: 2026-12-21T22:15:10Z
+  Updated: 2026-12-29T23:37:47Z
   Vendor: keepstyle
   Product Type: Сукні
   Availability: Available
@@ -2463,7 +2427,7 @@
     Availability: Available
     Price: 3 749,00 ₴ UAH
 - [сукня pink gold | Keepstyle](https://keepstyle.co/products/сукня-pink-gold): Сукня pink gold (рожеве золото) з блискучого трикотажу: облягаючий фасон, довжина міді, довгі рукави. Вечірня сукня, розміри XS–L. Keepstyle.
-  Updated: 2026-12-21T22:15:09Z
+  Updated: 2026-12-23T08:49:21Z
   Vendor: keepstyle
   Product Type: Сукні
   Availability: Available
@@ -2571,7 +2535,7 @@
     Availability: Available
     Price: 2 889,00 ₴ UAH
 - [бомбер зі стрічками | Keepstyle](https://keepstyle.co/products/бомбер-зі-стрічками): Чорний атласний бомбер зі стрічками від Keepstyle: oversize фасон, утеплювач, трикотажні манжети, декоративні стрічки. Доставка по Україні.
-  Updated: 2026-12-21T22:15:09Z
+  Updated: 2026-12-28T10:51:58Z
   Vendor: keepstyle
   Product Type: Бомбери
   Availability: Available
@@ -2622,7 +2586,7 @@
     Availability: Available
     Price: 839,00 ₴ UAH
 - [зіпер укорочений з довгими шнурками у кольорі bubble | Keepstyle](https://keepstyle.co/products/зіпер-укорочений-з-довгими-шнурками-у-кольорі-bubble): Зіпер укорочений з довгими шнурками у кольорі bubble від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T23:35:16Z
+  Updated: 2026-12-28T14:43:16Z
   Vendor: keepstyle
   Product Type: Зіпери
   Availability: Available
@@ -2661,7 +2625,7 @@
     Availability: Available
     Price: 1 849,00 ₴ UAH
 - [футболка "sweet depression" у кольорі vanilla | Keepstyle](https://keepstyle.co/products/футболка-sweet-depression-у-кольорі-vanilla): Футболка "sweet depression" у кольорі vanilla від Keepstyle: фасон oversize. Розміри XS–XXL, доставка по Україні.
-  Updated: 2026-12-21T22:15:09Z
+  Updated: 2026-12-29T15:21:00Z
   Vendor: keepstyle
   Product Type: Футболки
   Availability: Available
@@ -2728,7 +2692,7 @@
     Availability: Available
     Price: 3 849,00 ₴ UAH
 - [шкіряна косуха chick punky | Keepstyle](https://keepstyle.co/products/chick-punky-шкіряна-косуха): Шкіряна косуха chick punky від Keepstyle: oversize фасон, екошкіра, регульований пояс, масивна фурнітура. Доставка по Україні.
-  Updated: 2026-12-21T22:15:10Z
+  Updated: 2026-12-25T21:37:56Z
   Vendor: keepstyle
   Product Type: Косухи
   Availability: Available
@@ -2737,7 +2701,7 @@
     Availability: Available
     Price: 9 899,00 ₴ UAH
   - [M-L](https://keepstyle.co/products/chick-punky-шкіряна-косуха?variant=54584398938447)
-    Availability: Available
+    Availability: Not Available
     Price: 9 899,00 ₴ UAH
 - [футболка "virgin" у кольорі bubble | Keepstyle](https://keepstyle.co/products/футболка-virgin-у-кольорі-bubble): Футболка "virgin" у кольорі bubble від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
   Updated: 2026-12-21T22:15:09Z
@@ -2776,7 +2740,7 @@
     Availability: Not Available
     Price: 1 239,00 ₴ UAH
 - [сукня "sexy dress" у кольорі forest | Keepstyle](https://keepstyle.co/products/сукня-sexy-dress-у-кольорі-forest): Міні-сукня sexy dress у зеленому кольорі forest: футболка oversize і спідниця в одному, 100% бавовна, 3D-принт Keepstyle. Розміри XS–L.
-  Updated: 2026-12-21T22:15:11Z
+  Updated: 2026-12-22T06:56:11Z
   Vendor: keepstyle
   Product Type: Сукні
   Availability: Available
@@ -2786,7 +2750,7 @@
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/a9984f18cae6b85d79eecd877f4765ea_1000.webp?v=1743851536
     Price: 1 469,00 ₴ UAH
   - [S](https://keepstyle.co/products/сукня-sexy-dress-у-кольорі-forest?variant=54754557854031)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/a9984f18cae6b85d79eecd877f4765ea_1000.webp?v=1743851536
     Price: 1 469,00 ₴ UAH
   - [M](https://keepstyle.co/products/сукня-sexy-dress-у-кольорі-forest?variant=54754557886799)
@@ -2892,7 +2856,7 @@
     Availability: Not Available
     Price: 989,00 ₴ UAH
 - [світшот "i am the party" у молочному кольорі | Keepstyle](https://keepstyle.co/products/cвітшот-i-am-the-party-у-молочному-кольорі): Світшот "i am the party" у молочному кольорі від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T23:35:58Z
+  Updated: 2026-12-26T19:44:41Z
   Vendor: keepstyle
   Product Type: Світшоти
   Availability: Available
@@ -2946,7 +2910,7 @@
     Availability: Not Available
     Price: 2 949,00 ₴ UAH
 - [штани "groove" у блакитному кольорі | Keepstyle](https://keepstyle.co/products/штани-groove-у-блакитному-кольорі-1): Штани "groove" у блакитному кольорі від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T22:44:53Z
+  Updated: 2026-12-24T01:29:44Z
   Vendor: keepstyle
   Product Type: Штани
   Availability: Available
@@ -2975,55 +2939,7 @@
   - [M-L](https://keepstyle.co/products/спідниця-maxi-vacation?variant=54767337668943)
     Availability: Available
     Price: 3 280,00 ₴ UAH
-- [спідниця "virgin" | Keepstyle](https://keepstyle.co/products/спідниця-virgin): Спідниця virgin з еластичного мережива, висока посадка на резинці, багатошарова та об'ємна. Білий колір, розміри XS-S та M-L. Keepstyle.
-  Updated: 2026-12-21T22:15:09Z
-  Vendor: keepstyle
-  Product Type: Спідниці
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/8e281909d52bab2fab725c6749084a42_1000.webp?v=1743859423
-  - [XS-S](https://keepstyle.co/products/спідниця-virgin?variant=54767353626959)
-    Availability: Available
-    Price: 2 689,00 ₴ UAH
-  - [M-L](https://keepstyle.co/products/спідниця-virgin?variant=57350814171471)
-    Availability: Available
-    Price: 2 689,00 ₴ UAH
-- [штани "vacation" | Keepstyle](https://keepstyle.co/products/штани-vacation): Штани "vacation" від Keepstyle: вільний фасон. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T23:08:45Z
-  Vendor: keepstyle
-  Product Type: Штани
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/3d0eedbad9a65520e81b96be5e49b65c_1000.webp?v=1763635397
-  - [XS / білий](https://keepstyle.co/products/штани-vacation?variant=54767365488975)
-    Availability: Available
-    Price: 1 849,00 ₴ UAH
-  - [S / білий](https://keepstyle.co/products/штани-vacation?variant=54767365521743)
-    Availability: Available
-    Price: 1 849,00 ₴ UAH
-  - [M / білий](https://keepstyle.co/products/штани-vacation?variant=54767365554511)
-    Availability: Available
-    Price: 1 849,00 ₴ UAH
-  - [L / білий](https://keepstyle.co/products/штани-vacation?variant=54767365587279)
-    Availability: Available
-    Price: 1 849,00 ₴ UAH
-- [футболка "eyes" у білому кольорі | Keepstyle](https://keepstyle.co/products/футболка-eyes-у-білому-кольорі): Футболка "eyes" у білому кольорі від Keepstyle: фасон oversize. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T22:15:12Z
-  Vendor: keepstyle
-  Product Type: Футболки
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0795/0814/4463/files/266c5b5729ddffabbb20ee139b0e0ca6_1000_1.webp?v=1743243272
-  - [XS](https://keepstyle.co/products/футболка-eyes-у-білому-кольорі?variant=54767508488527)
-    Availability: Not Available
-    Price: 2 259,00 ₴ UAH
-  - [S](https://keepstyle.co/products/футболка-eyes-у-білому-кольорі?variant=54767508521295)
-    Availability: Available
-    Price: 2 259,00 ₴ UAH
-  - [M](https://keepstyle.co/products/футболка-eyes-у-білому-кольорі?variant=54767508554063)
-    Availability: Available
-    Price: 2 259,00 ₴ UAH
-  - [L](https://keepstyle.co/products/футболка-eyes-у-білому-кольорі?variant=54767508586831)
-    Availability: Not Available
-    Price: 2 259,00 ₴ UAH
-[List Continued](https://keepstyle.co/a/llms-agent/llms.txt?shop=03eb4a-2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTI0NTQzNTA3Njk0MywibGFzdF92YWx1ZSI6IjE1MjQ1NDM1MDc2OTQzIn0%3D)
+[List Continued](https://keepstyle.co/a/llms-agent/llms.txt?shop=03eb4a-2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTI0NTM2OTcwNDc4MywibGFzdF92YWx1ZSI6IjE1MjQ1MzY5NzA0NzgzIn0%3D)
 
 ## Collections
 
@@ -3031,52 +2947,52 @@
   Updated: 2026-12-16T19:46:24Z
   Total Products: 0
 - [No limits collection](https://keepstyle.co/collections/no-limits-collection): where are the boundaries, and who set them? there are no limits to expressing love for yourself and your own body, no limits at all – just like the new collection
-  Updated: 2026-12-21T13:59:37Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 26
 - [who turned the lights out](https://keepstyle.co/collections/who-turned-the-lights-out): meet the limited edition concept "who turned the lights out?" the question is dedicated to the latest events around the world. the inscription starts to glow when the lights are turned off, which for us metaphorically means that light always remains
   Updated: 2026-12-16T19:46:24Z
   Total Products: 0
 - [new & best](https://keepstyle.co/collections/best-sellers): Колекція New & Best: новинки та найпопулярніші моделі одягу. Універсальні речі, трендові фасони, якісні матеріали та розміри від XS до L. Замовляй онлайн з доставкою по Україні.
-  Updated: 2026-12-21T20:43:23Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 92
 - [New](https://keepstyle.co/collections/new)
-  Updated: 2026-12-21T16:57:29Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 159
 - [Ubetter collection](https://keepstyle.co/collections/ubetter-collection)
-  Updated: 2026-12-21T16:57:31Z
-  Total Products: 43
+  Updated: 2026-12-29T12:12:35Z
+  Total Products: 42
 - [The 70s collection](https://keepstyle.co/collections/the-70s-collection): the «punky princess» drop is about the duality of femininity – where every piece holds both rebellion and romance. for those who embrace their contradictions – in an oversized bomber with cute bows or pants with a playful lingerie twist. crown on, rules
-  Updated: 2026-12-21T12:36:03Z
+  Updated: 2026-12-28T12:11:42Z
   Total Products: 46
 - [](https://keepstyle.co/collections/): a mix of absurd and true — in prints that turn heads. made for those who stopped hiding. no shame in being real
-  Updated: 2026-12-21T16:57:31Z
-  Total Products: 535
+  Updated: 2026-12-30T01:18:30Z
+  Total Products: 537
 - [We are from Ukraine collection](https://keepstyle.co/collections/we-are-from-ukraine-collection)
   Updated: 2026-12-16T19:46:25Z
   Total Products: 18
 - [Жіночі куртки та бомбери](https://keepstyle.co/collections/women-jackets): Жіночі бомбери та куртки Keepstyle: атласні й шкіряні бомбери, косухи, піджаки. Таблиця розмірів, доставка по Україні.
-  Updated: 2026-12-21T16:58:35Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 14
 - [Women trench coats & blazers](https://keepstyle.co/collections/trench-coats-blazers): keepstyle trench coats and jackets are ideal wardrobe staples that have become outerwear classics. they will complement your wardrobe, adding style and sophistication to any look. the loose fit provides comfort and versatility, allowing you to create both casual and evening looks
   Updated: 2026-12-21T16:57:28Z
   Total Products: 3
 - [Худі та світшоти](https://keepstyle.co/collections/hoodies-sweatshirts): Худі та світшоти Keepstyle: базові, з принтами, зіпери та утеплені моделі зі щільного футеру. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T12:13:40Z
+  Updated: 2026-12-30T01:18:28Z
   Total Products: 87
 - [Футболки та лонгсліви](https://keepstyle.co/collections/t-shirts-long-sleeves): Футболки та лонгсліви Keepstyle: бавовняні, з принтами та написами, фасони oversize і слім. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T13:36:03Z
-  Total Products: 104
+  Updated: 2026-12-29T12:12:35Z
+  Total Products: 103
 - [Жіночі топи](https://keepstyle.co/collections/women-tops): Жіночі топи Keepstyle: топи з сітки, рубчика, екошкіри та атласу, боді, лонгсліви й майки. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T13:36:04Z
-  Total Products: 56
+  Updated: 2026-12-29T12:12:35Z
+  Total Products: 54
 - [Сукні та спідниці](https://keepstyle.co/collections/women-dresses-skirts): Жіночі сукні та спідниці Keepstyle: мереживні, з паєтками, латексні, бавовняні та сатинові моделі. Заміри й склад у кожній картці. Доставка Новою Поштою по Україні.
-  Updated: 2026-12-21T12:13:40Z
+  Updated: 2026-12-28T12:11:42Z
   Total Products: 30
 - [Women puffers & coats](https://keepstyle.co/collections/puffers-coats): Верхній одяг: пуховики. Яскраві й нейтральні відтінки. Купуй верхній одяг онлайн з доставкою по Україні.
-  Updated: 2026-12-20T12:12:15Z
+  Updated: 2026-12-28T12:11:42Z
   Total Products: 9
 - [Штани та карго](https://keepstyle.co/collections/womens-trousers-and-shorts): Штани та карго Keepstyle: глянцеві карго oversize, легкі штани vacation, мереживні штани, легінси та комбінезон. Розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T11:09:34Z
+  Updated: 2026-12-28T12:11:42Z
   Total Products: 14
 - [Menswear jackets](https://keepstyle.co/collections/menswear-jackets): keepstyle jackets and down jackets are outerwear that combines style and comfort. creating jackets with careful attention to detail, we prefer high-quality materials to ensure their durability not only for one seasonthe loose and relaxed styles of our jackets allow you to combine them with sports or more classic pieces, creating layered and voluminous looks or opting for elegant and minimalist styles. your choice, your freedom of styleexpress your style with our designer jacketsmix, match or create comfortable casual looks. our men's jackets can complement any look and create a great base for a laconic and rebellious wardrobe and very cool experiments. our winter jackets give you complete freedom to be yourself, to be in trend and at the same time to break traditional ideas about fashion
   Updated: 2026-12-21T21:15:43Z
@@ -3088,37 +3004,37 @@
   Updated: 2026-12-21T21:15:14Z
   Total Products: 34
 - [Menswear t-shirts & tops](https://keepstyle.co/collections/menswear-t-shirts-tops): Menswear t-shirts & tops
-  Updated: 2026-12-21T21:14:57Z
+  Updated: 2026-12-28T12:11:43Z
   Total Products: 35
 - [St Valentine's Day collection](https://keepstyle.co/collections/st-valentines-day-collection)
-  Updated: 2026-12-21T12:35:40Z
+  Updated: 2026-12-25T12:08:00Z
   Total Products: 13
 - [Women outwear](https://keepstyle.co/collections/womens-outwear): Верхній одяг: стильні жіночі бомбери, пуховики, пальта, шуби, жакети, парки та косухи. Яскраві й нейтральні відтінки. Купуй верхній одяг онлайн з доставкою по Україні.
-  Updated: 2026-12-21T16:57:31Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 39
 - [Women bottoms](https://keepstyle.co/collections/women-bottoms)
-  Updated: 2026-12-21T12:13:40Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 93
 - [Women lingerie & accessories](https://keepstyle.co/collections/women-lingerie-accessories)
   Updated: 2026-12-21T12:35:49Z
   Total Products: 9
 - [Men tops collection](https://keepstyle.co/collections/men-tops-collection): Men Tops Collection: стильні чоловічі світшоти, худі, футболки, косухи та бомбери. Онови гардероб трендовими моделями з доставкою по Україні.
-  Updated: 2026-12-21T21:15:06Z
+  Updated: 2026-12-28T12:11:43Z
   Total Products: 63
 - [Menswear bottoms](https://keepstyle.co/collections/menswear-bottoms)
-  Updated: 2026-12-21T21:15:22Z
+  Updated: 2026-12-26T12:09:47Z
   Total Products: 15
 - [Menswear pants & shorts](https://keepstyle.co/collections/menswear-pants-shorts-1): pants and shorts from keepstyle are a combination of comfort and style in one incredible collection. our assortment covers everything from sweatpants to lace pants, offering variety for your style experimentsamong the many models, you will find exactly what suits your preferences: whether eco-leather pants that fit perfectly, functional cargo pants or oversized sports pants. combine them with everyday clothes or create unique looks for special occasionsstylish men's pants and shorts from the keepstyle brandmix, match or create comfortable casual looks. our men's sweatpants can complement any look and create a great base for a laconic and rebellious wardrobe and very cool experiments. our clothes give you complete freedom to be yourself, be in trend and at the same time destroy traditional ideas about fashion
-  Updated: 2026-12-21T21:15:30Z
+  Updated: 2026-12-26T12:09:47Z
   Total Products: 15
 - [Women tops collection](https://keepstyle.co/collections/women-tops-collection): Жіночий верх: футболки, худі, світшоти, топи та лонгсліви. Стильний жіночий верх у сучасному дизайні. Купуй онлайн з доставкою по Україні.
-  Updated: 2026-12-21T16:57:28Z
-  Total Products: 188
+  Updated: 2026-12-30T01:18:31Z
+  Total Products: 186
 - [Штани та шорти](https://keepstyle.co/collections/women-sweatpants-shorts): Штани та шорти Keepstyle: спортивні штани, широкі та утеплені моделі, шорти й велосипедки. М'які тканини, розміри XS–L, доставка по Україні.
-  Updated: 2026-12-21T12:13:40Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 73
 - [Жіноча білизна та купальники](https://keepstyle.co/collections/women-lingerie-swimwear): Жіночі купальники, боді, топи та білизна Keepstyle: роздільні й суцільні купальники butterfly, боді smooth і mesh, топи, труси-боксери.
-  Updated: 2026-12-21T12:36:04Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 49
 - [Women accessories](https://keepstyle.co/collections/women-accessories)
   Updated: 2026-12-16T19:46:29Z
@@ -3127,22 +3043,22 @@
   Updated: 2026-12-21T21:15:51Z
   Total Products: 14
 - [All womenswear](https://keepstyle.co/collections/all-womenswear): Весь жіночий одяг в одній колекції: топи, футболки, худі, верхній одяг, штани, брюки, карго, шорти та інші модні речі. Жіночий одяг онлайн з доставкою по Україні.
-  Updated: 2026-12-21T16:57:31Z
-  Total Products: 369
+  Updated: 2026-12-30T01:18:33Z
+  Total Products: 367
 - [All menswear](https://keepstyle.co/collections/all-menswear): Стильний чоловічий одяг онлайн: штани, світшоти, худі, футболки з принтами, зіпери та лонгсліви. Замовляй трендові моделі з доставкою по Україні.
-  Updated: 2026-12-21T21:16:08Z
+  Updated: 2026-12-26T12:09:47Z
   Total Products: 89
 - ["Woman" collection](https://keepstyle.co/collections/woman-collection): the "woman" collection combines femininity in all its manifestations. from sand coats and accent bomber jackets to statement pieces like a red maxi dress and a checkered shirt
-  Updated: 2026-12-21T13:08:42Z
+  Updated: 2026-12-27T12:10:05Z
   Total Products: 39
 - [Women shirt](https://keepstyle.co/collections/women-shirt)
   Updated: 2026-12-16T19:46:30Z
   Total Products: 3
 - [NIRVANA Collection fall winter 2024/2025](https://keepstyle.co/collections/колекція-nirvana-осінь-зима-2024-2025): NIRVANA Collection FW 2024/2025: натхненна сходженням на вулкан Іджен. Сукні, футболки, лонгсліви, худі та светри з філософським змістом і сучасним стилем.
-  Updated: 2026-12-21T16:57:31Z
+  Updated: 2026-12-30T01:18:34Z
   Total Products: 26
 - [Punky Princess spring summer 2025](https://keepstyle.co/collections/punky-princess): Punky Princess Spring-Summer 2025: колекція про дуальність жіночності — бомбери з камінням чи стрічками, світшоти, футболки, боді, спідниці та сорочки.
-  Updated: 2026-12-21T16:57:30Z
+  Updated: 2026-12-28T12:11:42Z
   Total Products: 32
 - [Love Intention collection](https://keepstyle.co/collections/капсула-до-дня-кохання-love-intention): капсула до дня кохання – ідеально підібрані айтеми, щоб заявити про свої любовні наміри, не озвучуючи цього. обирай для себе і своїх коханих
   Updated: 2026-12-21T11:35:51Z
@@ -3154,16 +3070,16 @@
   Updated: 2026-12-16T19:46:31Z
   Total Products: 2
 - [Going out outfit](https://keepstyle.co/collections/going-out-outfit): for the nights you want to shine. bold textures, standout details — pieces that lift your mood before you’ve even left the house. no shame in being the main character
-  Updated: 2026-12-21T16:57:26Z
-  Total Products: 73
+  Updated: 2026-12-29T12:12:35Z
+  Total Products: 72
 - [No Shame limited drop](https://keepstyle.co/collections/no-shame-limited-drop): a mix of absurd and true — in prints that turn heads. made for those who stopped hiding. no shame in being real
   Updated: 2026-12-16T19:46:31Z
   Total Products: 4
 - [Sporty selection](https://keepstyle.co/collections/sporty-selection): Sporty Selection: колекція боді, світшотів, футболок, худі та спідниць у спортивному стилі. Легко комбінуй з повсякденними луками. Доставка по Україні.
-  Updated: 2026-12-21T12:35:50Z
+  Updated: 2026-12-28T12:11:42Z
   Total Products: 75
 - [Gifting picks](https://keepstyle.co/collections/gifting-picks): pieces that feel like care — stylish, personal, with a touch of character. beautifully wrapped, honestly wearable. no shame in gifting something real
-  Updated: 2026-12-21T16:57:30Z
+  Updated: 2026-12-26T12:09:47Z
   Total Products: 21
 - [Me When Always limited drop](https://keepstyle.co/collections/me-when-always-limited-drop): Oversize футболки «Я коли завжди» з принтом по центру, 100% щільний котон, комфортні в будь-яку пору року.
   Updated: 2026-12-16T19:46:31Z
@@ -3193,16 +3109,16 @@
   Updated: 2026-12-17T21:08:21Z
   Total Products: 16
 - [rainbow random](https://keepstyle.co/collections/rainbow-random): rainbow random — це речі, які витримують погляди, танці й погоду. блищать, облягають і дихають свободою. not for everyone, and thank god 🌈
-  Updated: 2026-12-21T16:57:28Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 52
 - [baby yellow selection](https://keepstyle.co/collections/baby-yellow-selection)
   Updated: 2026-12-21T11:34:22Z
   Total Products: 7
 - [Ідеальні футболки на літо](https://keepstyle.co/collections/ideal-t-shirts-for-summer)
-  Updated: 2026-12-21T10:27:38Z
+  Updated: 2026-12-28T12:11:43Z
   Total Products: 65
 - [Mix & Match костюми](https://keepstyle.co/collections/mix-match-sets): Mix & Match костюми: худі, світшоти, зіпери та штани, які можна поєднувати за кольорами або міксувати у різних відтінках. Стильні костюми онлайн в Україні.
-  Updated: 2026-12-21T12:13:40Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 111
 - [darmoroz_house](https://keepstyle.co/collections/darmoroz_house): головний герой — сумка-вареник. м’яка, обʼємна, і в дуже смачних кольорах! Валерія колись і ґудзика пришити не любила, але завжди шукала спосіб залишити у моді щось своє — трохи свіже, трохи божевільне. сумка-вареник — абсолютно спонтанне творіння. таке, що поєднує українську культуру і стиль без зайвої серйозності. мистецтво, яке можна взяти з собою на каву з подругою, you know
   Updated: 2026-12-16T19:46:33Z
@@ -3217,8 +3133,8 @@
   Updated: 2026-12-16T19:46:34Z
   Total Products: 0
 - [товари без накладного платежу](https://keepstyle.co/collections/товари-без-накладного-платежу)
-  Updated: 2026-12-21T10:27:38Z
-  Total Products: 286
+  Updated: 2026-12-29T12:12:35Z
+  Total Products: 288
 - [present_.perfect._](https://keepstyle.co/collections/present_-perfect-_): усе почалося з мрії — стати модельєркою, а справжній почерк проявився через рюші, фатин, об’ємні деталі та сміливий апсайкл. це ательє, яке переосмислює вінтаж. тут можуть зʼєднатись спортивна кофта і весільне мереживо, нічна сорочка і футболка з меседжем. в основі — фатин, органза, сітка, рюші — багато рюш! PP не має рамок і працює з будь-яким тілом, віком і настроєм. ще тут кастомізують старі улюблені речі, щоб носились довше.тож, якщо в тебе досі немає сукні з фатину — здається, час це виправляти! ;)
   Updated: 2026-12-17T21:08:23Z
   Total Products: 14
@@ -3226,59 +3142,59 @@
   Updated: 2026-12-16T19:46:34Z
   Total Products: 5
 - [Christmas ](https://keepstyle.co/collections/seasonal-): Найгарячіший різдвяний розпродаж | Знижки до –70% | Пуховики, бомбери, сукні, світшоти, штани, топи та інші улюблені речі зі знижками
-  Updated: 2026-12-21T21:01:20Z
-  Total Products: 263
+  Updated: 2026-12-30T01:18:38Z
+  Total Products: 261
 - [Речі, що потребують уваги](https://keepstyle.co/collections/samples): Категорія “Речі, що потребують уваги” — це виробничі зразки та моделі з незначними дефектами за суперціною. Детальний опис кожної речі всередині
-  Updated: 2026-12-21T20:52:36Z
-  Total Products: 118
+  Updated: 2026-12-29T12:12:35Z
+  Total Products: 120
 - [Time for Party](https://keepstyle.co/collections/time-for-party): Створи яскравий святковий образ з колекцією Time for Party. Блискучі сукні й спідниці, топи з паєтками, стильні речі для новорічної вечірки та особливих подій. Обирай трендові моделі онлайн в Україні.
-  Updated: 2026-12-21T16:57:26Z
-  Total Products: 77
+  Updated: 2026-12-29T12:12:35Z
+  Total Products: 76
 - [fusion code](https://keepstyle.co/collections/fusion-code): головні герої — керамічні прикраси з ручним розписом та аксесуари з натуральних мінералів. усе, що створене природою, — особливе, і саме цю ідею Fusion Code передає через деталі та фактуру. кожну смужку художник вимальовує вручну, вкладаючи власне бачення й сенс. тут немає випадковостей — лише уважність до форми, матеріалу й відчуттів. Fusion Code народився з ідеї, що стиль — це наш внутрішній код. матеріали, форми та патерни створюють fusion, який розкривається повністю тоді, коли прикраса стає вашою. міксуй, інтегруй та не бійся експериментів. ці прикраси створені, щоб підкреслити твій стиль або надихнути на пошук нового.
   Updated: 2026-12-17T09:08:51Z
   Total Products: 11
 - [I need a Drink](https://keepstyle.co/collections/i-need-a-drink): i need a drink — valentine’s капсула від keepstyle: світшот bubble, лонгслів red heart, футболка adored та білі легінси lace. про любов, комфорт і романтику в деталях.
-  Updated: 2026-12-21T16:57:30Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 42
 - [Comfort clothes](https://keepstyle.co/collections/everyday-basics): Everyday Basics — доступна база на кожен день: unisex штани, пусті світшоти та худі від 1499 грн. Мінімалістичний дизайн, комфорт і універсальні кольори.
-  Updated: 2026-12-21T12:36:04Z
+  Updated: 2026-12-30T01:18:36Z
   Total Products: 166
 - [Everyday extra](https://keepstyle.co/collections/everyday-extra): Everyday Extra — повсякденні речі з характером: яскраві кольори, великі принти та акцентні деталі. Більше виразності у знайомих силуетах
-  Updated: 2026-12-21T16:57:30Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 84
 - [Circus](https://keepstyle.co/collections/circus): Circus від keepstyle — колекція весна-літо 2026 у м’яких романтичних кольорах. Театральність, гумор та свобода не сприймати життя занадто серйозно
-  Updated: 2026-12-21T16:57:27Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 31
 - [last chance](https://keepstyle.co/collections/last-chance)
-  Updated: 2026-12-21T16:57:31Z
+  Updated: 2026-12-26T12:09:47Z
   Total Products: 56
 - [Night Butterfly](https://keepstyle.co/collections/night-butterfly): Новий літній дроп Night Butterfly, натхнений нічним життям Токіо та стилістикою Y2K. До дропу увійшли майки та купальники із метеликами, футболки з іронічними принтами та яскраві спідниці
-  Updated: 2026-12-21T12:35:58Z
+  Updated: 2026-12-28T12:11:42Z
   Total Products: 18
 - [Ідеальні купальники на літо](https://keepstyle.co/collections/swimsuits)
-  Updated: 2026-12-17T21:08:28Z
+  Updated: 2026-12-22T12:13:50Z
   Total Products: 7
 - [Basic Everyday](https://keepstyle.co/collections/basic-everyday): Basic Everyday від Keepstyle: унісекс худі, світшоти та штани зі 100% бавовни, 3 кольори, розміри XXS–XXL. Ціни вже зі знижкою, доставка по Україні 2–3 дні.
   Updated: 2026-12-16T19:46:36Z
   Total Products: 9
 - [Спортивні Штани](https://keepstyle.co/collections/sweatpants)
-  Updated: 2026-12-21T10:45:18Z
+  Updated: 2026-12-22T12:13:50Z
   Total Products: 24
 - [Лонгсліви та світшоти](https://keepstyle.co/collections/longslevessweatshirts)
-  Updated: 2026-12-21T12:36:03Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 38
 - [Шуби та пальто](https://keepstyle.co/collections/coats): Шуби та пальто Keepstyle: шуби з екохутра та довгі пальта вільного силуету. Таблиця розмірів, доставка по Україні.
-  Updated: 2026-12-21T13:59:51Z
+  Updated: 2026-12-25T12:08:00Z
   Total Products: 4
 - [Теплі речі на осінь](https://keepstyle.co/collections/warm-fall-selection): Новинки та найпопулярніші моделі одягу для холодної пори року
-  Updated: 2026-12-21T12:13:40Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 61
 - [Fall Winter 2027](https://keepstyle.co/collections/fall-winter-2027): Від жіночих пуховиків до утеплених штанів і зіперів aladdin | Швидка доставка
-  Updated: 2026-12-21T12:13:40Z
+  Updated: 2026-12-29T12:12:35Z
   Total Products: 13
 - [keepit10 eligible products](https://keepstyle.co/collections/keepit10-eligible-products)
-  Updated: 2026-12-21T16:57:31Z
-  Total Products: 262
+  Updated: 2026-12-27T12:10:05Z
+  Total Products: 260
 - [Black Friday](https://keepstyle.co/collections/black-friday): Black Friday у Keepstyle з 23 по 30 листопада 2026: знижки до −70% на бомбери, худі, світшоти, штани, сукні та інший одяг. Доставка «Новою поштою», повернення 14 днів.
   Updated: 2026-12-16T19:46:37Z
   Total Products: 0
@@ -3294,6 +3210,15 @@
     Author: ваша команда keepstyle
   - [Посібник з вуличної моди: Як створити унікальний образ](https://keepstyle.co/blogs/news/посібник-з-вуличної-моди-як-створити-унікальний-образ): Посібник з вуличної моди: Як створити унікальний образ
     Updated: 2026-12-21T13:03:47Z
+    Author: ваша команда keepstyle
+  - [Історія моди в Україні: Від традицій до сучасності](https://keepstyle.co/blogs/news/історія-моди-в-україні-від-традицій-до-сучасності): Історія моди в Україні: Від традицій до сучасності
+    Updated: 2026-12-23T13:03:24Z
+    Author: ваша команда keepstyle
+  - [Особливе вечірнє вбрання: Як вибрати сукню](https://keepstyle.co/blogs/news/особливе-вечірнє-вбрання-як-вибрати-сукню): Особливе вечірнє вбрання: Як вибрати сукню
+    Updated: 2026-12-26T13:01:27Z
+    Author: ваша команда keepstyle
+  - [що засяє на події](https://keepstyle.co/blogs/news/що-засяє-на-події): що засяє на події
+    Updated: 2026-12-28T13:06:30Z
     Author: ваша команда keepstyle
 
 ## Store Pages
