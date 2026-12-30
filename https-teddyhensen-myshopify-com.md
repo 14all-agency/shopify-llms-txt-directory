@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2024-09-27T16:41:54Z
 - Contact Email: james.findlater@shopify.com
-- Updated At: 2026-12-22T00:40:02.187Z
+- Updated At: 2026-12-30T00:37:56.323Z
 
 ## Products
 
@@ -547,7 +547,7 @@
 ## Policies
 
 - [Privacy Policy](https://teddyhensen.myshopify.com/policies/privacy-policy)
-  Updated: 2026-12-14T18:04:35Z
+  Updated: 2026-12-22T15:41:44Z
 - [Shipping Policy](https://teddyhensen.myshopify.com/policies/shipping-policy)
   Updated: 2026-11-10T19:53:37Z
 - [Refund Policy](https://teddyhensen.myshopify.com/policies/refund-policy)
