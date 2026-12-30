@@ -6,7 +6,7 @@
 - Timezone: America/Mexico_City
 - Created At: 2026-07-11T13:41:51Z
 - Contact Email: contacto@prosalud.me
-- Updated At: 2026-12-22T00:31:39.567Z
+- Updated At: 2026-12-30T00:29:44.618Z
 
 ## Products
 
@@ -639,7 +639,7 @@
   Image: https://cdn.shopify.com/s/files/1/0740/0298/9167/files/prosalud-me-default-title-gel-antibacterial-500ml-54722428731503.jpg?v=1784297510
   Price: 42,60 $ MXN
 - [Bolsa 500ml Clorhexidina al 0.25% con alcohol al 60%](https://prosalud.me/products/bolsa-500ml-clorhexidina-al-0-25-con-alcohol-al-60): Bolsa 500ml Clorhexidina al 0.25% con alcohol al 60%
-  Updated: 2026-09-22T14:23:10Z
+  Updated: 2026-12-29T19:20:41Z
   Vendor: Prosalud.me
   Product Type: 
   Availability: Available
@@ -1310,7 +1310,7 @@
   Updated: 2026-12-15T15:36:22Z
   Total Products: 936
 - [Cuidado Respiratorio: Oxigenoterapia e Insumos](https://prosalud.me/collections/cuidado-respiratorio-oxigenoterapia-e-insumos): Cánulas nasales, mascarillas de oxígeno, circuitos para ventilador, nebulizadores, humidificación, succión cerrada y consolas de gases. Fisher & Paykel, Salter Labs, Ventlab, Ambu. CFDI.
-  Updated: 2026-12-18T12:12:32Z
+  Updated: 2026-12-29T15:20:12Z
   Total Products: 950
 - [Especialidades Clínicas](https://prosalud.me/collections/especialidades-clinicas): Equipo médico por especialidad: electrocirugía y criocirugía, videolaringoscopios, audiometría y timpanometría, colposcopía, otorrinolaringología y oftalmología. COFEPRIS, CFDI y envío a todo México.
   Updated: 2026-11-17T19:52:22Z
@@ -1328,7 +1328,7 @@
   Updated: 2026-11-17T19:52:23Z
   Total Products: 633
 - [Novedades](https://prosalud.me/collections/novedades): Descubre los nuevos ingresos y lanzamientos de equipo médico e insumos en PROSALUD. Registro COFEPRIS, garantía y factura CFDI. Envío a todo México.
-  Updated: 2026-12-20T12:09:57Z
+  Updated: 2026-12-29T15:33:15Z
   Total Products: 16219
 - [Welch Allyn](https://prosalud.me/collections/welch-allyn): Compra equipo Welch Allyn en México: diagnóstico clínico. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
   Updated: 2026-12-04T12:15:15Z
@@ -1358,7 +1358,7 @@
   Updated: 2026-11-17T19:49:49Z
   Total Products: 41
 - [Omron](https://prosalud.me/collections/omron): Compra equipo Omron en México: baumanómetros digitales y nebulizadores. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
-  Updated: 2026-12-18T12:12:32Z
+  Updated: 2026-12-29T15:20:12Z
   Total Products: 47
 - [Midmark](https://prosalud.me/collections/midmark): Compra equipo Midmark en México: mesas de exploración y esterilización. Cotización para hospitales, clínicas y gobierno, factura CFDI y envío a todo el país.
   Updated: 2026-11-17T19:52:36Z
@@ -1385,7 +1385,7 @@
   Updated: 2026-12-19T00:33:54Z
   Total Products: 28
 - [Nebulizadores](https://prosalud.me/collections/nebulizadores): Nebulizadores desde $673 MXN: de compresor, pistón, ultrasónicos y de malla portátiles, pediátricos y hospitalarios Aerogen. Factura CFDI y envío nacional.
-  Updated: 2026-12-18T12:12:32Z
+  Updated: 2026-12-29T15:20:12Z
   Total Products: 38
 - [Apósitos y Material de Curación](https://prosalud.me/collections/apositos-y-material-de-curacion): Apósitos Tegaderm desde $5 por pieza, gasas, Steri-Strip, vendas, Microdacyn y terapia V.A.C. Material de curación con factura CFDI y envío a todo México.
   Updated: 2026-12-18T05:12:57Z
