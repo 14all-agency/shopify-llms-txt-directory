@@ -83,26 +83,26 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2024-06-14T16:33:32Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T01:41:00.010Z
+- Updated At: 2026-12-30T01:17:53.462Z
 
 ## Products
 
 - [First Heartbreak Blanket](https://shopus.lauvsongs.com/products/first-heartbreak-blanket): 50x60" woven blanket
-  Updated: 2026-12-16T22:14:13Z
+  Updated: 2026-12-24T13:34:21Z
   Vendor: Lauv
   Product Type: Blanket
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUVFHBlanket.png?v=1726071667
   Price: $55.00 USD
 - [Lauv = Love Hat](https://shopus.lauvsongs.com/products/lauv-love-hat): Mesh-back trucker hat
-  Updated: 2026-12-16T22:14:14Z
+  Updated: 2026-12-24T13:34:21Z
   Vendor: Lauv
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUVlovehat_ae8ec62c-f582-41ce-9f94-1859e4284b47.png?v=1726172757
   Price: $25.00 USD
 - [Lauv = Love Tee](https://shopus.lauvsongs.com/products/lauv-love-tee): Heavyweight, garment-dyed t-shirt. 100% USA cotton, made in Los Angeles.
-  Updated: 2026-12-21T15:00:05Z
+  Updated: 2026-12-24T22:58:52Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
@@ -123,7 +123,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.26 USD
 - [First Heartbreak Tee](https://shopus.lauvsongs.com/products/first-heartbreak-tee): Heavyweight, garment-dyed t-shirt. 100% USA cotton, made in Los Angeles.
-  Updated: 2026-12-21T15:00:06Z
+  Updated: 2026-12-24T13:34:21Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
@@ -144,7 +144,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.26 USD
 - [First Heartbreak Hoodie](https://shopus.lauvsongs.com/products/first-heartbreak-hoodie): 70% combed ringspun US cotton / 30% recycled polyester hoodie
-  Updated: 2026-12-21T15:00:07Z
+  Updated: 2026-12-24T13:34:21Z
   Vendor: Lauv
   Product Type: Hoodie
   Availability: Available
@@ -165,7 +165,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $50.00 USD
 - [Overlap Tee](https://shopus.lauvsongs.com/products/overlap-tee): Heavyweight, garment-dyed t-shirt in mushroom. 100% USA cotton, made in Los Angeles.
-  Updated: 2026-12-21T15:00:08Z
+  Updated: 2026-12-24T22:58:54Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
@@ -186,7 +186,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.26 USD
 - [Blush Logo Hoodie](https://shopus.lauvsongs.com/products/blush-logo-hoodie): 70% combed ringspun US cotton / 30% recycled polyester hoodie in blush
-  Updated: 2026-12-21T15:00:09Z
+  Updated: 2026-12-24T13:34:21Z
   Vendor: Lauv
   Product Type: Hoodie
   Availability: Available
@@ -207,14 +207,14 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $60.00 USD
 - [Cassette Keychain](https://shopus.lauvsongs.com/products/cassette-keychain): Metal and enamel keychain
-  Updated: 2026-12-21T15:00:10Z
+  Updated: 2026-12-24T13:34:21Z
   Vendor: Lauv
   Product Type: Keychain
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0607/9466/7059/files/LAUV_0000_Cassette-Keychain.png?v=1774290890
   Price: $10.00 USD
 - [Charm Tee](https://shopus.lauvsongs.com/products/charm-tee): 100% cotton t-shirt in powder blue.
-  Updated: 2026-12-21T15:00:11Z
+  Updated: 2026-12-24T13:34:21Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
@@ -235,7 +235,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.26 USD
 - [Heart Tee](https://shopus.lauvsongs.com/products/heart-tee): 100% cotton t-shirt in cream.
-  Updated: 2026-12-21T15:00:11Z
+  Updated: 2026-12-24T22:58:54Z
   Vendor: Lauv
   Product Type: T-Shirt
   Availability: Available
@@ -256,7 +256,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.26 USD
 - [Logo Hoodie](https://shopus.lauvsongs.com/products/logo-hoodie): 80/20 cotton/recycled polyester hoodie in black
-  Updated: 2026-12-21T15:00:13Z
+  Updated: 2026-12-24T13:34:21Z
   Vendor: Lauv
   Product Type: Hoodie
   Availability: Available
@@ -277,7 +277,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $50.00 USD
 - [Likes Hat](https://shopus.lauvsongs.com/products/likes-hat): 100% cotton twill dad hat in black with embroidered design
-  Updated: 2026-12-21T15:00:14Z
+  Updated: 2026-12-24T13:34:21Z
   Vendor: Lauv
   Product Type: Hat
   Availability: Available
@@ -302,8 +302,8 @@ your agent can transact everywhere.
   Updated: 2026-12-16T15:42:21Z
   Total Products: 0
 - [All](https://shopus.lauvsongs.com/collections/all)
-  Updated: 2026-12-21T15:00:15Z
-  Total Products: 12
+  Updated: 2026-12-29T22:13:29Z
+  Total Products: 13
 - [First Heartbreak](https://shopus.lauvsongs.com/collections/first-heartbreak)
   Updated: 2026-12-21T15:00:08Z
   Total Products: 5
@@ -311,8 +311,8 @@ your agent can transact everywhere.
   Updated: 2026-12-16T15:42:21Z
   Total Products: 0
 - [New](https://shopus.lauvsongs.com/collections/new)
-  Updated: 2026-12-21T15:00:15Z
-  Total Products: 16
+  Updated: 2026-12-29T22:13:29Z
+  Total Products: 17
 - [2026 Tour Merch](https://shopus.lauvsongs.com/collections/songs-i-couldnt-forget-collection)
   Updated: 2026-12-21T15:00:15Z
   Total Products: 9
