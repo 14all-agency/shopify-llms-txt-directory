@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-06-05T07:31:59Z
 - Contact Email: stevemar@stevestonmarine.com
-- Updated At: 2026-12-22T00:30:02.347Z
+- Updated At: 2026-12-30T00:22:26.567Z
 
 ## Products
 
@@ -228,7 +228,7 @@
   Image: https://cdn.shopify.com/s/files/1/0752/6495/0501/files/3781.jpg?v=1777117573
   Price: $125.63 CAD
 - [Scepter Tank Gas 12L W Gauge | Steveston Marine](https://www.stevestonmarine.com/products/scepter-tank-gas-12l-w-gauge): Shop Scepter Tank Gas 12L W Gauge at Steveston Marine. Quality marine products, boating supplies, fishing gear and accessories with reliable service across Canada.
-  Updated: 2026-10-06T21:13:16Z
+  Updated: 2026-12-23T15:01:06Z
   Vendor: Scepter
   Product Type: 
   Availability: Available
@@ -2655,7 +2655,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.stevestonmarine.com/policies/privacy-policy)
-  Updated: 2026-12-15T17:29:20Z
+  Updated: 2026-12-26T10:06:37Z
 - [Shipping Policy](https://www.stevestonmarine.com/policies/shipping-policy)
   Updated: 2025-12-25T06:09:36Z
 - [Refund Policy](https://www.stevestonmarine.com/policies/refund-policy)
