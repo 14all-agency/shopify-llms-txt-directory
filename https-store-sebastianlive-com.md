@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2022-08-30T20:50:56Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T01:31:31.103Z
+- Updated At: 2026-12-30T01:11:21.731Z
 
 ## Products
 
 - [Aren't You Embarrassed? - Signed DVD](https://store.sebastianlive.com/products/arent-you-embarrased-dvd): Sebastian's 2014 live comedy special on DVD in a hard cover case. Hand-signed by Sebastian Maniscalco!
-  Updated: 2026-12-17T21:47:08Z
+  Updated: 2026-12-27T03:59:36Z
   Vendor: Sebastian Maniscalco
   Product Type: DVD
   Availability: Available
@@ -340,7 +340,7 @@ your agent can transact everywhere.
   Updated: 2026-12-16T16:43:41Z
   Total Products: 0
 - [All Products](https://store.sebastianlive.com/collections/all-products)
-  Updated: 2026-12-20T12:09:17Z
+  Updated: 2026-12-27T12:08:19Z
   Total Products: 81
 - [Apparel](https://store.sebastianlive.com/collections/apparel)
   Updated: 2026-12-19T12:10:00Z
@@ -358,7 +358,7 @@ your agent can transact everywhere.
   Updated: 2026-12-16T16:43:42Z
   Total Products: 23
 - [Media](https://store.sebastianlive.com/collections/media)
-  Updated: 2026-12-20T12:09:17Z
+  Updated: 2026-12-27T12:08:19Z
   Total Products: 6
 - [Nobody Does This Merchandise](https://store.sebastianlive.com/collections/nobody-does-this)
   Updated: 2026-12-16T16:43:42Z
@@ -379,8 +379,8 @@ your agent can transact everywhere.
   Updated: 2026-12-16T16:43:43Z
   Total Products: 23
 - [$10](https://store.sebastianlive.com/collections/10)
-  Updated: 2026-12-16T16:43:43Z
-  Total Products: 11
+  Updated: 2026-12-29T22:14:02Z
+  Total Products: 12
 - [$20](https://store.sebastianlive.com/collections/20)
   Updated: 2026-12-16T16:43:43Z
   Total Products: 15
@@ -397,8 +397,8 @@ your agent can transact everywhere.
   Updated: 2026-12-17T12:09:54Z
   Total Products: 8
 - [EasyGift All Products](https://store.sebastianlive.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-20T12:09:17Z
-  Total Products: 81
+  Updated: 2026-12-29T22:14:03Z
+  Total Products: 82
 - [$20.24](https://store.sebastianlive.com/collections/20-24)
   Updated: 2026-12-16T16:43:44Z
   Total Products: 0
@@ -409,11 +409,11 @@ your agent can transact everywhere.
   Updated: 2026-12-16T16:43:44Z
   Total Products: 8
 - [Best Sellers](https://store.sebastianlive.com/collections/best-sellers)
-  Updated: 2026-12-20T12:09:17Z
-  Total Products: 81
+  Updated: 2026-12-29T22:14:03Z
+  Total Products: 82
 - [New Arrivals](https://store.sebastianlive.com/collections/new-arrivals)
-  Updated: 2026-12-20T12:09:17Z
-  Total Products: 81
+  Updated: 2026-12-29T22:14:03Z
+  Total Products: 82
 - [$20.25](https://store.sebastianlive.com/collections/20-25)
   Updated: 2026-12-16T16:43:44Z
   Total Products: 0
