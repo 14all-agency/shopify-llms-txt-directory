@@ -8,17 +8,17 @@
 - Timezone: Asia/Hong_Kong
 - Created At: 2024-11-13T07:18:54Z
 - Contact Email: sales@hqickey.com
-- Updated At: 2026-12-22T00:53:24.524Z
+- Updated At: 2026-12-30T00:49:02.449Z
 
 Shop original electronic components, integrated circuits & semiconductors at HQICKEY. 100% authentic parts, support small batch orders, quick global delivery from US/Singapore warehouses. Buy ICs, FPGAs, AI chips online - fast shipping & low MOQ!
 
 ## Collections
 
 - [FPGAs - Field Programmable Gate Array ICs for High-Speed Processing](https://hqickey.com/collections/fpgas-field-programmable-gate-array): High-reliability FPGAs for aerospace, automotive, telecom & industrial applications. Reconfigurable ICs for real-time control, data processing & hardware customization.
-  Updated: 2026-11-21T13:08:59Z
+  Updated: 2026-12-29T08:24:06Z
   Total Products: 23139
 - [Microcontrollers (MCU) – How to Choose the Right IC](https://hqickey.com/collections/microcontrollers): Browse microcontrollers for embedded systems, IoT, industrial control and battery devices. Compare MCU types and choose the right chip for your project.
-  Updated: 2026-12-01T13:37:34Z
+  Updated: 2026-12-29T09:46:59Z
   Total Products: 28872
 - [Microprocessors - High-Performance CPU ICs for Industrial & Embedded Systems](https://hqickey.com/collections/microprocessors): Industrial-grade microprocessors with external memory architecture for multi-tasking OS support. Compare MPU vs MCU designs for aerospace, automotive & computing applications.
   Updated: 2026-11-20T05:33:20Z
@@ -51,7 +51,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-09-20T06:49:17Z
   Total Products: 1450
 - [High-Reliability Controllers & Protocol Bridge ICs](https://hqickey.com/collections/controllers): Premium controllers and protocol bridge ICs for aerospace, automotive, industrial, and  applications. Multi-interface I2C/UART/SPI/USB/Ethernet converters for IoT connectivity.
-  Updated: 2026-12-17T09:59:59Z
+  Updated: 2026-12-25T13:21:50Z
   Total Products: 3245
 - [Direct Digital Synthesis (DDS) ICs - High-Precision Frequency Generation](https://hqickey.com/collections/direct-digital-synthesis-dds): Premium DDS ICs with 14-bit resolution for 1GHz-3GHz frequency generation. High-reliability direct digital synthesis solutions for aerospace, radar & wireless systems.
   Updated: 2026-08-07T05:30:51Z
@@ -102,7 +102,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-11-05T12:50:30Z
   Total Products: 4040
 - [Telecom Interface ICs](https://hqickey.com/collections/telecom): High-reliability telecom interface ICs for Ethernet, ISDN, VoIP, and 5G networks. Signal conditioning, protocol conversion, and echo cancellation solutions. Expert support available.
-  Updated: 2026-07-15T06:03:42Z
+  Updated: 2026-12-26T06:15:23Z
   Total Products: 3047
 - [UART ICs - Universal Asynchronous Receiver Transmitter Chips](https://hqickey.com/collections/uarts-universal-asynchronous-receiver-transmitter): Shop UART interface ICs with RS232, RS422, RS485 support. Multi-channel controllers, high-speed data rates up to 1 Mbps. Compatible with Arduino, ESP32, Raspberry Pi.
   Updated: 2026-11-20T06:46:44Z
@@ -186,7 +186,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-11-08T13:51:49Z
   Total Products: 5446
 - [Gates and Inverters](https://hqickey.com/collections/gates-and-inverters): Premium logic gates and inverters for aerospace, automotive, and industrial applications. Fast Boolean operations, multiple logic families, RoHS compliant. Expert support available.
-  Updated: 2026-11-22T05:18:28Z
+  Updated: 2026-12-29T07:58:41Z
   Total Products: 13212
 - [Configurable Multi-Function Logic Gates & Inverters](https://hqickey.com/collections/gates-and-inverters-multi-function-configurable): Shop configurable multi-function logic gates with programmable AND, NAND, OR, NOR, XOR operations. Flexible input selection, unused input management. For adaptive digital design.
   Updated: 2026-07-13T12:31:06Z
@@ -222,10 +222,10 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-07-13T12:32:50Z
   Total Products: 244
 - [Memory Semiconductor Devices - EEPROM, Flash, DRAM & SRAM Solutions](https://hqickey.com/collections/memory): High-reliability memory semiconductors including EEPROM, Flash, DRAM & SRAM. 64b-6Tb capacity with I2C, SPI, Parallel interfaces for aerospace, automotive & industrial applications.
-  Updated: 2026-11-22T05:02:06Z
+  Updated: 2026-12-29T08:37:01Z
   Total Products: 54444
 - [Specialized ICs - Application-Specific Integrated Circuits for Industrial Systems](https://hqickey.com/collections/specialized-ics): Shop application-specific ICs (ASICs) for addressable switches, authentication, audio/video control, clock generation. Industrial-grade, long lifecycle, AEC-Q100 .
-  Updated: 2026-11-12T06:03:46Z
+  Updated: 2026-12-28T06:01:23Z
   Total Products: 2630
 - [FPGAs with Microcontrollers - Configurable Logic & ARM Cores](https://hqickey.com/collections/fpgas-field-programmable-gate-array-with-microcontrollers): High-reliability FPGAs with integrated microcontrollers featuring ARM9 and AVR cores, configurable logic blocks, and programmable interconnects for aerospace, automotive, and industrial applications.
   Updated: 2026-08-01T11:10:00Z
@@ -264,7 +264,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-10-22T03:22:49Z
   Total Products: 413
 - [LED Drivers](https://hqickey.com/collections/led-drivers): Premium LED Driver PMICs for aerospace, automotive, and industrial applications. Precision current regulation, advanced dimming, thermal protection. High-reliability components.
-  Updated: 2026-11-22T05:14:15Z
+  Updated: 2026-12-24T12:28:02Z
   Total Products: 6827
 - [Non-LED Lighting Control ICs - Fluorescent, HID & Electroluminescent Ballast Controllers](https://hqickey.com/collections/lighting-ballast-controllers): Premium non-LED lighting control ICs for fluorescent, HID, and electroluminescent applications. High-reliability ballast controllers with precision regulation, dimming control, and protection features for industrial and commercial lighting systems.
   Updated: 2026-09-26T08:58:16Z
@@ -282,13 +282,13 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-10-13T05:43:46Z
   Total Products: 7212
 - [Application-Specific Power Management ICs (PMICs)](https://hqickey.com/collections/power-management-specialized): Precision application-specific power management ICs for automotive, energy harvesting & industrial systems. Features load dump protection, capacitor balancing & AC monitoring.
-  Updated: 2026-11-18T01:21:27Z
+  Updated: 2026-12-26T07:49:43Z
   Total Products: 6253
 - [Power Over Ethernet (PoE) Controllers](https://hqickey.com/collections/power-over-ethernet-poe-controllers): High-reliability PoE controllers with integrated FETs, bridge rectifiers & N+1 redundancy. Automotive- IEEE 802.3af/at/bt solutions for industrial, telecom & security applications.
   Updated: 2026-08-12T10:19:59Z
   Total Products: 793
 - [Power Supply Controllers & Voltage Monitoring ICs](https://hqickey.com/collections/power-supply-controllers-monitors): Shop precision power supply controllers and voltage monitoring ICs for aerospace, automotive, industrial &  applications. High-reliability semiconductors with robust circuit protection.
-  Updated: 2026-12-15T04:34:46Z
+  Updated: 2026-12-26T07:36:31Z
   Total Products: 2028
 - [RMS to DC Converters - High-Precision AC Measurement Solutions](https://hqickey.com/collections/rms-to-dc-converters): Professional RMS-to-DC converters for accurate AC power measurement. True RMS conversion, wide bandwidth, high accuracy for industrial,  & aerospace applications. Expert support available.
   Updated: 2026-07-13T12:43:56Z
@@ -315,28 +315,28 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-07-13T12:47:51Z
   Total Products: 283
 - [Linear Voltage Regulators & LDO Regulators - Low-Noise Power Solutions](https://hqickey.com/collections/voltage-regulators-linear-low-drop-out-ldo-regulators): High-performance linear voltage regulators & LDO regulators for , telecom & industrial applications. Low-noise, stable output, wide voltage range. Shop precision power solutions.
-  Updated: 2026-12-22T00:49:23Z
+  Updated: 2026-12-29T04:17:22Z
   Total Products: 19796
 - [Voltage Reference](https://hqickey.com/collections/voltage-reference-1): Premium voltage reference ICs for measurement, calibration & control systems. Ultra-low drift, high accuracy, industrial & automotive grades. Expert technical support available.
   Updated: 2026-10-08T23:32:25Z
   Total Products: 8033
 - [Xilinx FPGAs & Programmable Logic - XC7A Series Solutions](https://hqickey.com/collections/xilinx): Xilinx XC7A series FPGAs for aerospace, automotive & industrial applications. High-performance programmable logic with DSP, PCIe, DDR3 support. Authentic components with technical support.
-  Updated: 2026-08-18T10:31:11Z
+  Updated: 2026-12-29T08:09:36Z
   Total Products: 242
 - [XILINX XC7A35T FPGA - High-Performance Artix-7 Series](https://hqickey.com/collections/xilinx-xc7a35t): Authentic XILINX XC7A35T FPGA chips for aerospace, automotive & industrial applications. Artix-7 series with 33K logic cells, DSP slices. Authorized stock, fast shipping.
-  Updated: 2026-08-18T10:31:11Z
+  Updated: 2026-12-29T08:09:36Z
   Total Products: 37
 - [NXP Semiconductors](https://hqickey.com/collections/nxp-usa-inc): Premium NXP semiconductor components: automotive ADAS, industrial MCUs, NFC secure elements, 5G RF power. Full specs, traceability, long lifecycle support.
-  Updated: 2026-11-19T01:27:41Z
+  Updated: 2026-12-29T05:53:17Z
   Total Products: 21808
 - [Microchip Technology ICs - Atmel, Microsemi, Micrel & SST Components](https://hqickey.com/collections/microchip-technology): Authorized Microchip Technology distributor. Atmel MCUs, Microsemi FPGAs, Micrel power ICs, SMSC controllers, SST memory. RoHS compliant, full traceability, global shipping.
-  Updated: 2026-11-24T04:13:18Z
+  Updated: 2026-12-29T09:49:02Z
   Total Products: 63490
 - [Renesas Semiconductors - IDT, Celeno & Renesas Electronics ICs](https://hqickey.com/collections/renesas): Premium Renesas semiconductors including IDT, Celeno & Renesas Electronics components. CPLDs, FPGAs, microcontrollers, memory & timing ICs with full traceability.
-  Updated: 2026-11-16T09:44:22Z
+  Updated: 2026-12-27T10:04:55Z
   Total Products: 54214
 - [Infineon Technologies, Cypress Semiconductor & International Rectifier Components](https://hqickey.com/collections/infineon-technologies): Authorized distributor of Infineon Technologies, Cypress Semiconductor Corp, and International Rectifier components. Full traceability, RoHS/REACH compliant power ICs, FPGAs, and memory solutions.
-  Updated: 2026-11-17T11:19:44Z
+  Updated: 2026-12-29T09:47:43Z
   Total Products: 26036
 - [Cypress Semiconductor Corp - Infineon Memory ICs, PSoC & Power Management](https://hqickey.com/collections/cypress-semiconductor-corp): Authorized distributor of Cypress Semiconductor Corp (Infineon) memory ICs, PSoC microcontrollers, USB controllers & power management solutions. RoHS compliant, full traceability.
   Updated: 2026-11-15T00:20:33Z
@@ -360,10 +360,10 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-10-24T08:05:11Z
   Total Products: 1383
 - [STMicroelectronics Components - Authorized Distributor | HQICKEY](https://hqickey.com/collections/stmicroelectronics): Authorized distributor of STMicroelectronics components. Full traceability, RoHS/REACH compliant. Power management ICs, EEPROMs, automotive-grade semiconductors in stock.
-  Updated: 2026-12-15T16:45:20Z
+  Updated: 2026-12-29T09:44:43Z
   Total Products: 16511
 - [ONSEMI, Qorvo, Fairchild & Catalyst Semiconductors - Authorized Stock](https://hqickey.com/collections/onsemi): Authorized distributor of ONSEMI, Qorvo, Fairchild, Catalyst & AMI semiconductors. Full traceability, RoHS/REACH compliant. Power ICs, RF components, memory solutions in stock.
-  Updated: 2026-11-24T12:17:07Z
+  Updated: 2026-12-28T07:18:44Z
   Total Products: 31908
 - [VISHAY Components - Semiconductor, Opto, Passive & Power Solutions](https://hqickey.com/collections/vishay): Authorized VISHAY distributor offering Semiconductor Opto Division, Vitramon, Sprague, Siliconix & Sfernice components. Full traceability, RoHS compliance & lifecycle support.
   Updated: 2026-11-08T11:00:27Z
@@ -435,13 +435,13 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-10-23T13:31:14Z
   Total Products: 797
 - [Alliance Memory DRAM, SRAM & Flash Memory Solutions](https://hqickey.com/collections/alliance-memory-inc): Authorized Alliance Memory distributor offering DRAM, SRAM, Flash ICs for industrial, automotive,  applications. Long lifecycle, RoHS compliant, full traceability.
-  Updated: 2026-11-20T07:01:05Z
+  Updated: 2026-12-29T08:03:58Z
   Total Products: 1628
 - [Alpha & Omega Semiconductor Inc. - High-Performance Power Management ICs & MOSFETs](https://hqickey.com/collections/alpha-omega-semiconductor-inc): Authorized distributor of Alpha & Omega Semiconductor power management ICs, MOSFETs, IGBTs. RoHS compliant, full traceability, long lifecycle support for industrial applications.
   Updated: 2026-10-24T12:20:46Z
   Total Products: 582
 - [Altera FPGAs & Programmable Logic Devices](https://hqickey.com/collections/altera): Authorized Altera FPGA & CPLD distributor. Genuine programmable logic devices with full traceability, RoHS compliance & long lifecycle support for critical applications.
-  Updated: 2026-11-18T01:35:53Z
+  Updated: 2026-12-29T08:12:08Z
   Total Products: 14352
 - [Amazing Semiconductor Components - High-Performance ICs & Power Management Solutions](https://hqickey.com/collections/amazing): Shop authentic Amazing semiconductor components, power management ICs, and precision analog devices. Authorized distributor with full traceability, RoHS compliance, and expert support.
   Updated: 2026-09-17T12:43:10Z
@@ -450,7 +450,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-07-11T18:20:08Z
   Total Products: 22
 - [AMD Semiconductor Components - High-Performance ICs & FPGAs](https://hqickey.com/collections/amd): Authorized AMD semiconductor distributor. High-reliability ICs, FPGAs, memory, data converters with full traceability, RoHS compliance & long lifecycle support.
-  Updated: 2026-11-21T13:08:59Z
+  Updated: 2026-12-29T08:13:41Z
   Total Products: 6489
 - [American Bright Optoelectronics Corporation - LED Components & Displays](https://hqickey.com/collections/american-bright-optoelectronics-corporation): Authorized distributor of American Bright Optoelectronics LED components, displays, and optoelectronic solutions. Full traceability, RoHS/REACH compliant. Global shipping available.
   Updated: 2026-09-30T07:44:43Z
@@ -483,7 +483,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
   Updated: 2026-11-21T12:35:35Z
   Total Products: 50768
 - [Analog Devices Inc./Maxim Integrated - High-Reliability Semiconductor Components](https://hqickey.com/collections/analog-devices-inc-maxim-integrated): Shop authentic Analog Devices Inc./Maxim Integrated semiconductors: ADCs, DACs, power management ICs, amplifiers. Full traceability, RoHS compliance, global shipping. Authorized distributor.
-  Updated: 2026-11-19T01:32:02Z
+  Updated: 2026-12-28T06:01:23Z
   Total Products: 37540
 - [Analog Technologies](https://hqickey.com/collections/analog-technologies): Authorized distributor of Analog Technologies precision analog ICs, laser drivers, and power management solutions. Full traceability, long lifecycle support, RoHS/REACH compliant.
   Updated: 2026-10-23T13:17:20Z
@@ -919,7 +919,7 @@ Shop original electronic components, integrated circuits & semiconductors at HQI
 ## Policies
 
 - [Privacy Policy](https://hqickey.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:34:24Z
+  Updated: 2026-12-24T09:55:35Z
 - [Shipping Policy](https://hqickey.com/policies/shipping-policy)
   Updated: 2026-01-08T14:58:45Z
 - [Refund Policy](https://hqickey.com/policies/refund-policy)
