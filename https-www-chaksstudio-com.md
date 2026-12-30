@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2025-05-02T16:18:26Z
 - Contact Email: info@chaksstudio.com
-- Updated At: 2026-12-22T00:30:31.730Z
+- Updated At: 2026-12-30T00:22:32.937Z
 
 ## Products
 
@@ -432,7 +432,7 @@
     Author: CHAKS STUDIO
     Tags: CHAKS Shirts, Craftsmanship, Gifts for Her, Indian Embroidery, Premium Christmas Gifts
   - [Kantha Embroidered Shirt: Christmas Dinners & New Year Plans, Styled](https://www.chaksstudio.com/blogs/news/how-to-style-a-kantha-embroidered-shirt-for-christmas-dinners-and-new-year-plans): Kantha Embroidered Shirt: Christmas Dinners & New Year Plans, Styled
-    Updated: 2026-12-14T09:00:16Z
+    Updated: 2026-12-22T04:24:56Z
     Author: CHAKS STUDIO
     Tags: Christmas dinner outfits, festive fashion, holiday styling, Kantha embroidered shirts, New Year style
   - [Premium Christmas Gifts in India: Embroidered Shirts She’ll Love](https://www.chaksstudio.com/blogs/news/premium-christmas-gifts-in-india-a-buyer-s-guide-to-embroidered-shirts-for-her): Premium Christmas Gifts in India: Embroidered Shirts She’ll Love
@@ -454,7 +454,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.chaksstudio.com/policies/privacy-policy)
-  Updated: 2026-12-15T17:24:15Z
+  Updated: 2026-12-26T09:29:07Z
 - [Shipping Policy](https://www.chaksstudio.com/policies/shipping-policy)
   Updated: 2025-07-29T06:52:09Z
 - [Refund Policy](https://www.chaksstudio.com/policies/refund-policy)
