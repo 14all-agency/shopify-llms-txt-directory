@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-03-28T15:25:03Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T00:36:50.783Z
+- Updated At: 2026-12-30T00:30:47.823Z
 
 ## Products
 
@@ -53,7 +53,7 @@
     Availability: Not Available
     Price: $40.00 USD
 - [Graffiti Tee](https://shop.theprettyreckless.com/products/graffiti-tee): 100% cotton t-shirt in white with For I Am Death graffiti print on front
-  Updated: 2026-12-21T15:00:06Z
+  Updated: 2026-12-26T13:33:36Z
   Vendor: The Pretty Reckless
   Product Type: T-Shirt
   Availability: Available
@@ -74,14 +74,14 @@
     Availability: Not Available
     Price: $28.00 USD
 - [Pretty Reckless Christmas Glass Ornament](https://shop.theprettyreckless.com/products/pretty-reckless-glass-christmas-ornament): Red glass Christmas ornament with festive print and a string to hang on your tree. Ornament is not shatter-proof so please handle with care!
-  Updated: 2026-12-21T12:30:06Z
+  Updated: 2026-12-24T06:11:35Z
   Vendor: The Pretty Reckless
   Product Type: Ornament
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0673/7680/7980/files/TPR_0005_166109_1_305295_d.png?v=1762358031
   Price: $30.00 USD
 - [2016 Tour Tee](https://shop.theprettyreckless.com/products/2016-tour-tee): 100% cotton t-shirt in black with a front print and tour dates on the back
-  Updated: 2026-12-21T17:30:36Z
+  Updated: 2026-12-23T00:58:25Z
   Vendor: The Pretty Reckless
   Product Type: T-Shirt
   Availability: Available
@@ -102,7 +102,7 @@
     Availability: Available
     Price: $21.00 USD
 - [Light Me Up Tee](https://shop.theprettyreckless.com/products/light-me-up-tee): 100% cotton t-shirt in beige Size Chart Size Body Length (in) Chest Width (in) S 28 20 M 29 22 L 30 24 XL 31 26 2XL 32 28
-  Updated: 2026-12-21T17:10:18Z
+  Updated: 2026-12-25T22:10:41Z
   Vendor: The Pretty Reckless
   Product Type: T-Shirt
   Availability: Available
@@ -114,7 +114,7 @@
     Availability: Available
     Price: $21.00 USD
 - [Winter Tour Tee](https://shop.theprettyreckless.com/products/winter-tour-tee): 100% cotton t-shirt in black with a front print and tour dates printed on the back
-  Updated: 2026-12-21T17:30:37Z
+  Updated: 2026-12-27T09:12:31Z
   Vendor: The Pretty Reckless
   Product Type: T-Shirt
   Availability: Available
@@ -129,14 +129,14 @@
     Availability: Available
     Price: $30.00 USD
 - [Going to Hell Tee](https://shop.theprettyreckless.com/products/going-to-hell-tee): 100% cotton t-shirt in black with a front print and a sleeve print
-  Updated: 2026-12-21T15:00:08Z
+  Updated: 2026-12-23T19:21:01Z
   Vendor: The Pretty Reckless
   Product Type: T-Shirt
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0673/7680/7980/files/TPR_Going_to_Hell_Tee.png?v=1748012664
   Price: $21.00 USD
 - [Going to Hell Ladies Tank](https://shop.theprettyreckless.com/products/going-to-hell-ladies-tank): Cotton/polyester ladies tank in heather grey
-  Updated: 2026-12-21T17:29:35Z
+  Updated: 2026-12-25T22:10:47Z
   Vendor: The Pretty Reckless
   Product Type: T-Shirt
   Availability: Available
@@ -154,7 +154,7 @@
     Availability: Not Available
     Price: $25.00 USD
 - [Cross Flip Lighter](https://shop.theprettyreckless.com/products/cross-flip-lighter): Everything you love will burn up in the light 🔥 Metal wick oil lighter with spring action flip top case. Snap shut to extinguish flame. Does not contain lighter fluid.
-  Updated: 2026-12-21T18:04:09Z
+  Updated: 2026-12-28T19:56:47Z
   Vendor: The Pretty Reckless
   Product Type: Flip Lighter
   Availability: Available
@@ -168,14 +168,14 @@
   Image: https://cdn.shopify.com/s/files/1/0673/7680/7980/files/TPR_Poster_1117.png?v=1773352303
   Price: $25.00 USD
 - [Dear God Embroidered Hat](https://shop.theprettyreckless.com/products/dear-god-embroidered-hat): 100% cotton twill dad hat with distressed details in washed black
-  Updated: 2026-12-21T16:11:38Z
+  Updated: 2026-12-24T14:29:56Z
   Vendor: The Pretty Reckless
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0673/7680/7980/files/TPR_Dear_God_Embroidered_Hat_Front.png?v=1773165830
   Price: $35.00 USD
 - [Logo Tee](https://shop.theprettyreckless.com/products/logo-tee): 100% ringspun heavyweight cotton, Comfort Colors t-shirt in pepper; garment-dyed and pre-shrunk for a lived-in feel. Features a photo print on the front
-  Updated: 2026-12-18T03:38:41Z
+  Updated: 2026-12-25T22:10:45Z
   Vendor: The Pretty Reckless
   Product Type: T-Shirt
   Availability: Available
@@ -217,14 +217,14 @@
     Availability: Not Available
     Price: $75.00 USD
 - [Dear God - Exclusive Gold Vinyl](https://shop.theprettyreckless.com/products/dear-god-webstore-exclusive-gold-vinyl): The Pretty Reckless’ 5th studio album again provides the captivating vocals and high-powered musical prowess fans have loved for over a decade. In an emotional message to a higher power Dear God delivers raw candor and fearlessness. From the sinister “For I Am Death” to the vulnerable yet hopeful “When I Wake Up” listeners are sure to go on a rollercoaster of emotions. This edition is pressed on gold-colored vinyl and is exclusive to The Pretty Reckless' artist webstore and tour dates. Track Listing Life Evermore Pt. 2 For I Am Death When I Wake Up Love Me Dragonfire Dear God Life Evermore Pt. 3 About You Spell on You Rollercoaster of Life Eye of the Storm Devil in Disguise (Michelle's Song) Dark Days Life Evermore Pt. 1 Release Date: June 26, 2026
-  Updated: 2026-12-16T22:51:28Z
+  Updated: 2026-12-27T21:27:03Z
   Vendor: The Pretty Reckless
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0673/7680/7980/files/TPRDearGodVinyl1.png?v=1787258151
   Price: $35.00 USD
 - [Something Wrong Zip Hoodie](https://shop.theprettyreckless.com/products/something-wrong-zip-hoodie): 80% cotton, 20% recycled polyester full zip hoodie in black; made with 3-end fleece for a heavyweight construction. Features a lyric print on the front and a photo print on the back.
-  Updated: 2026-12-21T19:24:37Z
+  Updated: 2026-12-25T22:10:41Z
   Vendor: The Pretty Reckless
   Product Type: Zip Hoodie
   Availability: Available
@@ -248,7 +248,7 @@
     Availability: Not Available
     Price: $75.00 USD
 - [Dear God Live Tour Tee](https://shop.theprettyreckless.com/products/dear-god-live-tour-tee): 100% ringspun heavyweight cotton, Comfort Colors t-shirt in pepper; garment-dyed and pre-shrunk for a lived-in feel. Features a photo print on the front and tour dates on the back.
-  Updated: 2026-12-21T20:33:55Z
+  Updated: 2026-12-29T18:53:00Z
   Vendor: The Pretty Reckless
   Product Type: T-Shirt
   Availability: Available
@@ -272,7 +272,7 @@
     Availability: Available
     Price: $28.00 USD
 - [Dear God Portrait Tour Tee](https://shop.theprettyreckless.com/products/dear-god-portrait-tour-tee): 100% ringspun heavyweight cotton, Comfort Colors t-shirt in pepper; garment-dyed and pre-shrunk for a lived-in feel. Features a photo print on the front and tour dates on the back.
-  Updated: 2026-12-21T20:33:57Z
+  Updated: 2026-12-29T18:52:57Z
   Vendor: The Pretty Reckless
   Product Type: T-Shirt
   Availability: Available
@@ -296,7 +296,7 @@
     Availability: Available
     Price: $28.00 USD
 - [Dear God Cover Tee](https://shop.theprettyreckless.com/products/dear-god-cover-tee): 100% ringspun heavyweight cotton, Comfort Colors t-shirt in ivory; garment-dyed and pre-shrunk for a lived-in feel. Features a photo print on the front.
-  Updated: 2026-12-21T17:28:36Z
+  Updated: 2026-12-23T21:41:16Z
   Vendor: The Pretty Reckless
   Product Type: T-Shirt
   Availability: Available
@@ -320,7 +320,7 @@
     Availability: Available
     Price: $28.00 USD
 - [Statue Tee](https://shop.theprettyreckless.com/products/statue-tee): 100% ringspun heavyweight cotton, Comfort Colors t-shirt in black; garment-dyed and pre-shrunk for a lived-in feel. Features a statue design on the front.
-  Updated: 2026-12-16T22:51:30Z
+  Updated: 2026-12-23T00:35:56Z
   Vendor: The Pretty Reckless
   Product Type: T-Shirt
   Availability: Available
@@ -343,48 +343,41 @@
   - [3XL](https://shop.theprettyreckless.com/products/statue-tee?variant=46325516861484)
     Availability: Available
     Price: $40.00 USD
-- [Logo Keychain](https://shop.theprettyreckless.com/products/logo-keychain): Metal keychain in a silver color
-  Updated: 2026-12-21T17:28:36Z
-  Vendor: The Pretty Reckless
-  Product Type: Keychain
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0673/7680/7980/files/TPR_Logo_Keychain.png?v=1790963021
-  Price: $10.00 USD
 
 ## Collections
 
 - [All Products](https://shop.theprettyreckless.com/collections/frontpage)
-  Updated: 2026-12-21T15:00:12Z
+  Updated: 2026-12-29T12:15:22Z
   Total Products: 42
 - [Apparel](https://shop.theprettyreckless.com/collections/apparel)
-  Updated: 2026-12-21T15:00:12Z
+  Updated: 2026-12-29T12:15:22Z
   Total Products: 27
 - [Accessories](https://shop.theprettyreckless.com/collections/accessories)
-  Updated: 2026-12-20T12:15:23Z
+  Updated: 2026-12-29T12:15:22Z
   Total Products: 12
 - [All](https://shop.theprettyreckless.com/collections/all)
-  Updated: 2026-12-21T15:00:12Z
+  Updated: 2026-12-29T12:15:22Z
   Total Products: 42
 - [Music](https://shop.theprettyreckless.com/collections/music)
-  Updated: 2026-12-16T16:50:50Z
+  Updated: 2026-12-28T12:12:09Z
   Total Products: 3
 - [For I Am Death](https://shop.theprettyreckless.com/collections/for-i-am-death)
-  Updated: 2026-12-21T15:00:07Z
+  Updated: 2026-12-27T12:14:01Z
   Total Products: 2
 - [Buried in '16](https://shop.theprettyreckless.com/collections/buried-in-16)
-  Updated: 2026-12-21T15:00:09Z
+  Updated: 2026-12-27T12:14:01Z
   Total Products: 9
 - [Pretty Reckless Christmas](https://shop.theprettyreckless.com/collections/pretty-reckless-christmas)
-  Updated: 2026-12-17T12:15:24Z
+  Updated: 2026-12-24T12:16:45Z
   Total Products: 7
 - [Tour Tees](https://shop.theprettyreckless.com/collections/tour-tees)
-  Updated: 2026-12-21T15:00:12Z
+  Updated: 2026-12-29T12:15:22Z
   Total Products: 4
 - [Dear God](https://shop.theprettyreckless.com/collections/dear-god)
-  Updated: 2026-12-21T15:00:12Z
+  Updated: 2026-12-29T12:15:22Z
   Total Products: 16
 - [Dear God Tour Merch](https://shop.theprettyreckless.com/collections/dear-god-tour-merch)
-  Updated: 2026-12-21T15:00:12Z
+  Updated: 2026-12-29T12:15:22Z
   Total Products: 8
 
 ## Store Pages
