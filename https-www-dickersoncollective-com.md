@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2020-05-06T18:06:04Z
 - Contact Email: bonitainteriors@yahoo.com
-- Updated At: 2026-12-22T01:00:02.887Z
+- Updated At: 2026-12-30T01:06:55.484Z
 
 ## Products
 
@@ -46,7 +46,7 @@
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/FDA56934-D48D-4785-8A69-611A36866DC8.jpg?v=1784613528
   Price: $1,000.00 USD
 - [Vintage Herman Miller Reupholstered Armchairs](https://www.dickersoncollective.com/products/herman-miller-arm-chairs-newly-reupholstered-pair): Pair of vintage Herman Miller armchairs with classic mid-century design and updated upholstery.
-  Updated: 2026-12-14T18:21:34Z
+  Updated: 2026-12-24T09:56:40Z
   Vendor: Dickerson Collective
   Product Type: Chairs
   Availability: Available
@@ -325,13 +325,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/C29A02D2-0AF1-4314-AFB7-DDA0CDC0E6A2.jpg?v=1697169076
   Price: $200.00 USD
-- [Black & White Swirled Studio Pottery Vase | Dickerson Collective](https://www.dickersoncollective.com/products/untitled-aug15_13-02): Studio pottery vase with a high-contrast black-and-white swirled pattern and compact sculptural form.
-  Updated: 2026-12-14T18:21:48Z
-  Vendor: Dickerson Collective
-  Product Type: Vases
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/5FAAFCD6-7028-4874-87C1-1D7EA3066A68.jpg?v=1697169172
-  Price: $150.00 USD
 - [Vintage Ekornes Stressless Bentwood Side Tables – Pair](https://www.dickersoncollective.com/products/untitled-aug19_12-34): Pair of vintage 1960s Ekornes Stressless bentwood side tables with a triangular mid-century modern form.
   Updated: 2026-12-14T18:21:48Z
   Vendor: Dickerson Collective
@@ -340,7 +333,7 @@
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/186CDBC8-F538-4BDC-A03C-06B4D449C895.jpg?v=1783986908
   Price: $1,950.00 USD
 - [Hand-Tiled Blue Grey & Cream Stone Side Table](https://www.dickersoncollective.com/products/untitled-aug24_10-45): Handmade Dickerson Collective side table with individually placed blue, grey, and cream stone tiles.
-  Updated: 2026-12-14T18:21:48Z
+  Updated: 2026-12-24T09:51:12Z
   Vendor: Dickerson Collective
   Product Type: Side Table
   Availability: Available
@@ -598,13 +591,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/CC93A158-57BF-4B60-8C2D-2D4461016ACF.jpg?v=1697417647
   Price: $145.00 USD
-- [Iridescent Hand-Blown Studio Glass Bowl | Dickerson Collective](https://www.dickersoncollective.com/products/iridescent-hand-blown-studio-glass-bowl): Hand-blown studio glass bowl with an iridescent surface that shifts through multiple colors.
-  Updated: 2026-12-14T18:21:58Z
-  Vendor: Dickerson Collective
-  Product Type: Bowls
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/60CB6FC9-BE21-47D2-A664-01FA699358F7.jpg?v=1697419211
-  Price: $150.00 USD
 - [Blue & Brown Glazed Studio Ceramic Bowl | Dickerson Collective](https://www.dickersoncollective.com/products/bowl-4): Studio ceramic bowl with a kiln-fired high glaze divided between blue and brown tones.
   Updated: 2026-12-14T18:21:58Z
   Vendor: Dickerson Collective
@@ -725,7 +711,7 @@
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/11DFB07F-3A80-4C9F-AD47-629F9906F218.jpg?v=1700018986
   Price: $150.00 USD
 - [Vintage Faux Bois Cement Tree Stump Side Table | Dickerson Collective](https://www.dickersoncollective.com/products/faux-bois-tree-stump-side-table): Vintage faux bois tree-stump side table with a substantial cement base and solid wood top.
-  Updated: 2026-12-14T18:22:03Z
+  Updated: 2026-12-24T09:51:12Z
   Vendor: Dickerson Collective
   Product Type: Side Table
   Availability: Available
@@ -774,7 +760,7 @@
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/2C08FCC3-D0FC-4909-BF5B-D232354DA9DC.jpg?v=1784613528
   Price: $200.00 USD
 - [Hand-Tiled Black Stone Side Tables – Pair | Dickerson Collective](https://www.dickersoncollective.com/products/black-stone-side-tables-pair): Pair of handmade Dickerson Collective side tables with individually placed black stone tiles.
-  Updated: 2026-12-14T18:22:04Z
+  Updated: 2026-12-24T09:51:12Z
   Vendor: Dickerson Collective
   Product Type: Tables
   Availability: Available
@@ -963,7 +949,7 @@
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/E625F813-DCDF-4F8A-AEE6-E7C8B0DE8549.jpg?v=1785063493
   Price: $1,500.00 USD
 - [Hand-Tiled Turquoise Stone Side Table](https://www.dickersoncollective.com/products/hand-tile-side-table): Handmade Dickerson Collective side table with individually placed turquoise stone tiles and a one-of-a-kind surface.
-  Updated: 2026-12-14T18:22:12Z
+  Updated: 2026-12-24T09:56:45Z
   Vendor: Dickerson Collective
   Product Type: Tables
   Availability: Available
@@ -998,7 +984,7 @@
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/20D6CAAC-2B99-462E-9823-27053E31E4D4.jpg?v=1708481840
   Price: $200.00 USD
 - [Modern Two-Tier Glass Staircase Side Table | Dickerson Collective](https://www.dickersoncollective.com/products/wood-10): Modern glass side table with a two-tier staircase design and clean transparent profile.
-  Updated: 2026-12-14T18:22:13Z
+  Updated: 2026-12-24T09:51:12Z
   Vendor: Dickerson Collective
   Product Type: Tables
   Availability: Available
@@ -1522,6 +1508,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/91004B67-1E89-460E-AFC6-1FA22D0D4418.jpg?v=1781035612
   Price: $125.00 USD
+- [Vintage Chinese Green Cloisonné Floral Trinket Box | DC](https://www.dickersoncollective.com/products/vintage-chinese-green-cloisonne-trinket-box): Vintage Chinese cloisonné trinket box with emerald green enamel, all-over floral pattern, and brass wirework.
+  Updated: 2026-12-22T16:47:36Z
+  Vendor: Dickerson Collective
+  Product Type: Jewelry Boxes
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0376/3571/9304/files/D64D0B05-119D-4848-BE6D-F99CBBD4AC17.jpg?v=1781037104
+  Price: $45.00 USD
 - [Vintage Chinese Cloisonné Lidded Ginger Jars – Pair | DC](https://www.dickersoncollective.com/products/vintage-chinese-green-cloisonne-trinket-box-1): Pair of vintage Chinese cloisonné lidded ginger jars with colorful floral enamel decoration, brass wirework, and figural finials.
   Updated: 2026-12-14T18:22:30Z
   Vendor: Dickerson Collective
@@ -1719,16 +1712,16 @@
   Updated: 2026-12-14T18:21:32Z
   Total Products: 0
 - [Studio Pottery](https://www.dickersoncollective.com/collections/studio-pottery): Shop Studio Pottery at Dickerson Collective.
-  Updated: 2026-12-14T18:21:32Z
+  Updated: 2026-12-29T12:11:14Z
   Total Products: 286
 - [Vases](https://www.dickersoncollective.com/collections/vases): Shop Vases at Dickerson Collective.
-  Updated: 2026-12-14T18:21:32Z
+  Updated: 2026-12-29T12:11:14Z
   Total Products: 305
 - [Vessels](https://www.dickersoncollective.com/collections/vessels): Shop Vessels at Dickerson Collective.
   Updated: 2026-12-14T18:21:33Z
   Total Products: 69
 - [Bowls](https://www.dickersoncollective.com/collections/bowls): Shop Bowls at Dickerson Collective.
-  Updated: 2026-12-14T18:21:33Z
+  Updated: 2026-12-27T12:09:15Z
   Total Products: 114
 - [Decorative Plates](https://www.dickersoncollective.com/collections/decorative-plates): Shop Decorative Plates at Dickerson Collective.
   Updated: 2026-12-14T18:21:33Z
@@ -1782,7 +1775,7 @@
   Updated: 2026-12-14T18:21:34Z
   Total Products: 0
 - [Kitchen & Dining](https://www.dickersoncollective.com/collections/kitchen-dining): Shop Kitchen & Dining at Dickerson Collective.
-  Updated: 2026-12-14T18:21:34Z
+  Updated: 2026-12-27T12:09:15Z
   Total Products: 139
 - [Glassware](https://www.dickersoncollective.com/collections/glassware): Shop Glassware at Dickerson Collective.
   Updated: 2026-12-14T18:21:34Z
@@ -1854,13 +1847,13 @@
   Updated: 2026-12-14T18:21:36Z
   Total Products: 5
 - [Ceramic](https://www.dickersoncollective.com/collections/ceramic): Shop Ceramic at Dickerson Collective.
-  Updated: 2026-12-14T18:21:36Z
+  Updated: 2026-12-29T12:11:14Z
   Total Products: 220
 - [Copper](https://www.dickersoncollective.com/collections/copper): Shop Copper at Dickerson Collective.
   Updated: 2026-12-14T18:21:36Z
   Total Products: 14
 - [Glass](https://www.dickersoncollective.com/collections/glass): Shop Glass at Dickerson Collective.
-  Updated: 2026-12-14T18:21:36Z
+  Updated: 2026-12-27T12:09:15Z
   Total Products: 31
 - [Iron](https://www.dickersoncollective.com/collections/iron): Shop Iron at Dickerson Collective.
   Updated: 2026-12-14T18:21:36Z
@@ -1938,13 +1931,13 @@
   Updated: 2026-12-14T18:21:38Z
   Total Products: 0
 - [Art](https://www.dickersoncollective.com/collections/art): Explore original paintings, mixed media, sculpture and artwork by Angela Dickerson at Dickerson Collective in Los Angeles. Shop online or visit by appointment.
-  Updated: 2026-12-14T18:21:38Z
+  Updated: 2026-12-23T18:47:37Z
   Total Products: 320
 - [Angela Dickerson](https://www.dickersoncollective.com/collections/angela-dickerson): Discover original abstract and mixed-media artwork by Angela Dickerson. Featured in Presumed Innocent, Emily Henderson interiors, and Houzz.
-  Updated: 2026-12-14T18:21:38Z
+  Updated: 2026-12-23T18:47:37Z
   Total Products: 75
 - [Featured Artists](https://www.dickersoncollective.com/collections/featured-artists): Featured Artist: Angela Dickerson Angela Dickerson is a Los Angeles-area abstract and mixed-media artist whose work explores expressive color and layered texture. Her earlier art and design business, Bonita Interiors, grew into Dickerson Collective. Her original paintings have appeared in Presumed Innocent and in published interiors by Emily Henderson and Houzz. Meet Angela Dickerson Shop Angela Dickerson Artwork Seen on Screen
-  Updated: 2026-12-14T18:21:38Z
+  Updated: 2026-12-23T18:47:37Z
   Total Products: 75
 - [Guest Artists](https://www.dickersoncollective.com/collections/guest-artists): Shop Guest Artists at Dickerson Collective.
   Updated: 2026-12-14T18:21:38Z
@@ -1953,10 +1946,10 @@
   Updated: 2026-12-14T18:21:38Z
   Total Products: 0
 - [Paintings](https://www.dickersoncollective.com/collections/paintings): Shop Paintings at Dickerson Collective.
-  Updated: 2026-12-14T18:21:38Z
+  Updated: 2026-12-23T18:47:37Z
   Total Products: 128
 - [Abstract Art](https://www.dickersoncollective.com/collections/abstract-art): Shop Abstract Art at Dickerson Collective.
-  Updated: 2026-12-14T18:21:38Z
+  Updated: 2026-12-23T18:47:37Z
   Total Products: 122
 - [Portraits](https://www.dickersoncollective.com/collections/portraits): Shop Portraits at Dickerson Collective.
   Updated: 2026-12-14T18:21:38Z
@@ -1974,7 +1967,7 @@
   Updated: 2026-12-14T18:21:39Z
   Total Products: 0
 - [Mixed Media](https://www.dickersoncollective.com/collections/mixed-media): Shop Mixed Media at Dickerson Collective.
-  Updated: 2026-12-14T18:21:39Z
+  Updated: 2026-12-23T18:47:37Z
   Total Products: 55
 - [Assemblage](https://www.dickersoncollective.com/collections/assemblage): Shop Assemblage at Dickerson Collective.
   Updated: 2026-12-14T18:21:39Z
@@ -2097,16 +2090,16 @@
   Updated: 2026-12-14T18:21:42Z
   Total Products: 0
 - [Under $100](https://www.dickersoncollective.com/collections/under-100): Shop one-of-a-kind vintage art, pottery, clothing and objects priced under $100 from Dickerson Collective.
-  Updated: 2026-12-14T22:03:52Z
-  Total Products: 389
+  Updated: 2026-12-22T16:48:13Z
+  Total Products: 390
 - [Under $500](https://www.dickersoncollective.com/collections/under-500): Shop one-of-a-kind vintage art, pottery, fashion, furniture and objects priced under $500 from Dickerson Collective.
-  Updated: 2026-12-14T22:03:52Z
-  Total Products: 1019
+  Updated: 2026-12-28T17:14:46Z
+  Total Products: 1018
 - [Best  Products](https://www.dickersoncollective.com/collections/best--products)
-  Updated: 2026-12-15T12:15:11Z
+  Updated: 2026-12-29T12:11:14Z
   Total Products: 1585
 - [Newest Products](https://www.dickersoncollective.com/collections/newest-products)
-  Updated: 2026-12-15T12:15:11Z
+  Updated: 2026-12-29T12:11:14Z
   Total Products: 1585
 - [Accessories](https://www.dickersoncollective.com/collections/accessories): Shop Accessories at Dickerson Collective.
   Updated: 2026-12-14T18:21:42Z
@@ -2166,7 +2159,7 @@
   Updated: 2026-12-14T18:21:43Z
   Total Products: 0
 - [Pottery & Objects](https://www.dickersoncollective.com/collections/pottery-and-objects): Shop Pottery & Objects at Dickerson Collective.
-  Updated: 2026-12-14T18:21:43Z
+  Updated: 2026-12-29T12:11:14Z
   Total Products: 569
 - [Production Rentals](https://www.dickersoncollective.com/collections/production-rentals)
   Updated: 2026-12-14T18:21:44Z
@@ -2490,7 +2483,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.dickersoncollective.com/policies/privacy-policy)
-  Updated: 2026-12-14T18:21:31Z
+  Updated: 2026-12-23T00:58:44Z
 - [Shipping Policy](https://www.dickersoncollective.com/policies/shipping-policy)
   Updated: 2023-01-25T22:27:07Z
 - [Refund Policy](https://www.dickersoncollective.com/policies/refund-policy)
