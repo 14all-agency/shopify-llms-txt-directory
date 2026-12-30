@@ -6,7 +6,7 @@
 - Timezone: Asia/Kuala_Lumpur
 - Created At: 2024-08-01T06:38:55Z
 - Contact Email: hatim@evsifu.com.my
-- Updated At: 2026-12-22T01:09:09.485Z
+- Updated At: 2026-12-30T01:17:09.582Z
 
 ## Products
 
@@ -35,7 +35,7 @@
     Availability: Available
     Price: RM 3,849.00 MYR
 - [22kw Home EV Charger Type 2 With Rfid & Sirim  - E1 ( 3 phase / 32Amps )](https://evsifu.com.my/products/22kw-home-ev-charger-type-2-with-wifi-bluetooth-e1-3-phase-32amps): Explore the 22kW Home EV Charger (Type 2) with WiFi & Bluetooth. 3-phase, 32A design ensures fast, reliable charging for your electric vehicle. Shop now!
-  Updated: 2026-12-16T15:54:58Z
+  Updated: 2026-12-29T15:11:55Z
   Vendor: My Store
   Product Type: 
   Availability: Available
@@ -426,6 +426,22 @@
     Updated: 2026-12-21T00:32:10Z
     Author: Evsifu
     Tags: best ev charger, best home chargers, best home ev charger, charger, ev, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, fast charging, home ev, home ev charger installation, home ev charger installer, home ev installer, installation, installing electric vehicle charger, kl home charger installer, proton ev charger installation, selangor home ev charger install
+  - [All You Need to Know About Installing a Home EV Charger in Selangor](https://evsifu.com.my/blogs/ev-charger/all-you-need-to-know-about-installing-a-home-ev-charger-in-selangor): All You Need to Know About Installing a Home EV Charger in Selangor
+    Updated: 2026-12-23T00:27:15Z
+    Author: Evsifu
+    Tags: best ev charger, best home ev charger, charger, charger setup, ev, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, ev charger selangor, ev installation, home ev charger, home ev charger installation, home ev charger installer, home ev installer, kl home charger installer, proton ev charger installation, selangor, selangor home ev charger install
+  - [Comprehensive Guide to Hiring a Home EV Charger Installer in KL](https://evsifu.com.my/blogs/ev-charger/comprehensive-guide-to-hiring-a-home-ev-charger-installer-in-kl): Comprehensive Guide to Hiring a Home EV Charger Installer in KL
+    Updated: 2026-12-25T00:26:01Z
+    Author: Evsifu
+    Tags: best ev charger, best home ev charger, charging, electrician, ev charger, ev charger installation, ev charger installer, ev charger installer near me, ev charger malaysia, evse, hiring an ev installer in kl, home charging station, home ev charger installation, home ev charger installer, home ev installer, kl home charger installer, kl installation guide, proton ev charger installation, selangor home ev charger install
+  - [Overcoming EV Charger Installation Challenges in Malaysia's Urban Areas](https://evsifu.com.my/blogs/ev-charger/overcoming-ev-charger-installation-challenges-in-malaysias-urban-areas): Overcoming EV Charger Installation Challenges in Malaysia's Urban Areas
+    Updated: 2026-12-28T00:42:24Z
+    Author: Evsifu
+    Tags: best ev charger, best home ev charger, charger installation, charging, ev, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, home ev charger installation, home ev charger installer, home ev installer, kl home charger installer, malaysia, proton ev charger installation, selangor home ev charger install, urban charging solutions, urban installation
+  - [Step-by-Step Tutorial for Home EV Charger Installations](https://evsifu.com.my/blogs/ev-charger/step-by-step-tutorial-for-home-ev-charger-installations): Step-by-Step Tutorial for Home EV Charger Installations
+    Updated: 2026-12-30T00:25:54Z
+    Author: Evsifu
+    Tags: best ev charger, best home ev charger, charger setup, charging, ev, ev charger, ev charger installation, ev charger installer near me, ev charger malaysia, ev installation, home charger, home ev charger, home ev charger installation, home ev charger installer, home ev installer, installation, kl home charger installer, proton ev charger installation, selangor home ev charger install
 - [News](https://evsifu.com.my/blogs/news)
   - [Best Charger For Your BYD](https://evsifu.com.my/blogs/news/best-charger-for-your-byd)
     Updated: 2024-11-06T10:23:21Z
@@ -455,7 +471,7 @@
 ## Policies
 
 - [Privacy Policy](https://evsifu.com.my/policies/privacy-policy)
-  Updated: 2026-12-15T16:26:54Z
+  Updated: 2026-12-23T07:02:04Z
 - [Refund Policy](https://evsifu.com.my/policies/refund-policy)
   Updated: 2024-08-01T08:39:07Z
 - [Terms of Service](https://evsifu.com.my/policies/terms-of-service)
