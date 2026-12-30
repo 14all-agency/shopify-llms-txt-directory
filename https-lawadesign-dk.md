@@ -6,7 +6,7 @@
 - Timezone: Europe/Copenhagen
 - Created At: 2014-08-30T11:01:31Z
 - Contact Email: mail@lawadesign.dk
-- Updated At: 2026-12-23T00:31:38.786Z
+- Updated At: 2026-12-30T00:35:00.121Z
 
 ## Products
 
@@ -59,21 +59,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARC_BLACK_lightgreybg_02_lowres_d9cb89bd-83ab-4992-bd08-9fd452c23409.jpg?v=1714043472
   Price: kr 2,599.00 DKK
-- [Delta Clock Black Oak](https://lawadesign.dk/products/delta-black): Delta is a minimalistic wall clock that interacts with light. The folds in the surface indicate the hours of the day while creating various tones of shadow.
-  Updated: 2026-12-10T20:08:35Z
-  Vendor: LAWA DESIGN
-  Product Type: Wall Clocks
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0638/2041/files/DELTA_CLOCK_BLACK_OAK_LIGHT_GREY_BG_lowres.jpg?v=1789562458
-  Price: kr 899.00 DKK
-- [Twist Shelf](https://lawadesign.dk/products/twist-shelf): 2-in-1 wooden shelf and magnetic board.
-Two functions united by a simple twist, turning them into a sculptural object.
-  Updated: 2026-12-15T18:28:11Z
-  Vendor: LAWA DESIGN
-  Product Type: Shelves
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0638/2041/files/frontal_kitchen_square_lightgrey.jpg?v=1713968942
-  Price: kr 2,049.00 DKK
 - [Delta Stand Black](https://lawadesign.dk/products/delta-stand): Delta Stand Black – lets you place Delta Clock on a shelf, desk or other surface. Matte black, grip stickers included.
   Updated: 2026-12-10T20:08:36Z
   Vendor: LAWA DESIGN
@@ -153,14 +138,14 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/TS_SM_frontal_kitchen_square_lightgreybg_lowres_15bee999-07a4-464d-8862-a98929282e02.jpg?v=1713981571
   Price: kr 2,049.00 DKK
 - [Twist Shelf Black](https://lawadesign.dk/products/twist-shelf-black-1): Description 2-in-1 shelf and magnetic board in black oiled oak.Two functions united by a simple twist. Ideal for kitchens with the magnetic board serving as a knife strip and the shelf as storage for spices. Also applicable in other settings, like in entrance halls, as a magnetic key holder and storage space for accessories. How will you use yours? The shelf comes in 3 colours: Natural oak, smoked oak, and black oiled oak. Materials and size Size 70x6x6 cm Material Black Oiled Oak Weight 0.6 kg The wood used for this product is locally harvested in Europe. Our suppliers only use FSC®  wood which is sourced from forests that are responsibly managed in the most environmentally sustainable way possible.
-  Updated: 2026-12-10T20:08:41Z
+  Updated: 2026-12-25T16:57:41Z
   Vendor: LAWA DESIGN
   Product Type: Shelves
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/TS_SM_frontal_kitchen_square_lightgreybg_lowres.jpg?v=1713981133
   Price: kr 2,049.00 DKK
-- [Squiggle Organiser](https://lawadesign.dk/products/squiggle-organizer): Description Inspired by the curvy lines of a doodle, the Squiggle Organiser twists and turns from top to bottom. Bent from a single piece of premium grade plywood, its four compartments allow you to store and separate items of different sizes. Squiggle not only serves a practical purpose, but also aspires to spark joy and encourage creativity with its playful geometry. The top is made of birch plywood while the base is made of solid beech wood. Both are FSC  and locally harvested in Europe. Materials and size Size 16 cm (width) x 15 cm (depth) x 12 cm (height) Material Top: Birch plywood (untreated)Base: Solid beech wood (untreated) Weight 0.2 kg The wood and plywood used for this product is locally harvested in Europe. Our suppliers only use FSC®  wood which is sourced from forests that are responsibly managed in the most environmentally sustainable way possible.
-  Updated: 2026-12-10T20:08:42Z
+- [Squiggle Organiser](https://lawadesign.dk/products/squiggle-organiser): Description Inspired by the curvy lines of a doodle, the Squiggle Organiser twists and turns from top to bottom. Bent from a single piece of premium grade plywood, its four compartments allow you to store and separate items of different sizes. Squiggle not only serves a practical purpose, but also aspires to spark joy and encourage creativity with its playful geometry. The top is made of birch plywood while the base is made of solid beech wood. Both are FSC  and locally harvested in Europe. Materials and size Size 16 cm (width) x 15 cm (depth) x 12 cm (height) Material Top: Birch plywood (untreated)Base: Solid beech wood (untreated) Weight 0.2 kg The wood and plywood used for this product is locally harvested in Europe. Our suppliers only use FSC®  wood which is sourced from forests that are responsibly managed in the most environmentally sustainable way possible.
+  Updated: 2026-12-28T15:59:58Z
   Vendor: LAWA DESIGN
   Product Type: Desk Organizers
   Availability: Available
@@ -174,7 +159,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/MASTER_JEWELRY_light_lowres.jpg?v=1713982698
   Price: kr 499.00 DKK
 - [Movement for Delta Clock](https://lawadesign.dk/products/movement-for-delta-clock): Replacement movement for Delta Clock by LAWA DESIGN. Silent clock movement with double-sided stickers for mounting.
-  Updated: 2026-12-21T09:29:41Z
+  Updated: 2026-12-23T20:06:09Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
@@ -230,7 +215,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/ARCPENDANTCABLE_WHITE_01.jpg?v=1743099323
   Price: kr 129.00 DKK
 - [Gradient Watch Black | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-black): Gradient Watch Black – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, Miyota quartz, 5 ATM.
-  Updated: 2026-12-22T08:38:51Z
+  Updated: 2026-12-29T12:26:36Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -244,7 +229,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_BLACK_1010_MESH_SQUARE_01_lowres.jpg?v=1751035658
     Price: kr 1,499.00 DKK
 - [Gradient Watch Navy Blue | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-navy-blue): Gradient Watch Navy Blue – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, 5 ATM.
-  Updated: 2026-12-20T11:22:00Z
+  Updated: 2026-12-28T09:29:55Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -258,7 +243,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
     Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_NAVY_LEATHER_CROP_01_lowres.jpg?v=1751110885
     Price: kr 1,499.00 DKK
 - [Gradient Watch Silver | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-silver): Gradient Watch Silver – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, 5 ATM.
-  Updated: 2026-12-21T09:30:12Z
+  Updated: 2026-12-24T04:24:01Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -279,7 +264,7 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/FRONTAL_01_ROSE_GOLD_1010_SQUARE_01_lowres.jpg?v=1747168265
   Price: kr 1,499.00 DKK
 - [Leather Strap Black](https://lawadesign.dk/products/leather-strap-black): Black genuine leather strap for Gradient Watch by LAWA DESIGN. 18 mm wide.
-  Updated: 2026-12-16T18:28:06Z
+  Updated: 2026-12-24T04:24:02Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -321,14 +306,14 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_BEIGE_lowres.jpg?v=1749215689
   Price: kr 299.00 DKK
 - [Mesh Band Black](https://lawadesign.dk/products/mesh-band-black): Black mesh band for Gradient Watch by LAWA DESIGN. Matte 316L stainless steel, 18 mm wide.
-  Updated: 2026-12-21T15:29:13Z
+  Updated: 2026-12-25T14:40:56Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_02_BLACK_mesh_lowres.jpg?v=1748113650
   Price: kr 299.00 DKK
 - [Mesh Band Navy Blue](https://lawadesign.dk/products/mesh-band-navy-blue): Navy blue mesh band for Gradient Watch by LAWA DESIGN. Matte 316L stainless steel, 18 mm wide.
-  Updated: 2026-12-12T21:44:52Z
+  Updated: 2026-12-29T18:26:03Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -356,14 +341,14 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/STRAP_01_ROSE_GOLD_lowres_33a3d4f2-ff98-4fd1-b435-5ddd5ec972fc.jpg?v=1749216455
   Price: kr 299.00 DKK
 - [Mounting steel tube for Twist Shelf](https://lawadesign.dk/products/mounting-steel-tube-for-twist-shelf): Stainless steel mounting tube for Twist Shelf by LAWA DESIGN. Screw included.
-  Updated: 2026-12-10T20:08:56Z
+  Updated: 2026-12-23T21:42:44Z
   Vendor: LAWA DESIGN
   Product Type: Spare parts
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0638/2041/files/TWISTSHELFTUBE_01_MASTER.png?v=1781273926
   Price: kr 39.00 DKK
 - [Gradient Watch Pine Green | Unisex Minimalist Watch | LAWA DESIGN](https://lawadesign.dk/products/gradient-watch-pine-green): Gradient Watch Pine Green – a minimalist 38 mm unisex watch without numbers. Two overlapping gradients show the hours and minutes. 316L steel, 5 ATM.
-  Updated: 2026-12-22T13:20:20Z
+  Updated: 2026-12-27T17:14:18Z
   Vendor: LAWA DESIGN
   Product Type: Watches
   Availability: Available
@@ -394,19 +379,19 @@ Two functions united by a simple twist, turning them into a sculptural object.
 ## Collections
 
 - [Clocks](https://lawadesign.dk/collections/wall-clocks): Delta Clock is a minimalist wooden wall clock inspired by the sundial. Crafted from solid oak, its folded surface marks the hours with light and shadow.
-  Updated: 2026-12-17T21:29:47Z
+  Updated: 2026-12-26T12:00:15Z
   Total Products: 5
 - [Lamps](https://lawadesign.dk/collections/lamps): Architect-designed lamps from Copenhagen, including the Arc Pendant. Minimalist Danish lighting by LAWA DESIGN.
   Updated: 2026-12-15T08:14:47Z
   Total Products: 3
 - [Shelves](https://lawadesign.dk/collections/shelves): Architect-designed shelves from Copenhagen, including the Twist Shelf. Danish design for your home by LAWA DESIGN.
-  Updated: 2026-12-15T08:14:45Z
+  Updated: 2026-12-26T12:00:15Z
   Total Products: 3
 - [Accessories](https://lawadesign.dk/collections/accessories): Architect-designed home accessories from Copenhagen. Minimalist Danish design by LAWA DESIGN.
   Updated: 2026-12-15T08:14:52Z
   Total Products: 4
 - [All products](https://lawadesign.dk/collections/all): Shop all LAWA products – Gradient Watch, Delta Clock, Twist Shelf and more.
-  Updated: 2026-12-22T12:00:45Z
+  Updated: 2026-12-29T12:00:18Z
   Total Products: 45
 - [Desk Organisers](https://lawadesign.dk/collections/desk-organizers): Architect-designed desk organisers from Copenhagen. Minimalist Danish design that keeps your desk tidy, by LAWA DESIGN.
   Updated: 2026-12-15T08:14:48Z
@@ -418,22 +403,22 @@ Two functions united by a simple twist, turning them into a sculptural object.
   Updated: 2026-12-10T20:07:25Z
   Total Products: 1
 - [Watches](https://lawadesign.dk/collections/watches): Read time in colour, not numbers. Gradient Watch tells time with two overlapping gradients. A minimalist watch designed by architects. 38 mm, unisex.
-  Updated: 2026-12-22T12:00:45Z
+  Updated: 2026-12-29T12:00:18Z
   Total Products: 8
 - [Stack Organizer](https://lawadesign.dk/collections/stack-organizer)
   Updated: 2026-12-10T20:07:25Z
   Total Products: 6
 - [Disable  codes](https://lawadesign.dk/collections/disable--codes)
-  Updated: 2026-12-22T12:00:45Z
+  Updated: 2026-12-29T12:00:18Z
   Total Products: 51
 - [Spare parts](https://lawadesign.dk/collections/spare-parts): Spare parts for LAWA DESIGN products, such as straps, mounting parts, hands and movements for Delta Clock.
-  Updated: 2026-12-15T08:14:53Z
+  Updated: 2026-12-24T12:00:23Z
   Total Products: 9
 - [All products](https://lawadesign.dk/collections/all-products): Shop all LAWA products – Gradient Watch, Delta Clock, Twist Shelf and more.
-  Updated: 2026-12-22T12:00:45Z
+  Updated: 2026-12-29T12:00:18Z
   Total Products: 46
 - [Straps](https://lawadesign.dk/collections/straps): Leather straps and mesh bands for Gradient Watch. 18 mm quick release, in colours to match your watch.
-  Updated: 2026-12-16T12:00:33Z
+  Updated: 2026-12-26T12:00:15Z
   Total Products: 12
 
 ## Blogs
