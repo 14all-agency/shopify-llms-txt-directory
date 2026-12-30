@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2020-10-13T16:00:09Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T01:43:04.009Z
+- Updated At: 2026-12-30T01:10:56.807Z
 
 ## Products
 
@@ -192,7 +192,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0503/5094/8546/files/MXMT_notebook.png?v=1763155449
   Price: $15.00 USD
 - [rising  *signed* cd](https://merch.mxmtoon.com/products/rising-signed-cd): mxmtoon's second full-length LP, rising. Signed CD Release Date: May 20, 2022Record Label: AWAL Recordings America, Inc.Format + Color: CD Tracklist: 1. mona lisa2. learn to love you3. victim of nostalgia4. sad disco5. frown6. florida7. scales8. growing pains9. dizzy10. haze11. dance (end of the world)12. coming of age
-  Updated: 2026-12-10T20:39:30Z
+  Updated: 2026-12-26T06:53:01Z
   Vendor: mxmtoon
   Product Type: CD
   Availability: Available
@@ -488,7 +488,7 @@ your agent can transact everywhere.
 ## Collections
 
 - [home page](https://merch.mxmtoon.com/collections/frontpage)
-  Updated: 2026-12-17T12:05:31Z
+  Updated: 2026-12-26T12:04:25Z
   Total Products: 110
 - [shirts](https://merch.mxmtoon.com/collections/shirts)
   Updated: 2026-12-15T12:11:03Z
@@ -497,7 +497,7 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:12Z
   Total Products: 14
 - [music](https://merch.mxmtoon.com/collections/music)
-  Updated: 2026-12-17T12:05:31Z
+  Updated: 2026-12-26T12:04:25Z
   Total Products: 43
 - [headwear](https://merch.mxmtoon.com/collections/headwear)
   Updated: 2026-12-10T20:29:12Z
@@ -515,8 +515,8 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:12Z
   Total Products: 0
 - [All](https://merch.mxmtoon.com/collections/all)
-  Updated: 2026-12-17T12:05:31Z
-  Total Products: 182
+  Updated: 2026-12-29T22:13:47Z
+  Total Products: 183
 - [posters](https://merch.mxmtoon.com/collections/posters)
   Updated: 2026-12-10T20:29:12Z
   Total Products: 15
@@ -539,7 +539,7 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:13Z
   Total Products: 0
 - [rising](https://merch.mxmtoon.com/collections/rising)
-  Updated: 2026-12-15T12:11:03Z
+  Updated: 2026-12-26T12:04:25Z
   Total Products: 18
 - [Misc](https://merch.mxmtoon.com/collections/misc)
   Updated: 2026-12-15T12:11:03Z
@@ -548,7 +548,7 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:13Z
   Total Products: 13
 - [new arrivals](https://merch.mxmtoon.com/collections/new-arrivals)
-  Updated: 2026-12-15T12:11:03Z
+  Updated: 2026-12-26T12:04:25Z
   Total Products: 34
 - [bittersweet daze tour merch](https://merch.mxmtoon.com/collections/bittersweet-daze-tour-merch)
   Updated: 2026-12-12T12:08:57Z
@@ -572,11 +572,11 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:14Z
   Total Products: 11
 - [$20](https://merch.mxmtoon.com/collections/20)
-  Updated: 2026-12-10T20:29:14Z
+  Updated: 2026-12-26T12:04:25Z
   Total Products: 26
 - [$10 & under](https://merch.mxmtoon.com/collections/smart-collection)
-  Updated: 2026-12-15T12:11:03Z
-  Total Products: 41
+  Updated: 2026-12-29T22:13:47Z
+  Total Products: 42
 - [the signed section](https://merch.mxmtoon.com/collections/the-signed-section)
   Updated: 2026-12-15T12:11:03Z
   Total Products: 11
@@ -584,8 +584,8 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:29:14Z
   Total Products: 3
 - [all](https://merch.mxmtoon.com/collections/all-1)
-  Updated: 2026-12-17T12:05:31Z
-  Total Products: 182
+  Updated: 2026-12-29T22:13:47Z
+  Total Products: 183
 - [i  texas](https://merch.mxmtoon.com/collections/i--texas)
   Updated: 2026-12-10T20:29:14Z
   Total Products: 4
@@ -614,8 +614,8 @@ your agent can transact everywhere.
   Updated: 2026-12-15T12:11:03Z
   Total Products: 9
 - [all merch](https://merch.mxmtoon.com/collections/all-merch)
-  Updated: 2026-12-15T12:11:03Z
-  Total Products: 139
+  Updated: 2026-12-29T22:13:47Z
+  Total Products: 140
 
 ## Store Pages
 
