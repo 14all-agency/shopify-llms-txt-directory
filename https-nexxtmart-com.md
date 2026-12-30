@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-01-06T14:57:49Z
 - Contact Email: nexxtmartllc@gmail.com
-- Updated At: 2026-12-22T00:56:02.584Z
+- Updated At: 2026-12-30T00:48:21.905Z
 
 ## Products
 
@@ -380,18 +380,6 @@
   - [1 Full Bucket Paint  4LB](https://nexxtmart.com/products/dry-catfish-smoked?variant=45824716865588)
     Availability: Available
     Price: $199.99 USD
-- [Beloxxi Cream Crackers, Pack of 6 & Box of 48 | Nexxtmart](https://nexxtmart.com/products/beloxxi-cream-crackers): Beloxxi Cream Crackers The pale blue and white pack that turns up at every Nigerian gathering, in every hospital bag, and in the boot of every long journey. Light, crisp, faintly sweet cream crackers. Not exciting on paper, and yet somehow the single most reliably present biscuit in Nigerian life. How they get eaten With tea, in the morning, dunked until they nearly collapse. With Milo or Peak, by children who have been told to have something before school. Handed out at naming ceremonies and church, alongside a bottle of malt. In hospital, because they are the one thing everybody can manage. Straight from the pack on a long drive. Product details Brand: Beloxxi Sizes: Pack of 6 (40g each), box of 48 Contains: Wheat. May contain milk and soy. Storage: Cool, dry cupboard. Seal after opening or they soften. Shipped from Nexxtmart to anywhere in the United States. The box of 48 is what people order for parties, churches and care packages home. Allergen: contains wheat. May contain milk and soy.
-  Updated: 2026-12-16T19:10:02Z
-  Vendor: Beloxxi
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/cream-crackers.png?v=1758922750
-  - [Beloxxi Cream Crackers 40g (Pack of 6)](https://nexxtmart.com/products/beloxxi-cream-crackers?variant=45828059562036)
-    Availability: Available
-    Price: $7.42 USD
-  - [1 Box (Pack of 48)](https://nexxtmart.com/products/beloxxi-cream-crackers?variant=45828059594804)
-    Availability: Available
-    Price: $39.99 USD
 - [Ewedu 6.8oz, Dried Jute Leaves for Ewedu Soup | Nexxtmart](https://nexxtmart.com/products/ewedu-jute-leaves): Buy dried ewedu jute leaves 6.8oz for Yoruba ewedu soup. Includes how to beat it and keep the colour bright. Shipped across the United States.
   Updated: 2026-12-16T19:10:02Z
   Vendor: Nexxtmart LLC
@@ -1008,7 +996,7 @@
     Availability: Available
     Price: $19.99 USD
 - [Curry Powder 3.8oz-12oz, for Jollof & Nigerian Cooking | Nexxtmart](https://nexxtmart.com/products/curry-powder): Buy curry powder for jollof rice, fried rice, stew and marinades. 3.8oz, 7.5oz and 12oz. Shipped across the United States.
-  Updated: 2026-12-16T19:10:23Z
+  Updated: 2026-12-27T15:32:14Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
@@ -1050,14 +1038,14 @@
     Availability: Available
     Price: $14.99 USD
 - [Chai Masala 3.45oz, Spiced Tea Blend | Nexxtmart](https://nexxtmart.com/products/chai-masala-seasoning): Buy chai masala 3.45oz for masala chai. Cardamom, ginger, cinnamon and clove. Includes the full brewing method. Shipped across the US.
-  Updated: 2026-12-16T19:10:24Z
+  Updated: 2026-12-27T15:32:15Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Chai_Masala_Seasoning.png?v=1758922931
   Price: $5.99 USD
 - [African Soup Seasoning 3.9oz-14.3oz, Spice Blend | Nexxtmart](https://nexxtmart.com/products/african-soup-seasoning): Buy African soup seasoning for egusi, ogbono, okra and pepper soup. 3.9oz, 7.5oz and 14.3oz. Shipped across the United States.
-  Updated: 2026-12-16T19:10:24Z
+  Updated: 2026-12-27T15:32:16Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
@@ -1243,7 +1231,7 @@
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Ogiri_Igbo.png?v=1758922982
   Price: $8.00 USD
 - [Dried Prawns (Oporo) 8oz & 1.3lb, Smoked | Nexxtmart](https://nexxtmart.com/products/dried-prawns): Buy whole dried smoked prawns, oporo, for egusi, okra, native soup and jollof. Sweeter and firmer than crayfish. Shipped across the US.
-  Updated: 2026-12-16T19:10:32Z
+  Updated: 2026-12-27T15:32:16Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
@@ -1262,7 +1250,7 @@
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Stockfish_Head.png?v=1758922993
   Price: $55.20 USD
 - [De Rica Tomato Paste, Roll of 5 & Box of 50 Sachets | Nexxtmart](https://nexxtmart.com/products/de-rica-tomato-paste): Buy De Rica double concentrate tomato paste sachets for jollof and stew. Includes why you must fry the paste first. Shipped across the US.
-  Updated: 2026-12-16T19:10:33Z
+  Updated: 2026-12-23T13:57:09Z
   Vendor: De Rica
   Product Type: 
   Availability: Available
@@ -1338,7 +1326,7 @@
     Availability: Available
     Price: $28.99 USD
 - [Cameroon Pepper 2.8oz-3lb, Ground Scotch Bonnet | Nexxtmart](https://nexxtmart.com/products/scotch-bonnet-cameroon-pepper): Buy ground Cameroon pepper, dried scotch bonnet, for stew, jollof and suya. 2.8oz to 3lb catering size. Shipped across the United States.
-  Updated: 2026-12-16T19:10:36Z
+  Updated: 2026-12-27T15:32:17Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
@@ -1408,7 +1396,7 @@
   Image: https://cdn.shopify.com/s/files/1/0683/1688/9140/files/Nigerian_white_beans_quality_whole_grains.png?v=1764014614
   Price: $26.00 USD
 - [Bay Leaves 2oz-16oz, Whole Dried Aromatic Spice | Nexxtmart](https://nexxtmart.com/products/bay-leaf-dried-natural-aromatic-spice): Buy whole dried bay leaves for jollof, stock, stews and pepper soup. 2oz, 4oz and 16oz. Shipped across the United States.
-  Updated: 2026-12-16T19:10:38Z
+  Updated: 2026-12-27T15:32:17Z
   Vendor: Nexxtmart LLC
   Product Type: 
   Availability: Available
@@ -1470,7 +1458,7 @@
   Updated: 2026-12-16T16:50:35Z
   Total Products: 27
 - [Featured Items](https://nexxtmart.com/collections/featured-items): Discover Nexxtmart’s Featured Items – a handpicked selection of top-quality products chosen just for  - Nexxtmart
-  Updated: 2026-12-16T16:50:35Z
+  Updated: 2026-12-26T13:06:49Z
   Total Products: 145
 - [Best Sellers](https://nexxtmart.com/collections/best-sellers): Shop Nexxtmart’s Best Sellers – the most popular and highly rated products loved by our customers!  - Nexxtmart
   Updated: 2026-12-16T16:50:35Z
@@ -1479,7 +1467,7 @@
   Updated: 2026-12-16T16:50:35Z
   Total Products: 1
 - [Baby](https://nexxtmart.com/collections/baby): Give your little one the best with Nexxtmart’s Baby collection. From nutritious baby food and gentle  - Nexxtmart
-  Updated: 2026-12-16T16:50:35Z
+  Updated: 2026-12-26T13:06:49Z
   Total Products: 4
 - [Spices](https://nexxtmart.com/collections/spices): Discover Nexxtmart Spices for Every Kitchen Spices are the heart of every dish, adding depth, aroma,  - Nexxtmart
   Updated: 2026-12-16T16:50:36Z
@@ -1506,10 +1494,10 @@
   Updated: 2026-12-16T16:50:36Z
   Total Products: 0
 - [Recommended Products (Wiz Email)](https://nexxtmart.com/collections/recommended-products-wiz-email): This collection was generated by Wiz for internal app use. It won't appear on your storefront or other sales channels. It automatically includes your best- products that are in stock.
-  Updated: 2026-12-16T16:50:36Z
+  Updated: 2026-12-26T13:06:49Z
   Total Products: 109
 - [Recommended Products (Wiz Email)](https://nexxtmart.com/collections/recommended-products-wiz-email-1): This collection was generated by Wiz for internal app use. It won't appear on your storefront or other sales channels. It automatically includes your best- products that are in stock.
-  Updated: 2026-12-16T16:50:36Z
+  Updated: 2026-12-26T13:06:49Z
   Total Products: 109
 
 ## Blogs
@@ -1616,6 +1604,22 @@
   - [Two Pots on the Stove: Fried Rice, Jollof, and the Curry That Settles It](https://nexxtmart.com/blogs/nigerian-cuisine-culture/two-pots-on-the-stove-fried-rice-jollof-curry): Two Pots on the Stove: Fried Rice, Jollof, and the Curry That Settles It
     Updated: 2026-12-16T15:00:03Z
     Author: Nexxtmart
+  - [Ayamase Recipe: Designer Stew, Iru, and Rice That Earns It | Nexxtmart](https://nexxtmart.com/blogs/nigerian-cuisine-culture/the-stew-with-a-nickname-ayamase-iru-and-rice-that-earns-it): Ayamase Recipe: Designer Stew, Iru, and Rice That Earns It | Nexxtmart
+    Updated: 2026-12-24T18:16:11Z
+    Author: Nexxtmart
+    Tags: ayamase, designer stew, iru, nigerian food
+  - [Efo Riro Recipe: Nigerian Vegetable Soup and the Crayfish Base | Nexxtmart](https://nexxtmart.com/blogs/nigerian-cuisine-culture/the-greens-that-carry-christmas-efo-riro-and-the-crayfish-base): Efo Riro Recipe: Nigerian Vegetable Soup and the Crayfish Base | Nexxtmart
+    Updated: 2026-12-24T18:18:04Z
+    Author: Nexxtmart
+    Tags: crayfish, efo riro, nigerian food, nigerian vegetable soup
+  - [Nsala Soup Recipe: Ofe Nsala White Soup, Uda and Uziza | Nexxtmart](https://nexxtmart.com/blogs/nigerian-cuisine-culture/the-quiet-pot-on-christmas-day-nsala-uda-and-soup-without-palm-oil): Nsala Soup Recipe: Ofe Nsala White Soup, Uda and Uziza | Nexxtmart
+    Updated: 2026-12-25T15:00:01Z
+    Author: Nexxtmart
+    Tags: nigerian food, nsala, ofe nsala, uda, white soup
+  - [Boxing Day Rice: Nigerian Leftovers and the Curry Trick | Nexxtmart](https://nexxtmart.com/blogs/nigerian-cuisine-culture/boxing-day-rice-what-christmas-left-behind-and-the-curry-that-wakes-it-up): Boxing Day Rice: Nigerian Leftovers and the Curry Trick | Nexxtmart
+    Updated: 2026-12-27T16:55:04Z
+    Author: Nexxtmart
+    Tags: boxing day, curry powder, leftover rice, nigerian food
 
 ## Store Pages
 
