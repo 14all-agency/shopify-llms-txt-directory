@@ -10,7 +10,7 @@
 - Contact Email: art@grahamwatts.art
 - Contact Phone: (604) 200-0170
 - Address: 1704 Charles Street, Vancouver, BC V5L 2T6
-- Updated At: 2026-12-22T00:32:40.210Z
+- Updated At: 2026-12-30T00:25:00.578Z
 
 ## Products
 
@@ -97,7 +97,7 @@
   Image: https://cdn.shopify.com/s/files/1/0991/0412/9317/files/rocky-grizzly-bear-8371158.jpg?v=1779917235
   Price: $2,999.00 CAD
 - [Chinook Winds Canmore Painting | Graham Watts](https://www.grahamwattsart.com/products/chinook-winds-canmore-alberta-buy-original-canadian-art): Discover Chinook Winds, an original 18 × 24-inch oil painting of a vibrant Rocky Mountain sunset near Canmore, Alberta, by Graham Watts.
-  Updated: 2026-12-17T17:31:46Z
+  Updated: 2026-12-23T18:52:10Z
   Vendor: Graham Watts Art
   Product Type: Original Oil Painting
   Availability: Available
@@ -140,7 +140,7 @@
     Availability: Available
     Price: $599.00 CAD
 - [Bella Black Bear Limited Edition Print | Graham Watts](https://www.grahamwattsart.com/products/bella-limited-edition-print): Bella is a limited edition black bear canvas print by Canadian artist Graham Watts, inspired by fall colour, wildlife, and BC nature.
-  Updated: 2026-12-17T17:31:47Z
+  Updated: 2026-12-24T03:17:16Z
   Vendor: Graham Watts Art
   Product Type: Limited Edition Canvas Print
   Availability: Available
@@ -245,14 +245,14 @@
     Availability: Available
     Price: $599.00 CAD
 - [Holiday Greeting Cards: Santa Skis Whistler, BC](https://www.grahamwattsart.com/products/order-santa-skis-whistler-bc-fine-art-greeting-cards): Order Santa Skis Whistler, BC Holiday Greeting Cards to share holiday joy! Handcrafted, blank inside for your message. Special pricing available!
-  Updated: 2026-12-17T17:31:50Z
+  Updated: 2026-12-23T08:41:41Z
   Vendor: Graham Watts Art
   Product Type: Greeting Card
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0991/0412/9317/files/order-santa-skis-whistler-bc-fine-art-greeting-cards-6608377.jpg?v=1779917293
   Price: $7.00 CAD
 - [Whistler Fine Art Greeting Cards | Graham Watts](https://www.grahamwattsart.com/products/special-whistler-bc-fine-art-greeting-cards): Set of 10 Whistler fine art greeting cards by Canadian artist Graham Watts for C$46. Blank inside with envelopes included.
-  Updated: 2026-12-17T17:31:50Z
+  Updated: 2026-12-23T08:50:47Z
   Vendor: Graham Watts Art
   Product Type: Greeting Card
   Availability: Available
@@ -266,7 +266,7 @@
   Image: https://cdn.shopify.com/s/files/1/0991/0412/9317/files/order-felix-grizzly-bear-fine-art-greeting-cards-1007863.jpg?v=1779917378
   Price: $7.00 CAD
 - [Fine Art Greeting Cards"Black Tusk" Whistler, BC  - Artist](https://www.grahamwattsart.com/products/order-black-tusk-whistler-bc-fine-art-greeting-cards): Order "Black Tusk" Whistler, BC Fine Art Greeting Cards for just $6 each or 5 for $20. Perfect for personal messages and holiday greetings!
-  Updated: 2026-12-17T17:31:50Z
+  Updated: 2026-12-23T18:52:11Z
   Vendor: Graham Watts Art
   Product Type: Greeting Card
   Availability: Available
@@ -477,7 +477,7 @@
     Availability: Not Available
     Price: $2,999.00 CAD
 - [Arctic Tranquility | Polar Bear Oil Painting by Graham Watts](https://www.grahamwattsart.com/products/arctic-tranquility-polar-bear-oil-painting): Discover Arctic Tranquility, a 30 × 40 inch original oil painting by Canadian artist Graham Watts. A polar bear stands above deep blue water on an icy shore.
-  Updated: 2026-12-17T17:32:12Z
+  Updated: 2026-12-24T03:05:45Z
   Vendor: Graham Watts Art
   Product Type: Original Oil Painting
   Availability: Available
@@ -513,13 +513,13 @@
   Updated: 2026-12-16T20:36:34Z
   Total Products: 48
 - [Whistler Mountain Art & Prints](https://www.grahamwattsart.com/collections/whistler-mountain-art-prints): Shop Whistler mountain art and prints by Graham Watts, including Black Tusk, Fissile Peak, ski art, and Sea-to-Sky landscape paintings.
-  Updated: 2026-12-16T20:36:34Z
+  Updated: 2026-12-23T16:17:55Z
   Total Products: 46
 - [Vancouver Cityscape Paintings](https://www.grahamwattsart.com/collections/vancouver-cityscape-paintings): Shop Vancouver Cityscape Paintings by Canadian artist Graham Watts, including original oil paintings inspired by Vancouver skyline views and urban life.
   Updated: 2026-12-16T20:36:34Z
   Total Products: 22
 - [Sold Original Paintings](https://www.grahamwattsart.com/collections/sold-original-paintings): Explore sold original paintings of Canadian by Graham Watts, then discover available artwork or  a new wildlife, mountain or cityscape painting.
-  Updated: 2026-12-16T20:36:34Z
+  Updated: 2026-12-29T20:50:02Z
   Total Products: 45
 - [Grizzly Bear Paintings & Prints](https://www.grahamwattsart.com/collections/grizzly-bear-paintings-prints): Shop grizzly bear paintings and signed limited-edition prints by Canadian wildlife artist Graham Watts. Original art in CAD with shipping available.
   Updated: 2026-12-16T20:36:34Z
