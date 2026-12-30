@@ -10,7 +10,7 @@
 - Contact Email: info@sineolabs.com
 - Contact Phone: +1 (302) 209-5999
 - Address: 15 Boulden Blvd, New Castle, DE 19720, United States
-- Updated At: 2026-12-22T01:28:32.882Z
+- Updated At: 2026-12-30T01:01:39.725Z
 
 ## Products
 
@@ -130,7 +130,7 @@
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/4ad9bd95896cbc1f5bbb61278bf22cc0.png?v=1775575808
   Price: $29.90 USD
 - [Aged Garlic Extract Softgels, 7,500mg Equivalent, Odorless](https://www.sineolabs.com/products/aged-odorless-garlic): Odorless aged garlic extract softgels with 7,500mg equivalent per serving. Naturally aged for 2 years and easy to take daily with meals.
-  Updated: 2026-12-21T23:16:02Z
+  Updated: 2026-12-24T04:56:14Z
   Vendor: SineoLabs
   Product Type: Supplements > Herbal Supplements
   Availability: Available
@@ -190,7 +190,7 @@
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/colostrum-powder-hero.jpg?v=1793449999
   Price: $39.99 USD
 - [10% Niacinamide Serum with Hyaluronic Acid](https://www.sineolabs.com/products/10-niacinamide-serum): 10% niacinamide helps pores look smaller and skin tone look more even, while sodium hyaluronate keeps your face feeling hydrated. Fragrance-free. Helps pores look smaller and skin look more refined, with niacinamide at 10% of the formula. Helps blotchy, uneven tone look brighter and more even, from your forehead down to your neck. Sodium hyaluronate and glycerin draw in water, so skin feels soft and hydrated, not tight. Fragrance-free and cruelty-free, with no parabens, sulfates, silicones or phthalates. One Vitamin for Pores and ToneNiacinamide is a form of niacin, one of the B vitamins. Skin care reaches for it for two of the most common complaints: pores that look large and tone that looks uneven. Here it makes up 10% of the formula and sits third on the ingredient list, right after water and glycerin.The rest of the formula keeps your skin comfortable. Sodium hyaluronate, a form of hyaluronic acid, holds water at the surface. Chamomile flower extract and allantoin help skin feel calm and soft. There is no fragrance, so nothing competes with your moisturizer or aftershave.Key Ingredients Niacinamide (10%): a form of niacin, a B vitamin. Helps pores look smaller and tone look more even. Sodium hyaluronate: the salt form of hyaluronic acid. Holds water so skin feels hydrated. Glycerin and propanediol: humectants that help skin hold on to moisture. Lactobacillus/Arundinaria gigantea ferment filtrate: a bamboo ferment that conditions skin. Chamomile flower extract and allantoin: added for comfort, so skin feels soothed. Full list: Aqua, Glycerin, Niacinamide, Propanediol, Sodium Hyaluronate, Lactobacillus/Arundinaria Gigantea Ferment Filtrate, Chamomilla Recutita (Matricaria) Flower Extract, Allantoin, Propylene Glycol, Polysorbate 20, Glyceryl Acrylate/Acrylic Acid Copolymer, Xanthan Gum, Phenoxyethanol, Sodium Hydroxide.How to UseWash and dry your face first. Take a pea-sized amount of serum and apply it to your face and neck using small, light tapping motions, until it is spread evenly. Keep it away from your eyes. Make it part of your daily routine: the same time every day is the easiest way to remember. One bottle holds 1 fl oz (30 ml).Good to KnowMade in the USA. Fragrance-free and cruelty-free, with no parabens, phthalates, silicones, sulfates or mineral oil. For external use only. Do not swallow. Avoid contact with eyes. If irritation occurs, stop using it. Keep out of reach of children. Store in a cool, dry place. Size: 1 fl oz (30 ml) bottle.
-  Updated: 2026-12-18T01:24:36Z
+  Updated: 2026-12-27T21:01:04Z
   Vendor: SineoLabs
   Product Type: Skin Care > Face Serums
   Availability: Available
@@ -204,7 +204,7 @@
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/hemp-harvest-coffee-medium-roast-hero.jpg?v=1793323153
   Price: $54.99 USD
 - [Kojic Acid & Turmeric Soap Bar with Shea Butter](https://www.sineolabs.com/products/kojic-acid-turmeric-soap): Kojic acid and organic turmeric in a rich-lathering bar that helps skin look brighter and more even, from your face to your underarms and inner thighs. Kojic acid and organic turmeric help skin look brighter and tone look more even with daily use. Made for face and body, including spots like underarms, inner thighs, hands and neck. Organic coconut oil, shea butter and cocoa butter, plus mango butter, leave skin soft. A fresh scent of organic lemon oil, in a paraben-free, cruelty-free 3.5 oz bar. From Koji and Turmeric RootKojic acid is named after koji, the mold Japanese cooks have used for centuries to make sake, soy sauce and miso. In skin care, it is a familiar choice for helping dark spots and uneven tone look lighter. Turmeric, the golden root in so many curries, has been part of South Asian beauty rituals for generations.This bar puts both in a rich soap of organic coconut oil, shea and cocoa butters and mango butter, with organic lemon oil for a bright citrus scent. The trick is time: lather it on, then wait 30 to 60 seconds before you rinse with cool water.Key Ingredients Kojic acid: named after koji. Helps skin look brighter and more even. Organic turmeric powder: the golden spice root, for a radiant look. Organic coconut oil and stearic acid: the soap base and its lather. Organic shea butter, organic cocoa butter and mango butter: leave skin soft and smooth. Organic lemon oil: a fresh citrus scent. Glycerin and sorbitol: help skin hold moisture. Organic sustainable palm oil: helps the bar stay firm. How to UseWet your skin with warm water and lather the bar over it in small circles. For the most from it, leave the lather on for 30 to 60 seconds. Then rinse well with cool water and pat your skin dry. Use it on your face and body, including the neck, hands, underarms and inner thighs. Keep the bar dry between uses so it lasts longer.Good to KnowMade in the USA. Vegetarian, cruelty-free and non-GMO, with no fillers. Free of parabens, phthalates and silicones. For use on the skin only. Do not swallow. If irritation occurs, stop using it. In case of accidental contact with eyes, rinse thoroughly with clean water. Keep the bar dry between uses. Size: 3.5 oz (99 g) bar, packed in a pouch.
-  Updated: 2026-12-18T01:24:36Z
+  Updated: 2026-12-27T21:01:05Z
   Vendor: SineoLabs
   Product Type: Bath & Body > Soap Bars
   Availability: Available
@@ -302,7 +302,7 @@
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/molten-caramel-coffee-pods-dark-roast-hero.jpg?v=1793535362
   Price: $39.99 USD
 - [Tallow Cream Orange & Bergamot, 2oz](https://www.sineolabs.com/products/tallow-cream-orange-bergamot): A rich tallow balm with organic olive and jojoba oils and a bright scent of sweet orange and bergamot, for dry skin and fresh-smelling mornings. Beef tallow, organic olive oil and organic jojoba oil soften rough, dry patches and leave skin smooth. Organic sweet orange and bergamot peel oils give a bright, juicy citrus scent. Five ingredients, all natural, with no fillers, silicones or sulfates. Absorbs fully in a few minutes; each 2 oz (56 g) jar is made in the USA. A Citrus Balm With Five IngredientsSome mornings start with dry hands and skin that feels tight after a hot shower. A rich balm helps, as long as it smells good and does not stay greasy while you get dressed and out the door.This one blends beef tallow with organic olive and jojoba oils, then adds organic sweet orange and bergamot peel oils. Bergamot is the citrus that flavors Earl Grey tea, and next to sweet orange it smells bright and a little floral. Massage a small amount in with your fingertips and it absorbs fully in a few minutes.Key Ingredients Beef tallow: rendered beef fat, the rich base of the balm. Organic olive fruit oil: helps the balm spread smoothly. Organic jojoba seed oil: a light liquid wax that leaves skin soft. Organic sweet orange peel oil (Citrus aurantium dulcis): sweet and juicy. Organic bergamot peel oil (Citrus aurantium bergamia): bright, tangy and a little floral. Nothing else is added: five ingredients in all.How to UseScoop a small amount onto your fingertips and massage it gently into dry skin. It absorbs fully after a few minutes. Use it on your hands, arms, legs, elbows or heels, whenever skin feels dry. Keep the jar out of the heat, since tallow melts at 85°F, and close the lid after each use.Good to KnowMade in the USA. Five ingredients, all natural, with no fillers, parabens, phthalates, silicones, sulfates or mineral oil. Gluten-free, lactose-free and non-GMO. Made with beef tallow, an animal fat. Each jar holds 2 oz (56 g). Tallow melts at 85°F. Store the jar in a cool, dark place, away from direct sunlight or heat. If it has melted, the oils may separate. Mix gently and refrigerate if needed.
-  Updated: 2026-12-18T01:24:42Z
+  Updated: 2026-12-27T21:01:06Z
   Vendor: SineoLabs
   Product Type: Bath & Body > Body Lotions
   Availability: Available
@@ -330,7 +330,7 @@
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/energy-powder-strawberry-shortcake-hero.jpg?v=1793535354
   Price: $44.99 USD
 - [Retinol and Peptide Face Serum with Hexapeptide-11](https://www.sineolabs.com/products/retinol-and-peptide-face-serum): A light, fragrance-free night serum that pairs retinol with a peptide, made to help your skin look smoother, firmer and more even over time. Retinol, a form of vitamin A, helps skin texture look smoother and more refined. Hexapeptide-11 works alongside it to support the look of firmer, more even skin. Bisabolol and phospholipids keep it soft and comfortable; the silky serum absorbs quickly. Fragrance-free, alcohol-free and vegan friendly, in a 1 fl oz dropper made in the USA. Retinol and a Peptide, in One Night StepRetinol, a form of vitamin A, is a well-known skin-care ingredient for skin that looks smoother and more even. Adding a peptide usually means one more bottle and one more step at the end of a long day.This serum puts retinol and hexapeptide-11 in one light, silky formula, with bisabolol and phospholipids for a soft, comfortable feel. Three to four drops cover your face and neck at night. Your moisturizer goes on top, and sunscreen comes the next morning. It is a short routine you can keep, even on travel nights.Key Ingredients Retinol: a form of vitamin A, for smoother, more even-looking skin. Hexapeptide-11: a peptide, for the look of firmer skin. Bisabolol: a compound found in chamomile, for a soft, comfortable feel. Phospholipids: lipids like those in skin cell membranes. Caprylic/capric triglyceride: a light oil that gives the serum its silky slip. Full list: Aqua (Water), Caprylic/Capric Triglyceride, Phospholipids, Retinol, Aluminum Starch Octenylsuccinate, 1,2-Hexanediol, Butylene Glycol, Propanediol, Hexapeptide-11, Ammonium Acryloyldimethyltaurate/Carboxyethyl Acrylate Crosspolymer, Sodium Polyacrylate, Bisabolol.How to UseUse it at night. Shake the bottle well first. After washing your face, use your fingers to apply 3–4 drops to your face and neck. Follow with your moisturizer. The morning after you apply it, use sunscreen, since retinol may increase your skin's sensitivity to sunlight. Keep the serum away from your eyes.Good to KnowMade in the USA. Vegan friendly, vegetarian and cruelty free; free of fragrance, alcohol, parabens, phthalates, sulfates and mineral oil. Each dropper bottle holds 1 fl oz (30 ml). Retinol may make skin more sensitive to sunlight: wear sunscreen the next morning. If you are pregnant or nursing, ask your doctor before use. For external use only. Avoid contact with the eyes. If irritation occurs, stop using it. Shake well before use.
-  Updated: 2026-12-18T01:24:44Z
+  Updated: 2026-12-27T21:01:07Z
   Vendor: SineoLabs
   Product Type: Skin Care > Face Serums
   Availability: Available
@@ -421,7 +421,7 @@
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/bee-pearl-hero.jpg?v=1793470597
   Price: $39.99 USD
 - [Aloe & Tea Tree Radiance Gel, 2% Willow Bark](https://www.sineolabs.com/products/aloe-tea-tree-radiance-gel): A cool aloe vera gel with tea tree oil and 2% black willow bark that helps the look of redness and blemishes fade, for skin that looks calm and balanced. Helps the look of redness and blemishes fade, so your skin looks calmer and more balanced. Made with 2% black willow bark extract, a natural source of salicin, plus tea tree oil. Aloe vera gel and cucumber extract feel cool and fresh, with sweet almond oil for softness. Vegan and cruelty-free, with no parabens, sulfates, silicones, phthalates or mineral oil. Aloe, Willow and Tea Tree in One Cool GelRedness and the odd blemish like to show up right before a big day. This gel is a quick step for those moments: wash your face, then massage a generous dollop onto the spots that bother you. It feels cool going on and leaves skin looking calmer.Aloe vera gel is the base, with cucumber extract for a refreshed feel and sweet almond oil for softness. Black willow bark extract, at 2%, brings salicin, a compound the willow tree makes, for a complexion that looks refreshed and balanced. Tea tree oil helps skin feel fresh and clean.Key Ingredients Aloe vera gel: helps skin keep its moisture and feel comforted. Black willow bark extract (2%): a natural source of salicin, for a refreshed, balanced look. Cucumber extract: helps skin feel refreshed and relaxed. Sweet almond oil: leaves skin feeling soft and nourished. Tea tree oil: a fresh, herbal oil that helps skin feel clean. Vegetable glycerin: draws moisture to the skin. Full list: Water (Aqua), Aloe Vera Gel, Guar Gum, Vegetable Glycerin, Sweet Almond Oil, Black Willow Bark Extract (2%), Cucumber Extract, Tea Tree Oil, Carbomer, Ethylhexylglycerin, Phenoxyethanol, Triethanolamine.How to UseWash your face and pat it lightly dry, so the skin is clean but not dripping. Take a generous dollop and massage it onto the areas with redness or blemishes until it is spread in. There is nothing to rinse off. Keep the gel away from your eyes and from any open wounds. One bottle holds 2.2 fl oz (62 g).Good to KnowMade in the USA. Vegan friendly, cruelty-free, gluten-free and non-GMO. Free of parabens, sulfates, silicones, phthalates and mineral oil. Contains sweet almond oil and tea tree oil. For external use only. Do not swallow. Avoid contact with eyes and open wounds. If any irritation occurs, stop using it right away. Size: 2.2 fl oz (62 g) bottle.
-  Updated: 2026-12-18T01:24:49Z
+  Updated: 2026-12-27T21:01:08Z
   Vendor: SineoLabs
   Product Type: Skin Care > Face Moisturizers
   Availability: Available
@@ -435,7 +435,7 @@
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/chaga-mushroom-hero.jpg?v=1793535351
   Price: $44.99 USD
 - [Plant Protein Powder, 20g Protein, Vanilla](https://www.sineolabs.com/products/plant-protein-vanilla): Smooth, creamy vanilla plant protein with 20 g per serving from fava beans and fermented yeast, made to support muscle recovery on plant-based days.* Supports muscle recovery after training, with 20 g of plant protein in every serving.* A complete amino acid profile from Tendra® fava bean protein and YESTEIN™ yeast protein. Smooth, creamy vanilla that blends into smoothies and plant milk, with no caffeine. Vegan-friendly, gluten-free and lactose-free; 110 calories and 0.5 g of fat per serving. A Vanilla Base for Plant-Based DaysEating plant-based makes protein a daily puzzle: beans, lentils and tofu all take planning and cooking. One shake of this vanilla gives you 20 g of protein with a complete amino acid profile, from fava beans and fermented nutritional yeast.The flavor is smooth and creamy, so it blends into a fruit smoothie or a glass of plant milk without fuss. Each serving has 110 calories and 0.5 g of fat, and protein after exercise helps support muscle recovery.*What's InsidePer serving (2 scoops, 35 g): Protein: 20 g, from Tendra® fava bean protein isolate and YESTEIN™ fermented nutritional yeast protein. Plant proteins there to support muscle recovery and growth.* Calories 110, total fat 0.5 g, carbohydrates 6 g, total sugars 4 g, sodium 180 mg, potassium 5 mg. Also inside: natural flavors, MCT oil powder (medium-chain fats), apple pectin powder, sea salt, stevia leaf extract and silicon dioxide, which keeps the powder from clumping.How to Take ItAs a dietary supplement, adults mix two (2) scoops with 6–8 oz of water or your favorite beverage daily. For best results, take it 20–30 minutes before a meal with 8 oz of water, or as directed by your  professional. One jar holds 24 servings, enough for 24 days. Do not exceed the recommended dose.Quality & SafetyMade in the USA in an FDA-registered facility that follows Good Manufacturing Practices (GMP). Vegan-friendly, vegetarian, gluten-free, lactose-free, non-GMO and caffeine-free. Do not exceed the recommended dose. Pregnant or nursing mothers, anyone under 18 and anyone with a known  condition should consult a physician before use. Keep out of reach of children. Do not use if the safety seal is damaged or missing. Store in a cool, dry place.
-  Updated: 2026-12-18T01:24:50Z
+  Updated: 2026-12-27T21:01:08Z
   Vendor: SineoLabs
   Product Type: Supplements > Sports Nutrition > Protein Powders
   Availability: Available
@@ -476,21 +476,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/rich-hazelnut-coffee-medium-roast-hero.jpg?v=1793444897
   Price: $49.99 USD
-- [Energy Powder, 200mg Caffeine, Cotton Candy](https://www.sineolabs.com/products/energy-powder-cotton-candy): Sweet cotton candy flavor with 200 mg of natural caffeine and 100 mg of L-theanine per serving, made to support steady energy and sharp focus through long gaming sessions.* Supports steady energy and focus for ranked matches, long raids and late streams.* 200 mg of caffeine from green tea, paired with 100 mg of L-theanine for smooth, clear-headed focus.* 1,000 mg of taurine and B vitamins, plus electrolytes that help support hydration while you play.* 20 calories a serving, sweetened with sucralose; vegan, 20 servings per jar, made in the USA. Made for Long SessionsA long session asks your brain to stay sharp for hours. Caffeine helps you feel alert, and L-theanine, an amino acid from tea, is often paired with it for smoother focus.* Each two-scoop serving gives you 200 mg of natural caffeine from green tea and 100 mg of L-theanine, plus 1,000 mg of taurine.It tastes like cotton candy at the fair, sweetened with sucralose and colored with blue spirulina, at 20 calories a serving. Mix one scoop for a lighter glass or two for a full serving, and keep the jar next to your setup instead of a stack of cans.What's InsidePer serving (2 scoops, 7 g): Natural caffeine (from green tea): 200 mg, to support alertness and energy.* L-theanine: 100 mg. An amino acid found in tea, to support smooth focus.* Taurine: 1,000 mg. An amino acid your body also makes. B vitamins: thiamin 0.40 mg, riboflavin 0.43 mg, niacin 5.20 mg NE, B6 0.56 mg, folate 133 mcg DFE, B12 0.80 mcg, pantothenic acid 1.66 mg, for energy metabolism.* Electrolytes: magnesium 36 mg, sodium 60 mg, potassium 130 mg, to support hydration.* Also per serving: 20 calories, 4 g carbohydrate, 2 g fiber.Other ingredients: polydextrose, citric acid, natural and artificial flavors, sucralose, calcium silicate, blue spirulina (for color).How to Take ItUse the scoop inside the jar. Mix each scoop with 6–10 oz (177–296 ml) of water, to taste; for a full serving, mix 2 scoops with 12–20 oz (355–591 ml) of water. Do not take more than 5 scoops in 24 hours. One jar holds 20 full servings. A single scoop is half a serving, with half the caffeine, if you want a lighter glass.Quality & SafetyMade in the USA in an FDA-registered facility that follows Good Manufacturing Practices (GMP). Vegan, vegetarian, gluten-free, lactose-free and non-GMO. Recommended not to exceed 5 scoops within a 24-hour period. Not intended for people with a  condition. If you are pregnant, nursing or taking any medication, consult your physician first. Made in a facility that also handles milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans and sesame. Keep out of reach of children. Do not use if the safety seal is broken or missing. Store in a cool, dry place with the lid on tight, and use within 90 days. Sold by weight, so some settling may occur.
-  Updated: 2026-12-18T01:24:53Z
-  Vendor: SineoLabs
-  Product Type: Supplements > Sports Nutrition > Pre-Workout Supplements
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/energy-powder-cotton-candy-hero.jpg?v=1793450003
-  Price: $44.99 USD
-- [Electrolyte Hydration Powder, Lemonade](https://www.sineolabs.com/products/hydration-powder-lemonade): Bright lemonade flavor with sodium, potassium, magnesium and calcium, made to help you stay hydrated through yard work, job sites and long rounds of golf.* Sodium, potassium, magnesium and calcium in every scoop to help you stay hydrated.* B vitamins at 33% of the daily value each, to help keep you energized through the afternoon.* Supports normal muscle function and endurance when the work, or the game, runs long.* Caffeine-free and 10 calories a scoop, sweetened with sucralose; 30 servings per jar. Lemonade for the Long, Hot DaysMowing, hauling, a full shift on the job site or a round of golf in the sun: the longer you go, the more water and electrolytes you lose in sweat. Plain water brings back the water. Each scoop of this adds sodium, potassium, magnesium and calcium as well, to help you stay hydrated.*It tastes like a tall glass of lemonade, tart and sweet, for 10 calories and no caffeine, so you can sip it all afternoon. B vitamins round it out to help keep you energized.*What's InsidePer scoop (5.4 g): Electrolytes: sodium 100 mg, potassium 200 mg, calcium 40 mg and magnesium 20 mg, all as citrates, to support hydration and muscle function.* B vitamins at 33% DV each: thiamin 0.40 mg, riboflavin 0.43 mg, niacin 5.20 mg NE, B6 0.56 mg, folate 133 mcg DFE (78 mcg folic acid), B12 0.80 mcg and pantothenic acid 1.66 mg, for energy.* Also per scoop: 10 calories and 2 g carbohydrate. Other ingredients: polydextrose, citric acid, natural and artificial flavors, sucralose, calcium silicate and beta carotene (for color).How to Take ItUse the scoop inside the jar. Mix one scoop with 14–20 ounces (414–591 ml) of water, to taste, or two scoops with 28–40 ounces (828 ml–1.2 l). Do not have more than 5 scoops within 24 hours. One jar holds 30 scoops. Close the lid tightly and use the jar within 90 days.Quality & SafetyMade in the USA in an FDA-registered facility that follows Good Manufacturing Practices (GMP). Vegan friendly, vegetarian, gluten-free, lactose-free and non-GMO. Not intended for people with a  condition. If you are pregnant or nursing, or take any medication, ask your doctor first. Made in a facility that also produces milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans and sesame. Keep out of reach of children. Do not use if the safety seal is broken or missing. Store in a cool, dry place. Sold by weight, not volume; some settling is normal.
-  Updated: 2026-12-18T01:24:53Z
-  Vendor: SineoLabs
-  Product Type: Supplements > Sports Nutrition > Electrolyte Powders
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0973/3639/4063/files/hydration-powder-lemonade-hero.jpg?v=1793535358
-  Price: $44.99 USD
-[List Continued](https://www.sineolabs.com/a/llms-agent/llms.txt?shop=knv2pq-x1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjQxODYyOTUxNzY0NywibGFzdF92YWx1ZSI6IjE2NDE4NjI5NTE3NjQ3In0%3D)
+[List Continued](https://www.sineolabs.com/a/llms-agent/llms.txt?shop=knv2pq-x1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjQxODYyODUzNDYwNywibGFzdF92YWx1ZSI6IjE2NDE4NjI4NTM0NjA3In0%3D)
 
 ## Collections
 
@@ -504,7 +490,7 @@
   Updated: 2026-12-17T03:44:59Z
   Total Products: 174
 - [Supplements](https://www.sineolabs.com/collections/supplements)
-  Updated: 2026-12-17T03:44:59Z
+  Updated: 2026-12-24T12:23:02Z
   Total Products: 121
 - [Coffee](https://www.sineolabs.com/collections/coffee)
   Updated: 2026-12-17T03:44:59Z
@@ -537,7 +523,7 @@
   Updated: 2026-12-17T03:45:00Z
   Total Products: 3
 - [Herbal Supplements](https://www.sineolabs.com/collections/herbal-supplements)
-  Updated: 2026-12-17T03:45:01Z
+  Updated: 2026-12-24T12:23:02Z
   Total Products: 15
 - [Joint Supplements](https://www.sineolabs.com/collections/joint-supplements)
   Updated: 2026-12-17T03:45:01Z
@@ -1365,6 +1351,22 @@
     Updated: 2026-12-21T00:29:21Z
     Author: Connor Davis
     Tags: health, herbal health benefits, immune, immune support supplements, natural remedy, rose hips, supplements, vitamin benefits
+  - [Elderberry: Seasonal Support for Immune Health](https://www.sineolabs.com/blogs/wellness-insights/elderberry-seasonal-support-for-immune-health): Elderberry: Seasonal Support for Immune Health
+    Updated: 2026-12-23T00:30:05Z
+    Author: Connor Davis
+    Tags: elderberry, elderberry benefits, elderberry immune support, immune support, immunity, natural immune supplements, seasonal wellness, supplements
+  - [L-Citrulline for Training—Durability Enhanced Hassle-Free](https://www.sineolabs.com/blogs/wellness-insights/l-citrulline-for-training-durability-enhanced-hassle-free): L-Citrulline for Training—Durability Enhanced Hassle-Free
+    Updated: 2026-12-25T00:29:33Z
+    Author: Connor Davis
+    Tags: citrulline, citrulline for training, enhance exercise durability, health supplements, l-citrulline benefits, supplements, training, workout endurance
+  - [Calcium and Stronger Bones: Building Resilience in Aging](https://www.sineolabs.com/blogs/wellness-insights/calcium-and-stronger-bones-building-resilience-in-aging): Calcium and Stronger Bones: Building Resilience in Aging
+    Updated: 2026-12-28T00:42:17Z
+    Author: Connor Davis
+    Tags: aging bones, bone health, bones, calcium, calcium for bones, calcium supplements, stronger bones, supplements
+  - [Omega-3 Rich Flaxseed: Unveiling Mental Clarity Benefits](https://www.sineolabs.com/blogs/wellness-insights/omega-3-rich-flaxseed-unveiling-mental-clarity-benefits): Omega-3 Rich Flaxseed: Unveiling Mental Clarity Benefits
+    Updated: 2026-12-30T00:29:27Z
+    Author: Connor Davis
+    Tags: brain health, flaxseed, flaxseed benefits, mental clarity, mental clarity benefits, omega-3, omega-3 supplements, supplements
 
 ## Store Pages
 
@@ -1380,6 +1382,18 @@
   Updated: 2026-01-13T20:02:38Z
 - [Payment Policy](https://www.sineolabs.com/pages/payment-policy): Thank you for shopping with us! Please read our payment policy carefully to ensure you understand the terms and conditions that apply to transactio...
   Updated: 2026-01-13T19:47:05Z
+- [7 Benefits Everyone's Obsessed With SineoLabs 24-Months Aged Odorless Garlic (Besides Lowering Blood Pressure And Clearing Artery Build-Up)](https://www.sineolabs.com/pages/aged-garlic-7-benefits-b6abb9): Not drawn: Live in our store: https://www.sineolabs.com/pages/aged-garlic-7-benefits-b6abb9 · team view: https://www.sineolabs.com/pages/aged-garli...
+  Updated: 2026-12-24T14:57:23Z
+- [Is Processed Food Catching Up With Your Arteries?](https://www.sineolabs.com/pages/aged-garlic-processed-food-cb2a02): Not drawn: Live in our store: https://www.sineolabs.com/pages/aged-garlic-processed-food-cb2a02 · team view: https://www.sineolabs.com/pages/aged-g...
+  Updated: 2026-12-24T14:54:38Z
+- [10 Reasons I Threw Out My Entire Shelf of Heart Supplements for These 24-Month Aged Garlic Softgels in 2027 (And Why You Should Too)](https://www.sineolabs.com/pages/aged-garlic-10-reasons-ab215d): Not drawn: Live in our store: https://www.sineolabs.com/pages/aged-garlic-10-reasons-ab215d · team view: https://www.sineolabs.com/pages/aged-garli...
+  Updated: 2026-12-24T14:55:20Z
+- [7 Reasons Why 50k+ Americans Swear By SineoLabs 24-Months Aged Odorless Garlic For Cardiovascular Support](https://www.sineolabs.com/pages/aged-garlic-7-reasons-ca7880): Not drawn: Live in our store: https://www.sineolabs.com/pages/aged-garlic-7-reasons-ca7880 · team view: https://www.sineolabs.com/pages/aged-garlic...
+  Updated: 2026-12-24T14:56:24Z
+- [Top Health Expert: "Eat THIS Everyday And Watch What Happens To Your Arteries"](https://www.sineolabs.com/pages/aged-garlic-expert-5036cb): Not drawn: Live in our store: https://www.sineolabs.com/pages/aged-garlic-expert-5036cb · team view: https://www.sineolabs.com/pages/aged-garlic-ex...
+  Updated: 2026-12-24T14:59:15Z
+- [The Heart Health Wake-Up Call His Family Couldn't Ignore](https://www.sineolabs.com/pages/aged-garlic-family-story-62d6d0): Not drawn: Live in our store: https://www.sineolabs.com/pages/aged-garlic-family-story-62d6d0 · team view: https://www.sineolabs.com/pages/aged-gar...
+  Updated: 2026-12-24T14:52:54Z
 
 ## Policies
 
