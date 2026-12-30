@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-08-19T15:43:14Z
 - Contact Email: shopifyadmin@futureshirts.com
-- Updated At: 2026-12-22T01:14:58.464Z
+- Updated At: 2026-12-30T01:07:11.811Z
 
 ## Products
 
@@ -358,10 +358,10 @@
 ## Collections
 
 - [Home page](https://store.jakeworthington.com/collections/frontpage)
-  Updated: 2026-12-19T12:15:46Z
+  Updated: 2026-12-22T12:16:46Z
   Total Products: 22
 - [Apparel](https://store.jakeworthington.com/collections/apparel)
-  Updated: 2026-12-16T18:30:43Z
+  Updated: 2026-12-22T12:16:46Z
   Total Products: 13
 - [Accessories](https://store.jakeworthington.com/collections/accessories)
   Updated: 2026-12-19T12:15:46Z
@@ -373,19 +373,19 @@
   Updated: 2026-12-16T18:30:43Z
   Total Products: 3
 - [All](https://store.jakeworthington.com/collections/all)
-  Updated: 2026-12-19T12:15:46Z
+  Updated: 2026-12-22T12:16:46Z
   Total Products: 21
 - [Tour Collection](https://store.jakeworthington.com/collections/tour-collection)
   Updated: 2026-12-19T12:15:46Z
   Total Products: 6
 - [Archive Collection](https://store.jakeworthington.com/collections/archive-collection)
-  Updated: 2026-12-16T18:30:44Z
+  Updated: 2026-12-22T12:16:46Z
   Total Products: 12
 - [The Archive](https://store.jakeworthington.com/collections/the-archive)
-  Updated: 2026-12-16T18:30:44Z
+  Updated: 2026-12-22T12:16:46Z
   Total Products: 13
 - [EG All Products - DO NOT EDIT](https://store.jakeworthington.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-19T12:15:46Z
+  Updated: 2026-12-22T12:16:46Z
   Total Products: 23
 
 ## Store Pages
