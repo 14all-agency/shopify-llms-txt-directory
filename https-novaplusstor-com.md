@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-02-27T22:45:08Z
 - Contact Email: support@novaplusstor.com
-- Updated At: 2026-12-22T00:30:39.445Z
+- Updated At: 2026-12-30T00:29:11.569Z
 
 Nova+ est une boutique française spécialisée dans les genouillères et supports de genou pour la récupération, le sport et le quotidien. Site : novaplusstor.com
 
@@ -14,7 +14,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
 ## Products
 
 - [Genouillère Kuangmi® Nova+ — Soulager la douleur au genou | Maintien réglable](https://novaplusstor.com/products/genouillere-kuangmi-nova-plus): Genouillère réglable et respirante pour soulager la douleur au genou, l'arthrose et la reprise du sport. Tailles M à XL. Livraison rapide.
-  Updated: 2026-12-17T10:05:09Z
+  Updated: 2026-12-26T12:06:48Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
@@ -56,7 +56,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 27,99 € EUR
 - [Sangle Rotulienne Nova+ — Soulager la tendinite et la douleur sous la rotule](https://novaplusstor.com/products/sangle-rotulienne): Sangle rotulienne réglable en néoprène pour soulager la tendinite rotulienne et le syndrome rotulien. Légère, discrète, efficace.
-  Updated: 2026-12-17T10:05:10Z
+  Updated: 2026-12-27T16:51:52Z
   Vendor: Nova+
   Product Type: Sangle rotulienne
   Availability: Available
@@ -68,7 +68,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 14,99 € EUR
 - [Genouillère Thermique Nova+ — Chaud & Froid pour la récupération du genou](https://novaplusstor.com/products/genouillere-thermique-nova-plus): Genouillère thermique chaud & froid pour accompagner la récupération du genou. Poche gel amovible, compression douce. Peut aider à réduire l'inconfôrt après l'effort.
-  Updated: 2026-12-17T10:05:10Z
+  Updated: 2026-12-23T18:30:38Z
   Vendor: Nova+
   Product Type: Genouillère thermique
   Availability: Available
@@ -82,7 +82,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/d33391cd-0a7f-4ea3-8322-10812307d2a2.jpg?v=1780832455
     Price: 25,00 € EUR
 - [Patch Genou Nova+ — Confort articulaire discret au quotidien](https://novaplusstor.com/products/patch-genou-nova-plus): Patch genou discret à appliquer directement sur la zone inconfortable. Peut contribuer au confort articulaire au quotidien. 15 patchs par sachet.
-  Updated: 2026-12-17T10:05:11Z
+  Updated: 2026-12-28T17:32:27Z
   Vendor: Nova+
   Product Type: Patch antidouleur
   Availability: Available
@@ -319,8 +319,8 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/nova-atelier-genouillere-souple-test-v100.png?v=1794971414
   Price: 29,90 € EUR
-- [Genouillère Sport 3D Nova+ — Maintien genou pour course et musculation](https://novaplusstor.com/products/genouillere-souple-arthrose-genou): Genouillère sport 3D en nylon/lycra pour maintien renforcé du genou. Idéale course, musculation, rééducation. Tailles S à 4XL, 5 coloris.
-  Updated: 2026-12-19T13:32:34Z
+- [Genouillère Souple Arthrose Genou](https://novaplusstor.com/products/genouillere-souple-arthrose-genou): Genouillère Souple Arthrose Genou : retrouvez cette référence dans la collection Arthrose et consultez les informations de sa fiche.
+  Updated: 2026-12-28T01:34:40Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
@@ -328,97 +328,97 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   - [Noire / S / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679003517)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_fcdd2959-6ca7-4ba3-a6ba-4305b022bf35.jpg?v=1781958742
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / M / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679036285)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / L / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679069053)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / XL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679101821)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / XXL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679134589)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / 4XL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679167357)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / S / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679200125)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/1477723311212.jpg?v=1781891481
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / M / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679232893)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / L / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679265661)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / XL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679298429)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / XXL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679331197)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / 4XL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679363965)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / S / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679396733)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / M / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679429501)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / L / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679462269)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / XL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679495037)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / XXL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679527805)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / 4XL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679560573)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / S / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679593341)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / M / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679626109)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / L / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679658877)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / XL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679691645)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / XXL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679724413)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / 4XL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679757181)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / S / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679789949)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / M / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679822717)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / L / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679855485)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / XL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679888253)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / XXL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679921021)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / 4XL / 1pc](https://novaplusstor.com/products/genouillere-souple-arthrose-genou?variant=59142679953789)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
 - [Genouillère Thermique Nova+ — Chaud & Froid pour la récupération du genou](https://novaplusstor.com/products/genouillere-cryotherapie-cryogenique): Genouillère thermique chaud & froid pour accompagner la récupération du genou. Poche gel amovible, compression douce. Peut aider à réduire l'inconfôrt après l'effort.
-  Updated: 2026-12-19T13:32:43Z
+  Updated: 2026-12-23T18:30:38Z
   Vendor: Nova+
   Product Type: Genouillère thermique
   Availability: Available
@@ -431,8 +431,8 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/d33391cd-0a7f-4ea3-8322-10812307d2a2.jpg?v=1780832455
     Price: 25,00 € EUR
-- [Genouillère Thermique Nova+ — Chaud & Froid pour la récupération du genou](https://novaplusstor.com/products/genouillere-glace-froid): Genouillère thermique chaud & froid pour accompagner la récupération du genou. Poche gel amovible, compression douce. Peut aider à réduire l'inconfôrt après l'effort.
-  Updated: 2026-12-19T13:32:36Z
+- [Genouillère Glace et Froid – Poche froide pour le genou](https://novaplusstor.com/products/genouillere-glace-froid): Genouillère Glace et Froid : une fiche dédiée aux supports à poche glacée pour appliquer du froid au niveau de l’articulation du genou.
+  Updated: 2026-12-29T02:16:44Z
   Vendor: Nova+
   Product Type: Genouillère thermique
   Availability: Available
@@ -440,11 +440,11 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   - [L](https://novaplusstor.com/products/genouillere-glace-froid?variant=59143132742013)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/d33391cd-0a7f-4ea3-8322-10812307d2a2.jpg?v=1780832455
-    Price: 25,00 € EUR
+    Price: 69,90 € EUR
   - [M](https://novaplusstor.com/products/genouillere-glace-froid?variant=59143132774781)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/d33391cd-0a7f-4ea3-8322-10812307d2a2.jpg?v=1780832455
-    Price: 25,00 € EUR
+    Price: 69,90 € EUR
 - [Genouillère Ligamentaire Sport](https://novaplusstor.com/products/genouillere-ligamentaire-sport): Genouillère Ligamentaire Sport : fiche NOVA+ actuellement indisponible. Visuels et variantes provisoires ; caractéristiques du produit définitif à vérifier.
   Updated: 2026-12-19T13:32:48Z
   Vendor: Nova+
@@ -649,56 +649,56 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 34,90 € EUR
 - [Genouillère Kuangmi® Nova+ — Soulager la douleur au genou | Maintien réglable](https://novaplusstor.com/products/genouillere-rotulienne-reglable): Genouillère réglable et respirante pour soulager la douleur au genou, l'arthrose et la reprise du sport. Tailles M à XL. Livraison rapide.
-  Updated: 2026-12-19T13:32:28Z
+  Updated: 2026-12-27T01:35:50Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/c15aeea2-2824-4074-aff9-cc8e1b797e9f.png?v=1786838303
   - [Noir Gauche / L](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148931989885)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Noir Gauche / M](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148932022653)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Noir Gauche / XL](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148932055421)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Noir Droite / L](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148932088189)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Noir Droite / M](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148932120957)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Noir Droite / XL](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148932153725)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Gauche / L](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148932186493)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Gauche / M](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148932219261)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Gauche / XL](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148932252029)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Droite / L](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148932284797)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Droite / M](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148932317565)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Droite / XL](https://novaplusstor.com/products/genouillere-rotulienne-reglable?variant=59148932350333)
     Availability: Available
-    Price: 27,99 € EUR
-- [Genouillère de Décharge pour Arthrose — support temporaire Articulée Rotule](https://novaplusstor.com/products/genouillere-de-decharge-arthrose): Le produit présenté sur cette fiche est la Genouillère Articulée Rotule, un support temporaire du catalogue. Il ne s’agit pas d’une orthèse de décharge validée : aucun mécanisme de décharge spécifique n’est démontré pour ce support. Les images et variantes sont celles du support temporaire, non du modèle définitif.Le choix d’une orthèse de décharge et de ses réglages doit être évalué par un professionnel de santé.Autres solutions pour le genouÀ consulter : Genouillères pour Arthrose. Genouillère pour chondromalacie rotulienne Genouillère anti-arthrose Genouillère articulée pour arthrose Genouillère orthopédique
-  Updated: 2026-12-19T13:33:02Z
+    Price: 54,90 € EUR
+- [Genouillère de Décharge pour Arthrose](https://novaplusstor.com/products/genouillere-de-decharge-arthrose): Le produit présenté sur cette fiche est la Genouillère Articulée Rotule, un support temporaire du catalogue. Il ne s’agit pas d’une orthèse de décharge validée : aucun mécanisme de décharge spécifique n’est démontré pour ce support. Les images et variantes sont celles du support temporaire, non du modèle définitif.Le choix d’une orthèse de décharge et de ses réglages doit être évalué par un professionnel de santé.Autres solutions pour le genouÀ consulter : Genouillères pour Arthrose. Genouillère pour chondromalacie rotulienne Genouillère anti-arthrose Genouillère articulée pour arthrose Genouillère orthopédique
+  Updated: 2026-12-26T15:30:03Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
-  Price: 49,90 € EUR
-- [Genouillère Sport 3D Nova+ — Maintien genou pour course et musculation](https://novaplusstor.com/products/genouillere-tfl): Genouillère sport 3D en nylon/lycra pour maintien renforcé du genou. Idéale course, musculation, rééducation. Tailles S à 4XL, 5 coloris.
-  Updated: 2026-12-19T13:33:02Z
+  Price: 89,90 € EUR
+- [Genouillère TFL](https://novaplusstor.com/products/genouillere-tfl): Genouillère TFL : consultez cette référence du catalogue NOVA+ et les informations de la fiche produit.
+  Updated: 2026-12-28T01:34:40Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
@@ -706,139 +706,139 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   - [Noire / S / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287391613)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_fcdd2959-6ca7-4ba3-a6ba-4305b022bf35.jpg?v=1781958742
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / M / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287424381)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / L / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287457149)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / XL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287489917)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / XXL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287522685)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / 4XL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287555453)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / S / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287588221)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/1477723311212.jpg?v=1781891481
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / M / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287620989)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / L / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287653757)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / XL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287686525)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / XXL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287719293)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / 4XL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287752061)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / S / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287784829)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / M / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287817597)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / L / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287850365)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / XL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287883133)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / XXL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287915901)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / 4XL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287948669)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / S / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149287981437)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / M / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149288014205)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / L / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149288046973)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / XL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149288079741)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / XXL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149288112509)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / 4XL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149288145277)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / S / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149288178045)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / M / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149288210813)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / L / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149288243581)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / XL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149288276349)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / XXL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149288309117)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / 4XL / 1pc](https://novaplusstor.com/products/genouillere-tfl?variant=59149288341885)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
 - [Orthèse de Genou pour Arthrose](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose): Orthèse de Genou pour Arthrose : fiche NOVA+ en cours de qualification, actuellement indisponible. Visuels et variantes du support provisoire.
-  Updated: 2026-12-19T13:32:33Z
+  Updated: 2026-12-26T15:30:02Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/c15aeea2-2824-4074-aff9-cc8e1b797e9f.png?v=1786838303
   - [Noir Gauche / L](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288505725)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Noir Gauche / M](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288538493)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Noir Gauche / XL](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288571261)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Noir Droite / L](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288604029)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Noir Droite / M](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288636797)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Noir Droite / XL](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288669565)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Gauche / L](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288702333)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Gauche / M](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288735101)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Gauche / XL](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288767869)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Droite / L](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288800637)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Droite / M](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288833405)
     Availability: Available
-    Price: 27,99 € EUR
+    Price: 54,90 € EUR
   - [Blanc Droite / XL](https://novaplusstor.com/products/orthese-de-genou-pour-arthrose?variant=59149288866173)
     Availability: Available
-    Price: 27,99 € EUR
-- [Genouillère Sport 3D Nova+ — Maintien genou pour course et musculation](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit): Genouillère sport 3D en nylon/lycra pour maintien renforcé du genou. Idéale course, musculation, rééducation. Tailles S à 4XL, 5 coloris.
-  Updated: 2026-12-19T13:32:38Z
+    Price: 54,90 € EUR
+- [Genouillère pour la Nuit](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit): Genouillère pour la Nuit : retrouvez cette référence du catalogue NOVA+ et les informations de sa fiche.
+  Updated: 2026-12-28T01:34:41Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
@@ -846,102 +846,102 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   - [Noire / S / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149307937149)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_fcdd2959-6ca7-4ba3-a6ba-4305b022bf35.jpg?v=1781958742
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / M / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149307969917)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / L / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308002685)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / XL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308035453)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / XXL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308068221)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Noire / 4XL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308100989)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / S / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308133757)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/1477723311212.jpg?v=1781891481
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / M / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308166525)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / L / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308199293)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / XL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308232061)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / XXL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308264829)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Orange / 4XL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308297597)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / S / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308330365)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / M / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308363133)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / L / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308395901)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / XL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308428669)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / XXL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308461437)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Rose / 4XL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308494205)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / S / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308526973)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / M / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308559741)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / L / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308592509)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / XL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308625277)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / XXL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308658045)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Vert / 4XL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308690813)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / S / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308723581)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / M / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308756349)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / L / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308789117)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / XL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308821885)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / XXL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308854653)
     Availability: Available
-    Price: 19,99 € EUR
+    Price: 29,90 € EUR
   - [Bleu lac / 4XL / 1pc](https://novaplusstor.com/products/genouillere-rotulienne-pour-la-nuit?variant=59149308887421)
     Availability: Available
-    Price: 19,99 € EUR
-- [Genouillère Médicale — support temporaire Articulée Rotule](https://novaplusstor.com/products/genouillere-medicale): Emplacement réservé dans le catalogue. Le produit illustré est la Genouillère Articulée Rotule, support temporaire. Les images et variantes lui correspondent. Les charnières amovibles, sangles croisées et indications médicales du produit définitif ne sont pas vérifiées pour ce support.Le choix d’un dispositif médical et de ses réglages nécessite un avis professionnel adapté.
-  Updated: 2026-12-19T13:32:37Z
+    Price: 29,90 € EUR
+- [Genouillère Médicale](https://novaplusstor.com/products/genouillere-medicale): Emplacement réservé dans le catalogue. Le produit illustré est la Genouillère Articulée Rotule, support temporaire. Les images et variantes lui correspondent. Les charnières amovibles, sangles croisées et indications médicales du produit définitif ne sont pas vérifiées pour ce support.Le choix d’un dispositif médical et de ses réglages nécessite un avis professionnel adapté.Autres solutions pour le genou Genouillère Rotulienne Genouillère Articulée Genouillère Réglable pour Rotule Genouillère avec Fenêtre Rotulienne Genouillère Stabilisation Rotule
+  Updated: 2026-12-27T01:35:49Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
-  Price: 49,90 € EUR
+  Price: 89,90 € EUR
 - [Genouillère Immobilisation](https://novaplusstor.com/products/genouillere-immobilisation): Genouillère Immobilisation : fiche NOVA+ actuellement indisponible. Visuels et variantes provisoires ; caractéristiques du produit définitif à vérifier.
   Updated: 2026-12-19T13:32:44Z
   Vendor: Nova+
@@ -1152,15 +1152,15 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   - [Bleu lac / 4XL / 1pc](https://novaplusstor.com/products/genouillere-de-contention-ligamentaire?variant=59149439304061)
     Availability: Available
     Price: 29,90 € EUR
-- [Genouillère pour Instabilité Rotulienne — support temporaire Articulée Rotule](https://novaplusstor.com/products/genouillere-instabilite-rotulienne): Emplacement réservé. Le produit illustré est la Genouillère Articulée Rotule du catalogue, support temporaire. L’anneau en gel, les sangles en Y et le système de guidage latéral de la rotule du modèle définitif ne sont pas vérifiés pour ce support.Ce support temporaire ne constitue pas une solution validée pour une instabilité ou une luxation rotulienne. Demander un avis professionnel.
-  Updated: 2026-12-19T13:32:16Z
+- [Genouillère pour Instabilité Rotulienne](https://novaplusstor.com/products/genouillere-instabilite-rotulienne): Emplacement réservé. Le produit illustré est la Genouillère Articulée Rotule du catalogue, support temporaire. L’anneau en gel, les sangles en Y et le système de guidage latéral de la rotule du modèle définitif ne sont pas vérifiés pour ce support.Ce support temporaire ne constitue pas une solution validée pour une instabilité ou une luxation rotulienne. Demander un avis professionnel.Autres solutions pour le genou Genouillère Rotulienne Genouillère Médicale Genouillère avec Fenêtre Rotulienne Genouillère Réglable pour Rotule Genouillère Syndrome Rotulien
+  Updated: 2026-12-27T01:35:49Z
   Vendor: Nova+
   Product Type: Genouillère
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
-  Price: 49,90 € EUR
-- [Genouillère Thermique Nova+ — Chaud & Froid pour la récupération du genou](https://novaplusstor.com/products/genouillere-gel-froid): Genouillère thermique chaud & froid pour accompagner la récupération du genou. Poche gel amovible, compression douce. Peut aider à réduire l'inconfôrt après l'effort.
-  Updated: 2026-12-19T13:32:40Z
+  Price: 59,90 € EUR
+- [Genouillère Gel Froid – Froid localisé au genou](https://novaplusstor.com/products/genouillere-gel-froid): Genouillère Gel Froid : comprendre l’application ciblée de froid autour de la rotule à l’aide d’un support à gel réfrigéré.
+  Updated: 2026-12-29T02:16:43Z
   Vendor: Nova+
   Product Type: Genouillère thermique
   Availability: Available
@@ -1168,20 +1168,20 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   - [L](https://novaplusstor.com/products/genouillere-gel-froid?variant=59149447922045)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/d33391cd-0a7f-4ea3-8322-10812307d2a2.jpg?v=1780832455
-    Price: 25,00 € EUR
+    Price: 30,90 € EUR
   - [M](https://novaplusstor.com/products/genouillere-gel-froid?variant=59149447954813)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/d33391cd-0a7f-4ea3-8322-10812307d2a2.jpg?v=1780832455
-    Price: 25,00 € EUR
+    Price: 30,90 € EUR
 - [Genouillère Ménisque Interne](https://novaplusstor.com/products/genouillere-menisque-interne): Emplacement réservé au catalogue NOVA+. Produit non disponible.
-  Updated: 2026-12-19T13:32:24Z
+  Updated: 2026-12-27T01:35:48Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
-  Price: 39,90 € EUR
+  Price: 49,90 € EUR
 - [Strap de Genou pour Ménisque](https://novaplusstor.com/products/strap-genou-menisque): Emplacement réservé au catalogue NOVA+. Produit non disponible.
-  Updated: 2026-12-19T13:32:40Z
+  Updated: 2026-12-27T16:51:52Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -1258,19 +1258,19 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
   Price: 54,90 € EUR
 - [Genouillère Lésion Méniscale](https://novaplusstor.com/products/genouillere-lesion-meniscale): Emplacement en construction NOVA+. Produit définitif à confirmer.
-  Updated: 2026-12-19T13:32:41Z
+  Updated: 2026-12-29T02:47:48Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_9141cd54-56e7-44d5-9cf6-2a214d9544cc.png?v=1781957400
-  Price: 49,90 € EUR
+  Price: 69,90 € EUR
 - [Genouillère Ski Ligament](https://novaplusstor.com/products/genouillere-ski-ligament): Fiche de construction NOVA+ non disponible à la vente. Les images et les options sont celles du support provisoire Articulée Rotule, pas du produit définitif. Aucun usage ni performance de ce dernier n’est attesté.
-  Updated: 2026-12-19T13:32:33Z
+  Updated: 2026-12-29T02:47:48Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
-  Price: 49,99 € EUR
+  Price: 69,90 € EUR
 - [Genouillère Strapping](https://novaplusstor.com/products/genouillere-strapping): Fiche de construction NOVA+ non disponible à la vente. Les images et les options sont celles du support provisoire Kuangmi Réglable, pas du produit définitif. Aucun usage ni performance de ce dernier n’est attesté.
   Updated: 2026-12-19T13:32:42Z
   Vendor: NOVA+
@@ -1412,12 +1412,12 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 39,90 € EUR
 - [Genouillère Entorse Ligamentaire](https://novaplusstor.com/products/genouillere-entorse): Fiche de construction NOVA+ non disponible à la vente. Les images et les options sont celles du support provisoire Articulée Rotule, pas du produit définitif. Aucun usage ni performance de ce dernier n’est attesté.
-  Updated: 2026-12-19T13:32:38Z
+  Updated: 2026-12-27T01:35:49Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
-  Price: 39,90 € EUR
+  Price: 49,90 € EUR
 - [Genouillère Ligamentaire Souple](https://novaplusstor.com/products/genouillere-ligamentaire-souple): Fiche de construction NOVA+ non disponible à la vente. Les images et les options sont celles du support provisoire Sport 3D, pas du produit définitif. Aucun usage ni performance de ce dernier n’est attesté.
   Updated: 2026-12-19T13:32:49Z
   Vendor: NOVA+
@@ -1985,7 +1985,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Availability: Available
   Price: 34,90 € EUR
 - [Genouillère à Rotule Libre](https://novaplusstor.com/products/genouillere-a-rotule-libre): Emplacement réservé NOVA+ : produit définitif non sélectionné et non disponible à la vente.
-  Updated: 2026-12-19T13:33:07Z
+  Updated: 2026-12-25T09:48:22Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
@@ -1999,33 +1999,33 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/c15aeea2-2824-4074-aff9-cc8e1b797e9f.png?v=1786838303
   Price: 49,90 € EUR
 - [Genouillère avec Fenêtre Rotulienne](https://novaplusstor.com/products/genouillere-fenetre-rotulienne): Emplacement réservé NOVA+ : produit définitif non sélectionné et non disponible à la vente.
-  Updated: 2026-12-19T13:32:45Z
+  Updated: 2026-12-25T09:48:38Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/c15aeea2-2824-4074-aff9-cc8e1b797e9f.png?v=1786838303
   Price: 44,90 € EUR
 - [Genouillère Syndrome Rotulien](https://novaplusstor.com/products/genouillere-syndrome-rotulien): Emplacement réservé NOVA+ : produit définitif non sélectionné et non disponible à la vente.
-  Updated: 2026-12-19T13:34:14Z
+  Updated: 2026-12-25T09:48:06Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_9141cd54-56e7-44d5-9cf6-2a214d9544cc.png?v=1781957400
   Price: 54,90 € EUR
 - [Genouillère pour Dysplasie Rotulienne](https://novaplusstor.com/products/genouillere-dysplasie-rotulienne): Emplacement réservé NOVA+ : produit définitif non sélectionné et non disponible à la vente.
-  Updated: 2026-12-19T13:34:12Z
+  Updated: 2026-12-25T09:48:18Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/c15aeea2-2824-4074-aff9-cc8e1b797e9f.png?v=1786838303
   Price: 79,90 € EUR
 - [Orthèse de Genou Ligamentaire](https://novaplusstor.com/products/orthese-genou-ligamentaire-substitution): Emplacement réservé NOVA+ : produit définitif non sélectionné et non disponible à la vente.
-  Updated: 2026-12-19T13:33:53Z
+  Updated: 2026-12-29T02:47:48Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
-  Price: 49,90 € EUR
+  Price: 69,90 € EUR
 - [Orthèse Dynamique pour Genou](https://novaplusstor.com/products/orthese-dynamique-pour-genou): Emplacement réservé NOVA+ : produit définitif non sélectionné et non disponible à la vente.
   Updated: 2026-12-19T13:32:51Z
   Vendor: NOVA+
@@ -2048,13 +2048,14 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/c15aeea2-2824-4074-aff9-cc8e1b797e9f.png?v=1786838303
   Price: 59,90 € EUR
 - [Genouillère TendiStrap](https://novaplusstor.com/products/genouillere-tendistrap): Emplacement réservé NOVA+ : produit définitif non sélectionné et non disponible à la vente.
-  Updated: 2026-12-19T13:33:07Z
+  Updated: 2026-12-25T20:41:54Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_9141cd54-56e7-44d5-9cf6-2a214d9544cc.png?v=1781957400
   Price: 59,90 € EUR
 - [Genouillère Patellaire](https://novaplusstor.com/products/genouillere-patellaire): Emplacement réservé NOVA+ : produit définitif non sélectionné et non disponible à la vente.
-  Updated: 2026-12-19T13:34:32Z
+  Updated: 2026-12-25T09:48:30Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
@@ -2144,24 +2145,25 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
   Price: 69,90 € EUR
 - [Genouillère pour Luxation de la Rotule](https://novaplusstor.com/products/genouillere-luxation-rotule): Genouillère pour Luxation de la Rotule : fiche de construction NOVA+ non disponible à la vente. Le produit définitif, ses caractéristiques, ses tailles et ses visuels ne sont pas encore confirmés.
-  Updated: 2026-12-19T13:34:25Z
+  Updated: 2026-12-25T09:48:21Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
   Price: 34,90 € EUR
 - [Genouillère Articulée](https://novaplusstor.com/products/genouillere-articulee): Genouillère Articulée : fiche de construction NOVA+ non disponible à la vente. Le produit définitif, ses caractéristiques, ses tailles et ses visuels ne sont pas encore confirmés.
-  Updated: 2026-12-19T13:34:16Z
+  Updated: 2026-12-25T09:48:06Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
   Price: 69,90 € EUR
 - [Genouillère Arthrose Sport](https://novaplusstor.com/products/genouillere-arthrose-sport): Genouillère Arthrose Sport : fiche de construction NOVA+ non disponible à la vente. Le produit définitif, ses caractéristiques, ses tailles et ses visuels ne sont pas encore confirmés.
-  Updated: 2026-12-19T13:34:13Z
+  Updated: 2026-12-28T20:32:20Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_9141cd54-56e7-44d5-9cf6-2a214d9544cc.png?v=1781957400
+  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/arthrose-sport-fournisseur-720.jpg?v=1798489924
   Price: 24,90 € EUR
 - [Genouillère Articulée pour Arthrose](https://novaplusstor.com/products/genouillere-articulee-arthrose): Genouillère Articulée pour Arthrose : fiche de construction NOVA+ non disponible à la vente. Le produit définitif, ses caractéristiques, ses tailles et ses visuels ne sont pas encore confirmés.
   Updated: 2026-12-19T13:32:53Z
@@ -2177,13 +2179,30 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
   Price: 89,90 € EUR
-- [Genouillère de Maintien pour Arthrose](https://novaplusstor.com/products/genouillere-maintien-arthrose): Genouillère de Maintien pour Arthrose : fiche de construction NOVA+ non disponible à la vente. Le produit définitif, ses caractéristiques, ses tailles et ses visuels ne sont pas encore confirmés.
-  Updated: 2026-12-19T13:34:41Z
+- [Genouillère de Maintien pour Arthrose](https://novaplusstor.com/products/genouillere-maintien-arthrose): Genouillère de soutien à rotule ouverte, à sangles ajustables et renforts latéraux. Trois coloris disponibles pour le test.
+  Updated: 2026-12-27T09:25:03Z
   Vendor: NOVA+
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/c15aeea2-2824-4074-aff9-cc8e1b797e9f.png?v=1786838303
-  Price: 34,90 € EUR
+  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/nova-174-noir-bleu-fond-bleu.jpg?v=1798338660
+  - [Noir-Bleu](https://novaplusstor.com/products/genouillere-maintien-arthrose?variant=59260556968317)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/nova-174-noir-bleu-fond-bleu.jpg?v=1798338660
+    Price: 34,90 € EUR
+  - [Noir-Orange](https://novaplusstor.com/products/genouillere-maintien-arthrose?variant=68461991428477)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/nova-174-noir-orange-fond-bleu.jpg?v=1798338659
+    Price: 34,90 € EUR
+  - [Noir-Gris](https://novaplusstor.com/products/genouillere-maintien-arthrose?variant=68461991461245)
+    Availability: Not Available
+    Price: 34,90 € EUR
+  - [Noir-Vert](https://novaplusstor.com/products/genouillere-maintien-arthrose?variant=68461991494013)
+    Availability: Not Available
+    Price: 34,90 € EUR
+  - [Noir-Rouge](https://novaplusstor.com/products/genouillere-maintien-arthrose?variant=68461991526781)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/nova-174-noir-rouge-fond-bleu.jpg?v=1798338659
+    Price: 34,90 € EUR
 - [Genouillère Souple | NOVA+](https://novaplusstor.com/products/genouillere-souple): Fiche de construction NOVA+ : modèle en préparation, actuellement indisponible à la vente. Caractéristiques définitives à confirmer.
   Updated: 2026-12-19T13:34:41Z
   Vendor: NOVA+
@@ -2458,12 +2477,12 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_9141cd54-56e7-44d5-9cf6-2a214d9544cc.png?v=1781957400
   Price: 34,90 € EUR
 - [Genouillère pour Gonarthrose Sévère | NOVA+](https://novaplusstor.com/products/genouillere-gonarthrose-severe): Modèle NOVA+ en préparation, actuellement indisponible à la vente. Caractéristiques définitives à confirmer.
-  Updated: 2026-12-19T13:33:30Z
+  Updated: 2026-12-29T02:47:48Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
-  Price: 49,90 € EUR
+  Price: 69,90 € EUR
 - [Genouillère SportFit | NOVA+](https://novaplusstor.com/products/genouillere-sportfit): Modèle NOVA+ en préparation, actuellement indisponible à la vente. Caractéristiques définitives à confirmer.
   Updated: 2026-12-19T13:34:38Z
   Vendor: NOVA+
@@ -2754,7 +2773,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
   Price: 69,90 € EUR
 - [Genouillère pour Kyste Poplité | NOVA+](https://novaplusstor.com/products/genouillere-kyste-poplite): Modèle NOVA+ en préparation, actuellement indisponible à la vente. Caractéristiques définitives à confirmer.
-  Updated: 2026-12-19T13:34:27Z
+  Updated: 2026-12-25T09:48:03Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -2796,7 +2815,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 44,90 € EUR
 - [Genouillère de Maintien Rotulien | NOVA+](https://novaplusstor.com/products/genouillere-maintien-rotulien): Fiche de construction NOVA+, indisponible à la vente. Modèle et caractéristiques définitifs à confirmer.
-  Updated: 2026-12-19T13:34:31Z
+  Updated: 2026-12-25T09:48:04Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -2946,7 +2965,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 30,90 € EUR
 - [Genouillère Rotulienne Souple | NOVA+](https://novaplusstor.com/products/genouillere-rotulienne-souple): Fiche de construction NOVA+. Modèle et caractéristiques définitifs à confirmer.
-  Updated: 2026-12-19T13:34:48Z
+  Updated: 2026-12-25T10:20:38Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -3000,7 +3019,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 29,90 € EUR
 - [Genouillère Rotulienne pour Courir | NOVA+](https://novaplusstor.com/products/genouillere-rotulienne-pour-courir): Fiche de construction NOVA+. Modèle et caractéristiques définitifs à confirmer.
-  Updated: 2026-12-19T13:34:31Z
+  Updated: 2026-12-25T09:48:21Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -3054,7 +3073,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 39,90 € EUR
 - [Genouillère Rotulienne Sport | NOVA+](https://novaplusstor.com/products/genouillere-rotulienne-sport): Fiche de construction NOVA+. Modèle et caractéristiques définitifs à confirmer.
-  Updated: 2026-12-19T13:34:39Z
+  Updated: 2026-12-25T10:20:37Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -3087,14 +3106,14 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 39,90 € EUR
 - [Genouillère à Trou Rotulien | NOVA+](https://novaplusstor.com/products/genouillere-avec-trou-rotulien): Fiche de construction NOVA+. Modèle et caractéristiques définitifs à confirmer.
-  Updated: 2026-12-19T13:34:30Z
+  Updated: 2026-12-25T09:48:18Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/c15aeea2-2824-4074-aff9-cc8e1b797e9f.png?v=1786838303
   Price: 29,90 € EUR
 - [Genouillère pour Femme | NOVA+](https://novaplusstor.com/products/genouillere-femme): Fiche de construction NOVA+. Modèle et caractéristiques définitifs à confirmer.
-  Updated: 2026-12-19T13:34:40Z
+  Updated: 2026-12-25T09:48:06Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -3112,7 +3131,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 29,90 € EUR
 - [Genouillère Couleur Chair | NOVA+](https://novaplusstor.com/products/genouillere-rotulienne-couleur-chair): Fiche de construction NOVA+. Modèle et caractéristiques définitifs à confirmer.
-  Updated: 2026-12-19T13:34:36Z
+  Updated: 2026-12-25T09:48:05Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -3130,7 +3149,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 29,90 € EUR
 - [Genouillère Stabilisation Rotule | NOVA+](https://novaplusstor.com/products/genouillere-stabilisation-rotule): Fiche de construction NOVA+. Modèle et caractéristiques définitifs à confirmer.
-  Updated: 2026-12-19T13:34:43Z
+  Updated: 2026-12-25T09:48:06Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -3145,7 +3164,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 39,90 € EUR
 - [Genouillère Soutien de la Rotule | NOVA+](https://novaplusstor.com/products/genouillere-soutien-rotule): Fiche de construction NOVA+. Modèle définitif et caractéristiques à confirmer.
-  Updated: 2026-12-19T13:34:35Z
+  Updated: 2026-12-25T10:20:48Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -3277,7 +3296,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 45,90 € EUR
 - [Genouillère à Renfort Rotulien | NOVA+](https://novaplusstor.com/products/genouillere-a-renfort-rotulien): Fiche de construction NOVA+. Modèle définitif et caractéristiques à confirmer.
-  Updated: 2026-12-19T13:34:41Z
+  Updated: 2026-12-25T09:48:21Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -3351,30 +3370,6 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   - [Blanc-Vert / XL](https://novaplusstor.com/products/genouillere-syndrome-essuie-glace?variant=68325735694717)
     Availability: Available
     Price: 34,90 € EUR
-- [Genouillère Confort | NOVA+](https://novaplusstor.com/products/genouillere-confort): Fiche de construction NOVA+. Modèle définitif et caractéristiques à confirmer.
-  Updated: 2026-12-19T13:34:49Z
-  Vendor: NOVA+
-  Product Type: Genouillère
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_9141cd54-56e7-44d5-9cf6-2a214d9544cc.png?v=1781957400
-  - [Noir-Bonbon / S](https://novaplusstor.com/products/genouillere-confort?variant=68325735760253)
-    Availability: Available
-    Price: 39,70 € EUR
-  - [Noir-Bonbon / M](https://novaplusstor.com/products/genouillere-confort?variant=68325735793021)
-    Availability: Available
-    Price: 39,70 € EUR
-  - [Noir-Bonbon / L](https://novaplusstor.com/products/genouillere-confort?variant=68325735825789)
-    Availability: Available
-    Price: 39,70 € EUR
-  - [Noir-Blanc / S](https://novaplusstor.com/products/genouillere-confort?variant=68325735858557)
-    Availability: Available
-    Price: 39,70 € EUR
-  - [Noir-Blanc / M](https://novaplusstor.com/products/genouillere-confort?variant=68325735891325)
-    Availability: Available
-    Price: 39,70 € EUR
-  - [Noir-Blanc / L](https://novaplusstor.com/products/genouillere-confort?variant=68325735924093)
-    Availability: Available
-    Price: 39,70 € EUR
 - [Genouillère Randonnée | NOVA+](https://novaplusstor.com/products/genouillere-randonnee): Fiche de construction NOVA+. Modèle définitif et caractéristiques à confirmer. Indisponible à la vente.
   Updated: 2026-12-19T13:34:50Z
   Vendor: NOVA+
@@ -3454,7 +3449,7 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
     Availability: Available
     Price: 25,90 € EUR
 - [Genouillère Ouverte | NOVA+](https://novaplusstor.com/products/genouillere-ouverte-rotule): Fiche de construction NOVA+. Modèle définitif et caractéristiques à confirmer. Indisponible à la vente.
-  Updated: 2026-12-19T13:34:36Z
+  Updated: 2026-12-24T22:20:48Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
@@ -3483,73 +3478,214 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_9141cd54-56e7-44d5-9cf6-2a214d9544cc.png?v=1781957400
   Price: 34,90 € EUR
 - [Genouillère pour Piscine | NOVA+](https://novaplusstor.com/products/genouillere-piscine): Fiche de construction NOVA+. Modèle définitif et caractéristiques à confirmer. Indisponible à la vente.
-  Updated: 2026-12-19T13:35:49Z
+  Updated: 2026-12-25T10:20:39Z
   Vendor: NOVA+
   Product Type: Genouillère
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_9141cd54-56e7-44d5-9cf6-2a214d9544cc.png?v=1781957400
   Price: 34,90 € EUR
-[List Continued](https://novaplusstor.com/a/llms-agent/llms.txt?shop=tg7b2z-b1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjE1Njc2MTEyOTM0MSwibGFzdF92YWx1ZSI6IjE2MTU2NzYxMTI5MzQxIn0%3D)
+- [Genouillère Élastique — NOVA+ — fiche de test](https://novaplusstor.com/products/genouillere-elastique-contention): Station de construction NOVA+ avec support visuel provisoire. Produit définitif non vérifié, non disponible à la vente.
+  Updated: 2026-12-27T01:35:49Z
+  Vendor: NOVA+
+  Product Type: Genouillère
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_9141cd54-56e7-44d5-9cf6-2a214d9544cc.png?v=1781957400
+  - [M](https://novaplusstor.com/products/genouillere-elastique-contention?variant=68408924733821)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [L](https://novaplusstor.com/products/genouillere-elastique-contention?variant=68408924766589)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [XL](https://novaplusstor.com/products/genouillere-elastique-contention?variant=68408924799357)
+    Availability: Available
+    Price: 39,90 € EUR
+- [Genouillère à Scratch — NOVA+ — fiche de test](https://novaplusstor.com/products/genouillere-scratch): Station de construction NOVA+ avec support visuel provisoire. Produit définitif non vérifié, non disponible à la vente.
+  Updated: 2026-12-25T09:48:06Z
+  Vendor: NOVA+
+  Product Type: Genouillère
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/c15aeea2-2824-4074-aff9-cc8e1b797e9f.png?v=1786838303
+  - [M](https://novaplusstor.com/products/genouillere-scratch?variant=68408925421949)
+    Availability: Available
+    Price: 59,90 € EUR
+  - [L](https://novaplusstor.com/products/genouillere-scratch?variant=68408925454717)
+    Availability: Available
+    Price: 59,90 € EUR
+  - [XL](https://novaplusstor.com/products/genouillere-scratch?variant=68408925487485)
+    Availability: Available
+    Price: 59,90 € EUR
+  - [XXL](https://novaplusstor.com/products/genouillere-scratch?variant=68408925520253)
+    Availability: Available
+    Price: 59,90 € EUR
+- [Genouillère Épanchement de Synovie — NOVA+ — fiche de test](https://novaplusstor.com/products/genouillere-epanchement-synovie): Station de construction NOVA+ avec support visuel provisoire. Produit définitif non vérifié, non disponible à la vente.
+  Updated: 2026-12-25T09:48:09Z
+  Vendor: NOVA+
+  Product Type: Genouillère
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
+  - [M](https://novaplusstor.com/products/genouillere-epanchement-synovie?variant=68408925585789)
+    Availability: Available
+    Price: 44,90 € EUR
+  - [L](https://novaplusstor.com/products/genouillere-epanchement-synovie?variant=68408925618557)
+    Availability: Available
+    Price: 44,90 € EUR
+  - [XL](https://novaplusstor.com/products/genouillere-epanchement-synovie?variant=68408925651325)
+    Availability: Available
+    Price: 44,90 € EUR
+- [Genouillère pour Dysplasie Trochléenne — NOVA+ — fiche de test](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne): Station de construction NOVA+ avec support visuel provisoire. Produit définitif non vérifié, non disponible à la vente.
+  Updated: 2026-12-25T09:48:19Z
+  Vendor: NOVA+
+  Product Type: Genouillère
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/rn-image_picker_lib_temp_9141cd54-56e7-44d5-9cf6-2a214d9544cc.png?v=1781957400
+  - [Vapor-Nuit / S](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408932663677)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Vapor-Nuit / M](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408932696445)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Vapor-Nuit / L](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408932729213)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Vapor-Nuit / XL](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408932761981)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Blanc-Gris / S](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408932794749)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Blanc-Gris / M](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408932827517)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Blanc-Gris / L](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408932860285)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Blanc-Gris / XL](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408932893053)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Noir-Saphir / S](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408932925821)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Noir-Saphir / M](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408932958589)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Noir-Saphir / L](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408932991357)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Noir-Saphir / XL](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408933024125)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Noir-Gris / S](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408933056893)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Noir-Gris / M](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408933089661)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Noir-Gris / L](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408933122429)
+    Availability: Available
+    Price: 39,90 € EUR
+  - [Noir-Gris / XL](https://novaplusstor.com/products/genouillere-dysplasie-trochleenne?variant=68408933155197)
+    Availability: Available
+    Price: 39,90 € EUR
+- [Genouillère Semi Rigide — NOVA+ — fiche de test](https://novaplusstor.com/products/genouillere-semi-rigide): Station de construction NOVA+ avec support visuel provisoire. Produit définitif non vérifié, non disponible à la vente.
+  Updated: 2026-12-29T02:47:48Z
+  Vendor: NOVA+
+  Product Type: Genouillère
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/2801118069314.jpg?v=1786470927
+  - [L](https://novaplusstor.com/products/genouillere-semi-rigide?variant=68408933187965)
+    Availability: Available
+    Price: 69,90 € EUR
+  - [XL](https://novaplusstor.com/products/genouillere-semi-rigide?variant=68408933220733)
+    Availability: Available
+    Price: 69,90 € EUR
+- [Genouillère PatellaGuard — NOVA+ — fiche de test](https://novaplusstor.com/products/genouillere-patellaguard): Station de construction NOVA+ avec support visuel provisoire. Produit définitif non vérifié, non disponible à la vente.
+  Updated: 2026-12-28T20:32:20Z
+  Vendor: NOVA+
+  Product Type: Genouillère
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0938/8920/0509/files/patellaguard-fournisseur-720.jpg?v=1798489924
+  - [S](https://novaplusstor.com/products/genouillere-patellaguard?variant=68408933253501)
+    Availability: Available
+    Price: 49,90 € EUR
+  - [M](https://novaplusstor.com/products/genouillere-patellaguard?variant=68408933286269)
+    Availability: Available
+    Price: 49,90 € EUR
+  - [L](https://novaplusstor.com/products/genouillere-patellaguard?variant=68408933319037)
+    Availability: Available
+    Price: 49,90 € EUR
+  - [XL](https://novaplusstor.com/products/genouillere-patellaguard?variant=68408933351805)
+    Availability: Available
+    Price: 49,90 € EUR
+  - [2XL](https://novaplusstor.com/products/genouillere-patellaguard?variant=68408933384573)
+    Availability: Available
+    Price: 49,90 € EUR
+  - [3XL](https://novaplusstor.com/products/genouillere-patellaguard?variant=68408933417341)
+    Availability: Available
+    Price: 49,90 € EUR
+  - [4XL](https://novaplusstor.com/products/genouillere-patellaguard?variant=68408933450109)
+    Availability: Available
+    Price: 49,90 € EUR
+[List Continued](https://novaplusstor.com/a/llms-agent/llms.txt?shop=tg7b2z-b1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjE2OTgyODI4Njg0NSwibGFzdF92YWx1ZSI6IjE2MTY5ODI4Mjg2ODQ1In0%3D)
 
 ## Collections
 
-- [Genouillère Rotulienne](https://novaplusstor.com/collections/genouillere-rotulienne): Découvrez nos genouillères rotuliennes pour soulager les douleurs de la rotule, syndrome rotulien et chondromalacie. Maintien optimal et confort.
-  Updated: 2026-12-16T23:55:41Z
-  Total Products: 28
+- [Genouillère Rotulienne](https://novaplusstor.com/collections/genouillere-rotulienne): Comparez les genouillères rotuliennes selon leur forme, le système de maintien, les réglages et l’usage prévu. Guide de choix et modèles.
+  Updated: 2026-12-29T02:47:50Z
+  Total Products: 45
 - [Genouillère Arthrose](https://novaplusstor.com/collections/genouillere-arthrose): Genouillères spéciales arthrose pour soulager les douleurs articulaires, réduire l'inflammation et retrouver de la mobilité au quotidien.
-  Updated: 2026-12-16T23:55:42Z
-  Total Products: 42
-- [Genouillère Ligamentaire](https://novaplusstor.com/collections/genouillere-ligamentaire): Genouillères ligamentaires pour stabiliser le genou après entorse, rupture du LCA ou LCL. Maintien fort et protection optimale.
-  Updated: 2026-12-16T23:55:42Z
+  Updated: 2026-12-29T02:47:49Z
+  Total Products: 40
+- [Genouillère Ligamentaire](https://novaplusstor.com/collections/genouillere-ligamentaire): Comparez les genouillères ligamentaires pour entorse, ligaments croisés (LCA), ligaments latéraux et instabilité du genou selon vos besoins de maintien.
+  Updated: 2026-12-29T02:47:49Z
   Total Products: 30
-- [Genouillère ménisque](https://novaplusstor.com/collections/genouillere-menisque): Genouillères spéciales ménisque pour protéger et soulager les douleurs liées aux lésions méniscales. Maintien stable et confort durable.
-  Updated: 2026-12-16T23:55:42Z
+- [Genouillère Ménisque](https://novaplusstor.com/collections/genouillere-menisque): Comparez les genouillères pour ménisque interne ou externe, les modèles souples et renforcés, selon le maintien recherché et votre activité.
+  Updated: 2026-12-29T02:47:49Z
   Total Products: 14
-- [Genouillère tendinite](https://novaplusstor.com/collections/genouillere-tendinite): Genouillères pour tendinite rotulienne et tendinopathie du genou. Compression ciblée pour soulager la douleur et accélérer la récupération.
-  Updated: 2026-12-16T23:55:42Z
-  Total Products: 6
+- [Genouillère Tendinite](https://novaplusstor.com/collections/genouillere-tendinite): Comparez les genouillères et sangles pour tendinite du genou : maintien rotulien, réglages et choix du support selon la zone et l’activité.
+  Updated: 2026-12-27T01:35:53Z
+  Total Products: 22
 - [Orthèse de genou](https://novaplusstor.com/collections/orthese-de-genou): Orthèses de genou rigides et semi-rigides pour stabilisation médicale, rééducation et protection après blessure ou opération.
-  Updated: 2026-12-16T23:55:42Z
+  Updated: 2026-12-26T15:30:03Z
   Total Products: 1
 - [Toutes Genouillères Sport](https://novaplusstor.com/collections/genouillere-sport): Toutes nos genouillères de sport pour toutes les disciplines. Protection, maintien et performance pour vos activités sportives.
-  Updated: 2026-12-16T23:55:43Z
-  Total Products: 0
+  Updated: 2026-12-29T15:47:47Z
+  Total Products: 80
 - [Genouillère Volleyball](https://novaplusstor.com/collections/genouillere-volleyball): Genouillères spéciales volleyball pour protéger vos genoux lors des chutes et réceptions. Amorti optimal et maintien pour le volley.
-  Updated: 2026-12-16T23:55:43Z
-  Total Products: 0
+  Updated: 2026-12-29T16:35:37Z
+  Total Products: 24
 - [Genouillère Danse](https://novaplusstor.com/collections/genouillere-danse): Genouillères pour la danse, discrètes et souples pour protéger vos genoux sans limiter vos mouvements. Idéales pour tous styles de danse.
-  Updated: 2026-12-16T23:55:43Z
-  Total Products: 1
+  Updated: 2026-12-29T22:13:32Z
+  Total Products: 19
 - [Genouillère Moto Motocross](https://novaplusstor.com/collections/genouillere-moto-motocross): Genouillères moto et motocross pour protéger vos genoux des chocs et torsions. Robustes, légères et compatibles avec toutes tenues de pilote.
-  Updated: 2026-12-16T23:55:43Z
-  Total Products: 0
+  Updated: 2026-12-29T16:35:48Z
+  Total Products: 4
 - [Genouillère Vélo VTT](https://novaplusstor.com/collections/genouillere-velo-vtt): Genouillères vélo et VTT pour protéger vos genoux en cyclisme et enduro. Légères, respirantes et résistantes aux chocs.
-  Updated: 2026-12-16T23:55:43Z
-  Total Products: 0
+  Updated: 2026-12-29T16:35:50Z
+  Total Products: 5
 - [Genouillère Musculation](https://novaplusstor.com/collections/genouillere-musculation): Genouillères pour la musculation et la salle de sport. Compression et maintien optimal pour squats, leg press et tous exercices jambes.
-  Updated: 2026-12-16T23:55:43Z
-  Total Products: 0
+  Updated: 2026-12-29T16:35:37Z
+  Total Products: 3
 - [Genouillère Trottinette Freestyle Roller Skate](https://novaplusstor.com/collections/genouillere-roller-skate-trottinette): Genouillères pour roller, skate et trottinette. Protection efficace contre les chocs et chutes pour pratiquer en toute sécurité.
-  Updated: 2026-12-16T23:55:44Z
-  Total Products: 0
+  Updated: 2026-12-29T16:35:44Z
+  Total Products: 7
 - [Genouillère Handball](https://novaplusstor.com/collections/genouillere-handball): Genouillères pour le handball, conçues pour absorber les chocs et stabiliser le genou lors des sauts et changements de direction.
-  Updated: 2026-12-16T23:55:44Z
-  Total Products: 0
+  Updated: 2026-12-29T16:36:09Z
+  Total Products: 7
 - [Genouillère Football](https://novaplusstor.com/collections/genouillere-football): Genouillères pour le football, légères et discrètes pour protéger vos genoux des chocs et torsions sur le terrain.
-  Updated: 2026-12-16T23:55:44Z
-  Total Products: 0
+  Updated: 2026-12-29T16:35:26Z
+  Total Products: 1
 - [Genouillère Basketball](https://novaplusstor.com/collections/genouillere-basketball): Genouillères pour le basketball, conçues pour amortir les réceptions et stabiliser le genou lors des sauts et accélérations.
-  Updated: 2026-12-16T23:55:44Z
-  Total Products: 0
+  Updated: 2026-12-29T16:35:37Z
+  Total Products: 7
 - [Genouillère MMA Lutte Grappling](https://novaplusstor.com/collections/genouillere-mma-lutte-grappling): Genouillères pour MMA, lutte et grappling. Robustes et flexibles pour protéger vos genoux lors des combats au sol et projections.
-  Updated: 2026-12-16T23:55:44Z
-  Total Products: 0
+  Updated: 2026-12-29T16:35:38Z
+  Total Products: 3
 - [Genouillère Course Running](https://novaplusstor.com/collections/genouillere-course-running): Genouillères pour la course à pied et le running. Légères et respirantes pour soulager les douleurs et protéger vos genoux km après km.
-  Updated: 2026-12-16T23:55:45Z
-  Total Products: 0
+  Updated: 2026-12-29T16:35:48Z
+  Total Products: 4
 - [Genouillère Ski Neige](https://novaplusstor.com/collections/genouillere-ski-neige): Genouillères pour le ski et les sports de neige. Maintien et protection optimale contre les torsions et chocs sur les pistes.
-  Updated: 2026-12-16T23:55:45Z
-  Total Products: 0
+  Updated: 2026-12-29T16:35:47Z
+  Total Products: 4
 - [Genouillère Médicale](https://novaplusstor.com/collections/genouillere-medicale): Genouillères médicales pour arthrose, rotule, ligaments, ménisque et tendinite. Trouvez la genouillère adaptée à votre pathologie sur Nova+.
   Updated: 2026-12-16T23:55:45Z
   Total Products: 0
@@ -3557,8 +3693,8 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
   Updated: 2026-12-16T23:55:45Z
   Total Products: 0
 - [Genouillère Travail](https://novaplusstor.com/collections/genouillere-travail-hub): Genouillères de travail pour carreleurs, bricoleurs et jardiniers. Protection maximale des genoux pour tous vos travaux professionnels sur Nova+.
-  Updated: 2026-12-16T23:55:45Z
-  Total Products: 2
+  Updated: 2026-12-29T15:47:47Z
+  Total Products: 14
 - [Genouillère Entorse](https://novaplusstor.com/collections/genouillere-entorse): Genouillères pour entorse du genou : stabilisation, maintien ligamentaire et reprise d'activité. Trouvez la solution adaptée sur Nova+.
   Updated: 2026-12-16T23:55:46Z
   Total Products: 0
@@ -3580,8 +3716,8 @@ Nova+ est une boutique française spécialisée dans les genouillères et suppor
 - [Genouillère Protection Coque](https://novaplusstor.com/collections/genouillere-protection-coque): Genouillères à coque rigide pour protection maximale des genoux sur chantier et travaux intensifs. Résistantes et durables sur Nova+.
   Updated: 2026-12-16T23:55:47Z
   Total Products: 0
-- [Orthèse de Genou](https://novaplusstor.com/collections/orthese-genou): Découvrez notre sélection d’orthèses de genou. Comparez les modèles souples, articulés et renforcés selon le maintien, le confort et les réglages recherchés.
-  Updated: 2026-12-16T23:55:47Z
+- [Orthèse de Genou](https://novaplusstor.com/collections/orthese-genou): Comparez les orthèses de genou souples, articulées et renforcées pour le maintien, la stabilité et la protection de l’articulation selon vos besoins.
+  Updated: 2026-12-29T02:47:49Z
   Total Products: 17
 
 ## Blogs
