@@ -6,7 +6,7 @@
 - Timezone: Australia/Sydney
 - Created At: 2019-06-21T02:44:44Z
 - Contact Email: info@kenzina.com.au
-- Updated At: 2026-12-23T00:24:14.417Z
+- Updated At: 2026-12-30T00:30:31.613Z
 
 ## Products
 
@@ -32,7 +32,7 @@
   Image: https://cdn.shopify.com/s/files/1/0252/6475/0652/files/45.png?v=1754428854
   Price: $55.00 AUD
 - [Kenzina Rejuvenating Eye Masks – 30 Pairs | Vegan & Anti-Wrinkle](https://kenzina.com.au/products/kenzina-rejuvenating-eye-masks-30-pairs): Hydrate, brighten and depuff with Kenzina's vegan under-eye masks. Vegan collagen, peptides and hyaluronic acid for smoother, fresher-looking eyes. 30 pairs.
-  Updated: 2026-12-21T21:18:31Z
+  Updated: 2026-12-28T10:56:08Z
   Vendor: Kenzina
   Product Type: beauty
   Availability: Available
@@ -46,7 +46,7 @@
   Image: https://cdn.shopify.com/s/files/1/0252/6475/0652/files/35.png?v=1754428854
   Price: $12.00 AUD
 - [Ice Face Mask, Reusable Hot & Cold | Kenzina Fire & Ice](https://kenzina.com.au/products/kenzina-fire-ice-mask): A reusable gel face mask. Chill it in the freezer for a cool, refreshing mask, or warm it for a cosy one. From Kenzina, an Australian skincare brand.
-  Updated: 2026-12-10T21:03:25Z
+  Updated: 2026-12-26T04:47:55Z
   Vendor: Kenzina
   Product Type: 
   Availability: Available
@@ -95,21 +95,21 @@
   Image: https://cdn.shopify.com/s/files/1/0252/6475/0652/files/icon_bag_kenzina.gif?v=1742896914
   Price: $99.00 AUD
 - [Brightening & Depuffing Eye Masks: Vitamin C & Kakadu Plum | Kenzina](https://kenzina.com.au/products/brightening-depuffing): Morning hydrogel eye masks with vitamin C, caffeine and Kakadu Plum for brighter, less puffy-looking eyes. Fragrance-free. 30 pairs. Free AU shipping.
-  Updated: 2026-12-16T02:39:47Z
+  Updated: 2026-12-24T23:45:16Z
   Vendor: Kenzina
   Product Type: beauty
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0252/6475/0652/files/am-hero.jpg?v=1791313120
   Price: $55.00 AUD
 - [Age Defying Collagen Boost Eye Masks: Bakuchiol & Peptides | Kenzina](https://kenzina.com.au/products/collagen-boost): Evening hydrogel eye masks with bakuchiol, three peptides and vegan collagen for smoother, firmer-looking eyes. Fragrance-free. 30 pairs. Free AU shipping.
-  Updated: 2026-12-16T07:29:17Z
+  Updated: 2026-12-24T23:45:15Z
   Vendor: Kenzina
   Product Type: beauty
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0252/6475/0652/files/pm-hero.jpg?v=1791313121
   Price: $55.00 AUD
 - [AM + PM Eye Ritual: Brightening & Collagen Boost Eye Masks | Kenzina](https://kenzina.com.au/products/am-pm-eye-ritual): Both new Kenzina eye masks: Brightening & Depuffing for mornings, Collagen Boost for evenings. 60 pairs, $99 ($110 separately). Free AU shipping.
-  Updated: 2026-12-16T07:29:26Z
+  Updated: 2026-12-24T23:45:27Z
   Vendor: Kenzina
   Product Type: beauty
   Availability: Available
@@ -122,22 +122,22 @@
   Updated: 2026-12-17T12:04:06Z
   Total Products: 23
 - [Kenzina](https://kenzina.com.au/collections/kenzina)
-  Updated: 2026-12-17T12:04:06Z
+  Updated: 2026-12-28T12:04:34Z
   Total Products: 22
 - [Best sellers](https://kenzina.com.au/collections/best-sellers)
-  Updated: 2026-12-17T12:04:06Z
+  Updated: 2026-12-28T12:04:34Z
   Total Products: 14
 - [Orderly Emails - Recommended Products](https://kenzina.com.au/collections/orderly-emails-recommended-products): This collection is used by the Orderly Emails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the Orderly Emails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-12-17T12:04:06Z
+  Updated: 2026-12-28T12:04:34Z
   Total Products: 54
 - [Eye Masks](https://kenzina.com.au/collections/eye-masks): Kenzina hydrogel under-eye masks: Brightening & Depuffing (AM), Age Defying Collagen Boost (PM) and the Original. 30 pairs per jar, free shipping Australia-wide.
-  Updated: 2026-12-17T12:04:06Z
+  Updated: 2026-12-28T12:04:34Z
   Total Products: 5
 - [Sets & Gifts](https://kenzina.com.au/collections/sets-gifts): Kenzina eye and lip mask sets, gift bags and accessories. Free shipping Australia-wide.
-  Updated: 2026-12-17T12:04:06Z
+  Updated: 2026-12-26T12:04:04Z
   Total Products: 9
 - [GWP qualifying (eye masks) - internal](https://kenzina.com.au/collections/gwp-qualifying): Internal: products that count toward the free-gift thresholds (EARLYACCESS, BF/CM). Used by the theme GWP block and the Shopify gift discounts. Not published.
-  Updated: 2026-12-17T12:04:06Z
+  Updated: 2026-12-28T12:04:34Z
   Total Products: 5
 
 ## Blogs
