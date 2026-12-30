@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2023-08-09T19:17:45Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T00:35:34.297Z
+- Updated At: 2026-12-30T00:39:25.597Z
 
 ## Products
 
@@ -42,7 +42,7 @@
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_CSMJ_HAT.png?v=1793727307
   Price: $35.00 USD
 - [Dusty Bibles Tee](https://store.josiahqueen.com/products/dusty-bibles-tee): Josiah Queen Dusty Bibles Tee in "blue jean" with front and back print. 100% Cotton / Preshrunk, soft-washed, garment-dyed fabric. Comfort colors tee. SIZING CHART: Size Body Length (in) Chest Width (Laid Flat) S 26 1/2 18 1/4 M 28 20 1/4 L 29 1/2 22 XL 30 3/4 24 2XL 31 1/2 26
-  Updated: 2026-12-21T22:20:27Z
+  Updated: 2026-12-28T16:57:17Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -84,7 +84,7 @@
     Availability: Not Available
     Price: $20.00 USD
 - [Mt. Zion - Vinyl](https://store.josiahqueen.com/products/mt-zion-vinyl): Josiah Queen's new album "Mt. Zion" on vinyl.
-  Updated: 2026-12-21T13:32:45Z
+  Updated: 2026-12-29T20:57:26Z
   Vendor: Josiah Queen
   Product Type: music
   Availability: Available
@@ -98,7 +98,7 @@
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_TOTE.png?v=1793727306
   Price: $15.00 USD
 - [Mt. Zion Tour Tee](https://store.josiahqueen.com/products/mt-zion-tee): Josiah Queen Mt. Zion Tour Tee in mineral washed black with front print and 2026 tour dates printed on back. 100% Cotton
-  Updated: 2026-12-21T15:40:56Z
+  Updated: 2026-12-29T02:12:02Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -121,8 +121,15 @@
   - [XX-Large](https://store.josiahqueen.com/products/mt-zion-tee?variant=49474374140181)
     Availability: Available
     Price: $15.00 USD
+- [Mt. Zion CD (SIGNED)](https://store.josiahqueen.com/products/mt-zion-cd-signed): SIGNED copy of Josiah Queen's album "Mt. Zion" on CD.
+  Updated: 2026-12-29T16:54:36Z
+  Vendor: Josiah Queen
+  Product Type: music
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_MT_ZION_SIGNED_CD.png?v=1797957505
+  Price: $14.99 USD
 - [Josiah Queen | Official Online Store | Demons Tee](https://store.josiahqueen.com/products/demons-tee): Josiah Queen Demons Tee in "Vintage Wood Camo" with front and back print. 100% cotton with oversized drop shoulder Size Chart Size Body Length (in) Chest Width (in) S 27 1/4 20 1/2 M 28 1/4 22 L 29 1/4 23 1/2 XL 30 1/4 25 2XL 31 1/4 26 1/2
-  Updated: 2026-12-21T18:55:36Z
+  Updated: 2026-12-29T15:55:36Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -146,14 +153,14 @@
     Availability: Available
     Price: $50.00 USD
 - [Mt. Zion Sticker Sheet](https://store.josiahqueen.com/products/mt-zion-sticker-sheet): 9 x 6.5 sticker sheet Includes 4 stickers
-  Updated: 2026-12-21T22:19:20Z
+  Updated: 2026-12-28T22:40:26Z
   Vendor: Josiah Queen
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_MT_ZION_STICKER_SHEET.png?v=1793727303
   Price: $5.00 USD
 - [Josiah Queen | Official Online Store | Demons Tee](https://store.josiahqueen.com/products/demons-tee-vintage-grey): Now available in Vintage Grey Wood Camo! Josiah Queen Demons Tee with front and back print. 100% cotton with oversized drop shoulder Size Chart Size Body Length (in) Chest Width (in) S 27 1/4 20 1/2 M 28 1/4 22 L 29 1/4 23 1/2 XL 30 1/4 25 2XL 31 1/4 26 1/2
-  Updated: 2026-12-21T16:25:06Z
+  Updated: 2026-12-27T23:10:21Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -188,14 +195,14 @@
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_BRACELET.png?v=1793727307
   Price: $5.00 USD
 - [Mt. Zion Tour Poster](https://store.josiahqueen.com/products/mt-zion-tour-poster): Mt. Zion Tour Poster 11"W x 17"H
-  Updated: 2026-12-17T22:52:27Z
+  Updated: 2026-12-29T18:26:27Z
   Vendor: Josiah Queen
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_MT_ZION_POSTER.png?v=1793727307
   Price: $5.00 USD
 - [Promised Land Tee - Orange](https://store.josiahqueen.com/products/promised-land-tee-orange): Josiah Queen Promised Land Tee in Yam with front and back print. 100% Cotton / Preshrunk, soft-washed, garment-dyed fabric. Comfort colors tee. SIZING CHART: SIZE: width x length S: 17.5" x 26.63" M: 19.5" x 28" L: 21.25" x 29.38" XL: 23" x 30.75" 2X: 25" x 31.63" 3X: 27" x 32.5"
-  Updated: 2026-12-16T21:21:52Z
+  Updated: 2026-12-26T23:43:45Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -216,7 +223,7 @@
     Availability: Available
     Price: $35.00 USD
 - [The Prodigal Tee - Moss](https://store.josiahqueen.com/products/the-prodigal-tee-moss): Josiah Queen The Prodigal Tee in Moss with front and back print. 100% Cotton / Preshrunk, soft-washed, garment-dyed fabric. Comfort colors tee. SIZING CHART: SIZE: width x length S: 17.5" x 26.63" M: 19.5" x 28" L: 21.25" x 29.38" XL: 23" x 30.75" 2X: 25" x 31.63" 3X: 27" x 32.5"
-  Updated: 2026-12-21T22:19:17Z
+  Updated: 2026-12-28T16:57:17Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -244,13 +251,13 @@
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_DEMONS_HAT-2.png?v=1793727308
   Price: $35.00 USD
 - [Run & Hide Hoodie](https://store.josiahqueen.com/products/run-and-hide-hoodie): Josiah Queen Demons Hoodie in clay with front and back print. 80/20 ring-spun cotton/polyester 3-end fleece with 100% cotton face yarns SIZE CHART Size Body Length (in) Chest Width (in) Sleeve Length (in) S 27 1/2 23 1/4 36 M 28 1/2 24 1/2 37 L 29 1/2 25 1/2 38 XL 30 1/2 26 3/4 39 2XL 32 28 40
-  Updated: 2026-12-17T13:46:26Z
+  Updated: 2026-12-29T18:17:10Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_RUN_HIDE_HOODIE-2.png?v=1793727308
   - [Small](https://store.josiahqueen.com/products/run-and-hide-hoodie?variant=50008107090197)
-    Availability: Not Available
+    Availability: Available
     Price: $65.00 USD
   - [Medium](https://store.josiahqueen.com/products/run-and-hide-hoodie?variant=50008107122965)
     Availability: Not Available
@@ -265,42 +272,42 @@
     Availability: Available
     Price: $65.00 USD
 - [Damascus Road - Red Vinyl](https://store.josiahqueen.com/products/damascus-road-vinyl): Josiah Queen's new album "Damascus Road" on signature red vinyl.
-  Updated: 2026-12-21T05:21:46Z
+  Updated: 2026-12-29T20:57:26Z
   Vendor: Josiah Queen
   Product Type: music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQDAMASCUSROADREDVINYL.png?v=1793299325
   Price: $24.99 USD
 - [Damascus Road - Lenticular Cover + Blueberry Jam Vinyl](https://store.josiahqueen.com/products/damascus-road-lenticular-cover-blueberry-jam-vinyl): Josiah Queen's new album "Damascus Road" on "blueberry jam" vinyl with the exclusive lenticular cover.
-  Updated: 2026-12-21T18:34:42Z
+  Updated: 2026-12-27T18:34:15Z
   Vendor: Josiah Queen
   Product Type: music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQDRLENTICULARCOVER.png?v=1793639073
   Price: $39.99 USD
 - [Damascus Road - CD](https://store.josiahqueen.com/products/damascus-road-cd): Josiah Queen's new album "Damascus Road" on CD.
-  Updated: 2026-12-21T17:06:54Z
+  Updated: 2026-12-29T20:57:25Z
   Vendor: Josiah Queen
   Product Type: music
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQDAMASCUSROADCD.png?v=1793299617
   Price: $7.99 USD
 - [Make Heaven Crowded Motel Keychain Josiah Queen](https://store.josiahqueen.com/products/make-heaven-crowded-keychain): Black motel keychain
-  Updated: 2026-12-21T22:20:28Z
+  Updated: 2026-12-26T19:53:17Z
   Vendor: Josiah Queen
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_MOTEL_KEYCHAIN.png?v=1793727306
   Price: $5.00 USD
 - [Damascus Road Acrylic Truck Keychain Josiah Queen](https://store.josiahqueen.com/products/truck-keychain): Damascus Road Acrylic Keychain
-  Updated: 2026-12-21T22:20:27Z
+  Updated: 2026-12-26T20:46:37Z
   Vendor: Josiah Queen
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_TRUCK_KEYCHAIN.png?v=1793727307
   Price: $10.00 USD
 - [Demons Hoodie - Camo Josiah Queen](https://store.josiahqueen.com/products/demons-camo-hoodie): Josiah Queen Demons Hoodie in Vintage Wood Camo with front and back print.
-  Updated: 2026-12-20T12:36:02Z
+  Updated: 2026-12-25T21:47:47Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -321,7 +328,7 @@
     Availability: Available
     Price: $100.00 USD
 - [Make Heaven Crowded Tee Josiah Queen 100% Cotton](https://store.josiahqueen.com/products/make-heaven-crowded-tee): Make Heaven Crowded Tee in Denim with front print. 100% Cotton / Preshrunk, soft-washed, garment-dyed fabric. Comfort colors tee.
-  Updated: 2026-12-19T03:50:25Z
+  Updated: 2026-12-26T19:53:15Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -342,7 +349,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Fire In My Soul Tee Josiah Queen 100% Cotton](https://store.josiahqueen.com/products/fire-in-my-soul-tee): Fire In My Soul Tee in Graphite with front and back print. 100% Cotton / Preshrunk, soft-washed, garment-dyed fabric. Comfort colors tee.
-  Updated: 2026-12-21T22:19:17Z
+  Updated: 2026-12-29T16:54:35Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -351,7 +358,7 @@
     Availability: Not Available
     Price: $40.00 USD
   - [Medium](https://store.josiahqueen.com/products/fire-in-my-soul-tee?variant=50345322021141)
-    Availability: Available
+    Availability: Not Available
     Price: $40.00 USD
   - [Large](https://store.josiahqueen.com/products/fire-in-my-soul-tee?variant=50345322053909)
     Availability: Available
@@ -363,7 +370,7 @@
     Availability: Available
     Price: $40.00 USD
 - [Run & Hide Tee Josiah Queen 100% Cotton](https://store.josiahqueen.com/products/run-hide-tee): Run & Hide Tee in Pepper with front print. 100% Cotton / Preshrunk, soft-washed, garment-dyed fabric. Comfort colors tee.
-  Updated: 2026-12-19T02:22:22Z
+  Updated: 2026-12-29T15:55:35Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -381,10 +388,10 @@
     Availability: Available
     Price: $40.00 USD
   - [XX-Large](https://store.josiahqueen.com/products/run-hide-tee?variant=50345326936341)
-    Availability: Not Available
+    Availability: Available
     Price: $40.00 USD
 - [Damascus Road Tee Josiah Queen 100% Cotton](https://store.josiahqueen.com/products/damascus-road-tee): Damascus Road Tee in White with front and back print. 100% Cotton Hanes tee.
-  Updated: 2026-12-18T11:31:05Z
+  Updated: 2026-12-29T18:51:25Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -405,7 +412,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Damascus Road Hoodie Josiah Queen](https://store.josiahqueen.com/products/damascus-road-hoodie): Josiah Queen Damascus Road Hoodie in Frey Heather with front print. 52% cotton / 48% polyester
-  Updated: 2026-12-20T01:26:25Z
+  Updated: 2026-12-27T22:37:35Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -426,7 +433,7 @@
     Availability: Available
     Price: $70.00 USD
 - [Josiah Queen Run and Hide Crewneck](https://store.josiahqueen.com/products/run-hide-crewneck): Josiah Queen Run & Hide Crewneck in Bone with front print. 80/20 ring-spun cotton/polyester
-  Updated: 2026-12-21T18:39:26Z
+  Updated: 2026-12-27T23:51:15Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -447,28 +454,28 @@
     Availability: Available
     Price: $55.00 USD
 - [Damascus Road Tote](https://store.josiahqueen.com/products/tracklist-tote): Damascus Road cotton canvas tote in shade "natural"
-  Updated: 2026-12-18T21:16:25Z
+  Updated: 2026-12-26T19:53:25Z
   Vendor: Josiah Queen
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQDRTOTE-2.png?v=1793727414
   Price: $20.00 USD
 - [Damascus Road Hat](https://store.josiahqueen.com/products/damascus-road-hat): Damascus Road Hat in Natural/Navy with front patch. Adjustable sizing with plastic snap closure.
-  Updated: 2026-12-20T01:26:48Z
+  Updated: 2026-12-23T19:13:36Z
   Vendor: Josiah Queen
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_DR_HAT.png?v=1793727307
   Price: $35.00 USD
 - [Guitar Picks](https://store.josiahqueen.com/products/guitar-picks): Set of 3 double-sided picks
-  Updated: 2026-12-21T05:21:46Z
+  Updated: 2026-12-29T21:08:26Z
   Vendor: Josiah Queen
   Product Type: accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQ_GUITAR_PICKS-2.png?v=1793727306
   Price: $10.00 USD
 - [Josiah King Sunglasses](https://store.josiahqueen.com/products/josiah-king-sunglasses): Josiah King Pit Viper Sunglasses
-  Updated: 2026-12-19T21:29:02Z
+  Updated: 2026-12-29T03:39:56Z
   Vendor: Josiah Queen
   Product Type: accessories
   Availability: Available
@@ -482,7 +489,7 @@
   Image: https://cdn.shopify.com/s/files/1/0805/4033/6405/files/JQPENNANT.png?v=1795113985
   Price: $15.00 USD
 - [AMAZING! Hoodie Josiah Queen](https://store.josiahqueen.com/products/amazing-hoodie): AMAZING! Hoodie in Vintage Red with front print only 100% Cotton SIZE CHART Size Body Length (in) Chest Width (in) Sleeve Length (in) XS 25 22 22 1/4 S 26 23 1/2 22 3/4 M 27 25 23 1/4 L 28 26 1/2 23 3/4 XL 29 28 24 1/4 2XL 30 29 1/2 24 3/4
-  Updated: 2026-12-21T20:54:47Z
+  Updated: 2026-12-29T02:15:06Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -503,10 +510,10 @@
     Availability: Available
     Price: $80.00 USD
   - [XX-Large](https://store.josiahqueen.com/products/amazing-hoodie?variant=50410809458965)
-    Availability: Available
+    Availability: Not Available
     Price: $80.00 USD
 - [AMAZING! Boxy Tee Josiah Queen 100% Cotton](https://store.josiahqueen.com/products/amazing-boxy-tee): AMAZING! Boxy Tee in Navy with front print only. 100% Cotton Mid-length with wide rib collar SIZE CHART Size Body Length (in) Chest Width (in) S 25 21 1/2 M 26 23 L 27 25 XL 28 27 2XL 29 29
-  Updated: 2026-12-19T16:48:46Z
+  Updated: 2026-12-26T23:43:45Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -527,7 +534,7 @@
     Availability: Available
     Price: $40.00 USD
 - [AMAZING! Crop Tee Josiah Queen 100% Cotton](https://store.josiahqueen.com/products/amazing-crop-tee): AMAZING! Boxy Tee in Bone White with front and back print. 100% Cotton Ultra-Cropped / Boxy / Drop Shoulder SIZE CHART Size Body Length (in) Chest Width (in) Sleeve Length (in) S 24 23 9.25 M 25 24 9.5 L 26 25 9.72 XL 27 26 10
-  Updated: 2026-12-21T15:43:42Z
+  Updated: 2026-12-28T20:16:59Z
   Vendor: Josiah Queen
   Product Type: apparel
   Availability: Available
@@ -551,64 +558,64 @@
 ## Collections
 
 - [Home page](https://store.josiahqueen.com/collections/frontpage)
-  Updated: 2026-12-21T22:03:54Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 86
 - [All](https://store.josiahqueen.com/collections/all)
-  Updated: 2026-12-21T22:03:54Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 96
 - [Apparel](https://store.josiahqueen.com/collections/apparel)
-  Updated: 2026-12-21T12:11:46Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 44
 - [Accessories](https://store.josiahqueen.com/collections/accessories)
-  Updated: 2026-12-21T12:11:46Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 38
 - [Music](https://store.josiahqueen.com/collections/music)
-  Updated: 2026-12-21T22:03:54Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 10
 - [Last Chance](https://store.josiahqueen.com/collections/)
-  Updated: 2026-12-21T12:11:46Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 30
 - [UPSELL](https://store.josiahqueen.com/collections/upsell)
-  Updated: 2026-12-21T22:03:54Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 28
 - [Youth Apparel](https://store.josiahqueen.com/collections/youth-apparel)
   Updated: 2026-12-17T12:13:18Z
   Total Products: 2
 - [Tour Collection](https://store.josiahqueen.com/collections/new-tour-merch)
-  Updated: 2026-12-21T12:11:46Z
-  Total Products: 24
+  Updated: 2026-12-29T12:12:47Z
+  Total Products: 23
 - [EasyGift All Products](https://store.josiahqueen.com/collections/easygift-all-products): EasyGift all products collection
-  Updated: 2026-12-21T22:03:54Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 95
 - [Easter Basket](https://store.josiahqueen.com/collections/easter-basket)
-  Updated: 2026-12-20T12:13:34Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 11
 - [Best Sellers](https://store.josiahqueen.com/collections/best-sellers)
-  Updated: 2026-12-21T12:11:46Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 8
 - [Damascus Road Collection](https://store.josiahqueen.com/collections/damascus-road-collection)
-  Updated: 2026-12-21T15:36:33Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 15
 - [Damascus Road Merch Collection](https://store.josiahqueen.com/collections/damascus-road-merch-collection)
-  Updated: 2026-12-21T12:11:46Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 15
 - [Damascus Road Music Collection](https://store.josiahqueen.com/collections/damascus-road-music-collection)
-  Updated: 2026-12-21T12:11:46Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 3
 - [Damascus Road Outerwear Collection](https://store.josiahqueen.com/collections/damascus-road-outerwear-collection)
-  Updated: 2026-12-21T12:11:46Z
+  Updated: 2026-12-28T12:08:50Z
   Total Products: 3
 - [Bracelets](https://store.josiahqueen.com/collections/bracelets)
   Updated: 2026-12-20T12:13:34Z
   Total Products: 3
 - [25% Off Select Items](https://store.josiahqueen.com/collections/25-off-select-items)
-  Updated: 2026-12-21T12:11:46Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 13
 - [25% Off Select Items](https://store.josiahqueen.com/collections/25-off-select-items-copy)
-  Updated: 2026-12-21T12:11:46Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 13
 - [AMAZING! Collection](https://store.josiahqueen.com/collections/amazing-collection)
-  Updated: 2026-12-21T12:11:46Z
+  Updated: 2026-12-29T12:12:47Z
   Total Products: 3
 
 ## Store Pages
