@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-09-15T10:54:19Z
 - Contact Email: leviative@gmail.com
-- Updated At: 2026-12-22T01:22:09.120Z
+- Updated At: 2026-12-30T01:03:12.546Z
 
 ## Products
 
@@ -262,6 +262,18 @@
   - [Explainer on Sourcing Winning Products from Suppliers in India for Ecommerce](https://leviative.com/blogs/blog/explainer-on-sourcing-winning-products-from-suppliers-in-india-for-ecommerce): Explainer on Sourcing Winning Products from Suppliers in India for Ecommerce
     Updated: 2026-12-21T00:24:05Z
     Author: Leviative
+  - [Building Strong Supplier Networks for Ecommerce Growth in India](https://leviative.com/blogs/blog/building-strong-supplier-networks-for-ecommerce-growth-in-india): Building Strong Supplier Networks for Ecommerce Growth in India
+    Updated: 2026-12-23T00:10:02Z
+    Author: Leviative
+  - [Discovering Ideal Suppliers for Ecommerce Trends in India](https://leviative.com/blogs/blog/discovering-ideal-suppliers-for-ecommerce-trends-in-india): Discovering Ideal Suppliers for Ecommerce Trends in India
+    Updated: 2026-12-25T00:08:40Z
+    Author: Leviative
+  - [Expert Solutions for Common Supplier Partnership Challenges in India Ecommerce](https://leviative.com/blogs/blog/expert-solutions-for-common-supplier-partnership-challenges-in-india-ecommerce): Expert Solutions for Common Supplier Partnership Challenges in India Ecommerce
+    Updated: 2026-12-28T00:25:21Z
+    Author: Leviative
+  - [A Step-by-Step Educational Guide to Sourcing Suppliers in India for Ecommerce Operations](https://leviative.com/blogs/blog/a-step-by-step-educational-guide-to-sourcing-suppliers-in-india-for-ecommerce-operations): A Step-by-Step Educational Guide to Sourcing Suppliers in India for Ecommerce Operations
+    Updated: 2026-12-30T00:09:39Z
+    Author: Leviative
 
 ## Store Pages
 
@@ -279,7 +291,7 @@
 ## Policies
 
 - [Privacy Policy](https://leviative.com/policies/privacy-policy)
-  Updated: 2026-12-15T17:36:31Z
+  Updated: 2026-12-25T22:22:23Z
 - [Shipping Policy](https://leviative.com/policies/shipping-policy)
   Updated: 2026-09-16T07:02:08Z
 - [Refund Policy](https://leviative.com/policies/refund-policy)
