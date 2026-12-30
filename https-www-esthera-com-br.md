@@ -6,7 +6,7 @@
 - Timezone: America/Sao_Paulo
 - Created At: 2024-05-03T17:57:25Z
 - Contact Email: atendimento@esthera.com.br
-- Updated At: 2026-12-22T00:50:37.010Z
+- Updated At: 2026-12-30T00:48:41.117Z
 
 ## Products
 
@@ -88,14 +88,14 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/10pm_shoulderbag_ceramica_frente.png?v=1776965018
   Price: R$ 1.036,00 BRL
 - [Bolsa Tiracolo Verde Claro em Couro Matelassê 10PM  | Esthera](https://www.esthera.com.br/products/10pm-shoulder-bag-jandaia-esthera): Bolsa de ombro feminina verde claro com couro matelassê 10PM, alça ajustável e design compacto. Ideal para elegância e conforto no seu dia.
-  Updated: 2026-12-18T19:04:04Z
+  Updated: 2026-12-24T02:33:36Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/10pm_shoulderbag_jandaia_frente.png?v=1776965042
   Price: R$ 1.036,00 BRL
 - [Bolsa Pequena de Couro Cerâmica Tiracolo 12AM | Esthera](https://www.esthera.com.br/products/12am-shoulder-bag-preto-esthera): Micro bolsa de ombro preta em couro 12AM, pode ser usada como tiracolo ou amarrada a bolsas maiores, unindo praticidade e estilo.
-  Updated: 2026-12-18T19:04:07Z
+  Updated: 2026-12-30T00:09:47Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -123,7 +123,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/crabminirafia_frente_preta.png?v=1754600674
   Price: R$ 4.253,00 BRL
 - [Bolsa Saco de Couro Artesanal Marrom Crab | Esthera](https://www.esthera.com.br/products/crab-bucket-bag-marrom-esthera): Bolsa bucket marrom em couro trançado e liso, excelente espaço e com ponteiras de caranguejo. Alça tiracolo confortável e fecho ajustável por cordão.
-  Updated: 2026-12-21T02:38:52Z
+  Updated: 2026-12-22T02:38:36Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -137,14 +137,14 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/crabraffiabucket_preta_frente.png?v=1754600720
   Price: R$ 2.956,80 BRL
 - [Bolsa Shoulder Bag de Couro Crab Claws Preta | Esthera](https://www.esthera.com.br/products/crab-claws-shoulder-bag-preto-esthera): Bolsa de ombro preta em couro liso com modelagem enrugada street e metais exclusivos. Alça ajustável por fivela e versatilidade total para seu visual.
-  Updated: 2026-12-18T19:04:07Z
+  Updated: 2026-12-24T02:33:36Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/crab_claws_bag_preta_frente.png?v=1754600754
   Price: R$ 4.682,00 BRL
 - [Bolsa de Ombro em Couro Legítimo Marrom Crab | Esthera](https://www.esthera.com.br/products/crab-claws-shoulder-bag-balaio-esthera): Bolsa shoulder bag marrom com design urbano inspirado em texturas modernas e couro nobre. Leveza, personalidade e alta qualidade para o dia a dia.
-  Updated: 2026-12-21T20:13:46Z
+  Updated: 2026-12-22T02:32:35Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -172,7 +172,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/7pm_areia_fur_lateral.png?v=1754601305
   Price: R$ 2.050,00 BRL
 - [Bolsa Tiracolo e Mão 7PM Verde Escuro em Couro | Esthera](https://www.esthera.com.br/products/7pm-handbag-verde-esthera): Bolsa handbag de luxo em couro macio verde escuro com tampa magnética e alça regulável. Estrutura pequena e espaçosa para acomodar seus essenciais com estilo.
-  Updated: 2026-12-21T18:17:58Z
+  Updated: 2026-12-22T02:32:31Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -275,7 +275,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/alcacorrenteouro_3.png?v=1754602011
   Price: R$ 479,00 BRL
 - [Chaveiro de Luxo Metálico Dourado com Mosquetão | Esthera](https://www.esthera.com.br/products/chaveiro-esthera-completo): Chaveiro Esthera Completo: O acessório perfeito para organizar e sofisticar seu dia. Design exclusivo, qualidade premium e toque de elegância.
-  Updated: 2026-12-21T11:10:36Z
+  Updated: 2026-12-30T00:09:41Z
   Vendor: Esthera Brasil
   Product Type: Chaveiros
   Availability: Available
@@ -289,35 +289,35 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/cintocrab_areia_frente.png?v=1754602180
   Price: R$ 490,00 BRL
 - [Bolsa de Mão Pequena em Couro Legítimo 4PM Marrom | Esthera](https://www.esthera.com.br/products/4pm-mini-handbag-marrom-esthera): Mini handbag em couro legítimo marrom com silhueta cúbica e metais em ouro escovado. Estrutura compacta com alças tubulares para uso no dia ou noite.
-  Updated: 2026-12-21T18:17:56Z
+  Updated: 2026-12-22T02:32:37Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/4PM_mini_handbag_castanho_frente.png?v=1754602184
   Price: R$ 2.780,00 BRL
 - [Bolsa Tote Grande 4PM Marrom em Couro Legítimo | Esthera](https://www.esthera.com.br/products/4pm-maxi-handbag-marrom-esthera): Bolsa maxi handbag em couro legítimo marrom com silhueta escultural e amplo espaço. Modelo tote versátil para transportar notebook e itens do dia a dia.
-  Updated: 2026-12-21T18:18:01Z
+  Updated: 2026-12-22T02:32:41Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/4PM_maxi_handbag_castanho_frente_1_6d5dfbb7-69e7-4ea2-b7d9-6d204e9ec73b.png?v=1754602218
   Price: R$ 3.500,00 BRL
 - [Mochila Feminina Marrom 7AM em Nylon com Couro | Esthera](https://www.esthera.com.br/products/7am-backpack-marrom-esthera): Mochila em nylon leve com detalhes em couro legítimo e fechos magnéticos. Múltiplos compartimentos e alças reguláveis para organizar seu dia.
-  Updated: 2026-12-21T18:17:57Z
+  Updated: 2026-12-24T00:12:39Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/7AM_backpack_castanho_frente.png?v=1754602274
   Price: R$ 1.475,00 BRL
 - [Bolsa de Ombro Pequena de Couro Legítimo 1PM Marrom | Esthera](https://www.esthera.com.br/products/1pm-shoulder-bag-marrom-esthera): Bolsa shoulder bag feminina marrom em couro de acabamento impecável com metais banhados. Acessório versátil com estilo atemporal e encaixe perfeito.
-  Updated: 2026-12-18T19:04:08Z
+  Updated: 2026-12-24T02:37:41Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/1PM_shoulderbag_castanho_frente.png?v=1754602314
   Price: R$ 834,00 BRL
 - [Bolsa de Ombro 1PM Preta em Couro Legítimo | Esthera](https://www.esthera.com.br/products/1pm-shoulder-bag-preta-esthera): Bolsa shoulder bag preta em couro legítimo preto com formato geométrico e laterais expansíveis. Alça estilo cinto com fivela de estrela e ajuste prático.
-  Updated: 2026-12-21T18:18:02Z
+  Updated: 2026-12-22T02:32:41Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -338,19 +338,33 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/7AM_BACKPACK_PRETONYLON_FRENTE_6ec014aa-70d8-472e-80ee-4fed44034b0b.png?v=1754602430
   Price: R$ 1.200,00 BRL
 - [Mochila Feminina 7AM Preta com Design Arquitetônico | Esthera](https://www.esthera.com.br/products/7am-backpack-cinza-esthera): Mochila de nylon e couro preta 7AM com compartimento acolchoado, alta durabilidade e bolso para notebook 15. Garanta praticidade e elegância para sua rotina.
-  Updated: 2026-12-21T18:17:56Z
+  Updated: 2026-12-26T12:51:56Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/7AM_backpack_horn_frente.png?v=1754602457
   Price: R$ 1.475,00 BRL
 - [Bolsa Maxi Tote Preta 4PM  em Nylon Premium e Couro | Esthera](https://www.esthera.com.br/products/4pm-maxi-handbag-nylon-preta-esthera): Bolsa tote grande em tecido resistente com alças tubulares para ombro e mão. Estrutura espaçosa e ergonômica para transportar todos os seus essenciais.
-  Updated: 2026-12-18T19:04:08Z
+  Updated: 2026-12-22T02:32:41Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/4PM_maxihandbag_nylonpreto_frente_1_05d83635-8cb7-4c4a-963f-061dd73256a6.png?v=1754602489
   Price: R$ 1.250,00 BRL
+- [Bolsa Handbag Grande Azul Celeste 4PM em Nylon | Esthera](https://www.esthera.com.br/products/4pm-maxi-handbag-azul-celeste-esthera): Bolsa maxi handbag em nylon premium com alças em couro legítimo e espaço para laptop. Modelo grande com compartimentos internos para viagens ou trabalho.
+  Updated: 2026-12-22T02:32:39Z
+  Vendor: Esthera Brasil
+  Product Type: Bolsas
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/4PM_maxihandbag_azulceleste_frente.png?v=1754602514
+  Price: R$ 3.500,00 BRL
+- [Mini bolsa 4PM verde mangaba em camurça elegante](https://www.esthera.com.br/products/4pm-mini-handbag-verde-esthera): Descubra a mini bolsa 4PM verde em camurça com design arquitetônico, versátil para mão ou ombro, perfeita para um estilo sofisticado. Garanta!
+  Updated: 2026-12-22T02:32:36Z
+  Vendor: Esthera Brasil
+  Product Type: Bolsas
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/4PM_minihandbag_verde_frente.png?v=1754602592
+  Price: R$ 1.946,00 BRL
 - [Maxi bag 10AM preta com desig estruturado arquitetônico](https://www.esthera.com.br/products/10am-maxi-bag-preta-esthera): Confira a maxi bag 10AM preta com design estruturado, alça integrada ao ombro e fechamento por zíper e ímã invisível, em couro liso ou suede. Veja!
   Updated: 2026-12-21T18:17:57Z
   Vendor: Esthera Brasil
@@ -380,7 +394,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/5PM_prata_frente_d83e9c75-d492-47b1-98d9-893a258e52f0.png?v=1776432488
   Price: R$ 1.315,00 BRL
 - [Bolsa de ombro 5PM preta em couro legítimo com flaps](https://www.esthera.com.br/products/5pm-shoulder-bag-nylon-preta-esthera): Descubra a bolsa de ombro 5PM Shoulder Bag preta: funcionalidade, design estruturado e metais exclusivos para elegância no seu dia a dia. Veja!
-  Updated: 2026-12-18T19:05:08Z
+  Updated: 2026-12-22T02:32:36Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -394,21 +408,21 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/3pm_burgundy_frente_1.png?v=1776432558
   Price: R$ 950,00 BRL
 - [Handbag 3PM marrom com alças tubulares e em couro](https://www.esthera.com.br/products/3pm-handbag-castanho-esthera): Descubra a tote bag 3PM castanho, feita em canvas resistente à água com moldura em couro. Perfeita para levar laptop e documentos com estilo. Veja!
-  Updated: 2026-12-18T19:05:08Z
+  Updated: 2026-12-24T02:33:37Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/3pm_castanho_frente.png?v=1776432609
   Price: R$ 950,00 BRL
 - [Mini bag 10AM prata com alças removíveis e versátil](https://www.esthera.com.br/products/10am-mini-bag-prata-esthera): Explore a mini bag 10AM prata, bolsa compacta em couro para festas e jantares, com alças versáteis que unem elegância e praticidade. Veja mais!
-  Updated: 2026-12-18T19:05:08Z
+  Updated: 2026-12-22T02:32:41Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/10ammini_prata_frente.png?v=1776432658
   Price: R$ 1.896,00 BRL
 - [Mini bag 10AM verde mangaba com alças removíveis](https://www.esthera.com.br/products/10am-mini-bag-verde-esthera): Explore a mini bag 10AM em couro verde, perfeita para eventos noturnos. Versátil, com alças removíveis, combina sofisticação e praticidade. Veja!
-  Updated: 2026-12-21T18:17:57Z
+  Updated: 2026-12-22T02:32:35Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -472,14 +486,14 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/cinto_crab_caramelo_frente.png?v=1754602690
   Price: R$ 490,00 BRL
 - [10AM maxi bag verde | Esthera](https://www.esthera.com.br/products/10am-maxi-bag-verde-esthera): Explore a maxi bag 10AM verde com design clean, alça integrada e fechamento seguro. Ideal para elegância e praticidade diária. Acesse o site!
-  Updated: 2026-12-18T19:05:10Z
+  Updated: 2026-12-22T02:32:36Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/10pmmaxi_verde_frente_2.png?v=1776432761
   Price: R$ 1.490,00 BRL
 - [10AM maxi bag marrom | Esthera](https://www.esthera.com.br/products/10am-maxi-bag-marrom): Descubra a maxi bag 10AM marrom em couro legítimo, design sofisticado e alça integrada para conforto e segurança no dia a dia. Acesse o site e veja!
-  Updated: 2026-12-18T19:05:08Z
+  Updated: 2026-12-22T02:32:41Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -612,7 +626,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/9pm_preto_frente_05.webp?v=1776432991
   Price: R$ 1.650,00 BRL
 - [Bolsa de Mão e Ombro Camurça Rosa em Couro | Esthera](https://www.esthera.com.br/products/9pm-shoulder-bag-camurca-rosa): Bolsa de ombro 9PM camurça rosa em couro bovino, com detalhes de metal feitos em liga metálica. Fechamento com imã e alça extra longa para mais versatilidade.
-  Updated: 2026-12-18T19:05:10Z
+  Updated: 2026-12-27T02:38:25Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -798,7 +812,7 @@
     Availability: Available
     Price: R$ 360,00 BRL
 - [Cinto de Couro 2 em 1 Marrom e Azul Marinho | Esthera](https://www.esthera.com.br/products/12am-reversible-belt-20mm-marrom-e-azul-marinho-g): Cinto Esthera Marrom e Azul marinho  em couro natural: acessório de luxo com fivela exclusiva e acabamento impecável para um visual refinado.
-  Updated: 2026-12-21T18:17:58Z
+  Updated: 2026-12-24T02:37:48Z
   Vendor: Esthera Brasil
   Product Type: Cintos
   Availability: Available
@@ -870,7 +884,7 @@
     Availability: Available
     Price: R$ 390,00 BRL
 - [Cube gold-buckle belt marrom 35mm  | Esthera](https://www.esthera.com.br/products/cube-gold-buckle-belt-marrom-35mm-pp): Cinto de couro, com estrutura com enchimento. Finalizado com nossa nova fivela cube em liga metálica.
-  Updated: 2026-12-18T19:05:11Z
+  Updated: 2026-12-25T02:38:47Z
   Vendor: Esthera Brasil
   Product Type: Cintos
   Availability: Available
@@ -1030,28 +1044,28 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/passportholder_verde_azul_frente.webp?v=1776433990
   Price: R$ 390,00 BRL
 - [Porta-Passaporte Marrom e Laranja em Couro | Esthera](https://www.esthera.com.br/products/passport-holder-marrom-laranja): Porta-passaporte bicolor em couro legítimo Marrom e Laranja com alça de mão. Proteja seu passaporte e documentos de viagem com elegância e praticidade.
-  Updated: 2026-12-18T19:05:10Z
+  Updated: 2026-12-23T11:29:25Z
   Vendor: Esthera Brasil
   Product Type: Carteira
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/passportholder_laranja_marrom_frente.webp?v=1776433997
   Price: R$ 390,00 BRL
 - [Porta-canetas em Couro Marrom de Luxo | Esthera](https://www.esthera.com.br/products/pen-case-marrom): Estojo marrom em couro legítimo com forro 100% poliéster. Fechamento por zíper metálico.Pin ícone da Esthera em liga metálica.
-  Updated: 2026-12-18T19:05:11Z
+  Updated: 2026-12-29T02:38:21Z
   Vendor: Esthera Brasil
   Product Type: Acessório
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/pencase_cafe_frente.webp?v=1776434003
   Price: R$ 240,00 BRL
 - [Estojo de Couro Laranja Pen Case | Esthera](https://www.esthera.com.br/products/pen-case-laranja): Porta-canetas de couro laranja com acabamento de alto padrão e pin metálico exclusivo. Mantenha seus instrumentos de escrita organizados com sofisticação.
-  Updated: 2026-12-18T19:05:11Z
+  Updated: 2026-12-29T02:38:23Z
   Vendor: Esthera Brasil
   Product Type: Acessório
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/pencase_laranja_frente.webp?v=1776434019
   Price: R$ 240,00 BRL
 - [Porta-canetas em Couro Verde de Luxo | Esthera](https://www.esthera.com.br/products/pen-case-verde): Estojo verde em couro legítimo com forro 100% poliéster. Fechamento por zíper metálico.Pin ícone da Esthera em liga metálica.
-  Updated: 2026-12-18T19:05:09Z
+  Updated: 2026-12-29T02:38:16Z
   Vendor: Esthera Brasil
   Product Type: Acessório
   Availability: Available
@@ -1135,7 +1149,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/7pm_preto.webp?v=1776352975
   Price: R$ 2.180,00 BRL
 - [Bolsa 7PM Bag de Couro Vinho Burgundy  | Esthera](https://www.esthera.com.br/products/7pm-bag-burgundy): Bolsa vinho burgundy versátil com alça de mão fixa e alça tiracolo removível. Use no ombro, na transversal ou na mão para compor looks de dia e noite.
-  Updated: 2026-12-21T18:17:57Z
+  Updated: 2026-12-24T02:33:37Z
   Vendor: Esthera Brasil | No Ordinary Bags
   Product Type: Bolsas
   Availability: Available
@@ -1212,7 +1226,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/9pm_maxi_suede_bag_burgundy_c1f1fda6-cd3c-4af1-958b-576094c928d8.webp?v=1787253499
   Price: R$ 2.480,00 BRL
 - [Handbag 7AM preta em couro de cordeiro e detalhe em metal](https://www.esthera.com.br/products/7am-bag-burgundy): Descubra a handbag 7AM preta em couro de cordeiro texturizado, com design espaçoso e detalhes em metal inox para o dia a dia com estilo. Confira já!
-  Updated: 2026-12-21T11:10:32Z
+  Updated: 2026-12-22T02:38:40Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -1373,7 +1387,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/lenco_jardim_modernista_13.webp?v=1785777022
   Price: R$ 320,00 BRL
 - [Lenço de Seda Natural 50 Jardim Modernista Rosa | Esthera](https://www.esthera.com.br/products/lenco-50-jardim-modernista-rosa): Lenço quadrado de seda rosa 50x50 com estampa inspirada no modernismo e formas orgânicas. Caimento fluido, desenho fluido e fidelidade de cor dos dois lados.
-  Updated: 2026-12-19T02:33:16Z
+  Updated: 2026-12-23T12:35:25Z
   Vendor: Esthera Brasil
   Product Type: Acessório
   Availability: Available
@@ -1436,21 +1450,21 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/twilly_horizonte_modernista_08.webp?v=1785526824
   Price: R$ 165,00 BRL
 - [Twilly de Seda Rosa Horizonte Modernista | Esthera](https://www.esthera.com.br/products/twilly-horizonte-modernista-rosa): Fita de seda natural rosa com impressão integrada frente e verso. Design autoral, toque sedoso e caimento leve para infinitas combinações de styling.
-  Updated: 2026-12-18T19:05:11Z
+  Updated: 2026-12-29T02:38:15Z
   Vendor: Esthera Brasil
   Product Type: Acessório
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/twilly_horizonte_modernista_03.webp?v=1785526754
   Price: R$ 165,00 BRL
 - [Twilly de Seda Verde Horizonte Modernista | Esthera](https://www.esthera.com.br/products/twilly-horizonte-modernista-verde): Twilly de seda pura verde com construção twill de excelente caimento. O detalhe refinado ideal para transformar suas produções diárias com elegância.
-  Updated: 2026-12-18T19:05:11Z
+  Updated: 2026-12-23T12:35:25Z
   Vendor: Esthera Brasil
   Product Type: Acessório
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/twilly_horizonte_modernista.webp?v=1785526714
   Price: R$ 165,00 BRL
 - [Handbag 7AM Marrom Claro em Couro Camurça | Esthera](https://www.esthera.com.br/products/7am-bag-camurca): Descubra a handbag 7AM marrom claro em couro camurça e detalhe em metal, com design espaçoso e detalhes para um dia a dia com estilo. Confira já!
-  Updated: 2026-12-21T02:38:58Z
+  Updated: 2026-12-22T02:38:45Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -1464,7 +1478,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/7am_bag_preto_02_c9101955-eccc-4d94-b323-011b7df68cfe.webp?v=1788284260
   Price: R$ 2.940,00 BRL
 - [Bolsa de Ombro Espaçosa 7AM Verde em Couro | Esthera](https://www.esthera.com.br/products/7am-bag-salvia): Bolsa grande em couro verde sálvia ideal para o trabalho e rotina. Corpo amplo flexível e bolsos organizadores para carregar tudo com segurança.
-  Updated: 2026-12-20T16:28:31Z
+  Updated: 2026-12-23T12:35:25Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -1499,14 +1513,14 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/GARRA1.webp?v=1787937611
   Price: R$ 150,00 BRL
 - [Porta Cartões Slim Verde em Couro Legítimo | Esthera](https://www.esthera.com.br/products/leaf-card-holder-verde): Porta cartões verde em couro liso com recortes orgânicos inspirados em folhas. Possui 6 divisórias para organizar cartões e documentos com leveza e estilo.
-  Updated: 2026-12-19T02:33:12Z
+  Updated: 2026-12-23T11:29:25Z
   Vendor: Esthera Brasil
   Product Type: Carteira
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/laf_card_holder_green_01_d6a326ca-30df-40c3-b0eb-046db1f1ffeb.webp?v=1788528265
   Price: R$ 260,00 BRL
 - [Porta Cartões Marrom com Design de Folha | Esthera](https://www.esthera.com.br/products/leaf-card-holder-marrom): Porta cartões de couro liso marrom com sobreposição de recortes que cria identidade estética. Leve, funcional e ideal para manter seus cartões em ordem.
-  Updated: 2026-12-18T19:05:07Z
+  Updated: 2026-12-29T02:38:13Z
   Vendor: Esthera Brasil
   Product Type: Carteira
   Availability: Available
@@ -1520,7 +1534,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/waves_card_holder_brown_01_b5391c33-5a4e-4859-a869-32a842794d6d.webp?v=1788528435
   Price: R$ 260,00 BRL
 - [Porta Cartões Azul com Recortes de Ondas | Esthera](https://www.esthera.com.br/products/waves-card-holder-azul): Porta cartões slim em couro legítimo azul. Design autoral compacto que organiza seus pertences essenciais com profundidade visual e acesso prático.
-  Updated: 2026-12-18T19:05:07Z
+  Updated: 2026-12-29T02:38:17Z
   Vendor: Esthera Brasil
   Product Type: Carteira
   Availability: Available
@@ -1562,14 +1576,14 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/ampm_zip_case_burgundy_d12eb8f8-3418-4617-a0ab-adc50bf9198b.webp?v=1788285189
   Price: R$ 490,00 BRL
 - [Capa Slim para Laptop em Couro Verde Sálvia | Esthera](https://www.esthera.com.br/products/ampm-lap-top-cover-salvia): Capa para notebook confeccionada em couro, com estrutura slim e acabamento preciso. Possui fechamento por aba com ímã invisível, garantindo segurança no uso sem interferir no design limpo da peça.
-  Updated: 2026-12-18T19:05:12Z
+  Updated: 2026-12-23T12:35:25Z
   Vendor: Esthera Brasil
   Product Type: Carteira
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/ampm_laptop_cover_sage_green_7281faf6-b7d5-4fa2-973f-ddd655406acf.webp?v=1788285302
   Price: R$ 780,00 BRL
 - [AMPM lap top cover burgundy | Esthera](https://www.esthera.com.br/products/ampm-lap-top-cover-burgundy): Proteja seu notebook até 16" slim com o AMPM Lap Top Cover Burgundy da Esthera. Feito em couro, tem estrutura slim, ímã invisível e recorte ampulheta.
-  Updated: 2026-12-18T19:05:10Z
+  Updated: 2026-12-22T16:53:36Z
   Vendor: Esthera Brasil
   Product Type: Carteira
   Availability: Available
@@ -1618,14 +1632,14 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/modular_wallet_light_pink_4b49faa2-1dbd-4d64-b8c5-9e5deb41ae6c.webp?v=1788285579
   Price: R$ 390,00 BRL
 - [Bolsa Pouch Marrom em Camurça e Couro | Esthera](https://www.esthera.com.br/products/esthera-pouch-camurca-copy): Bolsa pouch camurça e couro macio marrom com base ergonômica que se ajusta ao corpo. Abertura deslizante prática, forro 100% algodão e alça longa ajustável.
-  Updated: 2026-12-18T19:05:11Z
+  Updated: 2026-12-26T01:44:51Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/estherapouch_caramelo_frente_d48a37f9-80b7-4ad6-bb22-2f403d37b6d6.webp?v=1788873748
   Price: R$ 1.490,00 BRL
 - [Bolsa Baguette Verde 07:07PM em Couro Liso | Esthera](https://www.esthera.com.br/products/07-07pm-baguette-bag-verde): Bolsa baguette verde com alças avulsas. Garanta sofisticação no dia a dia com acabamento premium de alta durabilidade e metais em ouro escovado.
-  Updated: 2026-12-18T19:05:10Z
+  Updated: 2026-12-29T14:40:12Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -1639,21 +1653,21 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/4pm_mini_dark_green.webp?v=1788888204
   Price: R$ 2.580,00 BRL
 - [Bolsa Pouch Verde em Couro Legítimo | Esthera](https://www.esthera.com.br/products/esthera-pouch-verde): Bolsa Pouch verde Esthera em couro legítimo com forro 100% algodão. Adapte o visual sofisticado com alça longa tiracolo e abertura deslizante prática.
-  Updated: 2026-12-21T02:38:59Z
+  Updated: 2026-12-22T02:38:45Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/pouch_bag_dark_green_02.webp?v=1788889615
   Price: R$ 1.490,00 BRL
 - [Bolsa de Ombro Feminina Marrom Espaçosa 6PM | Esthera](https://www.esthera.com.br/products/6pm-shoulder-bag-marrom): Bolsa de ombro grande marrom em couro legítimo com alça de transpasse e ótimo volume. Modelo versátil para carregar na mão, ombro ou como tiracolo.
-  Updated: 2026-12-18T19:05:11Z
+  Updated: 2026-12-28T21:37:16Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/6pm_coffee.webp?v=1788889971
   Price: R$ 2.990,00 BRL
 - [Bolsa de Ombro Feminina Preta Espaçosa 6PM | Esthera](https://www.esthera.com.br/products/6pm-shoulder-bag-preto): Bolsa de ombro grande preta em couro legítimo com alça de transpasse e ótimo volume. Modelo versátil para carregar na mão, ombro ou como tiracolo.
-  Updated: 2026-12-21T18:17:57Z
+  Updated: 2026-12-29T10:51:27Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -1667,7 +1681,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/Leaf_Clutch_1.webp?v=1788892635
   Price: R$ 2.580,00 BRL
 - [Bolsa Tiracolo e Mão Verde em Couro Leaf Clutch | Esthera](https://www.esthera.com.br/products/leaf-clutch-verde): Bolsa clutch verde em couro legítimo texturizado com alça de corrente metálica. Detalhes em metal dourado de folha e fecho magnético prático.
-  Updated: 2026-12-18T19:05:13Z
+  Updated: 2026-12-29T09:30:07Z
   Vendor: Esthera Brasil
   Product Type: Bolsas
   Availability: Available
@@ -1827,7 +1841,7 @@
     Availability: Available
     Price: R$ 390,00 BRL
 - [Signature belt preto e dourado | Esthera](https://www.esthera.com.br/products/signature-belt-preto-e-dourado): Destaque a cintura com o Signature Belt Preto e Dourado Esthera. Ícone circular em liga metálica, estrutura levemente encorpada e fecho clássico. Veja!
-  Updated: 2026-12-18T19:05:12Z
+  Updated: 2026-12-25T02:38:46Z
   Vendor: Esthera Brasil
   Product Type: Cintos
   Availability: Available
@@ -1844,66 +1858,84 @@
   - [preto e dourado / G](https://www.esthera.com.br/products/signature-belt-preto-e-dourado?variant=49164277547230)
     Availability: Available
     Price: R$ 495,00 BRL
-[List Continued](https://www.esthera.com.br/a/llms-agent/llms.txt?shop=esthera-brasil.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MzY3MTgwNTA5NDA2LCJsYXN0X3ZhbHVlIjoiOTM2NzE4MDUwOTQwNiJ9)
+- [Signature belt sage green e dourado | Esthera](https://www.esthera.com.br/products/signature-belt-sage-green-e-dourado): Destaque a cintura com o Signature Belt Sage Green e Dourado Esthera. Ícone circular em liga metálica, estrutura levemente encorpada e fecho clássico. Veja!
+  Updated: 2026-12-18T19:05:12Z
+  Vendor: Esthera Brasil
+  Product Type: Cintos
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0695/8828/7710/files/Signature_Belt_sage_green_dourado_4_9e7123b3-77ea-466b-b98c-e1dba5491485.webp?v=1791899674
+  - [sage green e dourado / PP](https://www.esthera.com.br/products/signature-belt-sage-green-e-dourado?variant=49164282626270)
+    Availability: Available
+    Price: R$ 495,00 BRL
+  - [sage green e dourado / P](https://www.esthera.com.br/products/signature-belt-sage-green-e-dourado?variant=49164284461278)
+    Availability: Available
+    Price: R$ 495,00 BRL
+  - [sage green e dourado / M](https://www.esthera.com.br/products/signature-belt-sage-green-e-dourado?variant=49164284494046)
+    Availability: Available
+    Price: R$ 495,00 BRL
+  - [sage green e dourado / G](https://www.esthera.com.br/products/signature-belt-sage-green-e-dourado?variant=49164284526814)
+    Availability: Available
+    Price: R$ 495,00 BRL
+[List Continued](https://www.esthera.com.br/a/llms-agent/llms.txt?shop=esthera-brasil.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5MzY3MTk2MTA2OTc0LCJsYXN0X3ZhbHVlIjoiOTM2NzE5NjEwNjk3NCJ9)
 
 ## Collections
 
 - [Acessórios](https://www.esthera.com.br/collections/acessorios): Descubra cintos reversíveis e carteiras exclusivas com design moderno. Ideal para quem busca estilo e funcionalidade em acessórios de moda.
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 188
 - [Bolsas de ombro](https://www.esthera.com.br/collections/bolsas-de-ombro): Descubra a fusão perfeita de qualidade, pesquisa e criatividade. Conheça as nossas bolsas de ombro que são declarações de individualidade. Acesse!
-  Updated: 2026-12-21T05:04:33Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 100
 - [Bolsas transversais](https://www.esthera.com.br/collections/bolsas-transversais): Pesquisa e criatividade são basilares das nossas bolsas transversais. Feitas com material de alta qualidade, os acessórios são únicos. Descubra!
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 73
 - [Novidades em bolsas, carteiras, cintos e mais](https://www.esthera.com.br/collections/novidades-esthera): Descubra a coleção exclusiva de bolsas Esthera. Encontre modelos versáteis e elegantes para todas as ocasiões, com qualidade premium. Confira!
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 125
 - [Bolsas](https://www.esthera.com.br/collections/bolsas): Conheça as bolsas Esthera em diferentes modelos e materiais, pensadas para unir praticidade, conforto e elegância no dia a dia. Venha conferir!
-  Updated: 2026-12-20T12:19:06Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 128
 - [Bolsas de mão](https://www.esthera.com.br/collections/bolsas-de-mao): Com foco na qualidade e inovação, as bolsas de mão femininas são declarações de individualidade. Descubra nossos modelos luxuosos!
-  Updated: 2026-12-21T05:04:36Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 66
 - [Bolsas de viagens](https://www.esthera.com.br/collections/bolsas-de-viagem): Descubra bolsas de viagem resistentes, elegantes e práticas, ideais para qualquer tipo de viagem e para manter seus pertences organizados. Confira!
-  Updated: 2026-12-20T12:19:06Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 11
 - [AM/PM Collection: Bolsas para o dia e a noite](https://www.esthera.com.br/collections/am-pm): Descubra nossa coleção exclusiva de bolsas: modelos como handbag e shoulder bag em cores vibrantes e design sofisticado. Veja as melhores ofertas!
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 171
 - [Crab Collection: bolsas tiracolo e transversal](https://www.esthera.com.br/collections/crab-collection): Explore a Crab Collection com bolsas tiracolo e transversal em couro e ráfia. Design sofisticado para o dia a dia e eventos especiais. Descubra!
   Updated: 2026-12-21T12:15:05Z
   Total Products: 40
 - [PROMOCIONAIS](https://www.esthera.com.br/collections/nao-promocionais): Descubra a coleção exclusiva de bolsas e acessórios em promoção na Esthera. Aproveite ofertas especiais e encontre o estilo perfeito para você. Veja!
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 329
 - [Cintos](https://www.esthera.com.br/collections/cintos): Explore nossa coleção exclusiva de cintos reversíveis e tradicionais com design elegante em diversas cores e fivelas. Confira agora!
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 77
 - [Carteiras de couro](https://www.esthera.com.br/collections/carteira): Mantenha seus cartões e documentos organizados com as carteiras em couro da Esthera. Design autoral, cores elegantes e acabamento premium. Confira!
-  Updated: 2026-12-19T05:04:32Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 31
 - [Todos os produtos Esthera: bolsas, cintos e mais](https://www.esthera.com.br/collections/todos-os-produtos-1): Descubra todos os produtos Esthera: bolsas, cintos, bonés e acessórios. Qualidade e design superior em cada peça da nossa coleção completa.
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 406
 - [Bolsas Promocionais](https://www.esthera.com.br/collections/bolsas-promocionais): Descubra nossa coleção de bolsas promocionais com variedade de cores e estilos para todos os gostos. Aproveite preços especiais e renove seu visual!
-  Updated: 2026-12-20T12:19:06Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 92
 - [Casa](https://www.esthera.com.br/collections/casa): Confira mantas elegantes e velas aromáticas premium para transformar o ambiente da sua casa com estilo e aconchego. Acesse o site e descubra!
   Updated: 2026-12-16T16:54:33Z
   Total Products: 9
 - [Podem entrar na Wishlist](https://www.esthera.com.br/collections/podem-entrar-na-wishlist): Coleção para definir quais produtos podem aceitar o cupom de Wishlist
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 149
 - [AVADA - Best Sellers](https://www.esthera.com.br/collections/avada-best-sellers)
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 331
 - [Coleção 003](https://www.esthera.com.br/collections/colecao-003): Esthera Coleção 003 - verão 26
-  Updated: 2026-12-19T12:23:23Z
+  Updated: 2026-12-27T12:23:38Z
   Total Products: 24
 - [GIFT](https://www.esthera.com.br/collections/gift): Descubra a coleção GIFT com bolsas, velas e itens exclusivos, aproveitando descontos especiais para presentear com estilo e sofisticação. Confira!
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 244
 - [Bonés](https://www.esthera.com.br/collections/bones): Descubra a coleção de bonés em 100% algodão com bordados detalhados e cores exclusivas, ideais para compor looks casuais com conforto e estilo!
   Updated: 2026-12-16T16:54:33Z
@@ -1912,43 +1944,43 @@
   Updated: 2026-12-16T16:54:34Z
   Total Products: 6
 - [Outlet](https://www.esthera.com.br/collections/outlet): Garanta bolsas de luxo no OUTLET da Esthera. Peças selecionadas em couro bovino e canvas com acabamento impecável e condições exclusivas. Confira!
-  Updated: 2026-12-21T05:04:42Z
+  Updated: 2026-12-29T05:04:50Z
   Total Products: 29
 - [Presentes](https://www.esthera.com.br/collections/presentes): Surpreenda com a seleção de produtos presenteáveis Esthera. Cintos, lenços, carteiras e alças em design autoral,  em couro e 100% brasileiro . Encontre o presente ideal!
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 70
 - [Verão 26](https://www.esthera.com.br/collections/verao-26): Explore o Verão 26 Esthera: a essência do frescor e da elegância. Descubra acessórios exclusivos feitos para brilhar sob o sol com máximo estilo e luxo.
-  Updated: 2026-12-18T12:22:41Z
+  Updated: 2026-12-27T12:23:38Z
   Total Products: 32
 - [Presentes](https://www.esthera.com.br/collections/gifts): Guia de Presentes Esthera: Escolha entre bolsas e acessórios de luxo para surpreender quem você ama. Peças atemporais que celebram momentos especiais.
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 110
 - [Festa](https://www.esthera.com.br/collections/festa): Coleção Festa Esthera: Elegância e brilho para seus momentos especiais. Descubra bolsas e acessórios sofisticados, perfeitos para casamentos e eventos.
   Updated: 2026-12-19T12:23:23Z
   Total Products: 16
 - [Viagem](https://www.esthera.com.br/collections/viagem): Na Esthera, sua viagem ganha estilo com nossa linha de acessórios em couro premium. Bolsas resistentes e sofisticadas para quem não abre mão do luxo ao viajar.
-  Updated: 2026-12-20T12:19:06Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 14
 - [Verão](https://www.esthera.com.br/collections/verao): Na Esthera, a moda Verão ganha vida com acessórios de luxo. Encontre bolsas em couro legítimo e nylon premium que unem praticidade e elegância. Confira agora!
   Updated: 2026-12-16T16:54:34Z
   Total Products: 11
 - [Gift Guide: Viajante](https://www.esthera.com.br/collections/gift-guide-viajante)
-  Updated: 2026-12-20T12:19:06Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 22
 - [Coleção 004](https://www.esthera.com.br/collections/colecao-004)
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-27T12:23:38Z
   Total Products: 109
 - [Best Sellers](https://www.esthera.com.br/collections/best-seller): As Bolsas mais queridas e vendidas na Esthera ! Conheça nossa coleção de Best Sellers e garanta a sua !
-  Updated: 2026-12-20T12:19:06Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 24
 - [Inverno 26](https://www.esthera.com.br/collections/inverno-26): Na Esthera, o Inverno 2026 chega com acessórios de luxo que unem conforto e elegância. Explore bolsas em couro legítimo com design autoral. Garanta a sua!
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-27T12:23:38Z
   Total Products: 136
 - [Esthera com Cristais Swarovski®](https://www.esthera.com.br/collections/esthera-cristais-swarovski): Esthera com Cristais Swarovski. Conjunto premium em tom rose com aplicação de cristais. Inclui bolsas e acessório com acabamento brilhante e elegante.
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 21
 - [Gift Guide dia das Mães](https://www.esthera.com.br/collections/gift-guide-dia-das-maes): Esthera Gift guide dia das mães com curadoria exclusiva de bolsas e acessórios. Encontre o presente ideal em couro legítimo com design sofisticado e atemporal.
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-27T12:23:38Z
   Total Products: 55
 - [In Motion](https://www.esthera.com.br/collections/in-motion): Na Esthera, a coleção In Motion traz bolsas de nylon com estética moderna e toque de luxo. Design versátil para acompanhar seu ritmo com elegância e conforto total.
   Updated: 2026-12-16T16:54:34Z
@@ -1957,40 +1989,40 @@
   Updated: 2026-12-16T16:54:35Z
   Total Products: 12
 - [Bolsas de Camurça](https://www.esthera.com.br/collections/bolsas-de-camurca): Sinta o toque aveludado das Bolsas de Camurça da Esthera. Modelos em couro legítimo acamurçado com metais dourados escovados e acabamento impecável.
-  Updated: 2026-12-19T12:23:23Z
+  Updated: 2026-12-27T12:23:38Z
   Total Products: 15
 - [Bolsas de Canva](https://www.esthera.com.br/collections/bolsas-de-camurca-copy)
   Updated: 2026-12-16T16:54:35Z
   Total Products: 3
 - [Bolsas de trabalho](https://www.esthera.com.br/collections/bolsas-de-trabalho): Encontre bolsas femininas para trabalho e notebook em couro legítimo na Esthera. Modelos executivos, maxi bags e mochilas elegantes para o escritório.
-  Updated: 2026-12-19T12:23:23Z
+  Updated: 2026-12-27T12:23:38Z
   Total Products: 49
 - [Bolsas de festa](https://www.esthera.com.br/collections/bolsas-de-festas): Descubra a coleção de bolsas de festa e clutches em couro legítimo da Esthera. Peças compactas em couro e camurça com design exclusivo para momentos especiais.
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 39
 - [Espectro do Amor](https://www.esthera.com.br/collections/dia-dos-namorados-esthera): Dia dos Namorados O amor não tem uma cor só. Tem tons. Cada um com uma temperatura, uma intensidade, um momento.Vermelho acelera, rosa acolhe. Um chega sem avisar, o outro fica sem pedir. Entre os dois existe um espectro inteiro e toda relação real vive nessa mistura.Qual a cor do seu amor?
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-27T12:23:38Z
   Total Products: 58
 - [Bolsas de Couro](https://www.esthera.com.br/collections/bolsa-de-couro): Conheça a coleção de bolsas de couro da Esthera. Modelos com curadoria autoral, alta durabilidade, costura reforçada e acabamento artesanal.
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 197
 - [Bolsas Pouch](https://www.esthera.com.br/collections/bolsa-pouch): Descubra as bolsas pouch da esthera: design inteligente com base ergonômica que se adapta ao corpo, abertura deslizante prática e forro 100% algodão. Veja!
-  Updated: 2026-12-19T12:23:23Z
+  Updated: 2026-12-26T12:15:31Z
   Total Products: 11
 - [Porta celular](https://www.esthera.com.br/collections/porta-celular)
   Updated: 2026-12-16T16:54:35Z
   Total Products: 9
 - [Bolsas Clutch](https://www.esthera.com.br/collections/bolsa-clutch): Eleve seu visual com as Bolsas Clutch da Esthera. Modelos sofisticados com design autoral, fechamento prático, alça removível e acabamento impecável.
-  Updated: 2026-12-18T12:22:41Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 20
 - [Mochila Esthera](https://www.esthera.com.br/collections/mochila-esthera)
-  Updated: 2026-12-18T12:22:41Z
+  Updated: 2026-12-27T12:23:38Z
   Total Products: 5
 - [Cinto 2 em 1](https://www.esthera.com.br/collections/cinto-2-em-1)
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 16
 - [Porta Passaporte](https://www.esthera.com.br/collections/porta-passaporte)
-  Updated: 2026-12-16T16:54:35Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 7
 - [Lenços Esthera](https://www.esthera.com.br/collections/lencos-esthera)
   Updated: 2026-12-16T16:54:35Z
@@ -2008,25 +2040,25 @@
   Updated: 2026-12-16T16:54:36Z
   Total Products: 3
 - [Gift Guide - Dia dos Namorados](https://www.esthera.com.br/collections/gift-guide-dia-dos-namorados)
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 47
 - [NÃO MEXER!!](https://www.esthera.com.br/collections/nao-mexer)
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 420
 - [All Products](https://www.esthera.com.br/collections/all): Explore o catálogo de todos os produtos da Esthera. Encontre bolsas e acessórios de luxo em couro ou nylon com design autoral, acabamento impecável e estilo.
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 429
 - [EG All Products - DO NOT EDIT](https://www.esthera.com.br/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu’elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 406
 - [Burgundy Esthera](https://www.esthera.com.br/collections/burgundy): Explore a coleção Burgundy da Esthera: bolsas, carteiras, cintos e porta-passaportes em couro legítimo com acabamento artesanal e tom vinho atemporal.
-  Updated: 2026-12-18T12:22:41Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 24
 - [Camurça Caramelo Esthera](https://www.esthera.com.br/collections/camurca-caramelo): Do look diurno ao jantar, aposte na linha Camurça Caramelo Esthera. Peças com design autoral, alças ajustáveis e caimento sofisticado. Confira!
   Updated: 2026-12-16T16:54:36Z
   Total Products: 8
 - [Molho Brasileiro](https://www.esthera.com.br/collections/molho-brasileiro): Seleção Esthera para vibrar com o Brasil na Copa do mundo 26
-  Updated: 2026-12-19T12:23:23Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 38
 - [ 30% OFF](https://www.esthera.com.br/collections/-30-off-new): Conheça a Esthera: bolsas de couro e acessórios femininos com design sofisticado e acabamento impecável com 30% Off. Eleve seu estilo a cada detalhe. Compre online!
   Updated: 2026-12-16T16:54:36Z
@@ -2041,22 +2073,22 @@
   Updated: 2026-12-16T16:54:36Z
   Total Products: 3
 - [Produtos fora de ](https://www.esthera.com.br/collections/produtos-em-)
-  Updated: 2026-12-21T14:25:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 336
 - [ - SELEÇÃO ESPECIAL](https://www.esthera.com.br/collections/-selecao-especial)
   Updated: 2026-12-16T16:54:37Z
   Total Products: 5
 - [Best Sellers (Cópia)](https://www.esthera.com.br/collections/best-sellers-copia): Best Sellers Esthera, não perca!
-  Updated: 2026-12-20T12:19:06Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 130
 - [Coleção 005](https://www.esthera.com.br/collections/colecao-005)
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 49
 - [Modernismo Brasileiro](https://www.esthera.com.br/collections/modernismo-brasileiro): Descubra a coleção Modernismo Brasileiro da Esthera. Bolsas tote em couro e ráfia e lenços de seda pura com estampas autorais inspiradas na arte nacional.
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 23
 - [Lenços, Twillys e mais](https://www.esthera.com.br/collections/lencos-twillys-e-mais): Transforme seu visual com os lenços e twillys em seda pura e cachecóis em lã. Design modernista e cores elegantes para personalizar o seu estilo. Confira!
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-24T12:25:47Z
   Total Products: 22
 - [Black Friday Esthera](https://www.esthera.com.br/collections/black-friday-esthera): Confira as ofertas de Black Friday em Bolsas Esthera: Shoulder Bags, Mochilas e acessórios em couro com até 50% OFF e frete grátis. Garanta a sua!
   Updated: 2026-12-18T12:22:41Z
@@ -2080,19 +2112,19 @@
   Updated: 2026-12-16T16:54:37Z
   Total Products: 0
 - [Halloween](https://www.esthera.com.br/collections/halloween): O Halloween da Esthera chegou! Descubra a seleção especial de bolsas pretas e acessórios elegantes a partir de  20% OFF. Escolha a sua online!
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 47
 - [GOLDEN STICKERS CLUB](https://www.esthera.com.br/collections/golden-stickers-club): Coleção exclusiva para os apaixonados em bolsa Esthera.
-  Updated: 2026-12-20T12:19:06Z
+  Updated: 2026-12-29T12:21:15Z
   Total Products: 80
 - [OUTLET Esthera](https://www.esthera.com.br/collections/new-outlet)
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-27T12:23:38Z
   Total Products: 35
 - [Summer Collection](https://www.esthera.com.br/collections/summer-collection-26-27)
-  Updated: 2026-12-21T12:15:05Z
+  Updated: 2026-12-26T12:15:31Z
   Total Products: 42
 - [Diamantes](https://www.esthera.com.br/collections/diamantes): Brilho atemporal na linha Diamantes Esthera. Joias com diamantes cultivados em laboratório, cravação em garras e design minimalista sofisticado.
-  Updated: 2026-12-16T16:54:38Z
+  Updated: 2026-12-22T14:55:26Z
   Total Products: 5
 - [ 40% OFF](https://www.esthera.com.br/collections/-40-off-new): Garanta até 40% OFF em bolsas femininas de couro na Esthera. Peças atemporais com descontos especiais por tempo limitado. Peça a sua antes que acabe!
   Updated: 2026-12-16T16:54:38Z
