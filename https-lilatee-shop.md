@@ -8,7 +8,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2025-11-11T17:29:16Z
 - Contact Email: info@lilatee.shop
-- Updated At: 2026-12-23T00:37:00.678Z
+- Updated At: 2026-12-30T00:39:16.499Z
 
 ## German description:
 
@@ -17,85 +17,85 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
 
 ## Products
 
-- [Spring Miracle: Blüten- und Malventee | LILATEE](https://lilatee.shop/products/spring-miracle-malventee): Blumiger, koffeinfreier Tee mit Orangenblüten, Malve, Damaszenerrose und Zitronenverbene. 10 Teebeutel, 70 g. Entdecke Spring Miracle.
-  Updated: 2026-12-22T18:10:55Z
+- [Blütentee mit Malve und Orangenblüten – Spring Miracle](https://lilatee.shop/products/spring-miracle-malventee): Spring Miracle: Koffeinfreier Tee mit Malve, Orangenblüte, Rose und Zitronenverbene. 10 Teebeutel, 70 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:36:57Z
   Vendor: LILATEE
   Product Type: Kräutertee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Spring_Miracle_LILA_TEE_Orangenblueten_Malvenblueten_Damaszenerrose_Produktverpackung_Frontansicht.jpg?v=1772548377
   Price: 12,99 € EUR
-- [Lady Moon: Fenchel-Kamille-Tee mit Quitte | LILATEE](https://lilatee.shop/products/lady-moon-kraeutertee-fenchel): Milder Kräutertee mit Quitte, Kamille, Fenchel und Apfel. Koffeinfrei, weich und leicht süßlich. Lady Moon mit 10 Teebeuteln und 100 g entdecken.
-  Updated: 2026-12-22T18:10:55Z
+- [Fenchel-Kamille-Tee mit Quitte – Lady Moon](https://lilatee.shop/products/lady-moon-kraeutertee-fenchel): Lady Moon: Milder, koffeinfreier Fenchel-Kamillen-Tee mit fruchtiger Quitte und Apfel. 10 Teebeutel, 100 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:36:59Z
   Vendor: LILATEE
   Product Type: Kräutertee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Lady_Moon_Lila_Tee_Quitte_Kamille_Fenchel_Frauen_Tee_Produktverpackung_Frontansicht.jpg?v=1772548380
   Price: 12,99 € EUR
-- [Peace: Apfel-Kardamom-Tee, koffeinfrei | LILATEE](https://lilatee.shop/products/peace-fruechtetee-kardamom): Milder Apfel, warme Kardamomwürze und die Süße von Steviablättern: Entdecke Peace, den koffeinfreien Früchtetee. 10 Teebeutel, 100 g.
-  Updated: 2026-12-22T18:10:53Z
+- [Apfeltee mit Kardamom, koffeinfrei – Peace](https://lilatee.shop/products/peace-fruechtetee-kardamom): Peace: Koffeinfreier Apfeltee mit Kardamom und der milden Süße von Steviablättern. 10 Teebeutel, 100 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:36:58Z
   Vendor: LILATEE
   Product Type: Früchtetee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Peace_Infusion_LILA_TEE_Apfel_Stevia_Kardamom_Produktverpackung_Frontansicht.jpg?v=1772548800
   Price: 13,99 € EUR
-- [Love Night: Schwarztee mit Pfirsich und Rose | LILATEE](https://lilatee.shop/products/love-night-tee-pfirsich-rose): Schwarztee mit weichem Pfirsichgeschmack und feiner Rosennote. Love Night enthält Koffein. 10 Teebeutel, 100 g. Jetzt bei LILATEE entdecken.
-  Updated: 2026-12-22T18:10:56Z
+- [Schwarzer Tee mit Pfirsich und Rose – Love Night](https://lilatee.shop/products/love-night-tee-pfirsich-rose): Love Night: Koffeinhaltiger Schwarztee mit saftigem Pfirsich und einer feinen Rosennote. 10 Teebeutel, 100 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:36:50Z
   Vendor: LILATEE
   Product Type: Schwarztee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Love_Night_LILA_TEE_Infusion_Schwarzer_Tee_Pfirsich_Rosenblueten_Produktverpackung_Frontansicht.jpg?v=1772548396
   Price: 11,99 € EUR
-- [Elysian Infusion: Schwarztee mit Minze und Carob | LILATEE](https://lilatee.shop/products/elysian-infusion-johannisbrot-minze-tee): Kräftiger Schwarztee trifft auf Minze, Johannisbrot und Apfel. Elysian Infusion enthält Koffein und schmeckt auch als Eistee. 10 Beutel, 100 g.
-  Updated: 2026-12-22T18:10:56Z
+- [Schwarztee mit Johannisbrot und Minze – Elysian](https://lilatee.shop/products/elysian-infusion-johannisbrot-minze-tee): Elysian Infusion: Koffeinhaltiger Schwarztee mit Minze, Johannisbrot und Apfel. 10 Teebeutel, 100 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:36:49Z
   Vendor: LILATEE
   Product Type: Schwarztee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Elysian_Infusion_LILA_TEE_Johannisbrot_Minze_Apfel_Schwarzer_Tee_Produktverpackung_Frontansicht.jpg?v=1772548370
   Price: 13,99 € EUR
-- [Green Menta: Minz-Zitronen-Tee, koffeinfrei | LILATEE](https://lilatee.shop/products/green-menta-minze-zitrone): Frische Minze, Zitrone und milder Apfel: Green Menta ist koffeinfrei und schmeckt warm oder als Eistee. 10 Teebeutel, 100 g. Jetzt entdecken.
-  Updated: 2026-12-22T18:10:55Z
+- [Minztee mit Zitrone und Apfel – Green Menta](https://lilatee.shop/products/green-menta-minze-zitrone): Green Menta: Frischer, koffeinfreier Minztee mit spritziger Zitrone und mildem Apfel. 10 Teebeutel, 100 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:37:01Z
   Vendor: LILATEE
   Product Type: Kräutertee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Green_Menta_LILA_TEE_Zitrone_Minze_Produktverpackung_Frontansicht.jpg?v=1772548387
   Price: 12,99 € EUR
-- [Creation: Früchtetee mit Hibiskus und Schwarztee | LILATEE](https://lilatee.shop/products/creation-hibiskustee-fruechte): Hibiskus, Kaki, Erdbeere, Ananas und Quitte treffen auf Schwarztee. Creation enthält Koffein und schmeckt auch als Eistee. 10 Teebeutel, 200 g.
-  Updated: 2026-12-22T18:10:55Z
+- [Hibiskus-Früchtetee mit schwarzem Tee – Creation](https://lilatee.shop/products/creation-hibiskustee-fruechte): Creation: Koffeinhaltiger Schwarztee mit Hibiskus, Erdbeere, Ananas, Quitte und Kaki. 10 Teebeutel, 200 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:36:51Z
   Vendor: LILATEE
   Product Type: Früchtetee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Creation_Tropical_Infusion_LILA_TEE_Hibiskus_Schwarzer_Tee_Produktverpackung_Frontansicht.jpg?v=1772548372
   Price: 13,99 € EUR
-- [Tee-Geschenkset mit 10 Sorten zum Probieren | LILATEE](https://lilatee.shop/products/lila-special-geschenk-hibiskus-tropischertee): Zehn LILATEE Sorten zum Kennenlernen oder Verschenken: von Kräutertee bis Safrantee. Mit und ohne Koffein. 10 Teebeutel, 107 g. Jetzt entdecken.
-  Updated: 2026-12-22T18:10:55Z
+- [Tee-Geschenkset mit 10 Sorten – Lila Special](https://lilatee.shop/products/lila-special-geschenk-hibiskus-tropischertee): LILATEE: Tee-Geschenkset mit 10 Sorten, inkl. Safrantee. Mit und ohne Koffein. 10 Teebeutel, 107 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:37:06Z
   Vendor: LILATEE
   Product Type: Tee-Geschenkset
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Lila_Special_-_10_Lila_Tee_Sorten_in_einem_Paket.jpg?v=1772548369
   Price: 12,99 € EUR
-- [Lemon Mix: Kräutertee mit Zitrone und Ingwer | LILATEE](https://lilatee.shop/products/lemon-mix-zitronen-ingwer-tee): Zitrone, Ingwer und Zitronengras für einen frischen, leicht würzigen Kräutertee. Lemon Mix ist koffeinfrei. 10 Teebeutel, 100 g. Jetzt entdecken.
-  Updated: 2026-12-22T18:10:57Z
+- [Ingwer-Zitronen-Tee mit Zitronengras – Lemon Mix](https://lilatee.shop/products/lemon-mix-zitronen-ingwer-tee): Lemon Mix: Koffeinfreier Kräutertee mit Zitrone, würzigem Ingwer und Zitronengras. 10 Teebeutel, 100 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:37:02Z
   Vendor: LILATEE
   Product Type: Kräutertee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Lemon_Mix_Infusion_LILA_TEE_Zitrone_Ingwer_Tee_Produktverpackung_Frontansicht.jpg?v=1772548383
   Price: 12,99 € EUR
-- [Paradise: Safrantee mit Damaszenerrose | LILATEE](https://lilatee.shop/products/paradis-infusion-safran-rose-apfel): Safran, Damaszenerrose und milder Apfel: Entdecke Paradise, einen koffeinfreien Tee mit floralem Aroma. Warm oder als Eistee. 10 Beutel, 100 g.
-  Updated: 2026-12-22T18:10:57Z
+- [Safrantee mit Damaszenerrose und Apfel – Paradise](https://lilatee.shop/products/paradis-infusion-safran-rose-apfel): Paradise: Koffeinfreier Safrantee mit blumiger Damaszenerrose und mildem Apfel. 10 Teebeutel, 100 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:37:03Z
   Vendor: LILATEE
   Product Type: Safran Tee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Paradis_Infusion_Lila_Tee_Damaszenerrose_Safran_Produktverpackung_Frontansicht.jpg?v=1772548805
   Price: 14,99 € EUR
-- [Golden Smile: Grüner Tee mit Birne und Rose | LILATEE](https://lilatee.shop/products/golden-smile-gruener-tee-birne-rose): Grüner Tee mit Birne, Rosenblüten und der Süße von Steviablättern. Golden Smile enthält Koffein. 10 Teebeutel, 100 g. Bei LILATEE entdecken.
-  Updated: 2026-12-22T18:10:56Z
+- [Grüner Tee mit Birne und Rosenblüten – Golden Smile](https://lilatee.shop/products/golden-smile-gruener-tee-birne-rose): Golden Smile: Koffeinhaltiger Grüntee mit Birne, Rose und Stevia. 10 Teebeutel, 100 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:37:07Z
   Vendor: LILATEE
   Product Type: Grüner Tee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/Golden_Smile_Lila_Tee_Gruener_Tee_Produktverpackung_Frontansicht.jpg?v=1772548390
   Price: 11,99 € EUR
-- [Royal: Safrantee mit Apfel und Kardamom | LILATEE](https://lilatee.shop/products/royal-safran-infusion-tee-safran): Safran, Apfel, Kardamom und Steviablätter: Royal ist ein koffeinfreier Tee mit fruchtiger Würze. Warm oder als Eistee genießen. 10 Beutel, 100 g.
-  Updated: 2026-12-22T18:10:55Z
+- [Safrantee mit Kardamom und Apfel – Royal](https://lilatee.shop/products/royal-safran-infusion-tee-safran): Royal: Koffeinfreier Safrantee mit würzigem Kardamom, mildem Apfel und Steviablättern. 10 Teebeutel, 100 g. In Deutschland aus iranischen Zutaten hergestellt.
+  Updated: 2026-12-29T00:37:07Z
   Vendor: LILATEE
   Product Type: Safran Tee
   Availability: Available
@@ -120,49 +120,49 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
     Availability: Available
     Price: 100,00 € EUR
 - [Deep Calm – Koffeinfreies Tee-Set für den Abend](https://lilatee.shop/products/deep-calm): Drei koffeinfreie Mischungen für den Abend. Entdecke milde Früchte, warme Gewürze und zarte Blüten in einer Tasse nach deinem Geschmack.
-  Updated: 2026-12-22T15:49:37Z
+  Updated: 2026-12-28T19:34:58Z
   Vendor: LILATEE
   Product Type: Früchtetee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/LilateeDeepCalmsTeaBundle.png?v=1793809328
   Price: 29,99 € EUR
 - [Natural Energy – Grüntee & Schwarztee im Set](https://lilatee.shop/products/natural-energy): Entdecke drei koffeinhaltige Tees im Set. Schwarztee mit Hibiskus, Grüntee mit Birne und Schwarztee mit Minze begleiten dich durch den Tag.
-  Updated: 2026-12-22T15:49:38Z
+  Updated: 2026-12-25T16:12:42Z
   Vendor: LILATEE
   Product Type: Grüner Tee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/LILATEENaturalEnergyTeaBundle_2_91092091-8f36-4d43-ae2e-6a856ca26042.png?v=1793809384
   Price: 32,99 € EUR
 - [Treasures – Tee-Geschenkset mit Safran und Rose](https://lilatee.shop/products/persian-treasures): Verschenke ein Stück iranischer Teekultur. Drei Teemischungen verbinden duftende Rosen, feinen Safran und würzige Kardamomnoten.
-  Updated: 2026-12-22T18:10:58Z
+  Updated: 2026-12-26T06:43:25Z
   Vendor: LILATEE
   Product Type: Safran Tee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/LilateePersianTreasuresTeaBundle.png?v=1793809562
   Price: 39,99 € EUR
 - [Golden Moments – Tee-Set mit Birne, Ingwer und Safran](https://lilatee.shop/products/golden-moments): Von Birne und Rose über Zitrus und Ingwer bis zu Safran und Damaszenerrose. Entdecke drei Teemischungen mit feinen Kontrasten.
-  Updated: 2026-12-22T15:49:39Z
+  Updated: 2026-12-25T16:12:42Z
   Vendor: LILATEE
   Product Type: Kräutertee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/GoldenMomentsTeaBundle.png?v=1793809639
   Price: 35,99 € EUR
 - [Pure Harmony – Koffeinfreies Tee-Set mit Minze und Zitrone](https://lilatee.shop/products/pure-harmony): Drei koffeinfreie Mischungen in einem Set. Genieße frische Minze, Zitrone mit Ingwer und feine Blütennoten für deine Teepause.
-  Updated: 2026-12-22T15:49:40Z
+  Updated: 2026-12-28T19:34:52Z
   Vendor: LILATEE
   Product Type: Früchtetee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/PureHarmonyTeaBundle_1.png?v=1793809703
   Price: 34,99 € EUR
 - [Royal Selection – Schwarztee und Safran im Tee-Set](https://lilatee.shop/products/royal-selection): Probiere Schwarztee mit Hibiskus oder Minze und eine koffeinfreie Mischung mit Safran und Kardamom. Drei Sorten zum Kennenlernen.
-  Updated: 2026-12-22T15:49:41Z
+  Updated: 2026-12-26T06:43:20Z
   Vendor: LILATEE
   Product Type: Safran Tee
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0996/8291/0540/files/LilateeRoyalSelectionTeaBundle.png?v=1793809867
   Price: 39,99 € EUR
 - [Lady’s Ritual – Drei koffeinfreie Teemischungen](https://lilatee.shop/products/lady-s-ritual): Nimm dir Zeit für eine Tasse Tee. Drei koffeinfreie Mischungen bringen Abwechslung in deine Pause, von Zitrone und Ingwer bis zu feinem Safran.
-  Updated: 2026-12-22T15:49:42Z
+  Updated: 2026-12-26T06:43:36Z
   Vendor: LILATEE
   Product Type: Kräutertee
   Availability: Available
@@ -172,19 +172,46 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
 ## Collections
 
 - [Gentle Dreams - Koffeinfreie Abendtees](https://lilatee.shop/collections/gentle-dreams-abendtee): Gentle Dreams von LILATEE vereint Lady Moon und Spring Miracle: koffeinfreie Abendtees mit Kräutern, Blüten und feinen Fruchtnoten.
-  Updated: 2026-12-22T12:26:35Z
+  Updated: 2026-12-29T12:26:46Z
   Total Products: 2
 - [Clear Focus - Tee für klare Pausen](https://lilatee.shop/collections/clear-focus-tee-klare-pausen): Clear Focus von LILATEE vereint Love Night, Golden Smile und Elysian Infusion: Schwarztee und Grüntee mit natürlichem Koffein.
-  Updated: 2026-12-19T12:29:56Z
+  Updated: 2026-12-26T12:15:51Z
   Total Products: 3
 - [Pure Energy - Erfrischungstees](https://lilatee.shop/collections/pure-energy-belebende-tees): Pure Energy von LILATEE vereint Creation, Green Menta und Lemon Mix: frische Kräutertee und Früchtetee Mischungen.
   Updated: 2026-12-22T12:26:35Z
   Total Products: 3
 - [Deep Calm - Tee für ruhige Momente](https://lilatee.shop/collections/deep-calm-entspannungstee): Deep Calm von LILATEE vereint Royal, Paradise und Peace: koffeinfreie Safran Tee und Früchtetee Mischungen für ruhige Teemomente.
-  Updated: 2026-12-19T12:29:56Z
+  Updated: 2026-12-26T12:15:51Z
   Total Products: 3
-- [LILATEE Tee-Geschenke](https://lilatee.shop/collections/lilatee-tee-geschenke): Entdecken Sie hochwertige Tee Geschenkideen von LILATEE: exklusives Tee Geschenkset, Safran Tee, Schwarztee und Früchtetee, inspiriert von iranischer Teekultur.
-  Updated: 2026-12-22T12:26:35Z
+- [LILATEE Tee-Geschenke](https://lilatee.shop/collections/lilatee-tee-geschenke): Zehn Teesorten in einer Geschenkbox oder eine einzelne Mischung mit Safran? Entdecke LILATEE Tee-Geschenke mit persischen Motiven und Poesie.
+  Updated: 2026-12-26T12:15:51Z
+  Total Products: 6
+- [Safrantee mit Kardamom oder Rose](https://lilatee.shop/collections/safran-tee): Royal mit Kardamom oder Paradise mit Damaszenerrose? Vergleiche zwei koffeinfreie Safrantees mit Apfel und finde deinen Favoriten.
+  Updated: 2026-12-26T12:15:51Z
+  Total Products: 2
+- [Koffeinfreier Tee](https://lilatee.shop/collections/koffeinfreier-tee): Sieben koffeinfreie Tees im Vergleich. Wähle zwischen mildem Apfel, Fenchel und Kamille, erfrischender Minze oder aromatischem Safran.
+  Updated: 2026-12-29T12:26:46Z
+  Total Products: 7
+- [Persische Teekultur](https://lilatee.shop/collections/persischer-tee): Entdecke persische Teekultur mit Safran, Kardamom und Rose. Finde Schwarztee, koffeinfreie Mischungen und eine Geschenkbox mit zehn Sorten.
+  Updated: 2026-12-26T12:15:51Z
+  Total Products: 5
+- [Kräutertee](https://lilatee.shop/collections/kraeutertee): Kräutertee mit Malve, Kamille, Minze oder Ingwer? Vergleiche vier koffeinfreie Mischungen von blumig und mild bis frisch und würzig.
+  Updated: 2026-12-29T12:26:46Z
+  Total Products: 4
+- [Früchtetee](https://lilatee.shop/collections/fruechtetee): Früchtetee mit Apfel, Safran oder Hibiskus entdecken. Vergleiche drei koffeinfreie Mischungen mit Creation, einem Früchtetee mit Schwarztee.
+  Updated: 2026-12-26T12:15:51Z
+  Total Products: 4
+- [Schwarzer Tee](https://lilatee.shop/collections/schwarzer-tee): Schwarzer Tee mit Pfirsich und Rose, Johannisbrot und Minze oder Hibiskus und Ananas. Drei koffeinhaltige Mischungen im Vergleich.
+  Updated: 2026-12-25T22:36:46Z
+  Total Products: 3
+- [Tee mit Rose](https://lilatee.shop/collections/tee-mit-rose): Vergleiche vier Tees mit Rose – mit Grüntee und Birne, mit Schwarztee und Pfirsich oder ohne Koffein mit Safran oder Orangenblüten.
+  Updated: 2026-12-29T12:26:46Z
+  Total Products: 4
+- [Tee mit Kardamom](https://lilatee.shop/collections/tee-mit-kardamom): Kardamomtee mit Apfel und Steviablättern in zwei Varianten. Entdecke Peace und Royal und erfahre, wie Safran den Geschmack verändert.
+  Updated: 2026-12-26T12:15:51Z
+  Total Products: 2
+- [Eistee selber machen](https://lilatee.shop/collections/eistee): Sechs Eistee-Rezepte mit Früchten, Minze und Safran. Mit Mengen für eine Kanne und Tipps für die Zubereitung von LILATEE auf Eis.
+  Updated: 2026-12-26T12:15:51Z
   Total Products: 6
 
 ## Blogs
@@ -280,11 +307,11 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
 - [Premium Tee Kollektion | LILATEE Kräutertee & Safrantee](https://lilatee.shop/pages/lila-tee-katalog-infusionen): LILATEE Katalog – Premium Infusion Tee im exklusiven Online Shop Der LILATEE Katalog vereint ausgewählte Infusion Tee Produkte in einem exklusiven ...
   Updated: 2026-06-12T15:34:22Z
 - [Über LILATEE | Deutsche Premium Teemarke inspiriert von der iranischen Teekultur](https://lilatee.shop/pages/ueber-lila-tee): LILATEE – Premium Teemarke aus Deutschland, inspiriert von der iranischen Teekultur LILATEE ist eine Premium Teemarke aus Deutschland, die von der ...
-  Updated: 2026-06-10T07:13:00Z
+  Updated: 2026-12-25T11:51:53Z
 - [LILATEE Tee Bundles | Premium Tee Sets mit Rabatt](https://lilatee.shop/pages/lilatee-bundles): 
   Updated: 2026-11-06T10:12:03Z
-- [FAQ & Knowledge Base](https://lilatee.shop/pages/faq-knowledge-base): FAQ & Knowledge Base Hier finden Sie die wichtigsten Antworten zu LILATEE, unseren Teekompositionen, Inhaltsstoffen, Koffein, Zubereitung und passe...
-  Updated: 2026-06-08T10:55:44Z
+- [FAQ & Knowledge Base](https://lilatee.shop/pages/faq-knowledge-base): Hier finden Sie die wichtigsten Antworten zu LILATEE, unseren Teekompositionen, Inhaltsstoffen, Koffein, Zubereitung und passenden Genussmomenten. ...
+  Updated: 2026-12-25T22:52:47Z
 - [b2bfirmen](https://lilatee.shop/pages/b2bfirmen): .lila-b2b{--ink:#38263e;--purple:#493251;--paper:#fcf9f5;--lilac:#eee5f0;--gold:#a3854d;--line:#d8ccd9;background:var(--paper);color:var(--ink);fon...
   Updated: 2026-10-02T08:23:53Z
 
@@ -293,11 +320,11 @@ LILATEE ist eine Premium Teemarke aus Deutschland, inspiriert von der Eleganz un
 - [Privacy Policy](https://lilatee.shop/policies/privacy-policy)
   Updated: 2026-12-22T16:16:51Z
 - [Shipping Policy](https://lilatee.shop/policies/shipping-policy)
-  Updated: 2026-11-05T13:52:41Z
+  Updated: 2026-12-25T23:51:45Z
 - [Refund Policy](https://lilatee.shop/policies/refund-policy)
-  Updated: 2026-12-22T16:17:15Z
+  Updated: 2026-12-25T21:32:18Z
 - [Terms of Service](https://lilatee.shop/policies/terms-of-service)
-  Updated: 2026-12-22T16:17:31Z
+  Updated: 2026-12-25T23:49:49Z
 - [Contact Information](https://lilatee.shop/policies/contact-information)
   Updated: 2026-12-22T16:16:21Z
 
