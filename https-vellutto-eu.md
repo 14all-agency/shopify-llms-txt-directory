@@ -193,7 +193,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
 - Contact Email: info@vellutto.eu
 - Contact Phone: +31631221023
 - Address: Torenlaan 5B, 1402 AT, Bussum
-- Updated At: 2026-12-22T00:44:43.041Z
+- Updated At: 2026-12-30T00:40:13.635Z
 
 ## Products
 
@@ -216,7 +216,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/gray-Wendougee-Data-S-High-End-Home-Espresso-Machine-for-Caf-Quality-Brewing_Vellutto.png?v=1777636745
     Price: €3,695.00 EUR
 - [Wendougee MILO Play | 64mm Single-Dose Espresso Grinder](https://vellutto.eu/products/wendougee-milo-play): Wendougee MILO Play single-dose grinder — 64mm burrs, 400W brushless motor, variable 200–1000 RPM, micron-precise. E-Bar app. EU/EEA shipping, Vellutto.
-  Updated: 2026-12-17T18:28:42Z
+  Updated: 2026-12-23T12:11:27Z
   Vendor: Wendougee
   Product Type: Coffee Grinder
   Availability: Available
@@ -412,12 +412,12 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/difluid-omix_coffee-analyzer_display.webp?v=1789817472
   Price: €2,490.00 EUR
 - [DiFluid R2 Extract Refractometer](https://vellutto.eu/products/difluid-r2-extract-refractometer): DiFluid R2 Extract Refractometer The DiFluid R2 Extract Refractometer is a precision digital tool designed for specialty coffee professionals and enthusiasts who demand accuracy in every brew. Measure extraction percentage instantly to achieve optimal taste, balance, and consistency in your espresso and filter coffee How it works: Place a single drop of cooled coffee on the optical surface. The R2 analyzes light refraction through a calibrated 2D CMOS sensor and dual temperature compensators, displaying extraction data within seconds. No guesswork—pure data-driven brewing. Why extraction matters: Under-extracted coffee tastes sour and thin. Over-extraction becomes bitter and harsh. The R2 reveals the exact extraction percentage, enabling you to dial in grind size, water temperature, and contact time with scientific precision. Features: Advanced 2D CMOS image sensor with micro-calibration layer ensures ±0.5% accuracy across temperature ranges. Dual temperature sensors compensate for sample variance. Sync with DiFluid Café app to log extractions, track trends, and correlate data with other DiFluid instruments for complete brew profiling. Built for precision espresso measurement and filter coffee analysis. Essential for baristas, roasters, and home enthusiasts pursuing café-quality consistency.
-  Updated: 2026-12-17T18:28:51Z
+  Updated: 2026-12-29T21:32:16Z
   Vendor: DiFluid
   Product Type: Refractometer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1035/1421/0634/files/difluid-r2-extract-refractometer.webp?v=1789996133
-  Price: €205.00 EUR
+  Price: €209.00 EUR
 - [DiFluid Coffee Roast Degree Meter A1](https://vellutto.eu/products/difluid-coffmeter-a1-coffee-roast-degree-meter-nir): Accurately measure coffee roast levels in 3 seconds with the DiFluid CoffMeter A1 NIR analyzer. Features dual sample tray and 2.8-inch IPS touchscreen.
   Updated: 2026-12-17T18:28:52Z
   Vendor: DiFluid
@@ -459,7 +459,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
     Availability: Available
     Price: €934.00 EUR
 - [DiFluid Water Activity Meter CoffMeter W1](https://vellutto.eu/products/difluid-coffmeter-w1-coffee-water-activity-meter): Measure coffee water activity in 2 minutes with the DiFluid CoffMeter W1. Features laboratory accuracy, Bluetooth app tracking, and auto-compensation.
-  Updated: 2026-12-17T18:28:55Z
+  Updated: 2026-12-24T11:03:35Z
   Vendor: DiFluid
   Product Type: Coffee Meter
   Availability: Available
@@ -534,10 +534,10 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
   Updated: 2026-12-17T07:59:42Z
   Total Products: 1
 - [Accessories & Tools](https://vellutto.eu/collections/accessories-tools): Shop espresso accessories and barista tools at Vellutto.eu, from tampers and milk pitchers to cleaning supplies, with fast, fully insured shipping across Europe
-  Updated: 2026-12-19T17:14:30Z
+  Updated: 2026-12-29T21:30:59Z
   Total Products: 16
 - [All Products](https://vellutto.eu/collections/all-products): Browse all products at Vellutto, premium Wendougee espresso machines to WPM grinders and El Rocio equipment and more, fully insured shipping across Europe.
-  Updated: 2026-12-19T17:14:30Z
+  Updated: 2026-12-29T21:30:59Z
   Total Products: 37
 - [Wendougee Espresso Machines & Grinders](https://vellutto.eu/collections/wendougee): Shop Wendougee espresso machines — dual boiler, gear pump, pressure profiling flow control & app control. DATA S, LITA, Sdragon. EU/EEA shipping | Vellutto
   Updated: 2026-12-17T07:59:43Z
@@ -567,7 +567,7 @@ Vellutto is a poor fit for some buyers, and it is worth saying so. Anyone lookin
   Updated: 2026-12-17T07:59:44Z
   Total Products: 7
 - [DiFluid](https://vellutto.eu/collections/difluid): The complete DiFluid lineup at Vellutto: R2 Extract, Microbalance Ti, Omni & more. Fully insured EU/EEA delivery, shipped within 2 days.
-  Updated: 2026-12-19T17:14:30Z
+  Updated: 2026-12-29T21:30:59Z
   Total Products: 11
 - [MillLab](https://vellutto.eu/collections/milllab)
   Updated: 2026-12-17T07:59:44Z
