@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2024-02-01T16:53:23Z
 - Contact Email: james.carlson@shopify.com
-- Updated At: 2026-12-23T00:59:33.198Z
+- Updated At: 2026-12-30T01:01:50.341Z
 
 ## Products
 
@@ -335,94 +335,122 @@
     Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/the-grove-quarter-zipouterwear-2242094.png?v=1781826553
     Price: $90.00 USD
 - [ATHLETE  BUTTON POLO](https://inlandgrove.com/products/athlete-zip-polo-copy): Button down Pique polo on a solid base with contrast White Caddy on left chest.
-  Updated: 2026-12-22T18:04:27Z
+  Updated: 2026-12-23T13:11:19Z
   Vendor: Qiandao
   Product Type: Polos
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_green_polo_to_revise._Make_a_clean_upright__full-shirt_flatlay_on_a_pure_white_background__centered_with_all_edges_visible_and_a_subtle_contact.png?v=1794547629
   - [Viridian Green / XS](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848616828962)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_green_polo_to_revise._Make_a_clean_upright__full-shirt_flatlay_on_a_pure_white_background__centered_with_all_edges_visible_and_a_subtle_contact.png?v=1794547629
     Price: $95.00 USD
   - [Viridian Green / S](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848616861730)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_green_polo_to_revise._Make_a_clean_upright__full-shirt_flatlay_on_a_pure_white_background__centered_with_all_edges_visible_and_a_subtle_contact.png?v=1794547629
     Price: $95.00 USD
   - [Viridian Green / M](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848616894498)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_green_polo_to_revise._Make_a_clean_upright__full-shirt_flatlay_on_a_pure_white_background__centered_with_all_edges_visible_and_a_subtle_contact.png?v=1794547629
     Price: $95.00 USD
   - [Viridian Green / L](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848616927266)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_green_polo_to_revise._Make_a_clean_upright__full-shirt_flatlay_on_a_pure_white_background__centered_with_all_edges_visible_and_a_subtle_contact.png?v=1794547629
     Price: $95.00 USD
   - [Viridian Green / XL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848616960034)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_green_polo_to_revise._Make_a_clean_upright__full-shirt_flatlay_on_a_pure_white_background__centered_with_all_edges_visible_and_a_subtle_contact.png?v=1794547629
     Price: $95.00 USD
   - [Viridian Green / XXL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848616992802)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_green_polo_to_revise._Make_a_clean_upright__full-shirt_flatlay_on_a_pure_white_background__centered_with_all_edges_visible_and_a_subtle_contact.png?v=1794547629
     Price: $95.00 USD
   - [Viridian Green / XXXL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848617025570)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_green_polo_to_revise._Make_a_clean_upright__full-shirt_flatlay_on_a_pure_white_background__centered_with_all_edges_visible_and_a_subtle_contact.png?v=1794547629
     Price: $95.00 USD
   - [BLACK / XS](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640323618)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_latest_flatlay_to_correct._Restore_the_polo_fabric_to_the_deep_black_shown_in_Image_2__and_change_the_bear_embroidery_to_the_same_warm_light_go.png?v=1794547630
     Price: $95.00 USD
   - [BLACK / S](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640356386)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_latest_flatlay_to_correct._Restore_the_polo_fabric_to_the_deep_black_shown_in_Image_2__and_change_the_bear_embroidery_to_the_same_warm_light_go.png?v=1794547630
     Price: $95.00 USD
   - [BLACK / M](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640389154)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_latest_flatlay_to_correct._Restore_the_polo_fabric_to_the_deep_black_shown_in_Image_2__and_change_the_bear_embroidery_to_the_same_warm_light_go.png?v=1794547630
     Price: $95.00 USD
   - [BLACK / L](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640421922)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_latest_flatlay_to_correct._Restore_the_polo_fabric_to_the_deep_black_shown_in_Image_2__and_change_the_bear_embroidery_to_the_same_warm_light_go.png?v=1794547630
     Price: $95.00 USD
   - [BLACK / XL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640454690)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_latest_flatlay_to_correct._Restore_the_polo_fabric_to_the_deep_black_shown_in_Image_2__and_change_the_bear_embroidery_to_the_same_warm_light_go.png?v=1794547630
     Price: $95.00 USD
   - [BLACK / XXL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640487458)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_latest_flatlay_to_correct._Restore_the_polo_fabric_to_the_deep_black_shown_in_Image_2__and_change_the_bear_embroidery_to_the_same_warm_light_go.png?v=1794547630
     Price: $95.00 USD
   - [BLACK / XXXL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640520226)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_latest_flatlay_to_correct._Restore_the_polo_fabric_to_the_deep_black_shown_in_Image_2__and_change_the_bear_embroidery_to_the_same_warm_light_go.png?v=1794547630
     Price: $95.00 USD
   - [Bone / XS](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640552994)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_current_red_polo_flatlay_to_edit._Change_the_shirt_fabric_from_red_to_the_light_warm_ivory_cream_color_shown_in_Image_2__keeping_the_collar__sl.png?v=1794547628
     Price: $95.00 USD
   - [Bone / S](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640585762)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_current_red_polo_flatlay_to_edit._Change_the_shirt_fabric_from_red_to_the_light_warm_ivory_cream_color_shown_in_Image_2__keeping_the_collar__sl.png?v=1794547628
     Price: $95.00 USD
   - [Bone / M](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640618530)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_current_red_polo_flatlay_to_edit._Change_the_shirt_fabric_from_red_to_the_light_warm_ivory_cream_color_shown_in_Image_2__keeping_the_collar__sl.png?v=1794547628
     Price: $95.00 USD
   - [Bone / L](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640651298)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_current_red_polo_flatlay_to_edit._Change_the_shirt_fabric_from_red_to_the_light_warm_ivory_cream_color_shown_in_Image_2__keeping_the_collar__sl.png?v=1794547628
     Price: $95.00 USD
   - [Bone / XL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640684066)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_current_red_polo_flatlay_to_edit._Change_the_shirt_fabric_from_red_to_the_light_warm_ivory_cream_color_shown_in_Image_2__keeping_the_collar__sl.png?v=1794547628
     Price: $95.00 USD
   - [Bone / XXL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640716834)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_current_red_polo_flatlay_to_edit._Change_the_shirt_fabric_from_red_to_the_light_warm_ivory_cream_color_shown_in_Image_2__keeping_the_collar__sl.png?v=1794547628
     Price: $95.00 USD
   - [Bone / XXXL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640749602)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_current_red_polo_flatlay_to_edit._Change_the_shirt_fabric_from_red_to_the_light_warm_ivory_cream_color_shown_in_Image_2__keeping_the_collar__sl.png?v=1794547628
     Price: $95.00 USD
   - [Red / XS](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640782370)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_full_red_polo_flatlay_to_transform._Recompose_it_upright_with_the_collar_at_the_top_and_hem_at_the_bottom__centered_on_a_pure_white_background.png?v=1794547629
     Price: $95.00 USD
   - [Red / S](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640815138)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_full_red_polo_flatlay_to_transform._Recompose_it_upright_with_the_collar_at_the_top_and_hem_at_the_bottom__centered_on_a_pure_white_background.png?v=1794547629
     Price: $95.00 USD
   - [Red / M](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640847906)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_full_red_polo_flatlay_to_transform._Recompose_it_upright_with_the_collar_at_the_top_and_hem_at_the_bottom__centered_on_a_pure_white_background.png?v=1794547629
     Price: $95.00 USD
   - [Red / L](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640880674)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_full_red_polo_flatlay_to_transform._Recompose_it_upright_with_the_collar_at_the_top_and_hem_at_the_bottom__centered_on_a_pure_white_background.png?v=1794547629
     Price: $95.00 USD
   - [Red / XL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640913442)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_full_red_polo_flatlay_to_transform._Recompose_it_upright_with_the_collar_at_the_top_and_hem_at_the_bottom__centered_on_a_pure_white_background.png?v=1794547629
     Price: $95.00 USD
   - [Red / XXL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640946210)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_full_red_polo_flatlay_to_transform._Recompose_it_upright_with_the_collar_at_the_top_and_hem_at_the_bottom__centered_on_a_pure_white_background.png?v=1794547629
     Price: $95.00 USD
   - [Red / XXXL](https://inlandgrove.com/products/athlete-zip-polo-copy?variant=45848640978978)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0711/3156/2018/files/Generated_with_Kive.ai_-_Image_1_is_the_full_red_polo_flatlay_to_transform._Recompose_it_upright_with_the_collar_at_the_top_and_hem_at_the_bottom__centered_on_a_pure_white_background.png?v=1794547629
     Price: $95.00 USD
 - [RIDGES BUTTON POLO](https://inlandgrove.com/products/athlete-zip-polo-copy-1): Vertical pinstripe polo in bone with black pinstripes, black collar and black sleeve cuffs. Black silicone Caddy logo on left chest and black silicone INLAND GROVE wordmark on back bottom left seam.
   Updated: 2026-12-05T17:55:01Z
@@ -2927,11 +2955,13 @@
   Updated: 2026-08-07T14:30:00Z
 - [SS27 Early Access](https://inlandgrove.com/pages/early-access): Spring/Summer '27 drops one outfit a week. Join the list and shop Drop 01 a full day before everyone else.
   Updated: 2026-12-23T00:03:26Z
+- [Inland Grove Friends and Family](https://inlandgrove.com/pages/-on-james-7iron)
+  Updated: 2026-12-28T18:49:35Z
 
 ## Policies
 
 - [Privacy Policy](https://inlandgrove.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:55:57Z
+  Updated: 2026-12-23T22:48:52Z
 - [Shipping Policy](https://inlandgrove.com/policies/shipping-policy)
   Updated: 2026-11-24T18:33:38Z
 - [Refund Policy](https://inlandgrove.com/policies/refund-policy)
