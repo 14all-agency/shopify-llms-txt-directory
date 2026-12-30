@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2016-10-04T03:55:58Z
 - Contact Email: info@kegeratoronline.com
-- Updated At: 2026-12-22T00:42:46.514Z
+- Updated At: 2026-12-30T00:42:37.359Z
 
 Kegerator Online is a US-based e-commerce store specializing in kegerators, commercial draft systems, and beverage dispensing equipment for home and commercial use.
 
@@ -139,7 +139,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/LCF005D.jpg?v=1741383811
   Price: $37.40 USD
 - [Trunk Line: 2 Glycol & 2-8 Product Lines, 5/16" Diameter](https://www.kegeratoronline.com/products/trunk-line-2-glycol-2-8-product-lines-5-16-diameter-extruded-jacket): 5/16" Diameter product and 3/8" glycol lines. This is the 2 glycol line version, choose between 2, 4, 6 or 8 product lines and order today!
-  Updated: 2026-12-02T04:19:06Z
+  Updated: 2026-12-23T09:49:47Z
   Vendor: UBC
   Product Type: Trunk line
   Availability: Available
@@ -168,7 +168,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/JBA-120.jpg?v=1741383808
   Price: $213.40 USD
 - [Trunk Line: 4 Glycol & 10-14 Product Lines, 3/8" Diameter](https://www.kegeratoronline.com/products/trunk-line-4-glycol-10-14-product-3-8-diameter-extruded-jacket): 3/8" Diameter product and glycol lines. This is the 4 glycol line version, choose between 10, 12 or 14 product lines and order today!
-  Updated: 2026-12-02T04:19:06Z
+  Updated: 2026-12-23T00:26:09Z
   Vendor: UBC
   Product Type: Trunk line
   Availability: Available
@@ -278,7 +278,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/AD1743__55699.png?v=1741383798
   Price: $64.58 USD
 - [Flash Cooler Tayfun T220 - Ice Bank Chiller, 14 product lines](https://www.kegeratoronline.com/products/flash-chiller-tayfun-t220-14-product-lines): Flash Chiller Tayfun T220F-3/4T14 - Used for cooling beverages where there is limited refrigeration. Ideal beer ice bank prechiller! Click now for free shipping!
-  Updated: 2026-12-02T04:19:17Z
+  Updated: 2026-12-23T00:26:15Z
   Vendor: UBC
   Product Type: Flash chiller
   Availability: Available
@@ -307,7 +307,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/RGC-T2-2.webp?v=1741383795
   Price: $84.98 USD
 - [Glycol-only trunk line](https://www.kegeratoronline.com/products/glycol-only-trunk-line): Glycol line with only glycol lines, to connect the glycol chiller to the trunkline with beer lines. Sold by the foot. SKU: TRT16917Q
-  Updated: 2026-12-02T04:19:21Z
+  Updated: 2026-12-23T00:26:06Z
   Vendor: UBC
   Product Type: Trunk line
   Availability: Available
@@ -321,7 +321,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/CBB-100.jpg?v=1741383793
   Price: $2,237.68 USD
 - [Kegerator - Pro-Line E - Series 3 Keg - Less Tower](https://www.kegeratoronline.com/products/mdd58-e-lt): Kegerator - Pro-Line E - Series 3 Keg - Less Tower Finish Durable black vinyl over steel 1/2 Barrel (15.5 Gallons)Keg Fits up to 2 1/4 Barrel Short (7.75 Gallons)Keg Fits up to 2 1/4 Barrel Slim (7.75 Gallons)Keg Fits up to 6 1/6 Barrel (5.23 Gallons)Keg Fits up to 8 Doors 2, self-closing with locks Replacement Door Key PL-E-KEY Outside Dimensions 59-1/2"W x 29"D x 36-7/8"H Inside Dimensions 43-5/8"W x 21-7/8"D x 29-1/2" H Crated Weight 302 Volts 115 Amps (Running) 6.5 Compressor 1/3 HP Refrigerant R134a (Ozone Friendly) Certification NSF & UL (Conforms to UL & NSF standards) Optional Accessories Castors, Fixed 6" Legs
-  Updated: 2026-12-02T04:19:21Z
+  Updated: 2026-12-23T21:55:57Z
   Vendor: Micro Matic
   Product Type: Back Bar and Kegerator
   Availability: Available
@@ -625,7 +625,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/dp-1606-nr.jpg?v=1751208417
   Price: $386.79 USD
 - [Trunk Line: 4 Glycol & 10-12 Product Lines, 1/4" Diameter](https://www.kegeratoronline.com/products/trunk-line-4-glycol-10-12-product-lines-1-4-diameter-extruded-jacket): 1/4" diameter product and 3/8" glycol lines. This is the 4 glycol line version, choose between 10 or 12 product lines and order today!
-  Updated: 2026-12-02T04:20:05Z
+  Updated: 2026-12-23T00:26:09Z
   Vendor: UBC
   Product Type: Trunk line
   Availability: Available
@@ -1374,7 +1374,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/mdd78s-e-lt.jpg?v=1751208338
   Price: $6,158.23 USD
 - [Kegerator - Pro-Line E-Series 1 Keg](https://www.kegeratoronline.com/products/mdd23s-e): Kegerator - Pro-Line E-Series 1 Keg
-  Updated: 2026-12-02T04:21:56Z
+  Updated: 2026-12-23T21:55:58Z
   Vendor: Micro Matic
   Product Type: Single tap kegerator
   Availability: Available
@@ -1409,7 +1409,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/DTU45SSR.png?v=1741383679
   Price: $292.60 USD
 - [Kegerator - Pro-Line E-Series 3 Keg](https://www.kegeratoronline.com/products/mdd58s-e): Kegerator - Pro-Line E-Series 3 Keg 3 (One Tower w/ 1 Faucet & One Tower w/ 2 Faucets) Finish Durable stainless steel 1/2 Barrel (15.5 Gallons)Keg Fits up to 2 1/4 Barrel Short (7.75 Gallons)Keg Fits up to 2 1/4 Barrel Slim (7.75 Gallons)Keg Fits up to 6 1/6 Barrel (5.23 Gallons)Keg Fits up to 8 Doors 2, self-closing with locks Replacement Door Key Faucets 3 (One Tower w/ 1 Faucet & One Tower w/ 2 Faucets) Outside Dimensions 59-1/2"W x 29"D x 36-7/8"H Inside Dimensions 43-5/8"W x 21-7/8"D x 29-1/2" H Crated Weight 302 Volts 115 Amps (Running) 6.5 Compressor 1/3 HP Refrigerant R134a (Ozone Friendly) Certification NSF & UL Optional Accessories Castors, Fixed 6" Legs
-  Updated: 2026-12-02T04:22:02Z
+  Updated: 2026-12-23T21:56:23Z
   Vendor: Micro Matic
   Product Type: Multi- tap kegerator
   Availability: Available
@@ -1472,7 +1472,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/tt-u-12kr-11.jpg?v=1751208331
   Price: $4,934.94 USD
 - [Kegerator - Pro-Line E-Series 1 Keg](https://www.kegeratoronline.com/products/mdd23gr-e): Kegerator - Pro-Line E-Series 1 Keg
-  Updated: 2026-12-02T04:22:11Z
+  Updated: 2026-12-23T21:55:58Z
   Vendor: Micro Matic
   Product Type: Single tap kegerator
   Availability: Available
@@ -1493,7 +1493,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/ds-143-pss.jpg?v=1751208328
   Price: $716.90 USD
 - [Trunk Line: 2 Glycol & 4-8 Product Lines, 1/4" Diameter](https://www.kegeratoronline.com/products/trunk-line-2-glycol-4-8-product-lines-1-4-diameter-extruded-jacket): 1/4" Diameter product and 3/8" glycol lines. This is the 2 glycol line version, choose between 4, 6 or 8 product lines and order today!
-  Updated: 2026-12-02T04:22:11Z
+  Updated: 2026-12-23T00:26:08Z
   Vendor: UBC
   Product Type: Trunk line
   Availability: Available
@@ -1616,7 +1616,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Image: https://cdn.shopify.com/s/files/1/1526/0590/products/dpt412pvdkr-3.jpg?v=1751208318
   Price: $3,792.91 USD
 - [Barriermaster Flavourlock - 1/4" ID 10 Products w/ 4 Glycol Lines](https://www.kegeratoronline.com/products/cdi1044-bf): Barriermaster Flavourlock - 1/4" ID 10 Products w/ 4 Glycol Lines Product Use Beer and/or Wine Applications Configuration 10 Products Lines and 4 Glycol Lines Products Lines 1/4" I.D. Brewery  Barriermaster Flavourlock Tubing Glycol Lines 3/8" I.D. Polyethylene Tubing Diameter 3" Restriction Per Foot .30 Lbs. Max temp 100 degrees Moisture Barrier Wrap Food Quality barrier film Cold Transfer Wrap Aluminum foil wrap Insulation 3/4” (19 mm) closed cell Barrier Jacket Patented Black Diamond® Jacket Certification FDA and NSF Fire Rating Flame retardant Class 1
-  Updated: 2026-12-02T04:22:28Z
+  Updated: 2026-12-23T00:26:03Z
   Vendor: Micro Matic
   Product Type: Trunk Line
   Availability: Available
@@ -1757,7 +1757,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Updated: 2026-12-10T12:04:39Z
   Total Products: 134
 - [Keg couplers](https://www.kegeratoronline.com/collections/keg-couplers)
-  Updated: 2026-12-03T12:04:12Z
+  Updated: 2026-12-26T12:03:28Z
   Total Products: 14
 - [Draft Beer Dispensing Equipment](https://www.kegeratoronline.com/collections/kegerators): Kegerator Online offers home and commercial draft beer dispensing equipment. Whether you need single or multi tap, visit our site to pick your system today!
   Updated: 2026-06-01T20:02:15Z
@@ -1772,7 +1772,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Updated: 2026-12-03T12:04:12Z
   Total Products: 25
 - [Drip trays](https://www.kegeratoronline.com/collections/drip-trays)
-  Updated: 2026-12-19T12:05:10Z
+  Updated: 2026-12-24T12:07:17Z
   Total Products: 301
 - [Draught Beer Towers](https://www.kegeratoronline.com/collections/draft-beer-towers): Our hand-selected faucet towers represent the best items from the industry leading manufacturers. Check out our large selection of beautiful tap towers today.
   Updated: 2026-12-17T12:03:26Z
@@ -1805,7 +1805,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Updated: 2026-05-07T18:41:25Z
   Total Products: 9
 - [All Products](https://www.kegeratoronline.com/collections/all-products)
-  Updated: 2026-12-19T12:05:10Z
+  Updated: 2026-12-26T12:03:28Z
   Total Products: 1689
 - [UBC](https://www.kegeratoronline.com/collections/ubc): At Kegerator Online, we have partnered with UBC to bring you their wide range of draft beer equipment, kegerators and beer dispensing accessories. Whether you’re looking for beer towers, glycol power packs, trunk lines or just a drip tray, get your UBC products here at Kegerator Online! Click now for FREE SHIPPING!
   Updated: 2026-12-18T12:05:26Z
@@ -1847,7 +1847,7 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
   Updated: 2026-09-27T11:03:51Z
   Total Products: 9
 - [Micro Matic USA, Inc.](https://www.kegeratoronline.com/collections/micro-matic): Micro Matic leads the industry with proven technology and resources. Established in 1953, Micro Matic delivers reliable, high-quality, yet cost-effective dispensing solutions.
-  Updated: 2026-12-19T12:05:10Z
+  Updated: 2026-12-26T12:03:28Z
   Total Products: 1275
 - [Glass Rinsers](https://www.kegeratoronline.com/collections/glass-rinsers): Glass Rinsers
   Updated: 2026-11-23T12:03:48Z
@@ -2208,6 +2208,14 @@ Kegerator Online is a US-based e-commerce store specializing in kegerators, comm
     Updated: 2026-12-15T10:01:00Z
     Author: Kegerator Online
     Tags: bar equipment, bar operations, beer, beer line maintenance, co2 regulators, commercial beer systems, commercial kegerators, cooling systems, draft, draft tower installation, flash chillers, glycol, glycol cooling systems, glycol for bars, high-volume draft, keg couplers
+  - [Flash Chillers for Bars: Essential Considerations for Effective Beer Service](https://www.kegeratoronline.com/blogs/guides/flash-chillers-for-bars-essential-considerations-for-effective-beer-service): Flash Chillers for Bars: Essential Considerations for Effective Beer Service
+    Updated: 2026-12-22T10:01:00Z
+    Author: Kegerator Online
+    Tags: bar equipment, bar equipment considerations, bars, beer, beer line maintenance, beer service, chillers, co2 regulators, commercial chillers, commercial kegerators, draft systems, draft tower installation, effective draft beer, flash chillers, glycol cooling systems, keg couplers
+  - [Selecting Commercial Kegerators to Maximize Draft Beer System Efficiency](https://www.kegeratoronline.com/blogs/guides/selecting-commercial-kegerators-to-maximize-draft-beer-system-efficiency): Selecting Commercial Kegerators to Maximize Draft Beer System Efficiency
+    Updated: 2026-12-29T10:01:11Z
+    Author: Kegerator Online
+    Tags: bar equipment, beer equipment, beer line maintenance, co2 regulators, commercial kegerators, draft, draft system efficiency, draft systems, draft tower installation, efficiency, flash chillers, glycol cooling systems, keg couplers, kegerators, selecting commercial kegerators
 
 ## Store Pages
 
