@@ -6,19 +6,19 @@
 - Timezone: America/Chicago
 - Created At: 2026-01-21T20:12:00Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-23T00:20:59.033Z
+- Updated At: 2026-12-30T00:21:35.748Z
 
 ## Products
 
 - [ECLESIA Emerald Vinyl](https://naikaofficial.merchmadeeasy.com/products/eclesia-emerald-vinyl): Naïka’s debut album ECLESIA Pressed on Emerald marbled vinyl and accompanied by inner lyric sheets. SIDE A WELCOME TO ECLESIA BLOOM RITUAL MATADOR ONE TRACK MIND BARELY BARELY F.I.S.H. SIDE B SOLEIL WHAT A DAY BLESSINGS MEMORY ON ME ALL MY LIFE MESSAGE IN A BOTTLE As each vinyl pressing is unique, please note that there may be slight variations in color from the product mock-up.
-  Updated: 2026-12-22T18:41:11Z
+  Updated: 2026-12-29T21:00:26Z
   Vendor: Naika
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0753/5211/3330/files/Naika-Vinyl-Main-Mockup.png?v=1781818904
   Price: $49.98 USD
 - [Signed Print](https://naikaofficial.merchmadeeasy.com/products/eclesia-vinyl-signed): 12X12" COVER ART POSTER SIGNED BY NAÏKA
-  Updated: 2026-12-22T22:59:23Z
+  Updated: 2026-12-29T21:00:27Z
   Vendor: Naika
   Product Type: Poster
   Availability: Available
@@ -123,7 +123,7 @@
   Image: https://cdn.shopify.com/s/files/1/0753/5211/3330/files/Eclesia-Tour-Poster.png?v=1771537251
   Price: $15.00 USD
 - [ECLESIA Vinyl + Signed Print](https://naikaofficial.merchmadeeasy.com/products/eclesia-vinyl-signed-insert): LIMITED QUANTITIES AVAILABLE Naïka’s debut album ECLESIA, out February 20, 2026. Pressed on Emerald marbled vinyl and accompanied by inner lyric sheets. Art print signed by Naïka SIDE A WELCOME TO ECLESIA BLOOM RITUAL MATADOR ONE TRACK MIND BARELY BARELY F.I.S.H. SIDE B SOLEIL WHAT A DAY BLESSINGS MEMORY ON ME ALL MY LIFE MESSAGE IN A BOTTLE As each vinyl pressing is unique, please note that there may be slight variations in color from the product mock-up.
-  Updated: 2026-12-22T22:59:24Z
+  Updated: 2026-12-29T21:00:36Z
   Vendor: Naïka Official Store
   Product Type: 
   Availability: Available
@@ -133,7 +133,7 @@
 ## Collections
 
 - [Home page](https://naikaofficial.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-22T12:21:28Z
+  Updated: 2026-12-28T12:14:55Z
   Total Products: 7
 - [Apparel](https://naikaofficial.merchmadeeasy.com/collections/apparel)
   Updated: 2026-12-22T12:21:28Z
@@ -145,19 +145,19 @@
   Updated: 2026-12-16T18:48:53Z
   Total Products: 0
 - [Music](https://naikaofficial.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-21T12:15:35Z
+  Updated: 2026-12-28T12:14:55Z
   Total Products: 6
 - [All](https://naikaofficial.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-22T12:21:28Z
+  Updated: 2026-12-28T12:14:55Z
   Total Products: 8
 - [ECLESIA](https://naikaofficial.merchmadeeasy.com/collections/eclesia)
-  Updated: 2026-12-22T12:21:28Z
+  Updated: 2026-12-28T12:14:55Z
   Total Products: 11
 - [Lost In Paradise](https://naikaofficial.merchmadeeasy.com/collections/lost-in-paradise)
   Updated: 2026-12-16T18:48:54Z
   Total Products: 2
 - [EG All Products - DO NOT EDIT](https://naikaofficial.merchmadeeasy.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-22T12:21:28Z
+  Updated: 2026-12-28T12:14:55Z
   Total Products: 16
 
 ## Store Pages
