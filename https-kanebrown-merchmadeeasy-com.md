@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2018-08-02T14:42:21Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T01:27:54.608Z
+- Updated At: 2026-12-30T01:12:10.228Z
 
 ## Products
 
@@ -94,8 +94,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0021/4653/3487/files/KB-EXPERIMENT-CD_b3c16ddf-564d-4a40-9a58-515860aeae63.png?v=1729785116
   Price: $8.00 USD
-- [KB Hoodie - Black](https://kanebrown.merchmadeeasy.com/products/kane-brown-black-hoodie): 80/20 ring-spun cotton/polyester blend fleece hoodie in black. Features a KB logo print on the front. Size Chart Size Body Length (in) Chest Width (in) S 27 1/2 23 1/4 M 28 1/2 24 1/2 L 29 1/2 25 1/2 XL 30 1/2 26 3/4 2XL 32 28 3XL 33 29
-  Updated: 2026-12-18T03:19:06Z
+- [KB Hoodie - Black](https://kanebrown.merchmadeeasy.com/products/kane-brown-black-hoodie): 80/20 ring-spun cotton/polyester blend fleece hoodie in black. Features a KB logo print on the front.
+  Updated: 2026-12-29T16:50:27Z
   Vendor: Kane Brown
   Product Type: Hoodie
   Availability: Available
@@ -133,7 +133,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0021/4653/3487/products/KBLOGO_adobespark.png?v=1638473018
   Price: $2.50 USD
 - [Portrait Hoodie - White](https://kanebrown.merchmadeeasy.com/products/kane-brown-white-hoodie): 50% Cotton, 50% Polyester Champion logo on left sleeve
-  Updated: 2026-12-15T17:58:20Z
+  Updated: 2026-12-29T17:31:16Z
   Vendor: Kane Brown
   Product Type: Hoodie
   Availability: Available
@@ -161,7 +161,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0021/4653/3487/products/KBDifferentManCD.png?v=1658428573
   Price: $8.00 USD
 - [Racing Tee](https://kanebrown.merchmadeeasy.com/products/racing-tee): Kane Brown Racing tee features a purple and gold front print. 100% cotton t-shirt in black
-  Updated: 2026-12-10T22:52:01Z
+  Updated: 2026-12-29T20:38:59Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -206,7 +206,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0021/4653/3487/files/KB-Candles-Square_01_01_d200bc85-23ee-4770-822d-eef1fad113ed.png?v=1707841075
   Price: $89.00 USD
 - [In The Air Tee](https://kanebrown.merchmadeeasy.com/products/in-the-air-tee): In The Air short sleeve tee in green! Front print only. 100% Cotton
-  Updated: 2026-12-10T22:52:02Z
+  Updated: 2026-12-29T16:48:17Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -241,7 +241,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0021/4653/3487/files/KB-ORANGE-PHOTO-PRINT_c427aae7-319b-4493-b34f-65761b641083.png?v=1720450155
   Price: $5.00 USD
 - [Photo Tee](https://kanebrown.merchmadeeasy.com/products/photo-tee): Kane Brown photo tee in blue with front and back print. 100% Cotton
-  Updated: 2026-12-10T22:52:05Z
+  Updated: 2026-12-29T17:28:19Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -265,7 +265,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $30.00 USD
 - [Flavortown Tee](https://kanebrown.merchmadeeasy.com/products/flavortown-tee): Commemorative Flavortown Photo Tee to celebrate the Kane Brown X Guy Fieri | Tennessee Style BBQ Sauce! 100% Cotton / Front and back print
-  Updated: 2026-12-10T22:52:06Z
+  Updated: 2026-12-29T16:48:17Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -331,7 +331,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0021/4653/3487/files/KB_THR_UNSIGNED-CD-Mockup_2000x2000_1.png?v=1728484788
   Price: $8.99 USD
 - [The High Road Long Sleeve - Black](https://kanebrown.merchmadeeasy.com/products/the-high-road-long-sleeve): The High Road is the newest studio album by Kane Brown. This is a 100% cotton long sleeve tee.
-  Updated: 2026-12-15T17:28:56Z
+  Updated: 2026-12-29T20:55:25Z
   Vendor: Kane Brown
   Product Type: Long Sleeve
   Availability: Available
@@ -355,7 +355,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $45.00 USD
 - [The High Road Long Sleeve - Tan](https://kanebrown.merchmadeeasy.com/products/the-high-road-long-sleeve-tan): The High Road is the newest studio album by Kane Brown. This is a 100% cotton long sleeve tee.
-  Updated: 2026-12-10T22:52:08Z
+  Updated: 2026-12-29T20:59:28Z
   Vendor: Kane Brown
   Product Type: Long Sleeve
   Availability: Available
@@ -379,7 +379,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $45.00 USD
 - [The High Road - Standard Double LP in "Night" [SIGNED]](https://kanebrown.merchmadeeasy.com/products/the-high-road-standard-double-lp-in-night-signed): The High Road is the newest studio album by Kane Brown. This is a standard double LP in "Night" and signed, that features an alternate cover, while supplies last. Tracklist: I Am Fiddle in the Band Backseat Driver Miles On It (feat. Marshmello) Says I Can 3 Rescue (feat. Khalid) Haunted (feat. Jelly Roll) Start A Fire Body Talk (feat. Katelyn Brown) Gorgeous Beside Me I Can Feel It Things We Quit (feat. Brad Paisley) Back Around Stay Do Us Apart (feat. Katelyn Brown) When You Forget
-  Updated: 2026-12-10T22:52:09Z
+  Updated: 2026-12-26T12:51:33Z
   Vendor: Kane Brown
   Product Type: Vinyl
   Availability: Available
@@ -413,8 +413,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0021/4653/3487/files/KB_THR_Night_Digital_Download.png?v=1737648432
   Price: $4.99 USD
-- [The High Road Tour Tee - Cream](https://kanebrown.merchmadeeasy.com/products/the-high-road-tour-tee-cream): The High Road Tour Tee in cream with front and back print. This is a 100% cotton tee. Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-10T22:52:11Z
+- [The High Road Tour Tee - Cream](https://kanebrown.merchmadeeasy.com/products/the-high-road-tour-tee-cream): The High Road Tour Tee in cream with front and back print. This is a 100% cotton tee.
+  Updated: 2026-12-29T21:02:33Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -435,7 +435,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $25.00 USD
 - [The High Road Text Tee](https://kanebrown.merchmadeeasy.com/products/the-high-road-text-tee): The High Road Tour Tee in black with front print only. This is a 100% cotton tee. Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-10T23:00:56Z
+  Updated: 2026-12-29T21:01:14Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -456,7 +456,7 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $35.00 USD
 - [The High Road Script Long Sleeve Tee](https://kanebrown.merchmadeeasy.com/products/the-high-road-script-long-sleeve-tee): The High Road Script Long Sleeve Tee in black with front and sleeve print. This is a 100% cotton tee. Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 27 18 26 M 29 20 26 1/2 L 31 22 27 XL 32 24 27 1/2 2XL 33 26 28
-  Updated: 2026-12-10T22:52:11Z
+  Updated: 2026-12-29T21:01:14Z
   Vendor: Kane Brown
   Product Type: Long Sleeve
   Availability: Available
@@ -484,7 +484,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0021/4653/3487/files/KB-THR-TOUR-KOOZIE.png?v=1741806728
   Price: $3.00 USD
 - [The High Road Youth Tour Tee - Black](https://kanebrown.merchmadeeasy.com/products/the-high-road-youth-tour-tee-black): A youth version of the High Road tour tee. Perfect for your little one. This is a 100% pre-shrunk ringspun cotton tee in Black. Size Chart Size Body Length (in) Chest Width (in) YS 20 15 YM 22 17 YL 24 18 YXL 26 20
-  Updated: 2026-12-10T22:52:12Z
+  Updated: 2026-12-29T21:03:53Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -501,8 +501,8 @@ your agent can transact everywhere.
   - [YXL](https://kanebrown.merchmadeeasy.com/products/the-high-road-youth-tour-tee-black?variant=41729559429182)
     Availability: Available
     Price: $30.00 USD
-- [The High Road Tour Tee - Black](https://kanebrown.merchmadeeasy.com/products/the-high-road-tour-tee-black): The High Road Tour Tee in black with front and back print. This is a 100% cotton tee. Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-13T03:19:27Z
+- [The High Road Tour Tee - Black](https://kanebrown.merchmadeeasy.com/products/the-high-road-tour-tee-black): The High Road Tour Tee in black with front and back print. This is a 100% cotton tee.
+  Updated: 2026-12-29T21:02:37Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -522,8 +522,8 @@ your agent can transact everywhere.
   - [XXL](https://kanebrown.merchmadeeasy.com/products/the-high-road-tour-tee-black?variant=41767169261630)
     Availability: Not Available
     Price: $35.00 USD
-- [The High Road Tour Hoodie](https://kanebrown.merchmadeeasy.com/products/the-high-road-tour-hoodie): The High Road is the newest studio album by Kane Brown. This is a 100% combed ringspun cotton hoodie. Size Chart Size Body Length (in) Chest Width (in) S 27 20 M 28 22 L 29 24 XL 30 26 2XL 31 28
-  Updated: 2026-12-21T15:59:46Z
+- [The High Road Tour Hoodie](https://kanebrown.merchmadeeasy.com/products/the-high-road-tour-hoodie): The High Road is the newest studio album by Kane Brown. This is a 100% combed ringspun cotton hoodie.
+  Updated: 2026-12-29T21:01:49Z
   Vendor: Kane Brown
   Product Type: Hoodie
   Availability: Available
@@ -543,8 +543,8 @@ your agent can transact everywhere.
   - [XXL](https://kanebrown.merchmadeeasy.com/products/the-high-road-tour-hoodie?variant=41767199440958)
     Availability: Not Available
     Price: $70.00 USD
-- [Buckaroo Tee](https://kanebrown.merchmadeeasy.com/products/buckaroo-tee): Give me two pairs 100% cotton t-shirt in military green Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-18T03:19:15Z
+- [Buckaroo Tee](https://kanebrown.merchmadeeasy.com/products/buckaroo-tee): Give me two pairs 100% cotton t-shirt in military green
+  Updated: 2026-12-29T16:25:22Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -574,8 +574,8 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0021/4653/3487/files/KB_Buckaroo_Solid.png?v=1757004595
   Price: $35.00 USD
-- [KB Jersey](https://kanebrown.merchmadeeasy.com/products/kb-jersey): Boxy fit football-style mesh jersey with a woven KB label and a front and back print. 100% polyester jersey in red Size Chart Size Chest (in) Sleeve Length (in) S 35-38 33 M 38-41 34 L 41-44 35 XL 44-47 36 2XL 47-50 36 1/2
-  Updated: 2026-12-20T20:04:27Z
+- [KB Jersey](https://kanebrown.merchmadeeasy.com/products/kb-jersey): Boxy fit football-style mesh jersey with a woven KB label and a front and back print. 100% polyester jersey in red
+  Updated: 2026-12-29T16:58:58Z
   Vendor: Kane Brown
   Product Type: Jersey
   Availability: Available
@@ -595,8 +595,8 @@ your agent can transact everywhere.
   - [XXL](https://kanebrown.merchmadeeasy.com/products/kb-jersey?variant=41979364180030)
     Availability: Available
     Price: $50.00 USD
-- [Bury Me In Georgia Crewneck](https://kanebrown.merchmadeeasy.com/products/bury-me-in-georgia-crewneck): Put me in that clay 🧱 85/15 US grown cotton/polyester crewneck sweater in ash grey Size Chart Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 20 24 M 29 22 24 L 30 24 24 XL 31 26 24 2XL 32 28 23 1/2 3XL 33 30 23
-  Updated: 2026-12-16T16:49:36Z
+- [Bury Me In Georgia Crewneck](https://kanebrown.merchmadeeasy.com/products/bury-me-in-georgia-crewneck): Put me in that clay 🧱 85/15 US grown cotton/polyester crewneck sweater in ash grey
+  Updated: 2026-12-29T16:32:03Z
   Vendor: Kane Brown
   Product Type: Crewneck
   Availability: Available
@@ -619,8 +619,8 @@ your agent can transact everywhere.
   - [3XL](https://kanebrown.merchmadeeasy.com/products/bury-me-in-georgia-crewneck?variant=42000834199614)
     Availability: Available
     Price: $70.00 USD
-- [Bury Me In Georgia Tee](https://kanebrown.merchmadeeasy.com/products/bury-me-in-georgia-tee): Put me in that clay 🧱 50/50 ring-spun cotton/polyester t-shirt in graphite heather Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-10T22:52:14Z
+- [Bury Me In Georgia Tee](https://kanebrown.merchmadeeasy.com/products/bury-me-in-georgia-tee): Put me in that clay 🧱 50/50 ring-spun cotton/polyester t-shirt in graphite heather
+  Updated: 2026-12-29T16:34:25Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -643,8 +643,8 @@ your agent can transact everywhere.
   - [3XL](https://kanebrown.merchmadeeasy.com/products/bury-me-in-georgia-tee?variant=42000838656062)
     Availability: Not Available
     Price: $40.00 USD
-- [Bury Me In Georgia Youth Tee](https://kanebrown.merchmadeeasy.com/products/bury-me-in-georgia-youth-tee): Put me in that clay 🧱 50/50 ring-spun cotton/polyester t-shirt in heather graphite Size Chart Size Body Length (in) Chest Width (in) YS 20 15 YM 22 17 YL 24 18 YXL 26 20
-  Updated: 2026-12-10T22:52:14Z
+- [Bury Me In Georgia Youth Tee](https://kanebrown.merchmadeeasy.com/products/bury-me-in-georgia-youth-tee): Put me in that clay 🧱 50/50 ring-spun cotton/polyester t-shirt in heather graphite
+  Updated: 2026-12-29T16:34:25Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -661,8 +661,8 @@ your agent can transact everywhere.
   - [YXL](https://kanebrown.merchmadeeasy.com/products/bury-me-in-georgia-youth-tee?variant=42000863920190)
     Availability: Available
     Price: $30.00 USD
-- [Thank God Crewneck](https://kanebrown.merchmadeeasy.com/products/thank-god-crewneck): What we've got's worth thanking God for 🙏🏽 90/10 US grown cotton/polyester crewneck in natural Size Chart Size Body Length (in) Chest Width (in) S 28 21 M 29 23 L 30 25 XL 31 27 2XL 32 29 3XL 33 31
-  Updated: 2026-12-20T20:04:27Z
+- [Thank God Crewneck](https://kanebrown.merchmadeeasy.com/products/thank-god-crewneck): What we've got's worth thanking God for 🙏🏽 90/10 US grown cotton/polyester crewneck in natural
+  Updated: 2026-12-29T20:49:03Z
   Vendor: Kane Brown
   Product Type: Crewneck
   Availability: Available
@@ -682,8 +682,8 @@ your agent can transact everywhere.
   - [XXL](https://kanebrown.merchmadeeasy.com/products/thank-god-crewneck?variant=42219779293246)
     Availability: Available
     Price: $70.00 USD
-- [Like I Love Country Music Youth Tee](https://kanebrown.merchmadeeasy.com/products/like-i-love-country-music-youth-tee): I love you like I love country music 🩷 100 ring-spun USA cotton, youth t-shirt in white Size Chart Size Body Length (in) Chest Width (in) YS 20 15 YM 22 17 YL 24 18 YXL 26 20
-  Updated: 2026-12-11T18:12:12Z
+- [Like I Love Country Music Youth Tee](https://kanebrown.merchmadeeasy.com/products/like-i-love-country-music-youth-tee): I love you like I love country music 🩷 100 ring-spun USA cotton, youth t-shirt in white
+  Updated: 2026-12-29T16:59:41Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -700,8 +700,8 @@ your agent can transact everywhere.
   - [YXL](https://kanebrown.merchmadeeasy.com/products/like-i-love-country-music-youth-tee?variant=42219782438974)
     Availability: Available
     Price: $30.00 USD
-- [Monster Truck Youth Tee](https://kanebrown.merchmadeeasy.com/products/monster-truck-youth-tee): Crushin' it! 100 ring-spun USA cotton, youth t-shirt in charcoal Size Chart Size Body Length (in) Chest Width (in) YS 20 15 YM 22 17 YL 24 18 YXL 26 20
-  Updated: 2026-12-11T05:52:25Z
+- [Monster Truck Youth Tee](https://kanebrown.merchmadeeasy.com/products/monster-truck-youth-tee): Crushin' it! 100 ring-spun USA cotton, youth t-shirt in charcoal
+  Updated: 2026-12-29T17:28:19Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -718,8 +718,8 @@ your agent can transact everywhere.
   - [YXL](https://kanebrown.merchmadeeasy.com/products/monster-truck-youth-tee?variant=42219787649086)
     Availability: Available
     Price: $35.00 USD
-- [KB Hoodie - Natural/Camo](https://kanebrown.merchmadeeasy.com/products/kb-hoodie-natural-camo): 80/20 ring-spun cotton/polyester hoodie in natural. Features a camo-print KB logo on the front. Size Chart Size Body Length (in) Chest Width (in) S 27 1/2 23 1/4 M 28 1/2 24 1/2 L 29 1/2 25 1/2 XL 30 1/2 26 3/4 2XL 32 28 3XL 33 29
-  Updated: 2026-12-10T22:52:15Z
+- [KB Hoodie - Natural/Camo](https://kanebrown.merchmadeeasy.com/products/kb-hoodie-natural-camo): 80/20 ring-spun cotton/polyester hoodie in natural. Features a camo-print KB logo on the front.
+  Updated: 2026-12-29T16:51:25Z
   Vendor: Kane Brown
   Product Type: Hoodie
   Availability: Available
@@ -742,8 +742,8 @@ your agent can transact everywhere.
   - [3XL](https://kanebrown.merchmadeeasy.com/products/kb-hoodie-natural-camo?variant=42444144279614)
     Availability: Not Available
     Price: $70.00 USD
-- [Live on Tour Tee - Natural](https://kanebrown.merchmadeeasy.com/products/live-on-tour-tee-natural): Est. 1993 100% ring-spun cotton t-shirt in natural Size Chart Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26 3XL 33 28
-  Updated: 2026-12-10T22:52:16Z
+- [Live on Tour Tee - Natural](https://kanebrown.merchmadeeasy.com/products/live-on-tour-tee-natural): Est. 1993 100% ring-spun cotton t-shirt in natural
+  Updated: 2026-12-29T17:16:54Z
   Vendor: Kane Brown
   Product Type: T-Shirt
   Availability: Available
@@ -764,7 +764,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $35.00 USD
 - [Kane Hat - Natural/Green](https://kanebrown.merchmadeeasy.com/products/kane-hat-natural-green): 5-panel, mid-profile two-tone hat in natural/dark green with puff embroidered design
-  Updated: 2026-12-10T22:52:16Z
+  Updated: 2026-12-22T02:27:48Z
   Vendor: Kane Brown
   Product Type: Hat
   Availability: Available
@@ -799,7 +799,7 @@ your agent can transact everywhere.
   Image: https://cdn.shopify.com/s/files/1/0021/4653/3487/files/KBPatchHatGrey1.png?v=1782140069
   Price: $35.00 USD
 - [Ain't Life Grand Mug](https://kanebrown.merchmadeeasy.com/products/aint-life-grand-mug): 14oz glossy ceramic mug in athletic gold with "Ain't Life Grand" design printed on the front and back. Hand wash recommended.
-  Updated: 2026-12-18T13:32:33Z
+  Updated: 2026-12-26T10:17:31Z
   Vendor: Kane Brown
   Product Type: mug
   Availability: Available
@@ -809,16 +809,16 @@ your agent can transact everywhere.
 ## Collections
 
 - [Apparel](https://kanebrown.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-19T12:13:59Z
+  Updated: 2026-12-29T15:27:50Z
   Total Products: 88
 - [Accessories](https://kanebrown.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-19T12:13:59Z
+  Updated: 2026-12-26T12:11:38Z
   Total Products: 64
 - [Music](https://kanebrown.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-21T12:10:22Z
+  Updated: 2026-12-29T15:27:43Z
   Total Products: 29
 - [NEW HOME PAGE](https://kanebrown.merchmadeeasy.com/collections/new-home-page)
-  Updated: 2026-12-10T20:48:53Z
+  Updated: 2026-12-29T15:27:43Z
   Total Products: 27
 - [LAST CHANCE COLLECTION](https://kanebrown.merchmadeeasy.com/collections/last-chance)
   Updated: 2026-12-19T12:13:59Z
@@ -827,7 +827,7 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:48:53Z
   Total Products: 3
 - [The Latest From KB](https://kanebrown.merchmadeeasy.com/collections/in-the-air-tour-collection)
-  Updated: 2026-12-10T20:48:53Z
+  Updated: 2026-12-29T15:27:43Z
   Total Products: 8
 - [Miles On It Collection](https://kanebrown.merchmadeeasy.com/collections/put-some-miles-on-it-collection)
   Updated: 2026-12-10T20:48:53Z
@@ -836,64 +836,64 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:48:54Z
   Total Products: 5
 - [The High Road Album Collection](https://kanebrown.merchmadeeasy.com/collections/the-high-road-collection)
-  Updated: 2026-12-21T12:10:22Z
+  Updated: 2026-12-29T15:27:29Z
   Total Products: 21
 - [More for You](https://kanebrown.merchmadeeasy.com/collections/upsell)
-  Updated: 2026-12-10T20:48:54Z
+  Updated: 2026-12-27T12:18:37Z
   Total Products: 6
 - [The High Road Tour Collection](https://kanebrown.merchmadeeasy.com/collections/the-high-road-tour-collection)
-  Updated: 2026-12-13T12:14:21Z
+  Updated: 2026-12-27T12:18:37Z
   Total Products: 14
 - [KB Logo Collection](https://kanebrown.merchmadeeasy.com/collections/kb-logo-collection)
-  Updated: 2026-12-19T12:13:59Z
+  Updated: 2026-12-29T15:27:50Z
   Total Products: 8
 - [The Signed Section](https://kanebrown.merchmadeeasy.com/collections/the-signed-section)
-  Updated: 2026-12-10T20:48:54Z
+  Updated: 2026-12-27T12:18:37Z
   Total Products: 3
 - [](https://kanebrown.merchmadeeasy.com/collections/)
-  Updated: 2026-12-19T12:13:59Z
+  Updated: 2026-12-22T12:13:11Z
   Total Products: 68
 - [New Arrivals](https://kanebrown.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-21T12:10:22Z
+  Updated: 2026-12-29T15:27:50Z
   Total Products: 221
 - [Best Sellers](https://kanebrown.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-12-21T12:10:22Z
+  Updated: 2026-12-29T15:27:50Z
   Total Products: 221
 - [All](https://kanebrown.merchmadeeasy.com/collections/all-1)
-  Updated: 2026-12-21T12:10:22Z
+  Updated: 2026-12-29T15:27:50Z
   Total Products: 221
 - [Vinyl](https://kanebrown.merchmadeeasy.com/collections/vinyl)
-  Updated: 2026-12-21T12:10:22Z
+  Updated: 2026-12-29T15:27:43Z
   Total Products: 9
 - [$20 Tees](https://kanebrown.merchmadeeasy.com/collections/20-tees)
-  Updated: 2026-12-10T20:48:55Z
+  Updated: 2026-12-24T12:14:23Z
   Total Products: 8
 - [Buckaroo](https://kanebrown.merchmadeeasy.com/collections/buckaroo)
   Updated: 2026-12-19T12:13:59Z
   Total Products: 2
 - [Bury Me In Georgia](https://kanebrown.merchmadeeasy.com/collections/bury-me-in-georgia)
-  Updated: 2026-12-17T12:11:26Z
+  Updated: 2026-12-22T12:13:11Z
   Total Products: 4
 - [Youth Collection](https://kanebrown.merchmadeeasy.com/collections/youth-collection)
   Updated: 2026-12-11T12:16:01Z
   Total Products: 5
 - [Thank God](https://kanebrown.merchmadeeasy.com/collections/thank-god)
-  Updated: 2026-12-10T20:48:55Z
+  Updated: 2026-12-22T12:13:11Z
   Total Products: 3
 - [EG All Products - DO NOT EDIT](https://kanebrown.merchmadeeasy.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu’elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-21T12:10:22Z
+  Updated: 2026-12-29T15:27:50Z
   Total Products: 221
 - [$20.25](https://kanebrown.merchmadeeasy.com/collections/20-25)
   Updated: 2026-12-10T20:48:55Z
   Total Products: 0
 - [New Logo Collection](https://kanebrown.merchmadeeasy.com/collections/new-logo-collection)
-  Updated: 2026-12-19T12:13:59Z
+  Updated: 2026-12-29T15:27:50Z
   Total Products: 3
 - [His & Hers](https://kanebrown.merchmadeeasy.com/collections/his-hers)
   Updated: 2026-12-10T20:48:55Z
   Total Products: 2
 - [2026 Tour Merch](https://kanebrown.merchmadeeasy.com/collections/2026-tour-merch)
-  Updated: 2026-12-10T20:48:56Z
+  Updated: 2026-12-29T15:27:34Z
   Total Products: 4
 - [FAMILY](https://kanebrown.merchmadeeasy.com/collections/family)
   Updated: 2026-12-17T12:11:26Z
@@ -902,13 +902,13 @@ your agent can transact everywhere.
   Updated: 2026-12-19T12:13:59Z
   Total Products: 57
 - [$20](https://kanebrown.merchmadeeasy.com/collections/10-under-copy)
-  Updated: 2026-12-19T12:13:59Z
+  Updated: 2026-12-26T12:11:38Z
   Total Products: 15
 - [$30](https://kanebrown.merchmadeeasy.com/collections/20-copy)
-  Updated: 2026-12-19T12:13:59Z
+  Updated: 2026-12-29T15:27:43Z
   Total Products: 23
 - [$40 & Above](https://kanebrown.merchmadeeasy.com/collections/30-copy)
-  Updated: 2026-12-19T12:13:59Z
+  Updated: 2026-12-29T15:27:50Z
   Total Products: 47
 - [Red Stickers](https://kanebrown.merchmadeeasy.com/collections/red-stickers)
   Updated: 2026-12-10T20:48:56Z
@@ -926,7 +926,7 @@ your agent can transact everywhere.
   Updated: 2026-12-10T20:48:56Z
   Total Products: 1
 - [Stocking Stuffers](https://kanebrown.merchmadeeasy.com/collections/stocking-stuffers)
-  Updated: 2026-12-19T12:13:59Z
+  Updated: 2026-12-26T12:11:38Z
   Total Products: 3
 
 ## Store Pages
