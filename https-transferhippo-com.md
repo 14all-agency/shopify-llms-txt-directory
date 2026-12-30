@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2024-08-22T11:47:34Z
 - Contact Email: hello@transferhippo.com
-- Updated At: 2026-12-23T01:07:50.734Z
+- Updated At: 2026-12-30T01:11:54.353Z
 
 # Transfer Hippo
 
@@ -25,7 +25,7 @@ Official website: https://transferhippo.com
 ## Products
 
 - [DTF Auto Gang sheet Builder](https://transferhippo.com/products/dtf-gang-sheet-calculators): $5.99 per linear foot on 10–99 ft orders. Upload your designs and enter your sizes and quantities. The builder calculates your total and applies the right  automatically. No preset sheet sizes or order minimums. Rates vary by length; see your exact price in the builder before ordering.Build your gang sheet and see your exact price. Full Color Transfers On Gang Sheet No Setup Fees Fits Two 11" Wide Artwork No Minimum 24 - 48 Hour Production Free Shipping Over $100+ OEKO TEX  Supplies Used Soft Hand Feel Durable & Stretchable
-  Updated: 2026-12-22T19:01:03Z
+  Updated: 2026-12-29T22:27:35Z
   Vendor: Transfer Hippo
   Product Type: 
   Availability: Available
@@ -100,7 +100,7 @@ Official website: https://transferhippo.com
 ## Policies
 
 - [Privacy Policy](https://transferhippo.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:29:05Z
+  Updated: 2026-12-24T05:16:35Z
 - [Refund Policy](https://transferhippo.com/policies/refund-policy)
   Updated: 2026-12-11T20:01:46Z
 - [Terms of Service](https://transferhippo.com/policies/terms-of-service)
