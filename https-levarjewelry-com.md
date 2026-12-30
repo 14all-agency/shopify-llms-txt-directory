@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2022-10-23T14:51:10Z
 - Contact Email: info@levarneilsonjewelry.com
-- Updated At: 2026-12-23T00:36:11.861Z
+- Updated At: 2026-12-30T00:38:27.001Z
 
 ## Products
 
@@ -117,7 +117,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/716db626-2333-4e0d-a2b7-c4ef9673b05e.jpg?v=1783161526
     Price: $57.00 USD
 - [Stone-Accented Cuban Link Bracelet | Le'Var](https://levarjewelry.com/products/cuban-chain-with-diamond-design-exquisite-fashion-bracelet): Discover Le'Var's 8 mm Cuban link bracelet with decorative stone accents. Includes a complimentary gift box. A bold finishing touch, alone or layered.
-  Updated: 2026-12-22T18:51:18Z
+  Updated: 2026-12-23T23:52:02Z
   Vendor: Le'Var
   Product Type: Bracelets
   Availability: Available
@@ -464,7 +464,7 @@
   Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/e34b7291-b84f-41d1-a53d-6a7da4e19cb0-Max-Origin.webp?v=1777319437
   Price: $111.45 USD
 - [1 Carat Moissanite 925 Sterling Silver Ring](https://levarjewelry.com/products/1-carat-moissanite-925-sterling-silver-ring-1): Pieces:1-piece Includes: A matching box. Moissanite jewelry over 0.3 carats includes a certificate of stone properties. Limited warranty included; please contact us for any issues related to your purchase. Adjustable: Adjustable Material: 925 sterling silver, Moissanite Carat weight:1ct Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry, producing silver chloride and copper sulfide, which can cause the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Width One Size 0.6
-  Updated: 2026-12-10T22:32:54Z
+  Updated: 2026-12-23T13:39:00Z
   Vendor: Le'Var
   Product Type: Rings
   Availability: Available
@@ -484,6 +484,20 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/1a29cd90-7a21-45da-ac01-9d25feafa06c-Max-Origin.webp?v=1777319847
   Price: $81.12 USD
+- [Layered Snake Chain Y Necklace](https://levarjewelry.com/products/layered-snake-chain-y-necklace): Pieces:1-piece Material: Alloy Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Chain length One Size 47.2
+  Updated: 2026-12-24T04:26:42Z
+  Vendor: Le'Var
+  Product Type: Necklaces
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/b60d5a7c-ad7f-49f2-b2ca-1a35931fc02b-Max-Origin.webp?v=1777319864
+  - [Gold / One Size 47.2in](https://levarjewelry.com/products/layered-snake-chain-y-necklace?variant=51676148072769)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/b60d5a7c-ad7f-49f2-b2ca-1a35931fc02b-Max-Origin.webp?v=1777319864
+    Price: $18.27 USD
+  - [Silver / One Size 47.2in](https://levarjewelry.com/products/layered-snake-chain-y-necklace?variant=51676148105537)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/35ccd3c2-cd58-4891-8b0b-5d8e59091931-Max-Origin.webp?v=1777319864
+    Price: $18.27 USD
 - [18K Gold-Plated 925 Sterling Silver Chain Necklace](https://levarjewelry.com/products/18k-gold-plated-925-sterling-silver-chain-necklace): Pieces:1-piece Includes: A matching box. Material:18K Gold-Plated,925 sterling silver Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Chain length One Size 15.7
   Updated: 2026-12-10T22:32:57Z
   Vendor: Le'Var
@@ -499,7 +513,7 @@
   Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/40b69300-17ce-4863-843d-28b1824fb79e-Max-Origin.webp?v=1777320085
   Price: $107.20 USD
 - [1 Carat Moissanite 925 Sterling Silver Ring](https://levarjewelry.com/products/1-carat-moissanite-925-sterling-silver-ring-5): Pieces:1-piece Includes: A matching box, Moissanite jewelry over 0.3 carats includes a certificate of stone properties. Limited warranty included; please contact us for any issues related to your purchase. Adjustable: Adjustable Material: 925 sterling silver,Moissanite Carat weight:1ct Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Width One Size 0.6
-  Updated: 2026-12-10T22:32:59Z
+  Updated: 2026-12-23T05:36:24Z
   Vendor: Le'Var
   Product Type: Rings
   Availability: Available
@@ -691,7 +705,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/cbdc6146020341449978405fa5b3d6c6-Max.jpg?v=1778042411
     Price: $69.00 USD
 - [1 Carat Moissanite Necklace & Earrings Set | 925 Sterling Silver | Le'Var](https://levarjewelry.com/products/1-carat-moissanite-925-sterling-silver-necklace-and-earrings): Shop our 1 carat moissanite necklace & earrings gift set in 925 sterling silver. Gold & platinum finishes. Certificate included. Free shipping over $75.
-  Updated: 2026-12-10T22:33:03Z
+  Updated: 2026-12-26T22:42:22Z
   Vendor: Le'Var
   Product Type: Necklaces
   Availability: Available
@@ -799,7 +813,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/levar-neilson-gift-card.png?v=1781426418
     Price: $1,000.00 USD
 - [Infinity Symbol Photo Projection Bracelet | Le'Var](https://levarjewelry.com/products/customized-infinity-symbol-photo-projection-bracelet): Infinity symbol photo projection bracelet in copper or S925 silver. Your photo hidden inside the gemstone. Unique personalized gift. Free shipping available.
-  Updated: 2026-12-10T22:33:04Z
+  Updated: 2026-12-23T23:52:03Z
   Vendor: Le'Var
   Product Type: Bracelets
   Availability: Available
@@ -847,7 +861,7 @@
     Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/4b22dfb2-d441-4186-bcdf-33f48c4afd17.jpg?v=1782576468
     Price: $49.00 USD
 - [Heart Photo Projection Bangle Bracelet | Le'Var](https://levarjewelry.com/products/customized-heart-photo-projection-bangle-bracelet): Heart photo projection bangle bracelet in S925 silver, 18K gold, or rose gold. Your photo hidden inside the gemstone. Unique personalized gift. Free shipping.
-  Updated: 2026-12-10T22:33:05Z
+  Updated: 2026-12-23T23:52:05Z
   Vendor: Le'Var
   Product Type: Bracelets
   Availability: Available
@@ -2509,53 +2523,7 @@
   - [Rose gold / Titanium steel / 23.6+2in（60+5cm）](https://levarjewelry.com/products/fashion-simple-hollow-heart-projection-necklace?variant=51889971757377)
     Availability: Available
     Price: $46.00 USD
-- [Exquisite fashion round with deer diamond design projection necklace](https://levarjewelry.com/products/exquisite-fashion-round-with-deer-diamond-design-projection-necklace): Welcome to the world of fine and stylish jewelry, we proudly present a beautiful and stylish Round With Deer Diamond Design Projection Necklace. Combining a delicate circular design with a charming deer-shaped element, this jewelry will forever treasure your precious memories in a gemstone through the luxury and projection technology of diamonds, adding a unique charm to your style.Material: Titanium steel.Features and functions:Attractive Circular Design: Each necklace features an attractive circular design, representing perfection and infinity. This design is full of classic beauty and suitable for all styles.Luxury Diamond Inlay: Diamond represents luxury and preciousness, we have inlaid exquisite diamonds on the necklace to make it more noble and dazzling.High-Definition Projection: The built-in projection gem can project your uploaded photos in high-definition, ensuring that every detail of the photo is clearly visible.When placing your order, you will have the opportunity to upload the photos you wish to project. This can be a photo of you with your loved ones, friends or a special moment.Our professional team will carefully process your photos to ensure that the image on the projection stone is perfect.The Perfect Combination of Classic and Memories: Delicate Fashion Round Deer Diamond Design Projection Necklace is not just a piece of jewelry, it is the perfect combination of classic beauty and cherished memories. It will forever treasure your precious moments and deer-shaped elements in a gemstone, and every time you wear it is a beautiful tribute to classics and memories.
-  Updated: 2026-12-10T22:33:11Z
-  Vendor: Le'Var
-  Product Type: Necklaces
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/31154cb5-7c9b-4e13-8374-e817c46dbcb0.jpg?v=1782577301
-  - [Silver / 15.7+2in（40+5cm）](https://levarjewelry.com/products/exquisite-fashion-round-with-deer-diamond-design-projection-necklace?variant=51889972642113)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/455663cf-df8a-465c-ab90-5c474d24f1e0.jpg?v=1782577301
-    Price: $46.00 USD
-  - [Silver / 17.7+2in（45+5cm）](https://levarjewelry.com/products/exquisite-fashion-round-with-deer-diamond-design-projection-necklace?variant=51889972674881)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/455663cf-df8a-465c-ab90-5c474d24f1e0.jpg?v=1782577301
-    Price: $46.00 USD
-  - [Silver / 19.6+2in（50+5cm）](https://levarjewelry.com/products/exquisite-fashion-round-with-deer-diamond-design-projection-necklace?variant=51889972707649)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/455663cf-df8a-465c-ab90-5c474d24f1e0.jpg?v=1782577301
-    Price: $46.00 USD
-  - [Silver / 21.6+2in（55+5cm）](https://levarjewelry.com/products/exquisite-fashion-round-with-deer-diamond-design-projection-necklace?variant=51889972740417)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/455663cf-df8a-465c-ab90-5c474d24f1e0.jpg?v=1782577301
-    Price: $46.00 USD
-  - [Silver / 23.6+2in（60+5cm）](https://levarjewelry.com/products/exquisite-fashion-round-with-deer-diamond-design-projection-necklace?variant=51889972773185)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/455663cf-df8a-465c-ab90-5c474d24f1e0.jpg?v=1782577301
-    Price: $46.00 USD
-  - [Rose gold / 15.7+2in（40+5cm）](https://levarjewelry.com/products/exquisite-fashion-round-with-deer-diamond-design-projection-necklace?variant=51889972805953)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/ff8e38db-b309-401e-aa73-bb928265b048.jpg?v=1782577301
-    Price: $46.00 USD
-  - [Rose gold / 17.7+2in（45+5cm）](https://levarjewelry.com/products/exquisite-fashion-round-with-deer-diamond-design-projection-necklace?variant=51889972838721)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/ff8e38db-b309-401e-aa73-bb928265b048.jpg?v=1782577301
-    Price: $46.00 USD
-  - [Rose gold / 19.6+2in（50+5cm）](https://levarjewelry.com/products/exquisite-fashion-round-with-deer-diamond-design-projection-necklace?variant=51889972871489)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/ff8e38db-b309-401e-aa73-bb928265b048.jpg?v=1782577301
-    Price: $46.00 USD
-  - [Rose gold / 21.6+2in（55+5cm）](https://levarjewelry.com/products/exquisite-fashion-round-with-deer-diamond-design-projection-necklace?variant=51889972904257)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/ff8e38db-b309-401e-aa73-bb928265b048.jpg?v=1782577301
-    Price: $46.00 USD
-  - [Rose gold / 23.6+2in（60+5cm）](https://levarjewelry.com/products/exquisite-fashion-round-with-deer-diamond-design-projection-necklace?variant=51889972937025)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0666/1518/1633/files/ff8e38db-b309-401e-aa73-bb928265b048.jpg?v=1782577301
-    Price: $46.00 USD
-[List Continued](https://levarjewelry.com/a/llms-agent/llms.txt?shop=blackboxjewelry-926.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDI5NTg3Nzk2MDAwMSwibGFzdF92YWx1ZSI6IjEwMjk1ODc3OTYwMDAxIn0%3D)
+[List Continued](https://levarjewelry.com/a/llms-agent/llms.txt?shop=blackboxjewelry-926.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDI5NTg3NzkyNzIzMywibGFzdF92YWx1ZSI6IjEwMjk1ODc3OTI3MjMzIn0%3D)
 
 ## Collections
 
@@ -2563,16 +2531,16 @@
   Updated: 2026-12-10T20:46:14Z
   Total Products: 7
 - [Necklaces](https://levarjewelry.com/collections/necklaces): Discover necklaces for men and women at Le'Var Neilson. Find your signature piece, refine your everyday look, or choose a meaningful gift.
-  Updated: 2026-12-22T06:51:15Z
+  Updated: 2026-12-24T04:25:55Z
   Total Products: 269
 - [Rings](https://levarjewelry.com/collections/rings): Explore rings for men and women at Le'Var Neilson. Express your personal style, celebrate a connection, or find a meaningful gift.
-  Updated: 2026-12-20T07:56:27Z
+  Updated: 2026-12-30T00:25:15Z
   Total Products: 216
 - [Bridal & Engagement Jewelry](https://levarjewelry.com/collections/bridal-engagement-jewelry): Explore bridal and engagement jewelry at Le'Var Neilson. Celebrate your commitment, honor your connection, and find a piece for your next chapter.
-  Updated: 2026-12-20T07:30:55Z
+  Updated: 2026-12-30T00:25:15Z
   Total Products: 65
 - [Earrings](https://levarjewelry.com/collections/earrings): Explore earrings for men and women at Le'Var Neilson. Find your everyday finishing touch, express your personal style, or choose a meaningful gift.
-  Updated: 2026-12-17T10:24:19Z
+  Updated: 2026-12-27T09:15:30Z
   Total Products: 31
 - [Gift Cards](https://levarjewelry.com/collections/gift-cards): Give the gift of fine moissanite jewelry with a Le'Var Neilson Gift Card. Redeemable on any piece, delivered instantly, and never expires.
   Updated: 2026-12-10T20:46:14Z
@@ -2599,10 +2567,10 @@
   Updated: 2026-12-17T09:35:48Z
   Total Products: 2
 - [Moissanite Bridal Sets](https://levarjewelry.com/collections/moissanite-bridal-sets): Shop moissanite bridal jewelry sets at Le'Var Neilson. Curated rings, earrings & necklace pairings for your wedding day.
-  Updated: 2026-12-20T02:10:58Z
+  Updated: 2026-12-30T00:25:15Z
   Total Products: 11
 - [Moissanite Everyday Stack](https://levarjewelry.com/collections/moissanite-everyday-stack): Shop moissanite everyday stack jewelry at Le'Var Neilson. Mix & match rings, bracelets, and necklaces for effortless daily luxury.
-  Updated: 2026-12-20T02:10:58Z
+  Updated: 2026-12-30T00:25:15Z
   Total Products: 16
 - [Men's Necklaces](https://levarjewelry.com/collections/mens-necklaces): Shop premium men's necklaces at Le'Var — Cuban link chains, cross pendants, dragon designs & more. Bold jewelry for men who lead.
   Updated: 2026-12-22T06:51:15Z
@@ -2614,13 +2582,13 @@
   Updated: 2026-12-15T02:58:44Z
   Total Products: 6
 - [Women's Earrings](https://levarjewelry.com/collections/womens-earrings): Shop premium women's earrings at Le'Var — moissanite studs, drop earrings, hoops & custom designs in 925 sterling silver.
-  Updated: 2026-12-17T10:24:19Z
+  Updated: 2026-12-27T09:15:30Z
   Total Products: 13
 - [Personalized Jewelry](https://levarjewelry.com/collections/personalized-jewelry): Explore personalized jewelry at Le'Var Neilson. Celebrate your story or choose a meaningful gift. See each piece for available customization options.
-  Updated: 2026-12-10T20:46:16Z
+  Updated: 2026-12-23T05:36:23Z
   Total Products: 197
 - [Women's Necklaces](https://levarjewelry.com/collections/womens-necklaces): Shop premium women's necklaces at Le'Var — moissanite pendants, diamond-cut chains & personalized pieces in sterling silver and gold.
-  Updated: 2026-12-18T04:46:14Z
+  Updated: 2026-12-24T04:25:55Z
   Total Products: 55
 - [Birthstone Jewelry](https://levarjewelry.com/collections/birthstone-jewelry): Explore birthstone jewelry at Le'Var for meaningful birthday gifts and personal style. See each piece for stone details, materials, and available options.
   Updated: 2026-12-10T20:46:16Z
@@ -2644,11 +2612,11 @@
   Updated: 2026-12-20T11:52:10Z
   Total Products: 106
 - [Art-shiney Collections](https://levarjewelry.com/collections/art-shiney-collections): Internal collection of Le’Var jewelry sourced through Artshiney, including personalized necklaces, rings, bracelets, earrings, and statement chains. Use this collection to organize supplier products and review listings in one place.
-  Updated: 2026-12-22T06:51:15Z
-  Total Products: 346
+  Updated: 2026-12-26T06:57:29Z
+  Total Products: 347
 - [Statement Jewelry](https://levarjewelry.com/collections/statement-jewelry): Explore Le'Var statement jewelry, featuring bold rings, chains, and bracelets with hip-hop-inspired style and standout shine.
-  Updated: 2026-12-22T06:51:14Z
-  Total Products: 14
+  Updated: 2026-12-26T06:57:29Z
+  Total Products: 15
 
 ## Blogs
 
@@ -2749,6 +2717,9 @@
     Author: Le'Var Neilson Jewelry
   - [Step-by-Step Tutorial: Designing a Ring with Custom Gemstone Placement](https://levarjewelry.com/blogs/news/step-by-step-tutorial-designing-a-ring-with-custom-gemstone-placement): Step-by-Step Tutorial: Designing a Ring with Custom Gemstone Placement
     Updated: 2026-12-20T00:03:07Z
+    Author: Le'Var Neilson Jewelry
+  - [Comprehensive Gemstone Checklist for Beginners and Hobbyists](https://levarjewelry.com/blogs/news/comprehensive-gemstone-checklist-for-beginners-and-hobbyists): Comprehensive Gemstone Checklist for Beginners and Hobbyists
+    Updated: 2026-12-27T00:03:18Z
     Author: Le'Var Neilson Jewelry
 
 ## Store Pages
