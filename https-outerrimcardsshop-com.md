@@ -6,7 +6,7 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-06-06T08:41:56Z
 - Contact Email: thebigpicturephotogrphy@gmail.com
-- Updated At: 2026-12-22T01:10:47.315Z
+- Updated At: 2026-12-30T00:55:19.256Z
 
 ## Products
 
@@ -162,21 +162,21 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/51JWnMBmdCL._AC_SL1000_570f75ea-4acc-48e8-bf45-b5bb63319f73.jpg?v=1796218991
   Price: 189,00 € EUR
 - [Interaktiver Kopf Deadpool – Marvel Legends, Englisch](https://outerrimcardsshop.com/products/hasbro-marvel-legends-deadpools-interaktiver-premium-kopf-beweglich-elektronische-sprachfunktion-nur-in-englisch-app-optimiertes-sammlerobjekt-fur-erwachsene): PREMIUM: Nun können die Fans endlich einen Teil von Deadpool ergattern. Dieser Marvel Legends Deadpool Interaktiver Premium Kopf verwandelt Nerds in echte Superhelden DER KOPF BEWEGT SICH HIN UND HER, WIE EINE BALLERINA: Hat Deadpools Kopf keine Augen? Natürlich! Er ist mit Motoren und Sensoren für all die ausdrucksstarken Bewegungen und Interaktionen ausgestattet, genau wie die Köpfe der Fans ES GIBT ÜBER 600 SOUNDS UND SÄTZE (nur in Englisch): Deadpools Kopf redet viel mehr als in dem Film, dessen Namen wir nicht nennen können. Es dürfte allen klar sein, welcher gemeint ist APP-OPTIMIERT, FÜR JEDE MENGE SPASS: Mit der kostenlosen App (so ist es, keine Ausreden) können verschiedene [ZENSIERTE] Sprüche, Streiche und Beleidigungen wiedergegeben werden. (App nur in Englisch) INTERAKTION: Dank all dieser tollen Funktionen können die Fans es kaum erwarten, den kleinen Knopf zu drücken und mich zu ihrem Warenkorb hinzuzufügen › Weitere Produktdetails
-  Updated: 2026-12-20T10:22:03Z
+  Updated: 2026-12-24T08:18:47Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61mern6LfjL._AC_SL1200.jpg?v=1796238238
-  Price: 118,06 € EUR
+  Price: 121,49 € EUR
 - [Rollenspielmaske Wolverine – Marvel Legends, Gelb, 1:1](https://outerrimcardsshop.com/products/marvel-legends-series-wolverine-premium-rollenspielmaske-gelb): Produktbeschreibung Hasbro Marvel Legends präsentiert stolz diese Reproduktion von Wolverines ikonischer Maske aus dem Deadpool & Wolverine Film der Marvel Studios. Die Maske kommt in einem 1:1 Maßstab. Die Rollenspielmaske mit Premium-Design und Deko besticht durch den charakteristischen gelben und schwarzen Look. Das Marvel Rollenspielset enthält einen Ständer und eignet sich hervorragend zur Präsentation in der eigenen Sammlung. Es kann auch von Fans ab 14 Jahren zu einem Wolverine Halloween-Kostüm oder Marvel Cosplay getragen werden. Hiermit können sich Fans ausmalen, sich an der Seite von Deadpool für einen spannenden Kampf ums Überleben zu rüsten. Marvel Legends Action-Figuren, Rollenspielartikel und Sammlerobjekte laden dazu ein, Filmszenen zum Leben zu erwecken. (Jeweils separat erhältlich. Je nach Verfügbarkeit.) Copyright 2025 MARVEL. HASBRO und alle damit verbundenen Marken und Logos sind Marken von Hasbro, Inc. Gebrauchsanweisung Tragen Sie die Maske auf Ihrem Kopf. P.when('A').execute(function(A) { A.on('a:expander:toggle_description:toggle:collapse', function(data) { window.scroll(0, data.expander.$expander[0].offsetTop-100); }); }); Warnhinweise Ab 14 Jahren Nur äußerlich reinigen. Anschrift Hersteller/Importeur Hasbro DEADPOOL & WOLVERINE VON DEN MARVEL STUDIOS: Diese Premium Wolverine Maske ist durch die Erscheinung des Charakters im Film inspiriert OFFIZIELL LIZENZIERTER MARVEL ROLLENSPIELARTIKEL: Die Maske aus der Hasbro Marvel Legends Series zeigt ein Premium-Design mit detaillierter Formgebung und Materialien, die sie zu einem großartigen Geschenk für Marvel Fans und Sammler machen INKLUSIVE STÄNDER ZUM AUSSTELLEN: Mit dem enthaltenen Ständer kann die Wolverine Maske stolz in der eigenen Sammlung präsentiert werden IM LOOK ZUM FILM: Die Maske zeigt die kultigen X-Men Farben Gelb und Schwarz sowie weiße Linsen und ein Dekor mit Kampfspuren 1:1 SKALA: Die Maske kommt in einem 1:1 Maßstab in Einheitsgröße und mit herausnehmbarem Innenpad für eine bequeme Passform › Weitere Produktdetails
-  Updated: 2026-12-17T02:16:18Z
+  Updated: 2026-12-27T07:53:12Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71NTWbONDuL._AC_SL1500.jpg?v=1796254884
-  Price: 159,23 € EUR
+  Price: 175,43 € EUR
 - [Schild Captain America – Marvel Legends für Erwachsene](https://outerrimcardsshop.com/products/marvel-legends-series-captain-america-schild-rollenspielarktikel-fur-erwachsene): Produktbeschreibung Marvel Legends präsentiert stolz diese hochwertige Reproduktion des Vibranium-Schildes von Captain America, wie er im Marvel Cinematic Universe erscheint − und jetzt natürlich zu Sam Wilson gehört. Mit einer filmgetreuen Formgebung und Details rund um den Schild könnte dies der nächste wichtige Marvel Legends Rollenspielartikel in einer Sammlung sein. (Zusätzliche Produkte sind jeweils separat erhältlich.) Copyright 2024 MARVEL. Hasbro sowie alle dazugehörigen Begriffe sind Marken von Hasbro. Gebrauchsanweisung Passen Sie die Gurte so an, dass das Schild an Ihren Arm passt, und verwenden Sie es dann für Rollenspielaktivitäten. P.when('A').execute(function(A) { A.on('a:expander:toggle_description:toggle:collapse', function(data) { window.scroll(0, data.expander.$expander[0].offsetTop-100); }); }); Warnhinweise Ab 18 Jahren geeignet ACHTUNG: ERSTICKUNGSGEFAHR – Kleinteile. Für Kinder unter 3 Jahren nicht geeignet. MARVEL STUDIOS CAPTAIN AMERICA: BRAVE NEW WORLD: Dieser Marvel Schild ist ein Sammlerobjekt und ist von Marvel Studios Captain America: Brave New World inspiriert − ein tolles Geschenk für Sammler und erwachsene Fans ROLLENSPIELSCHILD FÜR ERWACHSENE: Dank dem 1:1 Maßstab ist das Schild ideal als Ergänzung eines Kostüms oder, um es in der eigenen Sammlung zu präsentieren ORIGINALGRÖSSE MIT EINEM DURCHMESSER VON 60 CM: Dank seines kultigen Designs und seiner Robustheit bietet der rot-weiß-blaue Premium-Rollenspielschild von Captain America die ultimative Kombination für Angriff und Verteidigung VERSTELLBARE RIEMEN: Dieser Rollenspielschild verfügt über verstellbare Riemen, um sicherzustellen, dass sein Besitzer immer bereit für ein Battle ist ES GIBT NOCH ANDERE PREMIUM-ROLLENSPIELARTIKEL AUS DER MARVEL LEGENDS SERIES: Fans der Marvel Cinematic Universe Reihe können noch weitere Marvel Legends Artikel zu den Filmen und Serien sammeln. (Jeweils separat erhältlich. Je nach Verfügbarkeit.) › Weitere Produktdetails
-  Updated: 2026-12-17T00:37:50Z
+  Updated: 2026-12-25T23:08:34Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -211,26 +211,26 @@
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/51uP55M2-gL.jpg?v=1796222877
     Price: 86,10 € EUR
 - [2025 Topps Chrome Star Wars – Fabrikversiegelt – Wertbox](https://outerrimcardsshop.com/products/2025-topps-chrome-star-wars-fabrikversiegelt-wertbox): Die 2025 Topps Chrom-Star-Wars-Vorteilsbox vereint ikonische Momente und Charaktere aus der gesamten Star-Wars-Zeitleiste durch eine Vielzahl von Einsätzen, Parallelen und Autogrammformaten. Diese Veröffentlichung enthält exklusive Star Wars-Karten, die Schlüsseldesigns und Erstauftritte in der ganzen Galaxie in Szene setzen. In diesen Packungen finden Sammler Chrom-Refraktorkarten, Autogramme mit mehreren Charakteren und Einlagen aus neuen Serien und klassischen Trilogien. Die Basis-Checkliste für 200 Karten erweitert das Topps Chrome-Star-Wars-Universum, um Debütkarten, die den ersten Auftritt einer Figur auf einer Topps Karte identifizieren. Ziehen Sie Karten von saga-spannenden Figuren wie Moff Gideon, Luthen Rael, Bo-Katan Kryze, R2-D2 und Emperor Palpatine oder entdecken Sie neue Einsteckkarten wie Comicfractor, Kyber Light und Galactic Graffiti. Egal, ob Sie ein Star Wars-Kartenset organisieren, Ihre Sammelkartensammlung erweitern oder nach seltenen Autogrammkarten suchen, diese Star Wars Chrome Value Box bietet das Sammelerlebnis. Sammeln Sie Star Wars in Chrom: Erleben Sie ikonische Momente mit den Topps Chrom Star Wars 2025 Karten, einem versiegelten Fabrikstart von Star Wars mit legendären Charakteren wie Luke Skywalker, Darth Vader und The Mandalorian. Jedes verchromte Paket bietet Sammelkarten aus der ganzen Galaxis, einschließlich Film-Hits und Disney+-Serien. Inhalt der Box: Packe 8 Packungen mit je 5 Karten aus: insgesamt 40 Star Wars Sammelkarten. Suche nach Basiskarten, chromierten Parallelen von Star Wars, neuen Einlegerkarten, seltenen Autogrammkarten und Refraktor-Versionen. Charaktere wie Ahsoka Tano, Kylo Ren und Cassian Andor können in diesem versiegelten Set aus der gesamten Galaxie vorkommen. Vervollständige das Basisspiel mit 200 Chromkarten: Das Basisspiel dieser Star Wars 2025 Karten umfasst 200 Karten, die Helden und Schurken aus verschiedenen Trilogien und neuen Serien hervorheben. Erstelle parallele Versionen und absolviere Charakterrennen mit Namen wie Grogu, Padmé Amidala und Boba Fett. Diese vollständige Checkliste ist unerlässlich für jeden Star Wars-Kartensammler. Entdecke eine Galaxie voller Einleger: Die Reihe der chromglänzenden Star Wars Sammelkarten-Einleger konzentriert sich auf Themen von neuen Shows und seltene Kunstkarten. Sammeln Sie Karten der neuen Serien Skeleton Crew und Acolyte. Suche nach Sammelkarten von Galactic Graffiti, Kyber Light, Outerworld Oddities und Comicfractor. Nostalgische Sets wie Tribute to '75, Double Vision und Star Wars by the Number gesellen sich zu limitierten Variationen wie Reflections, Bonus Stage und One with the Force. Suche nach Autogrammkarten: Einige Boxen können signierte Star Wars-Karten enthalten, einschließlich Signaturkarten von Schauspielern wie Harrison Ford als Han Solo, Pedro Pascal als The Mandalorian, Jude Law als Jod Na Nawood und Diego Luna als Cassian Andor. Suchen Sie nach Dual- und Triple-Autos, Bildvarianten und signierten Karten aus dem Tribute to '75 Insertionsspiel. Ein vollständiges Star Wars-Erlebnis: Die Tiefe der Topps-Sammelkarten mit Chrom kommt in allen Formaten, mit Parallelen, exklusiven Einlegern und Autos, die an Charaktere aus allen Epochen gebunden sind. Suchen Sie nach herausragenden Karten von Yoda, Chewbacca, C-3PO und Jar Jar Binks in dieser umfangreichen Veröffentlichung. › Weitere Produktdetails Marke Topps Qualitätsstufe Mint Eingeteilt in PSA Anzahl der Einheiten 8.0 stück Parallel Typ Modell parallel
-  Updated: 2026-12-21T05:42:26Z
+  Updated: 2026-12-28T07:06:42Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81xEPDlZLIL._AC_SL1500.jpg?v=1793419137
-  Price: 135,92 € EUR
+  Price: 116,83 € EUR
 - [Einzelkarte Padmé Amidala 203 – Force Attax Movie, Deutsch](https://outerrimcardsshop.com/products/star-wars-force-attax-movie-cards-einzelkarte-203-padme-amidala-star-karte-deutsch): TOPPS Star Wars Force Attax - Boosterfrisch - FAMOV1-203 - Star Card - PADMÉ AMIDALA - Senator - Die Republik Altersgruppe (Beschreibung) Kind Marke Topps Thema Sterne Material Karton Cartoonfigur Star Wars
-  Updated: 2026-12-17T00:37:52Z
+  Updated: 2026-12-24T13:42:41Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81zVAQOWxFL._AC_SL1376.jpg?v=1793419537
-  Price: 12,83 € EUR
+  Price: 14,18 € EUR
 - [Booster Star Wars Unlimited Legenden der Macht – Französisch](https://outerrimcardsshop.com/products/asmodee-ffg-star-wars-unlimited-sammelkartenspiel-legenden-der-macht-booster-mit-16-karten-fur-erwachsene-und-kinder-ab-12-jahren-fur-2-spieler-franzosische-version): STAR WARS UNLIMITED - Legenden of the Force enthält Charaktere und Elemente aus verschiedenen Epochen der Star Wars-Galaxie mit besonderem Fokus auf Machtbenutzer wie Jedi und Sith. Ergänzen Sie Ihre Sammlung: Jeder Booster enthält 16 Karten, darunter etwa 1 Leader, 1 Basis/, 9 Gemeinsame, 3 ungewöhnliche, 1 seltene oder legendäre, 1 Premiumfolie. Es gibt keine besondere Kartenrarität innerhalb eines Boosters, einer Box oder eines Displays. Seltene Karten: Entdecken Sie 1 seltene oder legendäre Karte und 1 Folienkarte in jedem Booster. Es bietet auch eine Chance, eine seltene Variante "Hypersespace" oder "Showcase" zu entdecken und sorgt so für Spannung beim Öffnen Ihrer Boosters. VERBESSERN SIE IHRE STRATEGIE: Mit diesem Booster ergänzen Sie Ihre Sammlung und entwickeln Sie Strategien einfacher. Ideal für Sammler und begeisterte Spieler Für Star Wars und TCG: Jeder Booster ermöglicht es Ihnen, Ihre Decks anzupassen, um alle Formate zu spielen: 20 Minuten von Angesicht zu Angesicht, Multiplayer, Draft, versiegelt › Weitere Produktdetails Altersgruppe (Beschreibung) Kinder, Erwachsene Anzahl der Player 2+ Marke Asmodee Thema Sammelkartenspiel Material Papier
-  Updated: 2026-12-21T03:44:19Z
+  Updated: 2026-12-28T04:46:22Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/719gvJdr5GL._AC_SL1500.jpg?v=1796247908
-  Price: 9,69 € EUR
+  Price: 8,95 € EUR
 - [Display Star Wars Unlimited Spark of Rebellion, 24, Englisch](https://outerrimcardsshop.com/products/star-wars-unlimited-tcg-spark-of-rebellion-booster-display-24-booster-packs--card-game-alter-12-2-spieler-20-minuten-von-fantasy-flight-games-englisch): GALAKTISCHES KARTEN-ABENTEUER: Begib dich auf eine epische Reise mit 24 einzeln verpackten Booster-Packs. HERAUSRAGENDES KARTENSPIEL: Taucht ein in Star Wars: Unlimited mit dem Der Funke einer Rebellion Booster Display RARITÄTEN ENTHALTEN: Jeder Booster enthält 16 Karten, darunter: 1 Anführerkarte, 1 Basis-/Markerkarte, 9 gewöhnliche Karten, 3 ungewöhnliche Karten 1 seltene oder legendäre Karte sowie 1 Premium-Foilkarte AUFBAU UND STRATEGIE: Erwerbe 24 Booster-Packs in einem Display, um deine Kartensammlung aufzubauen und unschlagbare Strategien für dein Star Wars: Unlimited Abenteuer zu entwickeln EPISCHE KARTENKOMBINATIONEN: Erweitere dein Deck mit grenzenlosen Kartenkombinationen für spannende Kämpfe › Weitere Produktdetails Marke Asmodee Qualitätsstufe Unabgestuft Eingeteilt in TCG Anzahl der Einheiten 1.0 stück Name des Teams Star Wars
   Updated: 2026-12-17T00:37:53Z
   Vendor: Outerrimcards
@@ -267,12 +267,12 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/51s7QfP1EnL._AC_SL1080.jpg?v=1796222613
   Price: 44,54 € EUR
 - [Yu-Gi-Oh! Structure Deck Realm of Light – Deutsch](https://outerrimcardsshop.com/products/yu-gi-oh--card-game-structure-deck-realm-of-light-unlimited-deutsche-ausgabe-mehrfarbig): Produktbeschreibung Realm of Light bietet eine Neuinterpretation des Lichtverpflichtet-Deck-Themas, das sich über Jahre hinweg sehr großer Beliebtheit erfreute und Neuauflagen einzelner Lichtverpflichtet-Karten für verstärkte Nachfrage bei den jeweiligen Produkten sorgten. Lichtverpflichtet-Monster sind mit fantastischen Effekten, mit hohen ATK/DEF oder gar mit beidem gesegnet, und für dieses Deck wurden die mächtigsten Lichtverpflichtet-Monster und –Unterstützer ausgewählt. Lichtverpflichtete hatten bisher noch keine Monster für das Extra Deck, doch dies ändert sich jetzt mit dem brandneuen Synchromonster, Michael, der Erz-Lichtverpflflichtete, das gezielt eine Karte des Gegners verbannen und gleichzeitig das Deck und die Life Points seines Duellanten auffüllen kann. Das Deck enthält außerdem zwei Lichtverpflichtet-Empfänger-Monster! Und eine besondere Schwachstelle bisheriger Lichtverpflichtet-Decks wird endlich geschlossen, mit Lichtverpflflichtetes Heiligtum, einer speziellen Zauberkarte als Weltpremiere! Warnhinweise Nicht für Kinder unter 36 Montaten geeignet. Realm of Light bietet eine Neuinterpretation des Lichtverpflichtet-Deck-Themas, das sich über Jahre hinweg sehr großer Beliebtheit erfreute und Neuauflagen einzelner Lichtverpflichtet-Karten für verstärkte Nachfrage bei den jeweiligen Produkten sorgten Lichtverpflichtet-Monster sind mit fantastischen Effekten, mit hohen ATK/DEF oder gar mit beidem gesegnet, und für dieses Deck wurden die mächtigsten Lichtverpflichtet-Monster und –Unterstützer ausgewählt. Lichtverpflichtete hatten bisher noch keine Monster für das Extra Deck, doch dies ändert sich jetzt mit dem brandneuen Synchromonster, Michael, der Erz-Lichtverpflflichtete, das gezielt eine Karte des Gegners verbannen und gleichzeitig das Deck und die Life Points seines Duellanten auffüllen kann Das Deck enthält außerdem zwei Lichtverpflichtet-Empfänger-Monster! Und eine besondere Schwachstelle bisheriger Lichtverpflichtet-Decks wird endlich geschlossen, mit Lichtverpflflichtetes Heiligtum, einer speziellen Zauberkarte als Weltpremiere › Weitere Produktdetails Altersgruppe (Beschreibung) Kind Anzahl der Player 2 Spieler Marke Yu-Gi-Oh! Thema Fantasy Material Papier
-  Updated: 2026-12-17T00:37:56Z
+  Updated: 2026-12-28T04:10:32Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61TQW3h0wWL._AC_SL1400.jpg?v=1796232305
-  Price: 18,83 € EUR
+  Price: 18,32 € EUR
 - [Yu-Gi-Oh! Justice Hunters Display 1. Auflage – Deutsch](https://outerrimcardsshop.com/products/yu-gi-oh--card-game-justice-hunters-display-1-auflage-deutsche-ausgabe): Produktbeschreibung Justice Hunters bringt dir drei brandneue Themen, die das Yu-Gi-Oh!  CARD GAME ordentlich durcheinanderwirbeln – jedes mit einem eigenen Fokus auf eine andere Art von Extra Deck-Monster! Drachoschwanz vereint Drachen und Hexer zu einem neuen Fusions-basierten Deck-Thema. Neben mächtigen neuen Fusionsmonstern und Fusionszaubern verfügen Drachoschwanz-Monster über zusätzliche Fähigkeiten, um deine Fusionsbeschwörungen zu stärken. Jedes Mal, wenn du ein Drachoschwanz-Monster als Fusionsmaterial verwendest, erhältst du eine Drachoschwanz-Zauber- oder -Fallenkarte aus deinem Deck. (Einige Drachoschwanz-Karten können noch mehr – sie zerstören oder annullieren auch gegnerische Karten!) Und jedes Drachoschwanz-Monster hat eine zusätzliche Spezialfähigkeit – etwa, sich selbst ins Deck zurückzumischen oder während des Zuges deines Gegners eine Fusionsbeschwörung durchzuführen. Blicke hinauf zu den Sternen und entdecke eine magische neue Fusionswelt! Aller guten Dinge sind Neun! Lerne das K9-Team kennen, die Verbrechensbekämpfer der Zukunft, die den Monstern deines Gegners zeigen, wo der Hammer hängt! K9 ist ein schnelles, auf Xyz fokussiertes Deck, mit dem du rasch Monster der Stufe 5 einsetzen und Xyz-Beschwörungen durchführen kannst – sogar während des Zuges deines Gegners! Du hast noch ein altes Lieblings-Xyz-Monster Rang 5? Dann ist es Zeit für ein Comeback, denn die Effekte von K9 harmonieren mit JEDEM Xyz-Monster des Rangs 5! Mmm. Lecker. Justice Hunters enthält 60 Karten: 10 Ultra Rares 10 Super Rares 40 Rares (einige davon auch als Super Rare erhältlich) 15 Karten sind auch als Collector‘s Rares erhältlich Außerdem sind zusätzliche Karten auch als Starlight Rare erhältlich Jedes Pack enthält 7 Karten: 1 Foil-Karte pro Pack 6 Rare Karten pro Pack Warnhinweise Keine Angabe Enthält drei brandneue Deck-Themen, jeweils mit Fokus auf Fusion-, Xyz- oder Extra Deck-Monster Drachoschwanz-Deck kombiniert Drachen & Hexer mit starken Fusionsfähigkeiten und vielseitigen Zauber-/Fallenkarten K9-Thema bringt futuristische Verbrechensbekämpfer mit schnellen Xyz-Beschwörungen – sogar im Zug des Gegners Insgesamt 60 Karten: 10 Ultra Rares, 10 Super Rares, 40 Rares – davon 15 auch als Collector’s Rares Boosterpack-Layout: 7 Karten pro Pack (1 Foil + 6 Rares), mit Chance auf Starlight Rares für Sammler › Weitere Produktdetails Marke Yu-Gi-Oh! Anzahl der Einheiten 1.0 stück Thema Anime Ist signiert Nein Enthaltene Komponenten Karten
   Updated: 2026-12-17T00:37:57Z
   Vendor: Outerrimcards
@@ -281,28 +281,28 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/51PzN76vlQL._AC.jpg?v=1796220126
   Price: 60,68 € EUR
 - [Yu-Gi-Oh! Speed Duel GX Duel Academy Box – Deutsch](https://outerrimcardsshop.com/products/yu-gi-oh--card-game-speed-duel-gx-duel-academy-box-deutsche-ausgabe): Brandneue Fertigkeitskarten führen legendäre Duellanten aus dem Yu-Gi-Oh! GX-Anime in Speed Duel ein! Werde zum “Elementar-HERO”-Enthusiasten Jaden Yuki, erfülle dein Schicksal als Aster Phoenix, erteile der Klasse eine Lektion als Dr. Crowler und vieles mehr! Jede Menge neue Karten für Speed Duel, mit denen du dein bereits vorhandenes Speed-Duel-Deck ergänzen oder neue Strategien ausprobieren kannst! Duelliere dich stilvoll mit Secret-Rare-Varianten beliebter Karten aus der GX-Ära! Und vieles mehr! › Weitere Produktdetails Altersgruppe (Beschreibung) Kind Anzahl der Player 8 Marke Yu-Gi-Oh! Thema Spiel Material Karton
-  Updated: 2026-12-17T00:37:57Z
+  Updated: 2026-12-24T08:43:48Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71Lr0p_TpbL.jpg?v=1796254083
-  Price: 28,59 € EUR
+  Price: 35,09 € EUR
 - [One Piece TCG OP-14 Booster Box – 24 Packungen](https://outerrimcardsshop.com/products/one-piece-tcg-das-azurblaue-meer-der-sieben-booster-box-op-14-24-packungen): Produktbeschreibungen OP-14 thematisiert sich um die Sieben Warlords of the Sea! Sowohl neue als auch klassische Mitglieder der Sieben Warlords machen zusammen mit Charakteren aus ihren jeweiligen Crews einen großen Auftritt. Karten, die zuvor erschienen sind, sind in verschiedenen Farben erhältlich und sorgen für ein frisches Spielerlebnis. Die Hälfte der EB-04-Karten ist im Lieferumfang enthalten. EB-04-Karten erscheinen zuerst für die englische Version! Zur Vorbereitung auf die weltweite Veröffentlichung wurden die EB-04-Karten zweigeteilt. Die erste Hälfte ist in OP-14 enthalten, und die zweite Hälfte wird in OP-15 enthalten. Darüber hinaus werden die EB-04-Karten zuerst für die englische Version veröffentlicht! Machen Sie sich bereit, eine brandneue Spielumgebung zu genießen! Jede Box enthält 1 Box-Topper. In jeder Box ist ein Box-Topper enthalten, der den mehrfachen Kauf fördert. 1 Karte pro Packung, insgesamt 6 Arten. Rarität: Leader:6 Common:60 Uncommon:30 Rare:37 Super Rare:15 Secret Rare:2 Special Card:6 Treasure Rare:1 DON!! Karte:1 157+1 Kartentypen *Dieses Produkt enthält auch alternative Kunst- und Paralleldesign-Karten aus den oben genannten Typen. Konfiguration 1 Booster Pack:12 Karten 1 Display Box:24 Packs Gebrauchsanweisung 1. Öffnen Sie die Box. 2. Entfernen Sie die 24 Packungen Karten. 3. Entfernen Sie den Box-Topper. OP-14 hat das Thema der Seven Warlords of the Sea! › Weitere Produktdetails Marke BANDAI Qualitätsstufe 1 Stück Eingeteilt in TCG Anzahl der Einheiten 1.0 stück Parallel Typ Paralleles Design
-  Updated: 2026-12-19T12:36:13Z
+  Updated: 2026-12-24T15:39:05Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71vmZEBSkBL._AC_SL1200.jpg?v=1796272539
-  Price: 383,22 € EUR
+  Price: 383,33 € EUR
 - [One Piece TCG Starter Deck EX Gear 5 (ST21)](https://outerrimcardsshop.com/products/one-piece-tcg-starter-deck-ex-gear-5-st21-51-karten-hullen-bonuspaket): Produktbeschreibungen GEAR 5 ist jetzt in einer Leader-Karte enthalten! Luffy hat jetzt eine Leader-Karte mit seiner GEAR5-Form zusammen mit dem Rest der Strohhut-Crew und anderen beliebten Charakteren. Hier ist ein spezielles Starter-Deck zu einem Set mit Vorrat hergestellt! Dieses Set enthält nicht nur das konstruierte Deck, sondern auch spezielle Hüllen. Es kommt sogar mit einem Bonus-Pack, das Starterdeck-Karten in einem speziellen Design enthält! Kombiniert mit früheren Veröffentlichungen, um kraftvolle Decks zu bauen. Geladen mit Karten, die verschiedene Decks stärken können! Dieses Booster-Pack kann auch als Grundlage für Decks verwendet werden, sodass Neulinge schnell erfahrene Spieler einholen können! Inhalt: Konstruiertes Deck x1 (51 Karten) DON!! 10 x Spielblätter, 1 x Hüllen, 70 x Bonus-Pack (3 Karten) Gebrauchsanweisung 1. Öffne das Starter-Deck und entferne die 51 Karten, das Spielblatt und die Hüllen. 2. Mische die 51 Karten, um das Draw-Deck zu erstellen. 3. Gib jedem Spieler 5 Karten aus dem Ziehdeck, um seine Starthand zu bilden. 4. Legen Sie die restlichen Karten mit dem Gesicht nach unten, um den Ziehstapel zu bilden. 5. Befolgen Sie die Regeln auf dem Spielblatt, um den ersten Spieler zu bestimmen und mit dem Gameplay zu beginnen. One Piece CG St21 Starter - Gear 5 Luffy › Weitere Produktdetails Marke BANDAI Qualitätsstufe Unabgestuft Anzahl der Einheiten 1.0 stück Parallel Typ Datenparallel Name des Teams Strohhut Crew
-  Updated: 2026-12-20T07:19:34Z
+  Updated: 2026-12-24T04:20:35Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/6183E7DpPeL._AC_SL1024.jpg?v=1796226291
-  Price: 142,97 € EUR
+  Price: 134,99 € EUR
 - [Panini One Piece 25th Anniversary Box – 18 Packs](https://outerrimcardsshop.com/products/panini-one-piece--cards-25eme-anniversary-box-mit-18-taschen-8-karten-004897box18f): Produktbeschreibung One Piece findet hauptsächlich auf See und auf Inseln statt, auf denen Piraten durch die Städte streifen, während die Marine versucht, Ordnung zu erhalten. In diese Welt gelang es einem Mann, Reichtum, Ruhm und Macht zu erlangen: der sogenannte "Piratenkönig", Gol D. Roger. Kurz bevor er von der Marine hingerichtet wurde, hinterließ Roger der Welt eine Botschaft: Irgendwo verbirgt sich ein großer Schatz, genannt One Piece, der darauf wartet, gefunden zu werden. Diese Botschaft erschütterte die Herzen der Menschen, die auf der Suche nach Abenteuern aufs Meer gingen, und so begann die Große Piraten-Ära. Paninis tolle neue One Piece Sammelkarten-Kollektion feiert 25 Jahre der One Piece Anime-TV-Serie und enthält 200 Karten zum Sammeln, darunter 50 besondere Jubiläumskarten. Es enthält das Beste aus One Piece Anime; seine Charaktere und Schlachten sowie einen speziellen seltenen Kartenabschnitt, der den epischen Szenen aus dem Anime gewidmet ist. Warnhinweise Keine Feiert den grandiosen Geburtstag von One Piece inkl. Panini ! Diese Box mit 18 Hüllen mit je 8 Karten enthält insgesamt 144 Karten. Zum 25-jährigen Jubiläum des berühmten Mangas finden Sie Luffy, Brook, Sanji, Nico Robin und alle anderen Charaktere in dieser neuen Kollektion. Hilf Luffy, seinen Traum vom König der Piraten zu verwirklichen! Erlebe die großen Momente der Strohhut-Crew, indem du die 150 Basiskarten und 50 speziellen Geburtstagskarten sammelst › Weitere Produktdetails Marke Panini Qualitätsstufe Mint Anzahl der Einheiten 1.0 stück Parallel Typ parallel printing Name des Teams Strohhut Piraten
-  Updated: 2026-12-19T22:41:14Z
+  Updated: 2026-12-27T00:10:14Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -310,15 +310,22 @@
   - [18 Packungen](https://outerrimcardsshop.com/products/panini-one-piece--cards-25eme-anniversary-box-mit-18-taschen-8-karten-004897box18f?variant=56865757102460)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71mwvVckp4L.jpg?v=1796268499
-    Price: 163,43 € EUR
+    Price: 118,80 € EUR
   - [Multiset](https://outerrimcardsshop.com/products/panini-one-piece--cards-25eme-anniversary-box-mit-18-taschen-8-karten-004897box18f?variant=56865757135228)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/518K6et1NZL.jpg?v=1796216696
-    Price: 15,39 € EUR
+    Price: 15,53 € EUR
   - [Starter Pack](https://outerrimcardsshop.com/products/panini-one-piece--cards-25eme-anniversary-box-mit-18-taschen-8-karten-004897box18f?variant=56865757167996)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61t6BFaF0kL.jpg?v=1796240097
     Price: 24,46 € EUR
+- [Panini One Piece 25th Anniversary Blister – 5 Packs](https://outerrimcardsshop.com/products/panini-one-piece--cards-25-geburtstag-blisterverpackung-5-hullen-2-karten-limitierte-auflage-004897kbf5): Produktbeschreibung Dieser Blister enthält 5 Hüllen mit je 8 Karten, 40 Karten + 2 Karten in limitierter Auflage. Warnhinweise Keine Feiert den grandiosen Geburtstag von One Piece inkl. Panini ! Dieser Blister enthält 5 Hüllen mit je 8 Karten, 40 Karten + 2 Karten in limitierter Auflage. Zum 25-jährigen Jubiläum des berühmten Mangas finden Sie Luffy, Brook, Sanji, Nico Robin und alle anderen Charaktere in dieser neuen Kollektion. Hilf Luffy, seinen Traum vom Piratenkönig zu verwirklichen! Erlebe die großen Momente der Strohhut-Crew, indem du die 150 Basiskarten und 50 speziellen Geburtstagskarten sammelst › Weitere Produktdetails Altersgruppe (Beschreibung) Kind Anzahl der Player 1 Spieler Marke Panini Thema Anime Material Karton
+  Updated: 2026-12-28T02:31:08Z
+  Vendor: Outerrimcards
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/51Qa2nBmkGL._AC_SL1000.jpg?v=1796220336
+  Price: 22,69 € EUR
 - [One Piece Egghead Crisis EB-04 Booster Box – Japanisch](https://outerrimcardsshop.com/products/one-piece-card-game-egghead-crisis-eb-04-extra-booster-box-japanisch-24-packungen): Bandai One Piece Card Game Extra Booster EGGHEAD CRISIS EB-04 (Box), 24 Stück (C) Eichiro Oda / Shueisha (C) Eichiro Oda / Shueisha, Fuji TV, Toei Animation Jede Box enthält 24 Packungen 1 Pack:6 Stück › Weitere Produktdetails Marke BANDAI Anzahl der Einheiten 24.0 stück Thema Anime Ist signiert Nein Enthaltene Komponenten Karten
   Updated: 2026-12-17T00:38:00Z
   Vendor: Outerrimcards
@@ -348,12 +355,12 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81GCzZ56CQL._AC_SL1500.jpg?v=1793409449
   Price: 139,05 € EUR
 - [Star Wars Force Attax Serie 2 Karte 239 Savage Opress](https://outerrimcardsshop.com/products/star-wars-force-attax-serie-2-einzelkarte-239-savage-opress-sith-force-meister-deutsch): Produktbeschreibungen Star Wars Force Attax Serie 2 Einzelkarte 239 Savage Opress Sith Force Meister deutsch Rechtliche Hinweise Privatverkauf ohne Garantie und Rücknahme! Star Wars Force Attax Serie 2 Einzelkarte 239 Savage Opress Sith Force Meister deutsch › Weitere Produktdetails Marke Topps Anzahl der Einheiten 1.0 stück Thema ANIMATION Ist signiert Nein Farbe Schwarz
-  Updated: 2026-12-17T00:38:02Z
+  Updated: 2026-12-24T22:44:36Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/91ivcoN-uhL._AC_SL1372.jpg?v=1793423379
-  Price: 27,72 € EUR
+  Price: 29,07 € EUR
 - [Star Wars New Hope Cast Autogramm-Druck A4 gerahmt](https://outerrimcardsshop.com/products/hwc--fr-a4-star-wars-new-hope-cast-mark-hamill-carrie-fisher-harrison-ford-geschenke-geducktes-signiertes-autogramm-foto-fur-fans-von-film-memorabilien-a4-gerahmt): ✯ EIN GESCHENK DAS IHNEN WIRKLICH GEFALLEN WIRD - Werden sie eine Legende mit diesem signierten Fotodruck von einem der Besten im Filmgeschäft Star Wars New Hope Cast. Ein funkelndes Geschenk für die Ihrigen und top Schenkerpunkte für Sie! ✯ SIE WERDEN KEIN BESSERES PRODUKT FÜR DEN PREIS FINDEN – Genau wie das Original, aber ohne die Kosten, werden Fans und Sammler jeden Alters erfreut sein, dieses authentisch aussehende Display zu erhalten, das eine einzigartige Ergänzung zu den Erinnerungsstücken ihrer Sammler darstellt ✯ KOMMT BEREIT ZU GEBEN ALS GESCHENK - Unsere A4 (330x245mm) gerahmte bilder benötigen keine assebly und sind die fertigen artikel. Leicht, aber von höchster qualität - einfach perfekt für einen geburtstag, weihnachten, oder jede art von feier! ✯ QUALITÄT AUF DER GANZEN LINIE – Diese Displays werden in unserem Studio professionell hergestellt und veredelt. Sie werden sorgfältig auf Qualität geprüft und mit robusten Verpackungsmaterialien verpackt, um sicherzustellen, dass sie in neuwertigem Zustand ankommen › Weitere Produktdetails
   Updated: 2026-12-21T03:07:41Z
   Vendor: Outerrimcards
@@ -394,12 +401,12 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81ZtR3ts0JL._AC_SL1500.jpg?v=1793413780
   Price: 20,91 € EUR
 - [Pokémon Super Electric Breaker sv8 Booster – Koreanisch](https://outerrimcardsshop.com/products/pokemon-sv8-booster-scharlach-violett-super-electric-breaker-aquivalent-funken-offizielle-koreanische-edition-5-karten-pro-booster-versiegelt-geschutzt): Produktbeschreibungen Tauchen Sie ein in die dynamische Welt von Pokemon mit diesem koreanischen Boosterpack. Dieses Set bietet eine Auswahl an verschiedenen Karten, einschließlich ultra-seltener und geheimer Karten, um Ihr Deck zu bereichern oder Ihre Sammlung zu ergänzen. Jeder Booster enthält 5 zufällige Karten, die in der Originalverpackung versiegelt sind, direkt aus Korea importiert wurden. Ideal für Fans, die nach koreanischen Raritäten suchen, die nicht in Europa erhältlich sind! 💚 Warnhinweise Keine Karten in Koreanisch, ideal für Sammler und Duellanten, die nach einer einzigartigen Ergänzung für ihr Deck oder ihre Sammlung suchen. Jedes Pack ist garantiert neu, noch nie geöffnet, in seiner Originalverpackung, frisch aus dem Display. Der Booster wird in einem wasserdichten Beutel und dann in einem Luftpolsterumschlag für maximalen Schutz verpackt. › Weitere Produktdetails Marke Pokémon Qualitätsstufe Mint Thema Anime Ist signiert Nein Enthaltene Komponenten 5 Karten pro Booster
-  Updated: 2026-12-17T00:38:04Z
+  Updated: 2026-12-25T07:43:50Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61rpbeCF1EL._AC.jpg?v=1796239809
-  Price: 8,63 € EUR
+  Price: 9,44 € EUR
 - [Pokémon Ancient Roar Booster (SV4K) – Japanisch](https://outerrimcardsshop.com/products/pokemon-pokemon-ancient-roar-booster-japanisch): Produktbeschreibungen Sie erhalten 1 Booster Pack des Pokemon Card -Spiels TCG Japaner Scarlet & Violet: SV4K Ancient Roar Set. 5 Karten pro Packung. Dieses Set wird Teil des englischen scharlachroten und violetten Paradox -Riss -Sets. Karten sind zufällig eingeschlossen. Alle Karten sind auf Japanisch. Gebrauchsanweisung 1. Öffnen Sie die Packung. 2. Entfernen Sie die Karten. Material: Papier Thema: Videospiel Containertyp: Box Thema: Videospiel Material: Papier Container.Type: Box Marke: Pokemon Marke: Pokemon › Weitere Produktdetails Anzahl der Player Einzelspieler Marke Pokémon Thema Videospiel Material Papier Farbe Mehrfarbig
   Updated: 2026-12-17T00:38:04Z
   Vendor: Outerrimcards
@@ -408,7 +415,7 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61lzK1zwuoL._AC_SL1024.jpg?v=1796238083
   Price: 9,59 € EUR
 - [Pokémon Tin-Box Paradoxclash Windewoge-ex – 4 Booster](https://outerrimcardsshop.com/products/pokemon-sammelkartenspiel-tin-box-paradoxclash-windewoge-ex-1-holografische-promokarte-4-boosterpacks): Bereite dich auf einen epischen Clash zwischen Vergangenheit und Zukunft vor – und überquere das Azurmeer mit Windewoge-ex! Mit einer atemberaubenden Illustration von Windewoge eignet sich diese Tin-Box perfekt für die Aufbewahrung deiner Lieblingskarten im Pokémon-Sammelkartenspiel und deines Zubehörs! Diese schöne Tin-Box enthält eine holografische Promokarte mit Windewoge-ex und 4 zufällig gewählte Boosterpacks des Pokémon-Sammelkartenspiels. Jedes Boosterpack enthält 10 Karten sowie 1 Basis-Energie oder 1 VSTAR-Marke. Karten variieren je nach Boosterpack. Enthält auch 1 Code-Karte für Pokémon-Sammelkartenspiel-Live. › Weitere Produktdetails Marke Pokémon Qualitätsstufe Nicht zutreffend Eingeteilt in Nicht zutreffend Anzahl der Einheiten 1.0 stück Parallel Typ Nicht zutreffend
-  Updated: 2026-12-19T13:18:09Z
+  Updated: 2026-12-28T04:33:54Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -416,7 +423,7 @@
   - [Eisenblatt-ex](https://outerrimcardsshop.com/products/pokemon-sammelkartenspiel-tin-box-paradoxclash-windewoge-ex-1-holografische-promokarte-4-boosterpacks?variant=56865806418300)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81Y9EENkhzL.jpg?v=1793413322
-    Price: 78,15 € EUR
+    Price: 80,93 € EUR
   - [Windewoge-ex](https://outerrimcardsshop.com/products/pokemon-sammelkartenspiel-tin-box-paradoxclash-windewoge-ex-1-holografische-promokarte-4-boosterpacks?variant=56865806451068)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81WnBXmpQ_L.jpg?v=1793413078
@@ -429,14 +436,14 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61kxLuGyA_L._AC_SL1500_3628db7e-9e10-45df-8a16-872f09a24d13.jpg?v=1796237861
   Price: 12,35 € EUR
 - [Magic: The Gathering Marvel Super Heroes Einsteigerbox DE](https://outerrimcardsshop.com/products/magic-the-gathering-marvel-super-heroes-einsteigerbox-kartenspiel-fur-2-personen-deutsche-version): Produktbeschreibung Deine Magic: The Gathering Reise beginnt mit einer befreundeten Person an deiner Seite! Spiele deine allererste Partie in einem geführten Duell zwischen Captain America und Iron Man. Wähle deine Seite und schicke deine Streitkräfte in den Kampf, während du die grundlegenden Spielprinzipien erlernst. Dann, sobald du die Grundlagen beherrschst, kannst du dein wahres Potenzial entfalten, indem du Marvel Super Heroes Themendecks erstellst – kombiniere einfach beliebige zwei der acht 20-Karten-Halbdecks und spiele damit. Die Karten kommen in zwei Packungen mit je 100 Karten, von denen jede ein 20-Karten-Tutorial-Deck und vier thematische 20-Karten-Halbdecks enthält. Gebrauchsanweisung Anleitung zum Spiel: Die Magic: The Gathering Reise beginnt mit einer befreundeten Person an deiner Seite! Spiele deine allererste Partie in einem geführten Duell zwischen Captain America und Iron Man. Wähle deine Seite und schicke deine Streitkräfte in den Kampf, während du die grundlegenden Spielprinzipien erlernst. Dann, sobald du die Grundlagen beherrschst, kannst du dein wahres Potenzial entfalten, indem du Marvel Super Heroes Themendecks erstellst – kombiniere einfach beliebige zwei der acht 20-Karten-Halbdecks und spiele damit. Die Karten kommen in zwei Packungen mit je 100 Karten, von denen jede ein 20-Karten-Tutorial-Deck und vier thematische 20-Karten-Halbdecks enthält. Die Einsteigerbox enthält alles, was du und eine befreundete Person braucht, um zu spielen, darunter 2 Spielbretter, die euch zeigen, wo ihr eure Karten auf dem Spielfeld hinlegen solltet, 2 Spindown-Lebenspunktezähler, um eure Lebenspunktestände anzuzeigen, und 1 Regel-Leitfaden, um Fragen zu beantworten, die vielleicht aufkommen. P.when('A').execute(function(A) { A.on('a:expander:toggle_description:toggle:collapse', function(data) { window.scroll(0, data.expander.$expander[0].offsetTop-100); }); }); Warnhinweise Keine JEDER KANN EIN HELD SEIN – Deine Magic: The Gathering Reise beginnt mit einer befreundeten Person an deiner Seite! Spiele deine allererste Partie in einem geführten Duell zwischen Captain America und Iron Man. Wähle deine Seite und schicke deine Streitkräfte in den Kampf, während du die grundlegenden Spielprinzipien erlernst ANGELEITETE ERFAHRUNG ZUM ERLERNEN DES SPIELS – Beginne mit einer Tutorial-Partie mit zwei Decks mit je 20 Karten, jedes mit einer Schritt-für-Schritt-Anleitung, die dich durch deine erste Partie führt ERSTELLE THEMENDECKS – Sobald du die Grundlagen beherrschst, kannst du dein wahres Potenzial entfalten, indem du beliebige zwei der acht 20-Karten-Halbdecks zu einem kompletten Marvel Super Heroes Themendeck kombinierst; dabei kannst du variieren, um verschiedene Kombos auszuprobieren! ALLES, WAS DU ZUM SPIELEN BRAUCHST – Diese Einsteigerbox enthält alles, was du und eine befreundete Person braucht, um zu spielen, darunter 2 Spielbretter, die euch zeigen, wo ihr eure Karten auf dem Spielfeld hinlegen solltet, 2 Spindown-Lebenspunktezähler, um eure Lebenspunktestände anzuzeigen, und 1 Regel-Leitfaden, um Fragen zu beantworten, die vielleicht aufkommen WILLKOMMEN BEI DER ZUSAMMENKUNFT – Magic: The Gathering ist ein Sammelkartenspiel, das aus komplexer Strategie, wunderschönen Illustrationen, fantastischen Geschichten und einer blühenden Fan-Community eine unvergleichliche Kartenspielerfahrung webt INSGESAMT 200 KARTEN MIT MARVEL SUPER HEROES THEMA – Enthält 2 Packungen mit je 100 Karten, darunter zwei 20-Karten-Tutorial-Decks (Captain America und Iron Man) und acht 20-Karten-Halbdecks SPIEL-ZUBEHÖR INBEGRIFFEN – 2 Spielbretter, 2 Spindown-Lebenspunktezähler, 2 Spieler-Leitfäden, 5 doppelseitige Spielsteinkarten, 1 Regel-Leitfaden › Weitere Produktdetails Marke Magic: The Gathering Anzahl der Einheiten 1.0 stück Name des Teams Avengers Thema Comic Ist signiert Nein
-  Updated: 2026-12-20T06:08:41Z
+  Updated: 2026-12-29T04:37:07Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71DA-hvlDnL._AC_SL1500.jpg?v=1796249553
   Price: 47,18 € EUR
 - [Magic: The Gathering Spider-Man Play-Booster – Deutsch](https://outerrimcardsshop.com/products/magic-the-gathering-marvels-spider-man-play-booster-deutsche-version): Produktbeschreibung Versammle Netzschleuderer aus dem gesamten Spider-Versum und verbünde dich mit ihnen, um die düsteren Schurken zu besiegen, die die Stadt bedrohen. Perfekt für das Spielen im Freundeskreis geeignet und ein riesiger Spaß beim Öffnen – , jeder Magic: The Gathering | Marvel's Spider-Man Play-Booster enthält 14 Magic: The Gathering Karten und 1 Spielsteinkarte, darunter eine Kombination aus 1–4 Karten der Seltenheit selten oder höher, 3–5 nicht ganz so häufigen Karten, 6–9 häufigen Karten und 1 Länderkarte. Eine Karte beliebiger Seltenheit ist eine traditionelle Foilkarte. Die Länderkarte ist in 20 % der Booster ebenfalls eine traditionelle Foilkarte. Warnhinweise Keine TUE ALLES, WAS EINE SPINNE KANN – Der freundliche Spider-Man aus der Nachbarschaft schwingt sich in Magic: The Gathering mit Karten, die deine Lieblingscharaktere aus Spider-Man, Bösewichte und thematisch passende neue Spielmechaniken zur Schau stellen SCHWING DICH INS SPIEL – Magic: The Gathering ist ein Sammelkartenspiel, das aus komplexer Strategie, wunderschönen Illustrationen, fantastischen Geschichten und einer blühenden Fan-Community eine unvergleichliche Kartenspielerfahrung webt BRING MIR FOTOS SPIDER-MAN! – Vertraue auf deinen Spinnensinn, um Karten mit besonderen alternativen Kartenrändern und alternativen Illustrationen zu entdecken, die regelrecht aus der Seite hervorspringen DIE BESTEN BOOSTER, UM IM FREUNDESKREIS ZU SPIELEN – Play-Booster sind der beste Weg, um zu entdecken, was Magic zu bieten hat; sie eignen sich perfekt, um Decks zu bauen oder Partien im Freundeskreis zu spielen, und machen jede Menge Spaß beim Öffnen SAMMLE SELTENE KARTEN UND GLÄNZENDE FOILKARTEN – Jeder Play-Booster enthält außerdem mindestens 1 Karte mit einem glänzenden traditionellen Foil-Kartendruck und mindestens 1 Karte der Seltenheit selten oder höher (und bis zu 4) INHALT – 1 Magic: The Gathering | Marvel's Spider-Man Play-Booster mit 14 MTG-Karten › Weitere Produktdetails Marke Magic: The Gathering Anzahl der Einheiten 1.0 stück Thema Comic, Fantasie Ist signiert Nein Enthaltene Komponenten 1 Booster mit 14 Karten
-  Updated: 2026-12-21T03:30:56Z
+  Updated: 2026-12-28T04:22:13Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -448,14 +455,14 @@
   - [Play Booster Display](https://outerrimcardsshop.com/products/magic-the-gathering-marvels-spider-man-play-booster-deutsche-version?variant=56865827750268)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71JuO9V4uiL.jpg?v=1796252923
-    Price: 162,01 € EUR
+    Price: 202,37 € EUR
 - [Marvel Legends Iron Man Helm elektronisch mit Licht](https://outerrimcardsshop.com/products/marvel-legends-series-iron-man-elektronischer-premium-helm-mit-lichteffekten-avengers-endgame-rollenspielartikel-fur-erwachsene): Produktbeschreibung Mit Stolz präsentiert Marvel Legends diese hochwertige Reproduktion von Iron Mans Mark 85 Helm, wie er im epischen Endgeschichte der Infinity Saga erscheint. Mit einer filmgetreuen Formgebung und Details könnte dies der nächste wichtige Marvel Legends Rollenspielartikel einer Sammlung sein. (Zusätzliche Produkte sind jeweils separat erhältlich.) Gebrauchsanweisung Inklusive Anleitung P.when('A').execute(function(A) { A.on('a:expander:toggle_description:toggle:collapse', function(data) { window.scroll(0, data.expander.$expander[0].offsetTop-100); }); }); Warnhinweise Ab 14 Jahren geeignet 2 x 1,5 V AA Alkaline-Batterien erforderlich. NICHT ENTHALTEN. MARVEL STUDIOS AVENGERS: ENDGAME: Dieser Iron Man Premium-Rollenspielhelm ist vom Auftritt des Charakters in Marvel Studios Avengers: Endgame inspiriert − ein hervorragendes Geschenk für Sammler und erwachsene Fans AUFLEUCHTENDES VISIER: Die Augen des Helms leuchten und lassen sich dimmen PREMIUM-LOOK: Stellen Sie sich vor, Sie schweben als der unbesiegbare Iron Man durch die Luft in diesem Helm mit detailgetreuer Innensteuerung (Maßstab 1:1) VERSTELLBARE PASSFORM: Der Rollenspielartikel ist gepolstert, bietet eine verstellbare Passform und ist für die meisten Kopfgrößen bequem zu tragen ES GIBT NOCH ANDERE PREMIUM-ROLLENSPIELARTIKEL AUS DER MARVEL LEGENDS SERIES: Fans der Marvel Cinematic Universe Reihe können noch weitere Marvel Legends Artikel zu den Filmen und Serien sammeln. (Jeweils separat erhältlich. Je nach Verfügbarkeit.) › Weitere Produktdetails
-  Updated: 2026-12-20T07:58:39Z
+  Updated: 2026-12-25T23:32:00Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61oByE15MDL._AC_SL1000.jpg?v=1796238723
-  Price: 164,40 € EUR
+  Price: 192,62 € EUR
 - [Funko Pop! Star Wars Darth Vader Vinyl-Figur (SWNC)](https://outerrimcardsshop.com/products/funko-pop-star-wars-swnc-darth-vader-vinyl-sammelfigur-geschenkidee-offizielle-handelswaren-spielzeug-fur-kinder-und-erwachsene-movies-fans-modellfigur-fur-sammler-und-display): IDEALE SAMMLERGRÖSSE - Mit einer Höhe von ca. 9,5 cm (3,75 Zoll) ergänzt diese Vinyl-Minifigur andere Sammlerstücke und passt perfekt in Ihre Vitrine oder auf Ihren Schreibtisch. HOCHWERTIGES VINYLMATERIAL - Hergestellt aus hochwertigem, widerstandsfähigem Vinyl, ist dieses Sammlerstück langlebig und hält dem täglichen Gebrauch stand, sodass Fans und Sammler lange Freude daran haben. PERFEKTES GESCHENK FÜR STAR WARS: NEW CLASSICS FANS - Ideal für Feiertage, Geburtstage oder besondere Anlässe und als Geschenk ist diese Figur eine unverzichtbare Ergänzung für jede Star Wars: New Classics Merchandise-Sammlung ERWEITERN SIE IHRE SAMMLUNG - Fügen Sie dieses einzigartige Darth Vader Vinyl-Schaustück Ihrer wachsenden Auswahl an Funko Pop!-Figuren hinzu und suchen Sie nach anderen seltenen und exklusiven Sammlerstücken für ein vollständiges Set FÜHRENDE POPKULTUR-MARKE - Vertrauen Sie auf die Expertise von Funko, dem führenden Hersteller von Popkultur-Artikeln wie Vinylfiguren, Action Toys, Plüsch, Kleidung, Brettspielen und mehr. › Weitere Produktdetails
   Updated: 2026-12-19T00:15:21Z
   Vendor: Outerrimcards
@@ -498,7 +505,7 @@
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/816yBilm3uL_d6df5770-cd66-4fd5-a6f1-9357d74a9083.jpg?v=1796277385
     Price: 34,29 € EUR
 - [Loki Autogramm-Druck A3 gerahmt – Fan-Geschenk](https://outerrimcardsshop.com/products/hwc--loki-geschenke-gedrucktes-signiertes-autogramm-foto-fur-fans-von-fernsehn-memorabilien-a3-gerahmt): ✯ EIN GESCHENK DAS IHNEN WIRKLICH GEFALLEN WIRD - Bekomen Sie die beste Einschaltsquote mit diesem signierten Fotodruck von den Helden dieser berühmten Fernsehserie, LokiEin unübertreffliches Geschenk für die Ihrigen und top Schenkerpunkte für Sie! ✯ SIE WERDEN KEIN BESSERES PRODUKT FÜR DEN PREIS FINDEN – Genau wie das Original, aber ohne die Kosten, werden Fans und Sammler jeden Alters erfreut sein, dieses authentisch aussehende Display zu erhalten, das eine einzigartige Ergänzung zu den Erinnerungsstücken ihrer Sammler darstellt ✯ KOMMT BEREIT ZU GEBEN ALS GESCHENK - Unsere A3 (445x330mm) poster drucke kommen gerahmt in eine schlanke A3 schwarz polycarbonat rahmen, dass komplimente die matt montieren display. Leicht, aber von höchster qualität - einfach perfekt für einen geburtstag, weihnachten, oder jede art von geschenk! ✯ QUALITÄT AUF DER GANZEN LINIE – Diese Displays werden in unserem Studio professionell hergestellt und veredelt. Sie werden sorgfältig auf Qualität geprüft und mit robusten Verpackungsmaterialien verpackt, um sicherzustellen, dass sie in neuwertigem Zustand ankommen › Weitere Produktdetails
-  Updated: 2026-12-21T03:19:49Z
+  Updated: 2026-12-24T22:15:36Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -514,7 +521,7 @@
   - [Loki (A3 Gerahmt)](https://outerrimcardsshop.com/products/hwc--loki-geschenke-gedrucktes-signiertes-autogramm-foto-fur-fans-von-fernsehn-memorabilien-a3-gerahmt?variant=56865859240316)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81tk8URviRS.jpg?v=1793418268
-    Price: 64,72 € EUR
+    Price: 49,94 € EUR
   - [Loki TV (A2 Gerahmt)](https://outerrimcardsshop.com/products/hwc--loki-geschenke-gedrucktes-signiertes-autogramm-foto-fur-fans-von-fernsehn-memorabilien-a3-gerahmt?variant=56865859273084)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71f7ulH0u8L.jpg?v=1796264242
@@ -534,14 +541,21 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71gDbIntYpL.jpg?v=1796264747
   Price: 25,64 € EUR
 - [Funko Bitty Pop! One Piece Usopp 4er-Pack Mini-Figuren](https://outerrimcardsshop.com/products/funko-bitty-pop-4-pack-one-piece-usopp-kaya-kuro-mystery-mini-figure-1-in-6-chance-of-receiving-the-rare-chase-variant-styles-may-vary-0-9-zoll-2-2-cm-sammelbar-geschenkidee-1-von-6-chance-auf-seltene-chase-variante-stile-konnen-variie): WINZIGE, DETAILLIERTE SAMMLERSTÜCKE - Genießen Sie 2,3 cm (0,9 Zoll) große, offiziell lizenzierte Merchandise-Artikel von One Piece; Warnung: Nicht für Kinder unter 3 Jahren geeignet, Erstickungsgefahr. PERFEKTES GESCHENK FÜR ANIME FANS - Ideal für Comic-, Film- und Serienliebhaber, bringen diese Bitty Pops! zum Sammeln Spannung und Freude zu jedem Anlass und begeistern sowohl Kinder als auch Erwachsene. VIELSEITIGES PARTYZUBEHÖR - Verwenden Sie sie als Füllung für Partytüten für Kinder, Überraschungen im Nikolausstiefel und als auffällige Kuchendekoration, um Geburtstagen und Veranstaltungen eine besondere Note zu verleihen. FASZINIERENDE KUCHENDEKORATION - Verwandeln Sie Ihre besonderen Momente, indem Sie sie als auffällige Kuchendekoration verwenden. Sie eignen sich perfekt für Geburtstage und besondere Ereignisse und machen jeden Anlass für Kinder und Erwachsene gleichermaßen magisch und unvergesslich BAUEN SIE IHRE SAMMLUNG AUF - Sammeln Sie alle Bitty Pops!, um eine beeindruckende Ausstellung von Miniaturfiguren zu erstellen, beginnend mit diesem 4er-Pack, verpackt in Hartacryl-Cases mit abnehmbaren Bodendeckeln. Bitte beachten Sie, dass bestimmte Artikel nicht angefordert werden können. › Weitere Produktdetails
-  Updated: 2026-12-17T16:32:59Z
+  Updated: 2026-12-26T06:00:22Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/716FNo74oML.jpg?v=1796245729
-  Price: 20,10 € EUR
+  Price: 23,87 € EUR
+- [One Piece Ruffy & Shanks Figuren 18 cm PVC](https://outerrimcardsshop.com/products/powmag-one-pie-ce-lu-ffy-und-shan-kers-figuren-18cm-pvc-charakter-modell-actionfigur-collectibles-ornamente-statue-desktop-dekoration): Produktbeschreibungen Spezifikation Name: Shanks und Ruffy Figuren Material: PVC Größe: L: 16 cm, H: 18 cm. Anwendung: Geschenke, Modellschmuck, Sammlungen Packungsinhalt 1x Anime-Figuren Freundlicher Service Unser Ziel ist es, Sie mit unseren Produkten zufrieden zu stellen. Wenn Sie Fragen zu unseren Produkten haben, können Sie sich gerne an uns wenden. Wir werden Ihnen innerhalb von 24 Stunden antworten. Warnhinweise No Anime Figuren: Sie erhalten 1 Luffy und Shanks Figuren Anime Charakter. Die Figur ist etwa L:16cm/6.29 in，H:18cm/7.09 in. Lebendiges Bild: Basierend auf Zeichentrickfiguren. Lebendige Gesichtsausdrücke und Körperbewegungen sind die wertvollste Sammlung für Anime-Liebhaber. Realistische Charaktere und fesselnde Action regen die Fantasie an. Sicheres Material: Hergestellt aus hochwertigem, umweltfreundlichem PVC-Material, schadet es dem menschlichen Körper während des Gebrauchs nicht. Hochauflösende Malerei und feine Handwerkskunst machen dieses Spielzeugmodell realistischer und beeindruckender. Schöne Dekoration: geeignet für Schlafzimmer, Wohnzimmer, Zuhause, Büro, Auto, Sammelschrank, Buchhandlung, Hotel, Club, Party und jeden Ort, den Sie mögen. Exquisites Geschenk: geeignet für Desktop-Dekorationen und Sammlerstücke. Es kann auch als Geburtstagsgeschenk oder Valentinstagsgeschenk verwendet werden. Es ist die erste Wahl für Freunde oder Anime-Sammler und wird den Fans tolle Überraschungen bereiten. › Weitere Produktdetails
+  Updated: 2026-12-23T00:15:30Z
+  Vendor: Outerrimcards
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61GpIXPyFIL._AC_SL1500.jpg?v=1796228753
+  Price: 29,69 € EUR
 - [Star Destroyer Klemmbaustein-Bausatz 11796 Teile 1,18 m](https://outerrimcardsshop.com/products/13135-imperial-sternenzerstorer-spielzeug-mit-3-mini-raumschiffen-11885-klemmbausteine-technik-sternenzerstorer-sammlerstuck-fur-erwachsene-kompatibel-mit-ucs-super-star-destroyer): Eindrucksvolles Keildesign:Die markante dreieckige Bugform mit scharfen Linien und symmetrischem Aufbau sorgt für eine kraftvolle Erscheinung und hebt die charakteristische Silhouette des Raumschiffs hervor. Detaillierte Mehrschicht-Konstruktion: Mehrlagige Panzerstrukturen, präzise Bausteintexturen und zahlreiche mechanische Details verleihen dem Modell eine realistische technische Optik und interessante Bautiefe. Kommandoturm & Antriebseinheit: Der zentral platzierte Kommandoturm mit zwei symmetrischen Kugelstrukturen sowie das Heck mit drei Haupttriebwerken und zusätzlichen Schubdüsen schaffen ein harmonisches Gesamtbild mit ausgeprägter Struktur. Enthält 2 kleine Raumschiffe: Das Set umfasst zwei kleine begleitende Raumschiffe mit transparenten Displayständen. Zusammen mit dem Hauptmodell eine vielfältige Flottenpräsentation und Sammlerpräsentation Modell zum Bauen und Ausstellen：Mit 11796 Bausteinen eignet sich dieses Bauset für erwachsene Baustein- und Sternenzerstörer Fans. Nach dem Aufbau wird das Modell zu einem dekorativen Blickfang für Wohnzimmer, Arbeitszimmer oder Vitrine. › Weitere Produktdetails Marke SHHFWU Vom Hersteller empfohlenes Mindestalter (MONATE) 168.0 Material Kunststoff Farbe Super Sternenzerstörer Lehrziel Hand-Auge-Koordination, Problemlösungskompetenz Stückzahl 11796 Thema Film Cartoonfigur Super Sternenzerstörer Modellname Star Destroyer Groß Set Artikelmaße L x B x H 118 x 70,7 x 40 cm
-  Updated: 2026-12-21T08:34:53Z
+  Updated: 2026-12-29T05:46:56Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -549,11 +563,11 @@
   - [Super Sternenzerstörer](https://outerrimcardsshop.com/products/13135-imperial-sternenzerstorer-spielzeug-mit-3-mini-raumschiffen-11885-klemmbausteine-technik-sternenzerstorer-sammlerstuck-fur-erwachsene-kompatibel-mit-ucs-super-star-destroyer?variant=58090433216892)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/717oivaeESL._AC_SL1500.jpg?v=1796246885
-    Price: 619,65 € EUR
+    Price: 526,70 € EUR
   - [Venator Sternenzerstörer](https://outerrimcardsshop.com/products/13135-imperial-sternenzerstorer-spielzeug-mit-3-mini-raumschiffen-11885-klemmbausteine-technik-sternenzerstorer-sammlerstuck-fur-erwachsene-kompatibel-mit-ucs-super-star-destroyer?variant=58090433249660)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71Mm30dym4L.jpg?v=1796254553
-    Price: 74,59 € EUR
+    Price: 87,75 € EUR
   - [Sternenzerstörer](https://outerrimcardsshop.com/products/13135-imperial-sternenzerstorer-spielzeug-mit-3-mini-raumschiffen-11885-klemmbausteine-technik-sternenzerstorer-sammlerstuck-fur-erwachsene-kompatibel-mit-ucs-super-star-destroyer?variant=58090433282428)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71P4jrDnLzL.jpg?v=1796255575
@@ -563,33 +577,33 @@
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71HoJRd8JYL.jpg?v=1796251762
     Price: 510,64 € EUR
 - [LEGO Marvel S.H.I.E.L.D.-Helicarrier 76354](https://outerrimcardsshop.com/products/lego-ǀ-marvel-s-h-i-e-l-d-helicarrier-flugzeugtrager-modellbau-fur-erwachsene-6-minifiguren-inkl-captain-america-nick-fury-diy-regaldeko-avengers-geschenk-fur-fans-76354): MARVEL BAUSET ZUM SAMMELN: Der LEGO ǀ Marvel S.H.I.E.L.D.-Helicarrier ist ein Set für Erwachsene, das dich den legendären Flieger aus The Avengers (2012) von den Marvel Studios in seiner vollen Pracht nachbilden lässt 6 MINIFIGUREN: Neben dem detailgetreuen Helicarrier bieten auch die Minifiguren Winter Soldier, Captain America, Phil Coulson, Maria Hill, Hawkeye und Nick Fury jede Menge Avengers Actionspaß FESSELNDES BAUERLEBNIS: Der Modellbau aus 3.057 Teilen bietet dir ein facettenreiches Bauprojekt, bei dem du Start- und Landebahnen, Triebwerke, Tower, Flugzeuge und das Innenleben bauen kannst DYNAMISCHE MARVEL DEKO: Entferne eine Landebahn für Zugang zum Innenleben, nimm die Abdeckung ab, um die Triebwerke zu sehen, und stelle mit einem Stab einen Quinjet im Anflug dar GESCHENK FÜR ERWACHSENE MARVEL FANS: Dieses anspruchsvolle Bauset ist ein tolles Geburtstags- oder Überraschungsgeschenk für Erwachsene, die Superhelden und LEGO Modelle lieben und gern bauen 3D BAUANLEITUNGEN: Freu dich auf ein neuartiges Bauerlebnis mit der LEGO Builder App, speichere Sets, drehe das 3D Modell und behalte deinen Baufortschritt im Blick › Weitere Produktdetails Marke LEGO Vom Hersteller empfohlenes Mindestalter (MONATE) 216.0 Material Kunststoff Farbe Mehrfarbig Lehrziel (function(f) {var _np=(window.P._namespace("DetailPageProductOverviewTemplatesJava"));if(_np.guardFatal){_np.guardFatal(f)(_np);}else{f(_np);}}(function(P) { P.when('A').execute(function(A){ A.on('a:truncate:po-attribute-truncate-4:updated', function(data) { var isTruncated = !data.truncateInstance.getIfTextFits(); var seeMoreElement = document.getElementById('po-attribute-see-more-id-4'); if(seeMoreElement) { seeMoreElement.style.display = isTruncated ? '' : 'none'; } }) }); })); Kreatives Denken, Emotionale Intelligenz, visuelle Entwicklung, Motorische Fähigkeiten, Soziale Fähigkeiten Mehr anzeigen Stückzahl 3057 Modellname 76354 Artikelmaße L x B x H 55,5 x 37,8 x 15,7 cm Artikelgewicht 4,61 Kilogramm Altersgruppe (Beschreibung) 18+
-  Updated: 2026-12-17T00:38:12Z
+  Updated: 2026-12-29T02:43:30Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/718Tjko3FwL._AC_SL1500.jpg?v=1796247276
-  Price: 321,29 € EUR
+  Price: 334,00 € EUR
 - [LEGO ONE PIECE Flying Lamb (Going Merry) 75639](https://outerrimcardsshop.com/products/lego-one-piece-das-piratenschiff-flying-lamb-going-merry-spielset-mit-5-minifiguren-inkl-ruffy-zoro-nami-spielzeug-zum-bauen-geschenk-fur-jungen-madchen-fans-ab-10-jahren-75639): Spielzeug für Kinder ab 10 Jahre: Das LEGO ONE PIECE Set mit dem Flying Lamb Piratenschiff lädt Kinder ein, Szenen aus der Netflix-Serie nachzuspielen; ein Highlight für kreative Fans ab 10 Jahren Kinder Spielset mit Anime Figuren: Das LEGO Set enthält detailgetreue ONE PIECE Minifiguren von Ruffy, Zorro, Nami, Lysop und Sanji; eine Überraschung für Kinder mit Abenteuerlust begeistert LEGO Set mit Entdeckerdrang: Das Piratenschiff bietet Masten, Segel, eine Werkstatt und Kabinen unter Deck; ein umfangreiches LEGO Modell für stundenlanges Rollenspiel Details und Actionfunktionen: Ruffy kann auf der Galionsfigur sitzen, darunter versteckt sich eine Shooter-Kanone; es ist ein LEGO Piratenschiff mit vielen Details Kinder Geschenk ab 10 Jahren: Dieses große LEGO ONE PIECE Bauset begeistert Kinder, die Piratengeschichten lieben und eigene Anime-Szenen bauen möchten LEGO Builder App für digitale Hilfe: Mit der App lassen sich 3D-Bauanleitungen anzeigen, Modelle drehen und der Baufortschritt verfolgen, ein praktisches Extra für junge Baumeister LEGO ONE PIECE Sammlerstücke: LEGO Spielzeuge bieten jungen Fans die Möglichkeit, die Charaktere, Schauplätze und Abenteuer aus der Netflix-Serie mit den eigenen Händen nachzubilden › Weitere Produktdetails Marke LEGO Mindestalter des Herstellers (MONATEN) 120 Material Kunststoff Farbe Mehrfarbig Stückzahl 1376 Thema ONE PIECE Piratenschiff Cartoonfigur Ruffy Besonderes Merkmal (function(f) {var _np=(window.P._namespace("DetailPageProductOverviewTemplatesJava"));if(_np.guardFatal){_np.guardFatal(f)(_np);}else{f(_np);}}(function(P) { P.when('A').execute(function(A){ A.on('a:truncate:po-attribute-truncate-7:updated', function(data) { var isTruncated = !data.truncateInstance.getIfTextFits(); var seeMoreElement = document.getElementById('po-attribute-see-more-id-7'); if(seeMoreElement) { seeMoreElement.style.display = isTruncated ? '' : 'none'; } }) }); })); Shooter-Kanone, mehrere Räume (Crew-Kabine, Kombüse, Lagerraum, Werkstatt), Masten, Segel, Galionsfigur, Mandarinenbäume, 3D-Bauanleitungen über LEGO Builder App Mehr anzeigen Modellname 75639 Artikelmaße L x B x H 48 x 37,8 x 9,4 cm
-  Updated: 2026-12-19T13:48:27Z
+  Updated: 2026-12-28T04:46:23Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81-EHFybMxL._AC_SL1500.jpg?v=1796274819
-  Price: 120,14 € EUR
+  Price: 148,50 € EUR
 - [LEGO Pokémon Pikachu und Pokéball Bauset 72152](https://outerrimcardsshop.com/products/lego-pokemon-pikachu-und-pokeball-bauset-fur-erwachsene-modellbau-mit-beweglicher-anime-figur-und-dynamischem-stander-diy-deko-fur-zimmer-oder-schreibtisch-geschenk-fur-gaming-fans-72152): POKÉMON SET FÜR ERWACHSENE: Mit diesem Bauset bauen erwachsene Fans ein detailreiches Pikachu Modell und schaffen dabei ein einzigartiger Modellbau für ihr Zuhause BEWEGLICHE LEGO FIGUR: Die Ohren, Gliedmaßen und der Schwanz der Pikachu Figur lassen sich flexibel bewegen und bringen die berühmte Spielfigur gekonnt zur Geltung ORIGINELLE GAMING DEKO FÜR POKEMON FANS: Der Sockel mit der Zahl 25 und der leuchtende Blitzständer zeigen, wie liebevoll dieses Pokémon Lego Set gestaltet ist und verschönern jedes Regal als DIY Deko GENDER-OPTION FÜR DIE PIKACHU FIGUR: Ein besonders cooles Detail für Pokemon Merch Sammler ist die Möglichkeit, Pikachu durch zwei unterschiedliche Schwanzenden entweder als Männchen oder Weibchen darzustellen GAMER GESCHENK FÜR ERWACHSENE FANS: Dieses Geschenk für Gamer erinnert an die ersten Abenteuer als Trainer und begeistert erwachsene Pokémon- und Lego für Erwachsene Fans gleichermaßen LEGO UND POKEMON IN EINEM BASTELSET: Dieses Bauset für den Schreibtisch ist Teil einer Reihe von LEGO Sets für Erwachsene, bei der erstmals zwei beliebte globale Marken in einer Kooperation zusammenkommen SAMMLE MODELLE: Die LEGO Builder App lässt dich deine Modelle mithilfe von 3D-Bauanleitungen erschaffen und all deine Sets speichern; die App zeigt dir zudem, wie weit du mit deinem Modell schon bist › Weitere Produktdetails Marke LEGO Mindestalter des Herstellers (MONATEN) 216.0 Material Kunststoff Farbe Mehrfarbig Lehrziel (function(f) {var _np=(window.P._namespace("DetailPageProductOverviewTemplatesJava"));if(_np.guardFatal){_np.guardFatal(f)(_np);}else{f(_np);}}(function(P) { P.when('A').execute(function(A){ A.on('a:truncate:po-attribute-truncate-4:updated', function(data) { var isTruncated = !data.truncateInstance.getIfTextFits(); var seeMoreElement = document.getElementById('po-attribute-see-more-id-4'); if(seeMoreElement) { seeMoreElement.style.display = isTruncated ? '' : 'none'; } }) }); })); Kreatives Denken, Emotionale Intelligenz, visuelle Entwicklung, Motorische Fähigkeiten, Soziale Fähigkeiten Mehr anzeigen Stückzahl 2050 Artikelmaße L x B x H 37,8 x 48 x 11,2 cm Artikelgewicht 2,56 Kilogramm Altersgruppe (Beschreibung) 18+ Größe STK
-  Updated: 2026-12-17T00:38:13Z
+  Updated: 2026-12-24T06:22:18Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/810OKaggDiL._AC_SL1500.jpg?v=1796275142
-  Price: 168,74 € EUR
+  Price: 161,99 € EUR
 - [LEGO Pokémon Bisaflor, Glurak und Turtok 72153](https://outerrimcardsshop.com/products/lego-pokemon-bisaflor-glurak-und-turtok-3d-modellbau-fur-erwachsene-3-anime-figuren-als-diy-deko-fur-schreibtisch-oder-regal-gaming-geschenkidee-fur-fans-und-sammler-72153): 3D POKÉMON MODELL: LEGO Pokémon Bisaflor, Glurak und Turtok lässt Videospiel Momente aus der Kanto Region als detailliertes 3D Modell neu erleben und verbindet Modellbau mit nostalgischer Gaming Deko 3 LEGO FIGUREN: Dieses 3D Puzzle umfasst Bisaflor, Glurak und Turtok in ihrer finalen Entwicklungsform mit beweglichen Armen, Flügeln, Kopf und charakteristischen Details aus Videospiel Abenteuern GAMING DEKO: Die drei Anime Figuren lassen sich einzeln oder in dynamischen Posen präsentieren; wenn Strand-, Dschungel- und Vulkan-Biome kombiniert werden, entsteht eine coole Kulisse für Regal und Schreibtisch ANSPRUCHSVOLLES BASTELSET FÜR ERWACHSENE: Mit beweglichen Elementen und hohem Detailgrad bietet das Bauset eine herausfordernde Erfahrung für fortgeschrittene Baumeister und wird nach dem Bau zu DIY Deko GAMER GESCHENK: Dieses LEGO Set ist eine besondere Geschenkidee für Teenager und erwachsene Video Gaming- und Anime Fans, die ikonische Charaktere lieben und ihre Sammlung erweitern möchten IKONISCHE PARTNERSCHAFT: Dieses Gaming Set ist Teil einer LEGO Reihe für Erwachsene und entstand aus der erstmaligen Zusammenarbeit zweier weltweit bekannter Marken in einem gemeinsamen Projekt 3D BAUANLEITUNGEN: Mit der LEGO Builder App lassen sich Sets speichern, 3D Modelle vergrößern und drehen sowie der Baufortschritt jederzeit verfolgen, für ein modernes und intuitives Bauerlebnis › Weitere Produktdetails Marke LEGO Mindestalter des Herstellers (MONATEN) 216.0 Material Kunststoff Farbe Mehrfarbig Lehrziel (function(f) {var _np=(window.P._namespace("DetailPageProductOverviewTemplatesJava"));if(_np.guardFatal){_np.guardFatal(f)(_np);}else{f(_np);}}(function(P) { P.when('A').execute(function(A){ A.on('a:truncate:po-attribute-truncate-4:updated', function(data) { var isTruncated = !data.truncateInstance.getIfTextFits(); var seeMoreElement = document.getElementById('po-attribute-see-more-id-4'); if(seeMoreElement) { seeMoreElement.style.display = isTruncated ? '' : 'none'; } }) }); })); Kreatives Denken, Emotionale Intelligenz, visuelle Entwicklung, Motorische Fähigkeiten, Soziale Fähigkeiten Mehr anzeigen Stückzahl 6838 Artikelmaße L x B x H 37,8 x 52,3 x 35 cm Artikelgewicht 9,24 Kilogramm Altersgruppe (Beschreibung) 18+ Maximalalter des Herstellers 1188.0
-  Updated: 2026-12-21T04:10:36Z
+  Updated: 2026-12-28T05:18:22Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81vWmsy6pYL._AC_SL1500.jpg?v=1793418658
-  Price: 776,24 € EUR
+  Price: 668,14 € EUR
 - [FANATTIK Requisite YU GI OH! YUYA SAKAKI](https://outerrimcardsshop.com/products/fanattik-requisite-yu-gi-oh-yuya-sakaki): Produktbeschreibung FANATTIK REQUISITE YU GI OH! YUYA SAKAKI Warnhinweise Keine Zutreffend FANATTIK REQUISITE YU GI OH! YUYA SAKAKI FANATTIK SAMMLERSTÜCK REQUISITE › Weitere Produktdetails
   Updated: 2026-12-17T00:38:14Z
   Vendor: Outerrimcards
@@ -598,12 +612,12 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61WQ_2NuDlL._AC_SL1440.jpg?v=1796233141
   Price: 56,69 € EUR
 - [Funko Pop! Yu-Gi-Oh! Yubel Vinyl-Sammelfigur](https://outerrimcardsshop.com/products/funko-pop-animation-yu-gi-oh-yubel-vinyl-sammelfigur-geschenkidee-offizielle-handelswaren-spielzeug-fur-kinder-und-erwachsene-anime-fans-modellfigur-fur-sammler-und-display): IDEALE SAMMLER-GRÖSSE - Mit einer Höhe von ca. 9,5 cm (3,75 Zoll) ergänzt diese Vinyl-Minifigur andere Sammlerstücke und passt perfekt in Ihre Vitrine oder auf Ihren Schreibtisch. PREMIUM VINYL MATERIAL - Hergestellt aus hochwertigem, haltbarem Vinyl, ist dieses Sammlerstück langlebig und hält dem täglichen Gebrauch stand, so dass Fans und Sammler lange Freude daran haben werden. PERFEKTES GESCHENK FÜR YU-GI-OH! FANS - Ideal für Feiertage, Geburtstage oder besondere Anlässe und als Geschenk ist diese exklusive Figur eine unverzichtbare Ergänzung für jede Yu-Gi-Oh! Merchandise-Sammlung ERWEITERN SIE IHRE SAMMELUNG - Ergänzen Sie Ihr wachsendes Sortiment an Funko Pop! Figuren mit diesem einzigartigen Vinyl-Display und suchen Sie nach weiteren seltenen und exklusiven Sammlerstücken für ein komplettes Set. LEADING POP CULTURE BRAND - Vertrauen Sie auf die Expertise von Funko, dem führenden Hersteller von Popkultur-Artikeln wie Vinylfiguren, Action Toys, Plüsch, Kleidung, Brettspielen und vielem mehr. › Weitere Produktdetails
-  Updated: 2026-12-21T03:59:01Z
+  Updated: 2026-12-23T01:38:36Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71qwbw7AuCL._AC_SL1300.jpg?v=1796270410
-  Price: 21,15 € EUR
+  Price: 21,21 € EUR
 - [Yu-Gi-Oh! Structure Deck Legend of the Crystal Beasts DE](https://outerrimcardsshop.com/products/yugioh-structure-deck-legend-of-the-crystal-beasts-deutsch-yu-gi-oh-karten-neu-gunstig-arkero-g-50-small-soft-sleeves-japanische-kartenhullen): Yu-Gi-Oh! diverse Structure und Starter Decks. Wählen Sie die Edition und Menge selbst aus! Merkmale: Sprache: DEUTSCH Neuware OVP Original Konami Karten Zustand: M/NM Die Decks kommen mit einer Packung Arkero-G Small Soft Sleeves 50 Kartenhüllen speziell für Yu-Gi-Oh! Karten im japanischen Format, perfekt um eure neuen Karten zu schützen. 👑 Dieses Structure Deck gibt dem beliebten Archetype von der Yu-Gi-Oh! GX Animeserie einen brandneuen Glanz. Die Kristallungeheuer / Crystal Beasts von Jesse Anderson sind zurück mit brandneuen Karten, inklusive einer neuen Variante des Regenbogendrachen als Fusionsmonster, das 11000 ATK erreichen, das Feld leeren und entfernte Kristallungeheuer freisetzen kann, um deinen Gegnern den letzten Schlag zu verpassen! 👑 INHALT: ein 46 Karten (5 Ultra Rare - 3 Super Rare - 38 Common Karten) zusätzlich 3 besondere  👑 Fans, die mit dem Kristallungeheuer und dem Regenbogendrachen noch nicht vertraut sind, können die Grundlagen mit Speed Duel GX: Duel Academy Box lernen, um sich auf die Veröffentlichung des Structure Decks vorzubereiten! 👑 Deutsche Ausgabe, NEU & OVP! Karten-Zustand: M/NM - 1.Auflage 👑 Das Deck kommt mit einer Packung Arkero-G Small Soft Sleeves 50 Kartenhüllen speziell für Yu-Gi-Oh! Karten im japanischen Format, perfekt um eure neuen Karten zu schützen. › Weitere Produktdetails Marke Arkero-G Qualitätsstufe Near Mint Anzahl der Einheiten 46 Count + 3 Tokens Thema Yu-Gi-Oh! GX Ist signiert Nein
   Updated: 2026-12-17T00:38:15Z
   Vendor: Outerrimcards
@@ -626,14 +640,14 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/615P5RbGCYL._AC_SL1136.jpg?v=1796225463
   Price: 10,49 € EUR
 - [Funko Pop! Pokémon Glurak (Charizard) Vinyl-Figur](https://outerrimcardsshop.com/products/funko-pop-games-pokemon-charizard-glurak-vinyl-sammelfigur-geschenkidee-offizielle-handelswaren-spielzeug-fur-kinder-und-erwachsene-video-games-fans-modellfigur-fur-sammler): Produktbeschreibung Ihr Traum, Trainer zu werden, ist nicht unerreichbar! Fang diesen exklusiven Pop! Charizard, um Ihre Pokémon -Sammlung hinzuzufügen. Die Vinylfigur ist ungefähr 5,15 Zoll groß. Warnhinweise Aufsicht von Erwachsenen erforderlich
-  Updated: 2026-12-17T00:38:16Z
+  Updated: 2026-12-26T06:12:34Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61C6DszMYXL._SL1300.jpg?v=1796227187
-  Price: 19,14 € EUR
+  Price: 19,56 € EUR
 - [Funko Pop! Pokémon Pikachu Vinyl-Sammelfigur](https://outerrimcardsshop.com/products/funko-pop-games-pokemon-pikachu-vinyl-sammelfigur-geschenkidee-offizielle-handelswaren-spielzeug-fur-kinder-und-erwachsene-video-games-fans-modellfigur-fur-sammler-und-display): IDEALE SAMMLER-GRÖSSE - Mit einer Höhe von ca. 9,5 cm (3,75 Zoll) ergänzt diese Vinyl-Minifigur andere Sammlerstücke und passt perfekt in Ihre Vitrine oder auf Ihren Schreibtisch. PREMIUM VINYL MATERIAL - Hergestellt aus hochwertigem, haltbarem Vinyl, ist dieses Sammlerstück langlebig und hält dem täglichen Gebrauch stand, so dass Fans und Sammler lange Freude daran haben werden. IDEALES GESCHENK FÜR POKEMON FANS - Ideal für Feiertage, Geburtstage oder besondere Anlässe und als Geschenk ist diese exklusive Figur eine unverzichtbare Ergänzung für jede Pokemon Merchandise-Sammlung ERWEITERN SIE IHRE SAMMELUNG - Ergänzen Sie Ihr wachsendes Sortiment an Funko Pop! Figuren mit diesem einzigartigen Vinyl-Display und suchen Sie nach weiteren seltenen und Sammlerstücken für ein komplettes Set. LEADING POP CULTURE BRAND - Vertrauen Sie auf die Expertise von Funko, dem führenden Hersteller von Popkultur-Artikeln wie Vinylfiguren, Action Toys, Plüsch, Kleidung, Brettspielen und vielem mehr. › Weitere Produktdetails
-  Updated: 2026-12-21T04:26:16Z
+  Updated: 2026-12-28T05:18:20Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -641,17 +655,17 @@
   - [Grumpy Pikachu](https://outerrimcardsshop.com/products/funko-pop-games-pokemon-pikachu-vinyl-sammelfigur-geschenkidee-offizielle-handelswaren-spielzeug-fur-kinder-und-erwachsene-video-games-fans-modellfigur-fur-sammler-und-display?variant=56865935294844)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61s_l1Ih49L.jpg?v=1796239997
-    Price: 18,72 € EUR
+    Price: 21,55 € EUR
   - [Stilisiert und modern](https://outerrimcardsshop.com/products/funko-pop-games-pokemon-pikachu-vinyl-sammelfigur-geschenkidee-offizielle-handelswaren-spielzeug-fur-kinder-und-erwachsene-video-games-fans-modellfigur-fur-sammler-und-display?variant=56865935327612)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71X3Ys64X7L.jpg?v=1796259407
-    Price: 28,19 € EUR
+    Price: 26,99 € EUR
   - [Happy Pikachu](https://outerrimcardsshop.com/products/funko-pop-games-pokemon-pikachu-vinyl-sammelfigur-geschenkidee-offizielle-handelswaren-spielzeug-fur-kinder-und-erwachsene-video-games-fans-modellfigur-fur-sammler-und-display?variant=56865935360380)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71wx6IaqWuL.jpg?v=1796273250
-    Price: 16,19 € EUR
+    Price: 20,24 € EUR
 - [One Piece 3D LED Nachtlicht Totenkopf mit Strohhut](https://outerrimcardsshop.com/products/one-piece-skull-3d-led-nachtlicht-straw-hat-tischlampe-mit-3-helligkeitsstufen-usb-oder-batterie-tragbar-weisses-licht-led-lampe-anime-geschenke-fur-zimmer-deko-mehrfarbig-3d-skull): Get Trend ist dem über 100.000 Amazon Kunden in Deutschland vertrauen. Das One Piece LED Nachtlicht verbindet ikonisches Anime-Design mit funktionaler Beleuchtung für den Alltag. Ob als auffälliges 3D Straw-Hat-Schädelmotiv oder mit detailreicher Weltkartenoptik, diese offiziell lizenzierte One Piece Deko setzt stilvolle Akzente als Nachttischlampe, Tischlampe oder dekorative Lampe für Wohn- und Schlafräume. Das weiße LED Licht mit 8000K bietet drei Helligkeitsstufen und eignet sich ideal zum Lesen, Entspannen oder als sanftes Nachtlicht auf Tisch, Regal oder Nachttisch. Dank USB-C-Anschluss oder Batteriebetrieb lässt sich die LED Lampe flexibel platzieren, auch kabellos als Tischlampe Kabellos oder praktische Schreibtischlampe. Die kompakte Bauform mit stabilem Standfuß passt perfekt zu moderner Zimmer Deko, Deko Schlafzimmer oder stilvoller Deko Wohnzimmer. Die einfache Druckknopfbedienung ermöglicht eine intuitive Nutzung im Alltag. Als dekoratives Nachtlicht Kinder oder als Highlight für Sammler ist diese Leuchte eine vielseitige Ergänzung für Home Decoration, kreative Tischdeko und thematische Anime-Räume. Produkt von Get Trend: Auffälliges 3D Straw-Hat-Schädelmotiv als lizenzierte One Piece Deko, ideal für Anime-Fans und stilvolle Deko Wohnzimmer auf Tischen, Regalen oder Nachttischen Weißes 8000K LED Licht Mit 3 Stufen: Das Tischlampe weiße Licht bietet drei Helligkeitsmodi für Lesen, Entspannung oder dezente Beleuchtung, gleichmäßig verteilt durch langlebige LEDs USB-C oder Batteriebetrieb Für Flexibilität: Nutze die One Piece Nachtlicht Kinder über USB-C-Kabel für den festen Platz oder batteriebetrieben (nicht enthalten) für kabellose Nutzung, perfekt als Schreibtischlampe oder mobile Deko Schlafzimmer Kompakt, Stabil Und Einfach Zu Bedienen: Die platzsparende Form mit stabilem Standfuß eignet sich ideal für den Alltag, steuerbar per Druckknopf und zuverlässig dank effizienter LED Beleuchtung unter modernen One Piece Lampe Anime Geschenk für Jungen: Ideal für Geburtstage oder Sammler, ergänzt kreative Tischdeko und passt perfekt in thematische Setups wie Kinderzimmer Deko oder Anime-inspirierte Räume › Weitere Produktdetails Oberflächentyp Matt Basiswerkstoff Kunststoff Produktabmessungen 7T x 7B x 22H cm Lampentyp Nachtlicht Farbton Mehrfarbig
-  Updated: 2026-12-19T14:44:20Z
+  Updated: 2026-12-26T05:33:57Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -659,11 +673,11 @@
   - [Mehrfarbig Map](https://outerrimcardsshop.com/products/one-piece-skull-3d-led-nachtlicht-straw-hat-tischlampe-mit-3-helligkeitsstufen-usb-oder-batterie-tragbar-weisses-licht-led-lampe-anime-geschenke-fur-zimmer-deko-mehrfarbig-3d-skull?variant=56866738536828)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/91UmzYleYDL.jpg?v=1793422492
-    Price: 42,38 € EUR
+    Price: 44,54 € EUR
   - [Mehrfarbig 3d Skull](https://outerrimcardsshop.com/products/one-piece-skull-3d-led-nachtlicht-straw-hat-tischlampe-mit-3-helligkeitsstufen-usb-oder-batterie-tragbar-weisses-licht-led-lampe-anime-geschenke-fur-zimmer-deko-mehrfarbig-3d-skull?variant=56866738569596)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81O0c9TDodL.jpg?v=1793411179
-    Price: 44,54 € EUR
+    Price: 45,36 € EUR
 - [One Piece Sammelschuber 1: East Blue, Band 1–12](https://outerrimcardsshop.com/products/one-piece-sammelschuber-1-east-blue-inklusive-band-1-12-piraten-abenteuer-und-der-grosste-schatz-der-welt): Der perfekte Einstieg in die Welt von One Piece: Der Sammelschuber 1 „East Blue“ enthält die Manga-Bände 1 bis 12 in einer stabilen Box.Erlebe, wie Ruffy in See sticht und seine Crew zusammenstellt, auf der Jagd nach dem größten Schatz der Welt. Piraten, Abenteuer und jede Menge Action, schön gesammelt im Regal.
   Updated: 2026-12-17T00:38:18Z
   Vendor: Outerrimcards
@@ -709,12 +723,12 @@
     Availability: Not Available
     Price: 77,58 € EUR
 - [UVS Games Riftbound TCG: League of Legends: Jinx Playmat](https://outerrimcardsshop.com/products/uvs-games-riftbound-tcg-league-of-legends-jinx-playmat): Schmieden Sie Ihren Weg durch den Riss mit dieser Jinx-Spielmatte, die Schutz, Stil und ernsthafte Präsenz am Tisch bietet. Genähte Spielmatte in einer Einzelhandelsverpackung ermöglicht es Spielern, ihre Karten stilvoll zu schützen. Eine von 4 verschiedenen Spielmatten für die Veröffentlichung des Riftbound: Origins Booster-Set-Release! Hüllen mit passenden Champions und Designs sind ebenfalls erhältlich! Sammeln Sie sie alle – Jinx, Volibear, Miss Fortune und Ahri! Rep your Champion - Riftbound: Origins Spielmatte mit Jinx! Hohe Qualität – 61 x 35,6 cm Neopren-Spielmatte mit genähtem Rand und Gummi-Rückseite bietet eine glatte Spielfläche zum Schutz Ihrer Karten Sammeln Sie alle! - Eine von 4 verschiedenen Spielmatten für die Veröffentlichung des Riftbound: Origins Booster-Set-Release! Hüllen mit passenden Champions und Designs sind ebenfalls erhältlich! › Weitere Produktdetails
-  Updated: 2026-12-17T00:38:50Z
+  Updated: 2026-12-26T06:21:20Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81petTrjAgL._AC_SL1500.jpg?v=1793417200
-  Price: 66,74 € EUR
+  Price: 94,41 € EUR
 - [UVS Games: Riftbound Unleashed Playmat: Master Yi](https://outerrimcardsshop.com/products/uvs-games-riftbound-unleashed-playmat-master-yi): Schmiede deinen Weg durch den Riss mit dieser offiziellen Riftbound: League of Legends TCG-Spielmatte von UVS Games. Mit hochwertigen, vollfarbigen Kunstwerken, inspiriert von der Welt von Runeterra, bietet diese hochwertige Neopren-Spielmatte eine glatte und schützende Oberfläche für das Sammelkartenspiel. Die genähte Kantenkonstruktion verhindert Verschleiß im Laufe der Zeit, während die rutschfeste Gummiunterseite die Matte bei intensiven Spielen fest an Ort und Stelle hält. Perfekt für Riftbound-Spieler, Sammler und League of Legends-Fans. Offizielles Sammelkartenspiel-Zubehör: Premium-Spielmatte mit offiziell lizenziertem League of Legends Riftbound Artwork von Riot Games und UVS Games. Hochwertige Spieloberfläche: Die hochwertige Stoffoberfläche ermöglicht eine reibungslose Kartenbewegung und schützt gleichzeitig Karten und Hüllen während des Spiels. Gestepptes Randdesign: Verstärkte genähte Kanten verhindern Ausfransen und erhöhen die Haltbarkeit für den langfristigen Gebrauch. Rutschfeste Gummi-Unterseite: Die Gummiunterseite hält die Spielmatte bei Wettkampf- oder Gelegenheitsspielen sicher an Ort und Stelle. Perfekte Größe für TCG-Spiele: Maße: ca. 61 x 35,6 cm, ideal für Riftbound und andere Sammelkartenspiele. Offizielles Sammelkartenspiel-Zubehör: Premium-Spielmatte mit offiziell lizenziertem League of Legends Riftbound Artwork von Riot Games und UVS Games. Hochwertige Spieloberfläche: Die hochwertige Stoffoberfläche ermöglicht eine reibungslose Kartenbewegung und schützt gleichzeitig Karten und Hüllen während des Spiels. Gestepptes Randdesign: Verstärkte genähte Kanten verhindern Ausfransen und erhöhen die Haltbarkeit für den langfristigen Gebrauch. Rutschfeste Gummi-Unterseite: Die Gummiunterseite hält die Spielmatte bei Wettkampf- oder Gelegenheitsspielen sicher an Ort und Stelle. Perfekte Größe für TCG-Spiele: Maße: ca. 61 x 35,6 cm, ideal für Riftbound und andere Sammelkartenspiele. › Weitere Produktdetails Marke UVS Games Qualitätsstufe 1 Stück Anzahl der Einheiten 1.0 stück Thema Anime Enthaltene Komponenten Karten
   Updated: 2026-12-17T00:38:51Z
   Vendor: Outerrimcards
@@ -723,12 +737,12 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71m7Lj418FL._AC_SL1500.jpg?v=1796268012
   Price: 46,16 € EUR
 - [Paladone Batman-Maskenleuchte, wandmontierbare oder freistehende LED-Lampe, offizielles Lizenzprodukt von DC Comics für Schlafzimmer, Man Cave, Zuhause und Sammler](https://outerrimcardsshop.com/products/paladone-batman-maskenleuchte-wandmontierbare-oder-freistehende-led-lampe-offizielles-lizenzprodukt-von-dc-comics-fur-schlafzimmer-man-cave-zuhause-und-sammler): Seht den Dunklen Ritter: Diese beeindruckende LED-Lampe in Form von Batmans legendärer Maske ist perfekt für Batman-Fans, die ihrem Raum einen heldenhaften Glanz verleihen möchten. Mehrere Anzeigeoptionen: Montiere die Lampe an der Wand, damit Gothams Beschützer über deinen Raum wachen kann, oder stelle sie freistehend auf einen Schreibtisch, ein Regal oder einen Nachttisch. Duale Stromversorgung: Einfache Stromversorgung mit flexiblen Optionen. Schließe das mitgelieferte USB-Kabel an oder verwende 3 AAA-Batterien (nicht im Lieferumfang enthalten), um deine Batman-inspirierte Lampe einzuschalten. Offizielles Lizenzprodukt: Finde das ultimative Batman-Geschenk für Geburtstage, Feiertage oder einfach so. Von Wohndeko und Beleuchtung bis hin zu Trinkgefäßen und vielem mehr – bei uns gibt es für jeden Fan das passende Batman-Merchandise. Hergestellt von Paladone: Unsere offiziell lizenzierten Fanartikel umfassen meistverkaufte Spielzeuge, Dekorationsartikel und Unikate, die allen nostalgischen Popkultur-Enthusiasten Freude bereiten. Entdecke tolle Geschenke, die die Sammlung jedes Fans ausmachen. › Weitere Produktdetails Oberflächentyp Poliert Basiswerkstoff Harz Lampensockel E26 Produktabmessungen 11,9T x 12,3B x 17,7H cm Lampentyp Nachtlicht
-  Updated: 2026-12-18T22:18:45Z
+  Updated: 2026-12-29T05:36:24Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61sDDrASY2L._AC_SL1500.jpg?v=1796239956
-  Price: 51,50 € EUR
+  Price: 51,45 € EUR
 - [Funko POP! Heroes: DC - Superman - Sammelbare Vinylfigur - Geschenkidee - Offizielles Merchandise - Spielzeug für Kinder & Erwachsene - Modellfigur für Sammler und zur Ausstellung](https://outerrimcardsshop.com/products/funko-pop-heroes-dc-superman-sammelbare-vinylfigur-geschenkidee-offizielles-merchandise-spielzeug-fur-kinder-erwachsene-modellfigur-fur-sammler-und-zur-ausstellung): IDEALE SAMMLERGRÖSSE - Mit einer Höhe von ca. 9,5 cm (3,75 Zoll) ergänzt diese Vinyl-Minifigur andere Sammlerstücke und passt perfekt in Ihre Vitrine oder auf Ihren Schreibtisch. HOCHWERTIGES VINYLMATERIAL - Hergestellt aus hochwertigem, widerstandsfähigem Vinyl, ist dieses Sammlerstück langlebig und hält dem täglichen Gebrauch stand, sodass Fans und Sammler lange Freude daran haben. PERFEKTES GESCHENK FÜR DC COMICS FANS - Ideal für Feiertage, Geburtstage oder besondere Anlässe und als Geschenk ist diese Figur eine unverzichtbare Ergänzung für jede DC Comics Merchandise-Sammlung ERWEITERN SIE IHRE SAMMLUNG - Fügen Sie dieses einzigartige Superman Vinyl-Schaustück Ihrer wachsenden Auswahl an Funko Pop!-Figuren hinzu und suchen Sie nach anderen seltenen und exklusiven Sammlerstücken für ein vollständiges Set FÜHRENDE POPKULTUR-MARKE - Vertrauen Sie auf die Expertise von Funko, dem führenden Hersteller von Popkultur-Artikeln wie Vinylfiguren, Action Toys, Plüsch, Kleidung, Brettspielen und mehr. › Weitere Produktdetails
   Updated: 2026-12-17T00:38:52Z
   Vendor: Outerrimcards
@@ -737,12 +751,12 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61k0Oq3ooWL.jpg?v=1796237631
   Price: 21,60 € EUR
 - [Lego 71026 Minifigures DC Super Heroes Series](https://outerrimcardsshop.com/products/lego-71026-minifigures-dc-super-heroes-series): DC Super Heroes Series Wenn Kinder ihre geliebten Superhelden losschicken, profitiert ihr Vorstellungsvermögen. Mit diesem eigenständigen Set können sich Kinder auch spannende neue Abenteuer ausdenken! Vom Hersteller empfohlenes Alter: 5+ Anzahl der Teile: 9 Vom Hersteller nicht mehr verkauft › Weitere Produktdetails
-  Updated: 2026-12-17T00:38:52Z
+  Updated: 2026-12-22T05:22:11Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/91V45n7RDIL._AC_SL1500.jpg?v=1793422529
-  Price: 14,84 € EUR
+  Price: 14,16 € EUR
 - [Logoshirt Superman Schlüsselanhänger aus verchromtem Metall – DC Comics Logo Schlüsselring/Keychain, ca. 5 x 4 cm, rot/gelb – Original lizenziertes Fan-Merchandise](https://outerrimcardsshop.com/products/logoshirt-superman-schlusselanhanger-aus-verchromtem-metall-dc-comics-logo-schlusselring-keychain-ca-5-x-4-cm-rot-gelb-original-lizenziertes-fan-merchandise): Tauche ein in die Welt der Superhelden mit diesem original lizenzierten Superman Schlüsselanhänger von DC Comics. Gefertigt aus hochwertigem, verchromtem Metall überzeugt er nicht nur durch seine Robustheit, sondern auch durch das ikonische Superman Logo in Rot und Gelb. Mit einer Größe von ca. 5 x 4 cm ist er ein echter Hingucker an jedem Schlüsselbund. Ob als praktischer Schlüsselring, stilvoller Anhänger für Tasche oder Rucksack oder als dekoratives Detail im Auto – dieser Schlüsselanhänger ist vielseitig einsetzbar. Dank seiner stabilen Verarbeitung eignet er sich perfekt für den täglichen Gebrauch. Ein Muss für jeden Superman-Fan, Comic-Sammler und Superhelden-Liebhaber. Der Schlüsselanhänger ist außerdem eine originelle Geschenkidee für Männer, Frauen und Kinder, die das DC Comics Universum lieben. Mit diesem offiziell lizenzierten Fanartikel trägst du ein Stück Superhelden-Power immer bei dir – stylisch, hochwertig und einzigartig. Pflegehinweise Nur Handwäsche Herkunftsland China Info zu diesem Artikel Offizielles DC Comics Lizenzprodukt – Original Superman Schlüsselanhänger, hochwertig verarbeitet und garantiert lizenziertes Fan-Merchandise. Robust & langlebig – gefertigt aus verchromtem Metall, stabiler Schlüsselring für den täglichen Gebrauch. Ikonisches Superman Logo – in klassischem Rot/Gelb, ca. 5 x 4 cm groß, ein echter Hingucker am Schlüsselbund. Vielseitig einsetzbar – perfekt als Schlüsselanhänger, Schlüsselring oder dekorativer Anhänger für Tasche, Rucksack und Auto. Ideales Geschenk – für Superman-Fans, Comic-Liebhaber, Männer & Frauen, Sammler und als originelle Geschenkidee.
   Updated: 2026-12-17T00:38:53Z
   Vendor: Outerrimcards
@@ -751,14 +765,14 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/41cxTp9EM1L._AC.jpg?v=1796214911
   Price: 17,48 € EUR
 - [DC Comics Batman - Bullyland Figur, perfekt als Spielzeug, Dekoration und kleines Geschenk für Kinder ab 3 Jahren und Sammler, detailgetreue 15 cm Justice League Sammelfigur für Kidults 11240](https://outerrimcardsshop.com/products/dc-comics-batman-bullyland-figur-perfekt-als-spielzeug-dekoration-und-kleines-geschenk-fur-kinder-ab-3-jahren-und-sammler-detailgetreue-15-cm-justice-league-sammelfigur-fur-kidults-11240): QUALITÄT DURCH DETAILGETREUE GESTALTUNG, zusammen mit der angenehmen, weichen Haptik, sorgen für ein perfektes Spielerlebnis. Jede Bullyland Figur ist liebevoll gestaltet, detailgetreu und von Hand bemalt. SPIELSPAß ZUM SAMMELN. Unsere Spielfiguren eignen sich für Groß und Klein. Wenn über Gotham die Nacht hereinbricht, sorgt Bruce Wayne als Batman dafür, dass das Böse nicht überhandnimmt. Sein hochtechnologischer Anzug verleiht ihm Superkräfte. Tauchen Sie mit Batman ein, in die faszinierende Welt des DC Comics Superhelden Universum. DIE WUNDERBARE WELT DER SUPERHELDEN FÜR ZUHAUSE - Verschönern Sie Ihr Wohnzimmer, Arbeitszimmer oder Ihre Vitrine mit unseren hochwertigen Sammlerfiguren. Durch ihren Detailgrad eignen sich Bullyland Figuren genauso gut als Spielzeug wie zur Dekoration DAS PERFEKTE GESCHENK für Kinder, Sammler und Kidults. Bullyland Figuren eignen sich als Geschenkidee für Ihre Motto Party, im selbstgestalteten Goodie Bag, in der Schultüte oder als Glücksbringer. Setzen Sie Ihrer Fantasie keine Grenzen! ERWEITERBAR UND VIELSEITIG! Dafür stehen die Bullyland Figuren seit 1973. Egal ob Sie Disney Film Figuren, realistisch gestaltete Wildtiere oder Fabelwesen zur Erweiterung Ihrer Spielwelt benötigen – bei uns werden Sie fündig! › Weitere Produktdetails
-  Updated: 2026-12-17T00:38:53Z
+  Updated: 2026-12-24T23:21:28Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61iMT1PjvYL._AC_SL1500.jpg?v=1796237184
-  Price: 12,14 € EUR
+  Price: 17,54 € EUR
 - [DC Comics, Black Adam Justice Society Set 5er-Pack, 5,1 cm Actionfiguren mit Ständer, Black Adam Movie Collectible Kids Toys, ab 3 Jahren](https://outerrimcardsshop.com/products/dc-comics-black-adam-justice-society-set-5er-pack-5-1-cm-actionfiguren-mit-stander-black-adam-movie-collectible-kids-toys-ab-3-jahren): Produktbeschreibung Erstellen Sie Ihre eigenen epischen Black Adam Abenteuer mit den 5,1 cm großen Black Adam Actionfiguren! Jede Actionfigur verfügt über unglaubliche Details und authentisches Black Adam Film-Styling. Bringen Sie Ihre Lieblings-Charaktere von Black Adam nach Hause – einschließlich Black Adam, Hawkman, Dr. Fate, Atom Smasher, Cyclone! Gemeinsam stehen sie Seite an Seite, um das Böse zu besiegen und Ordnung in die Gesellschaft zu bringen. Sammeln Sie alle und nutzen Sie Ihre Fantasie, um Ihre eigenen Superhelden- und Superschurken-Abenteuer zu erstellen. Diese offiziellen schwarzen Adam-Figuren von DC Comics sind ein tolles Spielzeug für Mädchen und Jungen zum Sammeln. Black Adam Fans werden Superhelden-Spielzeugfiguren und Spielsets lieben, was sie zu einem großartigen Feiertags-, Festtags-, Geburtstagsgeschenk für Kinder macht! Sammeln, spielen und präsentieren Sie Ihre 5,1 cm großen Black Adam Actionfiguren Gebrauchsanweisung Keine Montage oder Gebrauchsanweisung erforderlich P.when('A').execute(function(A) { A.on('a:expander:toggle_description:toggle:collapse', function(data) { window.scroll(0, data.expander.$expander[0].offsetTop-100); }); }); Rechtliche Hinweise Gedeckt durch das Spin Master Care Commitment. Wenn Sie ein Problem mit einem Spin Master Produkt haben, das Sie von einem autorisierten Verkäufer gekauft haben, werden wir es lösen! Da Spin Master nicht in der Lage ist, die Qualität der Produkte zu kontrollieren, die von nicht autorisierten Verkäufern verkauft werden, sofern nicht anderweitig gesetzlich verboten, ist die Care Commitment nicht für Produkte verfügbar, die von nicht autorisierten Verkäufern gekauft wurden. Das Care Commitment ist auf den ursprünglichen Endkäufer beschränkt. Möglicherweise müssen Sie Spin Master auch einen Kaufnachweis und/oder ein Bild Ihres Produkts vorlegen, um die Berechtigung zu überprüfen. Spin Master behält sich das Recht vor, Informationen zu überprüfen, einen gültigen Kaufnachweis zu verlangen und die Anfrage nach eigenem Ermessen abzulehnen BLACK ADAM JUSTICE SOCIETY FIGURE SET: Collect all 5 major Justice Society action figures at once - including Black Adam, Hawkman, Atom Smasher, Cyclone, and Dr. Schicksal! Diese Actionfigur verfügt über tolle Details, Skulpturen und Black Adam Film-Styling 5,1 cm große schwarze Adam-Figuren: Dieses 5,1 cm große Black Adam Actionfiguren-Set kommt in ikonischen Posen aus dem Film, um Ihre Lieblings-Black Adam-Figuren zum Leben zu erwecken ENTHÄLT STÄNDER - Spielen und präsentieren Sie Ihre Black Adam Figuren mit den mitgelieferten Ständern. Jede Figur hat ihren eigenen speziellen Ständer. OFFIZIELLER BLACK ADAM: Sammeln Sie alle offiziellen Black Adam Actionfiguren wie Black Adam, Hawkman, Cyclone, Dr. Schicksal und Atom Smasher! Kinder lieben es, ihre Fantasie zu nutzen, um ihre eigenen Abenteuer zu erschaffen! Geschenke für Kinder ab 3 Jahren: Die Black Adam 10,2 cm großen Actionfiguren sind ein tolles Black Adam Spielzeug Geschenk für Kinder. Black Adam Superhelden Spielfiguren und Spielsets sind der ultimative Urlaub und Geschenk für Jungen und Mädchen. Enthält 5 Figuren Gedeckt durch das Spin Master Care Commitment. Siehe unten für alle Details › Weitere Produktdetails
-  Updated: 2026-12-17T00:38:53Z
+  Updated: 2026-12-28T05:18:24Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -772,19 +786,19 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/618Nzzb5UVL._AC_SL1000.jpg?v=1796226356
   Price: 39,24 € EUR
 - [🦇 Funko POP! Premium SFX DC Heroes – Batman (Arkham Knight) mit Licht & Sound](https://outerrimcardsshop.com/products/funko-pop-premium-sfx-dc-heroes-arkham-knight-batman-licht-sound-sammler-vinylfigur-offizielles-merchandise-spielzeug-fur-kinder-erwachsene-superhelden-fans): Die Funko POP! Premium SFX Batman (Arkham Knight) Sammlerfigur ist ein echtes Highlight für Fans von DC Comics und Batman. Mit ihren beeindruckenden Licht- und Soundeffekten bringt sie die düstere Atmosphäre von Gotham City direkt in deine Sammlung. ⭐ Detailreiche Funko POP! Premium SFX Sammlerfigur⭐ Licht- und Soundeffekte für ein besonderes Erlebnis⭐ Höhe ca. 9,5 cm⭐ Hochwertiges und langlebiges Vinylmaterial⭐ Perfekt für Vitrinen, Regale oder den Schreibtisch⭐ Offiziell lizenziertes DC Comics Merchandise Diese exklusive Batman-Figur aus dem Arkham-Knight-Universum eignet sich ideal für Sammler und Fans der beliebten Videospiel- und Comicreihe. Dank der hochwertigen Verarbeitung bleibt sie lange ein Blickfang in jeder Sammlung. 🎁 Perfektes Geschenk für DC Comics-, Batman- und Funko-Fans🦇 Ideal zum Sammeln, Ausstellen und Verschenken⭐ Ergänze deine Funko POP!-Sammlung mit dieser besonderen Premium-SFX-Figur ⚠️ Nicht für Kinder unter 3 Jahren geeignet. Enthält AAA-Batterien. Batterien können bei Verschlucken gefährlich sein. 🦇 Outerrimcards – Für Fans, Sammler und Gamer.
-  Updated: 2026-12-17T00:38:54Z
+  Updated: 2026-12-23T02:35:20Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71HEWL22cML._AC_SL1300.jpg?v=1796251346
-  Price: 35,44 € EUR
+  Price: 44,27 € EUR
 - [Riftbound TCG: League of Legends Booster Box (Vorbestellung)](https://outerrimcardsshop.com/products/riftbound-tcg-league-of-legends-booster-box-vorbestellung): Riftbound: Als erster Satz des League of Legends Trade Card Game bringt Origins Champions auf das Schlachtfeld wie nie zuvor. Dieses Set verstärkt Ihr Deck mit Verstärkerpackungen mit 14 Karten, die aus einem Pool von etwa 300 Karten gezogen wurden, verfügt über eine Vielzahl von Kunstwerken der legendären League of Legends Künstler. Wirst du einen epischen Spielwechsler anziehen, eine atemberaubende alternative Kunstkarte oder ein Paket voller Kraft? Ob bei 1v1-Konkurrenten oder wechselnden Multiplayer-Allianzen, Riftbound ist für eine Vielzahl von spannenden Spielformaten konzipiert! Erstellen Sie Ihr Deck aus Premium-Packs, die mit 7 Commons, 3 nicht verbreiteten, 2 Folien Rare oder besser, 1 seltener Folie und 1 Münzschlitz gefüllt sind. Jeder Booster Display enthält 24 Boosterpacks. Meistern Sie Ihre Strategie – Erstellen Sie Ihr Deck aus Premium-Packs, die mit 7 Commons, 3 nicht verbreiteten, 2 Folien Selten oder besser, 1 seltener Folie und 1 Münzschlitz gefüllt sind. Jeder Booster Display enthält 24 Boosterpacks. Signature Custom League Art - Enthält Originalkunst einiger der berühmtesten Künstler in der Geschichte der League of Legends. Power in jeder Box – Im Durchschnitt ist jede Öffnung ein Ereignis mit mehr als 6 epischen seltenen Karten und mehr als 2 speziellen Subart-Karten, die in jeder Box erscheinen! Konzipiert für den Kampf - Ob bei 1v1-Konkurrenten oder wechselnden Multiplayer-Allianzen, Riftbound ist für eine Vielzahl von spannenden Spielformaten konzipiert! › Weitere Produktdetails Marke Skybox Qualitätsstufe 1 US Big Anzahl der Einheiten 1.0 stück Name des Teams Legenden der Liga Thema Science-Fiction
-  Updated: 2026-12-20T05:56:24Z
+  Updated: 2026-12-29T04:24:04Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/810hgqVyYXL._AC_SL1500.jpg?v=1796275239
-  Price: 261,90 € EUR
+  Price: 322,65 € EUR
 - [Riftbound TCG: League of Legends: Miss Fortune Playmat](https://outerrimcardsshop.com/products/riftbound-tcg-league-of-legends-miss-fortune-playmat): Schmieden Sie Ihren Weg durch den Riss mit dieser Miss Fortune Spielmatte, die Schutz, Stil und ernsthafte Präsenz am Tisch bietet. Genähte Spielmatte in einer Einzelhandelsverpackung ermöglicht es Spielern, ihre Karten stilvoll zu schützen. Eine von 4 verschiedenen Spielmatten für die Veröffentlichung des Riftbound: Origins Booster-Set-Release! Hüllen mit passenden Champions und Designs sind ebenfalls erhältlich! Sammeln Sie sie alle – Jinx, Volibear, Miss Fortune und Ahri! Rep your Champion - Riftbound: Origins Spielmatte mit Miss Fortune! Hohe Qualität – 61 x 35,6 cm Neopren-Spielmatte mit genähtem Rand und Gummi-Rückseite bietet eine glatte Spielfläche zum Schutz Ihrer Karten Sammeln Sie alle! - Eine von 4 verschiedenen Spielmatten für die Veröffentlichung des Riftbound: Origins Booster-Set-Release! Hüllen mit passenden Champions und Designs sind ebenfalls erhältlich! › Weitere Produktdetails
   Updated: 2026-12-17T00:38:55Z
   Vendor: Outerrimcards
@@ -793,12 +807,12 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71bxqnDksxL._AC_SL1500.jpg?v=1796262464
   Price: 46,16 € EUR
 - [LEGO Harry Potter Dobby, der Freie Elf 76469](https://outerrimcardsshop.com/products/lego-harry-potter-dobby-der-freie-elf-spielzeug-modellbau-umbaubar-in-eine-kreacher-figur-diy-kinderzimmer-deko-geschenk-fur-madchen-jungen-und-fans-ab-8-jahren-76469): 2-IN-1 SPIELZEUG AB 8 JAHREN: LEGO Harry Potter Dobby, der freie Elf, ist eine Figur zum Bauen, Spielen und Ausstellen und lässt sich alternativ in den Hauself Kreacher umbauen VOLL BEWEGLICHE SPIELZEUG LEGO FIGUR: Kopf, Schultern, Arme, Handgelenke, Finger und Beine bewegen, um Dobby sitzend, stehend oder dynamisch zu präsentieren BAUSATZ MIT VERSCHIEDENEN OPTIONEN: Dobby lässt sich in Kreacher umbauen, erstmals als LEGO Figur umgesetzt, mit beweglichem Kopf, Ohren, Armen und Beinen MODELLBAU MIT VIEL ZUBEHÖR: Dobbys Sportschuhe, Tom Riddles Tagebuch mit Socke, Harrys Lampe, Skele-Wachs und Slytherins Medaillon für detailreiche Filmszenen HARRY POTTER GESCHENK FÜR JUNGEN UND MÄDCHEN: Dieses 2-in-1 Spielset ist ein magisches Geschenk für Kinder ab 8 Jahren, die Harry Potter lieben OPTIMIERTES INTERAKTIVES ERLEBNIS: Mit der LEGO Builder App 3D Modelle drehen, zoomen, Fortschritt verfolgen und speichern für ein interaktives Bauerlebnis ZAUBERHAFTE HARRY POTTER FANARTIKEL: Die separat erhältlichen LEGO Sets lassen Fans legendäre Szenen nachspielen, neue Fantasy-Abenteuer darstellen und die detailreichen 3D Modelle ausstellen › Weitere Produktdetails Marke LEGO Vom Hersteller empfohlenes Mindestalter (MONATE) 96.0 Material Kunststoff Farbe Mehrfarbig Lehrziel (function(f) {var _np=(window.P._namespace("DetailPageProductOverviewTemplatesJava"));if(_np.guardFatal){_np.guardFatal(f)(_np);}else{f(_np);}}(function(P) { P.when('A').execute(function(A){ A.on('a:truncate:po-attribute-truncate-4:updated', function(data) { var isTruncated = !data.truncateInstance.getIfTextFits(); var seeMoreElement = document.getElementById('po-attribute-see-more-id-4'); if(seeMoreElement) { seeMoreElement.style.display = isTruncated ? '' : 'none'; } }) }); })); Kreatives Denken, Emotionale Intelligenz, visuelle Entwicklung, Motorische Fähigkeiten, Soziale Fähigkeiten Mehr anzeigen Stückzahl 379 Modellname 76469 Artikelmaße L x B x H 19,1 x 26,2 x 6,1 cm Altersgruppe (Beschreibung) 8+ Größe STK
-  Updated: 2026-12-17T00:38:56Z
+  Updated: 2026-12-23T23:24:00Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71d-tvFlcxL._AC_SL1500.jpg?v=1796263148
-  Price: 32,39 € EUR
+  Price: 32,79 € EUR
 - [Harry Potter Lesezeichen Metall mit Anhänger, Schön Lesezeichen Kinder, Erwachsene und Lehrer, Magisches Thema Bücher Zubehör, Geschenke für Buchliebhaber (Silber/Gold)](https://outerrimcardsshop.com/products/harry-potter-lesezeichen-metall-mit-anhanger-schon-lesezeichen-kinder-erwachsene-und-lehrer-magisches-thema-bucher-zubehor-geschenke-fur-buchliebhaber-silber-gold): Magisches Design – Dieses lesezeichen Harry Potter bringt die Zauberwelt direkt in dein Buch und ist ideal für Fans von Harry Potter merch. Perfekt als stilvolles Detail für deine bücher zubehör Sammlung oder als coole sachen Ergänzung zu deinen Lieblingsbüchern Robust & Detailreich – Gefertigt als lesezeichen metall, überzeugt dieses buch zubehör durch Stabilität und feine Verarbeitung. Der dekorative Anhänger ergänzt das Design und macht es zu einem besonderen Teil unter Harry Potter sachen Praktisches Lesen Zubehör – Ideal für den Alltag, Schule oder Büro, ergänzt dieses lesezeichen fantasy für kinder und Erwachsene perfekt beim Lesen. Ein funktionales Element aus lese gadgets, das Seiten sicher markiert und leicht wiederzufinden ist Für Schule & Freizeit – Ob für schulanfang oder ruhige Lesemomente, dieses Harry Potter buch lesezeichen passt zu verschiedenen Anlässen. Eine praktische Ergänzung für schreibwaren und kreative Nutzung im Alltag Harry Potter Geschenke – Eine passende Wahl unter Harry Potter fanartikel, geschenke für leseratten, geschenk einschulung, lehrer geschenk oder gastgeschenke. Ideal für Geburtstage oder als kleine Aufmerksamkeit für Harry Potter bücher fans › Weitere Produktdetails Material 95 % Zinklegierung, 5 % Kunststoff Farbe Silber/Gold Marke Harry Potter Produktabmessungen 14L x 2B cm Artikelgewicht 51 Gramm
   Updated: 2026-12-17T16:33:00Z
   Vendor: Outerrimcards
@@ -814,7 +828,7 @@
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81eIB6ZI-2L.jpg?v=1793414718
     Price: 22,94 € EUR
 - [Harry Potter Hogwarts Multi-Colored Floral Crest T-Shirt](https://outerrimcardsshop.com/products/harry-potter-hogwarts-multi-colored-floral-crest-t-shirt): Materialzusammensetzung Unifarben: 100% Baumwolle; Grau meliert: 90% Baumwolle, 10% Polyester; Alle anderen melierten Farben: 50% Baumwolle, 50% Polyester Pflegehinweise Maschinenwäsche Verschlusstyp Reißverschluss Kragenform V-Ausschnitt Info zu diesem Artikel Harry Potter Hogwarts Multi-Colored Floral Crest is 100% authentic, officially licensed Harry Potter apparel, that comes in t-shirt, v-neck, tank top, longsleeve, pullover hoodie, sweatshirt and zip hoodie styles! Harry Potter is one of the best- fantasy book series of all time. From the mind of J.K. Rowling, Harry, Ron, Hermione, Dumbledore, Voldemort, Snape, Hagrid, and all the rest appear in movies, games, and pretty much everything else. Klassisch geschnitten, doppelt genähter Saum.
-  Updated: 2026-12-21T23:35:01Z
+  Updated: 2026-12-29T01:52:06Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -860,7 +874,7 @@
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/A11pvb1qvBL._CLa_7C2140_2C2000_7C91o3rrrjegL.png_7C0_2C0_2C2140_2C2000_2B0.0_2C0.0_2C2140.0_2C2000.0_AC_SL1500.jpg?v=1793424257
     Price: 29,69 € EUR
   - [Damen / M / Cranberry](https://outerrimcardsshop.com/products/harry-potter-hogwarts-multi-colored-floral-crest-t-shirt?variant=56869936005500)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/B1XzWXU46TL._CLa_7C2140_2C2000_7C91o3rrrjegL.png_7C0_2C0_2C2140_2C2000_2B0.0_2C0.0_2C2140.0_2C2000.0_AC_SL1500_d5a92279-645c-47d8-862b-67b7dc2b0d0e.jpg?v=1793426283
     Price: 29,69 € EUR
   - [Damen Große Größen / 2X / Schwarz](https://outerrimcardsshop.com/products/harry-potter-hogwarts-multi-colored-floral-crest-t-shirt?variant=56869936038268)
@@ -882,7 +896,7 @@
   - [Herren Große Größen / 4X Tall / Anthrazit](https://outerrimcardsshop.com/products/harry-potter-hogwarts-multi-colored-floral-crest-t-shirt?variant=56869936169340)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/B1Bi1u_sDSL._CLa_7C2140_2C2000_7C91gRlx8aM2L.png_7C0_2C0_2C2140_2C2000_2B0.0_2C0.0_2C2140.0_2C2000.0_AC_SL1500_611de567-c8e3-4705-8861-7b4ddfffb8d6.jpg?v=1793425598
-    Price: 25,23 € EUR
+    Price: 29,69 € EUR
   - [Damen / XS / Marineblau](https://outerrimcardsshop.com/products/harry-potter-hogwarts-multi-colored-floral-crest-t-shirt?variant=56869936202108)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/A1U4_zwWh5L._CLa_7C2140_2C2000_7C91o3rrrjegL.png_7C0_2C0_2C2140_2C2000_2B0.0_2C0.0_2C2140.0_2C2000.0_AC_SL1500.jpg?v=1793424676
@@ -968,7 +982,7 @@
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/B1HI2iuhYWL._CLa_7C2140_2C2000_7CA1X4I8EukGL.png_7C0_2C0_2C2140_2C2000_2B0.0_2C0.0_2C2140.0_2C2000.0_AC_SL1500_ac1ec18f-86ee-4e9c-855d-de88caf15434.jpg?v=1793425889
     Price: 29,69 € EUR
   - [Herren / 3XL / Schwarz](https://outerrimcardsshop.com/products/harry-potter-hogwarts-multi-colored-floral-crest-t-shirt?variant=56869936890236)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/B1pppR4gVKL._CLa_7C2140_2C2000_7CA1irE-g4k1L.png_7C0_2C0_2C2140_2C2000_2B0.0_2C0.0_2C2140.0_2C2000.0_AC_SL1500_f808b2eb-fe2f-4355-9294-768f7b930528.jpg?v=1793426663
     Price: 29,69 € EUR
   - [Damen Große Größen / 6X / Schwarz](https://outerrimcardsshop.com/products/harry-potter-hogwarts-multi-colored-floral-crest-t-shirt?variant=56869936923004)
@@ -1020,7 +1034,7 @@
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/B1XaZIOXLfL._CLa_7C2140_2C2000_7C91gRlx8aM2L.png_7C0_2C0_2C2140_2C2000_2B0.0_2C0.0_2C2140.0_2C2000.0_AC_SL1500_d8078a68-f263-4c03-b2af-313cdb66a548.jpg?v=1793426244
     Price: 29,69 € EUR
 - [Lamy safari Harry Potter Gryffindor™ Füller – Special Edition Füllhalter mit Wappen des Hauses - Stahlfeder in Strichbreite M – mit ergonomischen Griff – inkl. Tintenpatrone T10 blau – Rechtshänder](https://outerrimcardsshop.com/products/lamy-safari-harry-potter-gryffindor™-fuller-special-edition-fullhalter-mit-wappen-des-hauses-stahlfeder-in-strichbreite-m-mit-ergonomischen-griff-inkl-tintenpatrone-t10-blau-rechtshander): DIE MAGIE DES SCHREIBENS: Bereit, das Feuer von Gryffindor zu entfachen? Das Highlight dieses Füllers ist das kunstvoll gestaltete Hauswappen auf dem Clip – der stolze Löwe Gryffindors, Sinnbild für Kraft und Mut. Denn ein wahrer Gryffindor scheut sich nicht davor, sich in Gefahr zu begeben, um seine Freunde zu retten. Der Hausname ist per präzisem Digitaldruck auf das Gehäuse aufgebracht – dezent, aber unübersehbar. Mit dieser Feder werden die nächsten epischen Kapitel in Hogwarts geschrieben. ÄSTHETISCH, ROBUST, INDIVIDUELL: Der Füllhalter vereint Ästhetik, Robustheit und Individualität. Mit seinem markanten selbstfedernden Clip, gefertigt aus widerstandsfähigem ASA-Kunststoff und den unzähligen Farben setzt er Maßstäbe im Schreiballtag. ALLTAGSTAUGLICH & FUNKTIONAL: Funktionale Details wie ergonomisch geformte Griffflächen ermöglichen ein tägliches langes und ermüdungsfreies Schreiben. Dank des kleinen Sichtfensters im Behälter ist es leicht feststellbar, ob ausreichend Tinte in der Patrone oder im Konverter verfügbar ist. Perfekt für jede Schreibsituation durch austauschbare Federbreiten auch für Linkshänder. EIN BEGLEITER FÜR JEDEN: Der LAMY safari Füllfederhalter eignet sich optimal für Schüler ab der 3. Klasse, ebenso wie für Jugendliche und Erwachsene. Erhältlich in vielen Farben. Somit ist er perfekt für den Einsatz sowohl in der Schule, in der Universität als auch im Büro geeignet. ZUBEHÖR INKLUSIVE: Genießen Sie das Schreiberlebnis mit einer mitgelieferten blauen löschbaren Tintenpatrone (LAMY T 10). Das optionale Zubehör, wie der LAMY Z 28 Konverter und Tintengläser von LAMY in diversen Farbenerweitern die Kreativität und Einsatzmöglichkeiten dieses zeitlosen Klassikers. › Weitere Produktdetails Marke Lamy Schreibwaren-Art Füllfederhalter Farbe Gryffindor Tintenfarbe Blau Altersgruppe (Beschreibung) Für alle Altersgruppen Material Kunststoff Punkttyp Mittel Anzahl der Einheiten 1.0 stück Modellname Gryffindor Artikelmaße L x B x H 14,4 x 1,2 x 1,2 cm
-  Updated: 2026-12-19T14:44:15Z
+  Updated: 2026-12-28T05:18:45Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -1028,11 +1042,11 @@
   - [Hufflepuff / Feder Medium](https://outerrimcardsshop.com/products/lamy-safari-harry-potter-gryffindor™-fuller-special-edition-fullhalter-mit-wappen-des-hauses-stahlfeder-in-strichbreite-m-mit-ergonomischen-griff-inkl-tintenpatrone-t10-blau-rechtshander?variant=56869951373692)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71g3lex4ZaL.jpg?v=1796264643
-    Price: 25,64 € EUR
+    Price: 26,96 € EUR
   - [Gryffindor / Feder Fein](https://outerrimcardsshop.com/products/lamy-safari-harry-potter-gryffindor™-fuller-special-edition-fullhalter-mit-wappen-des-hauses-stahlfeder-in-strichbreite-m-mit-ergonomischen-griff-inkl-tintenpatrone-t10-blau-rechtshander?variant=56869951406460)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71Tk7sCXzlL.jpg?v=1796257948
-    Price: 131,56 € EUR
+    Price: 72,93 € EUR
   - [Set / Feder Extrafein](https://outerrimcardsshop.com/products/lamy-safari-harry-potter-gryffindor™-fuller-special-edition-fullhalter-mit-wappen-des-hauses-stahlfeder-in-strichbreite-m-mit-ergonomischen-griff-inkl-tintenpatrone-t10-blau-rechtshander?variant=56869951439228)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/714_2uEWNdL.jpg?v=1796244923
@@ -1089,7 +1103,7 @@
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71DGletBDHL._AC_SL1500.jpg?v=1797172570
   Price: 195,74 € EUR
 - [Gravierte Holzlöffel-Set mit 5 – Lustige Harry Geschenke Kochlöffel, Küchenutensilien zum Kochen, Einweihungsgeschenk, Harry Weihnachten Geschenke für Frauen oder Männer (Küche/Deko)](https://outerrimcardsshop.com/products/gravierte-holzloffel-set-mit-5-lustige-harry-geschenke-kochloffel-kuchenutensilien-zum-kochen-einweihungsgeschenk-harry-weihnachten-geschenke-fur-frauen-oder-manner-kuche-deko): Umweltfreundlich: Harr-Potter-Holzlöffel, 100 % rein, natürlich. Hergestellt aus umweltfreundlichem Bambus, das beste Material für Kochutensilien, zerkratzt oder beschädigt teure Herde. Magisches Muster-Holzlöffel-Set: geschnitzte Pfannenwender, solider Löffel, einzelner Löffel, Schlitzspatel, nicht geschlitzter Löffel, 5 Stück Utensilien, um alle Ihre Kochbedürfnisse zu erfüllen, leichte und langlebige Küchenutensilien aus Massivholz. HP-Weihnachts-Löffel aus Holz sind dick, stark und stabil, sodass sie nicht aus den Händen rutschen, selbst wenn Sie die herzlichsten Mahlzeiten umrühren. Das leichte Gewicht und dennoch überlegene Stärke unseres Bambus bedeutet, dass Sie Ihre Rezepte nicht mit billigen, fadenscheinigen Kochalternativen Kompromisse eingehen. Verleihen Sie Ihrem Zuhause und Ihrer Küche eine einzigartige und stilvolle Note mit dem modernen Bambus-Look. Sie können diese Utensilien zum Sautieren, Backen, Mischen, Wenden und natürlich für das Servieren Ihrer Meisterwerke verwenden Auch ideal für individuelle Kunstprojekte für Paare. Tolle Geschenkidee: Tolle Geschenkidee für Freunde, Familien. Gastgeberin, Einweihungsgeschenk, Muttertagsgeschenk, Halloween, Weihnachten, Muttertag, Valentinstag. Für alle, die gerne kochen International products have separate terms, are sold from abroad and may differ from local products, including fit, age ratings, and language of product, labeling or instructions. › Weitere Produktdetails Farbe Holz Material Bambus Marke DaceStar Stil HP Magic Holzlöffel Stückzahl 5
-  Updated: 2026-12-21T05:02:41Z
+  Updated: 2026-12-28T06:02:05Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
@@ -1097,19 +1111,19 @@
   - [Pinguin Holzlöffel](https://outerrimcardsshop.com/products/gravierte-holzloffel-set-mit-5-lustige-harry-geschenke-kochloffel-kuchenutensilien-zum-kochen-einweihungsgeschenk-harry-weihnachten-geschenke-fur-frauen-oder-manner-kuche-deko?variant=56869978997116)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71wVXNa5YwL.jpg?v=1796273015
-    Price: 26,99 € EUR
+    Price: 25,64 € EUR
   - [Friends Holzlöffel](https://outerrimcardsshop.com/products/gravierte-holzloffel-set-mit-5-lustige-harry-geschenke-kochloffel-kuchenutensilien-zum-kochen-einweihungsgeschenk-harry-weihnachten-geschenke-fur-frauen-oder-manner-kuche-deko?variant=56869979029884)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71QN8jT-BlL.jpg?v=1796256253
-    Price: 22,94 € EUR
+    Price: 20,24 € EUR
   - [HP Magic Holzlöffel](https://outerrimcardsshop.com/products/gravierte-holzloffel-set-mit-5-lustige-harry-geschenke-kochloffel-kuchenutensilien-zum-kochen-einweihungsgeschenk-harry-weihnachten-geschenke-fur-frauen-oder-manner-kuche-deko?variant=56869979062652)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/712mpTPKCvL.jpg?v=1796243960
-    Price: 24,29 € EUR
+    Price: 22,94 € EUR
   - [Schildkröte Holzlöffel](https://outerrimcardsshop.com/products/gravierte-holzloffel-set-mit-5-lustige-harry-geschenke-kochloffel-kuchenutensilien-zum-kochen-einweihungsgeschenk-harry-weihnachten-geschenke-fur-frauen-oder-manner-kuche-deko?variant=56869979095420)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61tvuGNaFoL.jpg?v=1796240414
-    Price: 22,94 € EUR
+    Price: 20,24 € EUR
   - [Star War](https://outerrimcardsshop.com/products/gravierte-holzloffel-set-mit-5-lustige-harry-geschenke-kochloffel-kuchenutensilien-zum-kochen-einweihungsgeschenk-harry-weihnachten-geschenke-fur-frauen-oder-manner-kuche-deko?variant=56869979128188)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71-QvCMvwNL.jpg?v=1796242283
@@ -1117,18 +1131,18 @@
   - [Horror Holzlöffel](https://outerrimcardsshop.com/products/gravierte-holzloffel-set-mit-5-lustige-harry-geschenke-kochloffel-kuchenutensilien-zum-kochen-einweihungsgeschenk-harry-weihnachten-geschenke-fur-frauen-oder-manner-kuche-deko?variant=56869979160956)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71Jvp_xOQLL.jpg?v=1796252929
-    Price: 25,64 € EUR
+    Price: 24,29 € EUR
   - [Nightmare Holzlöffel](https://outerrimcardsshop.com/products/gravierte-holzloffel-set-mit-5-lustige-harry-geschenke-kochloffel-kuchenutensilien-zum-kochen-einweihungsgeschenk-harry-weihnachten-geschenke-fur-frauen-oder-manner-kuche-deko?variant=56869979193724)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71KvPRCd8KL.jpg?v=1796253600
     Price: 20,24 € EUR
 - [Topps Chrome® UEFA Club Competitions 2025-26 - Value Box (enthält 7 Packungen pro Box, 4 Karten pro Packung)](https://outerrimcardsshop.com/products/topps-chrome®-uefa-club-competitions-2025-26-value-box-enthalt-7-packungen-pro-box-4-karten-pro-packung): "Hobbyisten freuen sich... UCC Chrome ist zurück. Die größte Marke im Bereich Sammelkarten kehrt mit der Ankunft der Topps Chrome-UEFA-Club-Wettbewerbe 2025/26 zu den größten Club-Fußballwettbewerben der Welt zurück. Machen Sie sich bereit für eine weitere Saison ikonischer Chrome-Karten mit den bekanntesten Veteranen und den heißesten Rookies im Basisset mit 200 Karten, die sicher wieder Karten produzieren, die lange in Erinnerung bleiben. Seltene Einsätze umfassen frische Designs und geliebte Rückkehrer. Chrome Anime, Ultra-Violet und VENI VIDI VICI machen ihre Debüt-UCC-Auftritte, während Radiating Rookies wieder glänzen. Achten Sie auf super seltene und exklusive Bionic-Karten. Und wie immer, bereiten Sie sich auf eine ansprechende Mischung in jeder Packung vor. Bowman UEFA Youth League kehrt mit einem breiteren Angebot zurück als je zuvor, und ein überarbeitetes Wonderkids erscheint wieder. Zu den Neuankömmlingen gehören Power Players, Last Dance und der Einsatz, von dem niemand spricht... zum Schweigen gebracht. Finden Sie auch seltene Autogrammkarten mit Chrome-Autogrammkarten, Chrome-Legends-Autogrammen und Future Stars-Autogrammen, die Tinte von Veteranen, Anfängern und einer Vielzahl von beliebtesten Fußball-Legenden zeigen. Dual, Triple und Quad Autos kehren mit einer originellen und beeindruckenden Besetzung von Kombinationen zurück. On-Card-Autos erhalten zum ersten Mal ihren Glanz mit seltenen Chrome Superior Signatures, und Marks of Excellence kehren zurück, um Ihnen mehr On-Card-Autos von einigen der Sammlerspieler zu bieten, die jemals einen Ball kicken. Jede Box enthält exklusive Raywave-Parallelen. Autogramme finden Sie in Glücksboxen!" Jede vollständige Box der Topps Chrome UEFA Club Competitions 2025-26 Wertbox enthält 7 Packungen mit jeweils 4 Karten pro Packung. Machen Sie sich bereit für eine weitere Saison ikonischer Chrome-Karten mit den bekanntesten Veteranen und den heißesten Rookies im Basisset mit 200 Karten, die sicher wieder Karten produzieren, die lange in Erinnerung bleiben. Seltene Beilagen enthalten frische Designs und beliebte Rückkehrer. Chrome Anime, Ultra-Violet und VENI VIDI VICI machen ihre Debüt-UCC-Auftritte, während Radiating Rookies wieder glänzen. Achten Sie auf super seltene und exklusive BIONIC-Karten der Value Box! Jede Box wird exklusive Raywave-Parallelen enthalten. Autogramme finden Sie in Glücksboxen! Offizielles UEFA-Lizenzprodukt. › Weitere Produktdetails Marke Topps Anzahl der Einheiten 1.0 stück Liga UCL Thema Sport Ist signiert Ja
-  Updated: 2026-12-18T07:22:26Z
+  Updated: 2026-12-25T03:45:32Z
   Vendor: Outerrimcards
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/614P5HvCelL._AC_SL1050.jpg?v=1796225085
-  Price: 121,49 € EUR
+  Price: 121,43 € EUR
 - [2025-26 Topps UEFA Club-Wettbewerbe Fußball – Fabrikversiegelt – Vorteilsbox](https://outerrimcardsshop.com/products/2025-26-topps-uefa-club-wettbewerbe-fussball-fabrikversiegelt-vorteilsbox): Produktbeschreibungen Topps UEFA Club Competitions kehrt für die Saison 2025-26 zurück und startet ein brandneues Jahr der Hobbyprodukte für die aufregendsten Fußballwettbewerbe der Welt. Die Flaggschiff-Veröffentlichung von Topps geht mit der Ausgabe 2025-26 noch höher und bringt überarbeitete Verfolgungsjagd-Einsätze, neue Autogramm-Subsets und vieles mehr – alles mit den Top-Veteranen, Legenden des Spiels und einer brandneuen Rookie-Klasse, die bereits ihre Wirkung auf dem Spielfeld hat. Das Basis-Set mit 200 Karten ist voll von den größten Spielern der Wettbewerbe und voller neu aufstrebender Rookies, wird durch eine Vielzahl aktualisierter Einsätze ergänzt. Roots, Born Champ und 8Bit Ballers sind ebenfalls Teil der Reihe und bringen mehr Farbe und Charakter in jede Packung Gebrauchsanweisung Sortieren, sammeln und set-bauen mit den karten. P.when('A').execute(function(A) { A.on('a:expander:toggle_description:toggle:collapse', function(data) { window.scroll(0, data.expander.$expander[0].offsetTop-100); }); }); Warnhinweise Nur zur externen Verwendung verwenden Feiern Sie UEFA-Club-Wettbewerbe mit Topps: Diese Flaggschiff-Rückkehr der UEFA-Fußballkarten enthält Fußball-Sammelkarten von Veteranen wie Erling Haaland (Manchester City) und Lamine Yamal (FC Barcelona) sowie neue Gesichter, die jeden Fußballkartensammler dazu einladen, das Hobby des Sammelns und des Tradens über Sammelkarten zu genießen. Lieferumfang: Jede werksseitig versiegelte Box liefert 7 Fußballkarten-Packs mit 8 Karten pro Packung, für insgesamt 56 Fußballkarten, die zum Sortieren, Sammeln und Set-Bauen bereit sind. Jede Fußballkarten-Box garantiert 1 nummerierte Inferno/Holo-Parallel, sodass Ihr Fußballkartenset mit einem garantierten nummerierten Moment beginnt, egal ob Sie alleine oder mit Freunden sammeln. Bauen Sie ein 200-Karten-Basis-Set: Diese Fußballkarten für 2025 verfügen über eine 200-Karten-Reihe aus den drei UEFA-Wettbewerben sowie Titelgewinner 2024/25, 10 zukünftige Stars und eine Auswahl des Teams der Saison 24/25. Suchen Sie nach Topps Fußballkarten von Virgil van Dijk und Lionel Messi und finden Sie Fußball-Rookie-Karten wie Jobe Bellingham, Estevão und Konstantinos Karetsas mit kurzen Drucken und superkurzen Drucken. Aktualisierte Einsätze mit exklusiven Vorteilen: Erkunden Sie in jedem Fußballkartenerlebnis Einsteckkarten wie Roots und Trophy Chasers, dann suchen Sie nach Born Champ, 8Bit Shots und Best of the Best: Legendary Numbers. Epicenter wird exklusiv als Vorteilsbox geliefert und hält Ausschau nach seltenen Fußballkarten, die Sie zeigen, tauschen oder verstauen möchten. Autogramm-Hits und Starball-Relikte Einige Fußballkarten-Boxen können signierte Fußballkarten mit Legenden wie Zinedine Zidane und Ronaldinho enthalten. Suchen Sie nach Marks of Excellence-Autogrammen, Basiskarten- und Future Stars-Autogrammen, Teamkollegen, Roots-Autogrammen und Best of the Best: Legendary Numbers Autogrammen. Keep an eye out value box exclusive Starball Commemorative Relics › Weitere Produktdetails Marke Topps Qualitätsstufe Mint Anzahl der Einheiten 56.0 stück Parallel Typ Holo (Inferno) Liga UEFA
   Updated: 2026-12-20T09:39:57Z
   Vendor: Outerrimcards
@@ -1150,88 +1164,66 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71ZecFiCm-L._AC_SL1500.jpg?v=1796260955
   Price: 20,18 € EUR
-- [Elbenwald Untersetzer 4er Set mit verschiedenen Designs und Farben - Geschenkidee - Glasuntersetzer Viereckig - für alle Arten von Tassen - Mehrfarbig - Kork, Kunststoff (Star Wars)](https://outerrimcardsshop.com/products/elbenwald-untersetzer-4er-set-mit-verschiedenen-designs-und-farben-geschenkidee-glasuntersetzer-viereckig-fur-alle-arten-von-tassen-mehrfarbig-kork-kunststoff-star-wars): Schütze deine Oberflächen stilvoll mit unserem 4-teiligen Untersetzer-Set! Jeder Untersetzer misst 10 x 0,4 x 10 cm und bietet eine ideale Größe für Tassen, Gläser und Becher. Hergestellt aus hochwertigem Material, sind diese Untersetzer nicht nur praktisch, sondern auch ein echter Blickfang. Die unterschiedlichen, ansprechenden Motive machen sie zur perfekten Ergänzung für jedes Zuhause. Ob für den täglichen Gebrauch, bei besonderen Anlässen oder als Geschenk zu Weihnachten und Geburtstagen – dieses Untersetzer-Set vereint Funktionalität mit ansprechendem Design. Schütze deine Möbel vor unschönen Abdrücken und verleih deinem Tisch einen Hauch von Stil! Offiziell lizenziert: Glasuntersetzer mit hochwertigem Druck aus Deutschland - aus hochwertigem Kork und Kunststoff. Die Kanten sind glatt und sauber sowie strapazierfähig. Flecken lassen sich leicht abwaschen Praktisches Design: Die Getränkeuntersetzer schützen Ihren Tisch, Schutz vor hässlichen Flecken, Verfärbungen, Kratzern und Schrammen, schützen Oberflächen vor Fett- und Wasserflecken Breite Anwendungen: Die rutschfesten Kunststoffuntersetzer sind ideal für heiße und kalte Getränke, Tassen, Getränke, Ölflaschen, Vasen, Blumentöpfe und vieles mehr. Die Untersetzer für Getränke passen zu jedem Tisch und Anlass Diese stylischen Untersetzer mit Motiven aus Game of Thrones, Harry Potter, DC Universe, Herr der Ringe und Friends sind das perfekte Geschenk für Fans. Sie bringen Fanliebe in dein Zuhause und sorgen für Gesprächsstoff bei Gästen! Enthält 4 Untersetzer: Dieses Set (jeweils 10 x 0,4 x 10 cm) mit stilvollen Motiven ist die perfekte Ergänzung für jedes Zuhause. Ob als Geschenk zu Weihnachten, Geburtstag oder einem anderen besonderen Anlass – praktisch und dekorativ zugleich! › Weitere Produktdetails Farbe Star Wars Material Kork, Kunststoff Marke Elbenwald Form Quadratisch Produktpflegeanweisungen Nur Handwäsche
-  Updated: 2026-12-19T14:44:27Z
-  Vendor: Outerrimcards
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61BS2b7NjkL.jpg?v=1796227020
-  - [Friends](https://outerrimcardsshop.com/products/elbenwald-untersetzer-4er-set-mit-verschiedenen-designs-und-farben-geschenkidee-glasuntersetzer-viereckig-fur-alle-arten-von-tassen-mehrfarbig-kork-kunststoff-star-wars?variant=56899645079932)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/61BS2b7NjkL.jpg?v=1796227020
-    Price: 16,19 € EUR
-  - [Star Wars](https://outerrimcardsshop.com/products/elbenwald-untersetzer-4er-set-mit-verschiedenen-designs-und-farben-geschenkidee-glasuntersetzer-viereckig-fur-alle-arten-von-tassen-mehrfarbig-kork-kunststoff-star-wars?variant=56899645112700)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/91fENH-Zq8L.jpg?v=1793423209
-    Price: 29,07 € EUR
-  - [DC Comics - Logos](https://outerrimcardsshop.com/products/elbenwald-untersetzer-4er-set-mit-verschiedenen-designs-und-farben-geschenkidee-glasuntersetzer-viereckig-fur-alle-arten-von-tassen-mehrfarbig-kork-kunststoff-star-wars?variant=56899645145468)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/71Nfgq1sdDL.jpg?v=1796254933
-    Price: 18,18 € EUR
-  - [Game Of Thrones - Häuser Wappen](https://outerrimcardsshop.com/products/elbenwald-untersetzer-4er-set-mit-verschiedenen-designs-und-farben-geschenkidee-glasuntersetzer-viereckig-fur-alle-arten-von-tassen-mehrfarbig-kork-kunststoff-star-wars?variant=56899645178236)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0957/7283/6220/files/81WlVUjTuDL.jpg?v=1793413072
-    Price: 15,70 € EUR
-[List Continued](https://outerrimcardsshop.com/a/llms-agent/llms.txt?shop=ayuwic-8r.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjAxOTUwODA2ODczMiwibGFzdF92YWx1ZSI6IjE2MDE5NTA4MDY4NzMyIn0%3D)
+[List Continued](https://outerrimcardsshop.com/a/llms-agent/llms.txt?shop=ayuwic-8r.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNjAxOTUwNzE4Mzk5NiwibGFzdF92YWx1ZSI6IjE2MDE5NTA3MTgzOTk2In0%3D)
 
 ## Collections
 
 - [Startseite](https://outerrimcardsshop.com/collections/frontpage): Willkommen bei Outerrimcards Willkommen bei Outerrimcards – deinem Shop für Star Wars Sammelkarten, Autogrammkarten, graded Cards und seltene Sammlerstücke aus einer weit entfernten Galaxis. Unsere Leidenschaft gilt dem Sammeln, Entdecken und Bewahren besonderer Karten. Egal, ob du auf der Suche nach seltenen Autogrammen, limitierten Parallels, Inserts, PSA-, Beckett-, CGC- oder anderen professionell bewerteten Karten bist – hier wirst du fündig. Wir bieten sowohl Rohkarten (Ungraded Cards) als auch Karten an, die von renommierten Grading-Unternehmen wie PSA, Beckett (BGS), CGC und weiteren Anbietern bewertet wurden. Jede Karte wird sorgfältig geprüft und sicher verpackt, damit sie in bestmöglichem Zustand bei dir ankommt. Neben dem Verkauf von Karten unterstützen wir Sammler auch bei der Suche nach bestimmten Karten und besonderen Sammlerstücken. Unser Ziel ist es, Sammlern weltweit hochwertige Karten, faire Preise und einen zuverlässigen Service zu bieten. Ob langjähriger Sammler oder Neueinsteiger – bei Outerrimcards steht die Begeisterung für das Star-Wars-Universum und das Sammeln einzigartiger Karten im Mittelpunkt. Vielen Dank für deinen Besuch. Outerrimcards – Für Sammler. Von Sammlern. ⭐ Möge die Macht mit dir sein. ⭐
-  Updated: 2026-12-21T05:42:27Z
+  Updated: 2026-12-29T06:20:38Z
   Total Products: 42
 - [Star Wars](https://outerrimcardsshop.com/collections/star-wars): Entdecke Star Wars Sammelkarten bei Outerrimcards. Seltene und besondere Karten aus dem Star Wars Universum.
-  Updated: 2026-12-22T00:29:24Z
+  Updated: 2026-12-30T00:50:23Z
   Total Products: 146
 - [Pokémon](https://outerrimcardsshop.com/collections/pokemon): Pokémon Sammelkarten bei Outerrimcards. Klassische und neue Editionen für Sammler und Spieler.
-  Updated: 2026-12-21T08:49:08Z
-  Total Products: 112
+  Updated: 2026-12-29T23:58:38Z
+  Total Products: 113
 - [Marvel](https://outerrimcardsshop.com/collections/marvel): Marvel Sammelkarten bei Outerrimcards. Superhelden-Karten für Fans und Sammler.
-  Updated: 2026-12-22T00:51:46Z
+  Updated: 2026-12-30T00:50:31Z
   Total Products: 77
 - [Yu-Gi-Uh](https://outerrimcardsshop.com/collections/yu-gi-uh): 🐉 Yu-Gi-Oh! – Das Herz der Karten Willkommen in der Welt von Yu-Gi-Oh! – einer der beliebtesten und bekanntesten Sammelkarten- und Anime-Serien der Welt. Hier findest du Fanartikel, Sammlerstücke, Figuren, Zubehör und vieles mehr rund um Duellanten, legendäre Monster und die faszinierende Welt von Yu-Gi-Oh!. ⭐ Fanartikel und Sammlerstücke⭐ Figuren und Merchandise⭐ Produkte für Spieler und Sammler⭐ Geschenkideen für Yu-Gi-Oh!-Fans⭐ Regelmäßig neue Produkte und Highlights Egal ob du seit Jahren duellierst oder gerade erst in die Welt von Yu-Gi-Oh! eintauchst – hier gibt es immer etwas Neues zu entdecken. ⚔️ Es ist Zeit für ein Duell! ⚔️ Outerrimcards – Für Fans, Sammler und Gamer.
-  Updated: 2026-12-21T22:35:30Z
+  Updated: 2026-12-30T00:26:40Z
   Total Products: 58
 - [One Piece](https://outerrimcardsshop.com/collections/one-piece): Willkommen in unserer One Piece Kategorie! ⚓🏴☠️ Hier findest du alles für echte Fans der legendären Piratenwelt von One Piece. Entdecke Sammelkarten, Merchandise, besondere Sammlerstücke und vieles mehr rund um Monkey D. Ruffy und seine Crew. Egal ob du Sammler, Spieler oder einfach Fan der Grand Line bist – bei uns findest du regelmäßig neue Artikel aus dem One-Piece-Universum. ✅ Sammelkarten & Zubehör✅ Merchandise & Fanartikel✅ Seltene Sammlerstücke✅ Regelmäßig neue Produkte✅ Sicherer Versand Setze die Segel und erweitere deine Sammlung mit den Schätzen der Grand Line! 🌊☠️🏴☠️
-  Updated: 2026-12-20T08:11:41Z
+  Updated: 2026-12-29T05:56:10Z
   Total Products: 27
 - [HarryPotter](https://outerrimcardsshop.com/collections/harrypotter): ⚡ Harry Potter – Die magische Welt von Hogwarts Tauche ein in die faszinierende Welt von Harry Potter und entdecke magische Sammlerstücke, Fanartikel und besondere Highlights aus einem der beliebtesten Universen aller Zeiten. Ob Hogwarts, die vier Häuser, magische Kreaturen, Zauberstäbe oder legendäre Charaktere – hier finden Fans und Sammler alles, was das Herz begehrt. ⭐ Fanartikel und Sammlerstücke⭐ Figuren, Plüschtiere und Dekoration⭐ Puzzles und Geschenkideen⭐ Produkte rund um Hogwarts und die Zauberwelt⭐ Für Hexen, Zauberer und Muggel jeden Alters Unser Sortiment wird laufend erweitert und bietet immer wieder neue magische Entdeckungen für Fans der Harry-Potter-Welt. ✨ Willkommen in der Welt der Magie! ✨ Outerrimcards – Für Fans, Sammler und Gamer.
-  Updated: 2026-12-21T09:46:47Z
+  Updated: 2026-12-29T22:52:43Z
   Total Products: 108
 - [Gaming](https://outerrimcardsshop.com/collections/gaming): 🎮 Gaming – Für Gamer jeder Generation Willkommen in unserer Gaming-Welt! Hier findest du Fanartikel, Sammlerstücke und Merchandise rund um die beliebtesten Videospiele und Gaming-Universen. Egal ob Retro-Gaming, Konsolenklassiker oder aktuelle Blockbuster – bei uns ist für jeden Gamer etwas dabei. ⭐ Gaming-Merchandise⭐ Figuren und Sammlerstücke⭐ Plüschtiere und Dekoration⭐ Poster und Geschenkideen⭐ Produkte aus bekannten Spielewelten Unser Sortiment wird laufend erweitert und wächst mit der Gaming-Community. Daher lohnt es sich, regelmäßig vorbeizuschauen und neue Highlights zu entdecken. Von epischen Abenteuern über spannende Multiplayer-Matches bis hin zu legendären Gaming-Klassikern – Gaming verbindet Menschen auf der ganzen Welt. 🎮 Für Gamer. Von Fans. Für Fans. Outerrimcards – Für Fans, Sammler und Gamer.
-  Updated: 2026-12-22T00:09:06Z
+  Updated: 2026-12-29T23:58:31Z
   Total Products: 108
 - [Riftbound – League of Legends  Card Game ⚔️](https://outerrimcardsshop.com/collections/riftbound-league-of-legends--card-game-⚔️): Tauche ein in die Welt von Runeterra mit Riftbound, dem offiziellen  Card Game von League of Legends. Sammle deine Lieblings-Champions, stelle mächtige Decks zusammen und tritt in spannenden Duellen gegen andere Spieler an. Egal ob Sammler oder Wettkampfspieler – Riftbound bietet strategisches Gameplay, beeindruckende Karten-Designs und die bekannten Helden und Regionen aus League of Legends. 🔥 Offizielles League of Legends TCG🎴 Booster, Displays & Sammlerkarten⚔️ Strategische Duelle mit deinen Lieblings-Champions🌍 Für Sammler und Spieler weltweit Bereite dich auf die Schlacht vor und erobere die Kluft mit Riftbound! 🚀
-  Updated: 2026-12-20T05:56:25Z
+  Updated: 2026-12-29T04:24:05Z
   Total Products: 8
 - [DC Universe 🦇⚡](https://outerrimcardsshop.com/collections/dc-universe-⚡): Tauche ein in die Welt der legendären Helden und Schurken des DC-Universums. Von Batman und Superman über Wonder Woman bis hin zum Joker – entdecke Sammelkarten, Merchandise und exklusive Produkte rund um die größten Ikonen von DC Comics. Egal ob Sammler, Fan oder Neueinsteiger – hier findest du alles für dein persönliches Superhelden-Abenteuer. 🦇 Batman, Superman, Wonder Woman & viele mehr🎴 Sammelkarten & exklusive Collectibles⚡ Helden, Schurken und epische Geschichten🌍 Für Fans und Sammler weltweit Werde Teil des DC-Universums und erlebe die größten Legenden aller Zeiten! 🚀✨
-  Updated: 2026-12-21T05:42:15Z
+  Updated: 2026-12-29T07:26:08Z
   Total Products: 34
 - [Topps Karten](https://outerrimcardsshop.com/collections/topps-karten): 🏆 Topps – Offizielle Sammelkarten für Fans und Sammler Willkommen in unserer Topps-Kategorie! Hier findest du Sammelkarten aus den verschiedensten Topps-Serien und Universen. Von klassischen Basiskarten über seltene Inserts bis hin zu Autogrammkarten, Relic Cards und limitierten Sammlerstücken – bei uns ist für jeden Sammler etwas dabei. ⭐ Einzelkarten und Sammlerstücke⭐ Autogrammkarten und Relics⭐ Inserts und Parallels⭐ Graded Cards und Rohkarten⭐ Regelmäßig neue Produkte und Serien Unser Sortiment wird laufend erweitert. Daher können nach und nach Karten aus unterschiedlichen Topps-Kollektionen und Themenwelten hinzukommen. Egal ob Star Wars, Marvel, Sportkarten oder andere Topps-Produkte – hier findest du alles rund um die Welt von Topps. 📦 Für Sammler. Von Sammlern. ⭐ Outerrimcards – Für Fans, Sammler und Gamer. ⭐
-  Updated: 2026-12-21T08:34:54Z
+  Updated: 2026-12-29T23:01:44Z
   Total Products: 40
 - [Anime & Manga](https://outerrimcardsshop.com/collections/anime-manga): Tauche ein in die faszinierende Welt von Anime und Manga! 🌸✨ Entdecke Sammelkarten, Figuren, Merchandise, Poster, Plüschtiere und vieles mehr aus beliebten Anime-Serien und Manga-Klassikern. Egal ob Action, Fantasy, Abenteuer oder Romance – hier finden Fans die passenden Sammlerstücke für ihre Lieblingscharaktere. 🎌 Beliebte Anime-Serien 🎴 Sammelkarten & Collectibles 🧸 Figuren & Merchandise 🌍 Versand für Fans weltweit Finde neue Schätze für deine Sammlung und zeige deine Leidenschaft für die Anime-Welt! ⭐
-  Updated: 2026-12-21T08:11:35Z
+  Updated: 2026-12-29T05:17:12Z
   Total Products: 67
 - [Minecraft](https://outerrimcardsshop.com/collections/minecraft): Entdecke die faszinierende Welt von Minecraft! Von spannenden Sammelartikeln und Fan-Merchandise bis hin zu Zubehör für echte Fans – hier findest du alles rund um das beliebte Sandbox-Spiel. Perfekt für Sammler, Gamer und alle, die ihre Leidenschaft für Minecraft zeigen möchten. 🟩 Offizielles Minecraft-Merchandise 🎮 Für Gamer und Sammler ⭐ Regelmäßig neue Produkte 🚚 Sicherer Versand 🌍 Für Fans jeden Alters Viel Spaß beim Stöbern in unserer Minecraft-Kollektion! ⛏️✨
-  Updated: 2026-12-21T08:11:27Z
+  Updated: 2026-12-30T00:18:29Z
   Total Products: 24
 - [Graded Cards](https://outerrimcardsshop.com/collections/psa-graded-cards): PSA-zertifizierte Graded Cards aus Star Wars. Seltene Sammlerkarten in Top-Zustand bei Outerrimcards.
   Updated: 2026-12-17T00:17:29Z
   Total Products: 17
 - [🃏 Rohkarten (Raw Cards)](https://outerrimcardsshop.com/collections/🃏-rohkarten-raw-cards): Willkommen in unserer Kategorie Rohkarten! Hier findest du ungegradete Sammelkarten aus verschiedenen -Card-Serien wie Pokémon, Star Wars, One Piece, Marvel, Yu-Gi-Oh!, Disney Lorcana und vielen weiteren. Rohkarten sind die ideale Wahl für Sammler, die ihre Sammlung erweitern oder Karten später selbst von einem Grading-Unternehmen wie PSA, Beckett (BGS), CGC oder GSG bewerten lassen möchten. Bei OuterRimCards legen wir großen Wert auf eine ehrliche und transparente Zustandsbeschreibung. Jede Karte wird sorgfältig geprüft und nach bestem Wissen beschrieben, damit du genau weißt, was dich erwartet. Warum Rohkarten? 🃏 Ideal für Sammler und Spieler ⭐ Perfekt für eine spätere Grading-Einsendung 💰 Oft günstiger als bereits gegradete Karten 🔍 Große Auswahl an Einzelkarten und Raritäten 📦 Sorgfältig und sicher verpackter Versand Unser Grading-Service Du möchtest deine gekaufte Rohkarte direkt bewerten lassen? Kein Problem! Bei ausgewählten Karten kannst du unseren Grading-Service hinzubuchen. Wir übernehmen die komplette Organisation – von der sicheren Verpackung über die Einsendung bis zur Rücksendung der bewerteten Karte. Hinweis: Die Bewertung der Karte erfolgt ausschließlich durch das jeweilige Grading-Unternehmen. Eine bestimmte Bewertung oder Note kann daher nicht garantiert werden. OuterRimCards – Für Sammler. Von Sammlern.
-  Updated: 2026-12-17T00:17:29Z
+  Updated: 2026-12-24T22:44:37Z
   Total Products: 7
 - [Costume Sneakers](https://outerrimcardsshop.com/collections/costume-sneakers): 👟 Custom Sneakers Du suchst individuelle Sneaker ganz nach deinem Geschmack? Dann bist du bei uns genau richtig! 🎨 Jedes Design wird individuell auf Anfrage erstellt.📏 Erhältlich in jeder Größe.💰 Die Preise variieren je nach Design und Aufwand. ⚠️ Wichtige Informationen: Die Lieferzeit beträgt voraussichtlich 8 bis 14 Wochen. Je nach Lieferland und Lieferort können die Lieferzeiten abweichen. Jeder Sneaker wird individuell nach deinen Wünschen angefertigt. Nach deiner Anfrage erstellen wir dir ein persönliches Angebot. Das Angebot ist ab Ausstellungsdatum 7 Tage gültig. Nach Ablauf dieser Frist behalten wir uns das Recht vor, das Angebot neu zu kalkulieren und die Preise entsprechend anzupassen. Schreib uns einfach deine Idee oder dein Wunschdesign – wir prüfen, was möglich ist, und erstellen dir ein persönliches Angebot. 🔥 Outerrimcards – Für Fans, Sammler und Gamer.
   Updated: 2026-12-17T00:17:29Z
   Total Products: 1
 - [Herr der Ringe](https://outerrimcardsshop.com/collections/herr-der-ringe): Tauche ein in die faszinierende Welt von Mittelerde! Entdecke unsere Herr der Ringe Kollektion mit einer sorgfältigen Auswahl an Sammelkarten, Figuren, Sammlerstücken und weiterem Merchandise rund um die legendäre Geschichte von J.R.R. Tolkien. Egal ob du Fan von Frodo, Gandalf, Aragorn, Legolas oder Sauron bist – hier findest du besondere Artikel für deine Sammlung oder als Geschenk für echte Herr der Ringe-Fans. Für Sammler. Für Fans. Für Mittelerde. 🌿💍
-  Updated: 2026-12-22T00:29:16Z
+  Updated: 2026-12-30T00:08:53Z
   Total Products: 44
 - [Wikinger](https://outerrimcardsshop.com/collections/wikinger): Entdecke die faszinierende Welt der Wikinger! In unserer Wikinger Kollektion findest du eine sorgfältige Auswahl an Figuren, Sammelartikeln, Dekorationen und Merchandise, inspiriert von den legendären Kriegern des Nordens und der nordischen Mythologie. Ob Ragnar, Odin, Thor oder beeindruckende Wikinger-Symbole – hier finden Fans und Sammler einzigartige Produkte, die den Geist der nordischen Geschichte und Kultur widerspiegeln. Für Sammler. Von Sammlern. ⚔️🛡️
-  Updated: 2026-12-22T00:29:21Z
+  Updated: 2026-12-29T02:34:47Z
   Total Products: 60
 - [Hot Wheels](https://outerrimcardsshop.com/collections/hot-wheels): Hot Wheels 🔥 Hot Wheels – Finde deinen nächsten Lieblingsflitzer! Willkommen in der Welt von Hot Wheels! In unserer Kollektion findest du Miniaturautos zum Spielen, Sammeln und Verschenken. Ob du gerade dein erstes Auto aussuchst oder schon eine ganze Vitrine voller Flitzer hast – hier kannst du nach deinem nächsten Lieblingsmodell stöbern. 🏎️ Miniaturautos zum Spielen und Ausstellen⭐ Modelle für deine Hot-Wheels-Sammlung🎁 Geschenkideen für kleine und große Autofans 🏁 Entdecke die Kollektion und bring Verstärkung in deine Mini-Garage! Outerrimcards – Für Fans, Sammler und Gamer.
-  Updated: 2026-12-21T23:11:58Z
+  Updated: 2026-12-29T22:13:45Z
   Total Products: 20
 
 ## Store Pages
@@ -1256,7 +1248,7 @@
 ## Policies
 
 - [Privacy Policy](https://outerrimcardsshop.com/policies/privacy-policy)
-  Updated: 2026-12-15T19:31:13Z
+  Updated: 2026-12-27T15:52:47Z
 - [Shipping Policy](https://outerrimcardsshop.com/policies/shipping-policy)
   Updated: 2026-06-09T08:24:00Z
 - [Refund Policy](https://outerrimcardsshop.com/policies/refund-policy)
