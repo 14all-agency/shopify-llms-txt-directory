@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-04-30T12:04:32Z
 - Contact Email: woniry27@gmail.com
-- Updated At: 2026-12-22T00:27:12.818Z
+- Updated At: 2026-12-30T00:29:25.113Z
 
 ## Products
 
@@ -38,8 +38,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/samsung5in1acremotefront.png?v=1783147162
   Price: ₹399.00 INR
-- [Voltas Split & Window AC 123V DZX & SAC_185V_JZJ Replacement Remote](https://woniry.in/products/voltas-ac-remote-123vdzx-replacement): Voltas AC remote for units using the 123V DZX or SAC_185V_JZJ handset, split or window. Show us your current one in a WhatsApp photo to confirm.
-  Updated: 2026-12-16T18:52:12Z
+- [VOLTAS AC REMOTE for 123V DZX / SAC_185V_JZJ | Woniry](https://woniry.in/products/voltas-ac-remote-123vdzx-replacement): Shop a Woniry VOLTAS AC REMOTE for compatible 123V DZX and SAC_185V_JZJ split or window ACs. Match the photo and model code before ordering.
+  Updated: 2026-12-22T23:13:51Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
@@ -53,7 +53,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/LloydacremoteLS19A3LR_73b1157b-d3f6-4f58-a92a-1584030a9820.png?v=1783147161
   Price: ₹399.00 INR
 - [Blue Star Split AC YAA1FB Replacement Remote](https://woniry.in/products/bluestar-ac-remote-yaa1fb): Blue Star YAA1FB AC remote replacement for split ACs, built on the YAA1FB button layout. Send us a photo for a WhatsApp fit-check before you order.
-  Updated: 2026-12-16T18:52:12Z
+  Updated: 2026-12-24T22:57:15Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
@@ -122,8 +122,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/carrierflexicoolacremoteFrontback.png?v=1783147163
   Price: ₹599.00 INR
-- [Samsung Crystal 4K Vista Pro TV BN59-01432A Replacement Remote](https://woniry.in/products/samsung-crystal-vista-pro-ua43ue86afulxl-solar-voice-remote): Samsung BN59-01432A solar charging voice remote for TVs such as the Crystal 4K Vista Pro UA43UE86AFULXL. Free shipping on all prepaid orders.
-  Updated: 2026-12-16T18:52:15Z
+- [SAMSUNG SOLAR REMOTE for Samsung Crystal 4K Vista Pro TV](https://woniry.in/products/samsung-crystal-vista-pro-ua43ue86afulxl-solar-voice-remote): SAMSUNG SOLAR REMOTE for UA43UE86AFULXL and select Samsung TVs. Rechargeable solar design, voice control and Bluetooth pairing—no AAA batteries needed.
+  Updated: 2026-12-22T23:15:14Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -179,7 +179,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/Voltas185VSZS_R32.png?v=1783147162
   Price: ₹449.00 INR
 - [GOVO GoSurround 900, 920 & 990 Soundbar Remote Replacement](https://woniry.in/products/govo-home-theater-soundbar-remote-replacement): Remote for GOVO GoSurround 900, 920 and 990 soundbars, with Input, Music, Movie, News, Bass and Treble keys, runs on two AAA cells. Rs 449, cash on delivery.
-  Updated: 2026-12-16T18:52:17Z
+  Updated: 2026-12-24T16:42:45Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -214,12 +214,12 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/Samsungqledtvremote.png?v=1783147162
   Price: ₹799.00 INR
 - [Sony Bravia Android TV RMF-TX500E Bluetooth Voice Replacement Remote](https://woniry.in/products/sony-bravia-rmf-tx500e-voice-remote): Sony Bravia RMF-TX500E voice remote for Android TVs sold from 2016 to 2022, set up with a quick Bluetooth pairing. 7-day returns for a wrong fit.
-  Updated: 2026-12-16T18:52:18Z
+  Updated: 2026-12-22T11:03:41Z
   Vendor: Woniry
   Product Type: TV Remote Controls
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/Sony500p.png?v=1783147163
-  Price: ₹899.00 INR
+  Price: ₹949.00 INR
 - [Sony Bravia A80J & X80J Android TV RMF-TX520P Voice Replacement Remote](https://woniry.in/products/sony-bravia-rmf-tx520p-voice-remote): Buy a Sony RMF-TX520P voice remote for Bravia A80J, X80J, X85J and X90J Android TVs, with Netflix and Google Play hotkeys, at home in 1-4 days.
   Updated: 2026-12-16T18:52:18Z
   Vendor: Woniry
@@ -249,7 +249,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/Sony_bravia_tv_remote_RMF-TX810P_Voice.png?v=1783147161
   Price: ₹799.00 INR
 - [Xiaomi Smart Fire TV L32MB-FIN & L43MB-FIN Voice Replacement Remote](https://woniry.in/products/buy-xiaomi-fire-tv-remote): Xiaomi Fire TV voice remote for the L32MB-FIN, L43MB-FIN and L55MB-FIN, paired with your TV once over Bluetooth. Cash on delivery available.
-  Updated: 2026-12-16T18:52:19Z
+  Updated: 2026-12-22T05:40:16Z
   Vendor: Woniry
   Product Type: TV Remote Controls
   Availability: Available
@@ -291,7 +291,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/mr20_7623b4d8-e56c-405c-b41f-a841d8033efd.png?v=1783147160
   Price: ₹899.00 INR
 - [Boult BassBox X180 Soundbar Replacement Remote](https://woniry.in/products/boult-bassbox-x180-soundbar-remote-control): Boult BassBox X180 soundbar remote with direct keys for Bluetooth, HDMI ARC and optical input plus EQ modes. Order prepaid and delivery is free.
-  Updated: 2026-12-16T18:52:21Z
+  Updated: 2026-12-24T00:21:26Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -312,7 +312,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/govosoundbarremote940front.png?v=1783147161
   Price: ₹549.00 INR
 - [Blaupunkt Home Theatre SBWL10 & SBA01 Replacement Remote](https://woniry.in/products/blaupunkt-home-theater-remote-control-for-sbwl10-sba01-sbw550-ls-1825): Blaupunkt SBWL10 soundbar remote, also for SBA01, SBW550 and LS1825 home theatres, with EQ presets, subwoofer and HDMI ARC keys. COD available.
-  Updated: 2026-12-16T18:52:21Z
+  Updated: 2026-12-24T00:21:26Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -501,7 +501,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/voltas49.png?v=1778309545
   Price: ₹349.00 INR
 - [LG Himalaya Cool Split AC AKB75415302 Replacement Remote](https://woniry.in/products/lg-split-ac-akb75415302-replacement-remote): LG Himalaya Cool AC remote for split units whose old handset reads AKB75415302, AKB75215414 or AKB75415306. Free delivery on prepaid orders.
-  Updated: 2026-12-16T18:52:28Z
+  Updated: 2026-12-28T17:19:36Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
@@ -557,14 +557,14 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/Voltasacremote39.png?v=1778566924
   Price: ₹399.00 INR
 - [Blue Star Inverter Split AC IC518YNU Replacement Remote](https://woniry.in/products/blue-star-ic518ynu-inverter-split-ac-remote): Blue Star IC518YNU AC remote with all 5-in-1 convertible cooling keys, also for the IA318QKU inverter split. Prepaid orders ship free.
-  Updated: 2026-12-16T18:52:30Z
+  Updated: 2026-12-24T22:57:17Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/bluestaracremote226bfront.png?v=1778567513
   Price: ₹399.00 INR
 - [Blue Star 1.5 Ton Split AC IA318VNUS Replacement Remote](https://woniry.in/products/blue-star-ia318vnus-split-ac-remote): Buy a Blue Star IA318VNUS remote for your 1.5 ton split AC; it also runs IA, IC and ID series units and needs no pairing. COD available.
-  Updated: 2026-12-16T18:52:30Z
+  Updated: 2026-12-24T22:57:17Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
@@ -578,14 +578,14 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/Carrieracremote31e.png?v=1778569796
   Price: ₹399.00 INR
 - [Blue Star Split AC LCD Display Replacement Remote](https://woniry.in/products/bluestar-ac-remote-replacement): Need a Blue Star split AC remote with a clear LCD? This replacement shows temperature, fan speed and timer, with free delivery on prepaid orders.
-  Updated: 2026-12-16T18:52:31Z
+  Updated: 2026-12-24T22:57:18Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/bluestaracremote211front.png?v=1778577626
   Price: ₹399.00 INR
 - [Blue Star 1 to 2 Ton Window AC Replacement Remote](https://woniry.in/products/blue-star-window-ac-lloyd-whirlpool-remote): Lost your Blue Star window AC remote? This replacement suits 1 to 2 ton units from 2015 on and some Lloyd and Whirlpool ACs. Delivered in 1-4 days.
-  Updated: 2026-12-16T18:52:31Z
+  Updated: 2026-12-24T22:57:19Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
@@ -662,7 +662,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/kodakremoteline.png?v=1778844898
   Price: ₹399.00 INR
 - [Daikin Inverter Split AC FTKM50U Replacement Remote](https://woniry.in/products/daikin-ftkm50u-inverter-ac-remote): Daikin FTKM50U AC remote for the 1.5 ton 5 star inverter split (2022). This replacement works as soon as two AAA cells go in. Delivered in 1-4 days.
-  Updated: 2026-12-16T18:52:33Z
+  Updated: 2026-12-24T22:57:19Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
@@ -767,21 +767,21 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/logitechsoundbarremotez906online.png?v=1781608614
   Price: ₹549.00 INR
 - [Portronics Projector Remote for Beem 470, 470 Mini & 440](https://woniry.in/products/portronics-beem-470-projector-remote): Replacement remote for Portronics Beem 470, Beem 470 Mini and Beem 440 projectors, with power, source, menu, volume and arrow keys in the same layout. Rs 749.
-  Updated: 2026-12-16T18:52:37Z
+  Updated: 2026-12-29T14:50:58Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/technoviewprojectorremote1.png?v=1781609261
   Price: ₹749.00 INR
 - [Lifelong Lightbeam LLPJH20 & Truepixel Projector Replacement Remote](https://woniry.in/products/lifelong-lightbeam-llpjh20-projector-remote): Lifelong Lightbeam LLPJH20 projector remote, also for Truepixel, with 8 to 10 metres of IR range. Order online and pay cash when it is delivered.
-  Updated: 2026-12-16T18:52:37Z
+  Updated: 2026-12-29T14:50:58Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/technoviewprojectorremote1_f56bf3a2-1559-4784-b324-7bb086f93690.png?v=1781610227
   Price: ₹749.00 INR
 - [Zebronics Pixaplay 14, 15, 16, 18 & 22 Projector Replacement Remote](https://woniry.in/products/zebronics-pixaplay-14-projector-remote): Zebronics Pixaplay 14 projector remote, also for the Pixaplay 15, 16 and 18, with the full number pad, source and menu keys. Delivered in 1-4 days.
-  Updated: 2026-12-16T18:52:38Z
+  Updated: 2026-12-24T00:21:28Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -830,7 +830,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/panasonicoriginaltvremotefront.png?v=1781678832
   Price: ₹1,349.00 INR
 - [Thomson JioTele OS TV 32TJHQ002 & 43TJQ0012 Replacement Remote](https://woniry.in/products/thomson-jio-tv-remote-without-voice): Thomson JioTele OS TV remote for the 32TJHQ002, 43TJQ0012 and 50TJQ0022, with Netflix, Prime Video and JioTele home keys. COD available.
-  Updated: 2026-12-18T15:46:15Z
+  Updated: 2026-12-25T10:04:26Z
   Vendor: Woniry
   Product Type: TV Remote Controls
   Availability: Available
@@ -865,7 +865,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/fhilivisiontvremoteoriginal.png?v=1781694606
   Price: ₹399.00 INR
 - [Blaupunkt Soundbar SBW550, SBW200 & SBW250 Replacement Remote](https://woniry.in/products/blaupunkt-soundbar-remote-control-for-sbw550): Lost your Blaupunkt SBW550 soundbar remote? This replacement brings back volume, subwoofer and HDMI ARC control, and needs no pairing at all.
-  Updated: 2026-12-16T18:52:41Z
+  Updated: 2026-12-24T00:21:28Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -907,7 +907,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/Voltassplitacremote31.png?v=1782296428
   Price: ₹399.00 INR
 - [Croma Smart Google TV CREL032HGL024651 Voice Replacement Remote](https://woniry.in/products/croma-crel032hgl024651-voice-remote): Croma CREL032HGL024651 voice remote for the 32 inch Google TV (2024), paired once by holding Home and Back. Pay cash when it is handed over.
-  Updated: 2026-12-16T18:52:42Z
+  Updated: 2026-12-24T08:23:45Z
   Vendor: Woniry
   Product Type: TV Remote Controls
   Availability: Available
@@ -949,7 +949,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/hitachiacremote40.png?v=1782555916
   Price: ₹399.00 INR
 - [Daikin Inverter Split AC MTKL50XV16 & FTKL50XV16 Replacement Remote](https://woniry.in/products/daikin-mtkl50xv16-inverter-split-ac-remote): Lost the Daikin MTKL50XV16 or FTKL50XV16 remote? This replacement for 1.5 ton inverter splits controls swing, sleep and timer. Ships in 1-4 days.
-  Updated: 2026-12-16T18:52:43Z
+  Updated: 2026-12-24T22:57:20Z
   Vendor: Woniry
   Product Type: AC Remote Controls
   Availability: Available
@@ -1012,7 +1012,7 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/BPLacremoteno204.png?v=1783921160
   Price: ₹399.00 INR
 - [Wzatco Yuva Go Projector IR Replacement Remote](https://woniry.in/products/wzatco-yuva-go-projector-remote): Wzatco Yuva Go projector remote with power, menu, volume and source keys and 8 to 10 metres of range, a replacement at your doorstep in 1-4 days.
-  Updated: 2026-12-21T17:33:56Z
+  Updated: 2026-12-28T07:09:16Z
   Vendor: Woniry
   Product Type: Remote Controls
   Availability: Available
@@ -1145,41 +1145,132 @@
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/mitsubishiremote.jpg?v=1792913365
   Price: ₹449.00 INR
 - [Mitsubishi AC Remote Control | Replacement Remote](https://woniry.in/products/compatible-mitsubishi-ac-remote-control-replacement-remote-for-mitsubishi-air-conditioner-easy-to-use-user-friendly-buttons-durable-quality): Buy Mitsubishi AC Remote Control – Easy-to-use replacement remote for compatible Mitsubishi air conditioners. Simple buttons, durable quality
-  Updated: 2026-12-16T18:52:51Z
+  Updated: 2026-12-22T17:09:30Z
   Vendor: Woniry Remote
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/122.avif?v=1797414460
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/122.avif?v=1797959368
   Price: ₹399.00 INR
 - [Akabishi AC Remote Control | Replacement AC Remote](https://woniry.in/products/akabishi-ac-remote-control-compatible-for-split-ac): Buy Akabishi AC Remote Control for compatible air conditioners. Easy-to-use replacement remote with user-friendly buttons and convenient cooling control
-  Updated: 2026-12-16T18:52:51Z
+  Updated: 2026-12-24T22:57:20Z
   Vendor: Woniry Remote
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/123.avif?v=1797416908
   Price: ₹399.00 INR
 - [Carrier AC Remote Control | Carrier Split AC Remote](https://woniry.in/products/carrier-ac-remote-control-compatible-with-carrier-air-conditioner-split-ac-replacement-remote-controller-easy-to-use-air-conditioning-remote): Buy Carrier AC remote control online. Replacement remote for compatible Carrier split air conditioners with easy-to-use buttons and  temperature control
-  Updated: 2026-12-16T18:52:51Z
+  Updated: 2026-12-22T17:52:30Z
   Vendor: Woniry Remote
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/167.avif?v=1797418546
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/167.avif?v=1797961948
   Price: ₹399.00 INR
-[List Continued](https://woniry.in/a/llms-agent/llms.txt?shop=rkevqv-x0.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3MzU5MTg4NzYyNjg4LCJsYXN0X3ZhbHVlIjoiNzM1OTE4ODc2MjY4OCJ9)
+- [Philips Smart TV Remote 55PUT7406/56 & 55PUT7406/94](https://woniry.in/products/philips-smart-tv-replacement-remote-55put7406): Buy a replacement remote for Philips LED Smart TV 55PUT7406/56 and 55PUT7406/94. No programming required. Easy to use. Check compatibility before ordering
+  Updated: 2026-12-27T19:43:33Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/k1.avif?v=1798400593
+  Price: ₹749.00 INR
+- [Haier LED Smart TV Replacement Remote Control Online](https://woniry.in/products/haier-led-smart-tv-replacement-remote): Buy a replacement remote control for compatible Haier LED Smart TVs. Easy to use, no programming required. Check your TV model compatibility before ordering
+  Updated: 2026-12-28T13:32:33Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/1h.jpg?v=1798464752
+  Price: ₹999.00 INR
+- [OnePlus Smart TV Replacement Remote Control Online](https://woniry.in/products/oneplus-smart-tv-replacement-remote): Buy OnePlus LED Smart TV replacement remote control online. Easy to use, no programming required. Check TV model compatibility before ordering.
+  Updated: 2026-12-28T09:15:32Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/oneplus.avif?v=1797936135
+  Price: ₹1,399.00 INR
+- [Sony Voice Remote RMF-TX800P TX800U TX900U TX830D](https://woniry.in/products/sony-smart-tv-voice-remote-rmf-tx800p-tx830d): Buy Sony Smart TV replacement voice remote compatible with RMF-TX800P, TX800U, TX900U, TX810P, TX811D, TX820D and TX830D. Check compatibility before ordering.
+  Updated: 2026-12-28T12:34:03Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/s11.avif?v=1798461223
+  Price: ₹1,199.00 INR
+- [Wiscon LED TV Replacement Remote Control Online](https://woniry.in/products/wiscon-led-tv-replacement-remote): Buy Wiscon LED TV replacement remote control online. Easy to use, convenient TV operation and no programming required. Check compatibility before ordering.
+  Updated: 2026-12-29T03:40:40Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/543.avif?v=1798515639
+  Price: ₹399.00 INR
+- [Samsung Solar Remote Silicone Cover BN59-01480A](https://woniry.in/products/samsung-solar-smart-tv-remote-silicone-cover): Buy silicone protective cover for Samsung Solar Smart TV remote BN59-01480A, TM2560E, BN59-01432A and BN59-01455A. Shockproof, anti-slip and washable. Remote not included.
+  Updated: 2026-12-22T11:18:55Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/S1.avif?v=1797937800
+  Price: ₹349.00 INR
+- [Sony BRAVIA Remote Silicone Cover RMF-TX811D TX900 TX800U](https://woniry.in/products/sony-bravia-tv-remote-silicone-cover): Sony BRAVIA TV remote silicone cover compatible with RMF-TX811D, TX900 MG3 and TX800U. Shockproof, anti-slip, washable protective case. Remote not included
+  Updated: 2026-12-22T11:23:10Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/K1_5083a20a-e3cb-4785-87a8-758f285bd417.avif?v=1797938349
+  Price: ₹349.00 INR
+- [TCL RC833A Smart TV Remote Silicone Cover | Shockproof Case](https://woniry.in/products/tcl-rc833a-smart-tv-remote-silicone-cover): Buy TCL RC833A remote silicone cover for compatible TCL 4K QLED and Google TVs. Soft, washable, anti-slip and shockproof protective case.
+  Updated: 2026-12-22T11:25:27Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/T1.avif?v=1797938544
+  Price: ₹349.00 INR
+- [Sony RMF-TX520P Voice Remote Silicone Cover with Loop](https://woniry.in/products/sony-rmf-tx520p-voice-remote-silicone-cover): Buy Sony RMF-TX520P Smart TV voice remote silicone cover with loop. Soft, shockproof, anti-slip and dust-resistant protective case in black. Remote not included
+  Updated: 2026-12-22T11:35:10Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/E1.avif?v=1797939001
+  Price: ₹399.00 INR
+- [Toshiba AC Remote Control – RAS-B10N3KV2-E1 & RAS-B13N3KV2-E1](https://woniry.in/products/toshiba-ac-remote-ras-b10n3kv2-e1-ras-b13n3kv2-e1): Buy Toshiba-compatible AC remote control for RAS-B10N3KV2-E1 and RAS-B13N3KV2-E1. Easy-to-use replacement remote for Toshiba air conditioners.
+  Updated: 2026-12-29T08:07:16Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/177.avif?v=1798531302
+  Price: ₹499.00 INR
+- [OGeneral AC Remote AR-RAJ1E | Compatible Replacement Remote](https://woniry.in/products/o-general-ac-remote-ar-raj1e): Buy OGeneral AC remote AR-RAJ1E compatible replacement. Easy-to-use infrared remote control for selected O General split air conditioners.
+  Updated: 2026-12-29T08:10:31Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/107.avif?v=1798531644
+  Price: ₹399.00 INR
+- [Toshiba AC Remote WC-L03SE WH-L03SE | Replacement Remote](https://woniry.in/products/toshiba-ac-remote-wc-l03se-wh-l03se): Buy Toshiba AC remote WC-L03SE WH-L03SE compatible replacement. LCD display, temperature control, fan speed and timer functions.
+  Updated: 2026-12-29T08:15:46Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/117.avif?v=1798532121
+  Price: ₹399.00 INR
+- [LG AC Remote Control for AS-Q18JNXE / AS-Q19YNZE2](https://woniry.in/products/lg-ac-remote-as-q18jnxe-as-q19ynze2): Buy LG AC remote compatible with AS-Q18JNXE and AS-Q19YNZE2. Easy-to-use replacement remote control for selected LG split air conditioners.
+  Updated: 2026-12-29T09:03:20Z
+  Vendor: Woniry Remote
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0605/6633/9648/files/LGAC.avif?v=1798534768
+  Price: ₹499.00 INR
+[List Continued](https://woniry.in/a/llms-agent/llms.txt?shop=rkevqv-x0.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3MzcyNjkwOTQ4MTYwLCJsYXN0X3ZhbHVlIjoiNzM3MjY5MDk0ODE2MCJ9)
 
 ## Collections
 
 - [AC Remote Control](https://woniry.in/collections/ac-remote-control): AC remote replacements for Voltas, Hitachi, Blue Star, Lloyd, LG, Daikin and more. Match your old remote, pay by COD, delivery across India.
-  Updated: 2026-12-16T15:44:10Z
-  Total Products: 78
+  Updated: 2026-12-29T12:07:05Z
+  Total Products: 81
 - [TV Remote Control](https://woniry.in/collections/tv-remote): Replacement remotes for Sony, Samsung, Thomson, Impex, Kodak, VW and LG TVs, matched by model number. Send a photo on WhatsApp to check fit. COD available.
-  Updated: 2026-12-19T12:06:57Z
+  Updated: 2026-12-25T12:06:24Z
   Total Products: 66
 - [Home Theater Remote](https://woniry.in/collections/home-theater): Home theatre and soundbar remotes for Sony, GOVO, Blaupunkt, Boult, Thomson, Philips, Zebronics and Logitech. Cash on delivery, delivery across India.
-  Updated: 2026-12-21T12:05:31Z
+  Updated: 2026-12-25T12:06:24Z
   Total Products: 11
 - [Projector Remotes](https://woniry.in/collections/projector-remotes): Projector remote replacements for Wzatco, Egate, Epson, Portronics, Zebronics and Lifelong. Match your projector model, pay by COD, delivery across India.
-  Updated: 2026-12-18T12:07:55Z
+  Updated: 2026-12-26T12:06:49Z
   Total Products: 8
 - [VW TV Remote](https://woniry.in/collections/vw-tv-remotes): Replacement VW TV remotes for Linux smart TVs VW32C3, VW43C3 and VW32C2, Visio World VW40AQ1 and VW43AQ1, and the VW 32S Android TV. Cash on delivery.
   Updated: 2026-12-16T15:44:11Z
@@ -1194,20 +1285,23 @@
   Updated: 2026-12-16T15:44:11Z
   Total Products: 8
 - [Voltas AC Remote](https://woniry.in/collections/voltas-ac-remotes): Voltas AC remotes for split and window ACs, including 183V EZHD, 123V DZX, 185V SZS, 183 CY, 183EZA, 183V EY, 245V ADZ and YK-H/006E. Cash on delivery.
-  Updated: 2026-12-16T15:44:11Z
+  Updated: 2026-12-22T11:13:41Z
   Total Products: 18
 - [Lloyd AC Remote](https://woniry.in/collections/lloyd-remotes): Replacement Lloyd AC remotes for LS19A3LR, FLS13N5C, FLS18AAC, LS18I35JA, FLS19A3T and LS19A3HR split ACs and the GLW18B3YWAZS window AC. Cash on delivery.
   Updated: 2026-12-16T15:44:11Z
   Total Products: 5
 - [Croma TV and AC Remote](https://woniry.in/collections/croma-remotes): Croma remotes for the CRLAIN0123T0251 inverter split AC, original and replacement, the CREL032HGL024651 Google TV voice remote and R06/BGE No. 3. COD.
-  Updated: 2026-12-16T15:44:11Z
+  Updated: 2026-12-24T12:06:54Z
   Total Products: 4
 - [LG TV and AC Remote](https://woniry.in/collections/lg-remotes): LG replacement remotes: MR25GA, MR23GA and MR20GA Magic voice remotes for LG smart TVs, plus AKB75415316, AKB75415302, AKB35706904 and AKB74955605 AC remotes.
-  Updated: 2026-12-16T15:44:11Z
+  Updated: 2026-12-29T12:07:05Z
   Total Products: 7
 - [Wzatco Projector Remote](https://woniry.in/collections/wzatco-projector-remotes): Replacement Wzatco projector remotes for the Yuva Go and the Yuva Go Pro Automatic. Match your projector model. WhatsApp photo fit check and cash on delivery.
-  Updated: 2026-12-18T12:07:55Z
+  Updated: 2026-12-26T12:06:49Z
   Total Products: 2
+- [TOSHIBA](https://woniry.in/collections/toshiba)
+  Updated: 2026-12-29T08:03:34Z
+  Total Products: 1
 
 ## Store Pages
 
@@ -1221,7 +1315,7 @@
 ## Policies
 
 - [Privacy Policy](https://woniry.in/policies/privacy-policy)
-  Updated: 2026-12-15T17:04:48Z
+  Updated: 2026-12-26T12:45:40Z
 - [Shipping Policy](https://woniry.in/policies/shipping-policy)
   Updated: 2026-09-14T12:00:15Z
 - [Refund Policy](https://woniry.in/policies/refund-policy)
