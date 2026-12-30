@@ -6,12 +6,12 @@
 - Timezone: Asia/Kolkata
 - Created At: 2024-05-13T06:38:52Z
 - Contact Email: bliingcosmetic@gmail.com
-- Updated At: 2026-12-23T00:38:02.130Z
+- Updated At: 2026-12-30T00:38:47.559Z
 
 ## Products
 
 - [Liquid Matte Lipstick – Long-Lasting & Waterproof](https://bliingcosmetics.com/products/a): Long-lasting waterproof matte lipstick with intense pigmentation. Cruelty-free formula for all skin types.  – Shop now!
-  Updated: 2026-12-22T05:09:35Z
+  Updated: 2026-12-27T07:20:11Z
   Vendor: BlingCosmetic
   Product Type: LIPS
   Availability: Available
@@ -109,7 +109,7 @@
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/24_Moca.png?v=1730824205
     Price: ₹210.00 INR
 - [Bliing Eau de Perfume 25ml – Fabric Fragrance | BliingCosmetic](https://bliingcosmetics.com/products/bliing-costmatic-happy-eau-de-parfum-net-wt-25ml-1): Bliing 25ml Eau de Perfume – luxury fabric fragrance by expert perfumists. Spritz on wardrobe or walk through the mist. Shop now.
-  Updated: 2026-12-22T04:54:02Z
+  Updated: 2026-12-26T15:43:37Z
   Vendor: BlingCosmetic
   Product Type: Perfume
   Availability: Available
@@ -165,7 +165,7 @@
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/19_3.jpg?v=1761889266
     Price: ₹390.00 INR
 - [Bliing Scent Sational Pack of 2 Eau de Perfume 25ml | BliingCosmetic](https://bliingcosmetics.com/products/bliing-costmatic-scent-sational-pack-of-2-eau-de-parfum-25ml-each): Get 2 Bliing 25ml Eau de Perfumes in one pack. Luxury fabric fragrances by expert perfumists. Best value combo. Shop now.
-  Updated: 2026-12-20T09:31:45Z
+  Updated: 2026-12-27T02:13:01Z
   Vendor: BlingCosmetic
   Product Type: Perfume
   Availability: Available
@@ -179,7 +179,7 @@
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/CopyofDSC08847_2_F_1.jpg?v=1752772994
     Price: ₹490.00 INR
 - [Bliing Fresh Kiss Liquid Matte Lipstick | BliingCosmetic](https://bliingcosmetics.com/products/bliing-red-mehroon-mix-pack-of-06): Bold, vibrant matte finish lipstick with long-lasting wear. Cruelty-free & suitable for all skin types. Shop now at BliingCosmetic.
-  Updated: 2026-12-22T19:22:07Z
+  Updated: 2026-12-29T12:15:46Z
   Vendor: BliingCosmetic
   Product Type: LIPS
   Availability: Available
@@ -273,7 +273,7 @@
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/shade-22.png?v=1737830432
     Price: ₹178.00 INR
 - [Kohl Kajal Pencil – Waterproof, Smudge-Proof](https://bliingcosmetics.com/products/bliing-nazar-no-more-kajal): Define your eyes with Bliing Nazar No More Kajal Pencil. Long-lasting, smudge-proof formula for bold eye definition. Shop now.
-  Updated: 2026-12-21T18:37:15Z
+  Updated: 2026-12-29T11:42:25Z
   Vendor: BliingCosmetic
   Product Type: 
   Availability: Available
@@ -281,7 +281,7 @@
   - [Black](https://bliingcosmetics.com/products/bliing-nazar-no-more-kajal?variant=45407285182694)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/black-kajal-no-more1.webp?v=1744510644
-    Price: ₹199.00 INR
+    Price: ₹195.00 INR
   - [Blue](https://bliingcosmetics.com/products/bliing-nazar-no-more-kajal?variant=45407285149926)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/blue-kajal-no-more1.webp?v=1744510644
@@ -378,7 +378,7 @@
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/TEMPTRED.jpg?v=1744510529
     Price: ₹199.00 INR
 - [Star Struck Liquid Matte Lipstick – Long-Lasting](https://bliingcosmetics.com/products/bliing-star-struck-lipstick): Bold matte lipstick with intense pigmentation. Buy 1 Get 1 Free offer. Cruelty-free formula for all skin types. Shop BliingCosmetic.
-  Updated: 2026-12-17T03:35:12Z
+  Updated: 2026-12-29T19:27:41Z
   Vendor: BliingCosmetic
   Product Type: LIPS
   Availability: Available
@@ -439,7 +439,7 @@
   Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/AKS5810copyF.jpg?v=1769623597
   Price: ₹665.00 INR
 - [Bliing Glow Stick Highlighter – Cream Stick | BliingCosmetic](https://bliingcosmetics.com/products/bliing-glow-stick): Bliing Glow Stick is a weightless cream highlighter that blurs, diffuses, and luminizes for up to 6 hours. Shop BliingCosmetic.
-  Updated: 2026-12-22T05:58:15Z
+  Updated: 2026-12-29T17:37:22Z
   Vendor: BliingCosmetic
   Product Type: Face
   Availability: Available
@@ -457,7 +457,7 @@
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/a2.jpg?v=1747718140
     Price: ₹265.00 INR
 - [OH MY LASH Waterproof Mascara – Volumizing, Smudge-Proof | BliingCosmetic](https://bliingcosmetics.com/products/oh-my-lash-waterproof-masc): Buy OH MY LASH Waterproof Mascara online. Bold, voluminous, clump-free lashes all day. Smudge-proof & sweat-resistant formula. Shop now at BliingCosmetic.
-  Updated: 2026-12-22T04:43:54Z
+  Updated: 2026-12-23T10:36:26Z
   Vendor: BliingCosmetic
   Product Type: Mascara
   Availability: Available
@@ -470,14 +470,14 @@
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/HMJ_1703_f.jpg?v=1779934349
     Price: ₹195.00 INR
 - [No Trace Gel Primer by Bliing – Oil-Free | BliingCosmetic](https://bliingcosmetics.com/products/no-trace-primer): Bliing No Trace Gel Primer smooths skin, blurs pores, and helps foundation last longer. Lightweight, non-greasy satin finish. Shop now.
-  Updated: 2026-12-17T03:35:14Z
+  Updated: 2026-12-29T22:12:35Z
   Vendor: BliingCosmetic
   Product Type: Primer
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/WhatsApp_Image_2025-09-03_at_13.18.51_1.jpg?v=1756913920
   Price: ₹240.00 INR
 - [Bliing Oh My Wing Eyeliner – Precision Tip | BliingCosmetic](https://bliingcosmetics.com/products/bliing-cosmetic-oh-my-wing-eyliner): Effortless precision with Bliing Oh My Wing Eyeliner. Creamy, weightless formula for sharp lines or smoky looks. Shop now.
-  Updated: 2026-12-21T18:37:15Z
+  Updated: 2026-12-29T11:42:25Z
   Vendor: BliingCosmetic
   Product Type: Eyeliner
   Availability: Available
@@ -485,21 +485,21 @@
   - [Blue](https://bliingcosmetics.com/products/bliing-cosmetic-oh-my-wing-eyliner?variant=46733532037350)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/02_02d879e9-000d-4fb7-8319-823b6ee0e5fa.jpg?v=1752592925
-    Price: ₹199.00 INR
+    Price: ₹195.00 INR
   - [Black](https://bliingcosmetics.com/products/bliing-cosmetic-oh-my-wing-eyliner?variant=46733532070118)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/BLACK.jpg?v=1752573502
-    Price: ₹199.00 INR
+    Price: ₹195.00 INR
   - [Silver](https://bliingcosmetics.com/products/bliing-cosmetic-oh-my-wing-eyliner?variant=46733532168422)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/003.jpg?v=1752593304
-    Price: ₹199.00 INR
+    Price: ₹195.00 INR
   - [Green](https://bliingcosmetics.com/products/bliing-cosmetic-oh-my-wing-eyliner?variant=46733532135654)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/02_1.jpg?v=1752593181
-    Price: ₹199.00 INR
+    Price: ₹195.00 INR
 - [Butter Soft Liquid Matte Lipstick – Smudge-Proof](https://bliingcosmetics.com/products/bliing-butter-soft-butter-soft-lipstick-long-lasting-waterproof-lipstick): Luscious, creamy matte liquid lipstick. Buy 2 Get 1 Free offer. Lightweight formula for all-day wear. Shop BliingCosmetic.
-  Updated: 2026-12-21T11:41:23Z
+  Updated: 2026-12-23T14:49:16Z
   Vendor: BlingCosmetic
   Product Type: LIPS
   Availability: Available
@@ -553,7 +553,7 @@
     Image: https://cdn.shopify.com/s/files/1/0695/7770/3654/files/24_3.jpg?v=1761049873
     Price: ₹299.00 INR
 - [Bliing Love Touch Liquid Sindoor | BliingCosmetic](https://bliingcosmetics.com/products/bliing-love-touch-liquid-sindoor): Buy Bliing Love Touch Liquid Sindoor Pack of 7 featuring beautiful red & maroon shades. Easy to use, waterproof and long-lasting liquid sindoor for an elegant look.
-  Updated: 2026-12-22T17:46:07Z
+  Updated: 2026-12-29T15:39:36Z
   Vendor: BliingCosmetic
   Product Type: Liquid Sindoor
   Availability: Available
@@ -588,85 +588,85 @@
 ## Collections
 
 - [EAU DE PERFUME](https://bliingcosmetics.com/collections/fragrance)
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-27T12:13:54Z
   Total Products: 7
 - [Lipsticks](https://bliingcosmetics.com/collections/lipsticks): Bliing Cosmetics' Red Maroon Mix Lipstick in Rad is a bold and vibrant choice for those who want to make a statement with their lip color. This 3.5g lipstick offers a perfect blend of intense pigmentation, long-lasting wear, and a comfortable matte finish. This product is formulated with high-quality ingredients to ensure comfortable wear while providing a vibrant matte finish. It is cruelty-free and suitable for all skin types. Gives Bold And Light Weight Color With A Liquid Matt Finish Gives Maximum Coverage In One Stroke Highly Pigmented Glamour's Shades. Extreme Color Intensity. Long Wearing.
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 20
 - [Trending](https://bliingcosmetics.com/collections/bestseller)
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 28
 - [50ml Perfume](https://bliingcosmetics.com/collections/summer-sea-breeze)
-  Updated: 2026-12-20T12:14:36Z
+  Updated: 2026-12-27T12:13:54Z
   Total Products: 4
 - [50ml Perfume](https://bliingcosmetics.com/collections/all-day-wear-spring): It's a Fabric Perfume. Apply to your wardrobe or Spritz into the air and walk through it. Spray on Fabric to check lasting of the perfume. Use a small amount as per your need. Add more if required.
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-27T12:13:54Z
   Total Products: 6
 - [25ml Perfume](https://bliingcosmetics.com/collections/party-wear-happy): It's a Fabric Perfume. Apply it to your wardrobe or Spritz it into the air and walk through it. Spray on the fabric to check the last part of the perfume. Use a small amount as needed. Add more if required.
-  Updated: 2026-12-20T12:14:36Z
+  Updated: 2026-12-27T12:13:54Z
   Total Products: 1
 - [Unisex](https://bliingcosmetics.com/collections/unisex-oudh)
   Updated: 2026-12-16T16:03:23Z
   Total Products: 0
 - [All Products](https://bliingcosmetics.com/collections/allproducts): Shop all BliingCosmetic products including lipsticks, perfumes, kajal, eyeliner, lip gloss and more.
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 33
 - [BLIING TRENDING GITFS](https://bliingcosmetics.com/collections/kit-combo)
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-27T12:13:54Z
   Total Products: 8
 - [Eye](https://bliingcosmetics.com/collections/kajal)
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 8
 - [Get 40%](https://bliingcosmetics.com/collections/get-30)
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 11
 - [Buy any packed of get Lipgloss Rs.115](https://bliingcosmetics.com/collections/combo-offers)
   Updated: 2026-12-21T12:13:05Z
   Total Products: 9
 - [BestSeller](https://bliingcosmetics.com/collections/bestseller-1)
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 18
 - [AVADA - Best Sellers](https://bliingcosmetics.com/collections/avada-best-sellers)
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 53
 - [Buy 2 Lipstick get 1 free combo set](https://bliingcosmetics.com/collections/eid-collection): this is liquied lipstick,butter soft lipstick no dry & matt lipstick waterproof buy this amazing product with combo  ,
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-27T12:13:54Z
   Total Products: 2
 - [Combo Lipsticks Offer Buy 1 get 1 free](https://bliingcosmetics.com/collections/99-lipstick): BUY 2@Rs.299 FREE Delivery OFFER till 31st January (2 खरीदें @ ₹299 में; मुफ़्त डिलीवरी। यह ऑफर 31 जनवरी तक मान्य है।)
-  Updated: 2026-12-21T12:13:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 3
 - [Combo Offer Rs.499](https://bliingcosmetics.com/collections/combo-offer): Carnauba, Candelilla Wax, Lanolin, Viet, 8 H.T., Schedule Q-Colors. Perfume, Paraffin Wax, Octyl-Do-De-Nol, Poly isobutane This 1.5ML Bliing Cosmetics Mini Love is a compact, stylish cosmetic product designed for on-the-go beauty needs. This miniature kit includes essential makeup items in a travel-friendly size, perfect for touch-ups throughout the day or for creating a complete look while traveling. The Mini Love kit typically features: The Bliing Cosmetic Mini Love is known for its high-quality ingredients, Gives bold and lightweight color with a liquid matt finish Gives maximum coverage in one stroke. Highly pigmented glamourous shades. Extreme color intensity. Long Wearing.
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 5
 - [50 ml perfume header](https://bliingcosmetics.com/collections/50-ml-perfume-header)
   Updated: 2026-12-20T12:14:36Z
   Total Products: 6
 - [25 ml perfume header](https://bliingcosmetics.com/collections/25-ml-perfume-header)
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-27T12:13:54Z
   Total Products: 2
 - [Buy 2 get 2 free](https://bliingcosmetics.com/collections/lipstics-set): Buy 2 get 2 free
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 3
 - [Buy Packed of 7 Lipstic and get Lipgloss Free](https://bliingcosmetics.com/collections/free-shine-lip): Buy Packed of 7 Lipstic and get Lipgloss Free
   Updated: 2026-12-16T16:03:24Z
   Total Products: 1
 - [Face](https://bliingcosmetics.com/collections/face): Get that smooth, filter-free base you’ve always wanted 💅From primer to glow — everything your skin needs for a perfect finish!✨ Lightweight • Long-lasting • Skin-friendlyShop now & slay every look with Bliing Face Makeup 💖
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 5
 - [Combo Lipsticks Offer](https://bliingcosmetics.com/collections/combo-lipsticks-offer): BUY 2 get 1 FREE Delivery !COD Aviable +free delvery
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-27T12:13:54Z
   Total Products: 2
 - [Sindoor](https://bliingcosmetics.com/collections/sindoor): Shop Bliing Cosmetics' premium Sindoor collection. Vibrant, long-lasting liquid sindoor in beautiful shades. Perfect for everyday and special occasions.
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 2
 - [Big offer](https://bliingcosmetics.com/collections/big-offer): this is addtional great dal of day offer
-  Updated: 2026-12-21T12:13:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 2
 - [waterproof eye kajal pencil](https://bliingcosmetics.com/collections/waterproof-eye-kajal-pencil)
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 2
 - [COMBO COLLECTIONS EYELINER & MASCARA](https://bliingcosmetics.com/collections/combo-collections-eyeliner-mascara): The perfect waterproof eyeliner & mascara
-  Updated: 2026-12-22T12:18:05Z
+  Updated: 2026-12-29T12:15:06Z
   Total Products: 2
 
 ## Blogs
@@ -707,7 +707,7 @@
 ## Policies
 
 - [Privacy Policy](https://bliingcosmetics.com/policies/privacy-policy)
-  Updated: 2026-12-15T09:38:18Z
+  Updated: 2026-12-23T08:10:12Z
 - [Shipping Policy](https://bliingcosmetics.com/policies/shipping-policy)
   Updated: 2025-09-17T10:43:13Z
 - [Refund Policy](https://bliingcosmetics.com/policies/refund-policy)
