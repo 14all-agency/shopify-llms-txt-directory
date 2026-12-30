@@ -6,19 +6,19 @@
 - Timezone: America/Chicago
 - Created At: 2025-01-20T00:19:00Z
 - Contact Email: stewartsblocksandboards@gmail.com
-- Updated At: 2026-12-23T00:31:09.477Z
+- Updated At: 2026-12-30T00:36:51.023Z
 
 ## Products
 
 - [Stewart's Blocks and Boards Conditioner for Wood Care](https://stewartsblocksandboards.com/products/stewarts-board-conditioner): Revitalize your wooden boards with Stewart's Blocks and Boards Conditioner, a blend of mineral oil, beeswax, and carnauba wax for long-lasting protection.
-  Updated: 2026-12-22T23:30:36Z
+  Updated: 2026-12-29T22:50:04Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Maintenance
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/board1.jpg?v=1743577561
   Price: $12.49 USD
 - [5-Pack Cheese Slicer Wire Replacements - High Quality & Durable](https://stewartsblocksandboards.com/products/5-pack-cheese-slicer-wires): Upgrade slicing with 5-Pack Cheese Slicer wires made from stainless steel for clean cuts. Perfect for hard cheeses, butter, and more. Easy to install.
-  Updated: 2026-11-24T13:29:40Z
+  Updated: 2026-12-28T00:23:56Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Maintenance
   Availability: Available
@@ -32,7 +32,7 @@
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/thumbnail_1.jpg?v=1743577560
   Price: $20.00 USD
 - [11×17×1.5" Black Walnut Cutting Board | Handmade](https://stewartsblocksandboards.com/products/handmade-black-walnut-cutting-board-11-x-17-x-1-25-with-juice-groove-non-slip-rubber-feet): Shop a handcrafted 11×17×1.5" American Black Walnut cutting board. Customize yours with an optional juice groove and rubber feet.
-  Updated: 2026-12-19T07:45:40Z
+  Updated: 2026-12-29T19:57:37Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Cutting Board
   Availability: Available
@@ -49,20 +49,6 @@
   - [Juice Groove and Rubber Feet](https://stewartsblocksandboards.com/products/handmade-black-walnut-cutting-board-11-x-17-x-1-25-with-juice-groove-non-slip-rubber-feet?variant=47748659937452)
     Availability: Available
     Price: $73.99 USD
-- [Table Display: Handcrafted Charcuterie Board for Elegant Food](https://stewartsblocksandboards.com/products/table-display-charcuterie-board-built-for-pickles-platters-and-personality): Enhance your table display with our handcrafted charcuterie board, perfect for cheese, pickles, and platters. Durable, beautiful, and crafted for stunning food.
-  Updated: 2026-11-25T09:25:29Z
-  Vendor: Stewarts Blocks and Boards
-  Product Type: Cutting Board
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/MB-8035.1.jpg?v=1757722164
-  Price: $45.00 USD
-- [Handcrafted Cherry Cutting Board with Handle – 7.75 x 15.5 x 0.75"](https://stewartsblocksandboards.com/products/handcrafted-cherry-cutting-board-with-handle-7-75-x-15-5-x-0-75): This handcrafted cherry cutting board is where function meets natural beauty. Sized at 7.75 x 15.5 x 0.75 inches, it’s lightweight, easy to handle, and perfect for everyday prep or serving with style. The built-in handle adds convenience and character, making it just as useful in the kitchen as it is eye-catching on the table. Made from sustainably sourced cherry hardwood, each board showcases warm tones and subtle grain variations that deepen over time. The smooth surface is gentle on knives, while the slim profile makes it easy to store or hang when not in use. Whether you're slicing fruit, prepping herbs, or laying out a quick snack spread, this cutting board brings a handcrafted touch to your daily routine. Every board is shaped, sanded, and finished by hand, sealed with food-safe oil to protect the wood and highlight its natural charm. The handle isn’t just practical—it’s a design detail that adds personality and makes serving feel effortless. This cherry cutting board is ideal for small kitchens, thoughtful gifts, or anyone who appreciates the beauty of simple, well-made tools. It’s a quiet statement piece that works hard and looks good doing it. From prep to presentation, this board is ready to be part of your kitchen story. Durable, beautiful, and made with care—just like everything that comes out of Stewart’s Blocks and Boards.
-  Updated: 2026-11-25T10:12:38Z
-  Vendor: Stewarts Blocks and Boards
-  Product Type: Cutting Board
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/SB-3886.1.jpg?v=1758301868
-  Price: $30.00 USD
 - [Funny Engraved Hard Maple Cutting Board – 7.75 x 22.5 x 0.875"](https://stewartsblocksandboards.com/products/funny-engraved-hard-maple-cutting-board-7-75-x-22-5-x-0-875): Add a dose of dark humor to your kitchen with this handcrafted hard maple cutting board, engraved with the unforgettable line: “Many have eaten here, few have died.” Measuring 7.75 x 22.5 x 0.875 inches, it’s long enough for serious prep work and wide enough to double as a serving board—if your guests can handle the sass. Made from sustainably sourced hard maple, this board is built to last and gentle on your knives. The wood’s tight grain and pale tone make it a clean, classic backdrop for everything from chopped veggies to charcuterie spreads. But let’s be honest—the real star here is the engraving. It’s bold, it’s cheeky, and it’s  to spark conversation (or mild concern). Whether you’re gifting to a friend with a twisted sense of humor or adding personality to your own countertop, this funny engraved cutting board is a standout. It’s sealed with food-safe oil, sanded smooth, and ready for action—whether that’s slicing onions or serving snacks with a side of sarcasm. Perfect for housewarmings, holiday gifts, or just treating yourself to something that makes you laugh every time you cook. Because in your kitchen, survival is optional—but good taste is mandatory. Handcrafted with care and a wink, this cutting board is proof that functional can be funny. And yes, it’s still safe to eat here… probably.
   Updated: 2026-10-01T01:48:41Z
   Vendor: Stewarts Blocks and Boards
@@ -77,15 +63,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/EGB-7502.1.jpg?v=1758302906
   Price: $45.00 USD
-- [Engraved Hard Maple Cutting Board – 7.75 x 20.5 x 0.875"](https://stewartsblocksandboards.com/products/engraved-hard-maple-cutting-board-7-75-x-20-5-x-0-876): This engraved hard maple cutting board is where craftsmanship meets personality. At 7.75 x 20.5 x 0.875 inches, it’s long enough to handle serious slicing, dicing, and snack-staging—yet slim enough to store easily or hang as functional art. Each board is handcrafted from sustainably sourced hard maple, known for its durability, smooth grain, and clean, pale tone. It’s gentle on knives, tough on wear, and naturally beautiful—making it a staple in any kitchen that values both form and function. But this isn’t just a cutting board—it’s a conversation starter. The engraved message adds a layer of charm, sass, or sentiment (depending on your flavor), turning a practical tool into a personal statement. Whether you’re prepping dinner or plating up a spread for guests, this board brings a little extra joy to the process. Finished with food-safe oil and sanded to a silky smooth surface, it’s ready for everyday use. From chopping herbs to serving charcuterie, it’s versatile, reliable, and just cheeky enough to make you smile every time you reach for it. Perfect for gifting, hosting, or upgrading your own kitchen vibe, this engraved cutting board is a reminder that even the most practical tools can carry a little personality. It’s handcrafted with care, built to last, and designed to make your countertop feel more like home. Whether you’re cooking for a crowd or just yourself, this board is here for the laughs, the snacks, and the stories that happen in between.
-  Updated: 2026-10-01T01:48:43Z
-  Vendor: Stewarts Blocks and Boards
-  Product Type: Engraved
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/EGB-7501.1.jpg?v=1758303348
-  Price: $45.00 USD
 - [Black Walnut Cutting Board – Rounded Elegance, Handcrafted Strength](https://stewartsblocksandboards.com/products/black-walnut-cutting-board-rounded-elegance-handcrafted-strength): This handcrafted Black Walnut cutting board blends bold grain with smooth curves for a look that’s both functional and refined. Sized at 12x16x¾", it’s large enough for serious prep work and stylish enough to serve charcuterie with flair. The rounded ends soften the silhouette, making it a standout piece in any kitchen. 🌟 Product Features: Premium Black Walnut: Deep chocolate tones and dramatic grain patterns bring warmth and visual depth. Rounded Ends: A subtle design detail that adds softness and sophistication to your countertop. Handcrafted Quality: Each board is made by hand, sealed with food-safe oil, and built to last. Generous Size: At 12x16x¾", it’s ideal for chopping, plating, or serving with style. Easy Maintenance: Wipe clean and re-oil as needed to keep the wood glowing and smooth. 🎁 Perfect For: Home chefs and entertainers Wedding gifts, housewarmings, or holiday bundles Customers who appreciate natural wood and artisan craftsmanship
-  Updated: 2026-12-19T00:30:26Z
+  Updated: 2026-12-28T01:20:26Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Cutting Board
   Availability: Available
@@ -99,7 +78,7 @@
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/SB-3894.1.jpg?v=1761096208
   Price: $54.99 USD
 - [Natural Hard Maple Edge‑Grain Cutting Board Set of 3 – 12x18, 12x12, 8x12 - Optional Juice Groove](https://stewartsblocksandboards.com/products/hard-maple-edge-grain-cutting-board-set-of-3-12x18-12x12-8x12): Why settle for one cutting board when you can have the perfect set? Our Hard Maple Edge‑Grain Cutting Board Set of 3 gives you all the sizes you need for every kitchen task, handcrafted from premium hard maple for durability, beauty, and performance. This set includes: 12" x 18" x 1.25" Hard Maple Edge‑Grain Board – spacious enough for carving roasts, prepping vegetables, or serving charcuterie. 12" x 12" x 1.25" Hard Maple Edge‑Grain Board – versatile mid‑size board for everyday chopping and slicing. 8" x 12" x 1.25" Hard Maple Edge‑Grain Board – compact and convenient for quick prep, snacks, or small kitchens. Crafted with edge‑grain construction, these boards provide a smooth, knife‑friendly surface that resists wear while helping preserve blade sharpness. Finished with food‑safe mineral oil and beeswax, they highlight maple’s clean, natural grain and are built to last. Handmade with care, each board is unique — making this set both a practical kitchen essential and a statement of craftsmanship. 📐 Features Set of 3 sizes: 12x18, 12x12, 8x12 (all 1.25" thick) Material: Premium Hard Maple hardwood Construction: Edge‑grain for durability and knife‑friendly use Finish: Food‑safe mineral oil and beeswax Handmade craftsmanship: Unique maple grain in every board ⚙️ Benefits All sizes at once: Covers every kitchen task from carving to quick prep. Knife‑friendly surface: Helps maintain blade sharpness. Durable edge‑grain design resists wear and extends board life. Elegant maple grain brightens any kitchen or serving setup. Versatile set: Perfect for cooking, serving, or gifting. 🎁 Perfect Gift This 3‑piece hard maple cutting board set makes a thoughtful gift for home chefs, entertainers, and anyone who values artisan kitchen essentials. Ideal for weddings, holidays, housewarmings, or gourmet cooking enthusiasts.
-  Updated: 2026-12-21T18:57:11Z
+  Updated: 2026-12-27T14:17:31Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Set
   Availability: Available
@@ -135,7 +114,7 @@
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/SB-3891.1_dfeaac84-f068-4e17-94d6-0488fdac6432.jpg?v=1767136948
   Price: $55.00 USD
 - [Black Walnut Edge‑Grain Cutting Board Set of 3 – 12x18, 12x12, 8x12 - Optional Juice Groove](https://stewartsblocksandboards.com/products/black-walnut-cutting-board-set-handcrafted-end-grain-quality-3): Includes: 1 × 12×18×1.5" Black Walnut Cutting Board 1 × 12×12×1.5" Black Walnut Cutting Board 1 × 8×12×1.5" Black Walnut Cutting Board This premium set of three handcrafted Black Walnut cutting boards brings unmatched beauty, durability, and versatility to your kitchen. Each board is crafted from rich Black Walnut and built with edge grain construction, creating a naturally self‑healing, knife‑friendly surface designed for long‑term performance. The 12×18×1.5" board offers a large, sturdy workspace ideal for full meal prep, carving, and heavy chopping. The 12×12×1.5" board is perfect for everyday slicing and serving, while the 8×12×1.5" board excels at smaller tasks, bar prep, or charcuterie presentations. Together, they form a cohesive, functional set that elevates both your workflow and your kitchen aesthetic. Each board is sanded smooth and finished with a food‑safe oil and wax blend that enhances the natural walnut grain and protects the wood. A stunning, heirloom‑quality trio for home cooks, entertainers, and anyone who appreciates handcrafted craftsmanship. Features Set includes three boards: 12×18×1.5" Black Walnut cutting board 12×12×1.5" Black Walnut cutting board 8×12×1.5" Black Walnut cutting board Premium Black Walnut hardwood Edge grain construction for superior durability and knife friendliness Hand‑finished with food‑safe oil and wax Small‑batch craftsmanship Rich, natural walnut grain patterns Benefits Knife‑friendly edge grain surface helps preserve blade edges Three versatile sizes for prep, serving, and presentation Beautiful matching set that enhances any kitchen Perfect for everyday cooking or entertaining Built to last with proper care Perfect For Daily chopping and slicing Charcuterie and serving Home bars and beverage prep Wedding, housewarming, and holiday gifts Anyone who loves handcrafted woodwork
-  Updated: 2026-12-22T14:42:11Z
+  Updated: 2026-12-27T17:33:01Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Set
   Availability: Available
@@ -157,7 +136,7 @@
     Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/Sb-3840-bf_1.jpg?v=1753308566
     Price: $184.99 USD
 - [Black Walnut Cheese Slicer — 6 × 9 × 3/4" with Stainless Steel Wire](https://stewartsblocksandboards.com/products/black-walnut-cheese-slicer-6-9-3-4-with-stainless-steel-wire-2): This 6 × 9 × 3/4" Black Walnut cheese slicer is a compact, elegant tool designed for smooth, effortless slicing. Crafted from solid Black Walnut, it features deep, natural tones and striking grain patterns that make each piece visually unique. The integrated stainless steel wire delivers clean, consistent cuts—perfect for soft and semi‑hard cheeses. Handmade in small batches and finished with a food‑safe oil and wax blend, this slicer blends durability with refined craftsmanship. Whether you're building a charcuterie board or enjoying a simple snack, it adds a touch of warmth and sophistication to the moment. Features Dimensions: 6 × 9 × 3/4" Material: Solid Black Walnut Stainless steel wire for smooth, precise slicing Hand‑finished with food‑safe oil and wax Crafted in small batches Unique grain patterns in every board What You’ll Appreciate Rich walnut color that elevates any serving setup Effortless slicing with a durable wire mechanism Compact and sturdy for everyday use Premium hardwood built for longevity A thoughtful gift for cheese lovers and entertainers Ideal For Charcuterie and cheese boards Wine nights and gatherings Everyday snacking Housewarming and holiday gifts Displaying as functional kitchen décor Care Instructions Hand wash only Dry immediately Oil occasionally to maintain finish Do not soak or place in dishwasher
-  Updated: 2026-12-01T17:14:45Z
+  Updated: 2026-12-28T00:23:56Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Cheese Cutter
   Availability: Available
@@ -178,7 +157,7 @@
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/CB-6391.1.jpg?v=1770841836
   Price: $37.99 USD
 - [12×18 Black Walnut Cutting Board – Handmade | Stewart’s](https://stewartsblocksandboards.com/products/handcrafted-black-walnut-cutting-board-12-18-1-25-flat-no-groove): Shop a handcrafted 12×18×1.5" American Black Walnut cutting board. Choose optional juice grooves and rubber feet. Free shipping included.
-  Updated: 2026-12-21T03:57:36Z
+  Updated: 2026-12-29T21:15:56Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Cutting Board
   Availability: Available
@@ -196,7 +175,7 @@
     Availability: Available
     Price: $89.79 USD
 - [Handcrafted 12x16 Black Walnut Cutting Board – 1.5" Thick - Optional Juice Groove](https://stewartsblocksandboards.com/products/handcrafted-black-walnut-cutting-board-12-16-1-5-with-juice-groove): Shop handcrafted 12x16 American black walnut cutting boards, 1.5 inches thick. Customize yours with optional juice groove and rubber feet. Free shipping.
-  Updated: 2026-12-21T18:20:23Z
+  Updated: 2026-12-29T22:50:01Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Cutting Board
   Availability: Available
@@ -214,7 +193,7 @@
     Availability: Available
     Price: $83.99 USD
 - [12×18×1.5" Northern Hard Maple Cutting Board | Handmade](https://stewartsblocksandboards.com/products/handcrafted-northern-hard-maple-cutting-board-12-18-1-25-with-juice-groove): Shop a handcrafted 12×18×1.5" Northern Hard Maple cutting board. Customize yours with an optional juice groove and rubber feet.
-  Updated: 2026-12-22T18:15:26Z
+  Updated: 2026-12-29T21:56:41Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Cutting Board
   Availability: Available
@@ -238,26 +217,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/SB-3955.1.jpg?v=1775322389
   Price: $47.99 USD
-- [11×17×1.5" Hard Maple Cutting Board | Handmade](https://stewartsblocksandboards.com/products/handcrafted-hard-maple-cutting-board-with-juice-groove-11x17x1-5): Shop a handcrafted 11×17×1.5" Natural Hard Maple cutting board. Customize yours with an optional juice groove and rubber feet.
-  Updated: 2026-12-21T03:57:36Z
-  Vendor: Stewarts Blocks and Boards
-  Product Type: Cutting Board
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/SB-3840.3.jpg?v=1777741702
-  - [No Juice Groove and No Rubber Feet](https://stewartsblocksandboards.com/products/handcrafted-hard-maple-cutting-board-with-juice-groove-11x17x1-5?variant=47747125280940)
-    Availability: Not Available
-    Price: $65.79 USD
-  - [No Juice Groove with Rubber Feet](https://stewartsblocksandboards.com/products/handcrafted-hard-maple-cutting-board-with-juice-groove-11x17x1-5?variant=47747125313708)
-    Availability: Not Available
-    Price: $67.79 USD
-  - [Juice Groove and No Rubber Feet](https://stewartsblocksandboards.com/products/handcrafted-hard-maple-cutting-board-with-juice-groove-11x17x1-5?variant=47747125346476)
-    Availability: Not Available
-    Price: $70.79 USD
-  - [Juice Groove and Rubber Feet](https://stewartsblocksandboards.com/products/handcrafted-hard-maple-cutting-board-with-juice-groove-11x17x1-5?variant=47747125379244)
-    Availability: Available
-    Price: $72.79 USD
 - [Handcrafted Natural Hard Maple Cutting Board — 11x15x1.5"](https://stewartsblocksandboards.com/products/handcrafted-hard-maple-cutting-board-11x15x1-6): Elevate your everyday cooking with this handcrafted cutting board made from natural hard maple, one of the most trusted and durable woods for kitchen use. Designed for daily prep and long‑lasting performance, this board brings clean lines, warm natural tones, and artisan craftsmanship to any countertop. Hard maple’s fine, closed grain makes it exceptionally resistant to wear while staying gentle on your knives. At 11" x 15" x 1.5", this board offers a versatile mid‑size surface—perfect for chopping vegetables, slicing fruit, prepping proteins, or serving small spreads and appetizers. Each board is carefully shaped, sanded to a smooth satin finish, and treated with a food‑safe oil and wax blend that enhances maple’s natural beauty while protecting it from moisture and everyday use. The result is a sturdy, beautifully crafted board that’s built to last for years of cooking and entertaining. Whether you’re upgrading your own kitchen or searching for a thoughtful handcrafted gift, this maple cutting board delivers durability, simplicity, and timeless style in one elegant piece.
-  Updated: 2026-12-13T02:32:06Z
+  Updated: 2026-12-27T21:47:16Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Cutting Board
   Availability: Available
@@ -291,15 +252,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/CB-6403.3.jpg?v=1779403683
   Price: $34.99 USD
-- [Handcrafted Cutting Board – 7.5" × 15" × 3/4" Northern Hard Maple with Handle](https://stewartsblocksandboards.com/products/handcrafted-cutting-board-7-5-15-3-4-northern-hard-maple-with-handle): A bright, durable, and beautifully minimalist northern hard maple cutting board designed for everyday prep and clean, modern presentation. This 7.5 × 15 × 3/4 inch board features a smooth, comfortable integrated handle, making it perfect for carrying, serving, hanging, or styling in any kitchen. Northern hard maple is prized for its tight grain, light color, and exceptional hardness — the same wood trusted in professional butcher blocks. Each board is individually handcrafted, sanded to a silky finish, and treated with a food‑safe oil and wax blend that enhances its natural warmth. Features Northern Hard Maple — Light, durable, and naturally food‑safe Integrated Handle — Comfortable grip for serving or hanging 7.5" × 15" Size — Ideal for slicing, prep work, and charcuterie 3/4" Thickness — Lightweight, sturdy, and easy to maneuver Handcrafted Quality — Individually shaped, sanded, and finished Food‑Safe Finish — Natural oil + wax blend for long‑lasting protection Care Instructions Hand‑wash only; never soak or place in dishwasher Dry immediately after washing Re‑oil occasionally to maintain hydration and color Store upright or hang by the handle Perfect For Everyday kitchen prep Charcuterie and serving boards Minimalist or modern kitchen styles Housewarming, wedding, or holiday gifting
-  Updated: 2026-11-25T11:28:21Z
-  Vendor: Stewarts Blocks and Boards
-  Product Type: Cutting Board
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/SB-3980.2.jpg?v=1779405736
-  Price: $35.99 USD
 - [12×18×1.5" End Grain Walnut Cutting Board | Handmade](https://stewartsblocksandboards.com/products/handcrafted-end-grain-black-walnut-cutting-board-12-18-1-5-with-juice-groove-rubber-feet): Shop a handcrafted 12×18×1.5" end-grain Black Walnut cutting board. Customize with an optional juice groove and rubber feet. Free shipping.
-  Updated: 2026-12-22T16:43:16Z
+  Updated: 2026-12-29T20:57:55Z
   Vendor: Stewarts Blocks and Boards
   Product Type: End Grain
   Availability: Available
@@ -316,29 +270,22 @@
   - [Juice Groove and Rubber Feet](https://stewartsblocksandboards.com/products/handcrafted-end-grain-black-walnut-cutting-board-12-18-1-5-with-juice-groove-rubber-feet?variant=47798805921964)
     Availability: Available
     Price: $224.99 USD
-- [Handcrafted 12" Round End‑Grain Server — Northern Hard Maple & Black Walnut (2.5" Thick) with Rubber Feet](https://stewartsblocksandboards.com/products/handcrafted-12-round-end-grain-server-northern-hard-maple-black-walnut-2-5-thick-with-rubber-feet): A striking, heirloom‑quality server designed for charcuterie, presentation, and everyday prep. This 12 × 2.5" round end‑grain cutting board/server blends the clean strength of Northern Hard Maple with the rich depth of Black Walnut, creating a bold, modern centerpiece for any kitchen or table. 🌳 Premium Hardwood Pairing Northern Hard Maple — bright, durable, and incredibly strong Black Walnut — deep chocolate tones with dramatic grain The contrasting pattern gives this server a refined, artisan look perfect for display. 🔪 End‑Grain Construction End‑grain is the chef’s preferred surface. The “self‑healing” wood fibers absorb knife impact, helping keep blades sharper while offering exceptional long‑term durability. A true butcher‑block workhorse built for both serving and light prep. 🦶 Non‑Slip Rubber Feet Four sturdy rubber feet elevate the board for airflow, stability, and easy lifting. Perfect for serving—no sliding, no wobbling. 📏 12 × 2.5" Round Size A substantial round format ideal for charcuterie, cheese boards, appetizers, or as a compact prep station. The 2.5" thickness gives it true butcher‑block presence and weight. 🛡️ Hand‑Finished & Food‑Safe Each board is sanded silky smooth and finished with a food‑safe oil and wax blend that enhances the grain while protecting against moisture. 🍽️ Perfect For Charcuterie & serving Small‑format prep Gifting — weddings, housewarmings, holidays Artisan kitchen display A functional showpiece designed to be used, admired, and passed down.
-  Updated: 2026-09-15T20:07:52Z
-  Vendor: Stewarts Blocks and Boards
-  Product Type: End Grain
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/BB-5207.1.jpg?v=1782931887
-  Price: $129.99 USD
 - [Handcrafted End‑Grain Black Walnut Cutting Board — 11.75 x 18 × 2" with Handholds, Juice Groove & Rubber Feet](https://stewartsblocksandboards.com/products/handcrafted-end-grain-black-walnut-cutting-board-12-18-2-with-handholds-juice-groove-rubber-feet): A bold, chef‑grade centerpiece built for heavy prep, carving, and beautiful presentation. This 11.75 x 18 × 2" end‑grain Black Walnut cutting board combines rich color, exceptional durability, and thoughtful features that elevate every kitchen. 🌳 Premium Black Walnut Hardwood Black Walnut delivers deep chocolate tones, dramatic grain, and a luxurious feel. Each board is crafted from hand‑selected stock to showcase the wood’s natural beauty. 🔪 End‑Grain Butcher Block Construction End‑grain is the gold standard for serious cooks. The “self‑healing” fibers absorb knife impact, helping keep blades sharper and extending the life of the board. A true butcher‑block workhorse built for daily use. 💧 Full‑Perimeter Juice Groove A deep, clean juice groove captures liquids from carving meats or prepping juicy ingredients—keeping your workspace tidy and controlled. ✋ Integrated Handholds Ergonomic handholds carved into the sides make lifting, carrying, and serving effortless, even with the board’s substantial weight. 🦶 Non‑Slip Rubber Feet Four sturdy rubber feet elevate the board for airflow, stability, and easy lifting. No sliding, no wobbling—just solid, confident prep. 📏 11.75” × 18 × 2" Size A versatile, professional‑grade footprint ideal for chopping, slicing, carving, and serving. The 2" thickness gives it true butcher‑block presence and durability. 🛡️ Hand‑Finished & Food‑Safe Each board is sanded silky smooth and finished with a food‑safe oil and wax blend that enhances the grain while protecting against moisture. 🍽️ Perfect For Daily chopping Carving roasts Charcuterie & serving Gifting — weddings, housewarmings, holidays A functional showpiece designed to be used, admired, and passed down.
-  Updated: 2026-12-22T19:13:38Z
+  Updated: 2026-12-26T09:40:46Z
   Vendor: Stewarts Blocks and Boards
   Product Type: End Grain
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/BB-5202-stock.1.jpg?v=1782932533
   Price: $252.99 USD
 - [5-Pack White Hard Maple Panel Blanks | 12.25 x 17.5 x 3/4](https://stewartsblocksandboards.com/products/white-hard-maple-panel-blanks-12-25-x-17-5-x-3-4-5-pack): Premium 5-pack of White Hard Maple panel blanks measuring 12.25 x 17.5 x 3/4 inches. Ideal for cutting boards, charcuterie boards, CNC, and woodworking.
-  Updated: 2026-10-28T20:23:33Z
+  Updated: 2026-12-29T01:36:03Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Panel - White Maple
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/WM_panel1.jpg?v=1785347507
-  Price: $66.49 USD
+  Price: $72.99 USD
 - [5-Pack White Hard Maple Panel Blanks | 10.5 x 18 x 3/4](https://stewartsblocksandboards.com/products/white-hard-maple-panel-blanks-10-5-x-18-x-3-4-5-pack): Premium 5-pack of White Hard Maple panel blanks measuring 10.5 x 18 x 3/4 inches. Ideal for cutting boards, charcuterie boards, CNC, laser engraving, and woodworking.
-  Updated: 2026-11-24T05:47:55Z
+  Updated: 2026-12-28T21:39:45Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Panel - White Maple
   Availability: Available
@@ -373,7 +320,7 @@
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/Black_Walnut_Panels_Front.jpg?v=1785404110
   Price: $71.99 USD
 - [Mixed Hard Maple Craft Wood Box | 17–18 lbs Hardwood Pieces](https://stewartsblocksandboards.com/products/mixed-hard-maple-craft-wood-box-12-x-20-x-3-17-18-lbs): Premium mixed Hard Maple craft wood box with 17–18 lbs of kiln-dried hardwood pieces. Great for woodworking, CNC, laser engraving, turning, crafts, and DIY projects.
-  Updated: 2026-12-13T20:29:29Z
+  Updated: 2026-12-27T09:00:33Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Craft Box - Mixed Hard Maple
   Availability: Available
@@ -387,14 +334,14 @@
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/IMG-20260730_185056.heic?v=1785456134
   Price: $29.39 USD
 - [Black Walnut Craft Wood Box | 16–18 lbs Premium Hardwood Pieces](https://stewartsblocksandboards.com/products/black-walnut-craft-wood-box-12-x-20-x-3-16-18-lbs): Premium Black Walnut craft wood box with 16–18 lbs of kiln-dried hardwood pieces. Ideal for cutting boards, CNC carving, laser engraving, furniture, woodworking, and DIY projects.
-  Updated: 2026-12-13T20:28:48Z
+  Updated: 2026-12-27T09:00:36Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Craft Box - Black Walnut
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/20260731-120315.jpg?v=1785519159
   Price: $39.49 USD
 - [Handcrafted End Grain Black Walnut Cutting Board | 9.5 x 15 x 1.5](https://stewartsblocksandboards.com/products/handcrafted-end-grain-black-walnut-cutting-board-with-rubber-feet-9-5-x-15-x-1-5): Handcrafted 9.5 x 15 x 1.5 inch end-grain Black Walnut cutting board with non-slip rubber feet. Food-safe, durable, and handmade in the USA.
-  Updated: 2026-12-22T16:36:45Z
+  Updated: 2026-12-25T16:48:26Z
   Vendor: Stewarts Blocks and Boards
   Product Type: End Grain
   Availability: Available
@@ -422,7 +369,7 @@
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/rn-image_picker_lib_temp_bfd12e0c-5cf8-41e9-840a-ce1c27455bc4.jpg?v=1788019357
   Price: $57.95 USD
 - [12×18×1.5" End Grain Maple Cutting Board | Handmade](https://stewartsblocksandboards.com/products/handcrafted-12-x-18-x-1-5-end-grain-natural-hard-maple-cutting-board-chopping-block): Shop a handcrafted 12×18×1.5" end-grain Natural Hard Maple cutting board. Customize yours with an optional juice groove and rubber feet.
-  Updated: 2026-12-22T23:30:36Z
+  Updated: 2026-12-29T18:36:35Z
   Vendor: Stewarts Blocks and Boards
   Product Type: End Grain
   Availability: Available
@@ -454,7 +401,7 @@
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/SB-3987.4_Black_Walnut_Snack_Board_with_Sauce_Cup_Handmade.jpg?v=1792092531
   Price: $45.99 USD
 - [12x16 Black Walnut Cutting Board | Stewart’s](https://stewartsblocksandboards.com/products/handcrafted-black-walnut-cutting-board-12-16-1-5-with-juice-groove-copy): Shop handcrafted 12x16 American black walnut cutting boards, 1.5 inches thick. Customize yours with optional juice groove and rubber feet. Free shipping.
-  Updated: 2026-12-15T02:11:06Z
+  Updated: 2026-12-28T00:22:15Z
   Vendor: Stewarts Blocks and Boards
   Product Type: Cutting Board
   Availability: Available
@@ -472,7 +419,7 @@
     Availability: Available
     Price: $83.99 USD
 - [Black Walnut Prep Cutting Boards – Set of 2 or 3 – 8.5×11"](https://stewartsblocksandboards.com/products/handcrafted-lightweight-black-walnut-prep-cutting-boards-set-of-2-or-3-8-5-11-0-75): Shop handcrafted lightweight Black Walnut prep cutting boards, 8.5×11×0.75" each. Choose a set of 2 or 3. Beautiful walnut grain and free shipping.
-  Updated: 2026-12-23T00:06:25Z
+  Updated: 2026-12-29T00:07:17Z
   Vendor: Stewart's Blocks and Boards
   Product Type: Cutting Board
   Availability: Available
@@ -485,6 +432,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/BW_LW_set.4_Lightweight_Black_Walnut_Prep_Cutting_Boards_Set_of_2_or_3_8.5_11.jpg?v=1793661057
     Price: $59.99 USD
+- [14.25×17.25" Black Walnut & Cherry End-Grain Cutting Board](https://stewartsblocksandboards.com/products/handcrafted-14-25-17-25-1-625-black-walnut-cherry-end-grain-cutting-board-butcher-block-with-rubber-feet): Shop a handcrafted Black Walnut and Cherry end-grain cutting board, 14.25×17.25×1.625". Features rubber feet, beautiful hardwood grain, and free shipping.
+  Updated: 2026-12-24T19:02:23Z
+  Vendor: Stewarts Blocks and Boards
+  Product Type: End Grain
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/BB-5276.1_14.25_17.25_Black_Walnut_Cherry_End-Grain_Cutting_Board.jpg?v=1793979153
+  Price: $259.99 USD
 - [Giant 2XL 18.5x24 End Grain Maple Butcher Block](https://stewartsblocksandboards.com/products/giant-2xl-18-5-x-24-x-2-5-end-grain-northern-hard-maple-cutting-board-butcher-block): Giant 2XL handcrafted Northern Hard Maple end grain butcher block, 18.5x24x2.5 inches. Features juice groove, handholds and stainless steel feet. Free shipping!
   Updated: 2026-12-06T02:55:02Z
   Vendor: Stewarts Blocks and Boards
@@ -492,77 +446,91 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/BB-5281.3_Giant_2XL_18.5x24_End_Grain_Maple_Butcher_Block.jpg?v=1794968314
   Price: $512.44 USD
+- [Walnut & Maple End Grain Cutting Board | Butcher Block](https://stewartsblocksandboards.com/products/handcrafted-12-5x14x1-5-end-grain-black-walnut-natural-hard-maple-cutting-board-butcher-block-with-rubber-feet): Shop this handcrafted 12.5x14x1.5" end-grain cutting board made from Black Walnut and Natural Hard Maple. Beautiful butcher block with rubber feet. Free shipping!
+  Updated: 2026-12-28T23:04:36Z
+  Vendor: Stewarts Blocks and Boards
+  Product Type: End Grain
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/BB-5308.1_Walnut_Maple_End_Grain_Cutting_Board_Butcher_Block.jpg?v=1798498741
+  Price: $213.58 USD
+- [Walnut Maple & Mahogany End Grain Butcher Block](https://stewartsblocksandboards.com/products/handcrafted-12x15-5x2-end-grain-black-walnut-maple-mahogany-cutting-board-butcher-block-with-rubber-feet): Shop this handcrafted 12x15.5x2" end-grain cutting board made from Black Walnut, Maple, and Mahogany. Beautiful butcher block with rubber feet. Free shipping!
+  Updated: 2026-12-28T23:29:46Z
+  Vendor: Stewarts Blocks and Boards
+  Product Type: End Grain
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0674/3601/9884/files/BB-5307.1_Walnut_Maple_Mahogany_End_Grain_Butcher_Block.jpg?v=1798500438
+  Price: $227.58 USD
 
 ## Collections
 
 - [Handcrafted Wooden Cheese Slicers for Entertaining](https://stewartsblocksandboards.com/collections/cheese-slicers): Shop handcrafted wooden cheese slicers made from premium hardwoods. Beautiful serving pieces for entertaining, charcuterie boards, and thoughtful gifts.
-  Updated: 2026-12-17T14:37:43Z
+  Updated: 2026-12-28T12:16:48Z
   Total Products: 9
 - [Browse Our Complete Collection of Handcrafted Kitchen Products](https://stewartsblocksandboards.com/collections/handmade-chopping-boards): Browse our complete collection of handcrafted cutting boards, butcher blocks, cheese slicers, bread knives, and kitchen accessories made from premium hardwoods.
-  Updated: 2026-12-22T12:21:07Z
-  Total Products: 78
+  Updated: 2026-12-28T23:28:15Z
+  Total Products: 77
 - [Protect & Maintain Your Handcrafted Cutting Boards](https://stewartsblocksandboards.com/collections/board-maintenance): Keep your handcrafted cutting boards looking their best with food-safe cutting board conditioners, oils, and care products designed to protect premium hardwoods.
-  Updated: 2026-12-22T12:21:07Z
+  Updated: 2026-12-28T12:16:48Z
   Total Products: 3
 - [Handcrafted Bread Knives for Effortless Slicing](https://stewartsblocksandboards.com/collections/bread-knives-handcrafted): Shop handcrafted bread knives designed for effortless slicing of artisan bread, sourdough, and more. Beautiful craftsmanship with exceptional performance.
   Updated: 2026-10-01T01:53:50Z
   Total Products: 1
 - [Save on Handcrafted Kitchen Products](https://stewartsblocksandboards.com/collections/closeout-specials): Save on handcrafted cutting boards, butcher blocks, cheese slicers, bread knives, and kitchen accessories in our  collection while supplies last.
-  Updated: 2026-11-18T02:41:43Z
+  Updated: 2026-12-28T12:16:48Z
   Total Products: 55
 - [Handmade Cutting Board Sets for Every Kitchen](https://stewartsblocksandboards.com/collections/handmade-cutting-board-sets): Shop handcrafted cutting board sets made from premium hardwoods. Beautiful matching boards for meal prep, serving, entertaining, and memorable gifts.
-  Updated: 2026-12-22T12:21:07Z
+  Updated: 2026-12-28T12:16:48Z
   Total Products: 4
 - [End Grain Cutting Boards & Butcher Blocks](https://stewartsblocksandboards.com/collections/handmade-end-grain-cutting-boards-butcher-blocks): Shop handcrafted end grain cutting boards made from black walnut, hard maple, and cherry. Durable, knife-friendly hardwood boards built to last by Stewart's Blocks and Boards.
-  Updated: 2026-12-22T16:42:27Z
-  Total Products: 5
+  Updated: 2026-12-29T12:17:53Z
+  Total Products: 8
 - [Handcrafted Edge Grain Cutting Boards](https://stewartsblocksandboards.com/collections/edge-grain-cutting-boards): Shop handcrafted edge grain cutting boards made from premium hardwoods. Durable, beautiful boards for everyday cooking, serving, and entertaining.
-  Updated: 2026-12-22T12:21:07Z
-  Total Products: 31
+  Updated: 2026-12-28T12:16:48Z
+  Total Products: 27
 - [Best Sellers](https://stewartsblocksandboards.com/collections/best-sellers): Shop our best- handcrafted cutting boards, butcher blocks, cheese slicers, and bread knives. Premium hardwood craftsmanship built for everyday use.
-  Updated: 2026-12-22T16:42:27Z
+  Updated: 2026-12-29T12:17:53Z
   Total Products: 27
 - [Maker's Mart](https://stewartsblocksandboards.com/collections/makers-mart): Shop premium unfinished hardwood cutting board blanks in maple, walnut, and cherry. Perfect for CNC, engraving, woodworking, epoxy, and DIY projects.
-  Updated: 2026-12-22T13:39:45Z
+  Updated: 2026-12-29T23:57:55Z
   Total Products: 15
 - [Natural Hard Maple Blanks](https://stewartsblocksandboards.com/collections/hard-maple-cutting-board-blanks): Shop premium hard maple cutting board blanks for woodworking, CNC carving, laser engraving, epoxy projects, and custom kitchen boards. Surfaced and ready to fin
-  Updated: 2026-11-28T19:43:58Z
+  Updated: 2026-12-29T23:57:56Z
   Total Products: 2
 - [Natural Hard Maple End Grain Cutting Board Blank](https://stewartsblocksandboards.com/collections/end-grain-natural-hard-maple-cutting-board-blanks): Shop premium end grain natural hard maple cutting board blanks. Perfect for butcher blocks, woodworking, CNC carving, laser engraving, and custom kitchen projec
-  Updated: 2026-11-28T19:43:58Z
+  Updated: 2026-12-29T23:57:56Z
   Total Products: 2
 - [Natural Hard Maple Edge Grain Cutting Board Blank](https://stewartsblocksandboards.com/collections/edge-grain-natural-hard-maple-cutting-board-blanks): Premium edge grain natural hard maple cutting board blanks for woodworking, CNC carving, laser engraving, charcuterie boards, and DIY kitchen projects.
   Updated: 2026-07-30T18:48:31Z
   Total Products: 0
 - [Black Walnut Panel Blanks](https://stewartsblocksandboards.com/collections/black-walnut-cutting-board-blanks): Shop premium Black Walnut panel blanks for cutting boards, butcher blocks, furniture, CNC carving, laser engraving, and woodworking. Multiple sizes and packs.
-  Updated: 2026-12-22T13:39:29Z
+  Updated: 2026-12-29T23:57:57Z
   Total Products: 6
 - [Black Walnut End Grain Cutting Board Blank](https://stewartsblocksandboards.com/collections/end-grain-black-walnut-cutting-board-blanks): Shop premium end grain black walnut cutting board blanks for butcher blocks, woodworking, CNC carving, laser engraving, and custom kitchen projects.
-  Updated: 2026-11-29T17:53:23Z
+  Updated: 2026-12-29T23:57:57Z
   Total Products: 2
 - [Black Walnut Edge Grain Cutting Board Blanks](https://stewartsblocksandboards.com/collections/edge-grain-black-walnut-cutting-board-blanks): Premium edge grain black walnut cutting board blanks for woodworking, CNC carving, laser engraving, charcuterie boards, and DIY kitchen projects.
   Updated: 2026-07-30T18:46:54Z
   Total Products: 0
 - [Northern White Hard Maple Blanks](https://stewartsblocksandboards.com/collections/northern-white-maple-blanks): Shop premium Northern White Maple cutting board blanks for woodworking, CNC carving, laser engraving, epoxy projects, and custom kitchen boards.
-  Updated: 2026-12-22T13:39:45Z
+  Updated: 2026-12-29T23:57:58Z
   Total Products: 2
 - [Northern White Hard Maple End Grain Cutting Board Blank](https://stewartsblocksandboards.com/collections/end-grain-northern-white-maple-cutting-board-blanks): Shop premium end grain Northern White Maple cutting board blanks. Ideal for butcher blocks, CNC carving, laser engraving, woodworking, and custom projects.
-  Updated: 2026-12-22T13:39:45Z
+  Updated: 2026-12-29T23:57:58Z
   Total Products: 1
 - [Northern White Hard Maple Edge Grain Cutting Board Blank](https://stewartsblocksandboards.com/collections/edge-grain-northern-white-maple-cutting-board-blanks): Premium edge grain Northern White Maple cutting board blanks for woodworking, CNC carving, laser engraving, charcuterie boards, and DIY projects.
   Updated: 2026-07-30T18:50:32Z
   Total Products: 0
 - [Northern White Hard Maple Panel Blanks](https://stewartsblocksandboards.com/collections/white-hard-maple-panel-blanks): Shop premium White Hard Maple panel blanks for cutting boards, butcher blocks, CNC carving, laser engraving, furniture, and woodworking. Available in multiple s
-  Updated: 2026-11-24T12:17:18Z
+  Updated: 2026-12-29T23:57:59Z
   Total Products: 1
 - [Natural Hard Maple Panel Blanks](https://stewartsblocksandboards.com/collections/natural-hard-maple-panel-blanks)
   Updated: 2026-10-01T02:22:44Z
   Total Products: 0
 - [Black Walnut Blanks](https://stewartsblocksandboards.com/collections/black-walnut-blanks): Shop premium Black Walnut blanks including panel blanks, edge-grain blanks, and end-grain blanks for cutting boards, butcher blocks, and woodworking projects.
-  Updated: 2026-12-22T13:39:29Z
+  Updated: 2026-12-29T23:57:59Z
   Total Products: 8
 - [Hardwood Craft Wood Boxes](https://stewartsblocksandboards.com/collections/hardwood-craft-wood-boxes): Shop premium hardwood craft wood boxes filled with kiln-dried Maple and Black Walnut pieces. Great for cutting boards, CNC, turning, laser engraving, carving.
-  Updated: 2026-12-13T20:29:30Z
+  Updated: 2026-12-29T23:58:00Z
   Total Products: 3
 
 ## Blogs
@@ -1410,7 +1378,7 @@
 ## Policies
 
 - [Privacy Policy](https://stewartsblocksandboards.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:35:17Z
+  Updated: 2026-12-24T05:19:11Z
 - [Shipping Policy](https://stewartsblocksandboards.com/policies/shipping-policy)
   Updated: 2025-08-18T21:06:45Z
 - [Refund Policy](https://stewartsblocksandboards.com/policies/refund-policy)
