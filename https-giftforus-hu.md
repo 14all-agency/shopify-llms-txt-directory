@@ -6,7 +6,7 @@
 - Timezone: Europe/Vienna
 - Created At: 2025-03-06T08:40:55Z
 - Contact Email: info@myprintpix.hu
-- Updated At: 2026-12-22T01:26:20.463Z
+- Updated At: 2026-12-30T01:05:09.998Z
 
 ## Products
 
@@ -221,7 +221,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/6428/1205/files/685e5518e6e16.webp?v=1755777413
     Price: 9990,00 Ft HUF
 - [A mi holdunk - személyre szabott ajndékok](https://giftforus.hu/products/a-mi-holdunk-szemelyre-szabott-ajndekok): Amikor először néztek egymásra... a Hold is máshogy ragyogott. 🌙 A Mi Holdunk egy különleges, személyre szabott poszter, amely megmutatja, hogyan festett a Hold az égen azon a napon – és azon a helyen – amikor minden elkezdődött. Legyen szó az első randiról , az első csókról , az évfordulótokról , vagy akár az eljegyzésekről – ez a gyönyörű holdfázis emlék örökre megőrzi az égbolt egy darabját. 🌕 Mit adhatsz meg? Egy pontos adatot Egy helyszínt (város, ország) És mi elkészítjük aznapi Hold pontos fázisát , úgy, ahogy akkor látható volt az égen. Telihold? Fogyó? Újhold? Pont az fog megjelenni a poszteren. 🖤 Tökéletes ajándék: Első randi vagy csók emlékére Évfordulóra Születésnapra , vagy akár gyermek születésére Anyák napjára vagy Valentin-napra – ha igazán különleges meglepetést keresel 💌 Kérhetsz hozzá személyes üzenetet, idézetet, vagy egy dátumot és neveket is feltüntetett rajta – teljesen a saját történetetekre szabva. 🕒 1 munkanapos gyártás 🌔 Prémium minőségű holdfázis illusztrációk 📞 Kiemelt ügyfélszolgálat ✅ 100% elégedettségi garancia Mert a Hold is tanúja volt annak, amikor a szívetek egymásra talált. Őrizd meg ezt az emléket – örökre a falatokon.
-  Updated: 2026-12-17T14:29:00Z
+  Updated: 2026-12-23T07:55:43Z
   Vendor: TeeInBlue
   Product Type: Customizer
   Availability: Available
@@ -255,7 +255,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/6428/1205/files/68a2f02cc302f.webp?v=1755508798
     Price: 9990,00 Ft HUF
 - [A mi napunk - Személyre szabott poszter pároknak naptári kivitelben az évfordulóra](https://giftforus.hu/products/a-mi-napunk-szemelyre-szabott-poszter-paroknak-naptari-kivitelben-az-evfordulora): Az a nap... amikor minden értelmet nyert. 💍 A Mi Napunk egy személyre szabott esküvői poszter, ami két gyönyörű fotóval és egy szívhez szóló idézettel örökíti meg életetek egyik legmeghatározóbb pillanatát. Ez a különleges ajándék nem csupán emlék, hanem egy valódi műalkotás, ami minden nap eszedbe juttatja: mennyire jó döntés volt az „igen”. 📸 Mit tartalmaz a poszter? Két gondosan kiválasztott esküvői fotót, amik a legszebb pillanatokat mutatják meg Egy egyedi, szabadon megadható idézetet – lehet romantikus, vicces vagy akár saját fogadalmatok részlete A nagy nap dátumát, ami örökre emlékezetes marad Egy gyönyörű, választható háttérdesign, amit az esküvő stílusához igazíthatsz (pl. virágos, vintage, letisztult vagy természetközeli) 🎁 Tökéletes ajándék: Esküvő után emlékbe magatoknak Évfordulóra meglepetésként a párodnak Szülőknek vagy tanúknak köszönőajándékként 🕒 1 munkanapos gyártás – nem kell heteket várni🖼️ Kiváló nyomtatási minőség – részletgazdag, időtálló💬 Teljesen személyre szabható – fotók, dátum, szöveg, háttér📞 Kiemelt ügyfélszolgálat✅ 100% elégedettségi garancia Ez volt a ti napotok – most tedd örök emlékké egy gyönyörű poszteren.Mert az igazi szerelem megérdemli, hogy mindig szem előtt legyen.
-  Updated: 2026-12-17T14:29:01Z
+  Updated: 2026-12-24T02:41:06Z
   Vendor: TeeInBlue
   Product Type: Customizer
   Availability: Available
@@ -331,7 +331,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/6428/1205/files/68592beab08c6.webp?v=1751558912
     Price: 9990,00 Ft HUF
 - [A mi csillagaink - személyre szabott ajndékok - csillagtérkép](https://giftforus.hu/products/a-mi-csillagjaink-szemelyre-szabott-ajndekok-csillagterkep): Van egy pillanat, amikor minden megváltozott… és a csillagok is máshogy ragyogtak. ✨ A „Mi csillagaink” egy egyedi csillagkép poszter, amely megmutatja, hogyan álltak a csillagok abban a különleges pillanatban, amikor a történetetek elkezdődött. Legyen szó az első randiról, az első csókról, vagy az évfordulótokról, ez a csillagállás örökre megőrzi azt a napot – pont úgy, ahogy az égen látszott. 💫 Mit adhatsz meg? Egy pontos dátumot Egy meghatározott helyszínt (város, ország)És mi elkészítjük azt a csillagtérképet, amit az égbolt azon az éjszakán (vagy napon) mutatott – csak nektek, csak akkor. 🖤 Tökéletes ajándék: Első randi emlékére Első csók megünneplésére 1 éves évfordulóra, vagy akár 10.-re Sőt… eljegyzés, esküvő vagy kisbabátok születése pillanatára is 💌 Egy rövid személyes üzenetet is elhelyezhetsz a kép alján – hogy még intimebb, még emlékezetesebb legyen. 🕒 1 munkanapos gyártás🌌 Lélegzetelállító, részletgazdag csillagtérkép📞 Kiemelt ügyfélszolgálat✅ 100% garancia az örömre Mert vannak pillanatok, amiket a szívünk őriz – és az égbolt is tanúja volt.Őrizd meg őket csillagokba írva.
-  Updated: 2026-12-17T14:29:02Z
+  Updated: 2026-12-23T07:55:39Z
   Vendor: TeeInBlue
   Product Type: Customizer
   Availability: Available
@@ -917,7 +917,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/6428/1205/files/6866a9212c115_12297c9a-ddf0-474c-9389-d30cfd1e91f6.webp?v=1773837154
     Price: 7990,00 Ft HUF
 - [Utcatáblák - személyre szabott ajándékok](https://giftforus.hu/products/utactablak-szemelyre-szabott-ajandekok): Ahány név, annyi irány – de az út mindig egymáshoz vezet. 🛣️❤️ Az Útjelzőtáblák egy modern, fekete-fehér stílusú poszter, amelyen egy oszlopra rögzített útjelző táblák jelennek meg, mindegyiken egy-egy név szerepel. Legyen szó a párodról, gyermekeidről vagy családtagjaidról, ez az egyszerű, mégis látványos dizájn játékosan mutatja meg, hogy mindannyian egy irányba tartotok – együtt. ➡️ Mit adhatsz meg hozzá? 1-től akár 4 névig – minden név külön tábla formájában jelenik meg az oszlopon A táblákon szerepelhet keresztnév, becenév vagy akár családnév is Választhatsz egy saját üzenetet vagy idézetet, amit az oszlop alá helyezünk A dizájn fekete-fehér, letisztult, modern stílusú, így bármilyen enteriőrbe tökéletesen illik 🎁 Ajándéknak is ideális: Családi poszterként szülőknek vagy nagyszülőknek Pároknak, évfordulóra, Valentin-napra Új otthonba költözéskor, házavató ajándékként Vagy akár saját magadnak, ha szeretnéd otthonodba tenni a legfontosabb neveket 🕒 1 munkanapos gyártás – gyors, igényes kivitelezés🎨 Modern fekete-fehér design, egyedi névtáblákkal📜 Személyre szabható idézettel kiegészítve📞 Kiemelt ügyfélszolgálat✅ 100% elégedettségi garancia Minden út valahová vezet – de a legszebb az, amelyik haza visz.Tervezd meg a saját útjelző posztered, és mutasd meg, kik mutatják számodra az irányt.
-  Updated: 2026-12-17T14:29:06Z
+  Updated: 2026-12-24T02:41:09Z
   Vendor: TeeInBlue
   Product Type: Customizer
   Availability: Available
@@ -1617,7 +1617,7 @@
     Image: https://cdn.shopify.com/s/files/1/0903/6428/1205/files/687625d4a2371_d6778915-68c2-4638-92d9-e2e76fb617f8.webp?v=1773837113
     Price: 9990,00 Ft HUF
 - [Travel - személyre szabott ajándékok pároknak](https://giftforus.hu/products/travel-szemelyre-szabott-ajandekok-paroknak): Egy pillanat a tengerparton, egy mosoly a hegyek között – most egyetlen képen megőrizve. 🧳📸 Az Utazásaink egy személyre szabható, stílusos fotókollázs, amely a nyaralás vagy utazás legjobb pillanatát örökíti meg. A kedvenc fotó(k) mellett automatikusan megjelenik a megadott helyszín a térképen, a poszter pedig egy hangulathoz illő választható háttérrel válik igazán egyedivé. 🏖️ Mit adhatsz meg hozzá? A legjobb saját utazós fotódat, amit a kollázs középpontjába helyezünk A helyszín megadásával (pl. Róma, Balaton, Párizs) automatikusan megjelenik a város vagy ország neve a poszteren Választhatsz többféle háttérdesign közül – tengerparti, hegyvidéki, városi, naplementés vagy térképes hangulatban Kérhetsz hozzá egyedi szöveget vagy idézetet, ami még személyesebbé teszi az emléket 🎁 Ajándéknak tökéletes: Közös utazás után párodnak vagy barátaidnak Évfordulóra, születésnapra emlékként Vagy saját emlékbe, hogy mindig eszedbe jusson az a tökéletes nap 🕒 1 munkanapos gyártás – gyors, precíz kivitelezés📸 Saját fotóval és automatikusan megjelenő helyszínnévvel🎨 Választható háttér témák szerint – teljesen személyre szabható📞 Kiemelt ügyfélszolgálat – segítünk, ha elakadnál✅ 100% elégedettségi garancia Mert egy jó utazás elmúlik, de az emléke örökre velünk marad.Készíts belőle egy képet, amit minden nap újra átélhetsz!
-  Updated: 2026-12-17T14:29:12Z
+  Updated: 2026-12-25T01:48:34Z
   Vendor: TeeInBlue
   Product Type: Customizer
   Availability: Available
@@ -2718,7 +2718,7 @@
 ## Policies
 
 - [Privacy Policy](https://giftforus.hu/policies/privacy-policy)
-  Updated: 2026-12-15T17:16:43Z
+  Updated: 2026-12-23T13:39:40Z
 - [Refund Policy](https://giftforus.hu/policies/refund-policy)
   Updated: 2025-07-24T10:15:25Z
 - [Terms of Service](https://giftforus.hu/policies/terms-of-service)
