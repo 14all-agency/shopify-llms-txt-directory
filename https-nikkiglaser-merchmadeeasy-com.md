@@ -6,12 +6,12 @@
 - Timezone: America/Chicago
 - Created At: 2025-03-04T22:42:46Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-22T01:26:57.728Z
+- Updated At: 2026-12-30T01:09:42.396Z
 
 ## Products
 
 - [Alive and Unwell Crewneck - Black](https://nikkiglaser.merchmadeeasy.com/products/alive-and-unwell-crewneck): Welcome to the Alive and Unwell University 90/10 US grown cotton/polyester Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 21 24 M 29 23 24 L 30 25 24 XL 31 27 24 2XL 32 29 23 1/2 3XL 33 31 23
-  Updated: 2026-12-17T01:22:23Z
+  Updated: 2026-12-24T00:49:49Z
   Vendor: Nikki Glaser Official Store
   Product Type: 
   Availability: Available
@@ -32,7 +32,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Not Real Money Tee](https://nikkiglaser.merchmadeeasy.com/products/not-real-money-tee): I mean... even Gronk was like: "ME KNOW THAT NOT REAL MONEY" 100% cotton black tee with front and back print. Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-17T01:22:23Z
+  Updated: 2026-12-24T00:49:57Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -53,14 +53,14 @@
     Availability: Not Available
     Price: $10.00 USD
 - [Alive & Unwell Hat](https://nikkiglaser.merchmadeeasy.com/products/alive-unwell-dad-hat): Alive & Unwell Tour Hat!
-  Updated: 2026-12-17T01:22:24Z
+  Updated: 2026-12-23T23:36:15Z
   Vendor: Nikki Glaser Official Store
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGTOURHAT.png?v=1760717173
   Price: $15.00 USD
 - [College Tee](https://nikkiglaser.merchmadeeasy.com/products/new-york-city-tee): 100% cotton Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-17T01:22:24Z
+  Updated: 2026-12-24T00:49:50Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -84,7 +84,7 @@
     Availability: Available
     Price: $15.00 USD
 - [(SIGNED) College Tee](https://nikkiglaser.merchmadeeasy.com/products/nyc-tee-signed): 100% cotton Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-21T20:58:57Z
+  Updated: 2026-12-24T00:49:56Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -129,28 +129,28 @@
     Availability: Available
     Price: $30.00 USD
 - [Alive and Unwell Tote](https://nikkiglaser.merchmadeeasy.com/products/alive-and-unwell-tote): 8 x 10.5
-  Updated: 2026-12-17T01:22:25Z
+  Updated: 2026-12-24T00:49:51Z
   Vendor: Nikki Glaser Official Store
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGTOURTOTE.png?v=1760556996
   Price: $25.00 USD
 - [College Tote](https://nikkiglaser.merchmadeeasy.com/products/college-tote): Collegiate tote in "camel" 11.5 x 10
-  Updated: 2026-12-17T01:22:25Z
+  Updated: 2026-12-24T00:49:52Z
   Vendor: Nikki Glaser Official Store
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGCOLLEGETOTE.png?v=1760557213
   Price: $15.00 USD
 - [Ghost Keychain](https://nikkiglaser.merchmadeeasy.com/products/ghost-keychain)
-  Updated: 2026-12-17T01:22:26Z
+  Updated: 2026-12-24T00:49:52Z
   Vendor: Nikki Glaser Official Store
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGGHOSTKEYCHAIN.png?v=1760558188
   Price: $5.00 USD
 - [Live Tee](https://nikkiglaser.merchmadeeasy.com/products/live-tee): Nikki Glaser Live Photo Tee in charcoal with front print only.
-  Updated: 2026-12-17T01:22:26Z
+  Updated: 2026-12-28T08:22:31Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -171,7 +171,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Motion Tee](https://nikkiglaser.merchmadeeasy.com/products/motion-tee): Nikki Glaser Motion Tee with front print only.
-  Updated: 2026-12-17T01:22:26Z
+  Updated: 2026-12-24T00:49:54Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -192,7 +192,7 @@
     Availability: Available
     Price: $15.00 USD
 - [Polaroid Tee](https://nikkiglaser.merchmadeeasy.com/products/polaroid-tee-copy): Nikki Glaser Polaroid Photo Tee in black with front print only.
-  Updated: 2026-12-17T01:22:27Z
+  Updated: 2026-12-23T23:36:15Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -213,7 +213,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Ghost Tee](https://nikkiglaser.merchmadeeasy.com/products/ghost-tee): Alive & Unwell Ghost Tee in light blue with front print only.
-  Updated: 2026-12-17T01:22:27Z
+  Updated: 2026-12-24T00:49:56Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -234,7 +234,7 @@
     Availability: Available
     Price: $30.00 USD
 - [Alive & Unwell Tour Tee](https://nikkiglaser.merchmadeeasy.com/products/alive-unwell-tour-tee): Alive & Unwell Tour Tee in black with front print only.
-  Updated: 2026-12-18T17:24:32Z
+  Updated: 2026-12-24T00:49:56Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -276,14 +276,14 @@
     Availability: Available
     Price: $30.00 USD
 - [Tour Koozie](https://nikkiglaser.merchmadeeasy.com/products/tour-koozie): Alive & Unwell Tour Koozie
-  Updated: 2026-12-17T01:22:28Z
+  Updated: 2026-12-23T23:36:17Z
   Vendor: Nikki Glaser Official Store
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGTOURKOOZIE.png?v=1760729750
   Price: $2.50 USD
 - [Good Girl Photo Tee](https://nikkiglaser.merchmadeeasy.com/products/good-girl-photo-tee): Good Girl Tour Photo Tee in navy with front print only.
-  Updated: 2026-12-17T01:22:28Z
+  Updated: 2026-12-23T23:36:17Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -304,7 +304,7 @@
     Availability: Available
     Price: $15.00 USD
 - [Good Girl Portrait Tee](https://nikkiglaser.merchmadeeasy.com/products/good-girl-portrait-tee): Good Girl Tour Portrait Tee in white with front print only.
-  Updated: 2026-12-18T17:24:32Z
+  Updated: 2026-12-23T23:36:18Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -325,7 +325,7 @@
     Availability: Not Available
     Price: $20.00 USD
 - [Good Girl Portrait Long Sleeve](https://nikkiglaser.merchmadeeasy.com/products/good-girl-portrait-long-sleeve): Good Girl Tour Portrait Long Sleeve in white with front print only.
-  Updated: 2026-12-17T01:22:29Z
+  Updated: 2026-12-23T23:36:19Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -346,7 +346,7 @@
     Availability: Not Available
     Price: $20.00 USD
 - [Good Girl Photo Long Sleeve](https://nikkiglaser.merchmadeeasy.com/products/good-girl-photo-long-sleeve): Good Girl Tour Photo Long Sleeve in navy with front print only.
-  Updated: 2026-12-17T01:22:29Z
+  Updated: 2026-12-23T23:36:19Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -367,7 +367,7 @@
     Availability: Not Available
     Price: $20.00 USD
 - [Skull Raglan](https://nikkiglaser.merchmadeeasy.com/products/skull-raglan): Nikki Glaser Skull Raglan in black/heather grey.
-  Updated: 2026-12-21T18:09:27Z
+  Updated: 2026-12-23T23:36:20Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -388,7 +388,7 @@
     Availability: Available
     Price: $20.00 USD
 - [Metal Tee](https://nikkiglaser.merchmadeeasy.com/products/metal-tee): Nikki Glaser Metal Tee in black with front and back print. 100% cotton Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-17T01:22:30Z
+  Updated: 2026-12-24T00:49:59Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -409,7 +409,7 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Dog Tee](https://nikkiglaser.merchmadeeasy.com/products/dog-tee): Nikki Glaser Dog Tee in black with front print only. 100% cotton Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-20T00:50:38Z
+  Updated: 2026-12-24T00:49:57Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
@@ -430,7 +430,7 @@
     Availability: Available
     Price: $15.00 USD
 - [Vintage Poster](https://nikkiglaser.merchmadeeasy.com/products/vintage-poster-1): 11x17in
-  Updated: 2026-12-17T01:22:31Z
+  Updated: 2026-12-23T23:36:14Z
   Vendor: Nikki Glaser Official Store
   Product Type: Accessories
   Availability: Available
@@ -444,26 +444,26 @@
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGSTUNNINGCOMPACTMIRROR.png?v=1784834723
   Price: $15.00 USD
 - [Stunning Hat](https://nikkiglaser.merchmadeeasy.com/products/stunning-hat): The Stunning Tour Hat in brown with red embroidery on front. Adjustable closure, one size fits most.
-  Updated: 2026-12-21T14:23:03Z
+  Updated: 2026-12-29T15:00:06Z
   Vendor: Nikki Glaser Official Store
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGSTUNNINGTOURHAT.png?v=1784834911
-  Price: $20.26 USD
+  Price: $35.00 USD
 - [Good Girl Hat](https://nikkiglaser.merchmadeeasy.com/products/good-girl-hat): Good Girl Hat in classic navy with front and back embroidery. Adjustable closure, one size fits most.
-  Updated: 2026-12-21T14:23:04Z
+  Updated: 2026-12-29T15:00:07Z
   Vendor: Nikki Glaser Official Store
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGGOODGIRLHAT.png?v=1784835389
-  Price: $20.26 USD
+  Price: $35.00 USD
 - [Good Boy Hat](https://nikkiglaser.merchmadeeasy.com/products/good-boy-hat): Good Boy Hat in classic navy with front and back embroidery. Adjustable closure, one size fits most.
-  Updated: 2026-12-21T14:23:04Z
+  Updated: 2026-12-29T15:00:07Z
   Vendor: Nikki Glaser Official Store
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGGOODBOYHAT.png?v=1784835467
-  Price: $20.26 USD
+  Price: $35.00 USD
 - [Stunning Tour Tote](https://nikkiglaser.merchmadeeasy.com/products/stunning-tour-tote): The Stunning Tour Tote in black with red print.
   Updated: 2026-12-17T01:22:32Z
   Vendor: Nikki Glaser Official Store
@@ -472,68 +472,68 @@
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGSTUNNINGTOTE.png?v=1784835573
   Price: $30.00 USD
 - [The Stunning Tour Tee](https://nikkiglaser.merchmadeeasy.com/products/the-stunning-tour-tee): The Stunning Tour Tee, only available in black on the Official Store. Front and back print. 100% cotton Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-21T14:23:05Z
+  Updated: 2026-12-29T15:00:07Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGSTUNNINGTOURTEE-2.png?v=1784835697
   - [S](https://nikkiglaser.merchmadeeasy.com/products/the-stunning-tour-tee?variant=45319879426183)
     Availability: Available
-    Price: $20.26 USD
+    Price: $40.00 USD
   - [M](https://nikkiglaser.merchmadeeasy.com/products/the-stunning-tour-tee?variant=45319879458951)
     Availability: Available
-    Price: $20.26 USD
+    Price: $40.00 USD
   - [L](https://nikkiglaser.merchmadeeasy.com/products/the-stunning-tour-tee?variant=45319879491719)
     Availability: Available
-    Price: $20.26 USD
+    Price: $40.00 USD
   - [XL](https://nikkiglaser.merchmadeeasy.com/products/the-stunning-tour-tee?variant=45319879524487)
     Availability: Available
-    Price: $20.26 USD
+    Price: $40.00 USD
   - [2XL](https://nikkiglaser.merchmadeeasy.com/products/the-stunning-tour-tee?variant=45319879557255)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $40.00 USD
 - [Eyes Tee](https://nikkiglaser.merchmadeeasy.com/products/eye-tee): The Stunning Tour Eyes Tee in natural with front print only. 100% cotton Size Body Length (in) Chest Width (in) S 28 18 M 29 20 L 30 22 XL 31 24 2XL 32 26
-  Updated: 2026-12-21T14:23:05Z
+  Updated: 2026-12-29T15:00:08Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGSTUNNINGEYETEE.png?v=1784835874
   - [S](https://nikkiglaser.merchmadeeasy.com/products/eye-tee?variant=45319925530759)
     Availability: Available
-    Price: $20.26 USD
+    Price: $40.00 USD
   - [M](https://nikkiglaser.merchmadeeasy.com/products/eye-tee?variant=45319925563527)
     Availability: Available
-    Price: $20.26 USD
+    Price: $40.00 USD
   - [L](https://nikkiglaser.merchmadeeasy.com/products/eye-tee?variant=45319925596295)
     Availability: Available
-    Price: $20.26 USD
+    Price: $40.00 USD
   - [XL](https://nikkiglaser.merchmadeeasy.com/products/eye-tee?variant=45319925629063)
     Availability: Available
-    Price: $20.26 USD
+    Price: $40.00 USD
   - [2XL](https://nikkiglaser.merchmadeeasy.com/products/eye-tee?variant=45319925661831)
     Availability: Available
-    Price: $20.26 USD
+    Price: $40.00 USD
 - [Good Girl Baby Tee](https://nikkiglaser.merchmadeeasy.com/products/good-girl-baby-tee): Good Girl Baby Tee in black and white with front and back print. 100% cotton / cropped fit.
-  Updated: 2026-12-21T14:23:06Z
+  Updated: 2026-12-29T15:00:09Z
   Vendor: Nikki Glaser Official Store
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0646/2803/1623/files/NGGOODGIRLBABYTEE.png?v=1784836059
   - [XS](https://nikkiglaser.merchmadeeasy.com/products/good-girl-baby-tee?variant=45319990313095)
     Availability: Available
-    Price: $20.26 USD
+    Price: $45.00 USD
   - [S](https://nikkiglaser.merchmadeeasy.com/products/good-girl-baby-tee?variant=45319990345863)
     Availability: Available
-    Price: $20.26 USD
+    Price: $45.00 USD
   - [M](https://nikkiglaser.merchmadeeasy.com/products/good-girl-baby-tee?variant=45319990378631)
     Availability: Available
-    Price: $20.26 USD
+    Price: $45.00 USD
   - [L](https://nikkiglaser.merchmadeeasy.com/products/good-girl-baby-tee?variant=45319990411399)
     Availability: Available
-    Price: $20.26 USD
+    Price: $45.00 USD
   - [XL](https://nikkiglaser.merchmadeeasy.com/products/good-girl-baby-tee?variant=45319990444167)
     Availability: Available
-    Price: $20.26 USD
+    Price: $45.00 USD
 - [Stunning Crewneck](https://nikkiglaser.merchmadeeasy.com/products/stunning-crewneck): The Stunning Tour Crewneck in maroon with front and back print. 90/10 US grown cotton/polyester Size Body Length (in) Chest Width (in) Sleeve Length (in) S 28 21 24 M 29 23 24 L 30 25 24 XL 31 27 24 2XL 32 29 23 1/2
   Updated: 2026-12-17T01:22:34Z
   Vendor: Nikki Glaser Official Store
@@ -559,25 +559,25 @@
 ## Collections
 
 - [SHOP FULL COLLECTION](https://nikkiglaser.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-21T14:23:07Z
+  Updated: 2026-12-29T15:00:10Z
   Total Products: 34
 - [APPAREL](https://nikkiglaser.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-21T14:23:07Z
+  Updated: 2026-12-29T15:00:10Z
   Total Products: 24
 - [ACCESSORIES](https://nikkiglaser.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-21T14:23:05Z
+  Updated: 2026-12-29T15:00:08Z
   Total Products: 14
 - [ALL](https://nikkiglaser.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-21T14:23:07Z
-  Total Products: 39
+  Updated: 2026-12-29T22:08:01Z
+  Total Products: 40
 - [Limited Edition City Tees](https://nikkiglaser.merchmadeeasy.com/collections/city-tees)
-  Updated: 2026-12-18T17:24:34Z
+  Updated: 2026-12-22T12:16:05Z
   Total Products: 5
 - [UPSELL](https://nikkiglaser.merchmadeeasy.com/collections/upsell)
   Updated: 2026-12-16T16:27:01Z
   Total Products: 7
 - [$15 TEES](https://nikkiglaser.merchmadeeasy.com/collections/15-tees)
-  Updated: 2026-12-21T14:23:07Z
+  Updated: 2026-12-29T15:00:10Z
   Total Products: 21
 - [$5 POSTERS](https://nikkiglaser.merchmadeeasy.com/collections/5-posters)
   Updated: 2026-12-16T16:27:01Z
@@ -586,25 +586,25 @@
   Updated: 2026-12-16T16:27:01Z
   Total Products: 5
 - [Tour](https://nikkiglaser.merchmadeeasy.com/collections/tour)
-  Updated: 2026-12-21T14:23:05Z
+  Updated: 2026-12-29T15:00:08Z
   Total Products: 3
 - [THE STUNNING TOUR](https://nikkiglaser.merchmadeeasy.com/collections/the-stunning-tour)
-  Updated: 2026-12-21T14:23:07Z
+  Updated: 2026-12-29T15:00:10Z
   Total Products: 9
 - [Last Chance](https://nikkiglaser.merchmadeeasy.com/collections/last-chance)
   Updated: 2026-12-20T12:14:17Z
   Total Products: 8
 - [$10 Vintage ](https://nikkiglaser.merchmadeeasy.com/collections/10-vintage-)
-  Updated: 2026-12-21T12:13:26Z
+  Updated: 2026-12-22T12:16:05Z
   Total Products: 14
 - [20% Off Select Items](https://nikkiglaser.merchmadeeasy.com/collections/20-off-select-items)
-  Updated: 2026-12-21T12:13:26Z
+  Updated: 2026-12-22T12:16:05Z
   Total Products: 5
 - [STOCKING STUFFERS](https://nikkiglaser.merchmadeeasy.com/collections/stocking-stuffers)
-  Updated: 2026-12-21T14:23:05Z
+  Updated: 2026-12-29T15:00:08Z
   Total Products: 11
 - [$20.26 Merch](https://nikkiglaser.merchmadeeasy.com/collections/20-26-merch)
-  Updated: 2026-12-21T14:23:07Z
+  Updated: 2026-12-29T15:00:10Z
   Total Products: 6
 
 ## Store Pages
