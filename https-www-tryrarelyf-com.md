@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-06-09T11:03:01Z
 - Contact Email: rarelyfllc@gmail.com
-- Updated At: 2026-12-22T01:22:39.548Z
+- Updated At: 2026-12-30T01:13:38.712Z
 
 ## About RareLyf 
 
@@ -42,14 +42,14 @@
 ## Products
 
 - [RareLyf Calm](https://www.tryrarelyf.com/products/calm): 15 ingredients, most from Ayurveda, for everyday stress and deeper sleep. No melatonin. 3 capsules before bed. Third-party tested. 90-day money-back guarantee.
-  Updated: 2026-12-18T18:06:30Z
+  Updated: 2026-12-28T20:59:07Z
   Vendor: RareLyf
   Product Type: Dietary Supplement
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0756/8949/2659/files/RareLyf_Calm_Hero_Stress_Sleep_Support.jpg?v=1797316634
+  Image: https://cdn.shopify.com/s/files/1/0756/8949/2659/files/RareLyf_Calm_Hero_Badges_F2F0EA.jpg?v=1798200101
   Price: $59.99 USD
 - [90 Days Restoration Scratchcard](https://www.tryrarelyf.com/products/90-days-restoration-scratchcard)
-  Updated: 2026-12-17T04:39:49Z
+  Updated: 2026-12-28T20:59:06Z
   Vendor: RareLyf
   Product Type: 
   Availability: Available
@@ -114,24 +114,46 @@
 - [Melatonin or a Melatonin-Free Blend? | RareLyf Calm](https://www.tryrarelyf.com/pages/melatonin-knocks-you-out-it-doesnt-fix-your-sleep): 
   Updated: 2026-12-11T06:45:45Z
 - [Ashwagandha vs RareLyf Calm](https://www.tryrarelyf.com/pages/ashwagandha-vs-calm): Stress and sleep don't have one cause. So one herb was never going to cover it.
-  Updated: 2026-12-11T06:45:45Z
+  Updated: 2026-12-26T09:50:12Z
 - [Thanks for your feedback](https://www.tryrarelyf.com/pages/thanks-for-your-feedback): .rlc{--v:#2d1a4e;--g:#b8960a;--ink:#111;--mu:#5e5a52;--ln:#e4dfd2;--card:#fffdf8;--cr:#f2f0ea;font-family:var(--font-body--family,Poppins),Poppins,...
   Updated: 2026-09-30T06:15:32Z
-- [The Sleep Fix Quiz](https://www.tryrarelyf.com/pages/sleep-quiz): #sfq {--cream: #FAFAF5; --cream-dark: #F2F0EA; --ink: #111111; --grey: #6B6B6B; --line: #E4E0D6; --gold: #B8960A; --gold-light: #D4AE2E; --violet: ...
-  Updated: 2026-10-26T10:16:14Z
-- [10 Reasons to Try RareLyf Calm If You Wake at 3am](https://www.tryrarelyf.com/pages/sleep-past-3am): 
-  Updated: 2026-12-11T06:45:45Z
+- [The Sleep Fix Quiz](https://www.tryrarelyf.com/pages/sleep-quiz): The Sleep Fix · RareLyf
+  Updated: 2026-12-29T16:02:32Z
+- [7 Reasons to Try RareLyf Calm If You Wake at 3am](https://www.tryrarelyf.com/pages/sleep-past-3am): 
+  Updated: 2026-12-29T02:43:22Z
 - [Lab Reports](https://www.tryrarelyf.com/pages/lab-reports)
   Updated: 2026-12-05T09:31:08Z
-- [Tired but Wired at Night? 10 Reasons to Try RareLyf Calm](https://www.tryrarelyf.com/pages/exhausted-but-wide-awake): 
-  Updated: 2026-12-11T06:45:45Z
+- [Tired but Wired at Night? 7 Reasons to Try RareLyf Calm](https://www.tryrarelyf.com/pages/exhausted-but-wide-awake): 
+  Updated: 2026-12-29T02:43:22Z
 - [How RareLyf Calm Works](https://www.tryrarelyf.com/pages/how-calm-works): 
   Updated: 2026-12-11T06:45:45Z
+- [Still waking at 3am on melatonin or magnesium? 5 reasons why](https://www.tryrarelyf.com/pages/3am-on-magnesium-or-melatonin)
+  Updated: 2026-12-25T06:52:25Z
+- [Tried every 3am trick? 5 reasons they don't always work](https://www.tryrarelyf.com/pages/tried-every-3am-trick)
+  Updated: 2026-12-25T06:52:25Z
+- [Is it normal to wake up at 3am? 5 reasons it happens](https://www.tryrarelyf.com/pages/is-waking-at-3am-normal)
+  Updated: 2026-12-25T06:52:25Z
+- [Melatonin helps you fall asleep. 5 reasons to switch anyway](https://www.tryrarelyf.com/pages/tired-but-wired-on-supplements)
+  Updated: 2026-12-25T06:52:25Z
+- [Too stressed to sleep? It may be why you're snapping, too](https://www.tryrarelyf.com/pages/too-stressed-to-sleep)
+  Updated: 2026-12-24T08:24:41Z
+- [Sleep Support Without Melatonin: One Bottle Instead of Five](https://www.tryrarelyf.com/pages/one-bottle-instead-of-five)
+  Updated: 2026-12-24T08:24:42Z
+- [You fall asleep fine. So why are you up at 3am?](https://www.tryrarelyf.com/pages/why-you-wake-up-at-3am)
+  Updated: 2026-12-24T08:24:41Z
+- [Tired but not sleepy? Why you're wide awake at bedtime](https://www.tryrarelyf.com/pages/tired-but-not-sleepy)
+  Updated: 2026-12-24T08:24:41Z
+- [5 sleep supplements compared: the pros and cons of each](https://www.tryrarelyf.com/pages/sleep-supplements-compared)
+  Updated: 2026-12-25T06:52:25Z
+- [Does cortisol wake you up at 3am? What sleep studies say](https://www.tryrarelyf.com/pages/cortisol-and-sleep)
+  Updated: 2026-12-25T06:40:25Z
+- [Cortisol & Stress Supplement | RareLyf Calm](https://www.tryrarelyf.com/pages/cortisol-supplements): 
+  Updated: 2026-12-28T18:33:21Z
 
 ## Policies
 
 - [Privacy Policy](https://www.tryrarelyf.com/policies/privacy-policy)
-  Updated: 2026-12-14T11:34:35Z
+  Updated: 2026-12-29T17:05:45Z
 - [Shipping Policy](https://www.tryrarelyf.com/policies/shipping-policy)
   Updated: 2026-12-16T06:50:18Z
 - [Refund Policy](https://www.tryrarelyf.com/policies/refund-policy)
