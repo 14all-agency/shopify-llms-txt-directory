@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-08-16T09:01:37Z
 - Contact Email: showerheadsco@gmail.com
-- Updated At: 2026-12-22T01:31:38.089Z
+- Updated At: 2026-12-30T01:12:32.247Z
 
 Shower Heads Co. is a US-based online store specializing in filtered 
 showerheads and the replacement filter cartridges that fit them.
@@ -28,7 +28,7 @@ Shipping within the United States. Free shipping on all US orders.
 ## Products
 
 - [Filtered Handheld Showerhead for Hard Water — 10 Modes](https://www.showerheadsco.com/products/filtered-handheld-showerhead-for-hard-water-10-spray-modes-chrome): Filtered handheld showerhead for hard water with 10 spray modes, 59-inch stainless steel hose, adjustable bracket, chrome finish, and air-induction design.
-  Updated: 2026-12-16T21:05:32Z
+  Updated: 2026-12-22T20:06:58Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -496,13 +496,13 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/dfc82797214c78edf636ac760906486a_c9926f5c-a1dd-4c01-b645-848a9ae5aec8.jpg?v=1786893205
     Price: $46.56 USD
 - [MakeFit Shower Filter Replacement Cartridge – 1 Pack](https://www.showerheadsco.com/products/makefit-shower-filter-replacement-cartridge-1-pack): Replace compatible MakeFit handheld showerhead filters with this multi-stage cartridge featuring KDF-55, calcium sulfite, vitamin C, and mineral media.
-  Updated: 2026-12-22T00:09:17Z
+  Updated: 2026-12-23T16:12:06Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/ce0159790ffa327e3f2417f02bcf13bc.jpg?v=1786893203
   - [1 Pack](https://www.showerheadsco.com/products/makefit-shower-filter-replacement-cartridge-1-pack?variant=48156385968293)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/ce0159790ffa327e3f2417f02bcf13bc.jpg?v=1786893203
     Price: $144.62 USD
   - [1-Pack](https://www.showerheadsco.com/products/makefit-shower-filter-replacement-cartridge-1-pack?variant=48156386001061)
@@ -528,7 +528,7 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/167914da09d05f7c5160d54ead980b5c_de91d8c9-5d0f-4cc0-87f3-e4e1212f37d7.jpg?v=1786893204
     Price: $36.79 USD
 - [Magichome Shower Filter Replacement Cartridges – 2 Pack](https://www.showerheadsco.com/products/magichome-shower-filter-replacement-cartridges): Replace compatible Magichome handheld shower filters with this 2-pack featuring 20-layer filtration with KDF, maifan stone, and vitamin C media.
-  Updated: 2026-12-21T15:31:07Z
+  Updated: 2026-12-27T08:46:06Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -538,11 +538,11 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/3adaebae7401b3b74f78f0f2d1a9b139.jpg?v=1786893204
     Price: $26.27 USD
   - [White 4Pack](https://www.showerheadsco.com/products/magichome-shower-filter-replacement-cartridges?variant=48156386361509)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/00d01afa8df93b1d41bfae6b23c301bc.jpg?v=1786893204
     Price: $43.28 USD
 - [Cobbe CF1101 Shower Filter Replacement Cartridges – 2 Pack](https://www.showerheadsco.com/products/cobbe-cf1101-shower-filter-replacement): Replace compatible Cobbe handheld showerhead filters with this 2-pack of CF1101 cartridges designed to reduce chlorine and impurities from shower water.
-  Updated: 2026-12-22T00:03:01Z
+  Updated: 2026-12-22T23:38:21Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -568,7 +568,7 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/f2cf4cae748b8951c92a585aac924f1c.jpg?v=1786893208
     Price: $58.03 USD
   - [Cobbe Max / 2 Pcs](https://www.showerheadsco.com/products/cobbe-cf1101-shower-filter-replacement?variant=48156386558117)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/9025422f8cdc501ea58d19610daf4be3.jpg?v=1786893207
     Price: $40.71 USD
   - [Standard / 4 Pcs](https://www.showerheadsco.com/products/cobbe-cf1101-shower-filter-replacement?variant=48156386590885)
@@ -598,14 +598,14 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/3d921991c303247b8b09b57f27643a05.jpg?v=1786893206
     Price: $46.17 USD
 - [ZYNAFLO 15-Stage Shower Filter Cartridges – 2 Pack](https://www.showerheadsco.com/products/zynaflo-shower-filter-replacement-cartridges): Replace compatible shower filters with this 2-pack of ZYNAFLO 15-stage cartridges featuring KDF-55, calcium sulphite, coconut carbon, and mineral media.
-  Updated: 2026-12-16T21:05:39Z
+  Updated: 2026-12-24T20:02:19Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/03fdb85aa865f92974d96daa839b357a.jpg?v=1786893205
   Price: $27.66 USD
 - [MakeFit Shower Filter Replacement Cartridge – 1 Pack](https://www.showerheadsco.com/products/makefit-shower-filter-replacement-cartridge): Replace your MakeFit filtered showerhead cartridge with a multi-stage filter designed to reduce chlorine, fluoride, heavy metals, and other contaminants.
-  Updated: 2026-12-22T00:09:16Z
+  Updated: 2026-12-23T04:56:46Z
   Vendor: Shower Heads Co.
   Product Type: 
   Availability: Available
@@ -615,7 +615,7 @@ Shipping within the United States. Free shipping on all US orders.
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/974acaf5333c64c291252256bed27c3a_7e64bb5a-a5fa-4dc5-a4b9-d413788bafe4.jpg?v=1786893207
     Price: $29.16 USD
   - [1 Pack](https://www.showerheadsco.com/products/makefit-shower-filter-replacement-cartridge?variant=48156386820261)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0780/0641/9621/files/ce0159790ffa327e3f2417f02bcf13bc_38cf2a76-3897-47f6-a9f0-8d76fca001a2.jpg?v=1786893207
     Price: $144.62 USD
   - [2-Pack](https://www.showerheadsco.com/products/makefit-shower-filter-replacement-cartridge?variant=48156386853029)
@@ -683,7 +683,7 @@ Shipping within the United States. Free shipping on all US orders.
   Updated: 2026-12-16T21:03:07Z
   Total Products: 10
 - [Replacement Filter Cartridge](https://www.showerheadsco.com/collections/replacement-filter-cartridge)
-  Updated: 2026-12-17T05:46:29Z
+  Updated: 2026-12-24T20:02:20Z
   Total Products: 18
 
 ## Store Pages
