@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2025-04-21T12:46:29Z
 - Contact Email: annienellcreations@gmail.com
-- Updated At: 2026-12-22T00:43:18.649Z
+- Updated At: 2026-12-30T00:37:25.604Z
 
 ## Products
 
@@ -109,7 +109,7 @@
   Image: https://cdn.shopify.com/s/files/1/0946/2061/4985/files/gel-thermo-amincissant-nellcreations-soin-corps-bouteille-cylindrique-450.webp?v=1780331137
   Price: 35,00 € EUR
 - [Bouquet parfumé nuage de coton diffuseur fleur](https://www.nellcreations.com/products/bouquet-parfume-nuage-de-coton): Ce diffuseur de parfum Nellcréations imprègne des tiges de rotin pour libérer une senteur de fleur de coton. Ce flacon assure une diffusion constante et durable.
-  Updated: 2026-12-20T14:57:26Z
+  Updated: 2026-12-22T15:25:13Z
   Vendor: Nellcréations
   Product Type: Diffuseur de parfum
   Availability: Available
@@ -188,7 +188,7 @@
   Updated: 2026-12-17T12:52:19Z
   Total Products: 16
 - [Nellcréations - Gamme ambiance](https://www.nellcreations.com/collections/nellcreations-gamme-ambiance): La collection ambiance Nellcréations propose des bouquets parfumés, bougies et parfums pour la maison au parfum nuage de coton pour créer une atmosphère douce.
-  Updated: 2026-12-17T02:39:04Z
+  Updated: 2026-12-22T12:28:57Z
   Total Products: 3
 - [Nellcréations - Gamme minceur et corps](https://www.nellcreations.com/collections/nellcreations-gamme-minceur-et-corps): La collection Nellcréations propose un draineur au thé pêche, un lait à la fleur de coton, des gels amincissants et un pack minceur pour le soin du corps complet.
   Updated: 2026-12-17T02:39:04Z
@@ -197,13 +197,13 @@
   Updated: 2026-12-17T02:39:04Z
   Total Products: 4
 - [Nellcréations](https://www.nellcreations.com/collections/nellcreations): Nellcréations propose une gamme de soins incluant lait hydratant, gels amincissants et packs minceur ainsi que des bougies et parfums d'ambiance au nuage de coton.
-  Updated: 2026-12-17T02:39:04Z
+  Updated: 2026-12-22T12:28:57Z
   Total Products: 8
 - [Meilleurs ventes](https://www.nellcreations.com/collections/meilleurs-ventes): La collection Meilleurs ventes de Nellcréations propose des soins Avril comme le gel nettoyant et des produits exclusifs tels que le draineur ou le gel fermeté.
   Updated: 2026-12-17T12:52:19Z
   Total Products: 13
 - [New! Shopify performance sharing is now turned on](https://www.nellcreations.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-12-17T12:52:19Z
+  Updated: 2026-12-22T12:28:57Z
   Total Products: 40
 
 ## Blogs
@@ -277,11 +277,11 @@
 ## Policies
 
 - [Privacy Policy](https://www.nellcreations.com/policies/privacy-policy)
-  Updated: 2026-12-15T18:58:26Z
+  Updated: 2026-12-28T02:30:48Z
 - [Shipping Policy](https://www.nellcreations.com/policies/shipping-policy)
   Updated: 2026-12-09T16:10:50Z
 - [Refund Policy](https://www.nellcreations.com/policies/refund-policy)
-  Updated: 2026-12-09T16:12:56Z
+  Updated: 2026-12-28T02:31:49Z
 - [Terms of Service](https://www.nellcreations.com/policies/terms-of-service)
   Updated: 2025-06-22T14:08:31Z
 - [Contact Information](https://www.nellcreations.com/policies/contact-information)
