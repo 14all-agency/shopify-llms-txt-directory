@@ -6,19 +6,19 @@
 - Timezone: America/Chicago
 - Created At: 2025-05-29T17:02:00Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-23T01:12:42.116Z
+- Updated At: 2026-12-30T01:14:51.225Z
 
 ## Products
 
 - [Enlisted Vinyl](https://craigmorgan.merchmadeeasy.com/products/enlisted-ep-vinyl): Enlisted EP on green vinyl This six-track release offers new takes on four of his biggest hits along with two new tracks and includes appearances by an all-star group of performers including Trace Adkins, Luke Combs, Gary LeVox, Jelly Roll, Blake Shelton, and Lainey Wilson. Tracklist:1. Raise The Bar (Craig Morgan & Luke Combs)2. Almost Home (Craig Morgan & Jelly Roll)3. Redneck Yacht Club (Craig Morgan & Blake Shelton)4. That’s What I Love About Sunday (Craig Morgan & Gary LeVox)5. International Harvester (Craig Morgan & Lainey Wilson)6. That Ain’t Gonna Be Me (Craig Morgan & Trace Adkins)
-  Updated: 2026-12-17T08:47:31Z
+  Updated: 2026-12-29T15:27:23Z
   Vendor: Craig Morgan
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/6935/5228/files/CMENLISTEDVINYL.png?v=1749673205
   Price: $24.99 USD
 - [God Family Country Koozie](https://craigmorgan.merchmadeeasy.com/products/god-family-country-koozie): GOD • FAMILY • COUNTRY Koozies comes in 2 colors: black and grey
-  Updated: 2026-12-17T08:47:31Z
+  Updated: 2026-12-24T01:59:36Z
   Vendor: Craig Morgan
   Product Type: Koozie
   Availability: Available
@@ -119,14 +119,14 @@
     Availability: Available
     Price: $35.00 USD
 - [Enlisted Vinyl (SIGNED)](https://craigmorgan.merchmadeeasy.com/products/enlisted-vinyl-signed): SIGNED Enlisted EP on green vinyl This six-track release offers new takes on four of his biggest hits along with two new tracks and includes appearances by an all-star group of performers including Trace Adkins, Luke Combs, Gary LeVox, Jelly Roll, Blake Shelton, and Lainey Wilson. Tracklist:1. Raise The Bar (Craig Morgan & Luke Combs)2. Almost Home (Craig Morgan & Jelly Roll)3. Redneck Yacht Club (Craig Morgan & Blake Shelton)4. That’s What I Love About Sunday (Craig Morgan & Gary LeVox)5. International Harvester (Craig Morgan & Lainey Wilson)6. That Ain’t Gonna Be Me (Craig Morgan & Trace Adkins)
-  Updated: 2026-12-17T08:47:33Z
+  Updated: 2026-12-29T15:27:20Z
   Vendor: Craig Morgan
   Product Type: Vinyl
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/6935/5228/files/CMENLISTEDSIGNEDVINYL.png?v=1751386925
   Price: $34.99 USD
 - [Redneck Yacht Club Tee](https://craigmorgan.merchmadeeasy.com/products/redneck-yacht-club-tee): Redneck Yacht Club Tee in "natural" with front and back print.
-  Updated: 2026-12-17T08:47:33Z
+  Updated: 2026-12-25T00:31:55Z
   Vendor: Craig Morgan
   Product Type: T-Shirt
   Availability: Available
@@ -147,35 +147,35 @@
     Availability: Not Available
     Price: $35.00 USD
 - [Redneck Yacht Club Hat](https://craigmorgan.merchmadeeasy.com/products/redneck-yacht-club-hat): Craig Morgan Redneck Yacht Club Trucker Hat Foam/Mesh, 5 Panel, High Profile 100% Polyester
-  Updated: 2026-12-17T08:47:36Z
+  Updated: 2026-12-24T01:59:44Z
   Vendor: Craig Morgan
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/6935/5228/files/CMRYCHAT.png?v=1753805249
   Price: $30.00 USD
 - [Redneck Yacht Club Member Koozie](https://craigmorgan.merchmadeeasy.com/products/redneck-yacht-club-member-koozie): MEMBER OF THE REDNECK YACHT CLUB
-  Updated: 2026-12-22T18:08:31Z
+  Updated: 2026-12-24T01:59:39Z
   Vendor: Craig Morgan
   Product Type: Koozie
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/6935/5228/files/CMRYCKOOZIE.png?v=1753805537
   Price: $5.00 USD
 - [God, Family, Country - Paperback (SIGNED)](https://craigmorgan.merchmadeeasy.com/products/god-family-country-paperback-signed): Craig Morgan's memoir, God, Family, Country on paperback. Autographed on the inside cover. Hunting down bad guys in the jungles of Panama, working with the CIA, rescuing children from prostitution rings—these aren’t scenes out of an action movie; they’re the real-life exploits of Country Music star Craig Morgan. Even the most devoted fans don’t know all there is to know about the singer and dedicated family man. Now they can go directly to the source, as Craig tells all in his new memoir written with American Sniper co-author Jim DeFelice. God, Family, Country details the many facets of Craig's life. An on-stage appearance with his father’s band at age ten may have planted the seeds for life as a country star, but first he trained as a paratrooper in the army. With a range of combat experience and swift advancement through the ranks, he was on his way to the highest enlisted ranks in the army. Then came a momentous decision: he left the active military to pursue music. With unwavering support from his wife and a pack of part-time jobs, Craig toughed out the lean years and achieved his first big success with the poignant ballad “Almost Home.” Other hits soon followed, from party songs like “Redneck Yacht Club” to the soul-rending “The Father, My Son, and the Holy Ghost.” Born from the anguish of his son Jerry’s passing, the song’s tribute has consoled and inspired millions across the world. Duty to country has been a constant throughout his life and globe-spanning career. In 2006, as “That’s What I Love about Sunday” topped country radio charts, Craig was riding in a convoy of Humvees in Iraq. An avid outdoorsman, a former sheriff’s deputy who’s still a member of the auxiliary, and always a husband and father first, Craig Morgan will inspire you with his life lived by the deepest values: God, family, country.
-  Updated: 2026-12-17T08:47:37Z
+  Updated: 2026-12-29T15:27:23Z
   Vendor: Craig Morgan
   Product Type: Book
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/6935/5228/files/CMMEMOIR.png?v=1760458982
   Price: $24.99 USD
 - [Floating Keychain](https://craigmorgan.merchmadeeasy.com/products/floating-keychain): Redneck Yacht Club Floating Keychain in red.
-  Updated: 2026-12-17T08:47:38Z
+  Updated: 2026-12-24T02:01:10Z
   Vendor: Craig Morgan
   Product Type: Keychain
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/6935/5228/files/CMFLOATKEYCHAIN.png?v=1761768690
   Price: $10.00 USD
 - [Logo Hat - Two Tone](https://craigmorgan.merchmadeeasy.com/products/logo-hat-two-tone): Craig Morgan Two Tone Logo Hat in Dark Green / Natural.
-  Updated: 2026-12-17T08:47:38Z
+  Updated: 2026-12-24T01:59:48Z
   Vendor: Craig Morgan
   Product Type: Hat
   Availability: Available
@@ -240,32 +240,46 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0762/6935/5228/files/CMVIP-4.png?v=1751487894
   Price: $99.99 USD
+- [Craig Morgan VIP 6/18 – Winthrop, IA](https://craigmorgan.merchmadeeasy.com/products/craig-morgan-vip-6-18-winthrop-ia): 📍 Winthrop C&C Club Venue One (1) Pre-Show M&G and Photo Opportunity with Craig Morgan Must be purchased before 11:59PM the day before the show.
+  Updated: 2026-12-27T19:58:41Z
+  Vendor: Craig Morgan
+  Product Type: VIP
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0762/6935/5228/files/CMVIP-4.png?v=1751487894
+  Price: $99.99 USD
+- [Craig Morgan VIP 3/19 – Ivins, UT](https://craigmorgan.merchmadeeasy.com/products/craig-morgan-vip-3-19-ivins-ut): 📍 Tuacahn Amphitheatre One (1) Pre-Show M&G and Photo Opportunity with Craig Morgan Must be purchased before 11:59PM the day before the show.
+  Updated: 2026-12-27T19:58:42Z
+  Vendor: Craig Morgan
+  Product Type: VIP
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0762/6935/5228/files/CMVIP-4.png?v=1751487894
+  Price: $99.99 USD
 
 ## Collections
 
 - [Home page](https://craigmorgan.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-22T12:22:12Z
+  Updated: 2026-12-23T12:25:41Z
   Total Products: 35
 - [Apparel](https://craigmorgan.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-16T17:08:39Z
+  Updated: 2026-12-23T12:25:41Z
   Total Products: 19
 - [Accessories](https://craigmorgan.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-22T12:22:12Z
+  Updated: 2026-12-23T12:25:41Z
   Total Products: 9
 - [All](https://craigmorgan.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-22T12:22:12Z
+  Updated: 2026-12-23T12:25:41Z
   Total Products: 20
 - [Music](https://craigmorgan.merchmadeeasy.com/collections/music)
   Updated: 2026-12-17T12:18:43Z
   Total Products: 9
 - [VIP TICKETS](https://craigmorgan.merchmadeeasy.com/collections/vip)
-  Updated: 2026-12-22T12:22:12Z
+  Updated: 2026-12-27T19:58:43Z
   Total Products: 63
 - [Upsell](https://craigmorgan.merchmadeeasy.com/collections/upsell)
-  Updated: 2026-12-22T12:22:12Z
+  Updated: 2026-12-23T12:25:41Z
   Total Products: 9
 - [LABOR DAY ](https://craigmorgan.merchmadeeasy.com/collections/labor-day-)
-  Updated: 2026-12-22T12:22:12Z
+  Updated: 2026-12-23T12:25:41Z
   Total Products: 19
 - [$20 Tees](https://craigmorgan.merchmadeeasy.com/collections/20-tees)
   Updated: 2026-12-16T17:08:39Z
@@ -274,16 +288,16 @@
   Updated: 2026-12-16T17:08:39Z
   Total Products: 3
 - [Spring Break Markdowns](https://craigmorgan.merchmadeeasy.com/collections/spring-break-markdowns)
-  Updated: 2026-12-22T12:22:12Z
+  Updated: 2026-12-23T12:25:41Z
   Total Products: 10
 - [BUY ONE, GET ONE FOR $2.50](https://craigmorgan.merchmadeeasy.com/collections/buy-one-get-one-for-2-50)
-  Updated: 2026-12-16T17:08:40Z
+  Updated: 2026-12-23T12:25:41Z
   Total Products: 7
 - [My Country](https://craigmorgan.merchmadeeasy.com/collections/my-country)
   Updated: 2026-12-16T17:08:40Z
   Total Products: 2
 - [40% Off](https://craigmorgan.merchmadeeasy.com/collections/40-off)
-  Updated: 2026-12-22T12:22:12Z
+  Updated: 2026-12-23T12:25:41Z
   Total Products: 12
 
 ## Store Pages
