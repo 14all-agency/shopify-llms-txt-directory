@@ -6,68 +6,68 @@
 - Timezone: Europe/Berlin
 - Created At: 2026-12-08T16:28:30Z
 - Contact Email: claualis230@gmail.com
-- Updated At: 2026-12-22T15:19:48.660Z
+- Updated At: 2026-12-30T01:22:00.661Z
 
 ## Products
 
 - [CLAUALIS Digital Marketing Course — Turn Clicks Into Customers — 99 €](https://claualismarketung.myshopify.com/products/claualis-digital-marketing-course): 123-page digital marketing course: 10 modules, 28 masterclasses, 50 hooks, 8 scripts, 25 AI prompts, 30 and 90-day plans. 99 EUR, instant PDF download.
-  Updated: 2026-12-22T10:44:44Z
+  Updated: 2026-12-27T11:41:15Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Course
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/01-course-en-99.jpg?v=1797368148
   Price: €99.00 EUR
 - [CLAUALIS First Lesson — Digital Marketing Course, 15 Pages, 1.99 €](https://claualismarketung.myshopify.com/products/free-first-lesson): 15-page first lesson for 1.99 €: profile that sells, -video formula, first digital product, price ladder, DM funnel and 7-day starter plan. No income.
-  Updated: 2026-12-18T19:53:55Z
+  Updated: 2026-12-27T19:37:39Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Course
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/14-first-lesson-1-99.jpg?v=1797511277
   Price: €1.99 EUR
 - [CLAUALIS AI Hooks & Prompts — 30 pages, 100 hooks, 50 prompts](https://claualismarketung.myshopify.com/products/claualis-ai-hooks-prompts-starter-pack): 30-page pack with exactly 100 hooks in 10 categories and 50 AI prompts, 6 simulated worked examples, 7-day content system and worksheets. Price: 29.80 EUR.
-  Updated: 2026-12-18T19:42:04Z
+  Updated: 2026-12-27T08:27:19Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Course
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/11-ai-hooks-prompts-149lei.jpg?v=1797368987
   Price: €29.80 EUR
 - [CLAUALIS AI for Beginners — Start With AI Today — 29.80 €](https://claualismarketung.myshopify.com/products/claualis-ai-for-beginners): 31-page beginner AI guide: prompting formula, 30 reusable prompts, content workflow, product pages, DMs, safety and a 14-day plan. 29.80 EUR.
-  Updated: 2026-12-22T10:44:46Z
+  Updated: 2026-12-27T08:27:20Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Course
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/12-ai-beginners-149lei.jpg?v=1797369077
   Price: €29.80 EUR
 - [CLAUALIS Shopify & Dropshipping for Beginners — 36 pages](https://claualismarketung.myshopify.com/products/claualis-shopify-dropshipping-beginners): 36-page dropshipping guide: niche, product scorecard, suppliers, samples, margin maths, Shopify setup, EU shipping/returns, ads stop rule and 21-day launch.
-  Updated: 2026-12-18T19:42:10Z
+  Updated: 2026-12-27T08:27:21Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Course
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/13-shopify-dropshipping-199lei.jpg?v=1797369163
   Price: €39.80 EUR
 - [CLAUALIS Luxury Travel Business Guide — 14.99 €](https://claualismarketung.myshopify.com/products/claualis-luxury-travel-business-guide): 85-page Luxury Travel Business Guide: brand, content, UGC, hotel pitching, media kit, package examples and a 30-day plan. 14.99 EUR. No income guarantee.
-  Updated: 2026-12-22T10:44:47Z
+  Updated: 2026-12-27T08:27:22Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Guide
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/07-travel-guide-14-99.jpg?v=1797368681
   Price: €14.99 EUR
 - [CLAUALIS Cherub Luxury Bag — Limited Edition, 349 €](https://claualismarketung.myshopify.com/products/claualis-cherub-luxury-bag): Limited-edition CLAUALIS Cherub Luxury Bag, 349 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront. Order now and OWN THE ROOM.
-  Updated: 2026-12-22T10:46:04Z
+  Updated: 2026-12-27T08:27:23Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/media-generation-claualis-cherub-luxury-bag-0-bbb86728-ff15-4761-90d6-1d21659d0dba.webp?v=1797027405
   Price: €349.00 EUR
 - [CLAUALIS Cherub Wing Luxury Bag — Limited Edition, 279 €](https://claualismarketung.myshopify.com/products/claualis-cherub-wing-bag-collection): Limited-edition CLAUALIS Cherub Wing Luxury Bag with wing design, 279 €. Pre-order, delivery 4–6 weeks, 100% upfront. Order now.
-  Updated: 2026-12-22T10:46:02Z
+  Updated: 2026-12-27T08:27:24Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/media-generation-claualis-cherub-wing-bag-0-0b768d10-c471-4bb8-9e6d-71b58e541a6d.webp?v=1797027409
   Price: €279.00 EUR
 - [CLAUALIS Long Pink Winter Coat with Fur Collar — 2,199 €](https://claualismarketung.myshopify.com/products/claualis-luxury-winter-coat-pink-fur): Long pink CLAUALIS luxury winter coat with fur collar, belt and gold crown detail, sizes S–XL, 2,199 €. Pre-order, delivery 4–6 weeks.
-  Updated: 2026-12-18T19:24:43Z
+  Updated: 2026-12-27T08:27:25Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -85,7 +85,7 @@
     Availability: Available
     Price: €2,199.00 EUR
 - [CLAUALIS Pink Luxury Winter Boots — Crystals & Pearl Heel, 1,399 €](https://claualismarketung.myshopify.com/products/claualis-luxury-winter-boots-pink): Pink CLAUALIS luxury winter boots with crystals, gold details and pearl heel, sizes 37–40, 1,399 €. Pre-order, delivery 4–6 weeks.
-  Updated: 2026-12-18T19:24:40Z
+  Updated: 2026-12-27T08:27:26Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -102,8 +102,8 @@
   - [40](https://claualismarketung.myshopify.com/products/claualis-luxury-winter-boots-pink?variant=68529036001671)
     Availability: Available
     Price: €1,399.00 EUR
-- [CLAUALIS Long Pink Luxury Evening Dress — 1,299 €](https://claualismarketung.myshopify.com/products/claualis-pink-luxury-dress-1299): CLAUALIS Long Pink Luxury Evening Dress, sizes S–XL, 1,299 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
-  Updated: 2026-12-19T21:10:40Z
+- [CLAUALIS Long Pink Luxury Evening Dress — 1,299 € | CLAUALIS](https://claualismarketung.myshopify.com/products/claualis-pink-luxury-dress-1299): CLAUALIS Long Pink Luxury Evening Dress, sizes S–XL, 1,299 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
+  Updated: 2026-12-27T08:27:27Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -120,8 +120,8 @@
   - [XL](https://claualismarketung.myshopify.com/products/claualis-pink-luxury-dress-1299?variant=68529970610567)
     Availability: Available
     Price: €1,299.00 EUR
-- [CLAUALIS Light Pink Knee Luxury Dress — 999 €](https://claualismarketung.myshopify.com/products/claualis-light-pink-knee-luxury-dress-1299): CLAUALIS Light Pink Knee-Length Luxury Dress, sizes S–XL, 999 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
-  Updated: 2026-12-19T21:10:40Z
+- [CLAUALIS Light Pink Knee Luxury Dress — 999 € | CLAUALIS](https://claualismarketung.myshopify.com/products/claualis-light-pink-knee-luxury-dress-1299): CLAUALIS Light Pink Knee-Length Luxury Dress, sizes S–XL, 999 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
+  Updated: 2026-12-27T08:27:28Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -138,8 +138,8 @@
   - [XL](https://claualismarketung.myshopify.com/products/claualis-light-pink-knee-luxury-dress-1299?variant=68532441153927)
     Availability: Available
     Price: €999.00 EUR
-- [CLAUALIS Dusty Pink Knee Luxury Dress — 1,299 €](https://claualismarketung.myshopify.com/products/claualis-dusty-pink-knee-luxury-dress-1299): CLAUALIS Dusty Pink Knee-Length Luxury Dress, sizes S–XL, 1,299 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
-  Updated: 2026-12-19T21:10:39Z
+- [CLAUALIS Dusty Pink Knee Luxury Dress — 1,299 € | CLAUALIS](https://claualismarketung.myshopify.com/products/claualis-dusty-pink-knee-luxury-dress-1299): CLAUALIS Dusty Pink Knee-Length Luxury Dress, sizes S–XL, 1,299 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
+  Updated: 2026-12-27T08:27:29Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -156,8 +156,8 @@
   - [XL](https://claualismarketung.myshopify.com/products/claualis-dusty-pink-knee-luxury-dress-1299?variant=68532441317767)
     Availability: Available
     Price: €1,299.00 EUR
-- [CLAUALIS Magenta Knee Luxury Dress — 1,299 €](https://claualismarketung.myshopify.com/products/claualis-magenta-knee-luxury-dress-1299): CLAUALIS Magenta Knee-Length Luxury Dress, sizes S–XL, 1,299 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
-  Updated: 2026-12-19T21:10:40Z
+- [CLAUALIS Magenta Knee Luxury Dress — 1,299 € | CLAUALIS](https://claualismarketung.myshopify.com/products/claualis-magenta-knee-luxury-dress-1299): CLAUALIS Magenta Knee-Length Luxury Dress, sizes S–XL, 1,299 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
+  Updated: 2026-12-27T08:27:30Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -174,8 +174,8 @@
   - [XL](https://claualismarketung.myshopify.com/products/claualis-magenta-knee-luxury-dress-1299?variant=68532441448839)
     Availability: Available
     Price: €1,299.00 EUR
-- [CLAUALIS Exclusive Pink Leather Winter Coat — 4,999 €](https://claualismarketung.myshopify.com/products/claualis-exclusive-leather-winter-coat-4999): CLAUALIS Exclusive Pink Leather Winter Coat, sizes S–L, 4,999 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
-  Updated: 2026-12-19T21:10:39Z
+- [CLAUALIS Exclusive Pink Leather Winter Coat — 4,999 € | CLAUALIS](https://claualismarketung.myshopify.com/products/claualis-exclusive-leather-winter-coat-4999): CLAUALIS Exclusive Pink Leather Winter Coat, sizes S–L, 4,999 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
+  Updated: 2026-12-27T08:27:31Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -190,10 +190,11 @@
     Availability: Available
     Price: €4,999.00 EUR
 - [CLAUALIS Hair Couture Clip-In Extensions — 150g/220g, from 399 €](https://claualismarketung.myshopify.com/products/claualis-natural-premium-luxury-hair-clip-in): Real human hair clip-in extensions by CLAUALIS Hair Couture, dark black, 150g 399 € / 220g 699 €. Pre-order, delivery 4–6 weeks, 100% upfront.
-  Updated: 2026-12-18T19:24:35Z
+  Updated: 2026-12-28T10:18:05Z
   Vendor: CLAUALIS HAIR COUTURE
   Product Type: Hair Extensions
   Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/claualis-natural-premium-clip-in-front.webp?v=1798409881
   - [150g](https://claualismarketung.myshopify.com/products/claualis-natural-premium-luxury-hair-clip-in?variant=68536731337095)
     Availability: Available
     Price: €399.00 EUR
@@ -201,7 +202,7 @@
     Availability: Available
     Price: €699.00 EUR
 - [CLAUALIS Pink Luxury Coat — Fur Collar, Crystals, 2,499 €](https://claualismarketung.myshopify.com/products/claualis-luxury-coat-2499): Pink CLAUALIS luxury coat with plush fur collar, crystals, gold crown logo and belt, sizes S–XL, 2,499 €. Pre-order, delivery 4–6 weeks.
-  Updated: 2026-12-18T19:24:36Z
+  Updated: 2026-12-27T08:27:33Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -219,14 +220,14 @@
     Availability: Available
     Price: €2,499.00 EUR
 - [CLAUALIS Pink Luxury Bag — Gold Crown & Fur Handle, 1,299 €](https://claualismarketung.myshopify.com/products/claualis-pink-luxury-bag-1299): Big pink CLAUALIS luxury bag with gold crown logo and pink fur handle, 1,299 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
-  Updated: 2026-12-18T19:24:38Z
+  Updated: 2026-12-27T08:27:34Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/bag-1.jpg?v=1797163141
   Price: €1,299.00 EUR
-- [CLAUALIS Pink Quilted Luxury Fur Coat — 1,499 €](https://claualismarketung.myshopify.com/products/claualis-pink-quilted-fur-coat-1499): CLAUALIS Pink Quilted Luxury Fur Coat, sizes S–XL, 1,499 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
-  Updated: 2026-12-19T21:10:40Z
+- [CLAUALIS Pink Quilted Luxury Fur Coat — 1,499 € | CLAUALIS](https://claualismarketung.myshopify.com/products/claualis-pink-quilted-fur-coat-1499): CLAUALIS Pink Quilted Luxury Fur Coat, sizes S–XL, 1,499 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront.
+  Updated: 2026-12-27T08:27:35Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -244,35 +245,35 @@
     Availability: Available
     Price: €1,499.00 EUR
 - [CLAUALIS Pink Luxury Bag Reel Edition — 1,299 €](https://claualismarketung.myshopify.com/products/claualis-pink-bag-reel-1299): CLAUALIS Pink Luxury Bag Reel Edition signature design, 1,299 €. Pre-order, made to order, delivery 4–6 weeks, 100% upfront. Order now.
-  Updated: 2026-12-18T19:24:38Z
+  Updated: 2026-12-27T08:27:36Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/claualis-pink-bag-alone.webp?v=1797176884
   Price: €1,299.00 EUR
 - [CLAUALIS Luxury Content Template Pack — Premium Edition — 29 €](https://claualismarketung.myshopify.com/products/claualis-luxury-content-template-pack-premium-edition): 35-page pack with 92 copy-ready templates: 20 captions, 20 hooks, 12 reel scripts, 10 story sequences, 12 DM scripts, 8 emails and 10 more. 29 EUR.
-  Updated: 2026-12-22T10:44:58Z
+  Updated: 2026-12-27T08:27:37Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/10-template-pack-29.jpg?v=1797368911
   Price: €29.00 EUR
 - [CLAUALIS Hotel UGC Pitch Kit — 37 €](https://claualismarketung.myshopify.com/products/claualis-hotel-ugc-pitch-kit): 34-page Hotel UGC Pitch Kit: 7 pitch emails, DM scripts, follow-ups, rate card, shot lists, contracts checklist and a 30-day plan. 37 EUR.
-  Updated: 2026-12-22T10:45:00Z
+  Updated: 2026-12-27T08:27:38Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/08-hotel-ugc-37.jpg?v=1797368767
   Price: €37.00 EUR
 - [CLAUALIS Luxury Media Kit Template — 19 €](https://claualismarketung.myshopify.com/products/claualis-luxury-media-kit-template): 23-page luxury media kit template: fill-in one-pager, hotel, fashion, yacht and real-estate versions, rate card, pitch email. 19 EUR, instant download.
-  Updated: 2026-12-22T10:45:02Z
+  Updated: 2026-12-27T08:27:39Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/09-media-kit-19.jpg?v=1797368838
   Price: €19.00 EUR
 - [CLAUALIS Short Pink Luxury Fur Coat — Gold Lettering, 1,999 €](https://claualismarketung.myshopify.com/products/claualis-short-luxury-fur-coat-pink-1999): Short pink CLAUALIS luxury fur coat with gold lettering and plush collar, sizes S–XL, 1,999 €. Pre-order, delivery 4–6 weeks, 100% upfront.
-  Updated: 2026-12-18T19:24:38Z
+  Updated: 2026-12-27T08:27:40Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -290,70 +291,70 @@
     Availability: Available
     Price: €1,999.00 EUR
 - [CLAUALIS Digital Marketing Kurs Premium — 146 Seiten](https://claualismarketung.myshopify.com/products/claualis-digital-marketing-kurs-deutsch): 146 Seiten Premium Digital Marketing Kurs: 10 Module + 28 Masterclasses, 50 Hooks, 8 Scripts, 25 KI-Prompts, 3 Praxisprojekte. 99 EUR statt 499 EUR..
-  Updated: 2026-12-20T12:51:41Z
+  Updated: 2026-12-27T19:37:41Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Course
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/02-course-de-99.jpg?v=1797368258
   Price: €99.00 EUR
 - [CLAUALIS Curs Marketing Digital Premium — 151 pagini](https://claualismarketung.myshopify.com/products/claualis-curs-marketing-digital-romana): 151 pagini curs premium marketing digital: 10 module + 28 masterclass-uri, 50 hooks, 8 scripturi, 25 prompturi AI, 3 proiecte practice. 99 EUR în loc de 499.
-  Updated: 2026-12-18T19:42:07Z
+  Updated: 2026-12-27T19:37:43Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Course
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/03-course-ro-99.jpg?v=1797368355
   Price: €99.00 EUR
 - [CLAUALIS Build Your Shopify Shop — 47 pages, 49 EUR](https://claualismarketung.myshopify.com/products/claualis-build-your-shopify-shop): 47-page English PDF course: build your Shopify shop from zero with little capital. 12 modules, worksheets, templates, 30 hooks, 14-day launch plan. 49 EUR.
-  Updated: 2026-12-18T19:42:03Z
+  Updated: 2026-12-27T08:27:43Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Course
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/04-build-shopify-en-49.jpg?v=1797368470
   Price: €49.00 EUR
 - [CLAUALIS Baue deinen Shopify-Shop — 51 Seiten, 49 EUR](https://claualismarketung.myshopify.com/products/claualis-baue-deinen-shopify-shop-deutsch): 51 Seiten deutscher PDF-Kurs: Shopify-Shop von null mit wenig Kapital aufbauen. 12 Module, Arbeitsblätter, Vorlagen, 30 Hooks, 14-Tage-Launchplan. 49 EUR.
-  Updated: 2026-12-18T19:42:05Z
+  Updated: 2026-12-27T08:27:44Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Course
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/05-build-shopify-de-49.jpg?v=1797368542
   Price: €49.00 EUR
 - [CLAUALIS Construiește-ți magazinul Shopify — 49 pagini, 49 EUR](https://claualismarketung.myshopify.com/products/claualis-construieste-magazinul-shopify-romana): 49 pagini curs PDF în română: construiește magazinul Shopify de la zero cu capital mic. 12 module, fișe de lucru, șabloane, 30 hooks, plan lansare 14 zile..
-  Updated: 2026-12-18T19:42:17Z
+  Updated: 2026-12-27T08:27:45Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Course
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/06-build-shopify-ro-49.jpg?v=1797368609
   Price: €49.00 EUR
 - [CLAUALIS Starter Pack — 30 Hooks, 7 Video Scripts, 15 Captions, 4.99 €](https://claualismarketung.myshopify.com/products/claualis-free-starter-pack): CLAUALIS Starter Pack 4.99 EUR: 30 hooks, 7 word-for-word video scripts, 15 captions, 7-day start plan, 8-page PDF. Instant delivery by email/download..
-  Updated: 2026-12-18T19:53:51Z
+  Updated: 2026-12-27T19:37:43Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/15-starter-pack-4-99.jpg?v=1797511277
   Price: €4.99 EUR
 - [CLAUALIS Brand Deals & UGC System — 12 pages, 49 €](https://claualismarketung.myshopify.com/products/claualis-brand-deals-ugc-system): 12-page Brand Deals & UGC System: 8 pitch scripts, rate card 150–3,000 € bands, media kit, contract template, 30 hooks, 30-day plan. Price: 49.00 EUR.
-  Updated: 2026-12-18T19:42:10Z
+  Updated: 2026-12-27T19:37:45Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/brand-deals-ugc-en-1-cover-49.jpg?v=1797513227
   Price: €49.00 EUR
 - [CLAUALIS Brand Deals & UGC System Deutsch — 12 Seiten, 49 €](https://claualismarketung.myshopify.com/products/claualis-brand-deals-ugc-system-deutsch): 12 Seiten Brand Deals & UGC System: 8 Pitch-Skripte, Rate Card 150–3.000 €, Media Kit, Vertragsvorlage, 30 Hooks, 30-Tage-Plan. Preis: 49,00 EUR, digitales.
-  Updated: 2026-12-18T19:42:06Z
+  Updated: 2026-12-27T19:37:47Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/brand-deals-ugc-de-1-cover-49.jpg?v=1797513237
   Price: €49.00 EUR
 - [CLAUALIS Brand Deals & UGC System Română — 12 pagini, 49 €](https://claualismarketung.myshopify.com/products/claualis-brand-deals-ugc-system-romana): 12 pagini Brand Deals & UGC System: 8 scripturi de pitch, rate card 150–3.000 €, media kit, model de contract, 30 de hook-uri, plan 30 de zile. Preț: 49,00.
-  Updated: 2026-12-18T19:42:04Z
+  Updated: 2026-12-27T19:37:48Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Product
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/brand-deals-ugc-ro-1-cover-49.jpg?v=1797513247
   Price: €49.00 EUR
 - [CLAUALIS Emerald Green Complete Set — Coat, Dress, Boots & Bag](https://claualismarketung.myshopify.com/products/claualis-emerald-green-complete-set): The complete emerald CLAUALIS entrance: fur coat, dress, high-heel boots and bag. Made to order, delivery 4–6 weeks. OWN THE ROOM.
-  Updated: 2026-12-22T10:46:06Z
+  Updated: 2026-12-27T17:22:19Z
   Vendor: CLAUALIS
   Product Type: Luxury Fashion Set
   Availability: Available
@@ -395,7 +396,7 @@
     Availability: Available
     Price: €8,999.00 EUR
 - [CLAUALIS Lila Complete Set 8,999 € — OWN THE ROOM](https://claualismarketung.myshopify.com/products/claualis-lila-complete-set-8999): CLAUALIS Lila complete luxury set: fur coat, dress, high-heel boots and bag. Pre-order, made to order, delivery 4–6 weeks. OWN THE ROOM.
-  Updated: 2026-12-22T10:46:07Z
+  Updated: 2026-12-27T17:22:21Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -473,7 +474,7 @@
     Availability: Available
     Price: €8,999.00 EUR
 - [CLAUALIS Pink Complete Set 8,999 € — OWN THE ROOM](https://claualismarketung.myshopify.com/products/claualis-pink-complete-set-8999): CLAUALIS Pink complete luxury set: fur coat, dress, high-heel boots and bag. Pre-order, made to order, delivery 4–6 weeks. OWN THE ROOM.
-  Updated: 2026-12-22T10:46:07Z
+  Updated: 2026-12-27T17:22:23Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -551,7 +552,7 @@
     Availability: Available
     Price: €8,999.00 EUR
 - [CLAUALIS White Complete Set 8,999 € — OWN THE ROOM](https://claualismarketung.myshopify.com/products/claualis-white-complete-set-8999): CLAUALIS White complete luxury set: fur coat, dress, high-heel boots and bag. Pre-order, made to order, delivery 4–6 weeks. OWN THE ROOM.
-  Updated: 2026-12-22T10:46:04Z
+  Updated: 2026-12-27T17:22:25Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Luxury Fashion
   Availability: Available
@@ -629,13 +630,14 @@
     Availability: Available
     Price: €8,999.00 EUR
 - [CLAUALIS Digital Bundle — Course + AI Hooks + Templates, 129 €](https://claualismarketung.myshopify.com/products/claualis-digital-bundle-course-ai-hooks-templates): Digital bundle: marketing course, AI Hooks & Prompts pack and 92 content templates. 129 EUR instead of 157.80 EUR separately. Instant download.
-  Updated: 2026-12-22T10:46:07Z
+  Updated: 2026-12-27T17:22:18Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Bundle
   Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1129/9635/2391/files/01-course-en-99_a97cadd4-e01f-40c1-90c3-34dae1b08b2d.jpg?v=1798084080
   Price: €129.00 EUR
-- [CLAUALIS Business Bundle 149 EUR — Digital Marketing + AI for Business](https://claualismarketung.myshopify.com/products/claualis-business-bundle): 12 modules, 44 lessons, 50 AI prompts. Digital Marketing Course plus AI for Business EN RO DE. Instant download, Christmas price 149 EUR instead of 499 EUR.
-  Updated: 2026-12-22T10:46:09Z
+- [CLAUALIS Business Bundle 149 EUR instead of 499 — VIP VIRAL](https://claualismarketung.myshopify.com/products/claualis-business-bundle): 12 modules, 44 lessons, 50 AI prompts. Digital Marketing + AI for Business EN RO DE, instant PDF. Christmas 149 EUR instead of 499. Course SANTA50 49.50 EUR until 26 Dec.
+  Updated: 2026-12-27T11:41:16Z
   Vendor: CLAUALIS Marketing Agency
   Product Type: Digital Product
   Availability: Available
@@ -648,8 +650,8 @@
   Updated: 2026-12-22T10:45:13Z
   Total Products: 21
 - [CLAUALIS Marketing Agency](https://claualismarketung.myshopify.com/collections/claualis-marketing-agency): CLAUALIS digital marketing courses & systems: AI content, brand deals, UGC and online . Instant digital delivery. CHRISTMAS20 = 20% off until 26 December.
-  Updated: 2026-12-20T12:51:43Z
-  Total Products: 18
+  Updated: 2026-12-24T15:20:37Z
+  Total Products: 19
 - [CLAUALIS Travel Business](https://claualismarketung.myshopify.com/collections/claualis-travel-business): CLAUALIS Luxury Travel Business Guide: turn luxury travel into a business. Digital guide with instant delivery after checkout. OWN THE ROOM, anywhere.
   Updated: 2026-12-18T07:41:56Z
   Total Products: 1
@@ -669,7 +671,7 @@
   Updated: 2026-12-18T08:26:51Z
   Total Products: 10
 - [CLAUALIS Complete Sets — 8,999 €](https://claualismarketung.myshopify.com/collections/claualis-complete-sets-8-999): CLAUALIS complete luxury sets 8,999 €: fur coat, dress, heeled boots and bag in emerald, lila, pink and white. Made to order, delivery 4–6 weeks. OWN THE ROOM.
-  Updated: 2026-12-18T09:23:08Z
+  Updated: 2026-12-24T03:48:10Z
   Total Products: 4
 
 ## Blogs
@@ -728,7 +730,7 @@
 - [Refund Policy](https://claualismarketung.myshopify.com/policies/refund-policy)
   Updated: 2026-12-11T04:53:22Z
 - [Terms of Service](https://claualismarketung.myshopify.com/policies/terms-of-service)
-  Updated: 2026-12-11T04:53:39Z
+  Updated: 2026-12-22T15:36:02Z
 - [Contact Information](https://claualismarketung.myshopify.com/policies/contact-information)
   Updated: 2026-12-17T09:55:26Z
 
