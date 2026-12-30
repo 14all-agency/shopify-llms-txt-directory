@@ -10,7 +10,7 @@
 - Contact Email: care@nubokind.com
 - Contact Phone: +919403892248
 - Address: B-838 G.F Back Portion Right Green Field Colony, Nhpc Colony, Faridabad, Haryana 121010, India
-- Updated At: 2026-12-22T00:59:10.522Z
+- Updated At: 2026-12-30T00:49:57.889Z
 
 ## About us
   Nubokind (also known as nubo) was founded in May 2025 by Aditya Chopra (LinkedIn:
@@ -38,7 +38,7 @@
 ## Products
 
 - [Silicone Teether for Baby, Ele Ring teether Pack of 2](https://nubokind.com/products/ele-ring-teether-set-green-and-blue): Silicone teether for babies 3+ months – elephant ring, pack of 2 for ₹599. BIS , BPA-free, food-grade. Free delivery & COD.
-  Updated: 2026-12-21T17:50:55Z
+  Updated: 2026-12-29T17:43:51Z
   Vendor: Nubokind
   Product Type: dental, teething, toy
   Availability: Available
@@ -71,8 +71,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/elegw1.png?v=1790278353
     Price: ₹599.00 INR
-- [Kiko No-Drop Silicone Teether, BIS ](https://nubokind.com/products/kiko-no-drop-newborn-teether): Nubokind Kiko No-Drop Silicone Teether features a unique anti-drop design that keeps the teether with your baby at all times no more floor pickups.
-  Updated: 2026-12-21T17:50:51Z
+- [Kiko No-Drop Silicone Baby Teether | nubo Nubokind](https://nubokind.com/products/kiko-no-drop-newborn-teether): Nubokind Kiko No-Drop Silicone Teether features a unique anti-drop design that keeps the teether with your baby at all times no more floor pickups.
+  Updated: 2026-12-29T17:43:56Z
   Vendor: Nubokind
   Product Type: dental, teething, toy
   Availability: Available
@@ -89,29 +89,29 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/image_20261215-064527_61ee46e4-e459-4215-9c89-6171424be128.webp?v=1797317223
     Price: ₹649.00 INR
-- [Infant Cloth Books, High Contrast, Pack of 3](https://nubokind.com/products/high-contrast-cloth-book-set): BIS- infant cloth books, pack of 3. High-contrast black and white pages, crinkle sounds and a baby-safe mirror for newborns 0 to 12 months.
-  Updated: 2026-12-21T17:28:56Z
+- [High Contrast Cloth Books for Babies, Pack of 3](https://nubokind.com/products/high-contrast-cloth-book-set): BIS- infant cloth books, pack of 3. High-contrast black and white pages, crinkle sounds and a baby-safe mirror for newborns 0 to 12 months.
+  Updated: 2026-12-29T21:06:58Z
   Vendor: Nubokind
   Product Type: Baby Toys > Cloth Books > High Contrast Cloth Books
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/CB1.png?v=1790275206
-  Price: ₹549.00 INR
+  Price: ₹699.00 INR
 - [Newborn Baby Gift Set, High Contrast Toys 0-6 Months](https://nubokind.com/products/high-contrast-newborn-essential-kit): High-contrast newborn gift set for 0 to 6 months: flashcards, cloth book and tummy time banner in a gift box. Supports early visual development. BIS .
-  Updated: 2026-12-21T22:27:21Z
+  Updated: 2026-12-29T19:17:27Z
   Vendor: Nubokind
   Product Type: high contrat flashcards, tummy time toy, newborn gift
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/ngs1.png?v=1790275859
   Price: ₹699.00 INR
 - [High Contrast Flash Cards for Babies 0-6 Months](https://nubokind.com/products/high-contrast-flashcards-tummy-time-banner): Black & white flash cards for babies 0–6 months with tummy time banner. 10 double-sided high contrast cards, BIS . Gift-ready box.
-  Updated: 2026-12-21T18:21:36Z
+  Updated: 2026-12-29T19:58:56Z
   Vendor: Nubokind
   Product Type: high contrast flashcards, tummy time toy, newborn gift
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/fk1.png?v=1790276315
   Price: ₹299.00 INR
-- [Orbi Silicone Baby Teether Ball, BIS ](https://nubokind.com/products/orbi-ball-silicone-sensory-teether): Orbi is a BIS-, 100% food-grade silicone baby teether ball for 3–12 months. BPA-free, plastic-free, open-lattice design for teething and sensory play.
-  Updated: 2026-12-21T17:50:52Z
+- [Orbi Silicone Baby Teether Ball | nubo Nubokind](https://nubokind.com/products/orbi-ball-silicone-sensory-teether): Orbi is a 100% food-grade silicone baby teether ball for 3–12 months. BPA-free, plastic-free, open-lattice design for teething and sensory play.
+  Updated: 2026-12-29T15:59:37Z
   Vendor: Nubokind
   Product Type: dental, teething, toy
   Availability: Available
@@ -125,28 +125,28 @@
     Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/orbiyellow.png?v=1790279730
     Price: ₹699.00 INR
 - [Newborn Visual Development Kit | Cloth Book Set + Flashcards](https://nubokind.com/products/high-contrast-books-and-flashcards): Help your newborn see more from day one. 3 high contrast cloth books, 10 flashcards and a tummy time banner. BIS , made in India.
-  Updated: 2026-12-21T18:21:47Z
+  Updated: 2026-12-29T21:07:07Z
   Vendor: Nubokind
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/bundlehero.png?v=1791277441
-  Price: ₹848.00 INR
+  Price: ₹998.00 INR
 - [Tummy Time Mat for Newborns, Sensory Play Mat](https://nubokind.com/products/sensory-baby-play-mat-for-0-18-months-baby): Reversible tummy time mat for newborns (0–18 months): high-contrast side plus a colourful sensory side with textures, sounds and a mirror. BIS .
-  Updated: 2026-12-21T14:51:56Z
+  Updated: 2026-12-29T18:43:55Z
   Vendor: Nubokind
   Product Type: Baby toys > Play mat > Sensory play mat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/sensorymathero1_1_f8459613-dc14-4806-9dc3-f5747bd3b77b.png?v=1793453852
   Price: ₹899.00 INR
 - [Ganesha Soft Toy for Babies, Chanting Ganesh](https://nubokind.com/products/chanting-baby-ganesha): Ganesha soft toy for babies that chants 5 mantras at a press. Soft 25 cm plush, non-toxic, made in India. A meaningful naming ceremony or Annaprashan gift.
-  Updated: 2026-12-22T00:46:25Z
+  Updated: 2026-12-27T16:35:56Z
   Vendor: nubo
   Product Type: baby toys > Stuffed toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/Ganeshahero01_8c05dd48-8bd7-4121-a99a-fc7f6d7c0532.png?v=1793639419
   Price: ₹899.00 INR
-- [Silicone Baby Teether Set of 3 | BIS , BPA Free | nübo](https://nubokind.com/products/silicone-baby-teether-best-bundle): Set of 3 BIS  silicone baby teethers: Ele ring, Kiko no-drop and Orbi ball. BPA free, 100% food grade. Free shipping and COD.
-  Updated: 2026-12-21T17:51:06Z
+- [Silicone Baby Teether Set of 3, BPA Free | nubo Nubokind](https://nubokind.com/products/silicone-baby-teether-best-bundle): Set of 3 silicone baby teethers: Ele ring, Kiko no-drop and Orbi ball. BPA free, 100% food grade. Free shipping and COD.
+  Updated: 2026-12-29T17:44:06Z
   Vendor: nubo
   Product Type: dental, teething, toy
   Availability: Available
@@ -159,8 +159,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/teetherbundledark01.png?v=1791967890
     Price: ₹1,947.00 INR
-- [Silicone Teether Bundle for Babies 3-12 Months](https://nubokind.com/products/kiko-ele-teethers-3-12-months): Kiko no-drop wrist teether plus 2 Ele ring teethers: 3 BIS , food-grade silicone teethers for babies 3 to 12 months. BPA free. COD across India.
-  Updated: 2026-12-21T17:51:06Z
+- [Silicone Teether Bundle for Babies 3-12 Months](https://nubokind.com/products/kiko-ele-teethers-3-12-months): Kiko no-drop wrist teether plus 2 Ele ring teethers: 3 food-grade silicone teethers for babies 3 to 12 months. BPA free. COD across India.
+  Updated: 2026-12-29T17:44:06Z
   Vendor: nubo
   Product Type: dental, teething, toy
   Availability: Available
@@ -177,8 +177,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/elekikogreenpinkwhite_40b7ac6b-5f87-4d32-85c8-aa3724a207bc.png?v=1792480155
     Price: ₹1,148.00 INR
-- [Newborn Sensory Kit + Teether Bundle, 0-18 Months](https://nubokind.com/products/complete-newborn-sensory-bundle-0-18-months): Newborn gift bundle: high contrast sensory kit for 0 to 6 months plus the Orbi silicone teether ball for 3 to 12 months. BIS , made in India.
-  Updated: 2026-12-21T17:51:06Z
+- [Newborn Sensory Kit + Teether Bundle, 0-18 Months](https://nubokind.com/products/complete-newborn-sensory-bundle-0-18-months): Newborn gift bundle: high contrast sensory kit for 0 to 6 months plus the Orbi silicone teether ball for 3 to 12 months. Free shipping and COD across India.
+  Updated: 2026-12-29T15:59:42Z
   Vendor: nubo
   Product Type: high contrast flashcards, tummy time toy, newborn gift
   Availability: Available
@@ -190,31 +190,34 @@
   - [mustard yellow](https://nubokind.com/products/complete-newborn-sensory-bundle-0-18-months?variant=66943025807475)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0618/9944/0243/files/yellow1_9b80b67b-f9f7-4ec6-bdcc-c7973683de8c.png?v=1792487430
-    Price: ₹1,298.00 INR
+    Price: ₹1,398.00 INR
 
 ## Collections
 
 - [Newborn Essentials](https://nubokind.com/collections/newborn-essentials): Shop BIS  infant teethers, newborn toys & high contrast books for babies 0-12 months. Made in India. Free shipping. Shop now!
-  Updated: 2026-12-21T12:15:32Z
+  Updated: 2026-12-29T12:17:03Z
   Total Products: 17
 - [Newborn Essentials (Copy)](https://nubokind.com/collections/newborn-essentials-copy): Shop BIS  infant teethers, newborn toys & high contrast books for babies 0-12 months. Made in India. Free shipping. Shop now!
-  Updated: 2026-12-21T12:15:32Z
+  Updated: 2026-12-29T12:17:03Z
   Total Products: 13
 - [GST 18%](https://nubokind.com/collections/gst-18)
-  Updated: 2026-12-19T12:18:47Z
+  Updated: 2026-12-28T12:13:49Z
   Total Products: 1
-- [Baby Teethers](https://nubokind.com/collections/baby-teethers): Shop BIS  silicone baby teethers: the Kiko no-drop wrist teether, Ele ring and Orbi ball, plus teether sets. 100% food-grade and BPA free. COD available.
-  Updated: 2026-12-21T12:15:32Z
-  Total Products: 3
-- [Toys for 0 to 6 Months](https://nubokind.com/collections/toys-0-6-months): Toys for newborns to 6 months: high contrast flash cards, cloth books and a tummy time mat. BIS  and safe from birth. Cash on Delivery across India.
-  Updated: 2026-12-21T12:15:32Z
-  Total Products: 3
-- [Sensory Toys for Babies](https://nubokind.com/collections/sensory-toys): Sensory toys for babies: a reversible sensory play mat, high contrast cloth books, flash cards and a chanting Ganesha soft toy. Safe, non-toxic, made in India.
-  Updated: 2026-12-21T12:15:32Z
+- [Baby Teethers](https://nubokind.com/collections/baby-teethers): Silicone baby teethers for 3 to 12 months: Ele ring, Kiko no-drop wrist teether, Orbi ball and teether sets. 100% food-grade silicone, BPA free. COD across India.
+  Updated: 2026-12-29T12:17:03Z
+  Total Products: 5
+- [Toys for 0 to 6 Months](https://nubokind.com/collections/tummy-time): Toys for newborns to 6 months: high contrast flash cards, cloth books and a tummy time mat. BIS  and safe from birth. Cash on Delivery across India.
+  Updated: 2026-12-29T12:17:03Z
+  Total Products: 5
+- [Sensory Toys for Babies](https://nubokind.com/collections/sensory-toys): Sensory toys for babies: a reversible sensory play mat, high contrast cloth books, flash cards and a chanting Ganesha soft toy. Free delivery and COD across India.
+  Updated: 2026-12-29T12:17:03Z
   Total Products: 6
-- [Baby Gift Sets](https://nubokind.com/collections/baby-gift-sets): Newborn and baby gift sets: high contrast kits with cloth books and a tummy time banner, plus silicone teether sets. BIS . Cash on Delivery across India.
-  Updated: 2026-12-18T10:57:02Z
-  Total Products: 4
+- [Baby Gift Sets](https://nubokind.com/collections/baby-gift-sets): Newborn and baby gift sets: high contrast kits with cloth books and a tummy time banner, plus food-grade silicone teether sets. Cash on Delivery across India.
+  Updated: 2026-12-29T12:17:03Z
+  Total Products: 5
+- [ scope: all except 3-book kit](https://nubokind.com/collections/-scope-all-except-3-book-kit): Internal, not shown in the store.  codes of 15% or more point here so they skip the 3-book cloth kit (tag no-deep-code). Set up 24 Dec 2026.
+  Updated: 2026-12-29T12:17:03Z
+  Total Products: 17
 
 ## Blogs
 
@@ -286,14 +289,14 @@
     Updated: 2026-10-29T06:32:31Z
     Author: Nubokind Experts
   - [Best Teether for Baby by Age: 3, 4, 5 Months+](https://nubokind.com/blogs/early-learning-sensory-development/how-to-choose-the-right-teether-by-age-0-12-months): Best Teether for Baby by Age: 3, 4, 5 Months+
-    Updated: 2026-12-17T04:53:11Z
+    Updated: 2026-12-24T04:41:34Z
     Author: Nubokind Experts
     Tags: baby development, baby teether, baby teether by age, BPA free teether, kiko no drop teether, safe baby products, silicone teether, teething baby, teething relief
   - [Why Silicone Is the Gold Standard for Safe Baby Products](https://nubokind.com/blogs/early-learning-sensory-development/why-silicone-is-the-gold-standard-for-safe-baby-products): Why Silicone Is the Gold Standard for Safe Baby Products
     Updated: 2026-10-29T06:37:13Z
     Author: Nubokind Experts
   - [Best Baby Teethers in India 2026: Which Are BIS ?](https://nubokind.com/blogs/early-learning-sensory-development/top-5-safe-and-functional-baby-teethers-in-india-2025-list): Best Baby Teethers in India 2026: Which Are BIS ?
-    Updated: 2026-10-29T06:26:36Z
+    Updated: 2026-12-26T17:15:39Z
     Author: Nubokind Experts
     Tags: baby teether, baby teethers India, best baby teethers, kiko no drop teether, safe baby products, teething baby, teething relief
   - [What Parents Often Miss About Baby Teething Safety (India)](https://nubokind.com/blogs/early-learning-sensory-development/what-parents-often-miss-about-teething-safety): What Parents Often Miss About Baby Teething Safety (India)
@@ -309,24 +312,24 @@
     Updated: 2026-09-24T19:08:47Z
     Author: Nubokind Experts
   - [Are Baby Teethers Safe? 5 Materials Compared](https://nubokind.com/blogs/early-learning-sensory-development/top-5-pediatrician-recommended-materials-for-baby-teethers-a-safety-guide): Are Baby Teethers Safe? 5 Materials Compared
-    Updated: 2026-11-25T18:43:27Z
+    Updated: 2026-12-26T16:02:26Z
     Author: Nubokind Experts
     Tags: kiko no drop teether
   - [Silicone vs Wooden Teethers: Which Is Safer?](https://nubokind.com/blogs/early-learning-sensory-development/silicone-vs-wooden-teethers-which-is-safer-and-better-for-your-baby-s-soft-gums): Silicone vs Wooden Teethers: Which Is Safer?
-    Updated: 2026-12-02T12:44:56Z
+    Updated: 2026-12-24T03:02:28Z
     Author: Nubokind Experts
   - [Teething Necklace Dangers: Why Pediatricians Advise Against Them](https://nubokind.com/blogs/early-learning-sensory-development/dangers-of-teething-necklaces-pediatrician-advice): Teething Necklace Dangers: Why Pediatricians Advise Against Them
-    Updated: 2026-06-04T12:24:06Z
+    Updated: 2026-12-22T07:15:33Z
     Author: Nubokind Experts
   - [How Long Does Teething Last? India Baby Guide](https://nubokind.com/blogs/early-learning-sensory-development/how-long-does-teething-last-from-first-tooth-to-toddler-molars): How Long Does Teething Last? India Baby Guide
     Updated: 2026-11-12T10:30:00Z
     Author: nubo kind
   - [How to Sterilize Baby Teethers by Material](https://nubokind.com/blogs/early-learning-sensory-development/how-to-sanitize-baby-teethers-between-uses-without-damaging-them): How to Sterilize Baby Teethers by Material
-    Updated: 2026-12-09T10:16:36Z
+    Updated: 2026-12-26T16:07:39Z
     Author: Nubokind Experts
     Tags: baby teether, baby teethers India, kiko no drop teether, safe baby products, silicone teether
   - [High Contrast Flashcards for Newborns: 7 Brain Benefits (India 2026)](https://nubokind.com/blogs/early-learning-sensory-development/7-reasons-high-contrast-visuals-accelerate-brain-development): High Contrast Flashcards for Newborns: 7 Brain Benefits (India 2026)
-    Updated: 2026-10-29T06:26:36Z
+    Updated: 2026-12-24T04:20:26Z
     Author: Nubokind Experts
   - [Infant Visual Development (0–6 Months): The Neuroscience of Sight](https://nubokind.com/blogs/early-learning-sensory-development/the-neuroscience-of-sight-mapping-your-babys-visual-journey-0-6-months): Infant Visual Development (0–6 Months): The Neuroscience of Sight
     Updated: 2026-06-04T12:24:06Z
@@ -367,7 +370,7 @@
     Updated: 2026-10-29T06:30:05Z
     Author: Nubokind Experts
   - [Top-Rated Silicone Teethers Recommended by Pediatricians](https://nubokind.com/blogs/early-learning-sensory-development/top-rated-silicone-teethers-recommended-by-pediatricians)
-    Updated: 2026-06-02T06:18:52Z
+    Updated: 2026-12-24T02:16:40Z
     Author: Nubokind Experts
   - [When Do Babies Start Teething? Signs & Timeline | India Guide 2026](https://nubokind.com/blogs/early-learning-sensory-development/when-do-babies-start-teething-signs-timeline-and-what-to-do-india-guide-2026): When Do Babies Start Teething? Signs & Timeline | India Guide 2026
     Updated: 2026-04-17T13:39:19Z
@@ -379,22 +382,22 @@
     Updated: 2026-09-25T10:29:50Z
     Author: Nubokind Experts
   - [Is Silicone Teether Safe for Babies? India Guide](https://nubokind.com/blogs/early-learning-sensory-development/is-silicone-teether-safe-for-newborns): Is Silicone Teether Safe for Babies? India Guide
-    Updated: 2026-12-02T07:47:41Z
+    Updated: 2026-12-26T16:04:19Z
     Author: Nubokind Experts
   - [High Contrast Images for Babies (0 to 6 Months)](https://nubokind.com/blogs/early-learning-sensory-development/newborn-visual-development-high-contrast-images): High Contrast Images for Babies (0 to 6 Months)
-    Updated: 2026-12-02T12:46:39Z
+    Updated: 2026-12-26T16:02:26Z
     Author: Nubokind Experts
   - [Best Gifts for Newborn Babies in India (2026)](https://nubokind.com/blogs/early-learning-sensory-development/what-to-gift-newborn-baby-india): Best Gifts for Newborn Babies in India (2026)
-    Updated: 2026-12-09T10:17:56Z
+    Updated: 2026-12-24T04:26:36Z
     Author: Nubokind Experts
   - [Best Infant Cloth Books for Newborns India 2026 | Nubokind](https://nubokind.com/blogs/early-learning-sensory-development/best-high-contrast-cloth-books-newborns-india-2026): Best Infant Cloth Books for Newborns India 2026 | Nubokind
-    Updated: 2026-07-31T02:29:09Z
+    Updated: 2026-12-24T04:20:26Z
     Author: Nubokind Experts
   - [5 Ways to Use a Cloth Book During Tummy Time (India Guide)](https://nubokind.com/blogs/early-learning-sensory-development/5-ways-to-use-a-cloth-book-during-tummy-time): 5 Ways to Use a Cloth Book During Tummy Time (India Guide)
     Updated: 2026-06-04T12:24:32Z
     Author: Nubokind Experts
   - [Infant Cloth Books: Why Pediatricians Recommend Them (0–3M)](https://nubokind.com/blogs/early-learning-sensory-development/why-indian-pediatricians-recommend-cloth-books-for-03-month-olds): Infant Cloth Books: Why Pediatricians Recommend Them (0–3M)
-    Updated: 2026-07-13T20:10:11Z
+    Updated: 2026-12-24T03:02:29Z
     Author: Nubokind Experts
   - [What Indian Grandmothers Recommend for Teething (vs Science)](https://nubokind.com/blogs/early-learning-sensory-development/indian-grandmother-teething-remedy-vs-science): What Indian Grandmothers Recommend for Teething (vs Science)
     Updated: 2026-06-04T12:24:32Z
@@ -407,7 +410,7 @@
     Author: Nubokind Experts
     Tags: cloth books
   - [Tummy Time for Newborns and Infants: Full Guide](https://nubokind.com/blogs/early-learning-sensory-development/tummy-time-for-newborns-complete-guide-india): Tummy Time for Newborns and Infants: Full Guide
-    Updated: 2026-12-17T11:24:04Z
+    Updated: 2026-12-22T07:15:31Z
     Author: Nubokind Experts
     Tags: cloth books
   - [Tummy Time for Newborns: When to Start & How Long (India)](https://nubokind.com/blogs/early-learning-sensory-development/when-to-start-tummy-time-how-long-india): Tummy Time for Newborns: When to Start & How Long (India)
@@ -415,11 +418,11 @@
     Author: Nubokind Experts
     Tags: cloth books
   - [Top 5 Tummy Time Activities for 0–3 Month Babies (India Guide)](https://nubokind.com/blogs/early-learning-sensory-development/top-5-tummy-time-activities-0-3-months-india): Top 5 Tummy Time Activities for 0–3 Month Babies (India Guide)
-    Updated: 2026-08-07T18:37:14Z
+    Updated: 2026-12-24T04:26:36Z
     Author: Nubokind Experts
     Tags: cloth books
   - [Tummy Time Toys for Newborns: 0-3 Months Guide](https://nubokind.com/blogs/early-learning-sensory-development/best-tummy-time-toys-newborns-india-2026): Tummy Time Toys for Newborns: 0-3 Months Guide
-    Updated: 2026-12-02T12:43:15Z
+    Updated: 2026-12-24T04:26:37Z
     Author: Nubokind Experts
     Tags: montessori kit
   - [How to Use a Cloth Book During Tummy Time (Step-by-Step)](https://nubokind.com/blogs/early-learning-sensory-development/how-to-use-cloth-book-during-tummy-time-india): How to Use a Cloth Book During Tummy Time (Step-by-Step)
@@ -427,7 +430,7 @@
     Author: Nubokind Experts
     Tags: cloth books
   - [Best Newborn Cloth Books India 2026: Complete Buying Guide](https://nubokind.com/blogs/early-learning-sensory-development/best-newborn-cloth-books-india-2026)
-    Updated: 2026-06-06T10:31:11Z
+    Updated: 2026-12-24T04:26:37Z
     Author: Nubokind Experts
     Tags: cloth books
   - [Infant Cloth Books: 5 Proven Benefits in Baby's First 3 Months](https://nubokind.com/blogs/early-learning-sensory-development/5-benefits-cloth-books-first-3-months-baby): Infant Cloth Books: 5 Proven Benefits in Baby's First 3 Months
@@ -443,11 +446,11 @@
     Author: Nubokind Experts
     Tags: montessori, montessori kit
   - [High Contrast Flash Cards for Newborns: 0-6 Months](https://nubokind.com/blogs/early-learning-sensory-development/how-to-use-high-contrast-flashcards-with-your-newborn-a-stage-by-stage-guide-0-6-months): High Contrast Flash Cards for Newborns: 0-6 Months
-    Updated: 2026-12-02T07:47:41Z
+    Updated: 2026-12-26T16:11:05Z
     Author: Nubokind Experts
     Tags: flashcards, montessori kit
   - [Sensory Play vs Sensory Overload: How to Calm a Fussy Baby](https://nubokind.com/blogs/early-learning-sensory-development/sensory-play-or-sensory-overload-how-to-use-textures-to-calm-a-fussy-baby): Sensory Play vs Sensory Overload: How to Calm a Fussy Baby
-    Updated: 2026-06-04T12:17:53Z
+    Updated: 2026-12-23T20:57:03Z
     Author: Nubokind Experts
     Tags: montessori kit
   - [5 Ways to Re-Use Your Montessori Play Kit as Baby Grows](https://nubokind.com/blogs/early-learning-sensory-development/beyond-the-milestone-5-genius-ways-to-re-use-your-montessori-play-kit-as-they-grow): 5 Ways to Re-Use Your Montessori Play Kit as Baby Grows
@@ -533,7 +536,7 @@
     Author: Nubokind Experts
     Tags: cloth books
   - [Best Infant Teether and Newborn Toys India 2026](https://nubokind.com/blogs/early-learning-sensory-development/nubokind-baby-choice-guide-award-winners-2026): Best Infant Teether and Newborn Toys India 2026
-    Updated: 2026-06-19T20:45:10Z
+    Updated: 2026-12-22T07:15:30Z
     Author: Nubokind Experts
   - [Best Baby Shower Gifts for Newborns 2026 | Nubokind](https://nubokind.com/blogs/early-learning-sensory-development/best-baby-shower-gifts-for-newborns-and-new-parents-in-2026): Best Baby Shower Gifts for Newborns 2026 | Nubokind
     Updated: 2026-06-19T20:45:12Z
@@ -560,7 +563,7 @@
     Author: Nubokind Experts
     Tags: cloth books
   - [Best Baby Shower Gifts for New Parents: Expert Ideas by Nubokind](https://nubokind.com/blogs/early-learning-sensory-development/best-baby-shower-gifts-for-new-parents-a-complete-gift-guide): Best Baby Shower Gifts for New Parents: Expert Ideas by Nubokind
-    Updated: 2026-07-10T00:06:14Z
+    Updated: 2026-12-23T20:56:20Z
     Author: Nubokind Experts
     Tags: montessori kit
   - [Tummy Time for Newborns: Guide to Benefits & Safe Exercises](https://nubokind.com/blogs/early-learning-sensory-development/tummy-time-for-newborns-guide-to-benefits-safe-exercises): <p>Tummy time is one of the most important developmental activities for your newborn—but many first-time parents feel unsure about when to start and how long is safe. This guide breaks down everything you need to know, from day one through the first months, plus simple exercises that build strength without stress.</p>
@@ -605,15 +608,15 @@
     Author: Nubokind Experts
     Tags: montessori kit
   - [Best Newborn Toys 0-6 Months India | Developmental Guide | Nubokind](https://nubokind.com/blogs/early-learning-sensory-development/best-newborn-toys-0-6-months-india-developmental-guide-nubokind): <p>You just brought your newborn home and you're wondering which toys actually help them develop. Not all toys are created equal. We've curated a complete guide to the best newborn toys for 0 to 6 months in India—plus safety checks, age-wise selection, and common mistakes to avoid.</p>
-    Updated: 2026-11-25T18:46:16Z
+    Updated: 2026-12-29T04:50:15Z
     Author: Nubokind Experts
     Tags: montessori kit
-  - [High Contrast Images for Newborns: Visual Development Guide](https://nubokind.com/blogs/early-learning-sensory-development/high-contrast-images-for-newborns-visual-development-guide): <p>Your newborn stares at black-and-white patterns while colorful toys sit ignored. That's not luck—their eyes are literally wired for high contrast. Discover why this matters for early development and how to use it effectively during tummy time.</p>
-    Updated: 2026-11-12T10:37:58Z
+  - [High Contrast Images for Newborns: How to Use Them](https://nubokind.com/blogs/early-learning-sensory-development/high-contrast-images-for-newborns-visual-development-guide): High Contrast Images for Newborns: How to Use Them
+    Updated: 2026-12-28T16:36:13Z
     Author: Nubokind Experts
     Tags: cloth books
   - [How to Choose the Right Teether for Kids | Nubokind Guide](https://nubokind.com/blogs/early-learning-sensory-development/how-to-choose-the-right-teether-for-kids-nubokind-guide): <p>Your baby won't stop gnawing on their fist, and you're not sure if a teether will help—or if it's even safe. Here's what every Indian parent should know about choosing a teether that's both effective and trustworthy.</p>
-    Updated: 2026-08-06T19:36:15Z
+    Updated: 2026-12-28T16:37:18Z
     Author: Nubokind Experts
     Tags: kiko no drop teether
   - [Newborn High Contrast Images: How They Support Early Visual Development](https://nubokind.com/blogs/early-learning-sensory-development/newborn-high-contrast-images-how-they-support-early-visual-development): <p>Newborns see black-and-white patterns better than colors. Learn why high contrast images support early visual development, motor skills, and brain growth—and how to use them during tummy time and play.</p>
@@ -722,7 +725,7 @@
     Updated: 2026-11-12T10:43:41Z
     Author: Nubokind Experts
   - [Best Tummy Time Toys for Babies 0-6 Months in India](https://nubokind.com/blogs/early-learning-sensory-development/best-tummy-time-toys-for-babies-0-6-months-in-india): Best Tummy Time Toys for Babies 0-6 Months in India
-    Updated: 2026-12-02T12:40:42Z
+    Updated: 2026-12-23T20:58:55Z
     Author: Nubokind Experts
     Tags: cloth books
   - [Are High-Contrast Toys Good for Babies' Eyes? What Parents Should Know](https://nubokind.com/blogs/early-learning-sensory-development/are-high-contrast-toys-good-for-babies-eyes-what-parents-should-know): <p>Your newborn focuses intently on black-and-white flashcards but ignores pastel toys. Is this a real developmental advantage—or just clever marketing? We break down what high-contrast actually does for baby vision, what parents should know, and which products truly work.</p>
@@ -741,7 +744,7 @@
     Updated: 2026-11-12T10:34:07Z
     Author: Nubokind Experts
   - [When to Start Tummy Time for Newborns: IAP Guide for Indian Parents](https://nubokind.com/blogs/early-learning-sensory-development/when-to-start-tummy-time-for-newborns-iap-guide-for-indian-parents): <p>Wondering when to start tummy time for your newborn? The answer may surprise you: you can begin from day one. Discover IAP-backed guidance, safe techniques, and practical tips that help Indian parents support their baby's early development with confidence.</p>
-    Updated: 2026-10-25T09:54:17Z
+    Updated: 2026-12-24T05:44:27Z
     Author: Nubokind Experts
   - [My Baby Hates Tummy Time: What to Do (0–3 Months)](https://nubokind.com/blogs/early-learning-sensory-development/my-baby-hates-tummy-time-what-to-do-0-3-months): <p>If your baby cries during tummy time, you're not alone. Discover why newborns resist and learn seven gentle, practical strategies to help your baby build strength while staying comfortable and engaged.</p>
     Updated: 2026-10-25T10:07:06Z
@@ -766,7 +769,7 @@
     Author: Nubokind Experts
     Tags: ele ring teether set
   - [When to Introduce a Teether to Your Baby: Age Guide](https://nubokind.com/blogs/early-learning-sensory-development/when-to-introduce-a-teether-to-your-baby-age-guide): <p>Wondering when to give your baby a teether? Learn the best ages to introduce teethers from newborn through teething months, plus how to choose safe, age-appropriate options for your little one.</p>
-    Updated: 2026-11-17T04:53:36Z
+    Updated: 2026-12-26T16:07:39Z
     Author: Nubokind Experts
   - [How Many Teethers Does Your Baby Need? Expert Answer](https://nubokind.com/blogs/early-learning-sensory-development/how-many-teethers-does-your-baby-need-expert-answer): <p>Most babies need 3–5 teethers, but the right number depends on your lifestyle and baby's age. This guide breaks down exactly which types you need, when, and how to rotate them so you always have a clean one ready without clutter or overwhelm.</p>
     Updated: 2026-11-17T05:00:47Z
@@ -799,7 +802,7 @@
     Updated: 2026-12-03T06:59:28Z
     Author: Nubokind Experts
   - [Floor Play Milestones: How Sensory Mats Build Motor Skills 0–18 Months](https://nubokind.com/blogs/early-learning-sensory-development/floor-play-milestones-how-sensory-mats-build-motor-skills-0-18-months): <p>Your baby's motor milestones—grasping, reaching, rolling, crawling—emerge through sensory-rich floor play. Discover how high-contrast visuals, varied textures, and thoughtfully designed mats activate the neural pathways behind movement, and why consistency beats screen time for developing motor control.</p>
-    Updated: 2026-12-03T07:06:04Z
+    Updated: 2026-12-23T21:01:11Z
     Author: Nubokind Experts
   - [Chanting for Baby Sleep: Mantras & Soothing Sounds](https://nubokind.com/blogs/early-learning-sensory-development/chanting-for-baby-sleep-mantras-soothing-sounds): <p>Sound is a parent's secret  for baby sleep. Learn how chanting and mantras activate your baby's calming nervous system, the science behind vedic frequencies, and exactly how to build this ancient practice into your bedtime routine.</p>
     Updated: 2026-12-03T07:17:14Z
@@ -850,7 +853,7 @@
     Updated: 2026-12-16T09:27:25Z
     Author: Nubokind Experts
   - [Newborn Gift Registry Ideas Month-by-Month | Indian Parents](https://nubokind.com/blogs/early-learning-sensory-development/newborn-gift-registry-ideas-month-by-month-indian-parents): <p>Planning a newborn gift registry doesn't have to be overwhelming. This month-by-month guide helps Indian parents discover practical gifts that actually support their baby's development—from high-contrast books at birth to interactive toys by twelve months.</p>
-    Updated: 2026-12-16T10:24:07Z
+    Updated: 2026-12-23T20:58:56Z
     Author: Nubokind Experts
   - [Teether Recommendations by Indian Pediatricians: Safety Standards](https://nubokind.com/blogs/early-learning-sensory-development/teether-recommendations-by-indian-pediatricians-safety-standards): <p>Indian pediatricians have clear safety standards for teethers—and they go far beyond comfort. Discover what makes a teether safe for your baby's development, which certifications matter, and how to choose the right one for each stage.</p>
     Updated: 2026-12-18T07:51:04Z
@@ -859,19 +862,46 @@
     Updated: 2026-12-18T08:03:59Z
     Author: Nubokind Experts
   - [Sensory Play for Newborns 0-3 Months: Tummy Time & Brain Development](https://nubokind.com/blogs/early-learning-sensory-development/sensory-play-for-newborns-0-3-months-tummy-time-brain-development): <p>Your newborn's brain is under construction, and sensory input is the building material. During the critical 0-3 month window, intentional sensory play through tummy time, high-contrast visuals, and varied textures literally shapes neural development. Here's the science—and practical strategies to support it.</p>
-    Updated: 2026-12-18T08:20:23Z
+    Updated: 2026-12-23T21:00:11Z
+    Author: Nubokind Experts
+  - [Best Teether for 6 Month Old Baby: Silicone Texture Guide](https://nubokind.com/blogs/early-learning-sensory-development/best-teether-for-6-month-old-baby-silicone-texture-guide): <p>At 6 months, your baby's teething journey is in full swing. Discover the safest, most effective silicone teethers designed for this stage — plus textures that ease gum soreness and support motor skill development.</p>
+    Updated: 2026-12-28T06:19:23Z
+    Author: Nubokind Experts
+  - [Best Teether for 7–9 Month Olds: Firmer Textures & Motor Skills](https://nubokind.com/blogs/early-learning-sensory-development/best-teether-for-7-9-month-olds-firmer-textures-motor-skills): <p>Teething progression isn't just about comfort—it's about brain development. At 7–9 months, your baby's oral motor system is maturing, and they need firmer teethers to match their growing chewing power and sensory learning. Here's the science behind texture progression and how to choose the right tool.</p>
+    Updated: 2026-12-28T08:30:56Z
+    Author: Nubokind Experts
+  - [High-Contrast Cards for Newborn 0–3 Months: Setup & Play Tips](https://nubokind.com/blogs/early-learning-sensory-development/high-contrast-cards-for-newborn-0-3-months-setup-play-tips): <p>Your newborn's vision is developing fast—and high-contrast black-and-white cards are the perfect tool to support it. Discover how to set up, when to use them, and practical tummy time techniques that build both visual focus and motor skills.</p>
+    Updated: 2026-12-28T09:03:31Z
+    Author: Nubokind Experts
+  - [Newborn Gift Ideas for Indian Parents: Practical Ideas That Babies Nee](https://nubokind.com/blogs/early-learning-sensory-development/newborn-gift-ideas-for-indian-parents-practical-ideas-that-babies-nee): <p>Forget frilly outfits that last three days. Discover what Indian parents actually need—high-contrast books, teethers, and sensory toys that support real development. Here's your guide to meaningful baby shower gifts that work as hard as the parents do.</p>
+    Updated: 2026-12-28T09:14:36Z
+    Author: Nubokind Experts
+  - [Tummy Time Activities 0–3 Months: Sensory Play Setup Guide](https://nubokind.com/blogs/early-learning-sensory-development/tummy-time-activities-0-3-months-sensory-play-setup-guide): <p>Tummy time is essential for your newborn's development, but how do you make it engaging and sustainable? Learn how to create a sensory-rich tummy time setup that keeps your baby focused, happy, and developing on track—starting from day one.</p>
+    Updated: 2026-12-28T09:22:33Z
+    Author: Nubokind Experts
+  - [Is Silicone Teether Safe for Baby? BIS Certification Guide](https://nubokind.com/blogs/early-learning-sensory-development/is-silicone-teether-safe-for-baby-bis-certification-guide): <p>Worried about teether safety? Food-grade silicone teethers  by BIS IS 9873 are among the safest on the market—and they actively support your baby's oral motor and sensory development. Here's exactly what every Indian parent needs to know to choose confidently.</p>
+    Updated: 2026-12-28T14:18:45Z
+    Author: Nubokind Experts
+  - [Chanting Sounds for Teething Babies | Nubokind](https://nubokind.com/blogs/early-learning-sensory-development/chanting-sounds-for-teething-babies-nubokind): <p>Your teething baby won't settle. You've tried everything—until you discover the power of chanting and soothing sounds. Learn how this ancient Indian tradition supports sensory development, eases teething discomfort, and helps babies sleep better.</p>
+    Updated: 2026-12-28T14:47:20Z
+    Author: Nubokind Experts
+  - [Sensory Play Mat Floor Play Milestones 0-6 Months | Nubokind](https://nubokind.com/blogs/early-learning-sensory-development/sensory-play-mat-floor-play-milestones-0-6-months-nubokind): <p>Your baby's motor milestones aren't just about strength—they're about neural wiring. Discover how sensory play on a thoughtfully designed mat supports head control, rolling, and reaching from day one, backed by developmental neuroscience.</p>
+    Updated: 2026-12-28T15:06:47Z
+    Author: Nubokind Experts
+  - [Rolling, Reaching, Crawling: Play Mat Growth Stages | Nubokind](https://nubokind.com/blogs/early-learning-sensory-development/rolling-reaching-crawling-play-mat-growth-stages-nubokind): <p>Your baby's motor milestones—rolling, reaching, crawling—happen fastest on a thoughtfully set up play mat. Discover how to adjust your sensory mat as your baby grows from tummy time to independence, making it a 18-month  in development.</p>
+    Updated: 2026-12-28T15:59:17Z
     Author: Nubokind Experts
 
 ## Store Pages
 
-- [Our Philosophy: BIS  Baby Safety](https://nubokind.com/pages/our-philosophy): Safety first. Always. A baby's mouth is their first tool for exploring the world. Everything they pick up goes in. So the materials matter enormous...
-  Updated: 2026-10-01T12:34:48Z
+- [Our Philosophy: How nubo Nubokind Designs for Babies](https://nubokind.com/pages/our-philosophy): Safety first. Always. A baby's mouth is their first tool for exploring the world. Everything they pick up goes in. So the materials matter enormous...
+  Updated: 2026-12-26T15:01:54Z
 - [contact us: teething support and inquiries](https://nubokind.com/pages/contact): nubo: reach out with your teething questions and feedback! Use our contact form or email us for friendly support and expert advice.
   Updated: 2025-06-13T12:11:54Z
 - [Teething FAQs: Symptoms, Relief & Nubo Teether Tips](https://nubokind.com/pages/faq): About Nubokind Teethers Are your teethers safe for my baby? Yes. All our teethers are BIS  under IS 9873 — India's mandatory safety standa...
   Updated: 2026-03-31T07:38:23Z
-- [About Nubokind: BIS  Baby Brand India](https://nubokind.com/pages/about-us): nubo makes baby products that are actually safe Most baby teethers sold in India are not tested. They carry no certification. Parents have no way t...
-  Updated: 2026-10-09T06:46:27Z
+- [About nubo Nubokind, an Indian Baby Products Brand](https://nubokind.com/pages/about-us): nubo makes baby products that are actually safe Most baby teethers sold in India are not tested. They carry no certification. Parents have no way t...
+  Updated: 2026-12-26T15:01:54Z
 
 ## Policies
 
