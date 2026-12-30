@@ -6,12 +6,12 @@
 - Timezone: Europe/Kyiv
 - Created At: 2024-03-04T11:34:27Z
 - Contact Email: wow777collar@gmail.com
-- Updated At: 2026-12-22T01:14:15.413Z
+- Updated At: 2026-12-30T00:58:24.798Z
 
 ## Products
 
 - [Handmade AirTag Dog Collar, Leather Personalized AirTag Dog Collar](https://wowcollar.com/products/leather-airtag-dog-collar-clip): Be sure your dog is stylish and secure with our Handmade Leather AirTag Dog Collar. Crafted from premium leather, this durable and elegant collar can be personalized with your information, making your furry friend always traceable. Shop now for a high-quality leather dog collar that combines style and safety.
-  Updated: 2026-12-17T13:39:08Z
+  Updated: 2026-12-23T13:24:14Z
   Vendor: WowCollar
   Product Type: 
   Availability: Available
@@ -197,7 +197,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-collar-itag-clip-5-g-clean_e88df84f-00ce-4bc0-ab61-59bdf58a2804.jpg?v=1730404940
     Price: $64.99 USD
 - [Leather AirTag Cat Collar, Handmade Personalized AirTag Cat Collar](https://wowcollar.com/products/leather-airtag-cat-collar): Keep your cat stylish and secure with our Handmade Leather AirTag Cat Collar. Crafted from premium leather, this durable and elegant Personalized AirTag Cat Collar can be customized with your cat's name, ensuring your furry friend is always traceable. It's a great leather collar for outdoor cats.
-  Updated: 2026-12-17T13:39:08Z
+  Updated: 2026-12-23T13:24:17Z
   Vendor: WowCollar
   Product Type: 
   Availability: Available
@@ -239,7 +239,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/cat-collar-itag-5-r-clean_57fb7400-6c5b-4f29-9173-446f102ae08d.jpg?v=1730394596
     Price: $39.99 USD
 - [Leather AirTag Dog Collar, Handmade Personalized AirTag Dog Collar](https://wowcollar.com/products/leather-airtag-dog-collar): Keep your dog stylish and secure with our Handmade Leather AirTag Dog Collar. Crafted from premium leather, this durable and elegant Personalized AirTag Dog Collar can be customized with your information, ensuring your furry friend is always traceable. Shop now for quality and peace of mind.
-  Updated: 2026-12-17T13:39:09Z
+  Updated: 2026-12-23T05:24:32Z
   Vendor: WowCollar
   Product Type: 
   Availability: Available
@@ -425,7 +425,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-collar-itag-5-r-clean_328ddb69-040c-4e6e-8554-489c3a5485d4.jpg?v=1730409239
     Price: $59.99 USD
 - [Personalized AirTag Cat Collar, Leather Handmade AirTag Cat Collar](https://wowcollar.com/products/leather-airtag-cat-collar-clip): Ensure your cat is stylish and secure with our Handmade Leather AirTag Cat Collar. Crafted from premium leather, this durable and elegant Handmade Cat Collar can be personalized with your cat's name, making your furry friend always traceable. Shop now for a high-quality leather cat collar that combines style and safety
-  Updated: 2026-12-17T13:39:09Z
+  Updated: 2026-12-23T13:24:19Z
   Vendor: WowCollar
   Product Type: 
   Availability: Available
@@ -467,7 +467,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/cat-collar-itag-clip-5-r-clean.jpg?v=1730217784
     Price: $44.99 USD
 - [Leather Leash for Dog, Handcrafted Genuine Leather Lead for Cat](https://wowcollar.com/products/leather-leash): Our handcrafted Leather Leash is a perfect blend of style and durability. It is perfect for both cats and dogs. Whether walking your dog or adventuring with your cat, our versatile leash is a stylish and reliable choice. Shop now for the perfect accessory for your furry friend.
-  Updated: 2026-12-17T13:39:09Z
+  Updated: 2026-12-28T21:52:16Z
   Vendor: Wow Collar
   Product Type: 
   Availability: Available
@@ -509,7 +509,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/leash-1-r.jpg?v=1715537883
     Price: $49.95 USD
 - [Handcrafted Personalized Leather Dog Collar - Customizable with Name & Number](https://wowcollar.com/products/leather-dog-collar-clip): Personalized Leather Dog Collar - Upgrade your pet's style. This Handcrafted Leather Dog Collar can be customized with your dog's name and number, combining elegance with security. Shop now for a unique, durable, and comfortable leather dog collar.
-  Updated: 2026-12-17T13:39:10Z
+  Updated: 2026-12-26T22:34:35Z
   Vendor: Wow Collar
   Product Type: 
   Availability: Available
@@ -881,7 +881,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-collar-5-r.jpg?v=1718640180
     Price: $34.95 USD
 - [Personalized Leather Cat Collar, Handcrafted Leather Cat Collar](https://wowcollar.com/products/leather-cat-collar-1): Discover our Personalized Leather Cat Collar, meticulously handcrafted from premium leather. Customize your collar with your cat's name for a unique touch. Shop our Handcrafted Leather Cat Collar for style, security, and comfort for your cat today!
-  Updated: 2026-12-17T13:39:10Z
+  Updated: 2026-12-24T00:52:30Z
   Vendor: Wow Collar
   Product Type: 
   Availability: Available
@@ -1043,7 +1043,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/leash-1-r_af93409e-7803-4276-99c2-d6491dce7620.jpg?v=1716888254
     Price: $49.95 USD
 - [Personalized AirTag Cat Collar, Leather Handmade AirTag Cat Collar](https://wowcollar.com/products/engraved-leather-airtag-cat-collar-clip): Ensure your cat is stylish and secure with our Handmade Leather AirTag Cat Collar. Crafted from premium leather, this durable and elegant Handmade Cat Collar can be personalized with your cat's name, making your furry friend always traceable. Shop now for a high-quality leather cat collar that combines style and safety
-  Updated: 2026-12-17T13:39:11Z
+  Updated: 2026-12-23T13:24:20Z
   Vendor: WowCollar
   Product Type: 
   Availability: Available
@@ -1085,7 +1085,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/cat-collar-itag-clip-5-r-clean_348bacf9-4d87-436e-86d9-ed62a706a783.jpg?v=1730294281
     Price: $44.99 USD
 - [Leather AirTag Cat Collar, Handmade Personalized AirTag Cat Collar](https://wowcollar.com/products/engraved-leather-airtag-cat-collar): Keep your cat stylish and secure with our Handmade Leather AirTag Cat Collar. Crafted from premium leather, this durable and elegant Personalized AirTag Cat Collar can be customized with your cat's name, ensuring your furry friend is always traceable. It's a great leather collar for outdoor cats.
-  Updated: 2026-12-17T13:39:11Z
+  Updated: 2026-12-23T13:24:17Z
   Vendor: WowCollar
   Product Type: 
   Availability: Available
@@ -1127,7 +1127,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/cat-collar-itag-5-r-clean.jpg?v=1730392844
     Price: $39.99 USD
 - [Personalized Leather Cat Collar with Engraved Name Plate](https://wowcollar.com/products/engraved-leather-cat-collar): Personalized leather cat collar with an engraved name plate for your cat’s name and phone number. Handmade from full-grain leather in 9 colors, sizes S and M.
-  Updated: 2026-12-17T13:39:12Z
+  Updated: 2026-12-24T23:19:51Z
   Vendor: Wow Collar
   Product Type: 
   Availability: Available
@@ -1205,7 +1205,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/cat-collar-5-r_ec83dcf5-e92c-4eca-ab36-4270be65d589.jpg?v=1715632888
     Price: $39.95 USD
 - [Engraved Handmade AirTag Dog Collar, Leather Personalized AirTag Dog Collar](https://wowcollar.com/products/leather-airtag-dog-collar-clip-copy): Be sure your dog is stylish and secure with our Handmade Leather AirTag Dog Collar. Crafted from premium leather, this durable and elegant collar can be personalized with your information, making your furry friend always traceable. Shop now for a high-quality leather dog collar that combines style and safety.
-  Updated: 2026-12-17T13:39:12Z
+  Updated: 2026-12-23T13:24:21Z
   Vendor: WowCollar
   Product Type: 
   Availability: Available
@@ -1391,7 +1391,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-collar-itag-clip-5-g-clean.jpg?v=1730403944
     Price: $64.99 USD
 - [Engraved Leather AirTag Dog Collar, Handmade Personalized AirTag Dog Collar](https://wowcollar.com/products/leather-airtag-dog-collar-copy): Keep your dog stylish and secure with our Handmade Leather AirTag Dog Collar. Crafted from premium leather, this durable and elegant Personalized AirTag Dog Collar can be customized with your information, ensuring your furry friend is always traceable. Shop now for quality and peace of mind.
-  Updated: 2026-12-17T13:39:12Z
+  Updated: 2026-12-28T23:48:15Z
   Vendor: WowCollar
   Product Type: 
   Availability: Available
@@ -1763,7 +1763,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-collar-5-r.jpg?v=1718640180
     Price: $54.95 USD
 - [Handcrafted Personalized Leather Dog Collar - Customizable with Name & Number](https://wowcollar.com/products/engraved-leather-dog-collar-clip): Personalized Leather Dog Collar - Upgrade your pet's style. This Handcrafted Leather Dog Collar can be customized with your dog's name and number, combining elegance with security. Shop now for a unique, durable, and comfortable leather dog collar.
-  Updated: 2026-12-20T22:12:17Z
+  Updated: 2026-12-26T22:34:35Z
   Vendor: Wow Collar
   Product Type: 
   Availability: Available
@@ -1949,7 +1949,7 @@
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-collar-clip-5-r.jpg?v=1718639168
     Price: $59.95 USD
 - [Handmade Leather Cat Harness – Personalized Cat Harness and Leash for Secure & Stylish Walks](https://wowcollar.com/products/embossed-leather-cat-harness): Discover our handmade personalized leather cat harness – the perfect blend of style and comfort. This durable cat harness and leash set ensures a secure fit for your feline friend. It is ideal as a kitten harness for safe outdoor adventures!
-  Updated: 2026-12-17T13:39:13Z
+  Updated: 2026-12-24T00:52:30Z
   Vendor: Wow Collar
   Product Type: 
   Availability: Available
@@ -2452,192 +2452,42 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-2-1-r.jpg?v=1753823644
     Price: $79.95 USD
-- [Handmade Leather Dog Harness – Personalized & Durable](https://wowcollar.com/products/leather-dog-harness): Shop our handmade leather dog harness with custom name and phone engraving. Durable, adjustable, and perfect for small dogs. Stylish, safe & comfortable.
-  Updated: 2026-12-17T13:39:15Z
-  Vendor: Wow Collar
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-v.jpg?v=1753990285
-  - [Burgundy / XS](https://wowcollar.com/products/leather-dog-harness?variant=45257727443134)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-v.jpg?v=1753990285
-    Price: $79.95 USD
-  - [Burgundy / S](https://wowcollar.com/products/leather-dog-harness?variant=45257725673662)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-v.jpg?v=1753990285
-    Price: $89.95 USD
-  - [Burgundy / M](https://wowcollar.com/products/leather-dog-harness?variant=45257725706430)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-v.jpg?v=1753990285
-    Price: $99.95 USD
-  - [Burgundy / L](https://wowcollar.com/products/leather-dog-harness?variant=45257725739198)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-v.jpg?v=1753990285
-    Price: $109.95 USD
-  - [Cognac / XS](https://wowcollar.com/products/leather-dog-harness?variant=45257727475902)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bn.jpg?v=1753990614
-    Price: $79.95 USD
-  - [Cognac / S](https://wowcollar.com/products/leather-dog-harness?variant=45257725018302)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bn.jpg?v=1753990614
-    Price: $89.95 USD
-  - [Cognac / M](https://wowcollar.com/products/leather-dog-harness?variant=45257725051070)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bn.jpg?v=1753990614
-    Price: $99.95 USD
-  - [Cognac / L](https://wowcollar.com/products/leather-dog-harness?variant=45257725083838)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bn.jpg?v=1753990614
-    Price: $109.95 USD
-  - [Green / XS](https://wowcollar.com/products/leather-dog-harness?variant=45257727508670)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-gn.jpg?v=1753990921
-    Price: $79.95 USD
-  - [Green / S](https://wowcollar.com/products/leather-dog-harness?variant=45257724887230)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-gn.jpg?v=1753990921
-    Price: $89.95 USD
-  - [Green / M](https://wowcollar.com/products/leather-dog-harness?variant=45257724919998)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-gn.jpg?v=1753990921
-    Price: $99.95 USD
-  - [Green / L](https://wowcollar.com/products/leather-dog-harness?variant=45257724952766)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-gn.jpg?v=1753990921
-    Price: $109.95 USD
-  - [Black / XS](https://wowcollar.com/products/leather-dog-harness?variant=45257727541438)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bk.jpg?v=1753991241
-    Price: $79.95 USD
-  - [Black / S](https://wowcollar.com/products/leather-dog-harness?variant=45257725149374)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bk.jpg?v=1753991241
-    Price: $89.95 USD
-  - [Black / M](https://wowcollar.com/products/leather-dog-harness?variant=45257725182142)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bk.jpg?v=1753991241
-    Price: $99.95 USD
-  - [Black / L](https://wowcollar.com/products/leather-dog-harness?variant=45257725214910)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bk.jpg?v=1753991241
-    Price: $109.95 USD
-  - [Vintage Brown / XS](https://wowcollar.com/products/leather-dog-harness?variant=45257727574206)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-y.jpg?v=1753991599
-    Price: $79.95 USD
-  - [Vintage Brown / S](https://wowcollar.com/products/leather-dog-harness?variant=45257725280446)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-y.jpg?v=1753991599
-    Price: $89.95 USD
-  - [Vintage Brown / M](https://wowcollar.com/products/leather-dog-harness?variant=45257725313214)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-y.jpg?v=1753991599
-    Price: $89.95 USD
-  - [Vintage Brown / L](https://wowcollar.com/products/leather-dog-harness?variant=45257725345982)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-y.jpg?v=1753991599
-    Price: $109.95 USD
-  - [Blue / XS](https://wowcollar.com/products/leather-dog-harness?variant=45257727606974)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bl.jpg?v=1753992068
-    Price: $79.95 USD
-  - [Blue / S](https://wowcollar.com/products/leather-dog-harness?variant=45257725411518)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bl.jpg?v=1753992068
-    Price: $89.95 USD
-  - [Blue / M](https://wowcollar.com/products/leather-dog-harness?variant=45257725444286)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bl.jpg?v=1753992068
-    Price: $99.95 USD
-  - [Blue / L](https://wowcollar.com/products/leather-dog-harness?variant=45257725477054)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-bl.jpg?v=1753992068
-    Price: $109.95 USD
-  - [Brown / XS](https://wowcollar.com/products/leather-dog-harness?variant=45257727639742)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-db.jpg?v=1753992446
-    Price: $79.95 USD
-  - [Brown / S](https://wowcollar.com/products/leather-dog-harness?variant=45257725542590)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-db.jpg?v=1753992446
-    Price: $89.95 USD
-  - [Brown / M](https://wowcollar.com/products/leather-dog-harness?variant=45257725575358)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-db.jpg?v=1753992446
-    Price: $99.95 USD
-  - [Brown / L](https://wowcollar.com/products/leather-dog-harness?variant=45257725608126)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-db.jpg?v=1753992446
-    Price: $109.95 USD
-  - [Red / XS](https://wowcollar.com/products/leather-dog-harness?variant=45257727705278)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-r.jpg?v=1753992675
-    Price: $79.95 USD
-  - [Red / S](https://wowcollar.com/products/leather-dog-harness?variant=45257725935806)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-r.jpg?v=1753992675
-    Price: $89.95 USD
-  - [Red / M](https://wowcollar.com/products/leather-dog-harness?variant=45257725968574)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-r.jpg?v=1753992675
-    Price: $99.95 USD
-  - [Red / L](https://wowcollar.com/products/leather-dog-harness?variant=45257726001342)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-r.jpg?v=1753992675
-    Price: $109.95 USD
-  - [Grey / XS](https://wowcollar.com/products/leather-dog-harness?variant=45257727672510)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-g.jpg?v=1753993102
-    Price: $79.95 USD
-  - [Grey / S](https://wowcollar.com/products/leather-dog-harness?variant=45257725804734)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-g.jpg?v=1753993102
-    Price: $89.95 USD
-  - [Grey / M](https://wowcollar.com/products/leather-dog-harness?variant=45257725837502)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-g.jpg?v=1753993102
-    Price: $99.95 USD
-  - [Grey / L](https://wowcollar.com/products/leather-dog-harness?variant=45257725870270)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0650/6869/5742/files/dog-3-1-g.jpg?v=1753993102
-    Price: $109.95 USD
-[List Continued](https://wowcollar.com/a/llms-agent/llms.txt?shop=1-petshop.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NTM3MzYyNTMwNDk0LCJsYXN0X3ZhbHVlIjoiODUzNzM2MjUzMDQ5NCJ9)
+[List Continued](https://wowcollar.com/a/llms-agent/llms.txt?shop=1-petshop.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NTMzNDEyMDUzMTgyLCJsYXN0X3ZhbHVlIjoiODUzMzQxMjA1MzE4MiJ9)
 
 ## Collections
 
 - [Bestsellers](https://wowcollar.com/collections/frontpage): Discover WowCollar’s best- leather collars, dog harnesses, cat gear, and accessories. Handmade, customizable, and crafted for comfort and style.
-  Updated: 2026-12-16T17:52:09Z
+  Updated: 2026-12-29T12:17:29Z
   Total Products: 8
 - [Dog Accessories](https://wowcollar.com/collections/dog-accessories): Explore premium dog accessories at WowCollar — from handcrafted leather collars and harnesses to collars with AirTag holders and poop bag cases. Smart, safe & stylish.
-  Updated: 2026-12-21T12:13:15Z
+  Updated: 2026-12-29T12:17:29Z
   Total Products: 19
 - [Cat Accessories](https://wowcollar.com/collections/cat-accessories): Shop handmade cat accessories at WowCollar. Discover leather cat harnesses, personalized cat collars, AirTag collars, and matching leather leashes.
-  Updated: 2026-12-16T17:52:09Z
+  Updated: 2026-12-29T12:17:29Z
   Total Products: 12
 - [Accessories](https://wowcollar.com/collections/accessories): Shop stylish pet accessories for dogs and cats at WowCollar. Discover leather poop bag holders, engraved ID tags, and collars with built-in AirTag holders.
-  Updated: 2026-12-16T17:52:09Z
+  Updated: 2026-12-29T12:17:29Z
   Total Products: 7
 - [Leather Airtag Dog Collar](https://wowcollar.com/collections/leather-airtag-dog-collar): Upgrade your pet's look with our Handmade Leather AirTag Dog Collar. This personalized dog collar features embossed name and number options in black, silver, or gold. Choose hardware in silver, gold, or copper. Our leather dog collar includes an AirTag holder for easy tracking. Shop now!
-  Updated: 2026-12-16T17:52:09Z
+  Updated: 2026-12-29T12:17:29Z
   Total Products: 4
 - [Leather Dog Collar](https://wowcollar.com/collections/leather-dog-collar): Shop premium leather dog collars at WowCollar. Handmade, customizable with name & number, available in multiple colors. Stylish, durable & pet-safe.
-  Updated: 2026-12-21T12:13:15Z
+  Updated: 2026-12-22T12:18:27Z
   Total Products: 8
 - [Leather Dog Leashes](https://wowcollar.com/collections/leather-dog-leashes): Shop handmade leather dog leashes at WowCollar. Crafted from genuine leather and built to last. Pair with our matching collars and harnesses for a full set.
-  Updated: 2026-12-16T17:52:09Z
+  Updated: 2026-12-29T12:17:29Z
   Total Products: 2
 - [Leather Airtag Cat Collar](https://wowcollar.com/collections/leather-airtag-cat-collar): Keep your feline safe with our Leather AirTag Cat Collar. This personalized collar with an AirTag holder ensures your cat is easily trackable and stylish. Crafted from genuine leather, our leather cat collar offers durability and comfort. Our leather cat collar combines elegance and functionality.
   Updated: 2026-12-16T17:52:09Z
   Total Products: 4
 - [Leather Cat Collar](https://wowcollar.com/collections/leather-cat-collar): Enhance your cat's style with our Handmade Leather Cat Collar. This Personalized Cat Collar features your cat's name and number in black, silver, or gold embossing. Choose silver, gold, or copper hardware. Each collar is handcrafted and double-checked for quality. Shop now for safety and elegance.
-  Updated: 2026-12-16T17:52:10Z
+  Updated: 2026-12-29T12:17:29Z
   Total Products: 3
 - [Leather Cat Leashes](https://wowcollar.com/collections/leather-cat-leashes): Shop handcrafted leather cat leashes at WowCollar. Durable, stylish, and made from genuine leather. Perfect match for our collars and harnesses.
   Updated: 2026-12-16T17:52:10Z
   Total Products: 1
 - [Shop](https://wowcollar.com/collections/all): Browse all WowCollar products in one place. Shop handcrafted leather pet collars, dog harnesses, collars with AirTag holders, leashes, and stylish accessories.
-  Updated: 2026-12-21T12:13:15Z
+  Updated: 2026-12-29T12:17:29Z
   Total Products: 32
 - [Leather Dog Harness](https://wowcollar.com/collections/dog-harness): Shop handmade leather dog harnesses at WowCollar. Custom name engraving, AirTag-ready options, and a secure fit for small and big dogs. Durable, stylish & safe.
   Updated: 2026-12-16T17:52:10Z
@@ -2646,7 +2496,7 @@
   Updated: 2026-12-16T17:52:10Z
   Total Products: 3
 - [New! Shopify performance sharing is now turned on](https://wowcollar.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-12-21T12:13:15Z
+  Updated: 2026-12-29T12:17:29Z
   Total Products: 32
 
 ## Blogs
@@ -3302,6 +3152,30 @@
     Author: WowCollar
   - [Top Airtag Dog Collars and Harness Options for Tech-Savvy Pet Parents](https://wowcollar.com/blogs/news/top-airtag-dog-collars-and-harness-options-for-tech-savvy-pet-parents): Top Airtag Dog Collars and Harness Options for Tech-Savvy Pet Parents
     Updated: 2026-12-22T00:27:32Z
+    Author: WowCollar
+  - [Spoiling Your Small Dog: The Best Harnesses for Style and Comfort](https://wowcollar.com/blogs/news/spoiling-your-small-dog-the-best-harnesses-for-style-and-comfort): Spoiling Your Small Dog: The Best Harnesses for Style and Comfort
+    Updated: 2026-12-23T00:42:30Z
+    Author: WowCollar
+  - [Choosing the Best No Pull Dog Harness: Balancing Control and Freedom](https://wowcollar.com/blogs/news/choosing-the-best-no-pull-dog-harness-balancing-control-and-freedom): Choosing the Best No Pull Dog Harness: Balancing Control and Freedom
+    Updated: 2026-12-24T00:43:05Z
+    Author: WowCollar
+  - [A Guide to Dog Harnesses for Pulling Dogs: Solutions for Energetic Breeds](https://wowcollar.com/blogs/news/a-guide-to-dog-harnesses-for-pulling-dogs-solutions-for-energetic-breeds): A Guide to Dog Harnesses for Pulling Dogs: Solutions for Energetic Breeds
+    Updated: 2026-12-25T00:44:44Z
+    Author: WowCollar
+  - [Exploring the Art of Leather in Cat and Dog Collars: A Style Guide](https://wowcollar.com/blogs/news/exploring-the-art-of-leather-in-cat-and-dog-collars-a-style-guide): Exploring the Art of Leather in Cat and Dog Collars: A Style Guide
+    Updated: 2026-12-26T00:31:31Z
+    Author: WowCollar
+  - [Navigating Cat Harness Leashes: Best Choices for Adventure-Loving Felines](https://wowcollar.com/blogs/news/navigating-cat-harness-leashes-best-choices-for-adventure-loving-felines): Navigating Cat Harness Leashes: Best Choices for Adventure-Loving Felines
+    Updated: 2026-12-27T00:32:05Z
+    Author: WowCollar
+  - [Transitioning to Airtag Cat Collars: Security Tips for Pet Owners](https://wowcollar.com/blogs/news/transitioning-to-airtag-cat-collars-security-tips-for-pet-owners): Transitioning to Airtag Cat Collars: Security Tips for Pet Owners
+    Updated: 2026-12-28T00:43:44Z
+    Author: WowCollar
+  - [Exploring Trending Dog Collars with Name Plates for Stylish Walks](https://wowcollar.com/blogs/news/exploring-trending-dog-collars-with-name-plates-for-stylish-walks): Exploring Trending Dog Collars with Name Plates for Stylish Walks
+    Updated: 2026-12-29T00:31:55Z
+    Author: WowCollar
+  - [Understanding the Features of No Pull Dog Harnesses for Better Control](https://wowcollar.com/blogs/news/understanding-the-features-of-no-pull-dog-harnesses-for-better-control): Understanding the Features of No Pull Dog Harnesses for Better Control
+    Updated: 2026-12-30T00:31:02Z
     Author: WowCollar
 
 ## Store Pages
