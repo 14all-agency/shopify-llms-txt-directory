@@ -7,12 +7,12 @@
 - Currency: EUR
 - Timezone: Europe/Berlin
 - Created At: 2025-11-02T16:10:48Z
-- Updated At: 2026-12-22T01:13:16.322Z
+- Updated At: 2026-12-30T01:12:04.724Z
 
 ## Products
 
 - [CTC Bikers Best Tee – Señoras](https://el-capitano.net/products/el-capitano-tee-ctc-bikers-best): Klares Design. Bequemer Sitz. Gemacht für Frauen, die ihren eigenen Weg gehen und sich nicht jeder Mode anpassen müssen. Das CTC Bikers Best Tee – Señoras kombiniert einen femininen Fit mit einem angenehmen Tragegefühl und einem klassischen Oldschool-Print ohne überladenen Look. Der Stoff trägt sich weich und leicht, bleibt dabei strapazierfähig und alltagstauglich. Ob unterwegs, beim Treffen mit Freunden oder einfach im normalen Alltag. Das Shirt passt überall dort hin, wo Menschen lieber selbst entscheiden als mitzulaufen. Teil der originalen CTC Community Series. Details Damen Fit mit dezenter Taillierung angenehm weiches Tragegefühl halsferner Rundhalsausschnitt strapazierfähig und langlebig hochwertiger Frontdruck tiefschwarzer Stoff Teil der El Capitano Premium Originals-Kollektion
-  Updated: 2026-12-18T04:12:44Z
+  Updated: 2026-12-24T02:40:03Z
   Vendor: El Capitano
   Product Type: Shirt
   Availability: Available
@@ -48,7 +48,7 @@
   - [3XL](https://el-capitano.net/products/el-capitano-tee-ctc-buffalo-rider?variant=56155927576962)
     Availability: Not Available
 - [DILLIGAF Tee – Señoras](https://el-capitano.net/products/el-capitano-tee-dilligaf): Nicht laut. Trotzdem eindeutig. Das DILLIGAF Tee – Señoras kombiniert einen schlichten Frontprint mit einem auffälligen Rückenmotiv im klassischen CTC-Stil. Der feminine Schnitt sitzt angenehm, ohne einzuengen, während der weiche Stoff für hohen Tragekomfort im Alltag sorgt. Das Shirt wirkt bewusst unkompliziert und setzt auf einen klaren Look statt auf perfekte Hochglanz-Inszenierung. Der große Backprint bringt genau die richtige Portion Charakter mit, ohne überladen zu wirken. Für Menschen, die nicht jeden Trend mitmachen müssen, um ihren eigenen Stil zu tragen. Details Damen Fit mit dezenter Taillierung angenehm weiches Tragegefühl halsferner Rundhalsausschnitt strapazierfähig und langlebig Front- und Rückenprint tiefschwarzer Stoff Teil der El Capitano Premium Originals-Kollektion
-  Updated: 2026-12-18T04:12:45Z
+  Updated: 2026-12-24T02:40:09Z
   Vendor: El Capitano
   Product Type: Shirt
   Availability: Available
@@ -66,7 +66,7 @@
   - [3XL](https://el-capitano.net/products/el-capitano-tee-dilligaf?variant=56156214919554)
     Availability: Available
 - [F.U.C.K. Y.O.U. Tee – Señoras](https://el-capitano.net/products/el-capitano-tee-f-u-c-k-y-o-u): Nicht jedes Shirt muss freundlich sein. Das F.U.C.K. Y.O.U. Tee – Señoras setzt auf einen klaren Look mit bewusst provokantem Statement und einem zurückhaltenden schwarzen Backprint. Der feminine Schnitt sitzt angenehm körpernah, während der weiche Stoff für hohen Tragekomfort sorgt. Trotz der deutlichen Botschaft wirkt das Design nicht überladen, sondern reduziert und direkt. Ein Shirt für Tage, an denen Diskussionen einfach unnötig sind. Details Damen Fit mit dezenter Taillierung angenehm weiches Tragegefühl halsferner Rundhalsausschnitt strapazierfähig und langlebig Frontprint mit großem Statement dezenter Rückenprint tiefschwarzer Stoff Teil der El Capitano Premium Originals-Kollektion
-  Updated: 2026-12-18T04:12:46Z
+  Updated: 2026-12-24T02:40:10Z
   Vendor: El Capitano
   Product Type: Shirt
   Availability: Available
@@ -84,7 +84,7 @@
   - [3XL](https://el-capitano.net/products/el-capitano-tee-f-u-c-k-y-o-u?variant=56156225700226)
     Availability: Available
 - [CTC Bikers Best Zip Hoodie – Señoras](https://el-capitano.net/products/el-capitano-zip-hoodie-ctc-bikers-best): Gemacht für kühle Tage und lange Abende. Der CTC Bikers Best Zip Hoodie – Señoras kombiniert angenehmen Tragekomfort mit einem markanten Rückenprint im klassischen Oldschool-Look. Der feminine Schnitt sitzt bequem, ohne einzuengen, während das weiche Material angenehm warm hält und sich unkompliziert im Alltag tragen lässt. Vorne bewusst reduziert, hinten mit klarer Präsenz. Der durchgehende 2-Wege-Reißverschluss, die Kapuze mit Kordelzug und die praktischen Taschen machen den Hoodie alltagstauglich, ohne den klaren Look zu verlieren. Teil der originalen CTC Community Series. Details Damen Fit mit dezenter Taillierung angenehm weiches Tragegefühl Kapuze mit Kordelzug zwei seitliche Taschen zusätzliche Reißverschlusstasche verdeckter 2-Wege-Reißverschluss strapazierfähig und langlebig markanter Rückenprint Teil der El Capitano Premium Originals-Kollektion
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Hoodie
   Availability: Available
@@ -100,7 +100,7 @@
   - [2XL](https://el-capitano.net/products/el-capitano-zip-hoodie-ctc-bikers-best?variant=56161654571394)
     Availability: Available
 - [CTC Buffalo Rider Zip Hoodie – Señoras](https://el-capitano.net/products/el-capitano-zip-hoodie-ctc-buffalo-rider): Angenehm zu tragen. Klar im Look. Der CTC Buffalo Rider Zip Hoodie – Señoras verbindet weichen Tragekomfort mit einem markanten Rückenprint im klassischen Buffalo Rider Design. Der feminine Schnitt sitzt bequem und alltagstauglich, ohne einzuengen. Das Material hält angenehm warm, während Kapuze, 2-Wege-Reißverschluss und praktische Taschen den Hoodie vielseitig tragbar machen. Vorne bewusst reduziert, hinten mit deutlicher Präsenz. Ein Hoodie für kühle Tage, spontane Touren und lange Abende draußen. Ohne übertriebenen Look, aber mit genug Charakter, um nicht beliebig zu wirken. Teil der originalen CTC Community Series. Details Damen Fit mit dezenter Taillierung angenehm weiches Tragegefühl Kapuze mit Kordelzug zwei seitliche Taschen zusätzliche Reißverschlusstasche verdeckter 2-Wege-Reißverschluss strapazierfähig und langlebig markanter Rückenprint Teil der El Capitano Premium Originals-Kollektion
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Hoodie
   Availability: Available
@@ -116,7 +116,7 @@
   - [2XL](https://el-capitano.net/products/el-capitano-zip-hoodie-ctc-buffalo-rider?variant=56161727381890)
     Availability: Available
 - [DILLIGAF Zip Hoodie – Señoras](https://el-capitano.net/products/el-capitano-zip-hoodie-dilligaf): Für Tage, an denen Diskussionen überbewertet sind. Der DILLIGAF Zip Hoodie – Señoras bringt genau die richtige Mischung aus Komfort, Haltung und klarer Ansage mit. Ohne künstlich laut zu sein. Menschen versuchen ständig, jedem zu gefallen. Anstrengendes Hobby eigentlich. 😏 Der taillierte Damen Fit sitzt angenehm körpernah, ohne einzuengen. Das weiche Material sorgt für hohen Tragekomfort, während Kapuze, robuster 2-Wege-Reißverschluss und zusätzliche Reißverschlusstasche den Hoodie alltagstauglich machen. Vorne bewusst clean gehalten, hinten mit markantem DILLIGAF-Print und klassischem CTC-Style. Für kalte Tage, lange Nächte und alle Wege, die du lieber selbst gehst. Details Damen Fit mit dezenter Taillierung super weich und angenehm zu tragen Kapuze mit Kordelzug zwei seitliche Taschen zusätzliche Reißverschlusstasche durchgehender, verdeckter 2-Wege-Reißverschluss strapazierfähig und langlebig markanter Rückenprint im Oldschool-Style Teil der El Capitano Premium Originals-Kollektion
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Hoodie
   Availability: Available
@@ -132,7 +132,7 @@
   - [2XL](https://el-capitano.net/products/el-capitano-zip-hoodie-dilligaf?variant=56161734754690)
     Availability: Available
 - [F.U.C.K. Y.O.U. Zip Hoodie – Señoras](https://el-capitano.net/products/el-capitano-zip-hoodie-f-u-c-k-y-o-u): Für Menschen mit Haltung. Keine Regeln. Kein Plan B.Nicht für die Masse. Der F.U.C.K. Y.O.U. Zip Hoodie ist nichts für angepasste Sonntagslächeln und weichgespültes Gelaber. Klare Kante, schwerer Stoff und ein Rückenprint, der nicht um Erlaubnis fragt. Für Frauen, die lieber anecken als hinterherlaufen. Anziehen. Reißverschluss hoch. Eigenen Weg fahren.Der Rest kann diskutieren, posten oder motivierende Kalenderspüche teilen. 🏴 Details: Passform: Damen Fit mit dezenter Taillierung Tragegefühl: Super weich und angenehm zu tragen, ohne einzuengen Kapuze: Kapuze mit Kordelzug Taschen: Zwei seitliche Taschen sowie eine zusätzliche Reißverschlusstasche Verschluss: Durchgehender, verdeckter 2-Wege-Reißverschluss Haltbarkeit: Strapazierfähig, auch bei häufigem Waschen Teil der El Capitano Premium Originals-Kollektion.
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Hoodie
   Availability: Available
@@ -148,7 +148,7 @@
   - [2XL](https://el-capitano.net/products/el-capitano-zip-hoodie-f-u-c-k-y-o-u?variant=56161926480258)
     Availability: Not Available
 - [CTC Bikers Best Sweat Jacke – Señoras](https://el-capitano.net/products/el-capitano-sweat-jacke-ctc-bikers-best-kopie): Für Menschen mit Haltung. Bleibt, wenn's ernst wird.Nicht für die Masse. Die CTC Bikers Best Sweat Jacke ist keine Deko für Instagram-Kaffeeausfahrten. Sie ist für kalte Morgen, lange Strecken und Menschen, die lieber fahren als reden. Cleaner Schnitt vorne, kompromissloser Backprint hinten. Genau die Mischung aus Haltung und Straße, die zu El Capitano passt. 🏴 Kein Fashion-Zirkus.Keine Hochglanz-Lifestyle-Nummer.Einfach ehrliche Streetwear für Frauen, die ihren eigenen Kurs fahren und sich dafür nicht erklären müssen. Teil der originalen CTC Community Series. Details: Passform: Damen Fit mit dezenter Taillierung Tragegefühl: Super weich und angenehm zu tragen, ohne einzuengen Taschen: Zwei seitliche Taschen mit Reißverschluss Verschluss: Durchgehender, verdeckter 2-Wege-Reißverschluss Haltbarkeit: Strapazierfähig, auch bei häufigem Waschen Teil der El Capitano Premium Originals-Kollektion.
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Jacke
   Availability: Available
@@ -164,7 +164,7 @@
   - [2XL](https://el-capitano.net/products/el-capitano-sweat-jacke-ctc-bikers-best-kopie?variant=56162687254914)
     Availability: Not Available
 - [CTC Buffalo Rider Sweat Jacke – Señoras](https://el-capitano.net/products/el-capitano-sweat-jacke-ctc-buffalo-biker): Kein Hochglanz. Kein Theater. Die Buffalo Rider Sweat Jacke steht für Frauen,, die ihren eigenen Kurs gehen, ohne ständig Aufmerksamkeit zu brauchen. Der große Buffalo auf dem Rücken macht klar, worum's geht: ruhig bleiben, Haltung behalten und nicht jedem Trend hinterherrennen. 🦸 Gemacht für draußen, lange Tage und genau die Sorte Freiheit, die man nicht erklären muss. Nicht für die Masse. Part of the original CTC community series. Details: Passform: Damen Fit mit dezenter Taillierung Tragegefühl: Super weich und angenehm zu tragen, ohne einzuengen Taschen: Zwei seitliche Taschen mit Reißverschluss Verschluss: Durchgehender, verdeckter 2-Wege-Reißverschluss Haltbarkeit: Strapazierfähig, auch bei häufigem Waschen Teil der El Capitano Premium Originals-Kollektion.
-  Updated: 2026-12-21T11:44:30Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Jacke
   Availability: Available
@@ -180,7 +180,7 @@
   - [2XL](https://el-capitano.net/products/el-capitano-sweat-jacke-ctc-buffalo-biker?variant=56162779660674)
     Availability: Not Available
 - [DILLIGAF Sweat Jacke – Señoras](https://el-capitano.net/products/el-capitano-sweat-jacke-dilligaf): Nicht jede Frau will "nur" gefallen. Manche tragen lieber klare Ansagen auf dem Rücken. ☠️ Die DILLIGAF Sweat Jacke ist nichts für Menschen, die ständig Erklärung oder Zustimmung brauchen. Schwarzer Stoff, harter Kontrast, schwere Attitüde. Direkt, unbequem und genau deshalb richtig.Der große Rückenprint schreit nicht nach Aufmerksamkeit.Er macht einfach klar, dass dir fremde Meinungen ziemlich egal sind. Straight 'n Free.Nicht für die Masse. Details: Passform: Damen Fit mit dezenter Taillierung Tragegefühl: Super weich und angenehm zu tragen, ohne einzuengen Taschen: Zwei seitliche Taschen mit Reißverschluss Verschluss: Durchgehender, verdeckter 2-Wege-Reißverschluss Haltbarkeit: Strapazierfähig, auch bei häufigem Waschen Teil der El Capitano Premium Originals-Kollektion.
-  Updated: 2026-12-21T11:44:28Z
+  Updated: 2026-12-29T12:02:38Z
   Vendor: El Capitano
   Product Type: Jacke
   Availability: Available
@@ -196,7 +196,7 @@
   - [2XL](https://el-capitano.net/products/el-capitano-sweat-jacke-dilligaf?variant=56162803548546)
     Availability: Not Available
 - [F.U.C.K. Y.O.U. Sweat Jacke – Señoras](https://el-capitano.net/products/el-capitano-sweat-jacke-f-u-c-k-y-o-u): Nicht jede Frau will "nur" gefallen. Manche wollen einfach ihre Ruhe. ☠️ Die F.U.C.K. Y.O.U. Sweat Jacke für Damen verbindet einen cleanen, taillierten Look mit einer klaren Botschaft. Vorne zurückhaltend. Hinten kompromisslos. Genau dieser Gegensatz macht die Jacke so stark.Der feminine Schnitt sitzt körpernah, ohne unbequem zu werden. Der große Backprint liefert die eigentliche Ansage: kein Mitlaufen, kein Dauerlächeln, kein Verbiegen für fremde Erwartungen. Für Frauen, die lieber Haltung tragen als Trends. Nicht für die Masse. Details: Passform: Damen Fit mit dezenter Taillierung Tragegefühl: Super weich und angenehm zu tragen, ohne einzuengen Taschen: Zwei seitliche Taschen mit Reißverschluss Verschluss: Durchgehender, verdeckter 2-Wege-Reißverschluss Haltbarkeit: Strapazierfähig, auch bei häufigem Waschen Teil der El Capitano Premium Originals-Kollektion.
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Jacke
   Availability: Available
@@ -264,7 +264,7 @@
   - [7XL](https://el-capitano.net/products/el-capitano-tee-ctc-buffalo-biker?variant=56185563677058)
     Availability: Not Available
 - [DILLIGAF Tee – Caballeros](https://el-capitano.net/products/el-capitano-tee-a-dilligaf): Schlicht vorne. Deutlich hinten. Das DILLIGAF Tee – Caballeros kombiniert einen zurückhaltenden Frontprint mit einem großen Rückenmotiv im klassischen Oldschool-Style. Der gerade Schnitt sorgt für einen bequemen Sitz im Alltag, während sich der Stoff weich und angenehm tragen lässt. Das Shirt wirkt bewusst unkompliziert und setzt nicht auf künstliche Trends oder überladene Effekte. Der markante Backprint bringt Charakter mit, ohne laut wirken zu müssen. Genau richtig für Menschen, die ihren eigenen Stil tragen, ohne ständig Aufmerksamkeit zu suchen. Details Regular Fit mit geradem Schnitt angenehm weiches Tragegefühl halsferner Rundhalsausschnitt strapazierfähig und langlebig Front- und Rückenprint tiefschwarzer Stoff Teil der El Capitano Premium Originals-Kollektion
-  Updated: 2026-12-18T04:12:50Z
+  Updated: 2026-12-24T02:40:03Z
   Vendor: El Capitano
   Product Type: Shirt
   Availability: Available
@@ -290,7 +290,7 @@
   - [7XL](https://el-capitano.net/products/el-capitano-tee-a-dilligaf?variant=56185575571842)
     Availability: Not Available
 - [F.U.C.K.  Y.O.U. Tee – Caballeros](https://el-capitano.net/products/el-capitano-tee-a-f-u-c-k-y-o-u): Für Menschen mit Haltung.Für Tage ohne Kompromisse.Nicht für die Masse. Details: • Passform: Regular Fit mit geradem, bequemem Schnitt• Tragegefühl: Super weich und angenehm zu tragen, ohne einzuengen• Kragen: Halsferner, Rundhalsausschnitt• Haltbarkeit: Strapazierfähig, auch bei häufigem Waschen Teil der El Capitano Premium Originals-Kollektion.
-  Updated: 2026-12-18T04:12:51Z
+  Updated: 2026-12-24T02:40:00Z
   Vendor: El Capitano
   Product Type: Shirt
   Availability: Available
@@ -316,7 +316,7 @@
   - [7XL](https://el-capitano.net/products/el-capitano-tee-a-f-u-c-k-y-o-u?variant=56185582813570)
     Availability: Not Available
 - [CTC Bikers Best Zip Hoodie – Caballeros](https://el-capitano.net/products/el-capitano-zip-hoodie-ctc-bikers-best-1): Wärmend, bequem und klar im Look. Der CTC Bikers Best Zip Hoodie – Caballeros verbindet einen geraden Regular Fit mit einem markanten Rückenprint und alltagstauglichen Details ohne unnötigen Schnickschnack. Das weiche Material sorgt für ein angenehmes Tragegefühl, während Kapuze, 2-Wege-Reißverschluss und die zusätzlichen Taschen den Hoodie praktisch und vielseitig machen. Vorne bewusst reduziert, hinten mit deutlicher Oldschool-Optik. Ein Hoodie für kühle Tage, lange Abende und Menschen, die lieber auf langlebigen Stil setzen als auf kurzlebige Trends. Teil der originalen CTC Community Series. Details Regular Fit mit geradem Schnitt angenehm weiches Tragegefühl Kapuze mit Kordelzug zwei seitliche Taschen zusätzliche Reißverschlusstasche verdeckter 2-Wege-Reißverschluss strapazierfähig und langlebig markanter Rückenprint Teil der El Capitano Premium Originals-Kollektion
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Hoodie
   Availability: Available
@@ -338,7 +338,7 @@
   - [5XL](https://el-capitano.net/products/el-capitano-zip-hoodie-ctc-bikers-best-1?variant=56185685639554)
     Availability: Available
 - [CTC Buffalo Rider Zip Hoodie – Caballeros](https://el-capitano.net/products/el-capitano-zip-hoodie-ctc-buffalo-rider-1): Gemacht für draußen. Der CTC Buffalo Rider Zip Hoodie – Caballeros kombiniert angenehmen Tragekomfort mit einem markanten Buffalo Rider Rückenprint und klarer Oldschool-Optik. Der Regular Fit sitzt bequem und unkompliziert, ohne weit oder unförmig zu wirken. Das weiche Material hält angenehm warm und bleibt auch im Alltag robust. Mit Kapuze, stabilem 2-Wege-Reißverschluss und zusätzlicher Reißverschlusstasche ist der Hoodie nicht nur fürs Rumstehen an der Tanke gedacht. Menschen bauen erstaunlich viele kleine Rituale um Kleidung herum. Dieser hier macht wenigstens praktisch mit. 😏 Vorne bewusst reduziert, hinten mit deutlicher Präsenz. Für Touren, kühle Abende und alles, was nicht geschniegelt wirken soll. Teil der originalen CTC Community Series. Details Regular Fit mit geradem, bequemem Schnitt angenehm weiches Tragegefühl Kapuze mit Kordelzug zwei seitliche Taschen zusätzliche Reißverschlusstasche verdeckter 2-Wege-Reißverschluss strapazierfähig und langlebig markanter Rückenprint Teil der El Capitano Premium Originals-Kollektion
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Hoodie
   Availability: Available
@@ -360,7 +360,7 @@
   - [5XL](https://el-capitano.net/products/el-capitano-zip-hoodie-ctc-buffalo-rider-1?variant=56185797542274)
     Availability: Available
 - [DILLIGAF Zip Hoodie – Caballeros](https://el-capitano.net/products/el-capitano-zip-hoodie-ctc-buffalo-rider-dilligaf): Manche Ansagen brauchen keine Erklärung. Der DILLIGAF Zip Hoodie – Caballeros steht für klare Haltung, ehrliche Streetwear und kompromisslosen Oldschool-Style. Nicht geschniegelt. Nicht geschniegelt tun als wäre man rebellisch. Einfach direkt. Selten geworden heutzutage. 😏 Der Regular Fit sitzt bequem und unkompliziert, während das weiche Material angenehm warm hält, ohne schwer zu wirken. Mit Kapuze, stabilem 2-Wege-Reißverschluss und zusätzlicher Reißverschlusstasche ist der Hoodie gemacht für Alltag, Touren und lange Abende draußen. Vorne bewusst reduziert, hinten mit markantem DILLIGAF Rückenprint im klassischen CTC-Look. Genau richtig für Leute, die ihren eigenen Weg gehen und dabei nicht ständig Applaus brauchen. Details Regular Fit mit geradem, bequemem Schnitt super weich und angenehm zu tragen Kapuze mit Kordelzug zwei seitliche Taschen zusätzliche Reißverschlusstasche durchgehender, verdeckter 2-Wege-Reißverschluss strapazierfähig und langlebig markanter Rückenprint im Oldschool-Style Teil der El Capitano Premium Originals-Kollektion
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Hoodie
   Availability: Available
@@ -382,7 +382,7 @@
   - [5XL](https://el-capitano.net/products/el-capitano-zip-hoodie-ctc-buffalo-rider-dilligaf?variant=56185872810370)
     Availability: Available
 - [F.U.C.K. Y.O.U. Zip Hoodie – Caballeros](https://el-capitano.net/products/el-capitano-zip-hoodie-f-u-c-k-y-o-u-1): Für Menschen mit Haltung. Keine Regeln. Kein Plan B.Nicht für die Masse. Der F.U.C.K. Y.O.U. Zip Hoodie ist für Männer, die nicht jeden Trend mitmachen müssen, um Haltung zu zeigen. Schwerer Stoff, cleaner Frontprint und ein Rückenprint, der ziemlich deutlich sagt, was Sache ist. Keine bunte Influencer-Kostümierung. Kein weichgespülter Lifestyle-Müll. Ein Hoodie für kalte Straßen, lange Fahrten und Menschen, die lieber anecken als dazugehören.Reißverschluss hoch. Kopf runter. Weiterfahren. 🏴 Details: • Passform: Regular Fit mit geradem, bequemem Schnitt• Tragegefühl: Super weich und angenehm zu tragen, ohne einzuengen• Kapuze: Kapuze mit Kordelzug• Taschen: Zwei seitliche Taschen sowie eine zusätzliche Reißverschlusstasche• Verschluss: Durchgehender, verdeckter 2-Wege-Reißverschluss• Haltbarkeit: Strapazierfähig, auch bei häufigem Waschen• Teil der El Capitano Premium Originals-Kollektion.
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Hoodie
   Availability: Available
@@ -404,7 +404,7 @@
   - [5XL](https://el-capitano.net/products/el-capitano-zip-hoodie-f-u-c-k-y-o-u-1?variant=56185960137090)
     Availability: Available
 - [CTC Bikers Best Sweat Jacke  – Caballeros](https://el-capitano.net/products/el-capitano-sweat-jacke-ctc-bikers-best): Für Menschen mit Haltung. Bleibt, wenn's ernst wird.Nicht für die Masse. Die CTC Bikers Best Sweat Jacke ist für Männer, die keinen Applaus brauchen, um ihren Weg zu gehen. Klare Linie, schwerer Stoff und ein Rückenprint, der mehr Haltung hat als der meiste Einheitsbrei da draußen. 🏴 Kein aufgesetzter Luxus.Kein glattgebügelter Mainstream.Nur ehrlicher Stoff für Menschen, die Freiheit nicht erst erklären müssen. Die Jacke trägt sich bequem, wirkt aber nicht weichgespült. Genau das macht sie aus. Für Tage, an denen du einfach dein Ding machst und den Rest reden lässt. Teil der originalen CTC Community Series. Details: Passform: Regular Fit mit geradem, bequemem Schnitt Tragegefühl: Super weich und angenehm zu tragen, ohne einzuengen Taschen: Zwei seitliche Taschen mit Reißverschluss Verschluss: Durchgehender, verdeckter 2-Wege-Reißverschluss Haltbarkeit: Strapazierfähig, auch bei häufigem Waschen Teil der El Capitano Premium Originals-Kollektion.
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Jacke
   Availability: Available
@@ -426,7 +426,7 @@
   - [5XL](https://el-capitano.net/products/el-capitano-sweat-jacke-ctc-bikers-best?variant=56186729759106)
     Availability: Not Available
 - [CTC Buffalo Rider Sweat Jacke – Caballeros](https://el-capitano.net/products/el-capitano-sweat-jacke-ctc-buffalo-rider): Manche reden laut über Freiheit. Andere ziehen einfach ihre Jacke an und verschwinden aus dem Sichtfeld. 🦸 Die Buffalo Rider Sweat Jacke ist gemacht für genau diese Sorte Mensch. Kein aufgesetzter Lifestyle, kein glattgebügelter Trend-Kram. Nur ein schwerer Rückenprint, klarer Charakter und ein Teil, das auch dann funktioniert, wenn das Wetter oder das Leben mal ungemütlich werden. Der Buffalo steht nicht für Show.Er steht für Ruhe, Stärke und den sturen Willen, seinen eigenen Weg zu gehen.Nicht für die Masse. Part of the original CTC community series. Details: Passform: Regular Fit mit geradem, bequemem Schnitt Tragegefühl: Super weich und angenehm zu tragen, ohne einzuengen Taschen: Zwei seitliche Taschen mit Reißverschluss Verschluss: Durchgehender, verdeckter 2-Wege-Reißverschluss Haltbarkeit: Strapazierfähig, auch bei häufigem Waschen Teil der El Capitano Premium Originals-Kollektion.
-  Updated: 2026-12-21T11:44:30Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Jacke
   Availability: Available
@@ -448,7 +448,7 @@
   - [5XL](https://el-capitano.net/products/el-capitano-sweat-jacke-ctc-buffalo-rider?variant=56186730807682)
     Availability: Not Available
 - [DILLIGAF Sweat Jacke – Caballeros](https://el-capitano.net/products/el-capitano-sweat-jacke-dilligaf-1): Man wird ruhiger mit den Jahren. Nur toleriert man weniger Bullshit. Die DILLIGAF Sweat Jacke trägt keine großen Reden nach vorne. Schwarz auf Schwarz. Tief, dreckig, reduziert.Bis du dich umdrehst.Dann knallt dir der Rückenprint mitten ins Gesicht: Totenkopf, rote Kante, Straight 'n Free. Kein Lifestyle für Likes. Eher eine Erinnerung daran, dass Freiheit selten bequem ist. Für Kerle, die ihren eigenen Kurs fahren, ohne dauernd Zustimmung einzusammeln. Nicht für die Masse. Details: Passform: Regular Fit mit geradem, bequemem Schnitt Tragegefühl: Super weich und angenehm zu tragen, ohne einzuengen Taschen: Zwei seitliche Taschen mit Reißverschluss Verschluss: Durchgehender, verdeckter 2-Wege-Reißverschluss Haltbarkeit: Strapazierfähig, auch bei häufigem Waschen Teil der El Capitano Premium Originals-Kollektion.
-  Updated: 2026-12-21T11:44:28Z
+  Updated: 2026-12-29T12:02:38Z
   Vendor: El Capitano
   Product Type: Jacke
   Availability: Available
@@ -470,7 +470,7 @@
   - [5XL](https://el-capitano.net/products/el-capitano-sweat-jacke-dilligaf-1?variant=56186740015490)
     Availability: Not Available
 - [F.U.C.K. Y.O.U. Sweat Jacke – Caballeros](https://el-capitano.net/products/el-capitano-sweat-jacke-f-u-c-k-y-o-u-1): Nicht jeder Typ muss sympathisch wirken. Respekt reicht völlig. ⚔️ Die F.U.C.K. Y.O.U. Sweat Jacke für Herren setzt auf klare Linien, dunkle Optik und einen Rückenprint, der keine Übersetzung braucht. Vorne reduziert mit dezentem Brustlogo. Hinten eine kompromisslose Ansage im Military-Style.Der gerade Regular Fit sorgt für eine starke, maskuline Silhouette, ohne steif zu wirken. Genau das passt zu den Bildern: breit, ruhig, kontrolliert. Keine hektische Rockstar-Show. Mehr Typ, der einfach stehen bleibt, wenn andere nervös werden. Schwarze Sweat Jacke für Männer mit Haltung.Ohne Dauergrinsen. Ohne Mitläufer-Energie. Nicht für die Masse. Details: Passform: Regular Fit mit geradem, bequemem Schnitt Tragegefühl: Super weich und angenehm zu tragen, ohne einzuengen Taschen: Zwei seitliche Taschen mit Reißverschluss Verschluss: Durchgehender, verdeckter 2-Wege-Reißverschluss Haltbarkeit: Strapazierfähig, auch bei häufigem Waschen Teil der El Capitano Premium Originals-Kollektion.
-  Updated: 2026-12-21T11:44:29Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Jacke
   Availability: Available
@@ -516,7 +516,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0937/7120/2946/files/ctc-patch-1.webp?v=1773598919
 - [CTC Sticker](https://el-capitano.net/products/el-capitano-sticker-ctc): Kein Deko-Kram. Ein Zeichen. Der C.T.C.-Sticker ist für Maschinen, Kisten und Menschen mit klarer Linie. Schwarz auf Chrom oder Chrom auf Schwarz. Oldschool-Look, starke Kontraste und bewusst schlicht gehalten. Funktioniert auf dem Bike genauso wie auf Werkzeugkoffer, Laptop oder Heckscheibe. Nicht geschniegelt. Nicht verspielt. Einfach sichtbar. Part of the original CTC community series. Details: Selbstklebender C.T.C.-Sticker Robuste Qualitätsfolie mit 3M-Klebeschicht Wetterfest, UV-beständig und waschstraßentauglich Für Motorrad, Auto, Helm, Werkzeugkiste, Gepäck oder glatte Oberflächen Erhältlich in mehreren Größen und Farbvarianten Versandkosten bereits inklusive
-  Updated: 2026-12-18T04:12:56Z
+  Updated: 2026-12-24T08:28:26Z
   Vendor: El Capitano
   Product Type: Sticker
   Availability: Available
@@ -532,19 +532,19 @@
   - [Chrome / Schwarzschrift / 12 cm](https://el-capitano.net/products/el-capitano-sticker-ctc?variant=56190373331330)
     Availability: Available
 - [Black Holy Cross – Gremlin Bell](https://el-capitano.net/products/el-capitano-gremlin-bell-black-holy-cross): Schwarz. Schwer. Ohne unnötigen Chrom-Zirkus. ⚫🔔 Die Black Holy Cross Gremlin Bell setzt auf einen kompromisslosen Look mit dunklem Finish und markantem Cross-Design. Genau richtig für Bikes, die nicht geschniegelt wirken sollen wie ein frisch polierter Messe-Stand. Menschen ruinieren schließlich schon genug mit Hochglanz und Plastikoptik. Details: • Schwarzes Holy-Cross-Design mit mattem Look• Robuste, langlebige Ausführung• Kugelkette inklusive• Zur Befestigung am Motorrad geeignet• Traditionelles Schutzsymbol gegen sogenannte Road Gremlins• Dunkles Finish für einen besonders markanten Stil• Versandkosten inklusive Für Fahrer, die lieber Straße statt Showroom wählen. 🛣️ 🔔 Die Legende
-  Updated: 2026-12-18T04:12:57Z
+  Updated: 2026-12-23T08:12:22Z
   Vendor: El Capitano
   Product Type: Gremlin Bell
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0937/7120/2946/files/black-holy-cross_gremlinbell_8.webp?v=1779284012
 - [Chieftain – Gremlin Bell](https://el-capitano.net/products/el-capitano-gremlin-bell-chieftain): Kein Symbol für brave Sonntagsausfahrten. 🪶 Die Chieftain Gremlin Bell verbindet klassischen Biker-Spirit mit markanten Tribal- und Warrior-Details. Der auffällige Häuptlingskopf verleiht der Glocke einen starken, fast schon legendären Look. Genau die Art von Teil, die nicht geschniegelt wirken will, sondern Charakter zeigt. Details: • Auffälliges Chieftain-Design mit detailreicher Struktur• Robuste, langlebige Ausführung• Zur Befestigung am Motorrad geeignet• Kugelkette inklusive• Traditionelles Schutzsymbol gegen sogenannte Road Gremlins• Verschiedene Motive verfügbar• Versandkosten inklusive Manche fahren einfach Motorrad. Andere tragen ihre Haltung direkt am Bike. 🔔 🔔 Die Legende
-  Updated: 2026-12-18T04:12:57Z
+  Updated: 2026-12-23T08:12:21Z
   Vendor: El Capitano
   Product Type: Gremlin Bell
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0937/7120/2946/files/chieftain_gremlinbell_1.webp?v=1779283772
 - [Cross Skull And Bone – Gremlin Bell](https://el-capitano.net/products/el-capitano-gremlin-bell-cross-skull-and-bone): Kein nettes Deko-Teil für die Wohnzimmer-Vitrine. ☠️ Die Cross Skull And Bone Gremlin Bell bringt genau den düsteren Oldschool-Biker-Look mit, den manche Motorräder einfach brauchen. Schädel, Knochen und schwere Details wirken roh, direkt und angenehm weit entfernt von glattpoliertem Lifestyle-Kram. Details: • Skull-and-Bones-Design mit dunklen Kontrasten• Robuste, langlebige Ausführung• Zur Befestigung am Motorrad geeignet• Kugelkette inklusive• Traditionelles Schutzsymbol gegen sogenannte Road Gremlins• Verschiedene Motive verfügbar• Versandkosten inklusive Manche tragen Glücksbringer. Andere lieber Warnzeichen. 🔔 🔔 Die Legende
-  Updated: 2026-12-18T04:12:58Z
+  Updated: 2026-12-23T08:12:18Z
   Vendor: El Capitano
   Product Type: Gremlin Bell
   Availability: Available
@@ -598,7 +598,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0937/7120/2946/files/route-66_gremlinbell_1.webp?v=1779210784
 - [Memento – Anhänger](https://el-capitano.net/products/el-capitano-anhanger-memento): Nicht für die Schublade. Für jeden verdammten Tag. ☠️ Kompakter Edelstahl-Anhängermit zwei Seiten und einer ziemlich klaren Botschaft. Memento VivereErinnere dich daran zu leben. Memento MoriVergiss nicht, dass nichts ewig ist. Kein billiger Motivanhänger von irgendeinem Marketplace voller austauschbarer Schädelgrafiken.Das Ding wirkt wie ein kleines Erinnerungsstück, das man irgendwann einfach immer dabeihat. Am Schlüsselbund, an der Tasche oder als Anhänger direkt am Hals. Teil der originalen CTC Community Series. Details • Beidseitig geprägt mit „Memento Vivere“ und „Memento Mori“• Gefertigt aus Edelstahl• Massives, angenehmes Gewicht• Kompakt im Format, etwa auf Größe eines 2-Euro-Stücks• Tragbar als Schlüsselanhänger oder Kettenanhänger• Mit Edelstahl-Seilring im Lieferumfang• Dezenter CTC-Schriftzug• Versandkosten inklusive
-  Updated: 2026-12-18T04:13:02Z
+  Updated: 2026-12-24T02:51:42Z
   Vendor: El Capitano
   Product Type: Anhänger
   Availability: Available
@@ -610,13 +610,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0937/7120/2946/files/bullet-flaschenoeffner-anhaenger-1.webp?v=1773583419
 - [Route 66 Gremlin Bell – Anhänger](https://el-capitano.net/products/el-capitano-anhanger-gremlin-bell-route-66): Die klassische Gremlin Bell. Nur eben nicht fürs Motorrad, sondern für die Hosentasche. 🔔 Der Route 66 Anhänger bringt den typischen Biker-Style im Mini-Format an Schlüsselbund, Tasche oder Jacke. Klein genug für jeden Tag. Schwer genug, dass man ihn spürt. Und genau das macht solche Teile meistens besser als den ganzen billigen Plastikmüll, den Menschen sich freiwillig an Schlüssel hängen. Vorne das legendäre Route-66-Emblem.Hinten die klare Botschaft: Born To Be Wild. Details: • Kompakte Gremlin Bell als Schlüsselanhänger• Ideal für Hosentasche, Schlüsselbund oder Rucksack• Route-66-Frontdesign• „Born To Be Wild“-Prägung auf der Rückseite• Robuste Metallausführung mit massivem Gefühl• Kleines Format mit klassischem Bell-Klang 🔔 Die Legende
-  Updated: 2026-12-18T04:13:02Z
+  Updated: 2026-12-25T02:01:36Z
   Vendor: El Capitano
   Product Type: Anhänger
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0937/7120/2946/files/rout-66-schluesselanhanger-4.webp?v=1773583361
 - [No Comfort Tee – Señoras](https://el-capitano.net/products/klassisches-unisex-t-shirt): Nicht gemacht für Komfortzonen. Gemacht für Frauen, die Druck aushalten und trotzdem weitergehen. Das No Comfort Tee – Señoras kombiniert einen geraden, klaren Schnitt mit einem kompromisslosen Design. Vorne reduziert. Hinten BUILT UNDER PRESSURE. Kein überladener Fashion-Print, sondern eine klare Ansage. Der Stoff trägt sich angenehm und stabil, ohne dünn oder beliebig zu wirken. Ob unterwegs, auf Treffen oder einfach im Alltag. Das Shirt passt zu Frauen, die ihren eigenen Kopf behalten, auch wenn’s unbequem wird. Teil der Capitano Crew Line Edition. Details • Gerader Schnitt mit klarer Linie• angenehmes und stabiles Tragegefühl• Frontprint „NO COMFORT“ mit vertikalem GRIT-Design• Rückenprint „BUILT UNDER PRESSURE“ im Distressed-Look• mehrere Farbvarianten erhältlichTeil der El Capitano Crew Line-Kollektion.
-  Updated: 2026-12-21T11:44:30Z
+  Updated: 2026-12-29T16:05:55Z
   Vendor: El Capitano
   Product Type: Shirt
   Availability: Available
@@ -772,7 +772,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0937/7120/2946/files/navy_nocomfort_front_frau.webp?v=1775565717
 - [No Comfort Tee – Caballeros](https://el-capitano.net/products/unisex-classic-tee): Nicht gemacht für Komfortzonen. Gemacht für Männer, die auch unter Druck ihren eigenen Kurs halten. Das No Comfort Tee – Caballeros kombiniert einen geraden, klaren Schnitt mit einem kompromisslosen Design. Vorne reduziert. Hinten BUILT UNDER PRESSURE. Kein überladener Fashion-Print, sondern eine klare Ansage. Der Stoff trägt sich angenehm und stabil, ohne dünn oder beliebig zu wirken. Ob unterwegs, auf Treffen oder einfach im Alltag. Das Shirt passt zu Männern, die lieber Haltung zeigen als jedem Trend hinterherzulaufen. Teil der Capitano Crew Line Edition. Details • Gerader Schnitt mit klarer Linie• angenehmes und stabiles Tragegefühl• Frontprint „NO COMFORT“ mit vertikalem GIT-Design• Rückenprint „BUILT UNDER PRESSURE“ im Distressed-Look• mehrere Farbvarianten erhältlich Teil der El Capitano Crew Line-Kollektion.
-  Updated: 2026-12-21T11:44:30Z
+  Updated: 2026-12-29T12:02:39Z
   Vendor: El Capitano
   Product Type: Shirt
   Availability: Available
@@ -1060,7 +1060,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0937/7120/2946/files/white_dilligaffu_front_frau.webp?v=1781523647
 - [DILLI FU Tee - Caballeros](https://el-capitano.net/products/klassisches-unisex-t-shirt-3): Nicht gemacht für Mitläufer. Gemacht für Menschen, die ihren eigenen Kurs halten, auch wenn es unbequem wird. Das DILLIGAF FU Tee – Caballeros kombiniert einen geraden, klaren Schnitt mit einem reduzierten Industrial-Design. Vorne vertikaler DILLIGAF-Print, hinten technische Foxtrot-Uniform-Grafik im Utility-Stil. Direkt, roh und ohne Fashion-Gelaber. Der Stoff trägt sich angenehm und stabil, ohne dünn oder beliebig zu wirken. Funktioniert im Alltag, unterwegs, auf Treffen oder einfach dort, wo Charakter wichtiger ist als Trends. Der dezente Barcode-Print auf dem linken Ärmel setzt dem Look noch den letzten Akzent. Klein, technisch und genau richtig platziert. Die kleine Design-Spielerei, an der man merkt, dass sich tatsächlich jemand Gedanken gemacht hat. Selten genug inzwischen. 😏 Teil der Capitano Crew Line Edition. Details • gerader Schnitt mit klarer Linie• angenehmes und stabiles Tragegefühl• vertikaler DILLIGAF Frontprint im Industrial-Look• großer Foxtrot Uniform Rückenprint• dezenter Barcode-Print auf dem linken Ärmel• mehrere Farbvarianten erhältlich• Hinweis: Wer es etwas weicher und leichter mag, findet hier bei der Señoras-Version eine dünnere softere Stoffqualität Teil der El Capitano Crew Line-Kollektion. • 100 % Baumwolle • Sport Grey besteht zu 90 % aus Baumwolle und 10 % aus Polyester• Stoffgewicht: 170-180 g/m² (5,0–5,3 oz/yd²) • Offenes Garn• Schlauchgewebe• Bandagierter Nacken und Schulter • Doppelnaht an Ärmeln und unterem Saum
-  Updated: 2026-12-18T04:13:05Z
+  Updated: 2026-12-24T02:51:45Z
   Vendor: El Capitano
   Product Type: Shirt
   Availability: Available
@@ -1216,7 +1216,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0937/7120/2946/files/white_dilligaffu_front_mann.webp?v=1781456367
 - [DILLIFU Hoodie - Caballeros](https://el-capitano.net/products/dillifu-hoodie): DILLIGAF FU Hoodie – Caballeros Man muss nicht jedem gefallen. Der DILLIGAF FU Hoodie – Caballeros verbindet ein klares Utility-Design mit einem angenehmen, robusten Tragegefühl. Vorne der markante DILLIGAF-Print, hinten die technische Foxtrot-Uniform-Grafik. Der Barcode-Print auf dem linken Ärmel setzt den letzten Akzent und macht den Look komplett. Für kühle Tage, lange Touren und alle, die lieber ihren eigenen Weg gehen, als sich nach der Meinung anderer zu richten. Teil der Capitano Crew Line Edition. Details • angenehmes und robustes Tragegefühl• Kapuze mit Kordelzug• Kängurutasche vorne• vertikaler DILLIGAF Frontprint im Industrial-Look• großer Foxtrot Uniform Rückenprint• Barcode-Print auf dem linken Ärmel• mehrere Farbvarianten erhältlich• Hinweis: Wer es etwas weicher und leichter mag, findet bei der Señoras-Version eine angenehm softere Stoffqualität. Teil der El Capitano Crew Line-Kollektion.
-  Updated: 2026-12-21T11:44:30Z
+  Updated: 2026-12-29T12:02:40Z
   Vendor: El Capitano
   Product Type: Hoodie
   Availability: Available
@@ -1372,7 +1372,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0937/7120/2946/files/red_dilligaffu_front_mann_f6973dc4-571e-4063-b1fe-3475eec37585.webp?v=1784907875
 - [DILLIFU Hoodie - Señoras](https://el-capitano.net/products/unisex-kapuzenpullover): Haltung trägt man nicht nur im Sommer. Der DILLIGAF FU Hoodie – Señoras verbindet ein klares Utility-Design mit einem angenehm weichen Tragegefühl. Vorne der markante DILLIGAF-Print, hinten die technische Foxtrot-Uniform-Grafik. Der Barcode auf dem linken Ärmel setzt den letzten Akzent und macht den Look komplett. Für kühle Tage, lange Abende und alle, die lieber ihren eigenen Weg gehen als jedem Trend hinterherzulaufen. Teil der Capitano Crew Line Edition. Details • angenehm weiches Tragegefühl• Kapuze mit Kordelzug• Kängurutasche vorne• vertikaler DILLIGAF Frontprint im Industrial-Look• großer Foxtrot Uniform Rückenprint• Barcode-Print auf dem linken Ärmel• mehrere Farbvarianten erhältlich Teil der El Capitano Crew Line-Kollektion.
-  Updated: 2026-12-21T11:44:30Z
+  Updated: 2026-12-29T12:02:40Z
   Vendor: El Capitano
   Product Type: Hoodie
   Availability: Available
@@ -1819,7 +1819,7 @@
 ## Collections
 
 - [Startseite](https://el-capitano.net/collections/frontpage): El Capitano Streetwear. Premium Qualität, klarer Stil. Kein Mainstream.
-  Updated: 2026-12-17T00:00:52Z
+  Updated: 2026-12-24T12:34:06Z
   Total Products: 43
 - [Originals](https://el-capitano.net/collections/originals): Zeitlose Streetwear für Damen & Herren. El Capitano Originals. Kein Mainstream.
   Updated: 2026-12-17T00:00:52Z
@@ -1828,7 +1828,7 @@
   Updated: 2026-12-17T00:00:52Z
   Total Products: 10
 - [Extras](https://el-capitano.net/collections/gadgets): Extras von El Capitano. Kleine Details. Großer Unterschied.
-  Updated: 2026-12-17T00:00:53Z
+  Updated: 2026-12-24T12:34:06Z
   Total Products: 19
 - [Originals - Señoras](https://el-capitano.net/collections/senoras): Zeitlose Damen Streetwear mit Haltung. El Capitano Originals Señoras.
   Updated: 2026-12-17T00:00:53Z
@@ -1849,7 +1849,7 @@
   Updated: 2026-12-17T00:00:54Z
   Total Products: 1
 - [Sticker](https://el-capitano.net/collections/sticker): Sticker von El Capitano. Haltung auf jeder Fläche. Kein Mainstream.
-  Updated: 2026-12-17T00:00:54Z
+  Updated: 2026-12-24T12:34:06Z
   Total Products: 1
 - [Originals - Shirts](https://el-capitano.net/collections/originals-shirts): Originals Shirts von El Capitano. Premium Streetwear mit Haltung. Kein Mainstream.
   Updated: 2026-12-17T00:00:54Z
@@ -1897,7 +1897,7 @@
   Updated: 2026-12-17T00:00:57Z
   Total Products: 5
 - [🂡](https://el-capitano.net/collections/ctc): Kuratierte Streetwear von El Capitano. Nicht für jeden gedacht.
-  Updated: 2026-12-17T00:00:57Z
+  Updated: 2026-12-24T12:34:06Z
   Total Products: 18
 - [New](https://el-capitano.net/collections/new): Neu eingetroffen. Mit Charakter statt Kompromissen.Nicht für jeden. Aber vielleicht für dich.
   Updated: 2026-12-17T00:00:57Z
