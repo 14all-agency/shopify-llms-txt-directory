@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-02-04T00:05:27Z
 - Contact Email: dlaboutiqueorders@gmail.com
-- Updated At: 2026-12-22T01:41:17.095Z
+- Updated At: 2026-12-30T01:18:36.976Z
 
 Welcome to D'LA BOUTIQUE 
 
@@ -463,28 +463,28 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $59.90 USD
 - [18K Gold Plated Waterproof Stainless Steel Hoop Earrings - Gold](https://dlaboutique.shop/products/18k-gold-plated-waterproof-stainless-steel-hoop-earrings-7076-s0ox3t7076-gold): 18K Gold Dipped Stainless Steel Knot Hoop Earrings. Approx. 0.9"L These earrings are hypoallergenic, waterproof and tarnish-resistant. *To prolong the shine and finish of the gold plating, contact with chemicals such as lotions, perfumes, and cleaning products should be avoided.* Please note: Our pieces feature an 18K gold tone finish, resulting in a richer, deeper gold color than the brighter tones seen in lower-karat finishes. This is intentional, reflects a higher gold-content look, and should not be mistaken for tarnishing.
-  Updated: 2026-12-16T22:43:52Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Mia Accessories
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/eb803f78925d91d229a0b695a82976fde6d927adefda1e818f3a337809aa413f.jpg?v=1787086007
   Price: $17.00 USD
 - [18K Gold Plated Waterproof Stainless Steel Chain Necklace](https://dlaboutique.shop/products/18k-gold-plated-waterproof-stainless-steel-chain-necklace-6948-s0ox3t6948-gold): Dainty 18K Gold Plated Stainless Steel Chain Multi Layer Cross Necklace. This item is hypoallergenic, waterproof and tarnish-resistant. *To prolong the shine and finish of the gold plating, contact with chemicals such as lotions, perfumes, and cleaning products should be avoided.* Please note: Our pieces feature an 18K gold tone finish, resulting in a richer, deeper gold color than the brighter tones seen in lower-karat finishes. This is intentional, reflects a higher gold-content look, and should not be mistaken for tarnishing.
-  Updated: 2026-12-16T22:43:52Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Mia Accessories
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/054fe959ddffd59b3fc7778ea3de24c491a6cd83b463d408cb09aa1b33c342cc.jpg?v=1787086011
   Price: $27.80 USD
 - [18K Gold Plated Waterproof Stainless Steel Chain Necklace](https://dlaboutique.shop/products/18k-gold-plated-waterproof-stainless-steel-chain-necklace-7419-s0ox3t7419): 18K Gold Dipped Stainless Steel Layered Chain Necklace. This item is hypoallergenic, waterproof and tarnish-resistant. *To prolong the shine and finish of the gold plating, contact with chemicals such as lotions, perfumes, and cleaning products should be avoided.* Layered Chain Necklace | Chain Link Necklace | Paperclip Chain Necklace | Real Gold Dipped Necklace | Real Gold Plated Necklace | Waterproof & Sweatproof Necklace | Layering Necklace | Simple Gold Necklace Please note: Our pieces feature an 18K gold tone finish, resulting in a richer, deeper gold color than the brighter tones seen in lower-karat finishes. This is intentional, reflects a higher gold-content look, and should not be mistaken for tarnishing.
-  Updated: 2026-12-16T22:43:53Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Mia Accessories
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/184a29d97b200f29a9b5331f62e3b54359e27d2fcdc7b3af0b0e40ae81ee35b4.jpg?v=1787086015
   Price: $29.00 USD
 - [Plus Floral Quilted Midi Long Sleeve Jacket : Sage](https://dlaboutique.shop/products/plus-floral-quilted-midi-long-sleeve-jacket-sage-xl): Floral quilted midi long sleeve jacket with snap button front and contrast binding detail Total Length: 38" • Content: 100% Polyester
-  Updated: 2026-12-16T22:43:53Z
+  Updated: 2026-12-22T17:44:47Z
   Vendor: Oddi
   Product Type: 
   Availability: Available
@@ -499,7 +499,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $63.80 USD
 - [CROCHET MIX MEDIA PEASANT: IVORY/BLUE/TAUPE](https://dlaboutique.shop/products/crochet-mix-media-peasant-ivory-blue-taupe-s-m-l-xl1-2-2-1): * Style No.: TP-MS-1459-07_1 CROCHET MIX MEDIA PEASANT - Bubble Sleeve - Round Neckline - Elastic Sleeves - Elastic waistband - Tie front - Sheer sleeves Model wears size small Height: 5'8" Bust: 34" Waist: 27" Hips: 37" 95% POLYESTER 5% SPANDEX
-  Updated: 2026-12-16T22:43:53Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Perseption
   Product Type: 
   Availability: Available
@@ -517,7 +517,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $28.00 USD
 - [SIDE TIE MOCK NECK TOP: Dark Coffee](https://dlaboutique.shop/products/side-tie-mock-neck-top-dark-coffee-s-m-l-xl1-2-2-1): * Style No.: TP-MS-2455-26 SIDE TIE MOCK NECK TOP - Mock neckline - Shoulder pleats - Side tie - Moss crepe - Relaxed fit Model wears size small Height: 5'9" Bust: 34" Waist: 24" Hips: 35" 95% POLYESTER 5% SPANDEX
-  Updated: 2026-12-16T22:43:54Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Perseption
   Product Type: 
   Availability: Available
@@ -535,7 +535,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $22.00 USD
 - [PLUS LIGHT WEIGHT SHIRT: Summer Olive](https://dlaboutique.shop/products/plus-light-weight-shirt-summer-olive-1x-2x-3x1-2-1): * Style No.: TP-WM-2188-26 PLUS LIGHT WEIGHT SHIRT - Ziipper - Roll-tab short sleeves - V neckline - Relaxed fit Model wears size 2X Height: 5'6" Bust: 40" Waist: 34" Hips: 46" 75% POLYESTER 24% RAYON 1% SPANDEX
-  Updated: 2026-12-16T22:43:54Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Perseption
   Product Type: 
   Availability: Available
@@ -550,7 +550,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $25.00 USD
 - [Mid Rise Stretchy Straight Leg Jean - LIGHT DENIM](https://dlaboutique.shop/products/mid-rise-stretchy-straight-leg-jean-light-denim-bp495j-31): A stretch straight jean that combines classic style with all-day comfort. designed with a mid-rise waist and a straight-leg silhouette, these jeans offer a timeless look with a flexible fit that moves with you. 9.5'' RISE, 29'' INSEAM, 8'' OPENING Light Denim - Mid Rise Stretchy Straight Leg Jean (1) 24, (1) 25, (2) 26, (2) 27, (2) 28, (2) 29, (1) 30, (1) 31
-  Updated: 2026-12-16T22:43:54Z
+  Updated: 2026-12-22T17:44:47Z
   Vendor: JUST BLACK DENIM
   Product Type: 
   Availability: Available
@@ -580,7 +580,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $80.00 USD
 - [Corduroy Reversible Button Down Jacket: OLIVE](https://dlaboutique.shop/products/corduroy-reversible-button-down-jacket-olive-185033-xl): FEATURES: - Front Pockets, Long Sleeve & Button Down Closure * 2- In 1 Jacket, The Reversible Part Has Pockets & Different Design * SIZE + FIT - Model is 5'9", Wearing Size Small Material: 90% POLYESTER, 10% NYLON
-  Updated: 2026-12-16T22:43:54Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: 42POPS
   Product Type: 
   Availability: Available
@@ -598,7 +598,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $35.00 USD
 - [A solid sweater knit top - FSW1545 CAMEL: CAMEL / Contemporary](https://dlaboutique.shop/products/a-solid-sweater-knit-top-fsw1545-camel-camel-contemporary-l): A solid sweater knit top with cap sleeve, neck tie and back neck button closure Details: Self : 63% Viscose 37% Nylon Size & Fit - Model is 5`8" And Wearing Size Small - Measurements Taken From Size Small - Approx. Length: 22"
-  Updated: 2026-12-16T22:43:55Z
+  Updated: 2026-12-22T17:44:47Z
   Vendor: FLYING TOMATO
   Product Type: 
   Availability: Available
@@ -613,7 +613,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $42.00 USD
 - [Corduroy Reversible Button Down Jacket: BROWN](https://dlaboutique.shop/products/corduroy-reversible-button-down-jacket-brown-185031-xl): Two looks, one easy layer. This brown corduroy jacket reverses to a plaid design, giving you two ways to style it with your favorite jeans and everyday basics.The long sleeves, button-down closure, and pockets on both sides make it a versatile addition to your wardrobe.Fabric: 90% polyester, 10% nylon.Sizes: S–XL.Model: 5'9", wearing size Small.
-  Updated: 2026-12-16T22:43:55Z
+  Updated: 2026-12-22T17:44:47Z
   Vendor: 42POPS
   Product Type: 
   Availability: Available
@@ -631,7 +631,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $43.75 USD
 - [PLUS CORDUROY BUTTON DOWN SHIRT JACKET SHACKET: Butternut](https://dlaboutique.shop/products/plus-corduroy-button-down-shirt-jacket-shacket-butternut-2x): * Style No: JK8369O-2 - Plus size corduroy button down shirt jacket shacket - 2 chest pockets - Side pockets on either side - Model in rust is 5' 8" 34-24-34 and wearing a Small
-  Updated: 2026-12-16T22:43:55Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Sweet Generis
   Product Type: women's tops
   Availability: Available
@@ -646,7 +646,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $48.00 USD
 - [MR Petite Dark Wash Bootcut: DK](https://dlaboutique.shop/products/mr-petite-dark-wash-bootcut-dk-1331): MR Petite Dark Wash Bootcut from Judy Blue Jeans. Tailored for petite frames, these jeans sit comfortably on the floor with a stylish bootcut finish. The dark wash adds a sophisticated touch, perfect for casual settings. Crafted with dedication, these jeans exemplify our commitment to quality and comfort. Our unique wash techniques combined with a body-hugging fit, make these jeans a trendy and comfortable choice. Experience the blend of timeless appeal with a modern twist that Judy Blue offers. Rise: 9 3/4" Inseam: 29" MODEL INFO - Wearing a Judy Blue Size: 3 PETITE Height: 5'4 Waist: 25 1/2" Hips: 37" Due to different screen settings, actual color may vary slightly.
-  Updated: 2026-12-16T22:43:55Z
+  Updated: 2026-12-22T17:44:47Z
   Vendor: Judy Blue Jeans
   Product Type: 
   Availability: Available
@@ -694,7 +694,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $68.00 USD
 - [Khaki Floral Knit Sweater Women Ribbed Pattern](https://dlaboutique.shop/products/khaki-floral-knit-sweater-women-ribbed-pattern-n5a880-khaki-l): • Classic Khaki Color • Floral Pattern Design • Rib Knit Texture • Pullover Style • Soft and Comfortable Fabric • Perfect for Fall and Winter
-  Updated: 2026-12-16T22:43:56Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: alberalkirk
   Product Type: women's tops
   Availability: Available
@@ -712,35 +712,35 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $53.00 USD
 - [Silver Delicate Gemstone Necklace- Moonstone](https://dlaboutique.shop/products/silver-delicate-gemstone-necklace-moonstone): 𝐒𝐭𝐲𝐥𝐞 𝐃𝐞𝐭𝐚𝐢𝐥𝐬: • Silver plated brass • Genuine Moonstone • (Each stone is unique. Size and shape may vary slightly). • Chain Lengths: 16" with 2" extender • Assembled in the USA with imported components. • Packaging styles may change color every season.
-  Updated: 2026-12-16T22:43:56Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Luna Norte
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/284fa36b986570577b3825083f6636154ab961321d0f8b3da44c9241d9fdaacb.jpg?v=1787614198
   Price: $24.00 USD
 - [Blooming Hoop Earring - Silver](https://dlaboutique.shop/products/blooming-hoop-earring-silver): Welcome the sunshine and inject some joy into your shop! These earrings are a classic go-to. The simple design features a dainty-sized hoop adorned with a hand-carved, mother-of-pearl shell daisy. • Silver-Plated Brass • Hoop Diameter .5" • Genuine Mother of Pearl
-  Updated: 2026-12-16T22:43:56Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Luna Norte
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/0d4bd340e8461f06a9eb018dad6bd472922ace5f989891477fcb31dcc0b74a48.jpg?v=1787614203
   Price: $30.00 USD
 - [Blooming Hoop Earring](https://dlaboutique.shop/products/blooming-hoop-earring): Welcome the sunshine and inject some joy into your shop! These earrings are a classic go-to. The simple design features a dainty-sized hoop adorned with a hand-carved, mother-of-pearl shell daisy. • 14Kt gold plated brass • Genuine Mother of Pearl shell
-  Updated: 2026-12-16T22:43:57Z
+  Updated: 2026-12-22T17:44:47Z
   Vendor: Luna Norte
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/b6db2321d80a38b2dfef29ed1551d59f585cef77a12bea4f3cca1633580078b0.jpg?v=1787614208
   Price: $30.00 USD
 - [Blooming Necklace](https://dlaboutique.shop/products/blooming-necklace): This sweet style features a genuine carved mother-of-pearl pendant paired with a classic delicate gold chain to complete the look. This piece can easily be worn alone or paired with other necklaces, letting your customers personalize the look. Its neutral tones make it ideal for wearing with just about anything, while its appeal and elegant presentation make it an ideal gift for loved ones. It's perfect for birthdays, anniversaries, or simply as a thoughtful gesture to show appreciation. • 14KT Gold Plated Brass • Genuine Mother of Pearl • Length: 16" plus 2" extender chain
-  Updated: 2026-12-16T22:43:57Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Luna Norte
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/707f21106f63ac9e2461956b77518edc0ea7266cc00808175894545880868d00.jpg?v=1787614211
   Price: $28.00 USD
 - [18K Gold PVD Stainless Steel Bow Stud Earrings: Stainless](https://dlaboutique.shop/products/18k-gold-pvd-stainless-steel-bow-stud-earrings-stainless): The bow jewelry trend is here to stay in 2025! Add a touch of playful elegance to your look with the 18K Gold PVD Stainless Steel Bow Studs. Featuring a delicate bow design, these studs are a perfect blend of timeless charm and modern sophistication. Crafted with durable 18K Gold PVD plating over stainless steel, they shine beautifully while resisting tarnish and wear, making them a lasting favorite. • Trendy minimalist design • Lightweight & perfect for all day wear • Waterproof, non-tarnish, hypoallergenic • Premium 18K Gold PVD or classic stainless steel available • Size: 6mm x 10mm Why PVD? We use Physical Vapor Deposition (PVD) to coat 18K Gold over 316L stainless steel. This process ensures a high-quality, non-tarnish finish that resists wear & will never turn skin green—ideal for jewelry to be worn every day.
-  Updated: 2026-12-16T22:43:57Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: WJW
   Product Type: 
   Availability: Available
@@ -752,21 +752,21 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $15.00 USD
 - [18K Gold PVD Stainless Steel Circle Ball Hoop Earrings : Stainless](https://dlaboutique.shop/products/18k-gold-pvd-stainless-steel-circle-ball-hoop-earrings-stainless): Sleek and sophisticated, the 18K Gold PVD Stainless Steel Circle Ball Hoop Earrings combine minimalist design with luxurious elegance. These hoops feature a smooth, polished circle and ball design, crafted from durable stainless steel and plated with 18K gold for a radiant, long-lasting finish. The combination of the bold circle and delicate ball creates a modern yet timeless aesthetic. Their secure butterfly back ensures a snug fit, making them a versatile addition to any jewelry collection. • Lightweight & perfect for everyday wear or special occasions! • Made with 316L Surgical Steel - Hypoallergenic, non-tarnish, 100% waterproof 𝐏𝐕𝐃 𝐂𝐎𝐀𝐓𝐈𝐍𝐆- We use the process of PVD Coating our 18K Gold jewelry over 316L surgical grade stainless steel for a non-tarnish, hypoallergenic, polished finish that will hold up best to everyday wear and will never turn your customer's skin green. Approx. Dimensions: Hoop 26mm x 26mm x 4mm Approx. Weight: 8.7g
-  Updated: 2026-12-16T22:43:57Z
+  Updated: 2026-12-22T17:44:45Z
   Vendor: WJW
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/7dd735cf1a94238f264d864b24cfc00b2f076b936baaf34fde690c3e51a7b576.jpg?v=1787614221
   Price: $23.40 USD
 - [18K Gold PVD Stainless Steel Circle Ball Hoop Earrings : Gold](https://dlaboutique.shop/products/18k-gold-pvd-stainless-steel-circle-ball-hoop-earrings-gold): Sleek and sophisticated, the 18K Gold PVD Stainless Steel Circle Ball Hoop Earrings combine minimalist design with luxurious elegance. These hoops feature a smooth, polished circle and ball design, crafted from durable stainless steel and plated with 18K gold for a radiant, long-lasting finish. The combination of the bold circle and delicate ball creates a modern yet timeless aesthetic. Their secure butterfly back ensures a snug fit, making them a versatile addition to any jewelry collection. • Lightweight & perfect for everyday wear or special occasions! • Made with 316L Surgical Steel - Hypoallergenic, non-tarnish, 100% waterproof 𝐏𝐕𝐃 𝐂𝐎𝐀𝐓𝐈𝐍𝐆- We use the process of PVD Coating our 18K Gold jewelry over 316L surgical grade stainless steel for a non-tarnish, hypoallergenic, polished finish that will hold up best to everyday wear and will never turn your customer's skin green. Approx. Dimensions: Hoop 26mm x 26mm x 4mm Approx. Weight: 8.7g
-  Updated: 2026-12-16T22:43:57Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: WJW
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/708eb3c307450d0e44a7dc8b576222544df189d6600ffaba9e376a0f00e792f6_f0f73e98-1904-4d9d-a1e1-9ab5bf74c046.jpg?v=1787614225
   Price: $23.40 USD
 - [Metal Frame Oval Lens Sunglasses](https://dlaboutique.shop/products/metal-frame-oval-lens-sunglasses-set-assorted): sunglasses showcases a unique metal frame oval lens sunglasses set style. Explore a blend of classic charm and contemporary flair. Hard Case Included MADE IN CHINA 100% METAL
-  Updated: 2026-12-16T22:43:58Z
+  Updated: 2026-12-22T17:44:57Z
   Vendor: Collections by Fame Accessories
   Product Type: 
   Availability: Available
@@ -781,35 +781,35 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $15.99 USD
 - [Hinged Oval Bangle Watch Bracelet](https://dlaboutique.shop/products/hinged-oval-bangle-watch-bracelet-swh): This bracelet brings a luxurious hinged oval bangle watch style. Delight in the nuanced details that make this bracelet a testament to fine design and impeccable taste MADE IN CHINA 100% ALLOY
-  Updated: 2026-12-16T22:43:58Z
+  Updated: 2026-12-22T17:45:02Z
   Vendor: Collections by Fame Accessories
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/1adb1efa0eda771c2feff37df8aa9e32141ffa28fe0e27af0f5ee007c0b0f48f.jpg?v=1787614234
   Price: $27.99 USD
 - [White Dial Cz  Chain Bracelet Watch: GWH](https://dlaboutique.shop/products/dark-dial-cz-panther-chain-bracelet-watch-gwh): A multi-link chain band anchors a small round watch case with a white textured dial face, cubic zirconia stone markers, and polished gold-tone hands. A vintage-inspired everyday fashion watch with wearable charm for casual and occasion styling. Constructed of 00% ALLOY MADE IN CHINA
-  Updated: 2026-12-16T22:43:58Z
+  Updated: 2026-12-22T17:44:45Z
   Vendor: Collections by Fame Accessories
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/83462eaaac1f9d8a1fca85680eeb4a11ba0da1f8c8490e76b9f68f75189cad4f.jpg?v=1787614238
   Price: $35.99 USD
 - [Dark Dial Cz Chain Bracelet Watch: SWH](https://dlaboutique.shop/products/dark-dial-cz-panther-chain-bracelet-watch-swh): A multi-link chain band anchors a small round watch case with a charcoal textured dial face, cubic zirconia stone markers, and polished gold-tone hands. A vintage-inspired everyday fashion watch with wearable charm for casual and occasion styling. Constructed of 100% ALLOY MADE IN CHINA 1
-  Updated: 2026-12-16T22:43:59Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: Collections by Fame Accessories
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/12c52bc31dd69c56cb187356cf1b04e3e42be0239cc7d594871172303176b6e9_bdcbe86c-18fe-4042-aa7b-256660b37637.jpg?v=1787614242
   Price: $35.99 USD
 - [Dark Dial Cz Panther Chain Bracelet Watch: GBK](https://dlaboutique.shop/products/dark-dial-cz-panther-chain-bracelet-watch-gbk): A multi-link chain band anchors a small round watch case with a charcoal textured dial face, cubic zirconia stone markers, and polished gold-tone hands. A vintage-inspired everyday fashion watch with wearable charm for casual and occasion styling. Constructed of 100% ALLOY MADE IN CHINA
-  Updated: 2026-12-16T22:43:59Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: Collections by Fame Accessories
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/97f58d7f4150366d5b532b3aa139f4e0d8b8118272feb7d990bff4ee3fa1cd04_fbe6c9c5-8517-4092-8667-e3389f4eedc6.jpg?v=1787614245
   Price: $35.99 USD
 - [Blue Light Filter Glasses](https://dlaboutique.shop/products/assorted-blue-light-filter-sunglasses-assorted): Blue light filter sunglasses style. Embark on a journey of sartorial refinement effortlessly complements your fashion sense. MADE IN CHINA 100% PLASTIC
-  Updated: 2026-12-16T22:43:59Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: Collections by Fame Accessories
   Product Type: 
   Availability: Available
@@ -824,35 +824,35 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $14.99 USD
 - [Soft PU Leather Eyewear Case](https://dlaboutique.shop/products/soft-pu-leather-eyewear-case-mix-color-one12): Soft PU Leather Eyewear Case • Loaded Automatic Closure Squeeze the top to open. Put your glasses or other small stuff in, and it closes automatically to keep them safe and clean. • 4 Colors Assorted. Free with purchase of a pair of glasses color may very
-  Updated: 2026-12-16T22:43:59Z
+  Updated: 2026-12-22T17:44:43Z
   Vendor: Love and Repeat
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/139451ad271b15eb33422732b4ec6cb7e254ca0c0f926492464c783733c3a0a3.jpg?v=1787614259
   Price: $0.00 USD
 - [4-Kind Corduroy Assorted Scrunchie Combo Set: MIX COLOR](https://dlaboutique.shop/products/4-kind-corduroy-assorted-scrunchie-combo-set-mix-color-one12): 4-Kind Corduroy Assorted Scrunchie Combo Set -Easily create a beautiful hairstyle or tie into a ponytail, and the Corduroy scrunchies can make you look more energetic, even with a simple T-shirt it can add color to your outfit. -Exclusively Combined for Love and Repeat
-  Updated: 2026-12-16T22:44:00Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Love and Repeat
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/2e9b9a1b7173bc3c663155e565876c7db289b8758dc46c7a580de4710a751bd0.jpg?v=1787614280
   Price: $4.99 USD
 - [Non-Tarnish Green Stone Pendant Chain Necklace: Green](https://dlaboutique.shop/products/winslow-non-tarnish-green-stone-pendant-chain-necklace-green): Non-Tarnish Green Stone Pendant Chain Necklace • Stainless Steel • Green Gemstone • 18k Gold Chain • Pendant Size (inch): 0.5 x 0.4 • Chain Length (inch): 15 • Extension Length (inch): 2" • Lead-free, Nickel-safe • Hypoallergenic • Water Resistant
-  Updated: 2026-12-16T22:44:02Z
+  Updated: 2026-12-22T17:44:47Z
   Vendor: Flânerie by MAIQ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/184af9295caf67e7871cef475d47291e617b4cf56018a45735894158dbfeb4e0.jpg?v=1787614315
   Price: $19.00 USD
 - [Round Stone Dangle Earring: Green](https://dlaboutique.shop/products/whitnee-dainty-round-stone-dangle-earring-green): Dainty Round Stone Dangle Earring • Stainless Steel • Non-Tarnish • Green Stone • Measurement (L x W inch): 1 x 0.3 • Lead-free, Nickel-safe
-  Updated: 2026-12-16T22:44:02Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: Flânerie by MAIQ
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/49f60294e0b8c4661ae70a9ec346d964cf55cd9c9891160d9f980e0565e566de.jpg?v=1787614318
   Price: $19.00 USD
 - [Metal Frame Double Bridge Sunglasses](https://dlaboutique.shop/products/metal-frame-double-bridge-sunglasses-assorted): Cute Stylish Aviator Sunglasses Blocks 100% UVA & UVB
-  Updated: 2026-12-16T22:44:03Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: The Looks by Fame Accessories
   Product Type: 
   Availability: Available
@@ -873,14 +873,14 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $15.99 USD
 - [Ombre Polka Dot Print Satin Square Scarf](https://dlaboutique.shop/products/ombre-polka-dot-print-satin-square-scarf-br): This scarf features a fashionable ombre polka dot print satin square style. Immerse yourself in the world of understated glamour as this scarf effortlessly exudes timeless appeal. MADE IN CHINA 100% POLYESTER
-  Updated: 2026-12-16T22:44:03Z
+  Updated: 2026-12-22T17:44:46Z
   Vendor: The Looks by Fame Accessories
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/e9004742112372212ab86419b66b86d83945fb8351674d8e16bfdc5b6b53e132.jpg?v=1787614325
   Price: $13.99 USD
 - [Oval Pendant Long Chain Necklace](https://dlaboutique.shop/products/oval-pendant-long-chain-necklace-g): This chain necklace brings a stunning oval pendant long style. Witness the perfect fusion of style and functionality as this chain necklace effortlessly complements your lifestyle. This chain necklace approximately measures (Inches): • L: 29 • Extender: 2 Made in Korea 100% Brass
-  Updated: 2026-12-16T22:44:03Z
+  Updated: 2026-12-22T17:44:57Z
   Vendor: The Looks by Fame Accessories
   Product Type: 
   Availability: Available
@@ -976,7 +976,7 @@ Welcome to D'LA BOUTIQUE
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/Stainless_Steel_Pendant_Necklaces_For_Women_18K_Gold_Plated_Zircon_Butterfly_Heart_Evil_Eye_Sunflower_Star_Jewelry_Color_Silver_Evil_Eye.webp?v=1788043521
   Price: $12.99 USD
 - [PLUS LIGHTWEIGHT BUTTON DOWN KNIT CARDIGAN : BURGUNDY](https://dlaboutique.shop/products/plus-lightweight-button-down-knit-cardigan-burgundy): ROUND NECKLINE BUTTON DOWN LONG SLEEVES SEAMLESS DETAIL LIGHT WEIGHT KNIT CARDIGAN WOOL BLEND 65%RECYCLED POLYESTER 13%ACRYLIC 13%NYLON 6%WOOL 3%SPANDEX
-  Updated: 2026-12-16T22:44:06Z
+  Updated: 2026-12-22T17:45:02Z
   Vendor: Blu Pepper
   Product Type: 
   Availability: Available
@@ -991,7 +991,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $47.25 USD
 - [PLUS LIGHTWEIGHT BUTTON DOWN KNIT CARDIGAN : DARK BROWN](https://dlaboutique.shop/products/plus-lightweight-button-down-knit-cardigan-dark-brown): ROUND NECKLINE BUTTON DOWN LONG SLEEVES SEAMLESS DETAIL LIGHT WEIGHT KNIT CARDIGAN WOOL BLEND 65%RECYCLED POLYESTER 13%ACRYLIC 13%NYLON 6%WOOL 3%SPANDEX
-  Updated: 2026-12-16T22:44:06Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: Blu Pepper
   Product Type: 
   Availability: Available
@@ -1006,7 +1006,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $47.25 USD
 - [Button Down Open Front Hoodie Cardigan Sweater: GREY](https://dlaboutique.shop/products/cwocal355-button-down-open-front-hoodie-cardigan-sweater-grey-xl-1): Button Down Casual Cable Open Front Hoodie Cardigan Sweater 65% Polyester 35%
-  Updated: 2026-12-16T22:44:06Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: NINEXIS
   Product Type: 
   Availability: Available
@@ -1024,7 +1024,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $33.00 USD
 - [Button Down Soft Knit Long Sleeve Cardigan Sweater: Black](https://dlaboutique.shop/products/awocal310_button-down-soft-knit-long-sleeve-cardigan-sweater-black-xl-1): Button Down Soft Knit Long Sleeve Cardigan Sweater 78%Rayon, 22%
-  Updated: 2026-12-16T22:44:07Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: NINEXIS
   Product Type: 
   Availability: Available
@@ -1042,7 +1042,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $25.00 USD
 - [COLOR STRIPED KNITTED CARDIGAN: ORANGE](https://dlaboutique.shop/products/cwocal0834_contrast-color-striped-knitted-cardigan-orange-xl-1): Contrast Color Striped Knitted Cardigan 100% Polyester Sizes: S, M, L Made in China
-  Updated: 2026-12-16T22:44:07Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: NINEXIS
   Product Type: 
   Availability: Available
@@ -1057,7 +1057,7 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $42.52 USD
 - [Striped Zip-Up Athletic Jacket -NAVY / WHITE](https://dlaboutique.shop/products/striped-zip-up-athletic-jacket-bmj8042-navy-white-l): Elevate your athleisure game with this vibrant red track jacket featuring classic white racing stripes down the sleeves. The cropped silhouette and elastic hem create a flattering fit, while the full zip front offers versatile styling options. Perfect for layering over casual outfits or adding a sporty-chic touch to your wardrobe. Comfortable poly blend fabric moves with you.
-  Updated: 2026-12-16T22:44:07Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: BUTTERMELON
   Product Type: 
   Availability: Available
@@ -1072,35 +1072,35 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Price: $57.90 USD
 - [Womens Belted Wool Blend Shacket Jacket: Mocha / XL](https://dlaboutique.shop/products/womens-belted-wool-blend-shacket-jacket-mocha-xl): Women's Wool Blend Belted Shacket Lapel Button Coat • Premium Wool Blend: Soft mid-weight fabric with 30-50% wool offers warmth and breathability. • Classic Tailored Details: Features notched lapel, button front, adjustable waist tie, and chest patch pockets. • Relaxed Mid-Length Fit: Oversized cut with regular long sleeves flatters all figures and layers easily. • Timeless Solid Style: Clean British-inspired design with subtle panel work suits casual or dressy looks.
-  Updated: 2026-12-16T22:44:07Z
+  Updated: 2026-12-22T17:44:51Z
   Vendor: Suhkasana
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/f03d30fa83edf0cebbd05f5d23ddd4845aa103e3f244242c6057cb80e1381d9f.jpg?v=1789446045
   Price: $28.98 USD
 - [Womens Belted Wool Blend Shacket Jacket: Mocha / M](https://dlaboutique.shop/products/womens-belted-wool-blend-shacket-jacket-mocha-m): Women's Wool Blend Belted Shacket Lapel Button Coat • Premium Wool Blend: Soft mid-weight fabric with 30-50% wool offers warmth and breathability. • Classic Tailored Details: Features notched lapel, button front, adjustable waist tie, and chest patch pockets. • Relaxed Mid-Length Fit: Oversized cut with regular long sleeves flatters all figures and layers easily. • Timeless Solid Style: Clean British-inspired design with subtle panel work suits casual or dressy looks.
-  Updated: 2026-12-16T22:44:08Z
+  Updated: 2026-12-22T17:44:55Z
   Vendor: Suhkasana
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/f03d30fa83edf0cebbd05f5d23ddd4845aa103e3f244242c6057cb80e1381d9f_6117ec7c-584f-4276-90af-a711aa0d145b.jpg?v=1789446048
   Price: $28.98 USD
 - [Women's Quilted Zip Up Bomber Jacket Casual: Black / 100%Viscose / XL](https://dlaboutique.shop/products/womens-quilted-zip-up-bomber-jacket-casual-black-100-viscose-xl): Women's Geometric Bomber Jacket Zip Up Lightweight Outerwear • Chic Geometric Texture: Features a geometric pattern, baseball collar, and full zip closure with a relaxed fit for a trendy streetwear look. • Soft Lightweight Fabric: Crafted from polyester for comfortable all-day wear. Ideal for layering in fall and spring without bulk. • Inclusive Size Range: Available in S-5XL and multiple colors. Designed to flatter every body with a casual, relaxed silhouette. • Versatile Styling: Pairs effortlessly with jeans, leggings, or dresses. Perfect for casual outings, work, or weekend errands. • Durable & Easy Care: Long sleeves with classic bomber details. Maintains shape and texture. Machine washable for everyday convenience.
-  Updated: 2026-12-16T22:44:08Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: Suhkasana
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/59ab8d803662ae354e711356c4f1f828fdc714c25156017f54d8e69c56d852ac.jpg?v=1789446053
   Price: $21.16 USD
 - [Womens Satin Long Sleeve Button Down Blouse Elegant: White / 100%Polyester / L](https://dlaboutique.shop/products/womens-satin-long-sleeve-button-down-blouse-elegant-white-100-polyester-l): Women's Silky Satin Blouse Long Sleeve Collared Work Top • Crafted from premium silky satin with a smooth, lightweight drape and wrinkle-resistant finish. • Pullover design with classic point collar and partial button placket for effortless elegance. • Regular fit and mid-length cut flatter all figures when paired with jeans, trousers, or skirts. • A versatile staple that moves seamlessly from professional office days to evening outings. • Available in 16 rich solid colors from versatile neutrals to statement-making bold shades.
-  Updated: 2026-12-16T22:44:08Z
+  Updated: 2026-12-22T17:44:55Z
   Vendor: Suhkasana
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/c3ba955196d543c13b58a3e03e9e12365aa0076e01517be6305a71c94b339301.jpg?v=1789446057
   Price: $20.36 USD
 - [Womens Satin Long Sleeve Button Down Blouse Elegant: White / 100%Polyester / 2XL](https://dlaboutique.shop/products/womens-satin-long-sleeve-button-down-blouse-elegant-white-100-polyester-2xl): Women's Silky Satin Blouse Long Sleeve Collared Work Top • Crafted from premium silky satin with a smooth, lightweight drape and wrinkle-resistant finish. • Pullover design with classic point collar and partial button placket for effortless elegance. • Regular fit and mid-length cut flatter all figures when paired with jeans, trousers, or skirts. • A versatile staple that moves seamlessly from professional office days to evening outings.
-  Updated: 2026-12-16T22:44:09Z
+  Updated: 2026-12-22T17:44:56Z
   Vendor: Suhkasana
   Product Type: 
   Availability: Available
@@ -1183,7 +1183,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/60af55328168497983f75c0deddd16a3-Max-Origin.webp?v=1789507415
     Price: $59.66 USD
 - [Judy Blue Full Size High Waist Tummy Control Straight Jeans](https://dlaboutique.shop/products/judy-blue-full-size-high-waist-tummy-control-straight-jeans): High Waist Tummy Control Jeans are designed to flatter your figure and give you a sleek silhouette. They feature a high waistband that smooths and shapes your tummy area for a slimming effect. These jeans are perfect for creating a stylish and chic look while also providing comfortable support. The tummy control feature helps to accentuate your curves and enhance your overall appearance. These jeans are versatile and can be dressed up or down for various occasions. Say goodbye to muffin tops and hello to a more confident you with High Waist Tummy Control Jeans!Style #:88869 Features: Washed, Pocketed Stretch: Moderate stretch Material composition: 74% cotton, 11% polyester, 6% t400, 7% rayon, 2% lycra Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Inseam Rise 0/24 23 29 32 10 1/25 24 30 32 10 3/26 25 31 32 10.5 5/27 26 32 32 10.5 7/28 27 33 32 11 9/29 28 34 32 11 11/30 29 35 32 11 13/31 30 37 32 11.5 15/32 31 38 32 11.5 14W 31 40 32 11.5 16W 30 40 32 12 18W 32 42 32 12 20W 35 45 32 12.5 22W 37 47 32 13 24W 39 50 32 13.5
-  Updated: 2026-12-16T22:44:11Z
+  Updated: 2026-12-27T04:37:16Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1249,7 +1249,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/68f76e99-9b3f-4291-863f-6dc1abb238a2-Max.webp?v=1789507464
     Price: $64.00 USD
 - [RISEN Full Size Mid Rise Crop Wide Wide Cuffed Jeans Plus Size](https://dlaboutique.shop/products/risen-full-size-mid-rise-crop-wide-wide-cuffed-jeans-plus-size): These Mid Rise Crop Wide Cuffed Jeans are the perfect addition to your wardrobe for a trendy and casual look. The mid rise waist offers a comfortable fit, while the wide leg and cuffed hem add a stylish touch. Made from high quality denim, these jeans are sure to become a staple piece in your collection. Pair them with a tucked-in blouse and sneakers for a chic and effortless outfit. Elevate your denim game with these fashionable and versatile jeans. Features:Raw Hem,Pocketed Stretch:Slightly stretchy Material composition:68% Cotton 30%Polyester 2%Spandex Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Rise Inseam 0(24) 24 31 9.8 28.5-34.8 1(25) 25 32 9.8 28.5-34.8 3(26) 26 33 9.8 28.5-34.8 5(27) 27 34 10.8 28.5-34.8 7(28) 28 35 10.8 28.5-34.8 9(29) 29 36 10.8 28.5-34.8 11(30) 30 37 11.8 28.5-34.8 13(31) 31 38 11.8 28.5-34.8 15(32) 32 39 11.8 28.5-34.8 1XL 34 40 12.3 29.5-35.8 2XL 36 41 12.3 29.5-35.8 3XL 38 42 12.3 29.5-35.8
-  Updated: 2026-12-16T22:44:11Z
+  Updated: 2026-12-29T19:31:13Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1368,46 +1368,8 @@ Welcome to D'LA BOUTIQUE
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/fe63b355-6d0f-45e5-9283-bbf66cf0d4bd-Max.webp?v=1789507495
     Price: $64.00 USD
-- [Judy Blue High Waist T.C. Claudia Ankle Wide Jeans](https://dlaboutique.shop/products/judy-blue-high-waist-t-c-claudia-ankle-wide-jeans): The T.c. Claudia ankle wide jeans feature a figure-flattering high waist design crafted in rich dark deep indigo denim, delivering a sleek, timeless dark wash with subtle depth. Its tailored ankle-length wide leg silhouette balances relaxed roominess through the hips and thighs while cropping neatly at the ankle for a clean, modern proportion. Premium soft denim brings comfortable all-day wear without losing its structured shape, and the solid deep indigo tone easily elevates both casual and semi-daily outfits. Match effortlessly with cropped knit tops, fitted blouses, camis and short jackets, perfect for daily commutes, weekend brunches, city shopping and casual weekend styling.Style #: 881187 Features: Pocketed Stretch: No stretch Material composition: 91.4% Cotton, 7.4% Polyester, 1.2% Spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Rise Inseam 1/25 25 32 11.6 27.5 3/26 26 33 11.6 27.5 5/27 27 34 12.6 27.5 7/28 28 35 12.6 27.5 9/29 29 36 12.6 27.5 11/30 30 37 13.6 27.5 13/31 31 38 13.6 27.5 15/32 32 39 13.6 27.5
-  Updated: 2026-12-16T22:44:12Z
-  Vendor: Trendsi
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bbf9cd39-bc3e-4df5-bd99-17abf9976931-Max-Origin.webp?v=1789507507
-  - [DK / 1(25)](https://dlaboutique.shop/products/judy-blue-high-waist-t-c-claudia-ankle-wide-jeans?variant=54085138022595)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bbf9cd39-bc3e-4df5-bd99-17abf9976931-Max-Origin.webp?v=1789507507
-    Price: $67.76 USD
-  - [DK / 3(26)](https://dlaboutique.shop/products/judy-blue-high-waist-t-c-claudia-ankle-wide-jeans?variant=54085138055363)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bbf9cd39-bc3e-4df5-bd99-17abf9976931-Max-Origin.webp?v=1789507507
-    Price: $67.76 USD
-  - [DK / 5(27)](https://dlaboutique.shop/products/judy-blue-high-waist-t-c-claudia-ankle-wide-jeans?variant=54085138088131)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bbf9cd39-bc3e-4df5-bd99-17abf9976931-Max-Origin.webp?v=1789507507
-    Price: $67.76 USD
-  - [DK / 7(28)](https://dlaboutique.shop/products/judy-blue-high-waist-t-c-claudia-ankle-wide-jeans?variant=54085138120899)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bbf9cd39-bc3e-4df5-bd99-17abf9976931-Max-Origin.webp?v=1789507507
-    Price: $67.76 USD
-  - [DK / 9(29)](https://dlaboutique.shop/products/judy-blue-high-waist-t-c-claudia-ankle-wide-jeans?variant=54085138153667)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bbf9cd39-bc3e-4df5-bd99-17abf9976931-Max-Origin.webp?v=1789507507
-    Price: $67.76 USD
-  - [DK / 11(30)](https://dlaboutique.shop/products/judy-blue-high-waist-t-c-claudia-ankle-wide-jeans?variant=54085138186435)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bbf9cd39-bc3e-4df5-bd99-17abf9976931-Max-Origin.webp?v=1789507507
-    Price: $67.76 USD
-  - [DK / 13(31)](https://dlaboutique.shop/products/judy-blue-high-waist-t-c-claudia-ankle-wide-jeans?variant=54085138219203)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bbf9cd39-bc3e-4df5-bd99-17abf9976931-Max-Origin.webp?v=1789507507
-    Price: $67.76 USD
-  - [DK / 15(32)](https://dlaboutique.shop/products/judy-blue-high-waist-t-c-claudia-ankle-wide-jeans?variant=54085138251971)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/bbf9cd39-bc3e-4df5-bd99-17abf9976931-Max-Origin.webp?v=1789507507
-    Price: $67.76 USD
 - [Double Take Full Size Texture Round Neck Long Sleeve Top and Pants Set](https://dlaboutique.shop/products/double-take-full-size-texture-round-neck-long-sleeve-top-and-pants-set): Features: Basic style Number of pieces: Two-piece Stretch: Slightly stretchy Material composition: 95% polyester, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Shoulder Bust Sleeve Length Bottom Length Waist Hip S 2/4 25 21.1 42.1 20.1 37.6 39.4 39.4 M 6/8 25.4 22.2 44.5 20.1 38 41.7 41.7 L 10/12 25.8 23.4 46.9 20.1 38.4 44.1 44.1 XL 14 26.2 24.6 49.2 20.1 38.8 46.5 46.5 1XL 16 26.6 25.4 50.8 20.1 39.2 48 49.2 2XL 18/20 27 27.4 54.7 20.1 39.6 52 53.1 3XL 22/24 27.4 29.3 58.7 20.1 40 55.9 57.1
-  Updated: 2026-12-16T22:44:13Z
+  Updated: 2026-12-22T18:02:41Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1469,7 +1431,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/de8b8f67-219e-44a9-9365-b6414167fede-Max.webp?v=1789507564
     Price: $53.80 USD
   - [Lavender / S](https://dlaboutique.shop/products/double-take-full-size-texture-round-neck-long-sleeve-top-and-pants-set?variant=54085139431619)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/13e0f893-2b87-401b-afc2-5022fd66531c-Max.webp?v=1789507564
     Price: $53.80 USD
   - [Lavender / M](https://dlaboutique.shop/products/double-take-full-size-texture-round-neck-long-sleeve-top-and-pants-set?variant=54085139464387)
@@ -1640,26 +1602,8 @@ Welcome to D'LA BOUTIQUE
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/c5189ea5a4024a5bab8f4fe2379bb57d-Max.webp?v=1789507590
     Price: $34.00 USD
-- [HYFVE Striped Halter Neck Top and Pants Set](https://dlaboutique.shop/products/hyfve-striped-halter-neck-top-and-pants-set): This set includes a stylish and versatile striped halter neck top paired with matching pants. The halter neck design adds a touch of sophistication, while the striped pattern adds a playful element to the ensemble. Perfect for various occasions, this set is a chic and effortless choice for a fashionable look. Features: Basic style, Pocketed Number of pieces: Two-piece Stretch: Slightly stretchy Material composition: 98% Polyester 2% Spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product measurements: S:Bust 34-36 in, Waist 26-28 in, HIP 36-38 inM:Bust 37-38 in, Waist 29-31 in, HIP 39-41 inL:Bust 39-40 in, Waist 32-33 in, HIP 42-43 in
-  Updated: 2026-12-16T22:44:14Z
-  Vendor: Trendsi
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/195719f8d9614563af7ca92552486bb2-Max-Origin.webp?v=1789507604
-  - [PINK/WHITE / S](https://dlaboutique.shop/products/hyfve-striped-halter-neck-top-and-pants-set?variant=54085140775107)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/fe9b148b49f442659c01c340a593d873-Max-Origin.webp?v=1789507604
-    Price: $52.06 USD
-  - [PINK/WHITE / M](https://dlaboutique.shop/products/hyfve-striped-halter-neck-top-and-pants-set?variant=54085140807875)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/fe9b148b49f442659c01c340a593d873-Max-Origin.webp?v=1789507604
-    Price: $52.06 USD
-  - [PINK/WHITE / L](https://dlaboutique.shop/products/hyfve-striped-halter-neck-top-and-pants-set?variant=54085140840643)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/fe9b148b49f442659c01c340a593d873-Max-Origin.webp?v=1789507604
-    Price: $52.06 USD
 - [RISEN Full Size High Rise Relaxed Fit Ankle Straight Cuff Jeans Plus Size](https://dlaboutique.shop/products/risen-full-size-high-rise-relaxed-fit-ankle-straight-cuff-jeans-plus-size): These High Rise Relaxed Fit Ankle Straight Cuff Jeans are a classic and versatile addition to your denim collection. The high-rise design offers a flattering and comfortable fit, while the relaxed fit provides a laid-back and effortless look. The ankle length and straight cuff add a trendy touch to the timeless straight-leg silhouette. Perfect for everyday wear, these jeans can be easily styled for a casual or dressed-up ensemble. Elevate your denim game with these versatile and stylish jeans that will become a go-to option in your wardrobe. Features:Pocketed Stretch:No stretch Material composition:92% COTTON, 5% POLYESTER, 3% SPANDEX Care instructions:Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Waist Hip Rise Inseam 0(24) 24 31 10.5 28.5-31 1(25) 25 32 10.5 28.5-31 3(26) 26 33 10.5 28.5-31 5(27) 27 34 11.5 28.5-31 7(28) 28 35 11.5 28.5-31 9(29) 29 36 11.5 28.5-31 11(30) 30 37 12.5 28.5-31 13(31) 31 38 12.5 28.5-31 15(32) 32 39 12.5 28.5-31 1XL 34 40 13 29.5-32 2XL 36 41 13 29.5-32 3XL 38 42 13 29.5-32
-  Updated: 2026-12-16T22:44:14Z
+  Updated: 2026-12-29T23:44:50Z
   Vendor: Trendsi
   Product Type: 
   Availability: Available
@@ -1677,7 +1621,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/e6f5d49a76414525aa09948cf1a284f3-Max-Origin.webp?v=1789507641
     Price: $64.28 USD
   - [MEDIUM / 5](https://dlaboutique.shop/products/risen-full-size-high-rise-relaxed-fit-ankle-straight-cuff-jeans-plus-size?variant=54085141168323)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/e6f5d49a76414525aa09948cf1a284f3-Max-Origin.webp?v=1789507641
     Price: $64.28 USD
   - [MEDIUM / 7](https://dlaboutique.shop/products/risen-full-size-high-rise-relaxed-fit-ankle-straight-cuff-jeans-plus-size?variant=54085141201091)
@@ -1693,7 +1637,7 @@ Welcome to D'LA BOUTIQUE
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/e6f5d49a76414525aa09948cf1a284f3-Max-Origin.webp?v=1789507641
     Price: $64.28 USD
   - [MEDIUM / 13](https://dlaboutique.shop/products/risen-full-size-high-rise-relaxed-fit-ankle-straight-cuff-jeans-plus-size?variant=54085141299395)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0681/2047/7891/files/e6f5d49a76414525aa09948cf1a284f3-Max-Origin.webp?v=1789507641
     Price: $64.28 USD
   - [MEDIUM / 15](https://dlaboutique.shop/products/risen-full-size-high-rise-relaxed-fit-ankle-straight-cuff-jeans-plus-size?variant=54085141332163)
@@ -1968,7 +1912,7 @@ Welcome to D'LA BOUTIQUE
   Updated: 2026-12-16T17:25:05Z
   Total Products: 7
 - [Jeans](https://dlaboutique.shop/collections/jeans): Find your perfect pair of women's jeans at D'LA Boutique. Casual, flattering denim styles for everyday wear. Shop our curated collection.
-  Updated: 2026-12-16T17:25:05Z
+  Updated: 2026-12-23T08:00:56Z
   Total Products: 9
 - [Tops](https://dlaboutique.shop/collections/tops): Shop women's tops at D'LA Boutique — casual blouses, tees, and going-out tops in fresh boutique styles. Easy, everyday looks you'll love.
   Updated: 2026-12-16T17:25:05Z
@@ -1983,7 +1927,7 @@ Welcome to D'LA BOUTIQUE
   Updated: 2026-12-16T17:25:06Z
   Total Products: 32
 - [All Products (ChatGPT-AI Product Description)](https://dlaboutique.shop/collections/all-products-chatgpt-ai-product-description): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (ChatGPT-AI Product Description) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-12-20T08:00:21Z
+  Updated: 2026-12-23T08:00:56Z
   Total Products: 138
 
 ## Blogs
@@ -2660,6 +2604,43 @@ Welcome to D'LA BOUTIQUE
     Updated: 2026-12-22T01:36:49Z
     Author: Editorial Team
     Tags: benefits of wearing tencel dresses for work, is tencel good for hot weather, tencel dress care, tencel dresses, tencel vs. cotton
+  - [Unraveling the Mysteries of Fashion Fabrics](https://dlaboutique.shop/blogs/news/unraveling-the-mysteries-of-fashion-fabrics): Unraveling the Mysteries of Fashion Fabrics
+    Updated: 2026-12-23T00:07:27Z
+    Author: D'LA BOUTIQUE
+  - [How Do You Dress Up a Jumpsuit for Dinner?](https://dlaboutique.shop/blogs/news/how-to-dress-up-a-jumpsuit-for-dinner): How Do You Dress Up a Jumpsuit for Dinner?
+    Updated: 2026-12-23T01:36:35Z
+    Author: Editorial Team
+    Tags: dress up a jumpsuit, how to dress up a black jumpsuit, how to dress up a jumpsuit for dinner, how to style a jumpsuit for winter, jacket to wear with a jumpsuit, what shoes to wear with a jumpsuit
+  - [How to Choose the Right Jewelry for Formal Dresses](https://dlaboutique.shop/blogs/news/formal-dress-jewelry-choosing-right-jewelry-for-formal-dresses): How to Choose the Right Jewelry for Formal Dresses
+    Updated: 2026-12-24T01:37:02Z
+    Author: Editorial Team
+    Tags: choosing the right jewelry for formal dresses, formal dress jewelry, how to accessorize a navy blue dress for a wedding, jewelry for evening gowns, jewelry for formal dresses by neckline, wedding guest jewelry
+  - [Women's Tops That Stay Tucked In All Day: A Fit Guide](https://dlaboutique.shop/blogs/news/womens-tops-that-stay-tucked-in-all-day): Women's Tops That Stay Tucked In All Day: A Fit Guide
+    Updated: 2026-12-25T01:36:17Z
+    Author: Editorial Team
+    Tags: best women's tank tops for layering, dressy tank tops, stay tucked, women's tops for work outfits, women's tops that stay tucked in all day
+  - [How to Choose a Plus Size Jumpsuit for Formal Events](https://dlaboutique.shop/blogs/news/how-to-choose-plus-size-jumpsuit-formal-events): How to Choose a Plus Size Jumpsuit for Formal Events
+    Updated: 2026-12-26T01:37:17Z
+    Author: Editorial Team
+    Tags: black formal jumpsuit, choosing the perfect plus size jumpsuit for formal events, formal jumpsuit with sleeves, formal jumpsuits for weddings, plus size jumpsuit, wide-leg jumpsuit
+  - [Benefits of Wearing Organic Cotton Tops for Skin Health](https://dlaboutique.shop/blogs/news/benefits-of-wearing-organic-cotton-tops-for-skin-health): Benefits of Wearing Organic Cotton Tops for Skin Health
+    Updated: 2026-12-27T01:36:44Z
+    Author: Editorial Team
+    Tags: benefits of wearing organic cotton tops for skin health, best fabrics for sensitive skin, how to wash organic cotton clothes, organic cotton for sensitive skin, organic cotton tops, organic cotton vs. regular cotton
+  - [Essential Steps to Defining Your Personal Aesthetic](https://dlaboutique.shop/blogs/news/essential-steps-to-defining-your-personal-aesthetic): Essential Steps to Defining Your Personal Aesthetic
+    Updated: 2026-12-28T00:08:03Z
+    Author: D'LA BOUTIQUE
+  - [Best Layering Jackets for Women Over 50](https://dlaboutique.shop/blogs/news/best-layering-jackets-for-women-over-50): Best Layering Jackets for Women Over 50
+    Updated: 2026-12-28T00:23:50Z
+    Author: Editorial Team
+    Tags: best layering jackets for women over 50, fall jackets for women over 50, how to layer clothes without adding bulk, layering jackets, lightweight jackets for women over 50, summer jackets for women over 50
+  - [Best High Quality Sweaters for Long Term Wear](https://dlaboutique.shop/blogs/news/best-high-quality-sweaters-long-term-wear): Best High Quality Sweaters for Long Term Wear
+    Updated: 2026-12-29T01:36:35Z
+    Author: Editorial Team
+    Tags: best high quality sweaters for long term wear, best sweater materials for durability, high quality sweater brands, how long should a sweater last, how to tell if a sweater is well made, quality sweaters
+  - [Revamping Your Closet with Statement Pieces](https://dlaboutique.shop/blogs/news/revamping-your-closet-with-statement-pieces): Revamping Your Closet with Statement Pieces
+    Updated: 2026-12-30T00:07:17Z
+    Author: D'LA BOUTIQUE
 
 ## Store Pages
 
@@ -2673,7 +2654,7 @@ Welcome to D'LA BOUTIQUE
 ## Policies
 
 - [Privacy Policy](https://dlaboutique.shop/policies/privacy-policy)
-  Updated: 2026-12-15T17:27:11Z
+  Updated: 2026-12-24T09:51:32Z
 - [Shipping Policy](https://dlaboutique.shop/policies/shipping-policy)
   Updated: 2026-09-17T16:39:08Z
 - [Refund Policy](https://dlaboutique.shop/policies/refund-policy)
