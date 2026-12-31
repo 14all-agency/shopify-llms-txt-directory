@@ -10,7 +10,7 @@
 - Contact Email: support@lampventure.com
 - Contact Phone: +1 (628) 777-7471
 - Address: 1875 Mission St ste 103, San Francisco, California 94103, United States
-- Updated At: 2026-12-23T01:30:34.523Z
+- Updated At: 2026-12-31T01:06:40.632Z
 
 ## Products
 
@@ -143,7 +143,7 @@ Customizable for Your Space with adjustable height features, the Borgund lamp fi
 - [Hemp Rope Pendant Light – 1.6 to 19.6 ft Handmade Rustic Chandelier](https://www.lampventure.com/products/rostock-hemp-rope-chandelier): Add a rustic yet stylish flair to your space with this American country retro hemp rope chandelier. Designed for those who appreciate a blend of creativity and vintage charm, this unique piece makes a bold statement while providing warm, ambient lighting perfect for any modern home.
 
 This chandelier is the perfect piece to elevate your interior with a touch of rustic charm and a dash of creativity. Whether in a cozy corner or a lively gathering space, it sets the mood with a warm, inviting glow.
-  Updated: 2026-12-22T23:30:41Z
+  Updated: 2026-12-28T16:10:37Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Pendant Lights
   Availability: Available
@@ -371,7 +371,7 @@ Ideal for creating a chic, sophisticated atmosphere, this ceiling lamp offers li
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/3_0f5553c4-3eb5-47e5-87e8-ed31bbd2c651.png?v=1763500620
     Price: $279.00 USD
 - [Outdoor Linear LED Wall Light – IP65 Waterproof 11" to 94" Sizes](https://www.lampventure.com/products/led-outdoor-wall-light-modern-waterproof-ip65-villa-porch-garden-patio-exterio-wall-lamp-rainproof-in-front-of-garage-door-lamp): IP65 waterproof outdoor linear LED wall light in 11"–94" sizes. Sleek modern design for porches, gardens, patios & building facades. Durable all-weather performance.
-  Updated: 2026-12-20T21:38:15Z
+  Updated: 2026-12-30T17:30:36Z
   Vendor: LampVenture
   Product Type: Lighting > Wall Lights
   Availability: Available
@@ -836,7 +836,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/2_e699cd08-2bcb-4444-aa49-7f9e0d9a5304.png?v=1765656505
     Price: $98.90 USD
 - [Bird Pendant Light – Decorative LED Hanging Lamp for Dining & Kitchen](https://www.lampventure.com/products/eisenberg-beak-brilliance-pendant-light): Unique bird-shaped LED pendant light for dining rooms, kitchens & entryways. Eye-catching sculptural design with warm built-in LED — a functional statement piece.
-  Updated: 2026-12-16T16:58:44Z
+  Updated: 2026-12-30T03:34:16Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Pendant Lights
   Availability: Available
@@ -1116,7 +1116,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/13_d5df78d3-72b9-4584-8eba-fd56eda4babf.png?v=1762617296
     Price: $46.00 USD
 - [Battery Operated Wall Sconce – Rechargeable, Stick-On, Remote](https://www.lampventure.com/products/alberheim-rechargeable-360-wireless-wall-lamp): Rechargeable battery operated wall sconce with remote. Sticks on, no drilling or wiring; the head turns 360°. Up to 10 hours a charge. Black, white or wood.
-  Updated: 2026-12-23T01:15:36Z
+  Updated: 2026-12-30T12:00:56Z
   Vendor: LampVenture
   Product Type: Lighting > Wall Lights
   Availability: Available
@@ -1326,7 +1326,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/pixelcut-expo2rt.jpg?v=1730647397
     Price: $58.99 USD
 - [Christmas LED Ball Garland Lights – Indoor & Outdoor Festive String](https://www.lampventure.com/products/christmas-lights-garland): Festive LED ball garland lights for indoor & outdoor holiday decorating. Cozy sparkling glow for Christmas trees, railings & walls. Easy to hang, long-lasting LED.
-  Updated: 2026-12-16T16:58:56Z
+  Updated: 2026-12-26T13:00:43Z
   Vendor: LampVenture
   Product Type: Christmas Decorations > Christmas Lights
   Availability: Available
@@ -1656,7 +1656,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/3_2.png?v=1731614234
     Price: $60.00 USD
 - [Christmas Car Light Bulb Stickers – 20 Reflective Holiday Decorations](https://www.lampventure.com/products/reflective-magnetic-bulbs): Decorate your car with 20 reflective Christmas light stickers: 12 bulbs and 8 cord strips. Peel and stick, weather-resistant, and instantly festive for the holiday season.
-  Updated: 2026-12-21T13:00:54Z
+  Updated: 2026-12-30T23:30:41Z
   Vendor: LampVenture
   Product Type: Christmas Decorations > Christmas Ornaments
   Availability: Available
@@ -1692,7 +1692,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
   Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/varn2.png?v=1771103787
   Price: $39.00 USD
 - [E27 LED Ceiling Fan with Remote – Dimmable 3-Speed Modern Light](https://www.lampventure.com/products/zella-modern-led-ceiling-fan-light-with-remote): Modern 2-in-1 E27 ceiling fan and LED light with remote. 3 wind speeds (330–400 rpm), adjustable color temp 3000K–6500K, memory function. Ideal for low ceilings.
-  Updated: 2026-12-17T01:00:57Z
+  Updated: 2026-12-30T16:03:25Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Fans
   Availability: Available
@@ -1781,7 +1781,7 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Image: https://cdn.shopify.com/s/files/1/0588/8792/9969/files/Gemini_Generated_Image_mtv3p6mtv3p6mtv3.png?v=1770678615
     Price: $89.90 USD
 - [Retro Industrial Ceiling Light – Minimalist Metal Cage Fixture](https://www.lampventure.com/products/velden-retro-ceiling-light-minimalist-industrial-fixture): Geometric metal cage retro ceiling light in matte black or gold. Open-frame industrial design creates warm, inviting ambiance for bedrooms, kitchens & hallways. Bulb not included.
-  Updated: 2026-12-16T16:59:01Z
+  Updated: 2026-12-28T13:00:57Z
   Vendor: LampVenture
   Product Type: Lighting > Ceiling Lights > Flush Mount Ceiling Lights
   Availability: Available
@@ -1866,64 +1866,64 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
 ## Collections
 
 - [Simprosys Google Feed](https://www.lampventure.com/collections/simprosys)
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 189
 - [Bedroom Lights](https://www.lampventure.com/collections/bedroom-lights): Bedroom pendant lights plus bedside lamps, flush ceiling fixtures and rechargeable stick-on wall sconces, in Nordic shapes to light the whole room.
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 168
 - [Outside Lights](https://www.lampventure.com/collections/outside-lights): Exterior wall lights for porch and entryway: outdoor wall lanterns, waterproof linear LED fixtures up to 94 inches and solar Christmas curtain lights.
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 33
 - [Cafe Lights](https://www.lampventure.com/collections/cafe-lights): Cafe pendant lights plus wall lamps and chandeliers for coffee shop lighting, from hemp rope pendants to glass spheres and mushroom lamps.
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 180
 - [Farmhouse Lights](https://www.lampventure.com/collections/farmhouse-lights): Farmhouse pendant lights in hemp rope and bamboo, with wagon wheel chandeliers, tulip glass wall sconces and ceiling fans with dimmable LED light.
-  Updated: 2026-12-21T12:12:12Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 74
 - [Flushed Lights](https://www.lampventure.com/collections/fixed-style-1)
   Updated: 2026-12-21T12:12:12Z
   Total Products: 78
 - [Signature Picks](https://www.lampventure.com/collections/flagships)
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 58
 - [Living Room Lights](https://www.lampventure.com/collections/living-room-lights): Browse living room light fixtures in one place: pendants, chandeliers, flush mount LED, ceiling fans with lights, table lamps and wall sconces.
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 173
 - [Bulky Lights](https://www.lampventure.com/collections/bulky-style-1)
   Updated: 2026-12-16T15:50:11Z
   Total Products: 13
 - [Kitchen Lights](https://www.lampventure.com/collections/kitchen-lights): Shop decorative kitchen lights at LampVenture: pendant lights, LED flush mounts, chandeliers and ceiling fans with remote for islands and dining nooks.
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 134
 - [Round Lights](https://www.lampventure.com/collections/round-style-1)
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 78
 - [Long Lights](https://www.lampventure.com/collections/long-lights)
-  Updated: 2026-12-16T15:50:11Z
+  Updated: 2026-12-29T12:22:09Z
   Total Products: 14
 - [Home Lights](https://www.lampventure.com/collections/home-lights): Shop unique light fixtures for every room: pendant lights, chandeliers, wall sconces, ceiling fans and rechargeable table lamps in designer styles for home.
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 187
 - [Other Lights](https://www.lampventure.com/collections/other-lights): Shop indoor and outdoor lighting in one collection: pendants, chandeliers, ceiling fans, wall lanterns, table lamps, neon signs and Christmas lights.
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 188
 - [Bathroom Lights](https://www.lampventure.com/collections/bathroom-lights): Bathroom mirror lights in 15 and 19 inch waterproof LED, with round flush ceiling lights and a retro tulip glass wall sconce to match.
   Updated: 2026-12-16T15:50:11Z
   Total Products: 53
 - [LED](https://www.lampventure.com/collections/led): Lighting fixtures with LED lights built-in
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 151
 - [Best to buy multiple](https://www.lampventure.com/collections/best-to-buy-multiple)
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 149
 - [Wall Lights](https://www.lampventure.com/collections/wall-lights)
   Updated: 2026-12-21T12:12:12Z
   Total Products: 57
 - [Ceiling Lights](https://www.lampventure.com/collections/ceiling-lights)
-  Updated: 2026-12-20T12:14:00Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 110
 - [Christmas](https://www.lampventure.com/collections/christmas)
-  Updated: 2026-12-20T12:14:00Z
+  Updated: 2026-12-25T12:13:10Z
   Total Products: 9
 - [Neon Signs](https://www.lampventure.com/collections/neon-signs)
   Updated: 2026-12-16T15:50:12Z
@@ -1932,25 +1932,25 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
   Updated: 2026-12-16T15:50:12Z
   Total Products: 5
 - [Google Feed](https://www.lampventure.com/collections/google-feed)
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 75
 - [Low cost](https://www.lampventure.com/collections/low-cost)
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 23
 - [Medium cost](https://www.lampventure.com/collections/medium-cost)
-  Updated: 2026-12-21T12:12:12Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 18
 - [High cost](https://www.lampventure.com/collections/high-cost)
   Updated: 2026-12-21T12:12:12Z
   Total Products: 6
 - [Black Friday](https://www.lampventure.com/collections/black-friday)
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-30T12:19:47Z
   Total Products: 199
 - [Low Cost Test](https://www.lampventure.com/collections/low-cost-test)
-  Updated: 2026-12-22T12:17:20Z
+  Updated: 2026-12-28T12:15:32Z
   Total Products: 8
 - [Medium Cost Test](https://www.lampventure.com/collections/medium-cost-test)
-  Updated: 2026-12-16T15:50:13Z
+  Updated: 2026-12-27T12:13:57Z
   Total Products: 4
 - [High Cost Test](https://www.lampventure.com/collections/high-cost-test)
   Updated: 2026-12-16T15:50:13Z
@@ -2691,6 +2691,18 @@ Includes: Lamp, USB charging cable, manual. 30-day returns. Free shipping $35+. 
     Updated: 2026-12-23T00:31:29Z
     Author: Gabriel Harvey
     Tags: chandelier, contemporary ceiling light, home decor ideas, led chandelier, lighting, modern lighting, ring chandelier, wismar
+  - [Creating a Warm Ambiance: Transform Your Space with Lubeck Bamboo Rope Pendant Light](https://www.lampventure.com/blogs/news/creating-a-warm-ambiance-transform-your-space-with-lubeck-bamboo-rope-pendant-light): Creating a Warm Ambiance: Transform Your Space with Lubeck Bamboo Rope Pendant Light
+    Updated: 2026-12-25T00:30:53Z
+    Author: Gabriel Harvey
+    Tags: bamboo light, decor, lighting, lubeck bamboo pendant, natural rope lighting, pendant, rope pendant, warm ambiance
+  - [Unleash Imagination: Craft a Fantasy Retreat with the Real Portal Projector for Nighttime Reading](https://www.lampventure.com/blogs/news/unleash-imagination-craft-a-fantasy-retreat-with-the-real-portal-projector-for-nighttime-reading): Unleash Imagination: Craft a Fantasy Retreat with the Real Portal Projector for Nighttime Reading
+    Updated: 2026-12-28T00:43:37Z
+    Author: Gabriel Harvey
+    Tags: bedroom reading projector, fantasy, fantasy retreat, immersive fantasy room, nighttime reading, portal projector, projector, reading
+  - [Illuminate Your Walls: Achieve Subtle Ambient Lighting with the Halo Beam LED Wall Light](https://www.lampventure.com/blogs/news/illuminate-your-walls-achieve-subtle-ambient-lighting-with-the-halo-beam-led-wall-light): Illuminate Your Walls: Achieve Subtle Ambient Lighting with the Halo Beam LED Wall Light
+    Updated: 2026-12-30T00:31:03Z
+    Author: Gabriel Harvey
+    Tags: ambience, ambient lighting, halo beam led, led wall light, lighting, sconces, subtle wall lighting, wall sconces
 
 ## Store Pages
 
