@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-08-05T15:49:55Z
 - Contact Email: sales@oddwaifu.shop
-- Updated At: 2026-12-23T16:27:25.408Z
+- Updated At: 2026-12-31T01:10:18.898Z
 
 ## Products
 
@@ -2598,7 +2598,7 @@
 ## Collections
 
 - [Fresh Funk](https://www.oddwaifu.shop/collections/frontpage)
-  Updated: 2026-12-21T21:57:18Z
+  Updated: 2026-12-23T16:29:37Z
   Total Products: 595
 - [Playmats](https://www.oddwaifu.shop/collections/playmats): Your setup says everything. Odd Waifu playmats — premium XL desk mats featuring anime & gaming's most iconic women. Free shipping worldwide.
   Updated: 2026-12-16T17:01:49Z
@@ -2616,13 +2616,13 @@
   Updated: 2026-12-16T17:01:49Z
   Total Products: 1
 - [Unisex Hoodies](https://www.oddwaifu.shop/collections/hoodies)
-  Updated: 2026-12-16T17:01:49Z
+  Updated: 2026-12-23T16:32:29Z
   Total Products: 6
 - [Hand Towels](https://www.oddwaifu.shop/collections/hand-towels)
-  Updated: 2026-12-16T17:01:49Z
+  Updated: 2026-12-23T16:30:52Z
   Total Products: 13
 - [Casual Shirts](https://www.oddwaifu.shop/collections/casual-shirts)
-  Updated: 2026-12-21T21:57:18Z
+  Updated: 2026-12-23T16:30:19Z
   Total Products: 4
 - [Luggage Tags](https://www.oddwaifu.shop/collections/luggage-tags)
   Updated: 2026-12-16T17:01:49Z
