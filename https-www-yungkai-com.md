@@ -83,12 +83,12 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2025-04-16T17:42:50Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-23T00:35:26.978Z
+- Updated At: 2026-12-31T00:37:48.650Z
 
 ## Products
 
 - [logo crewneck](https://www.yungkai.com/products/logo-crewneck): crewneck in cream, made from 80% cotton, 10% polyester, and 10% recycled polyester from plastic bottles. featuring a premium puff print logo.
-  Updated: 2026-12-16T18:32:30Z
+  Updated: 2026-12-29T23:14:23Z
   Vendor: yung kai
   Product Type: Crewneck
   Availability: Available
@@ -118,13 +118,6 @@ your agent can transact everywhere.
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKI_Tote.png?v=1750258314
   Price: $25.00 USD
-- [star necklace](https://www.yungkai.com/products/star-necklace): stainless steel chain necklace with 1.25" metal charm
-  Updated: 2026-12-22T13:19:00Z
-  Vendor: yung kai
-  Product Type: Necklace
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKI_Necklace.png?v=1749739204
-  Price: $45.00 USD
 - [flower, moon, star tour tee](https://www.yungkai.com/products/flower-moon-star-tour-tee): 100% US heavyweight cotton t-shirt in powder blue
   Updated: 2026-12-21T17:05:56Z
   Vendor: yung kai
@@ -192,7 +185,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $60.00 USD
 - [stay with the ocean tour tee - navy](https://www.yungkai.com/products/stay-with-the-ocean-tour-tee-navy): 100% US heavyweight cotton, pigment-dyed t-shirt in navy blue
-  Updated: 2026-12-22T01:25:35Z
+  Updated: 2026-12-30T19:10:25Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -264,7 +257,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [sketch ringer tee](https://www.yungkai.com/products/sketch-ringer-tee): 100% ring-spun cotton ringer t-shirt in white/navy
-  Updated: 2026-12-16T18:32:34Z
+  Updated: 2026-12-26T22:22:52Z
   Vendor: yung kai
   Product Type: T-Shirt
   Availability: Available
@@ -288,14 +281,14 @@ your agent can transact everywhere.
     Availability: Not Available
     Price: $40.00 USD
 - [sketch tote](https://www.yungkai.com/products/sketch-tote): 100% cotton tote bag in natural
-  Updated: 2026-12-16T18:32:34Z
+  Updated: 2026-12-26T02:43:07Z
   Vendor: yung kai
   Product Type: Tote
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/5854/2811/files/YGKI_0001_166983_1_307131_d.png?v=1771442545
   Price: $30.00 USD
 - [embroidered flower hat](https://www.yungkai.com/products/embroidered-flower-hat): 100% cotton twill baseball cap in navy with embroidered design
-  Updated: 2026-12-21T03:35:41Z
+  Updated: 2026-12-28T21:10:04Z
   Vendor: yung kai
   Product Type: Hat
   Availability: Available
@@ -320,7 +313,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $40.00 USD
 - [stay with the ocean tour poster](https://www.yungkai.com/products/stay-with-the-ocean-tour-poster): 11x17" poster
-  Updated: 2026-12-21T03:35:46Z
+  Updated: 2026-12-30T11:00:57Z
   Vendor: yung kai
   Product Type: Poster
   Availability: Available
@@ -330,16 +323,16 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://www.yungkai.com/collections/frontpage)
-  Updated: 2026-12-22T12:32:21Z
+  Updated: 2026-12-30T12:27:53Z
   Total Products: 19
 - [apparel](https://www.yungkai.com/collections/apparel)
-  Updated: 2026-12-22T12:32:21Z
+  Updated: 2026-12-30T12:27:53Z
   Total Products: 11
 - [accessories](https://www.yungkai.com/collections/accessories)
-  Updated: 2026-12-21T12:15:36Z
+  Updated: 2026-12-30T12:27:53Z
   Total Products: 6
 - [all](https://www.yungkai.com/collections/all)
-  Updated: 2026-12-22T12:32:21Z
+  Updated: 2026-12-30T12:27:53Z
   Total Products: 21
 - [music](https://www.yungkai.com/collections/music)
   Updated: 2026-12-16T17:10:20Z
@@ -348,10 +341,10 @@ your agent can transact everywhere.
   Updated: 2026-12-16T17:10:20Z
   Total Products: 0
 - [2026 Tour Merch](https://www.yungkai.com/collections/2026-tour-merch)
-  Updated: 2026-12-22T12:32:21Z
+  Updated: 2026-12-30T12:27:53Z
   Total Products: 10
 - [](https://www.yungkai.com/collections/)
-  Updated: 2026-12-22T12:32:21Z
+  Updated: 2026-12-30T12:27:53Z
   Total Products: 4
 - [Build Your Own Bundle](https://www.yungkai.com/collections/build-your-own-bundle)
   Updated: 2026-12-16T17:10:20Z
