@@ -6,40 +6,40 @@
 - Timezone: America/Chicago
 - Created At: 2025-07-28T20:31:13Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-23T01:05:31.162Z
+- Updated At: 2026-12-31T01:00:46.721Z
 
 ## Products
 
 - [Más Amor Hat](https://rickymartin.merchmadeeasy.com/products/mas-amor-hat): Ricky Martin Más Amor Hat in black with adjustable closure.
-  Updated: 2026-12-17T05:28:19Z
+  Updated: 2026-12-30T22:38:17Z
   Vendor: Ricky Martin Merch
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/9039/3342/files/RM_MAS_AMOR_HAT-3.png?v=1771514293
   Price: $30.00 USD
 - [Angle Logo Tee](https://rickymartin.merchmadeeasy.com/products/sinfonico-tee): Ricky Martin Angle Logo Tee in black with front print only.
-  Updated: 2026-12-18T17:40:17Z
+  Updated: 2026-12-30T04:40:03Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/9039/3342/files/RMANGLELOGOTEE.png?v=1767110752
   - [S](https://rickymartin.merchmadeeasy.com/products/sinfonico-tee?variant=47178307174654)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [M](https://rickymartin.merchmadeeasy.com/products/sinfonico-tee?variant=47178307207422)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [L](https://rickymartin.merchmadeeasy.com/products/sinfonico-tee?variant=47178307240190)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [XL](https://rickymartin.merchmadeeasy.com/products/sinfonico-tee?variant=47178307272958)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [2XL](https://rickymartin.merchmadeeasy.com/products/sinfonico-tee?variant=47178307305726)
-    Availability: Available
-    Price: $30.00 USD
+    Availability: Not Available
+    Price: $20.26 USD
 - [Photo Book](https://rickymartin.merchmadeeasy.com/products/photo-book)
-  Updated: 2026-12-17T05:28:20Z
+  Updated: 2026-12-30T22:38:25Z
   Vendor: Ricky Martin Merch
   Product Type: Accessories
   Availability: Available
@@ -64,35 +64,35 @@
     Availability: Available
     Price: $60.00 USD
 - [Play Mug](https://rickymartin.merchmadeeasy.com/products/play-mug)
-  Updated: 2026-12-17T05:28:20Z
+  Updated: 2026-12-30T04:39:46Z
   Vendor: Ricky Martin Merch
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/9039/3342/files/RMPLAYMUG.png?v=1771452034
   Price: $20.00 USD
 - [Chess Tee](https://rickymartin.merchmadeeasy.com/products/chess-tee): Ricky Martin Chess Tee in white with front print only.
-  Updated: 2026-12-18T17:40:17Z
+  Updated: 2026-12-30T22:38:25Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/9039/3342/files/RMCHESSTEE.png?v=1771452332
   - [S](https://rickymartin.merchmadeeasy.com/products/chess-tee?variant=47810443739390)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [M](https://rickymartin.merchmadeeasy.com/products/chess-tee?variant=47810443772158)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [L](https://rickymartin.merchmadeeasy.com/products/chess-tee?variant=47810443804926)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [XL](https://rickymartin.merchmadeeasy.com/products/chess-tee?variant=47810443837694)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [2XL](https://rickymartin.merchmadeeasy.com/products/chess-tee?variant=47810443870462)
-    Availability: Available
-    Price: $30.00 USD
+    Availability: Not Available
+    Price: $20.26 USD
 - [Livin' La Vida Crop Hoodie](https://rickymartin.merchmadeeasy.com/products/livin-la-vida-crop-hoodie): Livin' La Vida Crop Hoodie in white with front print only.
-  Updated: 2026-12-17T05:28:21Z
+  Updated: 2026-12-30T08:09:05Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
@@ -110,20 +110,20 @@
     Availability: Available
     Price: $60.00 USD
 - [Photo Long Sleeve Tee](https://rickymartin.merchmadeeasy.com/products/photo-long-sleeve-tee): Ricky Martin Photo Long Sleeve in black. Front print only.
-  Updated: 2026-12-18T17:40:18Z
+  Updated: 2026-12-29T16:47:51Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/9039/3342/files/RMPHOTOLS.png?v=1771454349
   - [S](https://rickymartin.merchmadeeasy.com/products/photo-long-sleeve-tee?variant=47810486173950)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://rickymartin.merchmadeeasy.com/products/photo-long-sleeve-tee?variant=47810486206718)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://rickymartin.merchmadeeasy.com/products/photo-long-sleeve-tee?variant=47810486239486)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [Más Amor Hoodie](https://rickymartin.merchmadeeasy.com/products/mas-amor-hoodie-copy): Ricky Martin Más Amor Hoodie in black with front embroidery.
   Updated: 2026-12-17T05:28:22Z
   Vendor: Ricky Martin Merch
@@ -146,47 +146,47 @@
     Availability: Not Available
     Price: $60.00 USD
 - [Photo Tee Ricky Martin 2026](https://rickymartin.merchmadeeasy.com/products/photo-tee): Ricky Martin 2026 Photo Tee in black with front and back print. 100% Cotton
-  Updated: 2026-12-21T17:32:38Z
+  Updated: 2026-12-29T01:55:22Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/9039/3342/files/RM2026PHOTOTEE-2.png?v=1787010287
   - [S](https://rickymartin.merchmadeeasy.com/products/photo-tee?variant=48731433337086)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [M](https://rickymartin.merchmadeeasy.com/products/photo-tee?variant=48731433369854)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [L](https://rickymartin.merchmadeeasy.com/products/photo-tee?variant=48731433402622)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [XL](https://rickymartin.merchmadeeasy.com/products/photo-tee?variant=48731433435390)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [2XL](https://rickymartin.merchmadeeasy.com/products/photo-tee?variant=48731433468158)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $20.26 USD
 - [Photo Tee Ricky Martin 2026](https://rickymartin.merchmadeeasy.com/products/live-tee): Ricky Martin 2026 Live Photo Tee in black with front and back print. 100% Cotton
-  Updated: 2026-12-21T17:32:38Z
+  Updated: 2026-12-30T22:38:26Z
   Vendor: Ricky Martin Merch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0758/9039/3342/files/RM_PHOTO_TEE.png?v=1797451337
   - [S](https://rickymartin.merchmadeeasy.com/products/live-tee?variant=68534858678526)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [M](https://rickymartin.merchmadeeasy.com/products/live-tee?variant=68534858711294)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [L](https://rickymartin.merchmadeeasy.com/products/live-tee?variant=68534858744062)
     Availability: Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [XL](https://rickymartin.merchmadeeasy.com/products/live-tee?variant=68534858776830)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $20.26 USD
   - [2XL](https://rickymartin.merchmadeeasy.com/products/live-tee?variant=68534858809598)
     Availability: Not Available
-    Price: $30.00 USD
+    Price: $20.26 USD
 - [Photo Hoodie](https://rickymartin.merchmadeeasy.com/products/photo-hoodie): Ricky Martin Photo Hoodie in black with front and back print.
   Updated: 2026-12-18T17:39:29Z
   Vendor: Ricky Martin Merch
@@ -209,7 +209,7 @@
     Availability: Not Available
     Price: $60.00 USD
 - [Vente Pa' Ca Hat](https://rickymartin.merchmadeeasy.com/products/vente-pa-ca-hat): Vente Pa' Ca Hat in Black with front and back print.
-  Updated: 2026-12-21T17:32:38Z
+  Updated: 2026-12-23T02:47:20Z
   Vendor: Ricky Martin Merch
   Product Type: Accessories
   Availability: Available
@@ -219,19 +219,19 @@
 ## Collections
 
 - [Home page](https://rickymartin.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-18T17:39:30Z
+  Updated: 2026-12-30T12:20:41Z
   Total Products: 16
 - [Apparel](https://rickymartin.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-18T17:39:30Z
+  Updated: 2026-12-30T12:20:41Z
   Total Products: 9
 - [Accessories](https://rickymartin.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-18T17:39:30Z
+  Updated: 2026-12-30T12:20:41Z
   Total Products: 5
 - [All](https://rickymartin.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-18T17:39:30Z
+  Updated: 2026-12-30T12:20:41Z
   Total Products: 13
 - [$20.26 Tees](https://rickymartin.merchmadeeasy.com/collections/20-26-tees)
-  Updated: 2026-12-18T17:40:48Z
+  Updated: 2026-12-30T12:20:41Z
   Total Products: 5
 
 ## Store Pages
