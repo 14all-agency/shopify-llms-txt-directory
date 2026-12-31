@@ -6,7 +6,7 @@
 - Timezone: Asia/Hebron
 - Created At: 2025-04-25T12:04:35Z
 - Contact Email: palmosaic@gmail.com
-- Updated At: 2026-12-24T00:53:23.880Z
+- Updated At: 2026-12-31T01:05:07.936Z
 
 ## Products
 
@@ -492,7 +492,7 @@
 ## Policies
 
 - [Privacy Policy](https://palmosaic.com/policies/privacy-policy)
-  Updated: 2026-12-15T18:03:20Z
+  Updated: 2026-12-26T12:24:44Z
 - [Shipping Policy](https://palmosaic.com/policies/shipping-policy)
   Updated: 2026-12-07T17:42:54Z
 - [Refund Policy](https://palmosaic.com/policies/refund-policy)
