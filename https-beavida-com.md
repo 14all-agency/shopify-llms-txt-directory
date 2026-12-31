@@ -6,7 +6,7 @@
 - Timezone: Europe/Madrid
 - Created At: 2025-09-02T12:59:54Z
 - Contact Email: hello@beavida.com
-- Updated At: 2026-12-23T00:46:15.253Z
+- Updated At: 2026-12-31T00:43:02.680Z
 
 Welcome to Beavida
 
@@ -47,7 +47,7 @@ We encourage responsible use of this information, ensuring that any outputs gene
     Availability: Available
     Price: €150.00 EUR
 - [De-Stress | Beavida | Online Course 😌](https://beavida.com/products/de-stress): Holistic 4-week relaxation course for women: daily guidance and science-based techniques to de-stress, boost wellbeing, and thrive at every stage of life.
-  Updated: 2026-12-18T20:58:39Z
+  Updated: 2026-12-25T02:14:55Z
   Vendor: Beavida
   Product Type: online course
   Availability: Available
@@ -89,7 +89,7 @@ We encourage responsible use of this information, ensuring that any outputs gene
   Image: https://cdn.shopify.com/s/files/1/0974/9931/6556/files/stay-calm-and-drink-on-front.jpg?v=1780576677
   Price: €20.95 EUR
 - [Beauty Without Toxins | Beavida | Online Course 💄](https://beavida.com/products/beauty-without-toxins-the-ultimate-guide-to-healthy-cosmetics): Discover how to decode cosmetic labels, choose safe ingredients, and create a routine tailored to your skin type. Practical, expert-led skincare beauty simple.
-  Updated: 2026-12-18T20:58:41Z
+  Updated: 2026-12-25T02:14:53Z
   Vendor: Beavida
   Product Type: online course
   Availability: Available
