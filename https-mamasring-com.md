@@ -43,7 +43,7 @@ The website includes an interactive jewelry builder that helps customers preview
 - Contact Email: emeloul@aol.com
 - Contact Phone: (800)709-9445
 - Address: Central Diamond Center, 818 South Central Expressway, Suite 1 Richardson, Texas 75080, USA
-- Updated At: 2026-12-23T00:44:28.775Z
+- Updated At: 2026-12-31T00:41:23.100Z
 
 # Mama’s Ring
 
@@ -169,16 +169,16 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:15:42Z
   Price: $139.95 USD
 - [Mothers Tree of Life Birthstone Necklace w/ 1-13 Simulated Gemstones & CZ Bezel in Silver, 10K, 14K Gold](https://mamasring.com/products/nana-jewels-tree-of-life-mothers-pendant-with-a-cz-bezel-1-13-stones-w-1mm-22-adj-box-chain-in-sterling-silver-solid-10k-or-14k-gold): Mother’s Tree of Life Birthstone Necklace with 1-13 simulated gemstones & CZ bezel. Available in Sterling Silver, 10K & 14K Gold. Perfect personalized family gift.
-  Updated: 2026-11-30T18:42:17Z
+  Updated: 2026-12-25T01:44:56Z
   Price: $139.95 USD
 - [Central Diamond Center Oval Cut  Lucita Mothers Rings w/ 1 to 7 Simulated Birthstones in Sterling Silver, 10K or 14K Gold](https://mamasring.com/products/nana-jewels-oval-cut-lucita-style-1-to-7-birthstones-mothers-birthstone-ring-in-sterling-silver-solid-10k-or-14k-gold): Oval Cut Lucita Mother’s Ring with 1-7 simulated birthstones. Available in Sterling Silver, 10K & 14K Gold. Customizable family gift for moms.
-  Updated: 2026-10-18T20:15:47Z
+  Updated: 2026-12-27T16:45:37Z
   Price: $69.95 USD
 - [Central Diamond Center Marquise Cut Lucita Mothers Rings w/ 1 to 7 Simulated Birthstones in Sterling Silver, 10K or 14K Gold](https://mamasring.com/products/nana-jewels-marquise-cut-lucita-style-1-to-7-birthstones-mothers-birthstone-ring-in-sterling-silver-10k-or-14k-gold): Personalized Marquise Cut Lucita Mother’s Ring with 1-7 simulated birthstones. Available in Sterling Silver, 10K, or 14K Gold. Perfect gift for moms.
-  Updated: 2026-10-18T20:15:42Z
+  Updated: 2026-12-27T16:45:37Z
   Price: $69.95 USD
 - [NANA Jewels Asscher Cut 6-Stone Simulated Diamond Ring | 1.00ctw](https://mamasring.com/products/nana-asscher-cut-lucita-style-1-to-7-birthstones-mothers-birthstone-ring-in-sterling-silver-10k-or-14k-gold): Elegant 1.00ctw Asscher cut 6-stone wedding band by NANA Jewels. Available in sterling silver, 10K, or 14K gold. Perfect for special occasions.
-  Updated: 2026-10-18T20:15:47Z
+  Updated: 2026-12-27T16:45:38Z
   Price: $69.95 USD
 - [Infinity Mother's Birthstone Necklace in Silver or Gold – 1–6 Stones](https://mamasring.com/products/nana-jewels-infinity-mothers-birthstone-necklaces-for-women-w-1-to-6-stones-in-sterling-silver-10k-or-14k-gold): Personalized infinity necklace with 1 to 6 simulated birthstones in sterling silver, 10K, or 14K gold. A heartfelt gift for moms.
   Updated: 2026-10-18T20:15:46Z
@@ -202,19 +202,19 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-11-14T09:21:55Z
   Price: $79.95 USD
 - [Central Diamond Center Princess Cut  Lucita Mothers Rings w/ 1 to 7 Simulated Birthstones in Sterling Silver, 10K or 14K Gold](https://mamasring.com/products/nana-jewels-princess-cut-lucita-style-1-to-7-birthstones-mothers-birthstone-ring-in-sterling-silver-solid-10k-or-14k-gold): Custom Lucita Mother's Ring with 1–7 simulated birthstones. Sterling Silver or 10K/14K Gold. A perfect, meaningful gift for moms and grandmas.
-  Updated: 2026-12-16T13:52:06Z
+  Updated: 2026-12-27T16:45:36Z
   Price: $69.95 USD
 - [Mother’s Bar Ring with 1–6 Simulated Birthstones in Gold or Silver](https://mamasring.com/products/nana-jewels-straight-bar-mothers-ring-with-1-to-6-birthstones-in-sterling-silver-10k-or-14k-white-yellow-or-rose-gold): Elegant bar-style mother’s ring with up to 6 simulated birthstones in 925 silver, 10K, or 14K gold — a timeless family keepsake.
-  Updated: 2026-10-18T20:15:46Z
+  Updated: 2026-12-24T02:17:24Z
   Price: $69.95 USD
 - [S-Bar Mothers Ring with 1–6 Birthstones in Silver, 10K or 14K Gold](https://mamasring.com/products/nana-jewels-s-bar-mothers-ring-with-1-to-6-birthstones-in-sterling-silver-10k-or-14k-white-yellow-or-rose-gold): Personalized S-Bar mothers ring with 1 to 6 simulated birthstones in sterling silver, 10K or 14K gold.
   Updated: 2026-10-22T05:21:43Z
   Price: $69.95 USD
 - [Mother’s Ring with 1–6 Simulated Birthstones in Sterling Silver or Gold](https://mamasring.com/products/nana-jewels-straight-bar-with-side-czs-mothers-ring-with-1-to-6-birthstones-in-sterling-silver-10k-or-14k-white-yellow-or-rose-gold): Celebrate family with a custom birthstone ring in sterling silver, 10K, or 14K gold. Holds 1–6 simulated stones with sparkling side CZs.
-  Updated: 2026-10-18T20:15:46Z
+  Updated: 2026-12-24T02:17:15Z
   Price: $79.95 USD
 - [Shared Prong Mothers Birthstone Ring – 1 to 6 Stones, Silver or Gold](https://mamasring.com/products/nana-jewels-shared-prong-mothers-ring-with-1-to-6-birthstones-in-sterling-silver-10k-or-14k-white-yellow-or-rose-gold): Customize your Family ring with 1 to 6 simulated birthstones. Available in sterling silver, 10K, or 14K gold. A perfect gift for moms.
-  Updated: 2026-12-11T14:26:36Z
+  Updated: 2026-12-27T16:45:34Z
   Price: $79.95 USD
 - [Elegant S-Bar ring with 1–6 simulated birthstones in Sterling Silver, 10K or 14K Gold. A perfect mother’s keepsake.](https://mamasring.com/products/nana-jewels-s-bar-with-side-czs-mothers-ring-with-1-to-6-birthstones-in-sterling-silver-10k-or-14k-white-yellow-or-rose-gold): s-bar mothers ring, birthstone ring for mom, 6 stone mothers ring, custom family ring, simulated gemstone ring
   Updated: 2026-10-18T20:15:48Z
@@ -223,13 +223,13 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-30T11:21:11Z
   Price: $79.95 USD
 - [Lucita Mothers Ring with 1–6 Simulated Birthstones – Silver or Gold](https://mamasring.com/products/nana-jewels-lucita-mothers-ring-with-1-to-6-birthstones-in-sterling-silver-10k-or-14k-white-yellow-or-rose-gold): Custom Lucita Mothers Ring with 1 to 6 simulated birthstones in sterling silver, 10K or 14K gold. A perfect personalized gift of love.
-  Updated: 2026-10-18T20:15:51Z
+  Updated: 2026-12-27T16:45:36Z
   Price: $69.95 USD
 - [Princess Mothers Birthstone Ring w/ 1–6 Stones & CZ Accents](https://mamasring.com/products/nana-jewels-princess-w-czs-on-3-sides-mothers-rings-1-6-stone-in-sterling-silver-10k-or-14k-white-yellow-or-rose-gold): Elegant Princess Mothers Ring with 1 to 6 simulated birthstones and accent CZs on 3 sides in Sterling Silver, 10K or 14K Gold.
-  Updated: 2026-10-18T20:15:51Z
+  Updated: 2026-12-27T16:45:35Z
   Price: $89.95 USD
 - [Shared Prong Mothers Birthstone Ring with 1–6 Stones in Silver or Gold](https://mamasring.com/products/nana-jewels-shared-prong-w-side-stones-mothers-ring-1-to-6-st-silver-10k-or-14k-white-yellow-or-rose-gold): Customize this elegant shared prong birthstone ring with 1–6 simulated gemstones. Available in sterling silver, 10K, or 14K gold. Perfect for moms.
-  Updated: 2026-10-18T20:15:51Z
+  Updated: 2026-12-27T16:45:33Z
   Price: $79.95 USD
 - [14k Rose Gold (+$1823.00) Tree of Life Mothers Birthstone Necklace](https://mamasring.com/products/14k-rose-gold-874-00): 14k Rose Gold (+$1823.00) Tree of Life Mothers Birthstone Necklace
   Updated: 2026-08-31T11:49:09Z
@@ -256,7 +256,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-08-31T11:49:06Z
   Price: $2,560.05 USD
 - [Round Halo Birthstone Earring & Necklace Set in Sterling Silver](https://mamasring.com/products/central-diamond-center-round-halo-earring-necklace-set-w-6-5mm-simulated-birthstones-in-925-sterling-silver-hypoallergenic): 925 sterling silver halo jewelry set with 6.5mm simulated birthstones. Hypoallergenic, elegant, and perfect for everyday or special occasions.
-  Updated: 2026-10-18T20:15:51Z
+  Updated: 2026-12-24T02:17:24Z
   Price: $109.95 USD
 - [6 Center Stones with Diamond side stones (+$142.00)](https://mamasring.com/products/6-center-stones-with-diamond-side-stones-142-00)
   Updated: 2026-08-31T11:49:02Z
@@ -385,7 +385,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:15:57Z
   Price: $51.95 USD
 - [Twisted Pear Dancing Gemstone Necklace in Sterling Silver](https://mamasring.com/products/twisted-pear-dancing-stone-necklace-pendant-in-sterling-silver-made-with-pure-brilliance-zirconia): Graceful twisted pear necklace in 925 sterling silver with Pure Brilliance CZ—elegant movement and lasting sparkle.
-  Updated: 2026-10-18T20:15:57Z
+  Updated: 2026-12-25T01:44:55Z
   Price: $58.95 USD
 - [Horseshoe Dancing Gemstone Necklace in Sterling Silver CZ](https://mamasring.com/products/horseshoe-dancing-stone-necklace-in-sterling-silver-w-pure-brilliance-zirconia): Elegant horseshoe necklace with dancing gemstone in sterling silver, made with Pure Brilliance Zirconia – perfect for any occasion.
   Updated: 2026-10-18T20:15:57Z
@@ -394,16 +394,16 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:15:57Z
   Price: $66.95 USD
 - [Double Square Dancing Gemstone Necklace in Sterling Silver](https://mamasring.com/products/double-oval-dancing-stone-necklace-pendant-in-sterling-silver-made-w-pure-brilliance-zirconia): Modern and elegant double square necklace with Pure Brilliance Zirconia—crafted in 925 sterling silver for lasting sparkle.
-  Updated: 2026-10-18T20:15:57Z
+  Updated: 2026-12-24T02:17:23Z
   Price: $68.95 USD
 - [Round Double Halo Dancing Gemstone Necklace in 925 Silver](https://mamasring.com/products/round-double-halo-dancing-stone-necklace-w-pure-brilliance-zirconia-in-gold-plated-sterling-silver): Stunning double halo necklace with dancing gemstone and Pure Brilliance Zirconia in 925 sterling silver. Perfect sparkle for any occasion.
-  Updated: 2026-10-18T20:15:56Z
+  Updated: 2026-12-24T02:17:25Z
   Price: $79.95 USD
 - [Heart & Pear Dancing Gemstone Necklace in 925 Sterling Silver](https://mamasring.com/products/heart-pear-dancing-stone-necklace-pendant-in-sterling-silver-made-with-pure-brilliance-zirconia): Elegant heart and pear design necklace with dancing gemstone and Pure Brilliance Zirconia in 925 sterling silver. A timeless gift for women.
   Updated: 2026-10-18T20:15:57Z
   Price: $71.95 USD
 - [Chandelier Dancing Diamond Necklace for Women in 925 Sterling Silver](https://mamasring.com/products/central-diamond-center-chandelier-dancing-stone-necklace-made-w-pure-brilliance-zirconia-in-sterling-silver): Elegant simulated diamond necklace with a chandelier design in 925 sterling silver. Sparkles with every movement—perfect for any occasion.
-  Updated: 2026-10-18T20:15:57Z
+  Updated: 2026-12-24T02:17:21Z
   Price: $89.95 USD
 - [Central Diamond Center Double Square Dancing Gemstone Necklace for Women in Sterling Silver w/Pure Brilliance Zirconia](https://mamasring.com/products/double-square-dancing-stone-necklace-pendant-in-sterling-silver-made-with-pure-brilliance-zirconia): Sterling Silver double square Dancing Gemstone necklace with Pure Brilliance Zirconia. Elegant, eye-catching pendant that sparkles with every move.
   Updated: 2026-10-18T20:15:57Z
@@ -412,10 +412,10 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:01Z
   Price: $67.95 USD
 - [Square Halo Dancing Gemstone Earrings & Necklace in Silver](https://mamasring.com/products/square-halo-dancing-stone-necklace-w-pure-brilliance-zirconia-in-gold-plated-sterling-silver): 925 Sterling Silver Square Halo Earrings & Necklace with Pure Brilliance Zirconia. Stunning matching set with dancing stone sparkle.
-  Updated: 2026-10-18T20:15:59Z
+  Updated: 2026-12-24T02:17:21Z
   Price: $65.95 USD — $98.95 USD
 - [Black Ceramic & CZ Earrings and Necklace Set – Pure Brilliance Zirconia](https://mamasring.com/products/nana-black-ceramic-pure-brilliance-cz-pendant-necklace-with-a-0-8mm-22-adjustable-box-chain): Stylish black ceramic earrings and necklace set featuring Pure Brilliance Zirconia CZ — modern elegance for any occasion.
-  Updated: 2026-10-08T10:11:22Z
+  Updated: 2026-12-25T01:44:54Z
   Price: $19.95 USD — $59.95 USD
 - [Mom I Love You to the Moon and Back Necklace in Sterling Silver Gold Flashed](https://mamasring.com/products/nana-jewels-mom-i-love-you-to-the-moon-and-back-charm-necklace-sterling-silver-gold-flashed): Heartfelt "Mom, I Love You to the Moon and Back" charm necklace in gold-flashed sterling silver — a perfect gift for mothers.
   Updated: 2026-10-08T10:11:22Z
@@ -433,7 +433,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:02Z
   Price: $58.95 USD
 - [Circle Swirl Dancing CZ Earrings or Necklace in Sterling Silver](https://mamasring.com/products/central-diamond-center-circle-swirl-dancing-stone-dangle-earrings-or-necklace-in-sterling-silver-w-pure-brilliance-zirconia): Elegant dancing gemstone jewelry with Pure Brilliance Zirconia in sterling silver. Available as dangle earrings or necklace.
-  Updated: 2026-10-18T20:16:01Z
+  Updated: 2026-12-30T12:02:16Z
   Price: $76.95 USD — $99.95 USD
 - [Drum Dancing Gemstone Necklace in 925 Sterling Silver with CZ](https://mamasring.com/products/nana-jewels-drum-dancing-stone-necklace-in-sterling-silver-w-pure-brilliance-zirconia): Stunning drum dancing gemstone necklace in 925 sterling silver, featuring Pure Brilliance Zirconia — elegant, eye-catching, and perfect for gifting.
   Updated: 2026-10-18T20:16:01Z
@@ -460,16 +460,16 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:01Z
   Price: $52.95 USD
 - [4 Points Dancing Gemstone Pendant Necklace in Sterling Silver & CZ](https://mamasring.com/products/nana-4-points-dancing-stone-pendant-necklace-sterling-silver-pure-brilliance-zirconia): Elegant 4 points dancing gemstone necklace crafted in sterling silver with Pure Brilliance Zirconia — perfect for daily wear or special occasions.
-  Updated: 2026-10-18T20:16:01Z
+  Updated: 2026-12-24T02:17:26Z
   Price: $69.95 USD
 - [Central Diamond Center Forever Love Dancing Gemstone Flower Necklace Womens Pendant Sterling Silver & Pure Brilliance Zirconia](https://mamasring.com/products/nana-forever-love-dancing-stone-flower-pendant-necklace-sterling-silver-pure-brilliance-zirconia): Sparkling dancing CZ flower pendant in sterling silver with 22" adjustable chain. Elegant, motion-driven brilliance—perfect gift jewelry.
-  Updated: 2026-10-18T20:16:01Z
+  Updated: 2026-12-24T02:17:21Z
   Price: $96.95 USD
 - [Infinity Couples Pendant with 2 Simulated Birthstones & 18" Chain](https://mamasring.com/products/nana-infinity-couples-2-stones-pendant-w-his-and-hers-pure-brilliance-simulated-birthstones-18-adj-chain): Celebrate love with this Infinity pendant featuring His & Hers simulated birthstones and an adjustable 18" chain.
-  Updated: 2026-10-08T10:11:26Z
+  Updated: 2026-12-29T16:01:31Z
   Price: $79.95 USD
 - [Mom & Me Birthstone Heart Necklace in Sterling Silver with Zirconia](https://mamasring.com/products/sterling-silver-mom-me-birthstones-pendant-necklace): Celebrate love with a Mom & Me heart necklace featuring simulated birthstones & Pure Brilliance Zirconia in sterling silver. Perfect gift choice.
-  Updated: 2026-10-28T06:11:03Z
+  Updated: 2026-12-24T02:17:20Z
   Price: $79.00 USD
 - [Princess Cut 2-Stone Couples Pendant with Zirconia & Birthstones](https://mamasring.com/products/princess-cut-couples-2-stone-pendant-necklace-w-pure-brilliance-zirconia-on-3-sides-simulated-birthstones): Elegant princess cut 2-stone couples pendant with Pure Brilliance Zirconia and simulated birthstones — perfect for a meaningful gift.
   Updated: 2026-10-08T10:11:26Z
@@ -502,7 +502,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:06Z
   Price: $59.95 USD
 - [Diamond Stud Earrings CVD Lab Grown Diamonds solid 14K post & Silver basket, 7 or 9 Stone Cluster](https://mamasring.com/products/sterling-silver-cvd-diamonds-7-stone-cluster-earrings-with-14k-gold-post): CVD Lab Grown Diamond Stud Earrings in 14K Gold & Silver. 7 or 9-stone cluster, 1/4ctw with 1.00ctw look. Conflict-free, sustainable & stunning.
-  Updated: 2026-10-18T20:16:06Z
+  Updated: 2026-12-23T16:34:09Z
   Price: $129.00 USD — $199.00 USD
 - [Round Huggie Hoop Earrings in 925 Silver with Pure Brilliance Zirconia](https://mamasring.com/products/sterling-silver-signity-zirconia-round-hoop-earrings-baby-teen-women-men): Elegant unisex huggie hoops in solid 925 sterling silver with Pure Brilliance Zirconia. Perfect for women, men, and teens.
   Updated: 2026-10-30T10:57:01Z
@@ -514,7 +514,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:06Z
   Price: $110.95 USD — $397.95 USD
 - [CVD Diamond Tennis Bracelet | 3ctw–6.5ctw Lab Diamond in 10kt Gold](https://mamasring.com/products/cvd-diamond-tennis-bracelet-lab-created-diamond-3ctw-to-6-50ctw-10kt-gold): Elegant CVD lab-grown diamond tennis bracelet in 10kt gold. Choose 3ctw to 6.5ctw. A perfect blend of brilliance and value.
-  Updated: 2026-10-08T10:11:29Z
+  Updated: 2026-12-23T16:34:05Z
   Price: $1,395.00 USD — $3,618.95 USD
 - [Princess 2-Stone Couples Birthstone Ring in Silver, 10K or 14K Gold](https://mamasring.com/products/nana-princess-w-side-cz-couples-2-stone-ring-w-simulated-birthstones-in-silver-10k-or-14k-gold): Celebrate love with this Princess-style couples ring, featuring 2 simulated birthstones and side CZs in silver, 10K, or 14K gold.
   Updated: 2026-10-18T20:16:06Z
@@ -535,13 +535,13 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:06Z
   Price: $79.00 USD
 - [Lucita Couples Ring with 2 Simulated Birthstones in Sterling Silver](https://mamasring.com/products/nana-lucita-couples-ring-w-2-simulated-birthstones-in-sterling-silver-10k-or-14k-gold): Celebrate love with the Lucita couples ring featuring two simulated birthstones in sterling silver or gold. A perfect personalized gift.
-  Updated: 2026-10-18T20:16:06Z
+  Updated: 2026-12-29T16:01:30Z
   Price: $69.00 USD
 - [Infinity Couples 2-Stone Birthstone Ring in Silver, 10K or 14K Gold](https://mamasring.com/products/nana-infinity-couples-2-stone-ring-w-simulated-birthstones-in-silver-10k-or-14k-solid-gold): Celebrate your bond with the Infinity couples ring featuring 2 simulated birthstones in silver or solid gold.
   Updated: 2026-10-18T20:16:06Z
   Price: $69.00 USD
 - [NANA Jewels 1.5-3CT Platinum Plated Sterling Silver Rings CZ Cubic Zirconia Cushion Cut Engagement Rings | 10K 14K Solid Gold](https://mamasring.com/products/cushion-cut-solitaire-cz-engagement-ring-made-in-14k-solid-gold-w-pure-brilliance-zirconia-1-50ct3-00ct): NANA Jewels Cushion Cut CZ Engagement Rings, 1.5-3CT, Platinum Plated Sterling Silver or Solid 10K/14K Gold. Stunning, affordable diamond alternatives.
-  Updated: 2026-10-18T20:16:07Z
+  Updated: 2026-12-29T16:01:28Z
   Price: $34.95 USD
 - [Princess Couples Ring with 2 Simulated Birthstones in Silver or Gold](https://mamasring.com/products/nana-princess-couples-2-stone-ring-w-simulated-birthstones-in-solid-14k-gold): Celebrate your love with this elegant couples ring featuring two simulated birthstones in silver, 10K or 14K gold.
   Updated: 2026-10-08T10:11:31Z
@@ -553,16 +553,16 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:11Z
   Price: $41.95 USD
 - [VOUS 3 Carat Simulated Diamond Engagement Rings in Sterling Silver](https://mamasring.com/products/central-diamond-center-vous-solitaire-engagement-rings-w-sides-series-in-solid-sterling-silver-with-pure-brilliance-zirconia): Elegant 3 carat solitaire rings in sterling silver with CZ stones. Available in assorted shapes for a timeless engagement look.
-  Updated: 2026-10-18T20:16:11Z
+  Updated: 2026-12-29T16:01:29Z
   Price: $31.95 USD
 - [1–4ct Simulated Diamond Solitaire Engagement Ring in Sterling Silver](https://mamasring.com/products/nana-jewels-nana-sterling-silver-round-brilliant-cut-lucita-solitaire-engagement-wedding-ring-made-with-pure-brilliance-zirconia): Beautiful 1–4ct simulated diamond engagement ring in round, princess, cushion, or Asscher cut. Lucita CZ set in sterling silver for timeless elegance
-  Updated: 2026-10-18T20:16:12Z
+  Updated: 2026-12-29T16:01:29Z
   Price: $51.95 USD — $66.95 USD
 - [NANA Jewels Sterling Silver Engagement Rings – Simulated Gemstones](https://mamasring.com/products/2-00ct-simulated-morganite-round-halo-engagement-ring-w-pure-brilliance-zirconia-in-sterling-silver): NANA Jewels sterling silver engagement rings for women. Choose simulated morganite, citrine, aquamarine & more for timeless elegance.
   Updated: 2026-10-18T20:16:11Z
   Price: $54.95 USD — $69.95 USD
 - [NANA Jewels Matrix Simulated Diamond Solitaire Engagement Ring 1–4 Ct](https://mamasring.com/products/matrix-simulated-round-diamond-solitaire-engagement-ring-swarovski-zirconia-2-3-4-carat-size): Elegant simulated diamond solitaire engagement ring by NANA Jewels, available in silver, 10k & 14k gold, with 1–4 carat options.
-  Updated: 2026-10-18T20:16:12Z
+  Updated: 2026-12-29T16:01:32Z
   Price: $49.95 USD — $64.95 USD
 - [1.00ct Simulated Diamond Wedding Ring Set for Women in Silver or Gold](https://mamasring.com/products/nana-jewels-ur-1-carat-simulated-diamond-wedding-rings-anniversary-band-wedding-sets-for-women-in-silver-10k-or-14k): Elegant 1.00ct simulated diamond wedding set for women. Choose silver, 10K, or 14K gold. Perfect for weddings or anniversaries.
   Updated: 2026-10-18T20:16:11Z
@@ -574,13 +574,13 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-30T19:48:26Z
   Price: $99.95 USD
 - [Key to Infinity Love Mother & Child Necklace w/ 1-7 Birthstones in Silver, 10K, or 14K Gold](https://mamasring.com/products/nana-jewels-key-to-infinity-love-mother-child-necklace-w-1-7-birthstones-in-silver-10k-or-14k-gold): Customize the Key to Infinity Love Mother & Child Necklace with 1-7 birthstones in Silver, 10K or 14K Gold. Perfect personalized gift for moms!
-  Updated: 2026-10-18T20:16:16Z
+  Updated: 2026-12-24T02:17:24Z
   Price: $152.95 USD
 - [Dog Tag Mother’s Necklace with 1–8 Birthstones in Silver or Gold](https://mamasring.com/products/nana-jewels-dog-tag-mothers-necklace-w-1-to-8-simulated-birthstones-in-silver-10k-or-14k-gold): Customizable dog tag necklace for moms with 1 to 8 simulated birthstones in sterling silver, 10K, or 14K gold — a timeless gift.
   Updated: 2026-10-08T10:11:34Z
   Price: $145.95 USD
 - [14K Gold CVD Lab Diamond Cluster Stud Earrings, 1–4 Carat Look](https://mamasring.com/products/diamond-stud-earrings-9stone-cluster-14kt-gold-lab-created-diamonds-1-carat-to-4-carat-total-weight-look): Sparkling 14K solid gold CVD lab grown diamond cluster stud earrings with 9 diamonds, E-F color, VS clarity, offering a stunning 1.00 to 4.00 carat look.
-  Updated: 2026-10-08T10:11:34Z
+  Updated: 2026-12-23T16:34:02Z
   Price: $448.95 USD — $673.95 USD
 - [Star of David Dancing Gemstone Necklace in 925 Sterling Silver](https://mamasring.com/products/star-of-david-dancing-stone-necklace-in-sterling-silver-made-w-pure-brilliance-zirconia): Elegant Star of David necklace with dancing gemstone in 925 sterling silver, crafted with Pure Brilliance Zirconia CZ for timeless sparkle.
   Updated: 2026-10-08T10:11:34Z
@@ -601,16 +601,16 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:17Z
   Price: $34.95 USD
 - [2-3ct Simulated Diamond Engagement Ring | Heart & Soul Solitaire Silver](https://mamasring.com/products/nana-jewels-heart-soul-sterling-silver-2ct-or-3ct-simulated-diamond-engagement-ring-made-with-pure-brilliance-zirconia): Stunning 2-3ct round cut simulated diamond zirconia engagement ring. Heart & Soul solitaire design in sterling silver for timeless elegance.
-  Updated: 2026-10-18T20:16:20Z
+  Updated: 2026-12-29T16:01:31Z
   Price: $46.95 USD — $59.95 USD
 - [5 Carat Simulated Diamond Tennis Bracelet in Platinum Plating](https://mamasring.com/products/nana-jewels-5-carat-simulated-diamond-tennis-bracelet-hypoallergenic-platinum-plated-5-aaaaa): Dazzle with this 5ct simulated diamond tennis bracelet—hypoallergenic, platinum plated, and crafted with 5A-grade brilliance.
   Updated: 2026-10-08T10:11:36Z
   Price: $13.50 USD — $34.95 USD
 - [Sterling Silver Tic Tac Toe Necklace with Pure Brilliance Zirconia](https://mamasring.com/products/sterling-silver-tic-tac-toe-pendant-necklace): Unique Tic Tac Toe necklace in solid sterling silver, accented with Pure Brilliance Zirconia — playful and elegant design.
-  Updated: 2026-10-18T20:16:16Z
+  Updated: 2026-12-25T01:44:52Z
   Price: $46.95 USD
 - [3.00ct Simulated Diamond Engagement Ring in Platinum Plated Silver](https://mamasring.com/products/sterling-silver-round-baguette-engagement-wedding-set-ring-with-a-9-00mm-2-50ct-round-center-stone): Elegant engagement ring with round & baguette simulated diamonds, 5.00ct twt, set in platinum plated sterling silver. Timeless brilliance and style.
-  Updated: 2026-10-18T20:16:21Z
+  Updated: 2026-12-29T16:01:29Z
   Price: $118.95 USD — $133.95 USD
 - [S-Bar Couples Ring with 2 Simulated Birthstones in Silver or Gold](https://mamasring.com/products/s-bar-couples-2-stone-ring-w-simulated-birthstones-sterling-silver-10k-or-14k-gold): Elegant S-Bar design couples ring with 2 simulated birthstones in sterling silver, 10K, or 14K gold.
   Updated: 2026-11-14T08:52:03Z
@@ -622,13 +622,13 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:21Z
   Price: $58.95 USD
 - [As You Go Mother's Necklace with 1–7 Birthstones | Gold Plated Silver](https://mamasring.com/products/as-you-go-add-a-birthstone-gold-plated-sterling-silver-mothers-necklace-w-1-7-birthstones): Personalized gold plated sterling silver necklace with 1–7 birthstones. A meaningful gift for every mom.
-  Updated: 2026-10-18T20:16:21Z
+  Updated: 2026-12-24T02:17:26Z
   Price: $89.95 USD
 - [Central Diamond Center Adjustable Box Chain - Made in Italy](https://mamasring.com/products/nana-10-karat-gold-sterling-silver-22-adjustable-box-chain-0-60mm-0-80mm-1-00mm-white-yellow-rose): Elegant Italian-made adjustable box chain by Central Diamond Center. Crafted for durability and everyday shine. Perfect for layering or solo wear.
   Updated: 2026-10-18T20:16:21Z
   Price: $33.95 USD — $998.00 USD
 - [Mother’s Birthstone Locket – Stainless Steel, 3 Plating Options](https://mamasring.com/products/nana-stainless-steel-mothers-locket-pendant-jan-dec-yellow-white-rose-plated-with-a-chain): Elegant stainless steel mother’s locket pendant with birthstones (Jan–Dec). Available in yellow, white, or rose plating. Includes matching chain.
-  Updated: 2026-10-08T10:11:37Z
+  Updated: 2026-12-24T02:17:18Z
   Price: $24.95 USD
 - [Sterling Silver Loose Rope Chain-Made In Italy, White, Yellow Or Rose Gold Plated](https://mamasring.com/products/nana-jewels-sterling-silver-loose-rope-chain-made-in-italy-white-yellow-or-rose-gold-plated): Italian-made 18" loose rope chain, platinum plated sterling silver, available in white, yellow, or rose gold plating for a classic elegant look.
   Updated: 2026-10-08T10:11:37Z
@@ -637,7 +637,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-08T10:11:38Z
   Price: $19.95 USD — $23.95 USD
 - [Central Diamond Center Stainless Steel Mother's  Hexagon Locket Pendant (Jan-Dec) Yellow/White/Rose Plated With A Chain](https://mamasring.com/products/central-diamond-center-nana-stainless-steel-mothers-locket-pendant-jan-dec-yellow-white-rose-plated-with-a-chain): Rose gold hexagon locket with 12 simulated birthstones, stainless steel, includes 18" chain—perfect gift for the special lady in your life.
-  Updated: 2026-10-08T10:11:38Z
+  Updated: 2026-12-25T01:44:49Z
   Price: $24.95 USD
 - [14K Gold Post CZ Martini Stud Earrings | 1.0ct to 4.0ct Pure Brilliance](https://mamasring.com/products/nana-jewels-sterling-silver-round-martini-style-3-prongs-pure-brilliance-zirconia-stud-earrings-with-a-solid-14k-gold-post-1-50ctw-4-00ctw): Elegant 3 prong martini style stud earrings with Pure Brilliance CZ, 14K gold post & silver base.
   Updated: 2026-12-21T00:08:30Z
@@ -652,7 +652,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-08T10:11:38Z
   Price: $731.95 USD — $841.95 USD
 - [Lab Created CVD Diamond Wedding Band 1/5ctw 10K Gold](https://mamasring.com/products/nana-jewels-lab-created-cvd-diamond-wedding-anniversary-band-1-5ctw-10kt-gold): Elegant lab created CVD diamond wedding and anniversary band in 10K gold. 1/5ct total weight, perfect for celebrating love and timeless commitment.
-  Updated: 2026-10-08T10:11:39Z
+  Updated: 2026-12-23T07:50:55Z
   Price: $418.95 USD — $463.95 USD
 - [NANA Jewels Simulated 5 Stone 1carat Diamond Engagement Ring Wedding Ring CZ-Silver-10K or 14k Gold](https://mamasring.com/products/nana-simulated-diamond-ring-pure-brilliance-zirconia-solid-14-karat-gold-anniversary-ring-simulated-diamond-wedding-band-wedding-engagement-band): Classic 5-stone 1ct Pure Brilliance CZ engagement ring in sterling silver or 10K/14K gold. Elegant, stackable, and crafted for lasting sparkle.
   Updated: 2026-10-18T20:16:25Z
@@ -661,7 +661,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:16:25Z
   Price: $29.99 USD
 - [Shema Israel Hebrew Prayer Pendant Necklace in Solid Sterling Silver](https://mamasring.com/products/nana-jewels-sterling-silver-shema-israel-pendant-with-a-cz-bezel-and-a-22-adjustable-box-chain-large-full): Solid sterling silver pendant engraved with full Shema Israel prayer. A timeless piece of faith and elegance by Central Diamond Center.
-  Updated: 2026-12-08T05:24:17Z
+  Updated: 2026-12-24T02:17:17Z
   Price: $51.95 USD — $56.95 USD
 - [Central Diamond Center Shema Israel Partial Hebrew Prayer Pendant Necklace in Sterling Silver w/ Pure Brilliance Zirconia CZ](https://mamasring.com/products/nana-jewels-sterling-silver-shema-israel-pendant-with-a-cz-bezel-and-a-22-adjustable-box-chain-med-partial): Sterling silver Shema Israel pendant with Pure Brilliance CZ, 22" adjustable chain, platinum plated. Elegant Hebrew prayer jewelry for men & women.
   Updated: 2026-10-18T20:16:26Z
@@ -682,13 +682,13 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-10-18T20:21:22Z
   Price: $26.95 USD — $32.95 USD
 - [Zsa Zsa Oval Hoop Earrings in 925 Sterling Silver with Zirconia](https://mamasring.com/products/zsa-zsa-oval-hoop-earrings-simulated-diamond-silver-hoop-earrings-pure-brilliance-zirconia-white-yellow-rose): Elegant oval hoop earrings with Pure Brilliance Zirconia in solid 925 sterling silver. Simulated diamond shine for a timeless, classy look.
-  Updated: 2026-10-18T20:21:32Z
+  Updated: 2026-12-28T18:24:07Z
   Price: $59.95 USD
 - [NANA Jewels Princess Cut CZ Stud Earrings in Silver | 1.50ct–4.00ct](https://mamasring.com/products/nana-jewels-sterling-silver-princess-cut-pure-brilliance-zirconia-stud-earrings-with-a-surgical-stainless-steel-post-1-50cttw-4-0cttw): Shop NANA Jewels hypoallergenic silver CZ stud earrings, 1.50ct–4.00ct. Elegant princess cut, perfect for everyday or special occasions.
   Updated: 2026-10-18T20:21:26Z
   Price: $24.95 USD — $30.95 USD
 - [Custom Birthstone Ring | 1–10 Stones | Sterling Silver or 10K/14K Gold](https://mamasring.com/products/central-diamond-center-rope-mothers-birthstone-ring-with-1-to-10-simulated-birthstones-in-sterling-silver-10k-or-14k-gold): Personalized rope ring with 1–10 simulated birthstones. Available in sterling silver, 10K or 14K gold.
-  Updated: 2026-10-22T02:58:07Z
+  Updated: 2026-12-25T01:44:56Z
   Price: $89.95 USD
 - [NANA Jewels 1.5-3CT Platinum Plated Sterling Silver Rings CZ Cubic Zirconia Princess Cut Engagement Rings | 10K 14K Solid Gold](https://mamasring.com/products/nana-jewels-princess-cut-solitaire-engagement-ring-made-w-pure-brilliance-zirconia-in-1-50ct-2-00ct-3-00ct-copy): NANA Jewels 1.5-3CT Asscher Cut CZ Engagement Ring in Platinum-Plated Sterling Silver or 10K/14K Gold. Stunning sparkle, durable, classic style.
   Updated: 2026-10-18T20:21:31Z
@@ -827,7 +827,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-12-08T12:18:46Z
   Total Products: 7
 - [All Products New](https://mamasring.com/collections/all-products-new)
-  Updated: 2026-12-21T12:14:26Z
+  Updated: 2026-12-26T12:11:54Z
   Total Products: 6009
 - [Necklace](https://mamasring.com/collections/necklace)
   Updated: 2026-12-08T12:18:46Z
@@ -839,7 +839,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T03:19:37Z
   Total Products: 35
 - [Earring](https://mamasring.com/collections/earring)
-  Updated: 2026-12-21T12:14:26Z
+  Updated: 2026-12-25T12:14:00Z
   Total Products: 35
 - [Dancing Diamond Pendents](https://mamasring.com/collections/dancing-diamond-pendants)
   Updated: 2026-10-14T11:20:16Z
@@ -848,7 +848,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-12-17T12:19:54Z
   Total Products: 79
 - [Earrings](https://mamasring.com/collections/earrings2)
-  Updated: 2026-12-21T12:14:26Z
+  Updated: 2026-12-25T12:14:00Z
   Total Products: 35
 - [Jewelry Sets](https://mamasring.com/collections/jewelry-sets)
   Updated: 2026-06-06T12:11:28Z
@@ -893,7 +893,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T03:19:04Z
   Total Products: 14
 - [Stud Earrings](https://mamasring.com/collections/stud-earrings)
-  Updated: 2026-12-21T12:14:26Z
+  Updated: 2026-12-26T12:11:54Z
   Total Products: 20
 - [Birthstone Stud Earrings](https://mamasring.com/collections/birthstone-stud-earrings)
   Updated: 2026-12-04T14:31:15Z
@@ -914,7 +914,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-09-01T03:19:18Z
   Total Products: 5
 - [Earrings](https://mamasring.com/collections/earrings)
-  Updated: 2026-12-04T14:31:15Z
+  Updated: 2026-12-25T12:14:00Z
   Total Products: 14
 - [Necklace](https://mamasring.com/collections/necklace-1)
   Updated: 2026-10-28T06:11:04Z
@@ -926,7 +926,7 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-12-17T12:19:54Z
   Total Products: 451
 - [All Products](https://mamasring.com/collections/all-products)
-  Updated: 2026-12-21T12:14:26Z
+  Updated: 2026-12-26T12:11:54Z
   Total Products: 209
 - [No Returns](https://mamasring.com/collections/no-returns)
   Updated: 2026-12-17T12:19:54Z
@@ -959,13 +959,13 @@ The website includes interactive customization tools that allow customers to pre
   Updated: 2026-05-08T22:07:51Z
   Total Products: 2
 - [Stud Earring](https://mamasring.com/collections/stud-earrings-copy)
-  Updated: 2026-12-21T12:14:26Z
+  Updated: 2026-12-26T12:11:54Z
   Total Products: 18
 - [$10 Off  Collection](https://mamasring.com/collections/mothers-day--2026)
   Updated: 2026-12-17T12:19:54Z
   Total Products: 63
 - [20% Off  Collection](https://mamasring.com/collections/20-off-collection)
-  Updated: 2026-11-21T12:14:10Z
+  Updated: 2026-12-26T12:11:54Z
   Total Products: 10
 - [15% Off On Mother's Jewelry](https://mamasring.com/collections/mothers-day--1)
   Updated: 2026-12-04T14:31:15Z
