@@ -6,12 +6,12 @@
 - Timezone: America/Toronto
 - Created At: 2019-03-28T14:03:26Z
 - Contact Email: info@eightywingold.com
-- Updated At: 2026-12-23T01:17:40.877Z
+- Updated At: 2026-12-31T01:20:27.354Z
 
 ## Products
 
 - [Barr Shoe Block in Natural/Raw | eightywingold](https://eightywingold.com/products/tiger-of-sweden-barr-shoe-block-natural-raw-u68239003-100): Shop Tiger of Sweden Barr Shoe Block in Natural/Raw from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:29Z
+  Updated: 2026-12-23T16:30:44Z
   Vendor: TIGER OF SWEDEN
   Product Type: ACCESSORIES
   Availability: Available
@@ -23,7 +23,7 @@
     Availability: Not Available
     Price: $29.00 CAD
 - [GIFT CARD | eightywingold](https://eightywingold.com/products/gift-card): Whatever your budget, get the special person in your life something that always fits: an eightywingold Gift Card. You select the amount, and the special recipient can redeem it online.
-  Updated: 2026-12-15T19:04:18Z
+  Updated: 2026-12-23T16:30:41Z
   Vendor: EIGHTYWINGOLD
   Product Type: GIFTCARDS
   Availability: Available
@@ -44,182 +44,182 @@
     Availability: Available
     Price: $450.00 CAD
 - [Crystal Stud Earrings Sinaa Rose Gold | Ted Baker](https://eightywingold.com/products/ted-baker-sinaa-crystal-stud-earring-tbj1084-24-02): Shop Ted Baker Jewelry Sinaa: Crystal Stud Earring in rose gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:37Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/140539_CLEAR_1.jpg?v=1637601281
   Price: $27.50 CAD
 - [Heart Stud Earrings Harly Rose Gold | Ted Baker](https://eightywingold.com/products/ted-baker-harly-tiny-heart-stud-earring-tbj872-24-03): Shop Ted Baker Jewelry Harly: Tiny Heart Stud Earring in rose gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:38Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/131767_57-ROSEGOLD-COL_1.jpg?v=1637601284
   Price: $22.50 CAD
 - [Heart Bracelet Harsaa Silver | Ted Baker](https://eightywingold.com/products/ted-baker-harsaa-tiny-heart-bracelet-tbj2396-01-03): Shop Ted Baker Jewelry Harsaa: Tiny Heart Bracelet in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:40Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/245519_SILVER_1.jpg?v=1637601288
   Price: $27.50 CAD
 - [Heart Pendant Necklace Hara Silver | Ted Baker](https://eightywingold.com/products/ted-baker-hara-tiny-heart-pendant-tbj1145-01-03): Shop Ted Baker Jewelry Hara Tiny Heart Pendant Necklace in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:47Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/131768_08-SILVER-COLOU_2.jpg?v=1643986169
   Price: $27.50 CAD
 - [Crystal Heart Earrings Han Rose Gold | Ted Baker](https://eightywingold.com/products/ted-baker-han-crystal-heart-earring-tbj1654-24-02): Shop Ted Baker Jewelry Han Crystal Heart Earring in rose gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:39Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/143954_CLEAR_1.jpg?v=1637601295
   Price: $27.50 CAD
 - [Crystal Heart Pendant Hannela Silver | Ted Baker](https://eightywingold.com/products/ted-baker-hannela-crystal-heart-pendant-tbj1681-01-02): Shop Ted Baker Jewelry Hanela Crystal Heart Pendant in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:38Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/143955_CRYSTAL_1.jpg?v=1637601299
   Price: $27.50 CAD
 - [Heart Stud Earrings Neenia Silver | Ted Baker](https://eightywingold.com/products/ted-baker-neena-heart-stud-earring-tbj2398-01-02): Shop Ted Baker Jewelry Neena Nano Heart Stud Earring in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:48Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/242935_SILVER_1.jpg?v=1637601305
   Price: $25.00 CAD
 - [Crystal Stud Earrings Sinaa Silver | Ted Baker](https://eightywingold.com/products/ted-baker-sinaa-crystal-stud-earring-tbj1084-01-02): Shop Ted Baker Jewelry Sinaa: Crystal Stud Earring in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:40Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/140539_CRYSTAL_1.jpg?v=1637601309
   Price: $25.00 CAD
 - [Crystal Heart Pendant Hannela Rose Gold | Ted Baker](https://eightywingold.com/products/ted-baker-hannela-crystal-heart-pendant-tbj1681-24-02): Shop Ted Baker Jewelry Hanela Crystal Heart Pendant in rose gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:49Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/143955_CLEAR_3.jpg?v=1638557338
   Price: $27.50 CAD
 - [Heart Pendant Necklace Hara Rose Gold | Ted Baker](https://eightywingold.com/products/ted-baker-hara-tiny-heart-pendant-tbj1145-24-03): Shop Ted Baker Jewelry Hara Tiny Heart Pendant Necklace in rose gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:49Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/131768_57-ROSEGOLD-COL_1.jpg?v=1637601324
   Price: $27.50 CAD
 - [Heart Stud Earrings Harly Silver | Ted Baker](https://eightywingold.com/products/ted-baker-harly-tiny-heart-stud-earring-tbj872-01-03): Shop Ted Baker Jewelry Harly: Tiny Heart Stud Earring in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:39Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/131767_08-SILVER-COLOU_1.jpg?v=1637601328
   Price: $22.50 CAD
 - [Neeno Nano Heart Pendant | eightywingold](https://eightywingold.com/products/ted-baker-neeno-nano-heart-pendant-tbj2416-01-02): Shop Ted Baker Jewelry Neeno: Nano Heart Pendant in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:34Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/261940_SILVER-COL_1.jpg?v=1637601334
   Price: $27.50 CAD
 - [Heart Pendant Neeno Rose Gold | Ted Baker](https://eightywingold.com/products/ted-baker-neeno-nano-heart-pendant-tbj2416-24-02): Shop Ted Baker Jewelry Neeno: Nano Heart Pendant in rose gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:43Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/261940_ROSEGD-COL_1.jpg?v=1637601338
   Price: $27.50 CAD
 - [Amoria Sweetheart Gift Set in Rose Gold | eightywingold](https://eightywingold.com/products/ted-baker-amoria-sweetheart-gift-set-rosegold-tbj1222-24-03): Shop Ted Baker Jewelry Amoria Sweetheart Gift Set in rose gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-13T21:55:05Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/153810_ROSEGD-COL_1.jpg?v=1637601349
   Price: $47.50 CAD
 - [Crystal Heart Earrings Han Silver | Ted Baker](https://eightywingold.com/products/ted-baker-han-crystal-heart-earring-tbj1654-01-02): Shop Ted Baker Jewelry Han Crystal Heart Earring in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:42Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/143954_CRYSTAL_1_c7fe07b9-6a11-4253-9f22-d86bffa32d7b.jpg?v=1637602595
   Price: $27.50 CAD
 - [Huggie Hoop Earrings Seenita Silver | Ted Baker](https://eightywingold.com/products/ted-baker-seenita-nano-hoop-huggie-earring-tbj2767-01-02): Shop Ted Baker Jewelry Seenita Nano Hoop Huggie Earring in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:43Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/256997_SILVER-COL_1.jpg?v=1637603157
   Price: $27.50 CAD
 - [Heart Stud Earrings Neenia Rose Gold | Ted Baker](https://eightywingold.com/products/ted-baker-neena-heart-stud-earring-tbj2398-24-02): Shop Ted Baker Jewelry Neena Nano Heart Stud Earring in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:50Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/242935_ROSEGOLD_1.jpg?v=1637697439
   Price: $25.00 CAD
 - [Crystal Stud Earrings Sinaa Gold | Ted Baker](https://eightywingold.com/products/ted-baker-sinaa-crystal-stud-earring-gold-tbj1084-02-02): Shop Ted Baker Jewelry Sinaa: Crystal Stud Earring in gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:44Z
+  Updated: 2026-12-23T16:29:29Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/1_9e7f90ac-c278-4316-b57f-aee5c38c603e.jpg?v=1637865442
   Price: $27.50 CAD
 - [Sinalaa Crystal Huggie Earring in Silver](https://eightywingold.com/products/ted-baker-sinalaa-crystal-huggie-earring-silver-tbj3034-01-02): Shop Ted Baker Jewelry Sinalaa Crystal Huggie Earring in silver tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:36Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/TBJ3028-01-02_01-min.jpg?v=1649969163
   Price: $27.50 CAD
 - [Sinalaa Crystal Huggie Earring in Rose Gold](https://eightywingold.com/products/ted-baker-sinalaa-crystal-huggie-earring-in-rose-gold-tbj3028-24-02): Shop Ted Baker Jewelry Sinalaa Crystal Huggie Earring in rose gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:36Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/Sinalaarosegold_1.jpg?v=1651004621
   Price: $27.50 CAD
 - [Ted Baker Melrah Icon Bracelet in Rose Gold | eightywingold](https://eightywingold.com/products/ted-baker-melrah-icon-bracelet-in-rose-gold-tbj2986-24-02): Shop Ted Baker Jewelry Melrah Icon bracelet in rose gold tone from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:36Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/files/262209_ROSEGD-COL_1.jpg?v=1689103936
   Price: $37.50 CAD
 - [Bellema Bumble Bee Necklace in Gold | eightywingold](https://eightywingold.com/products/ted-baker-bellema-bumble-bee-necklace-tbj1836-39-03): Shop Ted Baker Bellema Bumble Bee Necklace in gold from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:37Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/147804_ROSEGD-COL_1.jpg?v=1650999421
   Price: $35.00 CAD
 - [Beeli Bumble Bee Earring in Gold | eightywingold](https://eightywingold.com/products/ted-baker-beeli-bumble-bee-earring-tbj1848-39-03): Shop Ted Baker Beeli Bumble Bee Earring in gold from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:37Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/156132_ROSEGD-COL_1.jpg?v=1651259320
   Price: $27.50 CAD
 - [Sinnina Crystal Necklace in Silver | eightywingold](https://eightywingold.com/products/ted-baker-sinnina-crystal-necklace-tbj3034-01-02): Shop Ted Baker Sinnina Crystal Necklace in silver from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:37Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/262829_SILVER-COL_1.jpg?v=1651000735
   Price: $27.50 CAD
 - [Sinnina Crystal Necklace in Rose Gold | eightywingold](https://eightywingold.com/products/ted-baker-sinnina-crystal-necklace-tbj3034-24-02): Shop Ted Baker Sinnina Crystal Necklace in rose gold from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:37Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/262829_ROSEGD-COL_1.jpg?v=1651000700
   Price: $27.50 CAD
 - [Lathan Shoes | eightywingold](https://eightywingold.com/products/tiger-of-sweden-lathan-shoesu69145001z-050): Shop Tiger of Sweden Lathan Shoes from eightywingold, an official partner of Tiger of Sweden Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:38Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TIGER OF SWEDEN
   Product Type: FOOTWEAR
   Availability: Available
@@ -281,7 +281,7 @@
     Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/U69145001Z_050_black_main.jpg?v=1764086601
     Price: $329.00 CAD
 - [Thulin Trousers in Light Ink | eightywingold](https://eightywingold.com/products/thulin-trousers-in-light-ink): Shop Tiger of Sweden Thulin Trousers in Light Ink from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:38Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -308,7 +308,7 @@
     Availability: Not Available
     Price: $349.00 CAD
 - [Meg Jeans in Royal Blue | eightywingold](https://eightywingold.com/products/meg-jeans-in-royal-blue): Shop Tiger of Sweden Meg Jeans in Royal Blue from eightywingold, an official partner of Tiger of Sweden. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:38Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -338,7 +338,7 @@
     Availability: Available
     Price: $124.50 CAD
 - [Shelly Jeans in Midnight Blue | eightywingold](https://eightywingold.com/products/shelly-jeans-in-midnight-blue): Shop Tiger of Sweden Shelly Jeans in Midnight Blue from eightywingold, an official partner of Tiger of Sweden. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:39Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -371,7 +371,7 @@
     Availability: Available
     Price: $109.50 CAD
 - [Hermod Boxers | eightywingold](https://eightywingold.com/products/tiger-of-sweden-hermod-boxers-u69806003z): Shop Tiger of Sweden Hermod Boxers 3-Pack Underwear in Blue from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:39Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TIGER OF SWEDEN
   Product Type: ACCESSORIES
   Availability: Available
@@ -409,7 +409,7 @@
     Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/U69806003Z_A05_multicolor.jpg?v=1764012787
     Price: $89.00 CAD
 - [Noowa Trousers in Black | eightywingold](https://eightywingold.com/products/noowa-trousers-in-black): Shop Tiger of Sweden Noowa Trousers in Black from eightywingold, an official partner of Tiger of Sweden. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:39Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -433,7 +433,7 @@
     Availability: Available
     Price: $129.50 CAD
 - [Suede Boots Bootflex Army Green | Astorflex](https://eightywingold.com/products/astorflex-bootflex-001-362-army-green): Shop Astroflex Bootflex Boot in Army Green from eightywingold, an official partner of Astorflex. Free shipping & return in Canada & US.
-  Updated: 2026-12-15T15:48:50Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: ASTORFLEX
   Product Type: FOOTWEAR
   Availability: Available
@@ -460,7 +460,7 @@
     Availability: Not Available
     Price: $272.00 CAD
 - [Suede Boots Bootflex Gunmetal | Astorflex](https://eightywingold.com/products/astorflex-bootflex-001-695-c-di-fucile): Shop Astroflex Bootflex Boot in Gunmetal from eightywingold, an official partner of Astorflex. Free shipping & return in Canada & US.
-  Updated: 2026-12-21T20:20:15Z
+  Updated: 2026-12-29T14:34:01Z
   Vendor: ASTORFLEX
   Product Type: FOOTWEAR
   Availability: Available
@@ -487,7 +487,7 @@
     Availability: Not Available
     Price: $272.00 CAD
 - [Suede Loafers Mokaflex Army Green | Astorflex](https://eightywingold.com/products/astorflex-mokaflex-001-362-militare): Shop Astroflex Mokaflex Loafer in Army Green from eightywingold, an official partner of Astorflex. Free shipping & return in Canada & US
-  Updated: 2026-12-15T15:48:46Z
+  Updated: 2026-12-26T21:05:27Z
   Vendor: ASTORFLEX
   Product Type: FOOTWEAR
   Availability: Available
@@ -514,7 +514,7 @@
     Availability: Not Available
     Price: $279.00 CAD
 - [Suede Slip-On Shoes Ciabflex Biscotti | Astorflex](https://eightywingold.com/products/astorflex-ciabflex-001-255-biscotti): Shop Astroflex Ciabflex Slip-On in 118 from eightywingold, an official partner of Astorflex. Free shipping & return in Canada & US
-  Updated: 2026-12-15T15:48:45Z
+  Updated: 2026-12-24T21:40:30Z
   Vendor: ASTORFLEX
   Product Type: FOOTWEAR
   Availability: Available
@@ -541,7 +541,7 @@
     Availability: Not Available
     Price: $191.00 CAD
 - [Tiger of Sweden Reney Coat in Beige | eightywingold - Official Brand Partner](https://eightywingold.com/products/tiger-of-sweden-reney-coat-beige-t71617001): Shop Tiger of Sweden Reney Coat in Beige from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:41Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -565,7 +565,7 @@
     Availability: Available
     Price: $959.00 CAD
 - [Tiger of Sweden Narina Blazer in Light Taupe | eightywingold - Official Brand Partner](https://eightywingold.com/products/tiger-of-sweden-narina-blazer-in-light-taupe-s70030014): Shop Tiger of Sweden Narina Blazer in Light Taupe from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:41Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -592,7 +592,7 @@
     Availability: Not Available
     Price: $314.50 CAD
 - [Leather Heeled Sandals Kolt Flamingo Pink | Caverley](https://eightywingold.com/products/caverley-kolt-heel-in-flamingo-pink-23s508c): Shop Caverley Kolt Heel in Flamingo Pink from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-15T15:48:47Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -616,7 +616,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Leather Heeled Sandals Kolt Crinkle Silver | Caverley](https://eightywingold.com/products/caverley-kolt-heel-in-silver-23s508c): Shop Caverley Kolt Heel in Silver from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-15T15:48:51Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -640,7 +640,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Mackie Heel in Lemon | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-mackie-heel-in-lemon-23s506c): Shop Caverley Mackie Heel in Lemon from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:43Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -664,7 +664,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Mackie Heel in Grape | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-mackie-heel-in-grape-23s506c): Shop Caverley Mackie Heel in Grape from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:43Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -688,7 +688,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Mackie Heel in Light Blue | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-mackie-heel-in-periwinkle-23s506c): Shop Caverley Mackie Heel in Periwinkle from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:43Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -712,7 +712,7 @@
     Availability: Not Available
     Price: $39.00 CAD
 - [Bennie Slide in Lemon | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-bennie-slide-in-lemon-23s516c): Shop Caverley Bennie Slide in Lemon from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:43Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -736,7 +736,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Bennie Slide in Periwinkle | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/bennie-slide-in-periwinkle): Shop Caverley Bennie Slide in Periwinkle from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:44Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -760,7 +760,7 @@
     Availability: Not Available
     Price: $39.00 CAD
 - [Bennie Slide in Black | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-bennie-slide-in-black-23s516c): Shop Caverley Bennie Slide in BlackPeriwinkle from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:44Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -784,7 +784,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Lacey Heel in White | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-lacey-heel-in-white-23s511c): Shop Caverley Lacey Heel in White from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:44Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -808,7 +808,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Lacey Heel in Chestnut | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-lacey-heel-in-chestnut-23s511c): Shop Caverley Lacey Heel in Chestnut from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:45Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -832,7 +832,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Amber Heel in Black | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-amber-heel-in-black-23s509c): Shop Caverley Amber Heel in Black from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:45Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -856,7 +856,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Amber Heel in Grape | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-amber-heel-in-grape-23s509c): Shop Caverley Amber Heel in Grape from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:45Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -880,7 +880,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Stella Mule in Flame Red | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-stella-mule-in-flame-red-23s503c): Shop Caverley Stella Mule in Flame Red from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-13T21:55:08Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -904,7 +904,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Coco Heel in Tangerine | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-coco-heel-in-tangerine-23s523c): Shop Caverley Coco Heel in Tangerine from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-13T21:55:07Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -928,7 +928,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Coco Heel in Flame Red | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-coco-heel-in-flame-red-23s523c): Shop Caverley Coco Heel in Flame Red from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:46Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -952,7 +952,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Leon Heel in Metallic Tangerine | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-leon-heel-in-metallic-tangerine-23s522c): Shop Caverley Leon Heel in Metallic Tangerine from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:46Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -976,7 +976,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Leon Heel in Light Tan | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-leon-heel-in-light-tan-23s522c): Shop Caverley Leon Heel in Light Tan from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:46Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1000,7 +1000,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Cady Mule in Black | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-cady-mule-in-black-23s507c): Shop Caverley Cady Mule in Black from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-13T21:55:07Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1024,7 +1024,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Cady Mule in Chestnut | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-cady-mule-in-chestnut-23s507c): Shop Caverley Cady Mule in Chestnut from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-13T21:55:08Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1048,7 +1048,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Rumor Heel in Black | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-rumor-heel-in-black-23s519c): Shop Caverley Rumor Heel in Black from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:47Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1072,7 +1072,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Earnie Sandal in Black | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-earnie-sandal-in-black-23s520c): Shop Caverley Earnie Sandal in Black from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:47Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1096,7 +1096,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Mirja Blazer in Navy | eightywingold - official brand partner of Tiger of Sweden](https://eightywingold.com/products/tiger-of-sweden-mirja-blazer-navy-s70902001z-284): Shop Tiger of Sweden Mirja Blazer in Navy from eightywingold, an official partner of Tiger of Sweden. Free shipping & returns in Canada & US.
-  Updated: 2026-12-10T21:59:48Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -1123,7 +1123,7 @@
     Availability: Available
     Price: $499.00 CAD
 - [Evolve Jeans in Royal Blue | eightywingold - official brand partner of Tiger of Sweden](https://eightywingold.com/products/tiger-of-sweden-evolve-jeans-royal-blue-w65780013z-25d): Shop Tiger of Sweden Evolve Jeans in Royal Blue from eightywingold, an official partner of Tiger of Sweden. Free shipping & returns in Canada & US.
-  Updated: 2026-12-10T21:59:48Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -1147,7 +1147,7 @@
     Availability: Available
     Price: $229.00 CAD
 - [ASTORFLEX Mokaflex Loafer in Biege | eightywingold - Official Brand Partner](https://eightywingold.com/products/astorflex-mokaflex-001-113-biege): Shop Astorflex Mokaflex Loafers in Biege from eightywingold, an official partner of Astorflex. Free shipping & return in Canada & US
-  Updated: 2026-12-10T21:59:49Z
+  Updated: 2026-12-26T21:05:27Z
   Vendor: ASTORFLEX
   Product Type: FOOTWEAR
   Availability: Available
@@ -1174,14 +1174,14 @@
     Availability: Not Available
     Price: $279.00 CAD
 - [Tiger of Sweden Argentia Wallet in Brown| eightywingold.com - Official Brand Partner](https://eightywingold.com/products/argentia-wallet-in-brown): Shop Argentia Wallet  in Brown from eightywingold, an official partner of Tiger of Sweden. Free shipping & returns available in Canada & the US.
-  Updated: 2026-12-10T21:59:50Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: TIGER OF SWEDEN
   Product Type: ACCESSORIES
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/files/T69097045_10M_main.jpg?v=1704831412
   Price: $199.00 CAD
 - [Addie Slide in Black](https://eightywingold.com/products/in-black): This slide features a leather upper with gold tone hardware, an adjustable buckle closure, and contrast stitch detail. Color: Black Material: 100% Leather
-  Updated: 2026-12-10T21:59:50Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1205,7 +1205,7 @@
     Availability: Not Available
     Price: $39.00 CAD
 - [Romi Boot in Azure](https://eightywingold.com/products/22f608c-in-azure): Featuring a mix of leather and neoprene in the upper, this boot boasts a side zip for added convenience. Its pointed toe design and 2" heel add a touch of sophistication to any outfit. Color: Black Crinkle/Azure Material: Upper/Lining: 100% Genuine Leather
-  Updated: 2026-12-13T21:55:09Z
+  Updated: 2026-12-23T16:29:30Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1229,7 +1229,7 @@
     Availability: Not Available
     Price: $39.00 CAD
 - [Luci Heel in Pink | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-luci-heel-in-lollie-pink-23s500c): Shop Caverley Luci Heel in Lollie Pink from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:51Z
+  Updated: 2026-12-23T16:29:31Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1253,7 +1253,7 @@
     Availability: Not Available
     Price: $39.00 CAD
 - [Jackie Heel in Green | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-jackie-heel-in-apple-green-23s501c): Shop Caverley Jackie Heel in Apple Green from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:51Z
+  Updated: 2026-12-23T16:29:31Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1277,7 +1277,7 @@
     Availability: Not Available
     Price: $39.00 CAD
 - [Kolt Heel in Lemon | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-kolt-heel-in-lemon-23s508c): Shop Kolt Heel in Lemon from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:52Z
+  Updated: 2026-12-23T16:29:31Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1301,7 +1301,7 @@
     Availability: Available
     Price: $39.00 CAD
 - [Amber Heel in Light Blue | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-amber-heel-in-periwinkle-blue-23s509c): Shop Caverley Amber Heel in Periwinkle Blue from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:52Z
+  Updated: 2026-12-23T16:29:31Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1325,7 +1325,7 @@
     Availability: Not Available
     Price: $39.00 CAD
 - [Jude Espadrile in Black | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-jude-espadrille-in-black-23s510cin): Shop Caverley Jude Espadrille in Black from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:52Z
+  Updated: 2026-12-23T16:29:31Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1349,7 +1349,7 @@
     Availability: Not Available
     Price: $39.00 CAD
 - [Jude Espadrille in Olive | eightywingold - official brand partner of Caverley](https://eightywingold.com/products/caverley-jude-espadrille-in-olive-23s510c): Shop Caverley Jude Espadrille in Olive from eightywingold, an official partner of Caverley. Free shipping & returns in Canada & USA.
-  Updated: 2026-12-10T21:59:52Z
+  Updated: 2026-12-23T16:29:31Z
   Vendor: CAVERLEY
   Product Type: FOOTWEAR
   Availability: Available
@@ -1373,14 +1373,14 @@
     Availability: Not Available
     Price: $39.00 CAD
 - [Elvina Enamel Mini Button Pendant | eightywingold](https://eightywingold.com/products/ted-baker-elvina-enamel-mini-button-pendant-tbj1260-24-138): Shop Ted Baker Jewelry Elvina: Enamel Mini Button Pendant in silver glitter from eightywingold, an official partner of TED BAKER. Free shipping & return in Canada & US.
-  Updated: 2026-12-13T21:55:09Z
+  Updated: 2026-12-23T16:29:31Z
   Vendor: TED BAKER
   Product Type: JEWELLERY
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/products/83cd9398c2324d0580081e2d91fc2ca6_c9e5e31f-25d9-478c-b46e-17472972a191.jpg?v=1708975494
   Price: $27.50 CAD
 - [Tiger of Sweden Spenser Shirt in Olive Green| eightywingold - Official Brand Partner](https://eightywingold.com/products/tiger-of-sweden-spenser-shirt-in-olive-green-t69002012-45q): Shop Tiger of Sweden Spenser Shirt in Olive Green from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:53Z
+  Updated: 2026-12-23T16:29:31Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -1413,7 +1413,7 @@
     Availability: Not Available
     Price: $289.00 CAD
 - [Tiger of Sweden Spenser Shirt in Rose Brown| eightywingold - Official Brand Partner](https://eightywingold.com/products/tiger-of-sweden-spenser-shirt-in-rose-brown-t69002012-1bs): Shop Tiger of Sweden Spenser Shirt in Rose Brown from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:53Z
+  Updated: 2026-12-23T16:29:31Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -1446,7 +1446,7 @@
     Availability: Available
     Price: $289.00 CAD
 - [Tiger of Sweden Spenser SS Shirt in Rose Brown | eightywingold - Official Brand Partner](https://eightywingold.com/products/tiger-of-sweden-spenser-ss-shirt-in-rose-brown-t69002017-1bs): Shop Tiger of Sweden Spenser SS Shirt in Rose Brown from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:54Z
+  Updated: 2026-12-23T16:29:31Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -1479,7 +1479,7 @@
     Availability: Not Available
     Price: $289.00 CAD
 - [GH BASS Lincoln Bit Lug Weejuns in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/gh-bass-lincoln-bit-lug-weejun-in-black-baz3w410): Shop GH BASS Lincoln Bit Lug Weejun in Black from eightywingold, an official partner of GH BASS. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T21:59:54Z
+  Updated: 2026-12-29T23:57:12Z
   Vendor: GH BASS
   Product Type: FOOTWEAR
   Availability: Available
@@ -1521,7 +1521,7 @@
     Availability: Not Available
     Price: $300.00 CAD
 - [GH BASS Lennox Tassel Weejuns in Tan | eightywingold - Official Brand Partner](https://eightywingold.com/products/gh-bass-lennox-tassel-weejun-in-tan-baz3w475): Shop GH BASS Lennox Tassel Weejun in Tan from eightywingold, an official partner of GH BASS. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T21:59:55Z
+  Updated: 2026-12-23T16:29:39Z
   Vendor: GH BASS
   Product Type: FOOTWEAR
   Availability: Available
@@ -1563,7 +1563,7 @@
     Availability: Not Available
     Price: $285.00 CAD
 - [GH BASS Venetian Weejuns in Wine | eightywingold - Official Brand Partner](https://eightywingold.com/products/gh-bass-venetian-weejun-in-wine-baz4w429): Shop GH BASS Venetian Weejun in Wine from eightywingold, an official partner of GH BASS. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T21:59:55Z
+  Updated: 2026-12-23T16:29:39Z
   Vendor: GH BASS
   Product Type: FOOTWEAR
   Availability: Available
@@ -1605,7 +1605,7 @@
     Availability: Not Available
     Price: $270.00 CAD
 - [GH BASS Winston Mule Easy Weejuns in Black/White | eightywingold - Official Brand Partner](https://eightywingold.com/products/gh-bass-winston-mule-easy-weejun-in-black-white-baz4w448): Shop GH BASS Winston Mule Easy Weejun in Black/White from eightywingold, an official partner of GH BASS. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T21:59:56Z
+  Updated: 2026-12-23T16:29:39Z
   Vendor: GH BASS
   Product Type: FOOTWEAR
   Availability: Available
@@ -1647,7 +1647,7 @@
     Availability: Not Available
     Price: $270.00 CAD
 - [Tiger of Sweden Mirja S Blazer in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/tiger-of-sweden-mirja-s-blazer-in-black-s69302066-090): Shop Tiger of Sweden Mirja S Blazer in Black from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:56Z
+  Updated: 2026-12-23T16:29:39Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -1677,7 +1677,7 @@
     Availability: Not Available
     Price: $239.50 CAD
 - [Tiger of Sweden Kasia 2 Shirt in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/tiger-of-sweden-kasia-2-shirt-in-black-s71217010z-050): Shop Tiger of Sweden Kasia 2 Shirt in Black from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:57Z
+  Updated: 2026-12-23T16:29:39Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -1707,7 +1707,7 @@
     Availability: Not Available
     Price: $269.00 CAD
 - [Tiger of Sweden Kasia 2 Shirt in White | eightywingold - Official Brand Partner](https://eightywingold.com/products/tiger-of-sweden-kasia-2-shirt-in-pure-white-s71217010z-090): Shop Tiger of Sweden Kasia 2 Shirt in White from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T21:59:57Z
+  Updated: 2026-12-23T16:29:39Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -1737,7 +1737,7 @@
     Availability: Not Available
     Price: $269.00 CAD
 - [FITFLOP Iqushion Ergonomic Flip-Flops in Silver | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-iqushion-ergonomic-flip-flops-in-silver-e54): Shop FITFLOP Iqushion Ergonomic Flip-Flops in Silver from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T21:59:57Z
+  Updated: 2026-12-23T16:29:39Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -1767,7 +1767,7 @@
     Availability: Not Available
     Price: $50.00 CAD
 - [FITFLOP Iqushion Ergonomic Flip-Flops in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-iqushion-ergonomic-flip-flops-in-black-e54): Shop FITFLOP Iqushion Ergonomic Flip-Flops in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T23:57:12Z
+  Updated: 2026-12-23T16:29:39Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -1857,7 +1857,7 @@
     Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/files/IQUSHION-SPARKLE-CLOUDY-BLUE_R08-D50_2_1.jpg?v=1781888164
     Price: $50.00 CAD
 - [FITFLOP Rally e01 Multi-Knit Trainers in Navy | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-rally-e01-multi-knit-trainers-in-navy-fb6): Shop FITFLOP Rally e01 Multi-Knit Trainers in Navy from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T21:59:58Z
+  Updated: 2026-12-23T16:29:39Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -1884,7 +1884,7 @@
     Availability: Not Available
     Price: $160.00 CAD
 - [FITFLOP Relieff Recovery Toe-Post Sandals in White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-relieff-recovery-toe-post-sandals-in-white-hf4): Shop FITFLOP Relieff Recovery Toe-Post Sandals in White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-11T23:57:01Z
+  Updated: 2026-12-23T16:29:39Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -1911,7 +1911,7 @@
     Availability: Not Available
     Price: $80.00 CAD
 - [FITFLOP Rally Sneakers in White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-rally-sneakers-in-white-x22): Shop FITFLOP Rally Sneakers in White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-15T23:57:15Z
+  Updated: 2026-12-30T23:57:06Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -1932,13 +1932,13 @@
     Availability: Available
     Price: $150.00 CAD
   - [US W10](https://eightywingold.com/products/fitflop-rally-sneakers-in-white-x22?variant=42283255529611)
-    Availability: Available
+    Availability: Not Available
     Price: $150.00 CAD
   - [US W11](https://eightywingold.com/products/fitflop-rally-sneakers-in-white-x22?variant=42283255562379)
     Availability: Available
     Price: $150.00 CAD
 - [Tiger of Sweden T.2 Trousers in Dark Grey | eightywingold - Official Brand Partner](https://eightywingold.com/products/tiger-of-sweden-t-2-trousers-dark-grey-t72165002-m02): Shop Tiger of Sweden T.2 Trousers in Dark Grey from eightywingold, an official partner of TIGER of SWEDEN. Free shipping & return in Canada & US.
-  Updated: 2026-12-10T22:00:02Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: TIGER OF SWEDEN
   Product Type: CLOTHING
   Availability: Available
@@ -1959,7 +1959,7 @@
     Availability: Available
     Price: $349.00 CAD
 - [FITFLOP Rally Metallic Backtab Sneakers in White and Bronze | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-rally-metallic-backtab-sneakers-in-white-bronze-dq3): Shop FITFLOP Rally Metallic Backtab Sneakers in White and Bronze from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:03Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -1986,7 +1986,7 @@
     Availability: Not Available
     Price: $150.00 CAD
 - [FITFLOP  Lulu Leather Toe Post | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-lulu-leather-toe-post-i88): Shop FITFLOP Lulu Leather Toe Post from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-22T17:56:58Z
+  Updated: 2026-12-30T23:57:15Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2104,7 +2104,7 @@
     Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/files/I88_D57.jpg?v=1777046230
     Price: $120.00 CAD
 - [FITFLOP Lulu Glitter Toe-Thongs in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-lulu-glitter-toe-thongs-in-lilac-x03): Shop FITFLOP Lulu Glitter Toe-Thongs in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:04Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2152,7 +2152,7 @@
     Availability: Available
     Price: $120.00 CAD
 - [FITFLOP Lulu Crystal Embellished Toe-Post Sandals | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-lulu-crystal-embellished-toe-post-sandals-in-coral-ec5): Shop FITFLOP Lulu Crystal Embellished Toe-Post Sandals in Coral from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:04Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2242,7 +2242,7 @@
     Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/files/LULU-TP-HOTFIX_BLACK_EC5-090-3.jpg?v=1779984179
     Price: $140.00 CAD
 - [FITFLOP Lulu Covered-Buckle Raw-Edge Leather Toe-Thongs in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-lulu-covered-buckle-raw-edge-leather-toe-thongs-in-black-hg9): Shop FITFLOP Lulu Covered-Buckle Raw-Edge Leather Toe-Thongs in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:04Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2269,7 +2269,7 @@
     Availability: Not Available
     Price: $130.00 CAD
 - [FITFLOP Rally Metallic Backtab Sneakers in Silver | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-rally-metallic-backtab-sneakers-in-silver-x22): Shop FITFLOP Rally Metallic Backtab Sneakers in Silver from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-21T17:56:45Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2308,7 +2308,7 @@
     Availability: Available
     Price: $150.00 CAD
 - [FITFLOP Iqushion Sparkle in Urban White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-iqushion-sparkle-in-white-r08): Shop FITFLOP Iqushion Sparkle in Urban White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-22T17:56:55Z
+  Updated: 2026-12-30T23:57:06Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2426,7 +2426,7 @@
     Image: https://cdn.shopify.com/s/files/1/0054/0108/3975/files/IQUSHION-SPARKLE-CLOUDY-BLUE_R08-D50_2_1.jpg?v=1781888164
     Price: $70.00 CAD
 - [FITFLOP Relieff Recovery Toe-Post Sandals in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-relieff-recovery-toe-post-sandals-in-black-hf4): Shop FITFLOP Relieff Recovery Toe-Post Sandals in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:06Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2465,7 +2465,7 @@
     Availability: Available
     Price: $80.00 CAD
 - [FITFLOP Gracie Jewel-Deluxe Metallic-Leather Slides in Silver | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-gracie-jewel-deluxe-metallic-leather-slides-in-silver-hq6): Shop FITFLOPGracie Jewel-Deluxe Metallic-Leather Slides in Silver from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:06Z
+  Updated: 2026-12-24T21:40:31Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2504,7 +2504,7 @@
     Availability: Not Available
     Price: $210.00 CAD
 - [FITFLOP Lulu Glitter Toe-Thongs in Navy| eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-lulu-glitter-toe-thongs-in-navy-x03): Shop FITFLOP Lulu Glitter Toe-Thongs in Navy from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-22T11:56:23Z
+  Updated: 2026-12-30T23:57:06Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2528,7 +2528,7 @@
     Availability: Not Available
     Price: $100.00 CAD
   - [US W8](https://eightywingold.com/products/fitflop-lulu-glitter-toe-thongs-in-navy-x03?variant=42515521536139)
-    Availability: Not Available
+    Availability: Available
     Price: $100.00 CAD
   - [US W8.5](https://eightywingold.com/products/fitflop-lulu-glitter-toe-thongs-in-navy-x03?variant=42515521568907)
     Availability: Not Available
@@ -2543,7 +2543,7 @@
     Availability: Not Available
     Price: $100.00 CAD
 - [FITFLOP Rally Sneakers in All Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-rally-sneakers-in-all-black-x22): Shop FITFLOP Rally Sneakers in All Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:07Z
+  Updated: 2026-12-29T23:57:15Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2582,7 +2582,7 @@
     Availability: Available
     Price: $150.00 CAD
 - [FITFLOP Gracie Jewel-Deluxe Metallic-Leather Flip-Flops in Silver | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-gracie-jewel-deluxe-metallic-leather-flip-flops-in-silver-ht9): Shop FITFLOP Gracie Jewel-Deluxe Metallic-Leather Flip-Flops in Silver from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:07Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2621,7 +2621,7 @@
     Availability: Not Available
     Price: $112.00 CAD
 - [FITFLOP Iqushion Adjustable Buckle Leather Slides in Light Brown | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-iqushion-adjustable-buckle-leather-slides-in-light-brown-hf1): Shop FITFLOP Iqushion Adjustable Buckle Leather Slides in Light Brown from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:07Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2660,7 +2660,7 @@
     Availability: Not Available
     Price: $130.00 CAD
 - [FITFLOP Lulu Leather Toe Post in Rosy Coral | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-lulu-leather-toe-post-in-rosy-coral-i88): Shop FITFLOP Lulu Leather Toe Post in Rosy Coral from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:08Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2687,7 +2687,7 @@
     Availability: Not Available
     Price: $110.00 CAD
 - [FITFLOP Lulu Leather Toe Post in White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-lulu-leather-toe-post-in-white-i88): Shop FITFLOP Lulu Leather Toe Post in White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-22T11:56:23Z
+  Updated: 2026-12-30T23:57:06Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2705,7 +2705,7 @@
     Availability: Not Available
     Price: $110.00 CAD
   - [US W9](https://eightywingold.com/products/fitflop-lulu-leather-toe-post-in-white-i88?variant=42515535659147)
-    Availability: Not Available
+    Availability: Available
     Price: $110.00 CAD
   - [US W10](https://eightywingold.com/products/fitflop-lulu-leather-toe-post-in-white-i88?variant=42515535691915)
     Availability: Available
@@ -2714,7 +2714,7 @@
     Availability: Available
     Price: $110.00 CAD
 - [FITFLOP Gen-FF Buckle Two-Bar Leather Slides in Light Tan | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-gen-ff-buckle-two-bar-leather-slides-in-light-tan-he8): Shop FITFLOP Gen-FF Buckle Two-Bar Leather Slides in Light Tan from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:09Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2741,7 +2741,7 @@
     Availability: Not Available
     Price: $120.00 CAD
 - [FITFLOP Gen-FF Buckle Two-Bar Leather Slides in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-gen-ff-buckle-two-bar-leather-slides-in-black-he8): Shop FITFLOP Gen-FF Buckle Two-Bar Leather Slides in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-16T17:59:16Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2780,7 +2780,7 @@
     Availability: Not Available
     Price: $120.00 CAD
 - [FITFLOP Iqushion Ergonomic Flip-Flops in White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-iqushion-ergonomic-flip-flops-in-white-e54): Shop FITFLOP Iqushion Ergonomic Flip-Flops in White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:09Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2819,7 +2819,7 @@
     Availability: Not Available
     Price: $50.00 CAD
 - [FITFLOP Rally Suede Sneakers in Dark Olive | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-rally-suede-sneakers-in-dark-olive-em1): Shop FITFLOP Rally Suede Sneakers in Dark Olive from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-21T17:56:45Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2846,7 +2846,7 @@
     Availability: Not Available
     Price: $115.50 CAD
 - [FITFLOP  F-Mode Leather Flatform Chelsea Boots in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-f-mode-leather-flatform-chelsea-boots-in-black-fh4): Shop FITFLOP  F-Mode Leather Flatform Chelsea Boots in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:10Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2873,7 +2873,7 @@
     Availability: Available
     Price: $260.00 CAD
 - [FITFLOP F-Mode Suede Flatform Chelsea Boots in Grey | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-f-mode-suede-flatform-chelsea-boots-in-grey-fk3): Shop FITFLOP F-Mode Suede Flatform Chelsea Boots in Grey from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:10Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2900,7 +2900,7 @@
     Availability: Available
     Price: $182.00 CAD
 - [FITFLOP F-Mode Leather Lace-Up Flatform Ankle Boots in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-f-mode-leather-lace-up-flatform-ankle-boots-in-black-gm4): Shop FITFLOP F-Mode Leather Lace-Up Flatform Ankle Boots in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-18T17:57:00Z
+  Updated: 2026-12-29T23:57:21Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2927,7 +2927,7 @@
     Availability: Not Available
     Price: $179.00 CAD
 - [FITFLOP Rally Crystal-Backtab Leather Trainers in White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-rally-crystal-backtab-leather-trainers-in-white-hy8): Shop FITFLOP Rally Crystal-Backtab Leather Trainers in White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:11Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2954,7 +2954,7 @@
     Availability: Not Available
     Price: $113.00 CAD
 - [FITFLOP Gen-FF Buckle Curly Shearling Leather Mules in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-gen-ff-buckle-curly-shearling-leather-mules-in-black-ib6): Shop FITFLOP Gen-FF Buckle Curly Shearling Leather Mules in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-13T21:55:09Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -2981,7 +2981,7 @@
     Availability: Available
     Price: $255.00 CAD
 - [FITFLOP Gen-FF Buckle Curly Shearling Leather Mules in Beige | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-gen-ff-buckle-curly-shearling-leather-mules-in-beige-ib6): Shop FITFLOP Gen-FF Buckle Curly Shearling Leather Mules in Beige from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:12Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3008,7 +3008,7 @@
     Availability: Available
     Price: $178.50 CAD
 - [FITFLOP Vitamin FFX Perf Nubuck Sports Sneakers in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-vitamin-ffx-perf-nubuck-sports-sneakers-in-black-ic9): Shop FITFLOP IVitamin FFX Perf Nubuck Sports Sneakers in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:12Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3035,7 +3035,7 @@
     Availability: Not Available
     Price: $140.00 CAD
 - [FITFLOP F-Mode Hiker Lace Flatform Ankle Boots in Brown| eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-f-mode-hiker-lace-flatform-ankle-boots-in-brown-id9): Shop FITFLOP F-Mode Hiker Lace Flatform Ankle Boots in Brown from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-13T21:55:10Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3062,7 +3062,7 @@
     Availability: Available
     Price: $168.00 CAD
 - [FITFLOP Gen-FF Padded Soft Leather Booties in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-gen-ff-padded-soft-leather-booties-in-black-ie1): Shop FITFLOP Gen-FF Padded Soft Leather Booties in Black  from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:12Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3089,7 +3089,7 @@
     Availability: Not Available
     Price: $168.00 CAD
 - [FITFLOP Gen-FF Elasticated Suede Mules in Black| eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-gen-ff-elasticated-suede-mules-in-black-if6): Shop FITFLOPGen-FF Elasticated Suede Mules in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:13Z
+  Updated: 2026-12-30T11:56:22Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3116,7 +3116,7 @@
     Availability: Available
     Price: $200.00 CAD
 - [FITFLOP Gen-FF Elasticated Suede Mules in Light Tan | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-gen-ff-elasticated-suede-mules-in-light-tan-if6): Shop FITFLOP Gen-FF Elasticated Suede Mules in Light Tan from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:13Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3143,7 +3143,7 @@
     Availability: Available
     Price: $200.00 CAD
 - [FITFLOP Neo-D-Hyker Mid-Calf Outdoor Boots in White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-neo-d-hyker-mid-calf-outdoor-boots-in-white-ig3): Shop Neo-D-Hyker Mid-Calf Outdoor Boots in White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:13Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3170,7 +3170,7 @@
     Availability: Not Available
     Price: $340.00 CAD
 - [FITFLOP Delicato Bow Soft Metallic-Leather Ballerinas in Silver | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-delicato-bow-soft-metallic-leather-ballerinas-in-silver-ih2): Shop FITFLOP Delicato Bow Soft Metallic-Leather Ballerinas in Silver from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-13T21:55:10Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3197,7 +3197,7 @@
     Availability: Not Available
     Price: $160.00 CAD
 - [FITFLOP Delicato Bow Soft Metallic-Leather Ballerinas in Golden | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-delicato-bow-soft-metallic-leather-ballerinas-in-golden-ih2): Shop FITFLOP Delicato Bow Soft Metallic-Leather Ballerinas in Golden from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:14Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3224,7 +3224,7 @@
     Availability: Not Available
     Price: $160.00 CAD
 - [FITFLOP F-Luma Chunky-Snaffle Suede Demi Wedge Loafers in Dark Olive | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-f-luma-chunky-snaffle-suede-demi-wedge-loafers-in-dark-olive-ii8): Shop FITFLOP F-Luma Chunky-Snaffle Suede Demi Wedge Loafers in Dark Olive from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:14Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3251,7 +3251,7 @@
     Availability: Available
     Price: $230.00 CAD
 - [FITFLOP F-Luma Chunky-Snaffle Leather Demi-Wedge Loafers in Beige | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-f-luma-chunky-snaffle-leather-demi-wedge-loafers-in-beige-ij7): Shop FITFLOP F-Luma Chunky-Snaffle Leather Demi-Wedge Loafers in Beige from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:14Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3278,7 +3278,7 @@
     Availability: Available
     Price: $161.00 CAD
 - [FITFLOP F-Mode Flow Fabric/Suede/Leather Flatform Sneakers in Black | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-black-ik8): Shop FITFLOP F-Mode Flow Fabric/Suede/Leather Flatform Sneakers in Black from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-21T17:56:55Z
+  Updated: 2026-12-23T16:29:40Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3305,7 +3305,7 @@
     Availability: Available
     Price: $190.00 CAD
 - [FITFLOP F-Mode Flow Fabric/Suede/Leather Flatform Sneakers in White | eightywingold - Official Brand Partner](https://eightywingold.com/products/fitflop-f-mode-flow-fabric-suede-leather-flatform-sneakers-in-white-ik8): Shop FITFLOP F-Mode Flow Fabric/Suede/Leather Flatform Sneakers in White from eightywingold, an official partner of FITFLOP. Free shipping & returns in Canada & US
-  Updated: 2026-12-10T22:00:15Z
+  Updated: 2026-12-29T23:57:12Z
   Vendor: FITFLOP
   Product Type: FOOTWEAR
   Availability: Available
@@ -3336,37 +3336,37 @@
 ## Collections
 
 - [ALL](https://eightywingold.com/collections/all): Explore the complete collection of products available at eightywingold, featuring our full range of offerings in one place.
-  Updated: 2026-12-22T12:05:08Z
+  Updated: 2026-12-30T12:04:52Z
   Total Products: 440
 - [TIGER OF SWEDEN](https://eightywingold.com/collections/tiger-of-sweden): Discover Tiger of Sweden at eightywingold. Timeless, purposeful style for men and women rooted in Scandinavian tailoring and over a century of craftsmanship.
-  Updated: 2026-12-16T20:11:53Z
+  Updated: 2026-12-30T12:04:52Z
   Total Products: 110
 - [MEN](https://eightywingold.com/collections/men): Explore the men's collection at eightywingold, featuring a curated selection of styles designed for the modern man.
-  Updated: 2026-12-21T12:02:22Z
+  Updated: 2026-12-30T12:04:52Z
   Total Products: 113
 - [WOMEN](https://eightywingold.com/collections/women): Explore the women's collection at eightywingold, featuring a curated selection of styles available for purchase across our online and social channels.
-  Updated: 2026-12-18T12:03:26Z
+  Updated: 2026-12-25T12:01:48Z
   Total Products: 253
 - [FOOTWEAR](https://eightywingold.com/collections/footwear): Explore designer footwear at eightywingold, featuring brands like TIGER of SWEDEN, Ted Baker, and G.H.Bass. Enjoy free shipping and returns in Canada and US.
-  Updated: 2026-12-22T17:57:38Z
-  Total Products: 220
+  Updated: 2026-12-30T11:57:02Z
+  Total Products: 218
 - [ALL (t)](https://eightywingold.com/collections/all-t): Explore the complete range of products available in the eightywingold catalog, featuring our full collection in one place.
-  Updated: 2026-12-21T12:02:22Z
+  Updated: 2026-12-30T12:04:52Z
   Total Products: 369
 - [ALL Collection Volumne I | Tiger of Sweden](https://eightywingold.com/collections/all-collection-volumne-i-tiger-of-sweden): Tiger of Sweden ALL Collection: Volume I Its genesis is rooted in the launch of the first Tiger of Sweden women’s collection in 1997, which was quite simply a selected edit of the best suit shapes put straight onto a woman. Available on eightywingold, an official partner of Tiger of Sweden.
   Updated: 2026-12-10T20:17:47Z
   Total Products: 9
 - [TED BAKER](https://eightywingold.com/collections/ted-baker): Explore the creativity and charm of Ted Baker at eightywingold. Discover a collection that celebrates the unexpected in the everyday.
-  Updated: 2026-12-16T20:17:47Z
+  Updated: 2026-12-25T12:01:48Z
   Total Products: 42
 - [Ted Baker Jewellery](https://eightywingold.com/collections/ted-baker-jewelry): Complete your look with Ted Baker Jewellery. Explore a variety of bracelets, earrings, and necklaces in silver and rose gold for any occasion.
   Updated: 2026-12-16T20:17:48Z
   Total Products: 28
 - [WEDDING DAY EDIT](https://eightywingold.com/collections/wedding-day-edit)
-  Updated: 2026-12-10T20:17:47Z
+  Updated: 2026-12-30T12:04:52Z
   Total Products: 21
 - [CLOTHING](https://eightywingold.com/collections/clothing)
-  Updated: 2026-12-16T20:17:49Z
+  Updated: 2026-12-30T12:04:52Z
   Total Products: 95
 - [ACCESSORIES](https://eightywingold.com/collections/accessories): Explore a curated selection of accessories at eightywingold, available across our online store and social channels.
   Updated: 2026-12-16T20:17:53Z
@@ -3387,7 +3387,7 @@
   Updated: 2026-12-10T20:17:48Z
   Total Products: 29
 - [G.H. BASS](https://eightywingold.com/collections/g-h-bass): Explore G.H. BASS at eightywingold. Discover premium footwear, apparel, and accessories for men, women, and kids from a modern American icon.
-  Updated: 2026-12-16T20:08:40Z
+  Updated: 2026-12-25T12:01:48Z
   Total Products: 26
 - [SANDQVIST](https://eightywingold.com/collections/sandqvist): Founded in 2004, Sandqvist was formed by three childhood friends, Anton, Daniel, and Sebastian. As lovers of the great outdoors living in Stockholm, they felt the need for bags that could be used both in the city and in the forest. From the start, Sandqvist has combined extremely useful features and stylish, minimalist designs with a clear focus on sustainable, environmentally-friendly materials.
   Updated: 2026-12-10T20:17:48Z
@@ -3408,13 +3408,13 @@
   Updated: 2026-12-16T20:18:01Z
   Total Products: 13
 - [Last Chance Edit](https://eightywingold.com/collections/last-chance-edit): Explore signature designs, timeless silhouettes, and exclusive pieces at preferred pricing. This is your final opportunity to own standout styles before they leave our collection permanently.
-  Updated: 2026-12-16T20:18:03Z
+  Updated: 2026-12-25T12:01:48Z
   Total Products: 71
 - [Sebago](https://eightywingold.com/collections/sebago)
   Updated: 2026-12-16T20:18:04Z
   Total Products: 4
 - [ ](https://eightywingold.com/collections/-of-caverley-ted-baker-sandqvist-and-g-h-bass): Explore the eightywingold  collection for special prices and exclusive savings on selected products. Find your favourites while stocks last.
-  Updated: 2026-12-16T20:18:11Z
+  Updated: 2026-12-25T12:01:48Z
   Total Products: 93
 - [Holiday Deals](https://eightywingold.com/collections/black-friday-): Explore eightywingold's Holiday Deals for special prices on stylish footwear. Find your favourite styles to make the holiday season extra special.
   Updated: 2026-12-22T12:05:08Z
