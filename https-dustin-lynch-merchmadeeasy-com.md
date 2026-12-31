@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2021-07-21T21:37:44Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-24T01:00:58.948Z
+- Updated At: 2026-12-31T01:13:37.570Z
 
 ## Products
 
@@ -53,7 +53,7 @@
     Availability: Not Available
     Price: $10.00 USD
 - [Tullahoma CD](https://dustin-lynch.merchmadeeasy.com/products/tullahoma-cd): Tracklist: Momma's House Dirt Road Thinking 'Bout You (featuring Lauren Alaina) Ridin' Roads Old Country Song The World Ain't Yours and Mine Country Star Workin' On You Little Town Livin Red Dirt, Blue Eyes Good Girl
-  Updated: 2026-12-17T03:10:57Z
+  Updated: 2026-12-29T22:24:26Z
   Vendor: Dustin Lynch
   Product Type: Music
   Availability: Available
@@ -197,26 +197,26 @@
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLSHOOTER.png?v=1788385500
   Price: $2.00 USD
 - [Live Tour Tee '23 - Natural](https://dustin-lynch.merchmadeeasy.com/products/live-tour-tee-23-natural): This natural, unisex tee is composed of 100% cotton and features the official tour dates on the back.
-  Updated: 2026-12-21T14:12:04Z
+  Updated: 2026-12-29T15:00:06Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DL2023TOURTEE_07f8f7a7-30c2-4bfc-81e2-f513308231bd.png?v=1788540750
   - [S](https://dustin-lynch.merchmadeeasy.com/products/live-tour-tee-23-natural?variant=42276282532031)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [M](https://dustin-lynch.merchmadeeasy.com/products/live-tour-tee-23-natural?variant=42276282564799)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [L](https://dustin-lynch.merchmadeeasy.com/products/live-tour-tee-23-natural?variant=42276282597567)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [XL](https://dustin-lynch.merchmadeeasy.com/products/live-tour-tee-23-natural?variant=42276282630335)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [2XL](https://dustin-lynch.merchmadeeasy.com/products/live-tour-tee-23-natural?variant=42276282663103)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
 - [Black Tour 2023 Koozie](https://dustin-lynch.merchmadeeasy.com/products/black-tour-2023-koozie): Official 2023 tour koozie. Double sided.
   Updated: 2026-12-17T03:10:51Z
   Vendor: Dustin Lynch
@@ -253,77 +253,77 @@
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLKTCCD.png?v=1788384460
   Price: $14.98 USD
 - [Live On Tour 2024 Tee](https://dustin-lynch.merchmadeeasy.com/products/live-on-tour-2024-tee): Dustin Lynch's 2024 Live on Tour Official Tee featuring photo print on front and dates printed on back. Made of 100% airlume combed and ring-spun cotton.Unisex fit Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-12-21T14:12:05Z
+  Updated: 2026-12-29T15:00:06Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLLIVETEE.png?v=1788385956
   - [S](https://dustin-lynch.merchmadeeasy.com/products/live-on-tour-2024-tee?variant=42813823451327)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [M](https://dustin-lynch.merchmadeeasy.com/products/live-on-tour-2024-tee?variant=42813823484095)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [L](https://dustin-lynch.merchmadeeasy.com/products/live-on-tour-2024-tee?variant=42813823516863)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [XL](https://dustin-lynch.merchmadeeasy.com/products/live-on-tour-2024-tee?variant=42813823549631)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [2X](https://dustin-lynch.merchmadeeasy.com/products/live-on-tour-2024-tee?variant=42813823582399)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [3X](https://dustin-lynch.merchmadeeasy.com/products/live-on-tour-2024-tee?variant=42813835870399)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
 - [Killed The Cowboy Longhorn Tee](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-longhorn-tee): Dustin Lynch's Killed the Cowboy classic longhorn graphic tee featuring DL on front left chest and eye-catching longhorn graphic printed on back.Made of 100% airlume combed and ring-spun cotton. Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-12-21T14:12:05Z
+  Updated: 2026-12-29T15:00:07Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLLONGHORNTEE-2.png?v=1788541098
   - [S](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-longhorn-tee?variant=42966042738879)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [M](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-longhorn-tee?variant=42966042771647)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [L](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-longhorn-tee?variant=42966042804415)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [XL](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-longhorn-tee?variant=42966042837183)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [2X](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-longhorn-tee?variant=42966042869951)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [3X](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-longhorn-tee?variant=42966042902719)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $30.00 USD
 - [Killed The Cowboy 2024 Tour Tee](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-2024-tour-tee): Dustin Lynch's 2024 Killed the Cowboy Official Tour Tee! Photo printed on front with dateback on 100% airlume combed and ring-spun cotton. Unisex fit Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-12-21T14:12:06Z
+  Updated: 2026-12-29T15:00:08Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DL2024TOURTEE.png?v=1788541277
   - [S](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-2024-tour-tee?variant=42966043721919)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [M](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-2024-tour-tee?variant=42966043754687)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [L](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-2024-tour-tee?variant=42966043787455)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [XL](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-2024-tour-tee?variant=42966043820223)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [2X](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-2024-tour-tee?variant=42966043852991)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
   - [3X](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-2024-tour-tee?variant=42966043885759)
     Availability: Available
-    Price: $20.26 USD
+    Price: $30.00 USD
 - [Killed The Cowboy Grey Wash Hoodie](https://dustin-lynch.merchmadeeasy.com/products/killed-the-cowboy-grey-wash-hoodie): Dustin Lynch's Killed the Cowboy Hoodie featuring Killed the Cowboy on the back and the tour dates printed on the front right sleeve. Made of grey washed 50/50 poly-cotton blended fabric. Unisex fit Size Body Length (in) Chest Width (in) Sleeve Length (in) S 27 20 33 1/2 M 28 22 34 1/2 L 29 24 35 1/2 XL 30 26 36 1/2 2XL 31 28 37 1/2
   Updated: 2026-12-17T03:10:52Z
   Vendor: Dustin Lynch
@@ -349,60 +349,60 @@
     Availability: Available
     Price: $65.00 USD
 - [Summer Photo Tour Tee](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee): Dustin Lynch 2025 photo tour tee in natural with front and back print. Dates on the back may vary.Made of 100% airlume combed and ring-spun cotton. Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-12-21T14:12:07Z
+  Updated: 2026-12-29T15:00:09Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DL_2025_TOUR_TEE.png?v=1788384714
   - [S](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee?variant=44219520909503)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $20.00 USD
   - [M](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee?variant=44219520942271)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $20.00 USD
   - [L](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee?variant=44219520975039)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $20.00 USD
   - [XL](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee?variant=44219521007807)
     Availability: Available
-    Price: $20.26 USD
+    Price: $20.00 USD
   - [2X](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee?variant=44219521040575)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $20.00 USD
   - [3X](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee?variant=44219521073343)
     Availability: Not Available
-    Price: $20.26 USD
+    Price: $20.00 USD
 - [Pong Pack](https://dustin-lynch.merchmadeeasy.com/products/pong-pack-1): Pack contains: 20 plastic cups and 2 pong balls
-  Updated: 2026-12-17T03:10:56Z
+  Updated: 2026-12-24T22:49:06Z
   Vendor: Dustin Lynch
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLPONGPACK.png?v=1788385116
   Price: $10.00 USD
 - [2025 Photo Tour Tee](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-1): Dustin Lynch 2025 photo tour tee in natural with front and back print. Made of 100% airlume combed and ring-spun cotton. Size Body Length (in) Chest Width (Laid Flat) Neck Size (in) S 28 18 6 1/2 M 29 20 6 3/4 L 30 22 7 XL 31 24 7 1/2 2XL 32 26 7 3/4 3XL 33 28 7 3/4
-  Updated: 2026-12-21T14:12:07Z
+  Updated: 2026-12-29T15:00:09Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DL_2025_TOUR_TEE.png?v=1788384714
   - [S](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-1?variant=44603343929535)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [M](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-1?variant=44603343962303)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [L](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-1?variant=44603343995071)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [XL](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-1?variant=44603344027839)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [2X](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-1?variant=44603344060607)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [3X](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-1?variant=44603344093375)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
 - [Bull Koozie](https://dustin-lynch.merchmadeeasy.com/products/bull-koozie): 12 oz. double-sided koozie
   Updated: 2026-12-24T00:09:51Z
   Vendor: Dustin Lynch
@@ -435,47 +435,54 @@
     Availability: Available
     Price: $65.00 USD
 - [Photo Tour Tee](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-2): Dustin Lynch 2026 photo tour tee in natural with front and back print.
-  Updated: 2026-12-21T14:12:08Z
+  Updated: 2026-12-29T15:00:10Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLNATOURDATESTEE.png?v=1788384069
   - [S](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-2?variant=45832315863231)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [M](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-2?variant=45832315895999)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [L](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-2?variant=45832315928767)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [XL](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-2?variant=45832315961535)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [2X](https://dustin-lynch.merchmadeeasy.com/products/photo-tour-tee-2?variant=45832315994303)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
 - [North American Tour Tee](https://dustin-lynch.merchmadeeasy.com/products/north-american-tour-tee): Dustin Lynch 2026 North American Tour Tee in grey with front print only.
-  Updated: 2026-12-21T14:12:09Z
+  Updated: 2026-12-29T15:00:11Z
   Vendor: Dustin Lynch
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLNATOURTEE.png?v=1788384022
   - [S](https://dustin-lynch.merchmadeeasy.com/products/north-american-tour-tee?variant=45832385724607)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [M](https://dustin-lynch.merchmadeeasy.com/products/north-american-tour-tee?variant=45832385757375)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [L](https://dustin-lynch.merchmadeeasy.com/products/north-american-tour-tee?variant=45832385790143)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [XL](https://dustin-lynch.merchmadeeasy.com/products/north-american-tour-tee?variant=45832385822911)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
   - [2X](https://dustin-lynch.merchmadeeasy.com/products/north-american-tour-tee?variant=45832385855679)
     Availability: Available
-    Price: $20.26 USD
+    Price: $35.00 USD
+- [Dustin Lynch Clean Slate - CD (SIGNED)](https://dustin-lynch.merchmadeeasy.com/products/clean-slate-cd-signed): SIGNED copy Dustin Lynch's upcoming album Clean Slate on CD.
+  Updated: 2026-12-30T03:04:59Z
+  Vendor: Dustin Lynch
+  Product Type: Music CDs
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0588/6004/4479/files/DLCLEANSLATECDSIGNED_a0d0abfc-e020-446b-902f-bdf7fb465175.png?v=1788302683
+  Price: $19.98 USD
 - [Live Photo Hoodie](https://dustin-lynch.merchmadeeasy.com/products/live-photo-hoodie): Dustin Lynch Live Photo Hoodie in Vintage Black with front and back print.
   Updated: 2026-12-17T03:10:53Z
   Vendor: Dustin Lynch
@@ -504,28 +511,28 @@
 ## Collections
 
 - [Home page](https://dustin-lynch.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-21T14:12:10Z
+  Updated: 2026-12-29T15:00:12Z
   Total Products: 20
 - [Apparel](https://dustin-lynch.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-21T14:12:10Z
+  Updated: 2026-12-29T15:00:12Z
   Total Products: 44
 - [Accessories](https://dustin-lynch.merchmadeeasy.com/collections/accessories)
   Updated: 2026-12-16T15:47:20Z
   Total Products: 32
 - [](https://dustin-lynch.merchmadeeasy.com/collections/-1)
-  Updated: 2026-12-21T14:12:08Z
+  Updated: 2026-12-29T15:00:10Z
   Total Products: 11
 - [All](https://dustin-lynch.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-23T12:23:55Z
+  Updated: 2026-12-30T12:21:53Z
   Total Products: 90
 - [Featured Merch](https://dustin-lynch.merchmadeeasy.com/collections/featured-merch)
-  Updated: 2026-12-21T14:12:10Z
+  Updated: 2026-12-30T12:21:53Z
   Total Products: 48
 - [Stay Country](https://dustin-lynch.merchmadeeasy.com/collections/stay-country)
   Updated: 2026-12-16T15:47:21Z
   Total Products: 1
 - [Music](https://dustin-lynch.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-23T12:23:55Z
+  Updated: 2026-12-30T12:21:53Z
   Total Products: 10
 - [Hats](https://dustin-lynch.merchmadeeasy.com/collections/hats-1)
   Updated: 2026-12-16T15:47:21Z
@@ -546,34 +553,34 @@
   Updated: 2026-12-16T15:47:21Z
   Total Products: 12
 - [2023 Tour Merch](https://dustin-lynch.merchmadeeasy.com/collections/2023-tour-merch)
-  Updated: 2026-12-21T14:12:05Z
+  Updated: 2026-12-29T15:00:07Z
   Total Products: 3
 - [Killed The Cowboy](https://dustin-lynch.merchmadeeasy.com/collections/killed-the-cowboy)
   Updated: 2026-12-16T15:47:21Z
   Total Products: 6
 - [Killed The Cowboy 2024 Tour](https://dustin-lynch.merchmadeeasy.com/collections/2024-tour-collection)
-  Updated: 2026-12-21T14:12:07Z
+  Updated: 2026-12-29T15:00:09Z
   Total Products: 8
 - [Outerwear](https://dustin-lynch.merchmadeeasy.com/collections/outerwear)
   Updated: 2026-12-16T15:47:21Z
   Total Products: 6
 - [T-Shirts](https://dustin-lynch.merchmadeeasy.com/collections/t-shirts)
-  Updated: 2026-12-21T14:12:10Z
+  Updated: 2026-12-29T15:00:12Z
   Total Products: 29
 - [SIGNED KILLED THE COWBOY](https://dustin-lynch.merchmadeeasy.com/collections/signed-killed-the-cowboy)
   Updated: 2026-12-16T15:47:22Z
   Total Products: 2
 - [Killed The Cowboy](https://dustin-lynch.merchmadeeasy.com/collections/killed-the-cowboy-1)
-  Updated: 2026-12-21T14:12:06Z
+  Updated: 2026-12-29T15:00:08Z
   Total Products: 8
 - [New Arrivals](https://dustin-lynch.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-21T14:12:10Z
+  Updated: 2026-12-29T15:00:12Z
   Total Products: 5
 - [Clean Slate](https://dustin-lynch.merchmadeeasy.com/collections/clean-slate)
-  Updated: 2026-12-16T15:47:22Z
+  Updated: 2026-12-29T15:04:54Z
   Total Products: 2
 - [$20.26 Tees](https://dustin-lynch.merchmadeeasy.com/collections/20-26-tees)
-  Updated: 2026-12-21T14:12:10Z
+  Updated: 2026-12-29T15:00:12Z
   Total Products: 8
 
 ## Store Pages
