@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-09-22T01:46:50Z
 - Contact Email: support@showluservices.com
-- Updated At: 2026-12-23T00:45:32.242Z
+- Updated At: 2026-12-31T00:42:00.274Z
 
 ## Products
 
@@ -804,7 +804,7 @@
     Image: https://cdn.shopify.com/s/files/1/0722/7437/8920/files/anel-demosthene-general-store-hair-care-4x4-lace-closure-wig-14inches-china-180-density-anel-demosthene-30-body-wave-lace-front-wig-180-density-remy-human-hair-36929395032232.jpg?v=1792506445
     Price: $111.25 USD
 - [Straight HD Lace Front Wig | 13x6 Brazilian Human Hair 30-32"](https://showlufashionstore.com/products/straight-lace-front-wigs-hd-lace-wig-13x6-human-hair-wigs-for-black-women-pre-plucked-brazilian-32-30-inch-13x4-lace-frontal-wig): Shop our premium 13x6 HD lace front wig. Featuring pre-plucked Brazilian human hair for a seamless, natural look. Get your perfect bone straight style today!
-  Updated: 2026-11-30T13:49:04Z
+  Updated: 2026-12-25T00:00:25Z
   Vendor: Showlu Fashion Store
   Product Type: Lingerie
   Availability: Available
@@ -1401,7 +1401,7 @@
   Updated: 2026-12-15T03:05:14Z
   Total Products: 90
 - [Photography Accessories](https://showlufashionstore.com/collections/photography-accessories): Discover our curated Photography Accessories collection, selected to bring refined style and thoughtful function to everyday life.Discover finishing touches selected for refined detail, modern versatility, and effortless everyday polish.
-  Updated: 2026-12-22T06:10:07Z
+  Updated: 2026-12-25T06:05:00Z
   Total Products: 32
 - [Gaming Consoles](https://showlufashionstore.com/collections/gaming-consoles): Discover our curated Gaming Consoles collection, selected to bring refined style and thoughtful function to everyday life.Browse sleek, thoughtfully selected essentials that unite contemporary design with useful everyday performance.
   Updated: 2026-10-20T10:21:44Z
@@ -1410,13 +1410,13 @@
   Updated: 2026-12-05T03:20:08Z
   Total Products: 17
 - [Outdoor & Garden](https://showlufashionstore.com/collections/outdoor-garden): Discover our curated Outdoor & Garden collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-22T02:14:29Z
+  Updated: 2026-12-30T05:20:24Z
   Total Products: 99
 - [Men's Jeans](https://showlufashionstore.com/collections/mens-jeans): Discover our curated Men's Jeans collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-11-24T21:03:29Z
   Total Products: 5
 - [Women's Sets](https://showlufashionstore.com/collections/womens-sets): Discover our curated Women's Sets collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T06:30:33Z
+  Updated: 2026-12-25T03:04:45Z
   Total Products: 127
 - [Men's Footwear](https://showlufashionstore.com/collections/mens-footwear): Discover our curated Men's Footwear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-22T18:53:59Z
@@ -1425,7 +1425,7 @@
   Updated: 2026-11-30T14:11:22Z
   Total Products: 6
 - [Car Accessories](https://showlufashionstore.com/collections/car-accessories): Discover our curated Car Accessories collection, selected to bring refined style and thoughtful function to everyday life.Discover finishing touches selected for refined detail, modern versatility, and effortless everyday polish.
-  Updated: 2026-12-21T08:46:23Z
+  Updated: 2026-12-30T05:21:17Z
   Total Products: 158
 - [Wigs & Hairpieces](https://showlufashionstore.com/collections/wigs-hairpieces): Discover our curated Wigs & Hairpieces collection, selected to bring refined style and thoughtful function to everyday life.Explore elevated essentials chosen to complement modern rituals with quality, ease, and a refined finish.
   Updated: 2026-11-30T14:11:26Z
@@ -1434,40 +1434,40 @@
   Updated: 2026-12-10T07:26:21Z
   Total Products: 46
 - [Fashion Accessories](https://showlufashionstore.com/collections/fashion-accessories): Discover our curated Fashion Accessories collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T08:05:48Z
+  Updated: 2026-12-29T05:26:38Z
   Total Products: 207
 - [Women's Activewear](https://showlufashionstore.com/collections/womens-activewear): Discover our curated Women's Activewear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-08T00:02:18Z
   Total Products: 130
 - [Women's Dresses](https://showlufashionstore.com/collections/womens-dresses): Discover our curated Women's Dresses collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T03:04:52Z
+  Updated: 2026-12-30T03:05:35Z
   Total Products: 880
 - [Women's Footwear](https://showlufashionstore.com/collections/womens-footwear): Discover our curated Women's Footwear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-10T03:38:10Z
   Total Products: 172
 - [Men's Suits](https://showlufashionstore.com/collections/mens-suits): Discover our curated Men's Suits collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T03:04:40Z
+  Updated: 2026-12-30T03:06:17Z
   Total Products: 696
 - [Health & Wellness](https://showlufashionstore.com/collections/health-wellness): Discover our curated Health & Wellness collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-23T00:33:07Z
+  Updated: 2026-12-30T09:02:47Z
   Total Products: 125
 - [Arts & Crafts](https://showlufashionstore.com/collections/arts-crafts): Discover our curated Arts & Crafts collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
   Updated: 2026-12-22T15:01:11Z
   Total Products: 24
 - [Hair Accessories](https://showlufashionstore.com/collections/hair-accessories): Discover our curated Hair Accessories collection, selected to bring refined style and thoughtful function to everyday life.Explore elevated essentials chosen to complement modern rituals with quality, ease, and a refined finish.
-  Updated: 2026-12-21T22:35:19Z
+  Updated: 2026-12-29T05:26:38Z
   Total Products: 69
 - [Women's Shapewear](https://showlufashionstore.com/collections/womens-shapewear): Discover our curated Women's Shapewear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-10T03:31:01Z
   Total Products: 43
 - [Home Style & Decor](https://showlufashionstore.com/collections/home-style-decor): Shop Home Style & Decor at Showlu — premium LED lighting, luxury bedding, elegant curtains, wall art & smart home essentials to elevate every room.
-  Updated: 2026-12-23T00:33:07Z
+  Updated: 2026-12-30T07:16:26Z
   Total Products: 422
 - [Outdoor Lighting](https://showlufashionstore.com/collections/outdoor-lighting): Discover our curated Outdoor Lighting collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-22T02:14:29Z
+  Updated: 2026-12-24T06:08:22Z
   Total Products: 36
 - [Outdoor & Camping Gear](https://showlufashionstore.com/collections/outdoor-camping-gear): Discover our curated Outdoor & Camping Gear collection, selected to bring refined style and thoughtful function to everyday life.Find thoughtfully selected essentials designed to support movement, adventure, and a polished active lifestyle.
-  Updated: 2026-12-05T05:23:37Z
+  Updated: 2026-12-25T05:18:18Z
   Total Products: 36
 - [Women's Jumpsuits & Playsuits](https://showlufashionstore.com/collections/womens-jumpsuits-playsuits): Discover our curated Women's Jumpsuits & Playsuits collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-05T03:04:54Z
@@ -1476,19 +1476,19 @@
   Updated: 2026-12-05T05:23:49Z
   Total Products: 4
 - [Kitchen Gadgets & Tools](https://showlufashionstore.com/collections/kitchen-gadgets-tools): Discover our curated Kitchen Gadgets & Tools collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-22T01:51:33Z
+  Updated: 2026-12-30T06:11:59Z
   Total Products: 173
 - [Party Supplies](https://showlufashionstore.com/collections/party-supplies): Discover our curated Party Supplies collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-18T11:00:39Z
+  Updated: 2026-12-28T07:14:32Z
   Total Products: 87
 - [Men's Dress Shirts](https://showlufashionstore.com/collections/mens-dress-shirts): Discover our curated Men's Dress Shirts collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-10T07:27:24Z
   Total Products: 24
 - [Wedding Dresses](https://showlufashionstore.com/collections/wedding-dresses): Discover our curated Wedding Dresses collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T03:04:49Z
+  Updated: 2026-12-30T03:05:50Z
   Total Products: 112
 - [Men's Casual Shirts](https://showlufashionstore.com/collections/mens-casual-shirts): Discover our curated Men's Casual Shirts collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T03:04:17Z
+  Updated: 2026-12-29T03:04:45Z
   Total Products: 118
 - [Hats & Headbands](https://showlufashionstore.com/collections/hats-headbands): Discover our curated Hats & Headbands collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
   Updated: 2026-11-25T18:09:46Z
@@ -1497,13 +1497,13 @@
   Updated: 2026-11-30T13:49:06Z
   Total Products: 19
 - [Men's Outerwear](https://showlufashionstore.com/collections/mens-outerwear): Discover our curated Men's Outerwear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-19T00:34:57Z
+  Updated: 2026-12-29T03:05:06Z
   Total Products: 205
 - [Lunch Boxes](https://showlufashionstore.com/collections/lunch-boxes): Discover our curated Lunch Boxes collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
   Updated: 2026-11-25T18:09:55Z
   Total Products: 43
 - [Wedding & Party Decorations](https://showlufashionstore.com/collections/wedding-party-decorations): Discover our curated Wedding & Party Decorations collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-18T03:05:34Z
+  Updated: 2026-12-29T03:05:47Z
   Total Products: 72
 - [Women's Swimwear](https://showlufashionstore.com/collections/womens-swimwear): Discover our curated Women's Swimwear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-11-25T18:19:26Z
@@ -1515,10 +1515,10 @@
   Updated: 2026-12-18T03:37:25Z
   Total Products: 36
 - [Stationery](https://showlufashionstore.com/collections/stationery): Discover our curated Stationery collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-22T05:21:57Z
+  Updated: 2026-12-30T03:05:12Z
   Total Products: 26
 - [Makeup Tools](https://showlufashionstore.com/collections/makeup-tools): Discover our curated Makeup Tools collection, selected to bring refined style and thoughtful function to everyday life.Explore elevated essentials chosen to complement modern rituals with quality, ease, and a refined finish.
-  Updated: 2026-12-19T10:22:01Z
+  Updated: 2026-12-24T03:04:29Z
   Total Products: 35
 - [Men's Pants](https://showlufashionstore.com/collections/mens-pants): Discover our curated Men's Pants collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-05T03:04:49Z
@@ -1527,17 +1527,17 @@
   Updated: 2026-11-25T18:19:46Z
   Total Products: 9
 - [Beauty Tools](https://showlufashionstore.com/collections/beauty-tools): Shop Beauty Tools at Showlu — makeup brushes, sponges, skincare devices, eyelash tools, and nail accessories for your beauty routine.
-  Updated: 2026-12-22T19:37:19Z
+  Updated: 2026-12-27T05:27:43Z
   Total Products: 25
 - [Men's Fragrances](https://showlufashionstore.com/collections/mens-fragrances): Discover our curated Men's Fragrances collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-17T09:30:05Z
+  Updated: 2026-12-27T03:04:56Z
   Total Products: 90
 - [Women's Fragrances](https://showlufashionstore.com/collections/womens-fragrances): Discover our curated Women's Fragrances collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-06T03:04:37Z
   Total Products: 73
 - [Unisex Fragrances](https://showlufashionstore.com/collections/unisex-fragrances): Discover our curated Unisex Fragrances collection, selected to bring refined style and thoughtful function to everyday life.Explore elevated essentials chosen to complement modern rituals with quality, ease, and a refined finish.
-  Updated: 2026-12-20T03:06:27Z
-  Total Products: 172
+  Updated: 2026-12-27T03:06:46Z
+  Total Products: 171
 - [Men's Grooming](https://showlufashionstore.com/collections/mens-grooming): Discover our curated Men's Grooming collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-20T05:22:59Z
   Total Products: 9
@@ -1548,7 +1548,7 @@
   Updated: 2026-11-25T18:19:35Z
   Total Products: 46
 - [Baby Products](https://showlufashionstore.com/collections/baby-products): Discover our curated Baby Products collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-18T03:05:30Z
+  Updated: 2026-12-24T03:05:58Z
   Total Products: 70
 - [Men's Sleepwear](https://showlufashionstore.com/collections/mens-sleepwear): Discover our curated Men's Sleepwear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-11-25T18:23:54Z
@@ -1575,19 +1575,19 @@
   Updated: 2026-11-25T18:19:59Z
   Total Products: 19
 - [Pet Supplies](https://showlufashionstore.com/collections/pet-supplies): Discover our curated Pet Supplies collection, selected to bring refined style and thoughtful function to everyday life.Explore thoughtfully chosen essentials that pair everyday practicality with comfort and elevated design.
-  Updated: 2026-12-22T15:32:39Z
+  Updated: 2026-12-30T21:21:56Z
   Total Products: 252
 - [Tableware & Linens](https://showlufashionstore.com/collections/tableware-linens): Discover our curated Tableware & Linens collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-15T09:03:45Z
+  Updated: 2026-12-26T05:30:38Z
   Total Products: 40
 - [Lighting](https://showlufashionstore.com/collections/lighting): Discover our curated Lighting collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-22T10:46:51Z
+  Updated: 2026-12-29T08:52:51Z
   Total Products: 124
 - [Bridal Dresses](https://showlufashionstore.com/collections/bridal-dresses): Discover our curated Bridal Dresses collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-18T03:05:34Z
+  Updated: 2026-12-29T03:05:47Z
   Total Products: 48
 - [Gym & Fitness Equipment](https://showlufashionstore.com/collections/gym-fitness-equipment): Shop gym & fitness equipment at Showlu — dumbbells, resistance bands, home gym essentials, cardio gear & recovery tools for every fitness level.
-  Updated: 2026-12-22T11:34:24Z
+  Updated: 2026-12-30T11:11:08Z
   Total Products: 325
 - [Women's Outerwear](https://showlufashionstore.com/collections/womens-outerwear): Discover our curated Women's Outerwear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-04T13:17:40Z
@@ -1599,22 +1599,22 @@
   Updated: 2026-11-25T18:20:01Z
   Total Products: 32
 - [Men's Suits & Blazers](https://showlufashionstore.com/collections/mens-suits-blazers): Discover our curated Men's Suits & Blazers collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T03:04:40Z
+  Updated: 2026-12-30T03:06:17Z
   Total Products: 735
 - [Women's Pants & Jeans](https://showlufashionstore.com/collections/womens-pants-jeans): Discover our curated Women's Pants & Jeans collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-11-25T18:19:52Z
   Total Products: 50
 - [Kitchen Storage & Organization](https://showlufashionstore.com/collections/kitchen-storage-organization): Discover our curated Kitchen Storage & Organization collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-22T05:18:49Z
+  Updated: 2026-12-29T06:10:45Z
   Total Products: 40
 - [Home Appliances](https://showlufashionstore.com/collections/home-appliances): Discover our curated Home Appliances collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-22T08:13:51Z
+  Updated: 2026-12-29T04:25:34Z
   Total Products: 36
 - [Toys & Games](https://showlufashionstore.com/collections/toys-games): Discover our curated Toys & Games collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
   Updated: 2026-12-04T20:55:40Z
   Total Products: 22
 - [Beauty & Personal Care](https://showlufashionstore.com/collections/beauty-personal-care): Discover our curated Beauty & Personal Care collection, selected to bring refined style and thoughtful function to everyday life.Explore elevated essentials chosen to complement modern rituals with quality, ease, and a refined finish.
-  Updated: 2026-12-21T22:35:19Z
+  Updated: 2026-12-30T09:02:47Z
   Total Products: 69
 - [Audio Equipment](https://showlufashionstore.com/collections/audio-equipment): Discover our curated Audio Equipment collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-11-25T18:09:54Z
@@ -1623,7 +1623,7 @@
   Updated: 2026-12-16T09:11:48Z
   Total Products: 46
 - [Men's Underwear](https://showlufashionstore.com/collections/mens-underwear): Discover our curated Men's Underwear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-21T09:09:29Z
+  Updated: 2026-12-29T05:21:37Z
   Total Products: 54
 - [Furniture](https://showlufashionstore.com/collections/furniture): Discover our curated Furniture collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
   Updated: 2026-11-24T21:03:24Z
@@ -1635,13 +1635,13 @@
   Updated: 2026-11-25T18:19:55Z
   Total Products: 27
 - [Men's Accessories](https://showlufashionstore.com/collections/mens-accessories): Discover our curated Men's Accessories collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T07:29:03Z
+  Updated: 2026-12-30T06:12:59Z
   Total Products: 108
 - [Men's Formal Wear](https://showlufashionstore.com/collections/mens-formal-wear): Discover our curated Men's Formal Wear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T03:04:40Z
+  Updated: 2026-12-29T03:05:06Z
   Total Products: 130
 - [Kitchen Appliances](https://showlufashionstore.com/collections/kitchen-appliances): Discover our curated Kitchen Appliances collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-18T05:29:53Z
+  Updated: 2026-12-27T07:40:55Z
   Total Products: 19
 - [Lunch Bags & Boxes](https://showlufashionstore.com/collections/lunch-bags-boxes): Discover our curated Lunch Bags & Boxes collection, selected to bring refined style and thoughtful function to everyday life.Discover finishing touches selected for refined detail, modern versatility, and effortless everyday polish.
   Updated: 2026-11-24T20:40:26Z
@@ -1653,13 +1653,13 @@
   Updated: 2026-12-05T05:23:36Z
   Total Products: 42
 - [Hair Care](https://showlufashionstore.com/collections/hair-care): Shop Hair Care at Showlu — shampoos, conditioners, hair masks, styling products, and oils for healthy, beautiful hair.
-  Updated: 2026-12-22T07:05:30Z
+  Updated: 2026-12-30T21:21:56Z
   Total Products: 230
 - [Home Electronics](https://showlufashionstore.com/collections/home-electronics): Discover our curated Home Electronics collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
   Updated: 2026-11-25T18:24:05Z
   Total Products: 14
 - [Women's Accessories](https://showlufashionstore.com/collections/womens-accessories): Discover our curated Women's Accessories collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-20T05:24:07Z
+  Updated: 2026-12-29T05:26:38Z
   Total Products: 182
 - [Handbags & Bags](https://showlufashionstore.com/collections/handbags-bags): Discover our curated Handbags & Bags collection, selected to bring refined style and thoughtful function to everyday life.Discover finishing touches selected for refined detail, modern versatility, and effortless everyday polish.
   Updated: 2026-11-24T20:40:25Z
@@ -1668,10 +1668,10 @@
   Updated: 2026-11-24T20:40:37Z
   Total Products: 11
 - [Tools & Hardware](https://showlufashionstore.com/collections/tools-hardware): Discover our curated Tools & Hardware collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-18T06:21:58Z
+  Updated: 2026-12-29T06:11:26Z
   Total Products: 16
 - [Bathroom Accessories](https://showlufashionstore.com/collections/bathroom-accessories): Discover our curated Bathroom Accessories collection, selected to bring refined style and thoughtful function to everyday life.Explore elevated essentials chosen to complement modern rituals with quality, ease, and a refined finish.
-  Updated: 2026-12-21T01:09:28Z
+  Updated: 2026-12-25T02:22:28Z
   Total Products: 16
 - [Oral Care](https://showlufashionstore.com/collections/oral-care): Discover our curated Oral Care collection, selected to bring refined style and thoughtful function to everyday life.Explore elevated essentials chosen to complement modern rituals with quality, ease, and a refined finish.
   Updated: 2026-10-20T10:23:34Z
@@ -1680,7 +1680,7 @@
   Updated: 2026-11-25T18:10:09Z
   Total Products: 11
 - [Backpacks](https://showlufashionstore.com/collections/backpacks): Discover our curated Backpacks collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-22T23:02:08Z
+  Updated: 2026-12-29T04:27:04Z
   Total Products: 29
 - [Storage Solutions](https://showlufashionstore.com/collections/storage-solutions): Discover our curated Storage Solutions collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
   Updated: 2026-11-25T18:09:54Z
@@ -1698,7 +1698,7 @@
   Updated: 2026-11-24T20:40:07Z
   Total Products: 14
 - [Bedding & Pillows](https://showlufashionstore.com/collections/bedding-pillows): Discover our curated Bedding & Pillows collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-18T03:05:04Z
+  Updated: 2026-12-30T03:04:39Z
   Total Products: 23
 - [Men's Formal Shoes](https://showlufashionstore.com/collections/mens-formal-shoes): Discover our curated Men's Formal Shoes collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-22T18:53:59Z
@@ -1707,10 +1707,10 @@
   Updated: 2026-12-06T03:04:54Z
   Total Products: 59
 - [Home Decor & Lighting](https://showlufashionstore.com/collections/home-decor-lighting): Discover our curated Home Decor & Lighting collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-21T05:56:38Z
+  Updated: 2026-12-23T03:04:53Z
   Total Products: 25
 - [Home & Decor](https://showlufashionstore.com/collections/home-decor): Discover our curated Home & Decor collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-22T15:31:09Z
+  Updated: 2026-12-29T05:22:40Z
   Total Products: 202
 - [Women's Lingerie & Nightwear](https://showlufashionstore.com/collections/womens-lingerie-nightwear): Discover our curated Women's Lingerie & Nightwear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-05T05:23:57Z
@@ -1734,25 +1734,25 @@
   Updated: 2026-11-25T18:19:35Z
   Total Products: 90
 - [Automotive Accessories](https://showlufashionstore.com/collections/automotive-accessories): Discover our curated Automotive Accessories collection, selected to bring refined style and thoughtful function to everyday life.Discover finishing touches selected for refined detail, modern versatility, and effortless everyday polish.
-  Updated: 2026-12-12T05:17:37Z
+  Updated: 2026-12-24T05:21:37Z
   Total Products: 22
 - [Home Cleaning Supplies](https://showlufashionstore.com/collections/home-cleaning-supplies): Discover our curated Home Cleaning Supplies collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
   Updated: 2026-12-05T06:14:02Z
   Total Products: 13
 - [Outdoor Equipment](https://showlufashionstore.com/collections/outdoor-equipment): Discover our curated Outdoor Equipment collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-15T05:22:52Z
+  Updated: 2026-12-25T05:18:17Z
   Total Products: 5
 - [Men's Traditional Wear](https://showlufashionstore.com/collections/mens-traditional-wear): Discover our curated Men's Traditional Wear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-06T03:05:08Z
   Total Products: 6
 - [Pet Accessories](https://showlufashionstore.com/collections/pet-accessories): Discover our curated Pet Accessories collection, selected to bring refined style and thoughtful function to everyday life.Discover finishing touches selected for refined detail, modern versatility, and effortless everyday polish.
-  Updated: 2026-12-22T15:32:39Z
+  Updated: 2026-12-30T21:21:56Z
   Total Products: 226
 - [Christian Stationery](https://showlufashionstore.com/collections/christian-stationery): Discover our curated Christian Stationery collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
   Updated: 2026-12-22T05:21:57Z
   Total Products: 13
 - [Bath & Body](https://showlufashionstore.com/collections/bath-and-body): Shop Bath & Body at Showlu — body wash, soaps, lotions, bath bombs, and scrubs for a luxurious self-care routine.
-  Updated: 2026-12-19T05:26:45Z
+  Updated: 2026-12-29T03:04:47Z
   Total Products: 31
 - [Massage Devices](https://showlufashionstore.com/collections/massage-devices): Discover our curated Massage Devices collection, selected to bring refined style and thoughtful function to everyday life.Browse sleek, thoughtfully selected essentials that unite contemporary design with useful everyday performance.
   Updated: 2026-10-20T10:22:53Z
@@ -1767,19 +1767,19 @@
   Updated: 2026-12-09T16:34:07Z
   Total Products: 5
 - [Clothing Care](https://showlufashionstore.com/collections/clothing-care): Discover our curated Clothing Care collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T05:18:49Z
+  Updated: 2026-12-29T05:26:08Z
   Total Products: 10
 - [Smart Lighting](https://showlufashionstore.com/collections/smart-lighting): Discover our curated Smart Lighting collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-20T12:20:08Z
+  Updated: 2026-12-27T05:27:13Z
   Total Products: 8
 - [Heating & Cooling](https://showlufashionstore.com/collections/heating-cooling): Discover our curated Heating & Cooling collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-22T05:21:08Z
+  Updated: 2026-12-27T05:24:51Z
   Total Products: 15
 - [Lighting Solutions](https://showlufashionstore.com/collections/lighting-solutions): Discover our curated Lighting Solutions collection, selected to bring refined style and thoughtful function to everyday life.Explore considered pieces that bring comfort, character, and understated sophistication to your space.
-  Updated: 2026-12-22T05:18:46Z
+  Updated: 2026-12-30T05:21:17Z
   Total Products: 22
 - [Blenders & Juicers](https://showlufashionstore.com/collections/blenders-juicers): Discover our curated Blenders & Juicers collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-18T05:29:57Z
+  Updated: 2026-12-24T05:21:27Z
   Total Products: 8
 - [Women's Watches](https://showlufashionstore.com/collections/womens-watches): Discover our curated Women's Watches collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-05T05:23:49Z
@@ -1788,22 +1788,22 @@
   Updated: 2026-10-20T10:20:59Z
   Total Products: 1
 - [Newest Products](https://showlufashionstore.com/collections/newest-products): Discover our curated Newest Products collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-18T10:14:05Z
-  Total Products: 4
+  Updated: 2026-12-29T07:12:11Z
+  Total Products: 3
 - [Girls Accessories](https://showlufashionstore.com/collections/girls-accessories): Discover our curated Girls Accessories collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-11-24T20:40:07Z
   Total Products: 5
 - [Girls Clothing](https://showlufashionstore.com/collections/girls-clothing): Discover our curated Girls Clothing collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T06:30:33Z
+  Updated: 2026-12-25T03:04:45Z
   Total Products: 13
 - [Girls Costumes](https://showlufashionstore.com/collections/girls-costumes): Discover our curated Girls Costumes collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-12-04T21:01:57Z
   Total Products: 15
 - [Girls Dresses](https://showlufashionstore.com/collections/girls-dresses): Discover our curated Girls Dresses collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-22T03:04:52Z
+  Updated: 2026-12-30T03:05:50Z
   Total Products: 125
 - [Girls Formal Wear](https://showlufashionstore.com/collections/girls-formal-wear): Discover our curated Girls Formal Wear collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
-  Updated: 2026-12-21T00:23:39Z
+  Updated: 2026-12-24T03:06:24Z
   Total Products: 13
 - [Girls Shoes](https://showlufashionstore.com/collections/girls-shoes): Discover our curated Girls Shoes collection, selected to bring refined style and thoughtful function to everyday life.From polished staples to statement-ready pieces, each selection is chosen for versatile styling and lasting appeal.
   Updated: 2026-11-25T18:20:04Z
@@ -1833,13 +1833,13 @@
   Updated: 2026-11-25T18:20:04Z
   Total Products: 131
 - [Phone Cases & Mobile Accessories](https://showlufashionstore.com/collections/phone-cases-mobile-accessories): Discover our curated Phone Cases & Mobile Accessories collection, selected to bring refined style and thoughtful function to everyday life.Discover finishing touches selected for refined detail, modern versatility, and effortless everyday polish.
-  Updated: 2026-12-17T22:58:45Z
+  Updated: 2026-12-27T05:25:05Z
   Total Products: 34
 - [Rings](https://showlufashionstore.com/collections/rings): Discover our curated Rings collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-22T15:31:08Z
+  Updated: 2026-12-29T05:21:50Z
   Total Products: 101
 - [Necklaces & Pendants](https://showlufashionstore.com/collections/necklaces-pendants): Discover our curated Necklaces & Pendants collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-22T08:05:48Z
+  Updated: 2026-12-30T05:19:57Z
   Total Products: 84
 - [Bracelets](https://showlufashionstore.com/collections/bracelets): Discover our curated Bracelets collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
   Updated: 2026-12-22T09:00:15Z
@@ -1860,7 +1860,7 @@
   Updated: 2026-12-20T19:18:58Z
   Total Products: 41
 - [Spring](https://showlufashionstore.com/collections/spring): Discover our curated Spring collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-21T21:13:00Z
+  Updated: 2026-12-30T03:05:34Z
   Total Products: 331
 - [Easter](https://showlufashionstore.com/collections/easter): Discover our curated Easter collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
   Updated: 2026-12-11T05:13:29Z
@@ -1869,35 +1869,35 @@
   Updated: 2026-12-11T05:13:29Z
   Total Products: 9
 - [Father's Day](https://showlufashionstore.com/collections/fathers-day): Discover our curated Father's Day collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-20T00:35:51Z
+  Updated: 2026-12-28T03:05:29Z
   Total Products: 12
 - [Summer](https://showlufashionstore.com/collections/summer): Discover our curated Summer collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-22T06:30:33Z
+  Updated: 2026-12-25T03:04:45Z
   Total Products: 532
 - [Back to School](https://showlufashionstore.com/collections/back-to-school): Discover our curated Back to School collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
   Updated: 2026-11-25T18:19:49Z
   Total Products: 16
 - [Halloween](https://showlufashionstore.com/collections/halloween): Discover our curated Halloween collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-20T07:47:52Z
+  Updated: 2026-12-30T03:05:12Z
   Total Products: 43
 - [Black Friday](https://showlufashionstore.com/collections/black-friday): Discover our curated Black Friday collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
   Updated: 2026-11-24T21:03:26Z
   Total Products: 14
 - [Christmas](https://showlufashionstore.com/collections/christmas): Discover our curated Christmas collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-21T05:56:38Z
+  Updated: 2026-12-30T03:05:12Z
   Total Products: 101
 - [New Arrivals](https://showlufashionstore.com/collections/new-arrivals): Discover our curated New Arrivals collection, selected to bring refined style and thoughtful function to everyday life.Explore distinctive finds chosen for quality, versatility, and an elevated approach to everyday living.
-  Updated: 2026-12-23T00:33:41Z
-  Total Products: 7746
+  Updated: 2026-12-30T21:22:29Z
+  Total Products: 7820
 - [GMC  Products](https://showlufashionstore.com/collections/gmc--feed-2026): Shop curated GMC- women's and men's fashion, home goods, pet supplies, kitchen tools, and fitness products at Showlu Fashion Store.
-  Updated: 2026-12-22T18:53:59Z
+  Updated: 2026-12-30T08:07:25Z
   Total Products: 3933
 - [New & Trending](https://showlufashionstore.com/collections/new-and-trending): Shop the newest and most trending products at Showlu Fashion Store. Fresh styles added regularly across fashion, accessories, and more.
   Updated: 2026-10-20T10:23:29Z
   Total Products: 0
 - [Low Stock Collection](https://showlufashionstore.com/collections/low-stock-collection): Browse our low stock fashion items before they  out. Limited quantities available at Showlu Fashion Store.
-  Updated: 2026-12-23T00:33:07Z
-  Total Products: 555
+  Updated: 2026-12-30T21:21:56Z
+  Total Products: 581
 - [Boys Suits & Blazers](https://showlufashionstore.com/collections/boys-suits-blazers): Shop boys suits and blazers for weddings, parties, and everyday wear. Great styles and sizes for toddlers to teens.
   Updated: 2026-11-24T21:03:42Z
   Total Products: 37
@@ -1908,58 +1908,58 @@
   Updated: 2026-12-11T06:41:31Z
   Total Products: 20
 - [African Men & Pastor Dress](https://showlufashionstore.com/collections/african-men-pastor-dress): Shop African men's fashion and pastor dress wear. Dashikis, African print suits, clergy robes, and formal attire blending culture and elegance.
-  Updated: 2026-12-21T15:31:04Z
+  Updated: 2026-12-30T07:32:51Z
   Total Products: 98
 - [Women's Fashions](https://showlufashionstore.com/collections/womens-fashions): Shop women's fashion at Showlu Fashion Store. Discover dresses, tops, bottoms, activewear, handbags, jewelry and more.
-  Updated: 2026-12-23T00:33:07Z
+  Updated: 2026-12-30T07:16:26Z
   Total Products: 898
 - [Men's Fashions](https://showlufashionstore.com/collections/mens-fashions): Shop men's fashion at Showlu — tops, bottoms, suits, activewear, shoes & more. Fresh styles for every occasion.
-  Updated: 2026-12-22T18:53:59Z
+  Updated: 2026-12-30T06:12:59Z
   Total Products: 1430
 - [Children's Fashions](https://showlufashionstore.com/collections/childrens-fashions): Shop kids' fashion at Showlu — dresses, suits, shoes & more for girls, boys & babies. Cute styles for every occasion.
-  Updated: 2026-12-22T03:07:18Z
-  Total Products: 192
+  Updated: 2026-12-30T03:05:50Z
+  Total Products: 193
 - [Home & Living](https://showlufashionstore.com/collections/home-and-living): Shop home décor, bedding, kitchen essentials & more at Showlu. Stylish home & living products to elevate every room.
-  Updated: 2026-12-23T00:33:07Z
+  Updated: 2026-12-30T07:16:26Z
   Total Products: 716
 - [Accessories](https://showlufashionstore.com/collections/accessories): Shop fashion accessories at Showlu — handbags, jewelry, belts, hats, sunglasses & more. Complete your look today.
   Updated: 2026-09-18T17:07:41Z
   Total Products: 0
 - [Health & Wellness](https://showlufashionstore.com/collections/health-and-wellness): Shop health & wellness at Showlu — fitness gear, personal care, beauty essentials & more. Feel your best every day.
-  Updated: 2026-12-23T00:33:07Z
+  Updated: 2026-12-30T11:11:08Z
   Total Products: 433
 - [Pets](https://showlufashionstore.com/collections/pets): Shop pet supplies at Showlu — food, toys, grooming, accessories & more for dogs, cats, birds and beyond.
-  Updated: 2026-12-22T15:32:39Z
+  Updated: 2026-12-30T21:21:56Z
   Total Products: 271
 - [Religious & Spiritual](https://showlufashionstore.com/collections/religious-and-spiritual): Shop religious & spiritual products at Showlu — faith-inspired jewelry, décor, gifts & symbols for all traditions.
-  Updated: 2026-12-22T15:31:50Z
-  Total Products: 69
+  Updated: 2026-12-29T06:48:59Z
+  Total Products: 68
 - [Electronics & Gadgets Discovery](https://showlufashionstore.com/collections/electronics-gadgets-discovery): Shop Electronics & Gadgets Discovery at Showlu — smart home devices, wireless accessories, wearables, audio gear & charging solutions for modern living.
-  Updated: 2026-12-22T11:34:24Z
+  Updated: 2026-12-30T05:21:17Z
   Total Products: 270
 - [Beauty & Health](https://showlufashionstore.com/collections/beauty-and-health): Shop beauty & health at Showlu — skincare, haircare, makeup, personal care & wellness products. Look & feel your best.
-  Updated: 2026-12-22T19:37:19Z
+  Updated: 2026-12-30T21:21:56Z
   Total Products: 679
 - [Jewelry Discovery](https://showlufashionstore.com/collections/jewelry-discovery): Explore Jewelry Discovery at Showlu — shop necklaces, bracelets, rings, earrings, watches & spiritual jewelry. Find your perfect piece for every style.
-  Updated: 2026-12-22T15:31:08Z
+  Updated: 2026-12-30T05:19:57Z
   Total Products: 268
 - [Meta Hero Collection](https://showlufashionstore.com/collections/meta-hero-collection): Shop our curated Meta Hero collection — top women's dresses, activewear, jewelry & accessories. Style for every occasion at Showlu Fashion Store.
-  Updated: 2026-12-23T00:33:41Z
-  Total Products: 5350
+  Updated: 2026-12-30T21:22:30Z
+  Total Products: 5400
 - [Fitness & Active Lifestyle](https://showlufashionstore.com/collections/fitness-active-lifestyle): Shop Fitness & Active Lifestyle at Showlu — fitness equipment, activewear, yoga gear, wellness essentials & sports accessories for every fitness level.
-  Updated: 2026-12-22T11:34:24Z
+  Updated: 2026-12-30T11:11:08Z
   Total Products: 351
 - [Beauty & Cosmetics](https://showlufashionstore.com/collections/beauty-cosmetics): Shop Beauty & Cosmetics at Showlu — premium makeup, skincare, and beauty tools for every look and skin type. Free shipping available.
-  Updated: 2026-12-22T06:45:03Z
+  Updated: 2026-12-29T03:04:47Z
   Total Products: 384
 - [Perfumes & Fragrances](https://showlufashionstore.com/collections/perfumes-fragrances): Shop Fragrances at Showlu — women's perfumes, men's colognes, and unisex scents. Find your signature fragrance today.
-  Updated: 2026-12-20T03:06:27Z
+  Updated: 2026-12-27T03:04:56Z
   Total Products: 246
 - [Beauty & Skin Care](https://showlufashionstore.com/collections/beauty-skin-care): Shop Beauty & Skin Care at Showlu — moisturizers, serums, cleansers, and face masks for every skin type. Glow up with premium skincare.
-  Updated: 2026-12-19T09:38:13Z
+  Updated: 2026-12-28T03:06:04Z
   Total Products: 29
 - [Hair Care](https://showlufashionstore.com/collections/hair-care-products): Shop Hair Care at Showlu — shampoos, conditioners, hair masks, styling products, and oils for healthy, beautiful hair.
-  Updated: 2026-12-22T07:05:30Z
+  Updated: 2026-12-30T21:21:56Z
   Total Products: 257
 - [Oral Care](https://showlufashionstore.com/collections/oral-care-products): Shop Oral Care at Showlu — toothbrushes, toothpaste, mouthwash, whitening treatments, and floss for a healthy, bright smile.
   Updated: 2026-11-25T18:24:06Z
@@ -1971,10 +1971,10 @@
   Updated: 2026-12-05T05:23:52Z
   Total Products: 20
 - [Featured Home](https://showlufashionstore.com/collections/featured-home): Shop our rotating selection of featured fashion, accessories, and lifestyle products at Showlu Fashion Store.
-  Updated: 2026-12-21T05:01:01Z
-  Total Products: 95
+  Updated: 2026-12-28T07:14:32Z
+  Total Products: 96
 - [Religious Leaders' Style](https://showlufashionstore.com/collections/religious-leaders-style)
-  Updated: 2026-12-11T06:42:34Z
+  Updated: 2026-12-25T06:45:13Z
   Total Products: 50
 - [Women’s  Picks](https://showlufashionstore.com/collections/women-s--picks): Discover women’s fashion for everyday plans and standout occasions. Explore our curated mix of dresses, blouses, skirts, pants, and tailored suits, alongside African-inspired styles, party looks, and evening dresses.From relaxed daytime outfits to statement-making occasionwear, find inspiration to express your own style at Showlu Fashion Store.
   Updated: 2026-12-21T14:04:25Z
@@ -1989,10 +1989,10 @@
   Updated: 2026-12-16T05:28:46Z
   Total Products: 4
 - [Children’s  Picks](https://showlufashionstore.com/collections/children-s--picks): From special celebrations to everyday adventures, discover children’s fashion for memorable moments and daily outings. Explore flower girl dresses, boys’ formal suits, birthday party looks, cotton tracksuits, fleece vests and plaid shirts.Our  picks bring together occasionwear and everyday outfits for boys and girls, with the Stephanie Lace Flower Girl Dress leading the collection.
-  Updated: 2026-12-15T03:05:09Z
+  Updated: 2026-12-24T03:06:03Z
   Total Products: 12
 - [Special Occasion Favorites](https://showlufashionstore.com/collections/special-occasion-favorites)
-  Updated: 2026-12-15T03:05:09Z
+  Updated: 2026-12-24T03:06:03Z
   Total Products: 2
 - [Birthday & Celebration Looks](https://showlufashionstore.com/collections/birthday-celebration-looks)
   Updated: 2026-12-19T06:25:23Z
@@ -2004,25 +2004,25 @@
   Updated: 2026-11-22T08:29:28Z
   Total Products: 3
 - [Faith & Inspiration](https://showlufashionstore.com/collections/faith-inspiration): Discover reminders of faith for the moments that shape your day. Explore cross jewelry, pocket crosses, and meaningful home accents for reflection, encouragement, and thoughtful giving.
-  Updated: 2026-12-20T03:08:13Z
+  Updated: 2026-12-23T03:05:55Z
   Total Products: 11
 - [African Heritage & Culture](https://showlufashionstore.com/collections/african-heritage-culture): Explore African-inspired prints, coordinated occasionwear, and expressive finishing touches for celebrations, family gatherings, and personal style. Find looks that help you show up with confidence and connection.
-  Updated: 2026-12-14T15:56:06Z
+  Updated: 2026-12-29T04:16:21Z
   Total Products: 10
 - [Family & Love](https://showlufashionstore.com/collections/family-love): Celebrate connection through personal keepsakes, coordinated looks, and thoughtful pieces for shared moments. Discover ways to honor your partner, your family, and the memories you want to keep close.
-  Updated: 2026-12-22T12:12:29Z
+  Updated: 2026-12-24T03:06:03Z
   Total Products: 10
 - [Gifts They'll Remember](https://showlufashionstore.com/collections/gifts-theyll-remember): Find a thoughtful way to say “I love you,” “thank you,” or “I’m thinking of you.” Explore personalized jewelry, photo keepsakes, faith-inspired gifts, and presentation pieces chosen around the person and the moment.
   Updated: 2026-12-22T12:12:29Z
   Total Products: 10
 - [Church & Celebration](https://showlufashionstore.com/collections/church-celebration): Discover occasionwear and finishing touches for church gatherings, weddings, family celebrations, and milestone days. Bring together  and children’s looks with jewelry and accessories that complete the moment.
-  Updated: 2026-12-15T03:05:09Z
+  Updated: 2026-12-29T04:16:21Z
   Total Products: 11
 - [Meaningful Jewelry](https://showlufashionstore.com/collections/meaningful-jewelry): Discover jewelry that connects personal style with personal meaning. Explore names, cherished photographs, faith symbols, and occasion pieces that help you express what you believe and who you hold close.
   Updated: 2026-12-20T19:18:58Z
   Total Products: 11
 - [Home With Meaning](https://showlufashionstore.com/collections/home-with-meaning): Create a home that reflects your story through faith-centered wall art, welcoming accents, and pieces for gathering. Discover thoughtful details for familiar spaces, new beginnings, and meaningful gifts for the home.
-  Updated: 2026-12-22T15:31:09Z
+  Updated: 2026-12-28T07:14:32Z
   Total Products: 10
 - [Men's  Picks](https://showlufashionstore.com/collections/mens--picks): Dress with purpose for the moments that matter. Explore Showlu’s curated men’s edit, from occasion-ready suits and statement blazers to African heritage-inspired outfits, coordinated sets, smart shirts, denim, and seasonal layers.Find your look for church, Sunday gatherings, weddings, celebrations, and polished everyday dressing. Check each product’s size guide and selected color for the right fit.
   Updated: 2026-12-11T07:03:53Z
@@ -2034,10 +2034,10 @@
   Updated: 2026-12-21T21:01:07Z
   Total Products: 10
 - [Shop What Matters](https://showlufashionstore.com/collections/shop-what-matters): Discover meaningful gifts and everyday treasures that celebrate faith, family, culture, personal identity, and life's special moments. Explore jewelry, personalized keepsakes, inspiring home décor, and thoughtful finds from our seven values-led collections.
-  Updated: 2026-12-22T15:31:09Z
+  Updated: 2026-12-29T04:16:21Z
   Total Products: 45
 - [Shop What Matters Featured](https://showlufashionstore.com/collections/shop-what-matters-featured)
-  Updated: 2026-12-22T12:12:29Z
+  Updated: 2026-12-29T04:16:21Z
   Total Products: 4
 
 ## Store Pages
@@ -2104,7 +2104,7 @@
 ## Policies
 
 - [Privacy Policy](https://showlufashionstore.com/policies/privacy-policy)
-  Updated: 2026-12-15T17:43:50Z
+  Updated: 2026-12-28T17:20:08Z
 - [Shipping Policy](https://showlufashionstore.com/policies/shipping-policy)
   Updated: 2026-07-04T17:51:48Z
 - [Refund Policy](https://showlufashionstore.com/policies/refund-policy)
