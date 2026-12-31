@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2022-09-27T20:59:19Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-23T01:35:39.930Z
+- Updated At: 2026-12-31T01:13:32.852Z
 
 ## Products
 
@@ -593,8 +593,8 @@ your agent can transact everywhere.
   Updated: 2026-12-18T12:08:27Z
   Total Products: 18
 - [All](https://fortunefeimster.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-21T18:28:05Z
-  Total Products: 40
+  Updated: 2026-12-30T21:42:06Z
+  Total Products: 41
 - [Vintage Merch](https://fortunefeimster.merchmadeeasy.com/collections/old-merch)
   Updated: 2026-12-16T15:46:55Z
   Total Products: 8
@@ -617,8 +617,8 @@ your agent can transact everywhere.
   Updated: 2026-12-16T15:46:55Z
   Total Products: 6
 - [$10](https://fortunefeimster.merchmadeeasy.com/collections/10)
-  Updated: 2026-12-16T15:46:56Z
-  Total Products: 3
+  Updated: 2026-12-30T21:42:06Z
+  Total Products: 4
 - [Crushing It Collection](https://fortunefeimster.merchmadeeasy.com/collections/crushing-it-collection)
   Updated: 2026-12-16T15:46:56Z
   Total Products: 5
@@ -629,17 +629,17 @@ your agent can transact everywhere.
   Updated: 2026-12-21T18:27:27Z
   Total Products: 9
 - [New Arrivals](https://fortunefeimster.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-21T18:28:06Z
-  Total Products: 40
+  Updated: 2026-12-30T21:42:06Z
+  Total Products: 41
 - [Best Sellers](https://fortunefeimster.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-12-21T18:28:06Z
-  Total Products: 40
+  Updated: 2026-12-30T21:42:06Z
+  Total Products: 41
 - [$5 Treats](https://fortunefeimster.merchmadeeasy.com/collections/5-bin)
-  Updated: 2026-12-16T15:46:56Z
-  Total Products: 3
+  Updated: 2026-12-30T21:42:06Z
+  Total Products: 4
 - [EG All Products - DO NOT EDIT](https://fortunefeimster.merchmadeeasy.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-21T18:28:06Z
-  Total Products: 40
+  Updated: 2026-12-30T21:42:06Z
+  Total Products: 41
 
 ## Store Pages
 
