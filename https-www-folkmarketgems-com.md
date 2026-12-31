@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2023-12-09T13:41:33Z
 - Contact Email: info@folkmarketgems.com
-- Updated At: 2026-12-23T01:18:22.629Z
+- Updated At: 2026-12-31T01:05:25.026Z
 
 ## Products
 
@@ -35,14 +35,14 @@
     Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/2BDF86B2-B394-4269-AD3C-24032F88AB6A.jpg?v=1734723742
     Price: $550.00 USD
 - [4mm Round Brilliant Rainbow Sapphires - Loose Gemstones](https://www.folkmarketgems.com/products/4mm-round-brilliant-rainbow-sapphires): Discover our 4mm Round Brilliant Rainbow Sapphires. These loose gemstones are perfect for creating stunning jewelry pieces. Shop now for high-quality sapphires.
-  Updated: 2026-12-03T01:17:30Z
+  Updated: 2026-12-24T16:09:23Z
   Vendor: Folkmarketgems
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/3mm.png?v=1734723740
   Price: $1,400.00 USD
 - [Rutile Quartz Crystals - High-Quality Mineral Specimens](https://www.folkmarketgems.com/products/golden-rutile-quartz-for-lapidary): Explore our collection of Rutile Quartz Crystals. High-quality mineral specimens with excellent crystallization. Perfect for collectors and enthusiasts.
-  Updated: 2026-10-06T12:57:35Z
+  Updated: 2026-12-23T16:08:54Z
   Vendor: Folkmarketgems
   Product Type: Faceting Rough
   Availability: Available
@@ -91,14 +91,14 @@
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/faden-quartz43.jpg?v=1750629100
   Price: $250.00 USD
 - [400 grams Double Terminated Quartz Crystal (Herkimer Diamond like)](https://www.folkmarketgems.com/products/400gram-double-terminated-quartz-crystal-herkimer-like): This is a very nice parcel of Double Terminated Quartz Crystal. They have nice clarity, stunning brilliance, and shapes. They are of very very good quality quartz crystals. Details of Deals Stone: Raw Herkimer Diamond-like Quartz Crystals Total Weight: 400 grams Average Sizes of Pieces: 1 carat to 6.20carat per piece Transparency: Good Transparency : No Origin: Baluchistan, Pakistan Some pieces have black carbon inclusions and mud inclusions which are making the stones very lovely. The stones are from the Baluchistan area. Baluchistan is oil-rich region of Pakistan. It has many other minerals like Brucite, Uranium, gold, copper, coal, and many others.
-  Updated: 2026-10-06T12:57:59Z
+  Updated: 2026-12-28T15:13:58Z
   Vendor: Rough Crystals
   Product Type: Double terminated Quartz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/dq.jpg?v=1734723766
   Price: $750.00 USD
 - [1000 Grams Natural Terminated Rough Quartz Crystals](https://www.folkmarketgems.com/products/1kg-natural-terminated-rough-quartz-crystals): Take advantage to acquire a bulk  of 1000 grams of terminated rough Quartz Crystal in a wholesale price. These raw quartz crystals have a natural shape with either double-sided termination or single-sided termination. It means that termination will be on both sides or on one side. These crystals are based on natural clarity and natural distinct shapes. Sizes: 10mm to 1.5 inchesOrigin: Baluchistan, PakistanSizes: 10mm to 1.5 inchesOrigin: Baluchistan, Pakistan Watch about our Quartz Stock
-  Updated: 2026-10-06T12:59:30Z
+  Updated: 2026-12-23T16:08:58Z
   Vendor: Rough Crystals
   Product Type: Quartz
   Availability: Available
@@ -168,7 +168,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/01_2.jpg?v=1734723788
   Price: $200.00 USD
 - [1Kg Black Tourmaline Tumbles Gemstones](https://www.folkmarketgems.com/products/1kg-black-tourmaline-tumbles): 1 Killo gram package of natural black tourmaline tumbled stones. The tumbles are 1 gram to 5 gram plus. STONE NAME Tourmaline STONE TYPE cut Brilliance Excellent luster DIMENSION 1 to 5 grams TOTAL WEIGHT 1000 grams TOTAL PIECES lumsp sizes CLARITY Transparent  No COLOR Black SHAPE Oval, Pear, Round ORIGIN OF STONE Skardu, Pakistan OTHER INFO Stones are excellent and perfect for making jewelry and jewelry designers.
-  Updated: 2026-11-04T10:01:54Z
+  Updated: 2026-12-23T16:08:59Z
   Vendor: Cabochons Tumbles
   Product Type: Tourmaline
   Availability: Available
@@ -254,7 +254,7 @@
     Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/50_1__4_1.jpg?v=1734723809
     Price: $80.00 USD
 - [Black Tourmaline Crystal Pendants Deals | Silver Sterling 925](https://www.folkmarketgems.com/products/black-tourmaline-crystal-silver-pendant): A randomly selected one piece of black tourmaline crystal silver sterling pendant will be included in this parcel. Total Pieces: 1 to 20 pieces dealStone: Black TourmalineMetal: Silver Sterling 925 Dimension: Average size will be between 15 to 40mmShape: Raw CrystalColors: BlackCut: Slightly PolishedComment: No 
-  Updated: 2026-11-04T10:02:30Z
+  Updated: 2026-12-23T16:09:06Z
   Vendor: Crystal Pendants
   Product Type: Tourmaline
   Availability: Available
@@ -294,7 +294,7 @@
     Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/chrome_tourm3.jpg?v=1748684220
     Price: $335.00 USD
 - [90 carats Loose  Brown Oval Topaz Gemstones Wholesale Price](https://www.folkmarketgems.com/products/topaz-gemstones-for-): This is a very nice parcel of natural topaz gemstones. Topaz has a brownish brilliant color. They are big sizes. Excellent cutting. Total Weight: 90caratsTotal Quantity: 15 to 18 pieces Dimension: 2 to to 10.35 caratsShape: round, oval, Emerald cut, Colors: Brown. Orangish BrownCut: Brilliant Clarity: VVS to VSOrigin: PakistanTreatment: Heated
-  Updated: 2026-10-06T12:57:41Z
+  Updated: 2026-12-28T15:14:56Z
   Vendor: Folkmarketgems
   Product Type: Loose Gemstones
   Availability: Available
@@ -350,7 +350,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/opal6.jpg?v=1734723851
   Price: $1,300.00 USD
 - [Ethiopian Opal Cabochons 50 ct Loose Stones Bulk | Fire Opals](https://www.folkmarketgems.com/products/50ct-opals): Grab a parcel of 50 carats Ethiopian Opals Cabochons in Bulk. The stones have excellent play of colors sparkling under lights. The  is of 50 carats loose opal cabochons in bulk with wholesale price. Enjoy Free Shipping in Bulk Purchase Total Weight: 50carats Dimension: 2ct to 5ct mixed sizes Shape: Oval, pear, square mixed shape parcel Colors: white, yellowish shade mixed Cut: Excellent Clarity: VVS to VS Origin: Ethiopian : No Usage of Opals: Make jewelry out of Opals such as earrings, rings, necklace, bracelet, Pendnats. Opals have always majestic and secret beauty. It always have been favourite. This Ethiopian opals have stunning play of colours and fire . They are white and yellowish shade when lot of fires. A perfect parcel for resellers or jewelry designers.
-  Updated: 2026-10-06T12:59:20Z
+  Updated: 2026-12-23T16:09:01Z
   Vendor: Folkmarketgems
   Product Type: Loose Gemstones
   Availability: Available
@@ -364,7 +364,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/ts.jpg?v=1734723859
   Price: $1,000.00 USD
 - [10 ct 2mm Red Sapphires Round Brilliant Diamond Cut](https://www.folkmarketgems.com/products/10ct-2mm-red-sapphire-round-brilliant-diamond-cut): This is a parcel of 10 carats round brilliant reddish-orange sapphires for jewelry setting. They have excellent brilliance and colors. 10carats Reddish Orange Sapphires Cutting is round brilliant Diamond Cut Sizes: 2mm in calibration Clarity is excellent : Beryllium Heated Perfect red sapphires for jewelry settings. They are excellent in clarity, color, and brilliance. They are from 1 to 2.5mm in size.
-  Updated: 2026-10-06T12:57:13Z
+  Updated: 2026-12-23T07:32:13Z
   Vendor: Folkmarketgems
   Product Type: Loose Gemstones
   Availability: Available
@@ -391,14 +391,14 @@
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/opl7.jpg?v=1734723867
   Price: $3,000.00 USD
 - [2mm to 2.3 mm Calibrated Round Brilliant Rainbow Sapphire Stones](https://www.folkmarketgems.com/products/2mm-rainbow-sapphire-round-brilliant-cut-calibrated): This is package of Calibrated Rainbow Sapphires in between 2mm to 2.3mm for Jewelry Designing. Stone: Loose Faceted Fancy Sapphires | Rainbow Sapphires Size: 2mm x 2mm |2.2. mm or 2.3 mm Calibrated . It means any one of these sizes in calibration will be dispatched or shipped. It can be 2mm or 2.2 mm or 2.3mm. Total Weight: 3 to 4 carats Colors: Green, pink, yellow, orange, red, blue, purple Total Pieces 84 pieces more or lessCut: Round brilliant Diamond cut Clarity: VVS to VS Origin: Ceylon | Africa mixed : Other colors are Normal Standard Heat. red is beryllium heated Usage: Jewelry Designers would always love equally calibration sizes, multiple colors in Cut Faceted Gemstones. Our Rainbow sapphire fulfills your demand. Sapphire is a birthstone of September. Sapphire is a variety of corundum mineral. Sapphire comes in various color due to trace elements contribution. It symbolizes truth, nobility, faithfulness and sincerity. FREE SHIPPING
-  Updated: 2026-12-14T01:35:25Z
+  Updated: 2026-12-24T16:09:13Z
   Vendor: Folkmarketgems
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/0001-16933837360_20210215_211502_0000.png?v=1734723872
   Price: $490.00 USD
 - [5x3mm Octagonal Emerald Cut Rainbow Sapphire Stones  - Blue, Pink, Green, a purple, yellow, red](https://www.folkmarketgems.com/products/5x3mm-rainbow-sapphire-emerald-cut-calibrated): This is a package of 2 rows for octagon rainbow sapphires 2 rows of 5 x 3mm. The shape is Octagon Cut. Clarity is VVS to VS with Multicolours Jewelry Designers are always conscious of a unique design. This 5 x 3 mm size Emerald-cut will help you in creating beautiful splendid jewelry. The calibrated sizes give excellent look in jewelry settings. Total Weight: Total Quantity: Dimension: 5 x 3 mm | Calliberated Shape: Emerald Cut Colors: Green, pink, orange, green, yellow, brown, red Cut: Excellent Clarity: VVS to VS Origin: Ceylon | Africa : Mostly colours are standard normal heat. Red color is Beryllium Heated
-  Updated: 2026-10-06T12:57:02Z
+  Updated: 2026-12-24T16:09:14Z
   Vendor: Folkmarketgems
   Product Type: Loose Gemstones
   Availability: Available
@@ -412,7 +412,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/ap.jpg?v=1734723874
   Price: $280.00 USD
 - [5x4mm Rainbow Sapphire octagonal - Calibrated Sapphire Stones](https://www.folkmarketgems.com/products/5x4mm-rainbow-sapphire-emerald-cut-calibrated): This calibrated rainbow Emerald-cut / Octagonal gives you the opportunity to design beautiful multicolor sapphire jewelry. They have multiple colors, calibrated shapes, and excellent clarity with brilliance. Total Weight: 18 caratsDimension: 5 x 4 mmShape: Emerald CutColors: Green, pink, orange, red, yellow, blueCut: ExcellentClarity: VVS to VSOrigin: Ceylon, Africa mixed : No
-  Updated: 2026-12-14T01:35:33Z
+  Updated: 2026-12-24T16:09:15Z
   Vendor: Folkmarketgems
   Product Type: Loose Gemstones
   Availability: Available
@@ -433,21 +433,21 @@
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/store_carmera_20201130_145439_266.jpg?v=1734723879
   Price: $450.00 USD
 - [30 ct Red Orange Oval Shape Sapphires Loose Gems Bulk](https://www.folkmarketgems.com/products/red-sapphires-loose-gems): Stone: Loose Faceted Sapphire Stones Total Weight: 30 carats Sapphires Calibrated Sizes (4 mm to 6mm ) equal pairs Weight per piece: Under 1 carat : Beryllium heated Clarity: VVS This is a beautiful parcel of red sapphires. Sapphires are excellent brilliant. Clarity is VVS. Total Weight: 30 caratsDimension: 4 mm to 6mmShape: Pear Shape, OvalColors: RedClarity: VVSOrigin: ThailandTreatment: No glass filled / Beryllium heated Only Watch Online
-  Updated: 2026-12-04T03:31:58Z
+  Updated: 2026-12-24T16:09:18Z
   Vendor: Folkmarketgems
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/store_carmera_2020121_0178_697.jpg?v=1734723886
   Price: $850.00 USD
 - [50 ct Emerald Cut Yellow Citrine Gemstones Wholesale](https://www.folkmarketgems.com/products/50ct-citrin-gemstones-for-): Total Weight: 50caras Total Quantity: 20 pieces Dimension: 5×5mm to 10x8mm Size: 2ct to 3ct Shape: Emerald Cut Colors: Yellow Cut: Excellent Clarity: VVS to VS Origin: Madagascar : Heated A beautiful Citrine Parcel in Calibration. Citrin is a beautiful stone and variety of Quartz.
-  Updated: 2026-10-06T13:02:26Z
+  Updated: 2026-12-23T16:09:07Z
   Vendor: Folkmarketgems
   Product Type: Loose Gemstones
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/store_carmera_2020121_0652_394.jpg?v=1734723887
   Price: $350.00 USD
 - [White Topaz Loose Gemstones  of 50 carats](https://www.folkmarketgems.com/products/white-topaz-loose-stones-for-): procure natural white topaz for crafting diversified designs of jewelry. These stones are in calibrated sizes, offering the opportunity to create jewelry designs. With VVS to Eye clean clarity, these stones are quality wise perfect. Their brilliance is excellent. Total Weight: 50 carats Dimension: 1.65ct to 3.70ct | 7x6mm to 9x8mm Shape: Emerald-cut Colors: White Colourless Cut: Excellent cutting Clarity: VVS to VS Origin: Madagascar : No
-  Updated: 2026-12-16T02:56:25Z
+  Updated: 2026-12-24T16:09:17Z
   Vendor: Folkmarketgems
   Product Type: Loose Gemstones
   Availability: Available
@@ -480,7 +480,7 @@
     Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/store_carmera_20201130_23595_624.jpg?v=1734723898
     Price: $500.00 USD
 - [5x3mm Calibrated Rainbow Sapphires Multicolor, Pink Sapphire, Blue Sapphire, Purple, Green, Red, Yellow](https://www.folkmarketgems.com/products/5x3-rainbow-sapphires-gemstones): Grab this caliberated sapphire stones in rainbow colors. Multicolor rainbow sapphire stones for jewelry designing Total Weight: 13 carats approximately (can be less or more in one row)Total Quantity: One Row in calibrated sizes Dimension: 5 x 3 mm Shape: Emerald-cut /Octagonal Colors: yellow, orangish-yellow, red, blue, pink, green,purpleClarity: VVS to VSOrigin: Thailand / Srilanka / Africa : All are normal standard Heated. Red is Beryllium Heated Rainbow sapphire stones are used in different gemstone jewelry designing. They have rainbow like colors of sapphires such as pink sapphire, blue sapphire, yellow sapphire, green sapphire, purple sapphire and many other colors. They are in calibrated equal sizes which are perfect for making rainbow color sapphire rings, bracelets or necklaces. //
-  Updated: 2026-12-14T01:35:36Z
+  Updated: 2026-12-24T16:09:12Z
   Vendor: Loose Gems Calliberated
   Product Type: Sapphire
   Availability: Available
@@ -494,21 +494,21 @@
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/dfs.jpg?v=1734723899
   Price: $70.00 USD
 - [Vesuvianite Combined with Feldspar on Matrix  | Mineral Specimen](https://www.folkmarketgems.com/products/buy-yellow-sapphire): Combined Vesuvianite Crystals with Feldspar on Matrix from Shilman, Khyber. 136grams, Dimensions: 65 x 58 mm | 2.5cm x 2.2cm From Skardu, Pakistan [SHORTDESCRIPTION] Total Weight: 136 grams Total Quantity: Between Dimension: 65 x 58 mm | 2.5cm x 2.2cm Shape: Skardu, Pakistan Shape: Natural Colors: black, white , brown : No HOW TO ORDER? : Order Online by adding a cart. Checkout by Paypal or  SHIPMENT / RETURN POLICY: https://folkmarketgems.myshopify.com/pages/terms-and-conditions IMPORT  WILL BE RESPONSIBILITY OF IMPORTER. FEEDBACK : Your feedback is very important and positive feedback is highly appreciated. If you are unhappy for any reason, please ask us immediately. We are here to resolve any kind of issue(s). Write us feedback here: https://folkmarketgems.com/pages/share-review Thank you ”  available on wholesale/bulk / combined sales ” Contact US for wholesale /**/
-  Updated: 2026-10-06T12:57:03Z
+  Updated: 2026-12-28T15:13:58Z
   Vendor: Wholesale Cut Loose Gemstones
   Product Type: Vesuvianite
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/Untitled-1se.jpg?v=1734723905
   Price: $100.00 USD
 - [5ct Brown Topaz Gemstone](https://www.folkmarketgems.com/products/brown-topaz): 5carat piece . 11 x 6 mm is size [SHORTDESCRIPTION] Total Weight: 5 caratsTotal Quantity: 1 pieceDimension: 11 x 6 mmShape: OvalColors: BrownClarity: VVS to VSOrigin: Skardu, PakistanTreatment: Heated This is nice brown topaz //
-  Updated: 2026-10-06T12:57:42Z
+  Updated: 2026-12-28T15:13:59Z
   Vendor: Loose Gemstones / Faceted Stones
   Product Type: Topaz
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/mobile_3_1_800x800SD.jpg?v=1734723906
   Price: $60.00 USD
 - [4.70 ct Lemon Quartz Gemstone](https://www.folkmarketgems.com/products/lemon-quartz-cut-gemstone): Total Weight: 4.70 caraats Total Quantity: 1 piece Dimension: 10 x 4 mm Shape: Oval Colors: Yellow Clarity: VVS to VS Origin: Brazil : Heated This is a beautiful 1 piece of lemon quartz. This is also called citrine quartz. Colour is brilliant. Cutting is excellent. Luster and brilliance is great Lemon Quartz is variety of citrine which is birthstone of November. //
-  Updated: 2026-10-06T12:58:37Z
+  Updated: 2026-12-23T16:09:04Z
   Vendor: Loose Gemstones / Faceted Stones
   Product Type: Lemon Quartz
   Availability: Available
@@ -522,7 +522,7 @@
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/peridot5.png?v=1734723920
   Price: $350.00 USD
 - [3.85 carats Yellow Citrine Pairs - Cushion Cut](https://www.folkmarketgems.com/products/3-85-caras-citrine-pairs): Stone: Loose Faceted Citrine Pair Shape: Square Total Weight: 3.85 carats Dimension: 2carats ( 8 x 5mm) 1.90 carats ( 8 x 5 mm) Total Quantity: 2 piece / Pair Clarity: VVS Color: Yellow : Heated
-  Updated: 2026-10-06T12:57:06Z
+  Updated: 2026-12-23T07:32:15Z
   Vendor: Folkmarketgems
   Product Type: Loose Gemstones
   Availability: Available
@@ -562,7 +562,7 @@
     Availability: Available
     Price: $750.00 USD
 - [Natural Moonstone Cabochons Deals - Moon Stone Cabs](https://www.folkmarketgems.com/products/moonstone-cabochons-deals-moon-stone-cabs): Excellent parcel of moonstone cabochons. These are bulk deals of excellent moonstone cabochon with blue fire Key Features Stone: Moonstone Quantity; 100 grams to 1000 grams Color: White, blue Flash Sizes: 10mm to 30mm plus Quality: Some are opaque. Some are transparent Clarity: Opaque with a small transparency
-  Updated: 2026-10-06T12:58:11Z
+  Updated: 2026-12-29T15:56:27Z
   Vendor: Folkmarketgems
   Product Type: Cabochons
   Availability: Available
@@ -580,14 +580,14 @@
     Availability: Available
     Price: $1,200.00 USD
 - [300 Grams Peridot Rough Stones for Cabbing](https://www.folkmarketgems.com/products/cabs-grade-raw-peridots): This is a cabochon grade raw Kohistan mine peridots from Pakistan. They have a good color small parcel for collectors, wire wrapping jewelry artists, or for lapidary artists engaged in cabochon or tumbled making. 300 Peridot Stones Sizes are under 1 to 8 gram They are for Cabbing Parrot green color Origin: Pakistan This is 300 gram parcel of Natural Peridots rough in wholesale. They are cabs grade Peridots from Pakistan. Their colour is very nice.
-  Updated: 2026-10-06T12:57:40Z
+  Updated: 2026-12-28T15:14:45Z
   Vendor: Lapidary Rough
   Product Type: Peridots
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0845/4665/0401/files/image_a7d887fd-6072-4fb4-a1ca-47c7c38874be.png?v=1734723945
   Price: $320.00 USD
 - [Rare Raw Grandidierite Stones for Lapidary Rough Deals](https://www.folkmarketgems.com/products/raw-grandidierite-stones-deals): Rare Grandidierite Stones Bluish Grey Colour Small sizes: under 5 gram to 50 gram per piece Quantity; 50 grams to 300 grams deals Colours is grey or bluish grey Clarity is cabochon grade perfect for cabbing, beading, wirewrapping Origin; Madagascar Checkout parcel of extremely rare Grandidierite Stones. Grandidierite is an extremely rare Gemstone. Sizes of these parcels are from 5 gram to 50 gram per piece. The Colour is very very nice. Stones are perfect for Cabbing or carving For Wholesale Grandidierite in 5 to 10 kg plus, please contact us
-  Updated: 2026-10-06T13:00:05Z
+  Updated: 2026-12-23T16:09:04Z
   Vendor: Lapidary Rough
   Product Type: Grandidierite
   Availability: Available
@@ -658,43 +658,43 @@
   Updated: 2026-12-21T15:58:37Z
   Total Products: 236
 - [Emeralds](https://www.folkmarketgems.com/collections/emerald-gemstones): Shop 100% natural emeralds: Swat, Panjshir, Chitral plus selected Zambian & Colombian. Rough for faceting, crystals, specimens, loose cut stones & wholesale parcels. Transparent grading and  disclosure.
-  Updated: 2026-12-16T16:28:06Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 229
 - [Rubies Gemstones](https://www.folkmarketgems.com/collections/ruby-gemstones): Shop natural ruby gemstones including raw crystals and  loose stones. Discover authentic ruby stone pricing, origins, grading, and buying guide for collectors and jewelry buyers.
   Updated: 2026-12-19T17:09:48Z
   Total Products: 89
 - [Pakistan Origin Gemstones and Minerals](https://www.folkmarketgems.com/collections/list-of-gemstones-in-pakistan): Buy with Folkmarket Gems Rare Gemstones and minerals from Pakistan i.e. aquamarine, peridot, zircons, demontoid, rubies, Swat Emeralds, Katlang Topaz, Kashmir Sapphires, axinite etc
-  Updated: 2026-12-16T17:05:52Z
-  Total Products: 611
+  Updated: 2026-12-29T12:15:11Z
+  Total Products: 612
 - [Hackmanite Minerals](https://www.folkmarketgems.com/collections/buy-hackmanite-stone-rare-hackmanite-fluorescent-mineral): Explore rare fluorescent Hackmanite raw stones at FolkmarketGems. Hackmanite, a unique variant of sodalite, will be unique touch to your gemstone collections. Browse online at FolkmarketGems multiple deals on uncut Hackmanite stone for your faceting / lapidary work or loose hackmantie stones for jewelry designs.
   Updated: 2026-08-11T20:23:22Z
   Total Products: 16
 - [Kashmir Sapphires | Kashmir Rubies](https://www.folkmarketgems.com/collections/buy-raw-kashmir-sapphires-kashmir-rubies-stones): .Explore 100% Natural Kashmir Sapphires Raw Stones, Kashmir Sapphire Loose Stones, Kashmir Rubies Pigeon Blood, Purplish Pink Kashmir Sapphires Raw Loose, Blue Kashmir Sapphire Stones, Batakundi Pink Sapphire Gems.
-  Updated: 2026-12-03T11:05:21Z
+  Updated: 2026-12-29T11:03:16Z
   Total Products: 75
 - [Sapphires](https://www.folkmarketgems.com/collections/buy-sapphire-gemstones-rough-loose-sapphires-for-): Shop natural sapphire gemstones including blue and fancy colors. Explore  sapphires, untreated stones, origins, grading details, and transparent sapphire pricing.
   Updated: 2026-12-04T11:22:20Z
   Total Products: 168
 - [Aquamarine](https://www.folkmarketgems.com/collections/aquamarine): Shop natural aquamarine gemstones including raw crystals and faceted stones. Explore ocean-blue varieties, origins, and transparent aquamarine pricing.
-  Updated: 2026-12-08T11:38:32Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 77
 - [Tourmaline](https://www.folkmarketgems.com/collections/tourmaline): Shop natural tourmaline gemstones including vibrant green, pink, and rare varieties. Explore pricing, origins, and buying insights for this October birthstone.
-  Updated: 2026-12-08T11:38:32Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 208
 - [Facet-Grade Rough Gemstones for Faceting](https://www.folkmarketgems.com/collections/facet-rough-gemstones-for-): Shop natural facet-grade rough gemstones for faceting. Explore facet rough emerald, sapphire, ruby, tourmaline, garnet, amethyst and more, with parcel weights, clarity and origin details.
-  Updated: 2026-12-16T16:28:06Z
-  Total Products: 468
+  Updated: 2026-12-30T16:21:44Z
+  Total Products: 467
 - [Lapidary Rough for Cabbing, Tumbling, Beading, Carving](https://www.folkmarketgems.com/collections/lapidary-rough-stone): Shop lapidary rough supplies for tumbling, cabbing and carving. Get discounts in wholesale orders
-  Updated: 2026-12-21T15:58:37Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 321
 - [Peridots](https://www.folkmarketgems.com/collections/peridots-gemstones): Shop natural peridot gemstones including raw crystals and faceted stones. Discover vibrant green peridot varieties with pricing details and buying insights.
-  Updated: 2026-12-07T18:50:56Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 116
 - [Black Tourmaline Crystals](https://www.folkmarketgems.com/collections/buy-black-tourmaline-crystals): Black tourmaline crystals are linked with the root chakra. The Chakra controls stability, security in us, and the basic needs of all organs and body parts near the base of the spine. Black Tourmaline is associated with the Earth Star Chakra.
   Updated: 2026-12-08T11:38:32Z
   Total Products: 48
 - [Fine Mineral Specimens - Collector Grade Crystals and Rocks](https://www.folkmarketgems.com/collections/rocks-and-mineral-specimens-for-): Explore Unique, Museum Grade Fine Mineral Specimens for your Collections and Cabinets Mineral Specimens are raw form of natural gemstones found in the Earth.
-  Updated: 2026-12-08T11:38:32Z
+  Updated: 2026-12-25T17:05:57Z
   Total Products: 246
 - [Crystal Pendants](https://www.folkmarketgems.com/collections/crystal-pendants-for-): We provide Crystal Pendants and Gems Jewelry in wholesale offers. The wholesale offers are attractive for retailers, jewelry designers, and household jewelry makers. Crystal pendants are made of silver sterling 925 hooks.  Folk Market Gems also offers crystal and gemstone strings, necklaces, pendants, beading, and much more. Enjoy the wholesale deals.
   Updated: 2026-12-08T11:38:32Z
@@ -721,22 +721,22 @@
   Updated: 2026-12-08T11:38:33Z
   Total Products: 144
 - [Zircon Gems](https://www.folkmarketgems.com/collections/buy-zircon-stones-zirconia-zircons): Buy Natural Raw cut Zircons at wholesale prices with our gemstone store online. Whether you are dealer or lapidary artists, jewelry designers, all you can get in raw / cut zircons with us. Contact us via Email: info@folkmarketgems.com WhatsApp: +66617237765 | +923268999919 Call: +16892288688
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 12
 - [Spinel](https://www.folkmarketgems.com/collections/buy-spinel-gemstones): Shop natural spinel gemstones including raw crystals and faceted stones. Explore red, blue, and rare varieties with transparent pricing and buying insights.
-  Updated: 2026-12-12T12:25:20Z
+  Updated: 2026-12-25T17:05:57Z
   Total Products: 45
 - [Raw Crystals - Healing Crystals - Bulk Natural Crystals](https://www.folkmarketgems.com/collections/buy-raw-crystals-for-): Shop natural raw crystals in bulk and wholesale lots at Folkmarket Gems. Explore rough crystals for mineral collections, lapidary work, and jewelry making.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-26T12:10:56Z
   Total Products: 320
 - [Amethyst](https://www.folkmarketgems.com/collections/amethyst-gemstones): Shop natural amethyst gemstones including raw crystals and faceted stones. Explore rich purple varieties, origins, and transparent amethyst pricing before you buy.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 77
 - [Amber Gemstones](https://www.folkmarketgems.com/collections/raw-amber-stones): Discover raw amber for your lapidary projects. available bulk purchases of rough amber stones from Myanmar. Explore our amber stone collection with fossil particles, Baltic amber, amber jewelry, teething amber beads, and amber specimens with insect particles. Connect with us to make bulk purchases of amber stones.
   Updated: 2026-12-08T11:38:33Z
   Total Products: 18
 - [Citrine](https://www.folkmarketgems.com/collections/citrine): Buy natural citrine rough, faceted pairs & wholesale kilo lots. Brazil-sourced, VVS clarity, full disclosure. Shop Folkmarketgems today.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 46
 - [Agate](https://www.folkmarketgems.com/collections/agate): Raw Agate gemstones Bulk Deals. Agate Cabochons Wholesale Prices. Perfect for those who appreciate natural beauty and distinctive jewelry.
   Updated: 2026-12-08T11:38:33Z
@@ -760,7 +760,7 @@
   Updated: 2026-12-08T11:38:33Z
   Total Products: 2
 - [Lemon Quartz](https://www.folkmarketgems.com/collections/lemon-quartz): Explore our vibrant Lemon Quartz collection featuring wholesale raw stones and loose gemstones. Perfect for jewelry making and crystal collections. Bulk discounts available at Gemstone Universe.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 23
 - [Morganite Gemstones](https://www.folkmarketgems.com/collections/morganite-stones): Buy Natural Raw Morganite Stones and Loose Morganite Stones, Cabbing rough morganite gemstones for making cabochons, tumbles, beads and much more. Loose Morganite can be set into gemstone jewelry. Enjoy  in buying morganite gemstones. Contact us info@folkmarketgems.com
   Updated: 2026-12-08T11:38:33Z
@@ -787,13 +787,13 @@
   Updated: 2026-12-08T11:38:33Z
   Total Products: 4
 - [Rose Quartz](https://www.folkmarketgems.com/collections/rose-quartz-stones): Browse our selection of Rough Rose Quartz at wholesale prices / Bulk Loose Rose Quartz. Available as raw crystals, tumbled stones, and specimens. Special bulk discounts for retailers and healers
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 5
 - [Sunstone](https://www.folkmarketgems.com/collections/sunstone-gemstones): sparkling Rough Sunstone crystals with beautiful schiller effect. Wholesale pricing on loose sunstone gemstones and raw specimens for collectors and jewelers
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-26T12:10:56Z
   Total Products: 12
 - [Topaz](https://www.folkmarketgems.com/collections/buy-raw-topaz-loose-topaz-forsale): Shop natural topaz gemstones including raw crystals and faceted stones. Explore blue, imperial, and white topaz varieties with transparent pricing and buying insights.
-  Updated: 2026-12-03T12:10:49Z
+  Updated: 2026-12-29T10:24:18Z
   Total Products: 102
 - [Sphene / Titanite](https://www.folkmarketgems.com/collections/sphene-crystals-sphene-gems): Rare Sphene Stones| Loose Sphene | Sphene Crystals | Sphene Specimens | Jewelry
   Updated: 2026-12-08T11:38:33Z
@@ -814,13 +814,13 @@
   Updated: 2026-12-08T11:38:33Z
   Total Products: 5
 - [Emeralds from Pakistan - Swat Emeralds, Chitral Emeralds](https://www.folkmarketgems.com/collections/buy-swat-emeralds): Explore natural Swat emerald rough from Pakistan, with available crystals and parcels for faceting or collecting. Check each listing for weight, clarity,  and photos
-  Updated: 2026-12-16T17:05:40Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 158
 - [Chrysoberyl](https://www.folkmarketgems.com/collections/chrysoberyl): Discover natural chrysoberyl stones, famous for extreme durability, bright golden-green hues, and exceptional chatoyancy. From faceted golden gems to fine cat's-eye cabochons, our natural chrysoberyl inventory provides  quality for collectors and fine jewelers. Shop chrysoberyl gemstones today. How hard is chrysoberyl gemstone? Chrysoberyl rates 8.5 on the Mohs hardness scale, making it one of the hardest and most durable gems after diamond and corundum. Is chrysoberyl the same mineral as beryl? No, chrysoberyl is a beryllium aluminum oxide, whereas beryl (emerald, aquamarine) is a beryllium aluminum silicate. What creates the famous cat's-eye effect in chrysoberyl? Parallel rutile microscopic needle inclusions cut into a cabochon shape reflect a crisp, central streak of light across the gem.
   Updated: 2026-12-08T11:38:35Z
   Total Products: 7
 - [Kunzite |Spodumene](https://www.folkmarketgems.com/collections/buy-raw-kunzite-crystals): Shop natural kunzite loose stones, facet rough & raw crystals from Afghanistan. Collector deals, jewelry-grade cuts & bulk parcels. Order at Folkmarketgems.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 29
 - [Chitral Emeralds Rough Cut](https://www.folkmarketgems.com/collections/chitral-emeralds-rough-cut): Explore rough cut Chitral emeralds sourced directly from the rugged Chitral region of Pakistan. Known for rich deep green saturated color tones and natural hexagonal crystal forms, our Chitral emerald rough offers high yield potential for lapidaries and gem cutters. Order authentic rough Chitral emeralds online.What distinguishes Chitral emeralds from other emerald sources?Chitral emeralds are recognized for their intense green color saturation and classic prism crystal structures from remote high-altitude deposits.Is this emerald rough suitable for custom faceting?Yes, we offer both facet-grade transparent rough and cabochon-grade material suited for various lapidary cutting projects.Are these Chitral emeralds 100% natural and untreated?Our descriptions clearly state whether rough pieces are untreated natural crystals or have traditional clarity enhancements.
   Updated: 2026-12-08T11:38:35Z
@@ -835,16 +835,16 @@
   Updated: 2026-12-08T11:38:33Z
   Total Products: 9
 - [New Arrivals Gemstones](https://www.folkmarketgems.com/collections/new-arrival-gems): Shop new arrival gemstones at Folkmarketgems. Fresh faceting rough, mineral specimens & rare stones from $150. Direct-source pricing. Order now.
-  Updated: 2026-12-21T15:58:37Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 761
 - [Afghanite Gemstones](https://www.folkmarketgems.com/collections/buy-rough-afghanite-rare-mineral): Afghanite is a rare mineral which is only found in Afghanistan. Folkmarket takes pride to introduce Afghanite as rare gemstone and mineral from Afghanistan. We offer raw afghanite stone for lapidary, faceting and for collectors. Contact: Whatsapp: +923268999919 | Call or SMS +16892288688 Email: info@folkmarketgems.com
   Updated: 2026-12-08T11:38:34Z
   Total Products: 4
-- [Rare Gems](https://www.folkmarketgems.com/collections/rare-gemstone-and-minerals): Buy rare gemstones including Hackmanite, Sphene, Tsavorite & Emerald. Facet rough, specimens & loose stones from $150. Shop Folkmarketgems today.
-  Updated: 2026-12-08T11:38:34Z
-  Total Products: 492
+- [Rare Gemstones and Minerals](https://www.folkmarketgems.com/collections/rare-gemstone-and-minerals): Buy rare gemstones including Hackmanite, Sphene, Tsavorite & Emerald. Facet rough, specimens & loose stones from $150. Shop Folkmarketgems today.
+  Updated: 2026-12-25T17:05:57Z
+  Total Products: 459
 - [Beryl Gems & Minerals](https://www.folkmarketgems.com/collections/beryl): Shop natural beryl gemstones: rough emeralds, aquamarine, heliodor & mineral specimens from Pakistan, Brazil & Afghanistan. Wholesale lots available. Buy now.
-  Updated: 2026-12-16T16:28:06Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 311
 - [Colombian Emeralds Raw Cut](https://www.folkmarketgems.com/collections/colombian-emeralds-raw-cut): Shop world-renowned raw cut Colombian emeralds prized for unmatched vivid green color saturation and high crystal clarity. Directly sourced from famous mining regions like Muzo and Chivor, our Colombian emerald collection delivers top-tier material for collectors and master jewelers. Find authentic Colombian emeralds online.Why are Colombian emeralds world-renowned in gemology?Colombian emeralds are celebrated for their pure green hue with minimal blue undertones, caused by high chromium content.What are three-phase inclusions in Colombian emeralds?They are microscopic inclusions containing liquid, gas, and a solid halite crystal, characteristic of natural Colombian origin.Are clarity treatments disclosed for these stones?Yes, each listing fully discloses whether the emerald is natural untreated or enhanced with traditional cedarwood oil.
   Updated: 2026-12-08T11:38:34Z
@@ -853,10 +853,10 @@
   Updated: 2026-12-04T18:03:30Z
   Total Products: 134
 - [Cubic Crystals](https://www.folkmarketgems.com/collections/cubic-crystals): Explore authentic cubic crystals showcasing perfect natural isometric geometry, razor-sharp edges, and vibrant colors. Featuring natural pyrite, fluorite, and galena cubic specimens, our collection provides striking geometric mineral art for display cabinets and academic study. Shop natural cubic crystals today.Which minerals naturally form cubic crystals?Common minerals with isometric cubic symmetry include pyrite, fluorite, halite, galena, and garnet.Are these cubic shapes cut by humans or natural?All cubic crystal specimens grow naturally into geometric cubes through internal atomic arrangement without human cutting.How should delicate cubic mineral clusters be cleaned?Clean gently with compressed air or a soft dry brush; avoid harsh solvents that could damage delicate matrix attachments.
-  Updated: 2026-12-08T11:38:34Z
+  Updated: 2026-12-25T17:05:57Z
   Total Products: 22
 - [Garnets](https://www.folkmarketgems.com/collections/garnets-gemstones): Shop natural garnet gemstones including red, green, and rare varieties. Explore garnet pricing, origins, and buying insights for this January birthstone.
-  Updated: 2026-12-08T11:38:35Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 93
 - [Bulk Gemstone Custom Price Quotes](https://www.folkmarketgems.com/collections/bulk-gemstone-custom-enquiries): Interested in bulk gemstone orders? Browse available gemstone products and contact us for wholesale enquiries, quantity requirements and pricing.
   Updated: 2026-12-08T11:38:34Z
@@ -867,20 +867,20 @@
 - [Emerald Specimens Raw](https://www.folkmarketgems.com/collections/emerald-specimens-raw): Shop natural raw emerald specimens from Swat and Chitral, Pakistan. Untreated mineral specimens from $65. Direct-from-mine sourcing. Buy now.
   Updated: 2026-12-08T11:38:34Z
   Total Products: 33
-- [Natural Loose Gemstones -  Colored Stones](https://www.folkmarketgems.com/collections/buy-loose-gemstones-for-jewelry): Explore  Loose Gems deals in pairs, Calibrated sizes, precision cut. Explore varieties, qualities, authenticity being ethically sourced and Shipped worldwide
-  Updated: 2026-12-18T21:13:02Z
-  Total Products: 577
+- [Natural Loose Gemstones -  Colored Stones](https://www.folkmarketgems.com/collections/buy-loose-gemstones-for-jewelry): Shop natural loose gemstones: faceted stones, cabochons, pairs and parcels for jewelry making and collecting. Worldwide shipping.
+  Updated: 2026-12-26T16:59:59Z
+  Total Products: 583
 - [Gemstone Jewelry](https://www.folkmarketgems.com/collections/gemstone-jewelry): Folkmarket Gems has included natural gemstones jewelry section also on demand of our customers. We have included beautiful sophisticated jewelry designs made of natural gemstones, silver sterling 925, or 14 to 18 k Gold.
   Updated: 2026-12-08T11:38:35Z
   Total Products: 33
 - [ Deals on Gemstones and Minerals](https://www.folkmarketgems.com/collections/sales-deals): Shop gemstone  deals on rough rubies, sapphires, emeralds, tourmaline & mineral specimens. Wholesale & single lots. Secure checkout. Buy now.
-  Updated: 2026-12-12T12:25:20Z
+  Updated: 2026-12-29T10:24:18Z
   Total Products: 396
 - [Under $500 Gems Deals](https://www.folkmarketgems.com/collections/under-500): Shop high-value natural gemstones and mineral specimens priced under $500. Featuring fine emeralds, aquamarines, tourmalines, and quartz clusters, our under-$500 gemstone  collection offers premium quality, full authenticity guarantee, and exceptional value. Browse affordable gemstones online today.Are the gemstones in this collection  natural?Yes, every gemstone priced under $500 comes with full authenticity disclosures and natural origin guarantees.What gem species are included in the under $500 selection?Selection includes faceted sapphires, emeralds, aquamarines, tourmalines, peridots, and crystal matrix specimens.Are individual photos provided for each item?Yes, all listings display exact photos and measurements of the actual stone or mineral parcel being purchased.
-  Updated: 2026-12-12T12:25:20Z
+  Updated: 2026-12-26T12:10:56Z
   Total Products: 885
 - [Under $300USD Gems ](https://www.folkmarketgems.com/collections/under-300usd-gemstone-deals): Explore quality natural gemstones and mineral specimens under $300 USD. Perfect for budget-conscious collectors, jewelry creators, and lapidarists, our selection includes faceted gems, rough parcels, and crystal specimens with  origins. Shop $300 gem deals online today.Can I find faceted natural gemstones in the under $300 collection?Yes, we feature loose faceted spinels, zircons, citrines, amethysts, and aquamarines under $300 USD.Are these stones suited for custom jewelry setting?Absolutly, all loose cut gems include exact calibrated or freeform dimensions ready for jewelry settings.Do you offer worldwide shipping on $300 gemstone deals?Yes, we ship globally with tracked and secure courier delivery services.
-  Updated: 2026-12-08T11:38:35Z
+  Updated: 2026-12-26T12:10:56Z
   Total Products: 639
 - [Beads](https://www.folkmarketgems.com/collections/crystal-beads-wholesale): Buy Crystal Beads Wholesale Price in form of loose strings, bracelets, necklaces.
   Updated: 2026-12-08T11:38:35Z
@@ -892,8 +892,8 @@
   Updated: 2026-12-08T11:38:35Z
   Total Products: 31
 - [Home](https://www.folkmarketgems.com/collections/home): Welcome to Folkmarketgems, your online destination for high-grade natural gemstones, mineral crystal specimens, and lapidary supplies. Explore our primary collection featuring faceted stones, raw rough, cabochons, and rare crystal matrices with  authenticity. Shop online today.Are all gemstones on Folkmarketgems  authentic?Yes, all minerals and gems are 100% natural and ethically sourced with transparent origin and  disclosures.What payment and shipping options are supported?We accept major credit cards and digital payments, offering secure worldwide tracked express shipping options.Can I request gemological certificates for high-value items?Yes, third-party laboratory gemological certificates can be provided upon request for high-value gems.
-  Updated: 2026-12-21T15:58:37Z
-  Total Products: 1500
+  Updated: 2026-12-29T12:15:11Z
+  Total Products: 1501
 - [Fluorescent Minerals and Gems | UV Reactive Minerals](https://www.folkmarketgems.com/collections/fluorescent-minerals-and-gems): Shop fluorescent minerals, UV reactive gems & rare rough stones. Kashmir rubies, sapphires, hackmanite & more. Free shipping on orders over $200.
   Updated: 2026-12-08T11:38:35Z
   Total Products: 71
@@ -922,23 +922,23 @@
   Updated: 2026-12-08T11:38:35Z
   Total Products: 2
 - [Faceted Gemstones](https://www.folkmarketgems.com/collections/faceted-gemstones): Buy natural faceted gemstones in Various cut such as round brilliant, cushion, precision cuts, calibrated cuts, fancy cut — emeralds, rubies, sapphires, garnet & more. Singles, pairs & parcels. Direct-source pricing. Shop Folkmarketgems.
-  Updated: 2026-12-05T17:17:40Z
-  Total Products: 557
+  Updated: 2026-12-25T17:04:35Z
+  Total Products: 525
 - [Precious Stones](https://www.folkmarketgems.com/collections/precious-stones): Natural Precious Stones for  – Emerald, Ruby & Sapphire Welcome to Folkmarketgems' Precious Stones collection — your direct-source destination for 100% natural, earth-mined emeralds, rubies, and sapphires. With over 432 listings spanning raw crystals, facet-grade rough, mineral specimens, and loose faceted gemstones, this is one of the most comprehensive precious stone inventories available online. Whether you're a gem cutter, jewelry designer, collector, or wholesale buyer, you'll find exactly what you need here — sourced straight from the world's finest mining regions. What Types of Precious Stones Do We Offer? 🟢 Natural Emeralds Our emerald inventory is the heart of this collection. We source directly from Swat Valley, Chitral, and Panjshir (Afghanistan) — three of the world's most celebrated emerald origins. You'll find: Facet-grade rough emeralds — lots from 5 carats to 250+ carats, ideal for gem cutters and lapidary artists Loose faceted emeralds — emerald cut, octagonal, cushion, and oval shapes from 1 to 23+ carats Emerald mineral specimens — vivid green hexagonal crystals on calcite, quartz, and feldspar matrix, perfect for collectors and display Wholesale emerald deals — bulk lots from Swat and Chitral at competitive per-carat pricing 🔴 Natural Rubies We carry a rich selection of natural rubies from Afghanistan, Burma (Myanmar), and Mozambique — three of the most prized ruby origins globally. Available as: Loose faceted rubies — oval, step cut, and round shapes from 1 to 6+ carats, including untreated Afghan and Burmese rubies Ruby mineral specimens — raw ruby crystals on calcite matrix, thumbnail and miniature specimens for collectors Faceting rough rubies — 100-carat to 200-carat lots from Afghanistan and Mozambique, no , ideal for lapidary work 🔵 Natural Sapphires Our sapphire selection features rare Kashmir sapphires — among the most coveted in the world — alongside multi-color sapphire lots. Available as: Kashmir sapphire rough — pinkish purple, lavender, and light blue faceting rough in lots of 20–40 carats Loose faceted sapphires — multi-color sapphire parcels, heat-treated, VVS to eye-clean clarity Pricing & Deals Prices in this collection range from $150 for entry-level mineral specimens to $80,000 for AAA-grade wholesale emerald rough lots. We offer: Wholesale & bulk deals — large carat-weight lots at reduced per-carat pricing for trade buyers Ask-price listings — select high-value items are available by inquiry for custom pricing and negotiation New arrivals — fresh inventory added regularly, tagged for easy discovery Competitive per-carat pricing — direct-source pricing with no middlemen markup What Folkmarketgems Offers Folkmarketgems is a direct-source gemstone supplier specializing in rare, natural, and untreated precious stones from Asia and Africa. Here's what sets us apart: ✅ 100% natural, earth-mined stones — no synthetics, no lab-grown ✅ Direct mine-to-market sourcing from Pakistan, Afghanistan, and Mozambique ✅ Multiple product formats — rough, faceted, specimens, and wholesale lots ✅ Wholesale & B2B options — bulk pricing available for trade buyers and jewelers ✅ Detailed product information — weight, origin, dimensions, clarity, and  status disclosed for every listing ✅ New inventory added regularly — bookmark this page and check back often Shipping All precious stones are carefully packaged and shipped worldwide. Orders are processed promptly, with tracking provided. For high-value or wholesale orders, please contact us directly to discuss shipping options, insurance, and customs documentation.
   Updated: 2026-12-18T08:07:28Z
   Total Products: 457
 - [Semi Precious Stones](https://www.folkmarketgems.com/collections/semi-precious-stones): Shop natural semi precious stones – facet-grade rough, lapidary rough & wholesale lots. Tourmaline, aquamarine, garnet, topaz & more at Folkmarketgems.
-  Updated: 2026-12-21T15:58:37Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 926
 - [All Natural Gemstones - Ethically Sourced from Mines](https://www.folkmarketgems.com/collections/natural-gemstones-for-): We offer 100% natural gemstones ethically sourced from mine-  loose stones, raw Gemstones. Global gems supply available
-  Updated: 2026-12-21T15:58:37Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 1492
 - [Octahedron Crystals](https://www.folkmarketgems.com/collections/octahedron): Discover stunning natural octahedron crystals showcasing symmetrical eight-faced geometric geometry and sharp terminations. Featuring natural diamonds, fluorite, and magnetite octahedral specimens, our collection provides striking natural crystal geometry for mineral enthusiasts. Shop octahedron crystals online today.What defines an octahedral crystal shape?An octahedron is a symmetrical crystal form featuring eight triangular faces meeting at six pointed vertices.Which gemstone species grow as natural octahedrons?Diamonds, spinels, and fluorite are prime examples of minerals that naturally crystallize in octahedral forms.Are these octahedral forms polished or raw?Our octahedral crystals are 100% natural raw specimens formed organically in isometric growth environments.
   Updated: 2026-12-08T11:38:36Z
   Total Products: 5
 - [Start Up Gems Lots](https://www.folkmarketgems.com/collections/gemstones-for-beginners): Shop gemstone starter lots: tourmaline, garnet, topaz, spinel & more. Budget-friendly rough & faceted deals from $40. Secure checkout. Shop now.
-  Updated: 2026-12-21T15:58:37Z
-  Total Products: 705
+  Updated: 2026-12-30T16:22:07Z
+  Total Products: 704
 - [Industrial Minerals](https://www.folkmarketgems.com/collections/commercial-quantity-wholesale-raw-gems-industrial-minerals): Provides a wide selection of industrial-grade or commercial-scale stones, including Himalayan Salt Rocks, Milky Quartz, Lapis Lazuli, Onyx, Serpentine, Jade, Hydroglossuar Garnets, and many others. Reach out to inquire about pricing at info@folkmarketgems.com.
   Updated: 2026-12-08T11:38:36Z
   Total Products: 1
@@ -958,7 +958,7 @@
   Updated: 2026-12-08T11:38:36Z
   Total Products: 2
 - [Gemstones for Valentines Day](https://www.folkmarketgems.com/collections/gemstones-for-valentines-day): Shop natural Valentine's Day gemstones at Folkmarketgems — pigeon blood rubies, pink sapphires, morganite & more. , ethically sourced, wholesale available.
-  Updated: 2026-12-12T12:25:20Z
+  Updated: 2026-12-26T12:10:56Z
   Total Products: 403
 - [Gemstone Collection for Engagement Rings](https://www.folkmarketgems.com/collections/natural-gems-for-engagement): Shop  natural gemstones for engagement rings — Kashmir rubies, sapphires, emeralds, aquamarine & more. Rough & faceted. Worldwide shipping. Buy now.
   Updated: 2026-12-08T11:38:36Z
@@ -969,59 +969,59 @@
 - [Brucite](https://www.folkmarketgems.com/collections/brucite): Browse bright natural brucite specimens known for vibrant canary yellow to lime-green translucent micaceous clusters. Highly prized by specimen collectors for color intensity and crystal habit, our brucite collection delivers top quality from world-famous localities. Find authentic natural brucite today.Where are the finest yellow brucite specimens mined?The world's premier yellow brucite specimens are collected from the Killa Saifullah district in Balochistan, Pakistan.How should delicate brucite specimens be preserved?Brucite is soft (Mohs hardness 2.5); display specimens away from high humidity, extreme heat, or abrasive pressure.What mineral chemical class does brucite belong to?Brucite is a magnesium hydroxide mineral naturally forming platy, botryoidal, or fibrous crystal aggregates.
   Updated: 2026-12-08T11:38:33Z
   Total Products: 5
-- [Loose Emerald Gemstones](https://www.folkmarketgems.com/collections/loose-gemstones-emeralds): Buy  loose emerald stones for engagement rings and fine jewelry. Discover graded natural emerald gemstones with  authenticity and detailed pricing.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Emerald Gemstones](https://www.folkmarketgems.com/collections/loose-emeralds-gemstones): Buy  loose emerald stones for engagement rings and fine jewelry. Discover graded natural emerald gemstones with  authenticity and detailed pricing.
+  Updated: 2026-12-26T17:30:58Z
   Total Products: 84
-- [Loose Sapphires Gemstones](https://www.folkmarketgems.com/collections/loose-gemstone-sapphires): Browse  loose sapphires in various colors, shapes and sizes. Natural sapphire stones ready for fine jewelry,  and custom settings worldwide.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Sapphires Gemstones](https://www.folkmarketgems.com/collections/loose-sapphires-gemstones): Browse  loose sapphires in various colors, shapes and sizes. Natural sapphire stones ready for fine jewelry,  and custom settings worldwide.
+  Updated: 2026-12-26T17:27:25Z
   Total Products: 105
 - [Loose Ruby Gemstones](https://www.folkmarketgems.com/collections/loose-ruby-gemstones): Buy  loose ruby stones for engagement rings, fine jewelry, and gemstone . Explore natural untreated ruby with grading and transparent pricing.
   Updated: 2026-12-08T11:38:33Z
   Total Products: 31
-- [Loose Peridot Gemstones](https://www.folkmarketgems.com/collections/loose-gemstones-peridots): Buy loose peridot stones for rings, pendants, and custom jewelry. Explore faceted natural peridot gemstones with detailed pricing and size options.
-  Updated: 2026-12-05T17:48:24Z
+- [Loose Peridot Gemstones](https://www.folkmarketgems.com/collections/loose-peridots-gemstones): Buy loose peridot stones for rings, pendants, and custom jewelry. Explore faceted natural peridot gemstones with detailed pricing and size options.
+  Updated: 2026-12-26T17:27:46Z
   Total Products: 56
-- [Loose Tourmaline Gemstones](https://www.folkmarketgems.com/collections/loose-gemstones-tourmaline): Buy loose tourmaline stones for rings and custom jewelry. Explore faceted pink, green, and rare Paraiba tourmaline with detailed pricing and size options.
-  Updated: 2026-12-05T17:37:25Z
+- [Loose Tourmaline Gemstones](https://www.folkmarketgems.com/collections/loose-tourmaline-gemstones): Buy loose tourmaline stones for rings and custom jewelry. Explore faceted pink, green, and rare Paraiba tourmaline with detailed pricing and size options.
+  Updated: 2026-12-26T17:26:42Z
   Total Products: 67
-- [Loose Topaz Gemstones](https://www.folkmarketgems.com/collections/loose-gemstones-topaz): Shop loose topaz gemstones — imperial, pink, London blue & golden topaz. Natural, faceted, direct-from-mine. Buy single stones or wholesale parcels.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Topaz Gemstones](https://www.folkmarketgems.com/collections/loose-topaz-gemstones): Shop loose topaz gemstones — imperial, pink, London blue & golden topaz. Natural, faceted, direct-from-mine. Buy single stones or wholesale parcels.
+  Updated: 2026-12-26T17:26:56Z
   Total Products: 38
-- [Loose Amethyst Gemstones](https://www.folkmarketgems.com/collections/loose-gemstones-amethyst): Buy loose amethyst stones for rings, pendants, and custom jewelry. Discover faceted natural amethyst gemstones with detailed pricing and size options.
-  Updated: 2026-12-08T11:38:33Z
-  Total Products: 19
-- [Loose Garnets Gemstones](https://www.folkmarketgems.com/collections/loose-gemstones-garnets): Buy  loose garnet gemstones — Rhodolite, Tsavorite & Spessartite. Natural, untreated, direct-source pricing. Shop individual stones & parcel deals.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Amethyst Gemstones](https://www.folkmarketgems.com/collections/loose-amethyst-gemstones): Buy loose amethyst stones for rings, pendants, and custom jewelry. Discover faceted natural amethyst gemstones with detailed pricing and size options.
+  Updated: 2026-12-26T17:31:15Z
+  Total Products: 21
+- [Loose Garnets Gemstones](https://www.folkmarketgems.com/collections/loose-garnets-gemstones): Buy  loose garnet gemstones — Rhodolite, Tsavorite & Spessartite. Natural, untreated, direct-source pricing. Shop individual stones & parcel deals.
+  Updated: 2026-12-26T17:30:13Z
   Total Products: 18
-- [Loose Aquamarine Gemstones](https://www.folkmarketgems.com/collections/loose-gemstones-aquamarine): Buy loose aquamarine stones for rings and custom jewelry. Explore faceted natural blue aquamarine gemstones with detailed pricing and size options.
-  Updated: 2026-12-05T17:39:08Z
+- [Loose Aquamarine Gemstones](https://www.folkmarketgems.com/collections/loose-aquamarine-gemstones): Buy loose aquamarine stones for rings and custom jewelry. Explore faceted natural blue aquamarine gemstones with detailed pricing and size options.
+  Updated: 2026-12-26T17:31:07Z
   Total Products: 20
-- [Loose Gemstones Beryls](https://www.folkmarketgems.com/collections/loose-gemstones-beryls): Shop natural loose beryl gemstones — emeralds, aquamarine & mixed parcels. Direct-from-mine sourcing,  quality. Buy now at Folkmarketgems.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Beryls Gemstones](https://www.folkmarketgems.com/collections/loose-beryls-gemstones): Shop natural loose beryl gemstones — emeralds, aquamarine & mixed parcels. Direct-from-mine sourcing,  quality. Buy now at Folkmarketgems.
+  Updated: 2026-12-26T17:30:03Z
   Total Products: 87
-- [Loose Gemstones Corundum](https://www.folkmarketgems.com/collections/loose-gemstones-corundum): Shop natural loose corundum gemstones — Kashmir ruby, blue sapphire & fancy sapphires. Direct-source pricing, worldwide shipping. Buy now at Folkmarketgems.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Corundum Gemstones](https://www.folkmarketgems.com/collections/loose-corundum-gemstones): Shop natural loose corundum gemstones — Kashmir ruby, blue sapphire & fancy sapphires. Direct-source pricing, worldwide shipping. Buy now at Folkmarketgems.
+  Updated: 2026-12-26T17:29:30Z
   Total Products: 119
-- [Loose Gemstones Citrine](https://www.folkmarketgems.com/collections/loose-gemstones-citrine): Buy loose citrine stones for rings and custom jewelry. Discover faceted natural yellow citrine gemstones with detailed pricing and size options.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Citrine Gemstones](https://www.folkmarketgems.com/collections/loose-citrine-gemstones): Buy loose citrine stones for rings and custom jewelry. Discover faceted natural yellow citrine gemstones with detailed pricing and size options.
+  Updated: 2026-12-30T17:01:08Z
   Total Products: 15
-- [Loose Gemstones Opals](https://www.folkmarketgems.com/collections/loose-gemstones-opals): Buy loose opal stones for rings and custom jewelry. Explore black opal, Ethiopian opal, and vibrant fire opal with detailed pricing and size options.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Opals Gemstones](https://www.folkmarketgems.com/collections/loose-opals-gemstones): Buy loose opal stones for rings and custom jewelry. Explore black opal, Ethiopian opal, and vibrant fire opal with detailed pricing and size options.
+  Updated: 2026-12-30T17:01:39Z
   Total Products: 7
-- [Loose Gemstones Zircons](https://www.folkmarketgems.com/collections/loose-gemstones-zircons): Browse loose zircon gemstones valued for exceptional sparkle and fire in white, blue and distinctive color varieties.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Zircons Gemstones](https://www.folkmarketgems.com/collections/loose-zircons-gemstones): Browse loose zircon gemstones valued for exceptional sparkle and fire in white, blue and distinctive color varieties.
+  Updated: 2026-12-30T17:04:34Z
   Total Products: 4
-- [Loose Gemstones Turquoise](https://www.folkmarketgems.com/collections/loose-gemstones-turquoise): Explore loose turquoise gemstones known for unique matrix patterns and vibrant blue-green tones.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Turquoise Gemstones](https://www.folkmarketgems.com/collections/loose-turquoise-gemstones): Explore loose turquoise gemstones known for unique matrix patterns and vibrant blue-green tones.
+  Updated: 2026-12-26T17:28:05Z
   Total Products: 0
-- [Loose Gemstones Tsavorite](https://www.folkmarketgems.com/collections/loose-gemstones-tsavorite): Shop  loose tsavorite garnet stones from Kenya & Tanzania. Single stones & parcels from $450. Natural, untreated. Order at Folkmarketgems.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Tsavorite Gemstones](https://www.folkmarketgems.com/collections/loose-tsavorite-gemstones): Shop  loose tsavorite garnet stones from Kenya & Tanzania. Single stones & parcels from $450. Natural, untreated. Order at Folkmarketgems.
+  Updated: 2026-12-30T17:01:56Z
   Total Products: 9
-- [Loose Spinels Gemstones](https://www.folkmarketgems.com/collections/loose-gemstones-spinels): Buy loose spinel stones for rings and fine jewelry. Explore  red and rare cobalt blue spinel gemstones with detailed pricing and grading information.
-  Updated: 2026-12-05T17:52:31Z
+- [Loose Spinels Gemstones](https://www.folkmarketgems.com/collections/loose-spinels-gemstones): Buy loose spinel stones for rings and fine jewelry. Explore  red and rare cobalt blue spinel gemstones with detailed pricing and grading information.
+  Updated: 2026-12-26T17:27:14Z
   Total Products: 22
-- [Loose Gemstones Kunzite](https://www.folkmarketgems.com/collections/loose-gemstones-kunzite): Explore loose kunzite gemstones featuring delicate pink to violet hues, admired for clarity, brilliance and elegant center-stone use.
-  Updated: 2026-12-08T11:38:33Z
+- [Loose Kunzite Gemstones](https://www.folkmarketgems.com/collections/loose-kunzite-gemstones): Explore loose kunzite gemstones featuring delicate pink to violet hues, admired for clarity, brilliance and elegant center-stone use.
+  Updated: 2026-12-30T17:01:05Z
   Total Products: 11
 - [Wholesale Cut Gemstones | Bulk Faceted Stones for Jewelry](https://www.folkmarketgems.com/collections/wholesale-loose-gemstones): Buy gemstone lots at competitive trade pricing. Bulk quantities available for jewelers, retailers and resellers worldwid
   Updated: 2026-12-10T21:23:07Z
@@ -1039,10 +1039,10 @@
   Updated: 2026-12-08T11:38:33Z
   Total Products: 0
 - [Prasiolite](https://www.folkmarketgems.com/collections/prasiolite-stones-green-amethyst): Natural Prasiolite — Facet-Grade Rough & Cut Green Amethyst Prasiolite, commercially known as green amethyst, is a naturally occurring or heat-treated variety of quartz with a distinctive pale-to-medium green color. This collection brings together facet-grade prasiolite rough, cut loose stones, and mixed-gem parcels sourced for lapidary use, gem cutting, and collector acquisition. Whether you are a faceter, a wholesale buyer, or a gemstone collector, this selection is built around material quality and cutting yield. What This Collection Offers Facet-Grade Prasiolite Rough The core of this collection is raw prasiolite rough selected for faceting quality — clean windowing, good transparency, and workable crystal form. Parcels range from individual pieces of 72–126 carats to bulk lots of 100 grams, 500 grams, and 1 kilogram. These are suited for gem cutters who need consistent, cuttable material without sorting through low-yield stock. Prices for rough parcels start from around $80 and scale with weight and quality, with bulk kilogram parcels available at $1,000. Mixed Facet-Grade Parcels Several listings combine prasiolite with complementary faceting rough — including lemon quartz, citrine, amethyst, aquamarine, emerald, and garnet. These mixed parcels are designed for lapidary workshops, gem dealers, and buyers who want variety in a single purchase. A 126-carat mixed parcel and a multi-gem facet  are examples of this format, offering multiple stone types at a consolidated price point. Faceted Loose Prasiolite For buyers who need finished stones, the collection includes cut prasiolite gemstones ready for setting. A 12-carat oval green amethyst is one example — a clean, faceted piece suitable for custom jewelry or resale. Cut stone availability is more limited than rough, but represents the finished end of the prasiolite supply chain available here. Parcel Sizes and Pricing Structure This collection is structured to serve buyers at different volume levels. Single-piece rough starts under $100 for smaller carat weights. Mid-range parcels of 50–100 grams are priced between $300–$380. Half-kilogram and kilogram lots are available for serious cutters and wholesale buyers, with pricing between $799 and $1,650 depending on grade and source. Starter deals and multi-gem bundles offer additional value for buyers building a lapidary inventory. Choosing the Right Prasiolite for Your Needs Select based on your intended use. If you are cutting individual stones, single rough pieces in the 70–130 carat range give you control over yield and shape planning. If you run a cutting operation or supply a workshop, the 500-gram and 1-kilogram parcels reduce per-carat cost and provide consistent material. For mixed-stone projects or variety in a single order, the multi-gem facet parcels are the most efficient option. Finished oval cuts are the right choice if you need stones ready for mounting without additional lapidary work. Who Buys From This Collection This collection is used by independent gem cutters and faceters sourcing raw material, lapidary supply businesses restocking inventory, jewelry designers who work with custom-cut stones, gemstone dealers and resellers building mixed-stone stock, and collectors focused on quartz varieties and green gemstones. Bulk pricing and parcel formats make it practical for trade buyers, while individual pieces serve hobbyists and small-scale cutters. Why Source Prasiolite From Folkmarketgems All prasiolite in this collection is listed with accurate weight, type, and intended use — rough is identified as facet-grade, and cut stones are described with carat weight and shape. Parcels are not padded with low-yield material. Mixed lots are assembled with usable stones across all included varieties. New arrivals are added regularly, and wholesale parcel formats are available for buyers who need volume. There are no inflated descriptions — what is listed is what ships. Secure Checkout & Worldwide Delivery All orders are processed through Shopify's secure checkout with encrypted payment handling. Prasiolite rough and cut stones are packaged to prevent damage in transit. International shipping is available to most destinations, with tracking provided on all orders. Bulk and wholesale parcels are packed with appropriate protective materials for safe delivery.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 13
 - [Spodumene](https://www.folkmarketgems.com/collections/spodumene-minerals): Shop natural Spodumene Kunzite — raw crystals, faceting rough & loose gems from Afghanistan. Wholesale deals available. Order at Folkmarketgems.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 21
 - [Sannan Skarn](https://www.folkmarketgems.com/collections/sannan-skarn-rare-minerals): Buy rare Sannan Skarn rough rock from Pakistan. Natural green chromium mineral for lapidary. Untreated, damage-free. Shop now at Folkmarketgems.
   Updated: 2026-12-08T11:38:32Z
@@ -1054,16 +1054,16 @@
   Updated: 2026-12-08T11:38:32Z
   Total Products: 31
 - [Red Gemstones](https://www.folkmarketgems.com/collections/red-gemstones): Shop natural red & pink gemstones: ruby, red spinel, rhodolite garnet & pink tourmaline. Ethically sourced,  options, wholesale parcels. Global shipping.
-  Updated: 2026-12-08T11:38:32Z
+  Updated: 2026-12-26T12:10:56Z
   Total Products: 363
 - [Blue Gemstones](https://www.folkmarketgems.com/collections/blue-gemstones): Shop natural blue gemstones like sapphire, aquamarine & lapis lazuli. Authentic crystals for jewelry, healing & collections. Worldwide shipping.
-  Updated: 2026-12-08T11:38:32Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 373
 - [Sold Out Gems and Minerals](https://www.folkmarketgems.com/collections/sold-out-gemstones-and-minerals): Sold Out – Limited Preorders Available While these items are currently sold out, selected gemstones are available for preorder. Preordered items will be similar in color / clarity/sizes, though minor variations in gemstone color, size, or quantity may occur. Since all our gemstones are 100% natural (not lab-created), each stone has its own unique characteristics. Natural variations in color, clarity, and cut are to be expected, making every piece one-of-a-kind. Preorder now to secure your item—limited stock remaining!
-  Updated: 2026-12-16T16:23:01Z
-  Total Products: 500
+  Updated: 2026-12-29T12:15:11Z
+  Total Products: 505
 - [Top  Gemstones](https://www.folkmarketgems.com/collections/top--products): Shop our best- jewelry and gemstones. Discover customer favorites and trending pieces that everyone loves. Quality gems at great prices.
-  Updated: 2026-12-08T11:38:32Z
+  Updated: 2026-12-29T10:24:18Z
   Total Products: 69
 - [Gems In Auction](https://www.folkmarketgems.com/collections/auction-gems): Bid on  loose gemstones at Folkmarketgems. Natural emeralds, rare stones & collector gems. Transparent pricing. Shop now.
   Updated: 2026-12-08T11:38:32Z
@@ -1080,14 +1080,11 @@
 - [Gems Identification Tool](https://www.folkmarketgems.com/collections/gems-identification-tool): Shop professional gem identification tools at Folkmarketgems. Test diamonds, sapphires & more with precision. Worldwide shipping. Order today.
   Updated: 2026-12-08T11:38:33Z
   Total Products: 1
-- [Rare Minerals](https://www.folkmarketgems.com/collections/rare-minerals): Shop rare minerals including emeralds, aquamarine, tourmaline & skarn specimens from Pakistan & Afghanistan.  origins. Worldwide shipping.
-  Updated: 2026-12-08T11:38:33Z
-  Total Products: 9
-- [Rough Gemstones - Uncut Stones Directly from Mines To You To You](https://www.folkmarketgems.com/collections/rough-gemstones): Ethically sourced rough / Uncut Gemstones for cutters for faceting, cabbing, carving, and for collecting being ethically sourced directly from mine. Untreated raw material  for cutters, collectors, and gemstone businesses worldwide.
-  Updated: 2026-12-16T16:28:06Z
-  Total Products: 468
+- [Rough Gemstones - Uncut Stones Directly from Mines To You](https://www.folkmarketgems.com/collections/rough-gemstones): Explore Natural Rough Gemstones – Facet, Cabs Grade - Rough for Collections being sourced directly from world renowned mines and regions. Our rough stones varieties are perfect for lapidary artist, gemstone cutter, crystal collector, jewelry maker, wholesaler, or reseller,
+  Updated: 2026-12-30T16:21:44Z
+  Total Products: 735
 - [Rough Emeralds](https://www.folkmarketgems.com/collections/rough-emerald-stones): Buy natural rough emeralds from Pakistan & Afghanistan. Faceting rough, specimens & lots. Untreated. Shop now at Folkmarketgems.
-  Updated: 2026-12-16T16:28:06Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 129
 - [Rough Sapphire](https://www.folkmarketgems.com/collections/rough-sapphire-stones): Shop natural rough sapphire crystals from Kashmir, Winza & more. Faceting rough, raw lots & parcel deals. Worldwide shipping. Buy at Folkmarketgems.
   Updated: 2026-12-08T11:38:33Z
@@ -1096,55 +1093,55 @@
   Updated: 2026-12-08T11:38:33Z
   Total Products: 45
 - [Rough Tourmaline](https://www.folkmarketgems.com/collections/rough-tourmaline-stones): Shop natural rough tourmaline crystals from Afghanistan & Pakistan. Faceting rough, mineral specimens & parcel deals. Worldwide shipping. Buy now.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-26T12:10:56Z
   Total Products: 98
 - [Rough Garnet](https://www.folkmarketgems.com/collections/rough-garnet-stones): Shop natural rough garnet — Tsavorite, Rhodolite, Almandine & more. Untreated, direct-source facet rough. Worldwide shipping. Buy now at Folkmarketgems.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 50
 - [Rough Aquamarine](https://www.folkmarketgems.com/collections/rough-aquamarine-stones): Buy natural rough aquamarine from Pakistan, Brazil & Madagascar. Faceting rough, lapidary parcels & mineral specimens. Secure checkout. Shop now.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 46
 - [Rough Peridot](https://www.folkmarketgems.com/collections/rough-peridot-stones): Buy natural rough peridot from Pakistan's Supat Mine. Faceting lots, crystals on matrix, Ludwigite inclusions & wholesale parcels. Shop now at Folkmarketgems.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 51
 - [Rough Topaz](https://www.folkmarketgems.com/collections/rough-topaz-stones): Shop facet-grade rough topaz: Swiss Blue, London Blue, Imperial Pink & Katlang varieties. Wholesale lots & single pieces. Secure checkout. Buy now.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T10:24:18Z
   Total Products: 52
 - [Rough Amethyst](https://www.folkmarketgems.com/collections/rough-amethyst-stones): Browse natural rough amethyst crystals and clusters for cutting, collecting, and display. Shop raw purple quartz material for lapidary and mineral buyers.
-  Updated: 2026-12-08T11:38:34Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 49
 - [Loose Tanzanite](https://www.folkmarketgems.com/collections/loose-tanzanite-gems): Buy loose tanzanite gemstones in oval, triangle & calibrated cuts. Wholesale parcels from 15–100 ct. Secure checkout & worldwide shipping. Shop now.
   Updated: 2026-12-08T11:38:34Z
   Total Products: 7
 - [Rough Citrine](https://www.folkmarketgems.com/collections/rough-citrine): Shop facet grade rough citrine in single pieces and bulk lots. Natural, Brazil-origin cutting material for lapidary artists. Order now at Folkmarketgems.
-  Updated: 2026-12-08T11:38:34Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 24
 - [Rough Tsavorite Garnets](https://www.folkmarketgems.com/collections/rough-tsavorite-garnets): Buy natural rough tsavorite garnet from Kenya & Madagascar. Facet-grade lots from 7 to 500+ carats. Worldwide shipping. Shop now at Folkmarketgems.
   Updated: 2026-12-08T11:38:34Z
   Total Products: 24
 - [Afghanistan Origin Gemstones and Minerals](https://www.folkmarketgems.com/collections/afghanistan-origin-gemstones-and-minerals): Shop 287+ Afghanistan-origin gemstones: Panjshir emeralds, rubies, lapis lazuli, tourmaline & more. Direct-source rough & loose gems. Buy now.
-  Updated: 2026-12-21T15:58:37Z
+  Updated: 2026-12-29T18:03:26Z
   Total Products: 311
 - [Myanmar Origin Gemstones - Burma Gems](https://www.folkmarketgems.com/collections/burma-origin-gemstones-and-minerals): Shop Burma origin gemstones: Mogok Spinels, Burmite Amber, Sapphires & more. Wholesale & retail lots. Worldwide shipping. Buy at Folkmarketgems.
-  Updated: 2026-12-08T11:38:34Z
+  Updated: 2026-12-29T11:03:14Z
   Total Products: 44
 - [Sri Lanka Origin Gemstones](https://www.folkmarketgems.com/collections/siri-lanka-origin-gemstones): Shop  Sri Lanka gemstones — Ceylon sapphires, loose stones & lapidary rough. Wholesale pricing, worldwide shipping. Buy now at Folkmarketgems.
-  Updated: 2026-12-08T11:38:34Z
+  Updated: 2026-12-29T11:03:15Z
   Total Products: 60
 - [Madagascar Origin Gemstones and Minerals](https://www.folkmarketgems.com/collections/madagascar-origin-gemstones-and-minerals): Shop authentic Madagascar rough gemstones & minerals at Folkmarketgems — sapphire, tourmaline, moonstone, aquamarine & more. Natural, untreated, wholesale available.
-  Updated: 2026-12-08T11:38:33Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 187
 - [Brazilian Origin Gemstones and Minerals](https://www.folkmarketgems.com/collections/brazilian-origin-gemstones-and-minerals): Shop Brazilian Amethyst, Aquamarine, citrine, prasiolite, lemon quartz, Topaz & more for faceting, jewelry designing and collection. Direct-source pricing. Order now at Folkmarketgems.
-  Updated: 2026-12-08T11:38:34Z
+  Updated: 2026-12-29T12:15:11Z
   Total Products: 144
 - [Mozambique Origin Gems and Minerals](https://www.folkmarketgems.com/collections/mozambique-origin-gems-and-minerals): Shop Mozambique rubies, sapphires & corundum rough. Raw crystals, faceting rough & loose stones. Wholesale deals available. Order now at Folkmarketgems.
-  Updated: 2026-12-08T11:38:34Z
+  Updated: 2026-12-29T11:03:13Z
   Total Products: 15
 - [Hot  Global Gems - Priority Gems](https://www.folkmarketgems.com/collections/fast-track-gems-hot--global-gems): Shop hot-  natural gemstones with priority dispatch. Loose stones, wholesale parcels & rare minerals sourced from Bangkok. Folkmarketgems.
-  Updated: 2026-12-21T15:58:37Z
+  Updated: 2026-12-29T10:24:18Z
   Total Products: 315
 - [Hot  Rough Gems - Priority Picks](https://www.folkmarketgems.com/collections/fast-track-hot--rough-gems): Shop top- natural rough gemstones sourced via Bangkok. Facet-grade rough, wholesale parcels & priority dispatch. Trusted by lapidaries worldwide.
-  Updated: 2026-12-21T15:58:37Z
+  Updated: 2026-12-29T10:24:18Z
   Total Products: 185
 - [Hot  Loose Gemstones - Priority Picks](https://www.folkmarketgems.com/collections/fast-track-hot--loose-gemstones): Shop top- loose gemstones: emeralds, sapphires, rubies, tanzanite, spinels & more. Bulk deals, calibrated parcels &  stones. Order now.
   Updated: 2026-12-08T11:38:33Z
@@ -1156,7 +1153,7 @@
   Updated: 2026-12-08T11:38:33Z
   Total Products: 39
 - [Green Gemstones](https://www.folkmarketgems.com/collections/green-gemstones): Shop natural green gemstones — rough emeralds, peridot, tourmaline & prasiolite. Direct-from-mine sourcing. Worldwide shipping. Buy now at Folkmarketgems.
-  Updated: 2026-12-16T16:28:06Z
+  Updated: 2026-12-26T12:10:56Z
   Total Products: 543
 - [Specimens from Pakistan](https://www.folkmarketgems.com/collections/specimens-from-pakistan): Explore mineral specimens from Pakistan at Folkmarketgems. Compare collector pieces by crystal form, size, condition and available locality details.
   Updated: 2026-12-10T15:24:45Z
@@ -1269,7 +1266,7 @@
     Author: Samina Gulzar
     Tags: Did you Know?, FAQs of Gems, Gems  Guidelines, gemstone buying guide, How to?, Market Trends of Gemstones and Jewelry, People Also Ask, Tips
   - [Are Loose Gemstones Worth Buying? Complete  Guide 2025-2026](https://www.folkmarketgems.com/blogs/gemstones-and-minerals-buying-guide/are-loose-gemstones-worth-buying): Are Loose Gemstones Worth Buying? Complete  Guide 2025-2026
-    Updated: 2026-12-16T10:43:18Z
+    Updated: 2026-12-26T17:34:12Z
     Author: Samina Gulzar
     Tags: Did you Know?, FAQs of Gems, gems and Minerals Price guide, Gems  Guidelines, People Also Ask, Tips
 - [Blog - Learn Natural Gemstones, Minerals, Crystals Info, News, Tips, Researches](https://www.folkmarketgems.com/blogs/gems-and-mineral-information)
@@ -1410,7 +1407,7 @@
     Author: Samina Gulzar
     Tags: FAQs of Gems, Lapidary Tips, Tips
   - [How to Identify Stones Through Observations of Internal Inclusion Types?](https://www.folkmarketgems.com/blogs/gems-and-mineral-information/stones-identification-by-internal-inclusion-types-observations)
-    Updated: 2026-12-16T10:04:34Z
+    Updated: 2026-12-25T17:28:33Z
     Author: Samina Gulzar
     Tags: FAQs of Gems, gemstone identification, How to?, Technical and Scientific Facts about Gemstones
   - [From Earth's Depths to Your Eyes: Discovering Raw Sapphire and Ruby Crystals](https://www.folkmarketgems.com/blogs/gems-and-mineral-information/a-gleaming-marvel-exploring-raw-sapphire-and-ruby-crystals): <p class="p1"><span class="s1">Journey with us on a stunning exploration into the heart touching world of raw sapphire and ruby crystals. These beautiful gemstones, formed deep within the Earth's depths, have attracted the civilizations throughout history with their unrivaled beauty and symbolism. Join us as we unveil the origins, unique characteristics, and the intricate journey these gems undertake to reach your eyes.</span></p>
@@ -1587,8 +1584,8 @@
     Author: Wholesale Jewelry. Bn
     Tags: About FolkmarketGems, FAQs of Gems, How to?
   - [Is It Safe to Buy Gemstones Online? The Story of Alex and the Emily](https://www.folkmarketgems.com/blogs/gems-and-mineral-information/is-it-safe-to-buy-gemstones-online): Alex is conscious about buying genuine sapphire ring for his lover. He does not know where to go for buying real gemstones online? This articles highlights Alex story how did he find?
-    Updated: 2026-12-16T10:04:38Z
-    Author: Wholesale Jewelry. Bn
+    Updated: 2026-12-25T17:19:48Z
+    Author: Samina Gulzar
     Tags: FAQs of Gems, gemstone buying guide, How to?, Tips
   - [Shocking Secrets of Natural Crystals: What Nikola Tesla Discovered](https://www.folkmarketgems.com/blogs/gems-and-mineral-information/shocking-secrets-of-crystals-what-nikola-tesla-discovered): Nicola Tesla had outstanding work about crystals and their effects on human body. His work linked the crystals both scientifically and metaphysically.
     Updated: 2026-12-16T10:04:39Z
@@ -1603,7 +1600,7 @@
     Author: Samina Gulzar
     Tags: A to Z Gemstones, Did you know?, FAQs of Gems, gems and Minerals Price guide, Gems  Guidelines
   - [Common FAQs About Buying Loose Gemstones](https://www.folkmarketgems.com/blogs/gems-and-mineral-information/faqs-about-buying-loose-gemstones): <p>What you have in mind when buying loose gemstones whether individual pieces for your birthstone or wholesale stones to start business.. Learn here.... </p>
-    Updated: 2026-12-16T10:04:39Z
+    Updated: 2026-12-26T17:17:21Z
     Author: Samina Gulzar
     Tags: Did you know?, FAQs of Gems, Market Trends of Gemstones and Jewelry, Tips
   - [Is Zircon a Birthstone of December? Buy Natural Zircon Stones & Loose Zircon Gemstones](https://www.folkmarketgems.com/blogs/gems-and-mineral-information/december-zircon-birthstone): Is Zircon a Birthstone of December? Buy Natural Zircon Stones & Loose Zircon Gemstones
@@ -1655,7 +1652,7 @@
     Author: Samina Gulzar
     Tags: A to Z Gemstones, Did you Know?, FAQs of Gems, Gems  Guidelines, Market Trends of Gemstones and Jewelry
   - [Gemstone Market  Guide 2026: Growth Forecasts & Statistics](https://www.folkmarketgems.com/blogs/gems-and-mineral-information/-opportunity-in-gemstone-market): Gemstone Market  Guide 2026: Growth Forecasts & Statistics
-    Updated: 2026-12-16T10:04:40Z
+    Updated: 2026-12-25T17:29:23Z
     Author: Samina Gulzar
     Tags: buying gems guide, Gems  Guidelines
   - [Complete Guide: What Equipment Do I Need to Start Faceting Rough Gemstones?](https://www.folkmarketgems.com/blogs/gems-and-mineral-information/where-to-buy-equipments-to-start-faceting): Complete Guide: What Equipment Do I Need to Start Faceting Rough Gemstones?
@@ -1711,7 +1708,7 @@
     Author: Samina Gulzar
     Tags: Best Places to Buy Gems, Did you Know?, FAQs of Gems, Gems  Guidelines, Market Trends of Gemstones and Jewelry, Tips
   - [US Gemstone Tariffs 2025-2026: Smart Buying Guide for Jewelers | Folkmarketgems](https://www.folkmarketgems.com/blogs/gems-and-mineral-information/smart-buying-after-new-usa-tarrifs): US Gemstone Tariffs 2025-2026: Smart Buying Guide for Jewelers | Folkmarketgems
-    Updated: 2026-12-16T10:04:42Z
+    Updated: 2026-12-25T17:33:04Z
     Author: Samina Gulzar
     Tags: Did you Know?, FAQs of Gems, Gems  Guidelines, Market Trends of Gemstones and Jewelry, News, Tips
   - [Rough to Ring Yield Ratio: How Much Rough Gemstone Loose When Cutting?](https://www.folkmarketgems.com/blogs/gems-and-mineral-information/learn-rough-gems-yields-ratio): <p><meta charset="utf-8"><span>Not all rough gemstones cut equal. The rough-to-ring yield ratio tells you exactly how much of your rough will survive the cutting process — and how to calculate whether a purchase is worth it. From sapphire to emerald, learn what yield percentages to expect, what factors affect them, and how to avoid costly mistakes before the first cut.</span></p>
@@ -1759,7 +1756,7 @@
     Author: Samina Gulzar
     Tags: A to Z Gemstones, september birthstone
   - [September Birthstone! Lapis Lazuli Stone Meaning, History, Symbolism, and More](https://www.folkmarketgems.com/blogs/birthstones-for-each-month/september-birthstone-spotlight-lapis-lazuli-history-symbolism-and-more): Lapis Lazuli, the September birthstone, boasts a deep blue allure and have stories back to Pyramid. Its unique meanings and symbolism makes it a choice for September-born individuals.
-    Updated: 2026-12-16T10:35:18Z
+    Updated: 2026-12-25T17:20:04Z
     Author: Samina Gulzar
     Tags: september birthstone
   - [November Birthstone Topaz: Meaning, Colors & Properties](https://www.folkmarketgems.com/blogs/birthstones-for-each-month/november-birthstone-topaz): November Birthstone Topaz: Meaning, Colors & Properties
@@ -1866,7 +1863,7 @@
 - [HTML sitemap for products](https://www.folkmarketgems.com/pages/avada-sitemap-products): Products 1kg Smoky Citrine for Faceting, Carving and Cabbing | Raw Citrine Stones 4pcs Black Tourmaline Raw Stone - Black tourmaline Crystals 1 Big...
   Updated: 2024-12-20T21:33:45Z
 - [Gemstones A–Z: Names, Pictures, Colors & Types | Folkmarketgems](https://www.folkmarketgems.com/pages/list-of-gemstones): .fmg-gem-table-wrap{width:100%;margin:28px 0;overflow:visible}.fmg-gem-table-wrap *{box-sizing:border-box}.fmg-gem-table{display:block;width:100%;b...
-  Updated: 2026-12-15T10:35:53Z
+  Updated: 2026-12-26T17:45:28Z
 - [List of Gemstones in Pakistan- Gemstones of Pakistan](https://www.folkmarketgems.com/pages/list-of-gemstones-in-pakistan): window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-3LDJJ82HPE'); Paki...
   Updated: 2026-12-04T15:39:31Z
 - [Identity Verification Form](https://www.folkmarketgems.com/pages/authorization-form)
@@ -1917,8 +1914,8 @@
   Updated: 2025-10-11T11:10:57Z
 - [Get Quote](https://www.folkmarketgems.com/pages/get-quote)
   Updated: 2025-12-10T18:55:22Z
-- [Gemstone Glossary: Rough, Faceted & Mineral Terms](https://www.folkmarketgems.com/pages/gemstone-glossary): This gemstone glossary explains common gemstone, rough stone, and lapidary terms in clear, simple language. It is designed for beginners, jewelry m...
-  Updated: 2026-01-21T18:44:09Z
+- [Gemstone Glossary: Rough, Faceted & Mineral Terms](https://www.folkmarketgems.com/pages/gemstone-glossary): Folkmarketgems · Gemstone learning guide Explore the language of gemstones This gemstone glossary explains common gemstone, rough stone, and lapida...
+  Updated: 2026-12-24T12:18:47Z
 - [ Marketing Offers](https://www.folkmarketgems.com/pages/affiliating-marketing-offers)
   Updated: 2026-04-04T18:42:08Z
 - [Gemstones by Origin: Pakistan Gems, Afghan Gems, Sri Lanka, Mozambique, Burma, Brazil & More](https://www.folkmarketgems.com/pages/gemstones-by-origin): 
@@ -1937,7 +1934,7 @@
 ## Policies
 
 - [Privacy Policy](https://www.folkmarketgems.com/policies/privacy-policy)
-  Updated: 2026-12-15T16:11:40Z
+  Updated: 2026-12-23T17:23:59Z
 - [Shipping Policy](https://www.folkmarketgems.com/policies/shipping-policy)
   Updated: 2026-10-06T23:21:43Z
 - [Refund Policy](https://www.folkmarketgems.com/policies/refund-policy)
