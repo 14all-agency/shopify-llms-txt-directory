@@ -6,7 +6,7 @@
 - Timezone: Europe/Rome
 - Created At: 2026-01-03T14:17:58Z
 - Contact Email: spiegora.team@gmail.com
-- Updated At: 2026-12-23T01:18:53.965Z
+- Updated At: 2026-12-31T00:17:15.965Z
 
 ## Products
 
@@ -151,7 +151,7 @@
   Image: https://cdn.shopify.com/s/files/1/0971/2091/1743/files/C_da_zero__impara_a_programmare.png?v=1797289818
   Price: 49,99 € EUR
 - [Informatica Concorsi Pubblici 2027 | 1.000 quiz e manuale](https://spiegora.it/products/informatica-concorsi-pubblici-2027): Preparati alla prova di informatica dei concorsi pubblici 2027 con il manuale PDF, 1.000 quiz commentati, 50 simulazioni a tempo e 300 domande per l’orale.
-  Updated: 2026-12-18T00:55:11Z
+  Updated: 2026-12-25T02:13:14Z
   Vendor: Spiegora
   Product Type: Kit preparazione certificazione
   Availability: Available
