@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-11-05T01:46:10Z
 - Contact Email: pawhaven84@gmail.com
-- Updated At: 2026-12-24T00:16:17.551Z
+- Updated At: 2026-12-31T00:16:25.562Z
 
 ## Products
 
@@ -23,21 +23,21 @@
     Availability: Available
     Price: $21.99 USD
 - [SodaPup Bone eChew Nylon Dog Chew Toy | PawHaven](https://pawhaven84.myshopify.com/products/bone-echew-ultra-durable-nylon-dog-chew-toy-for-aggressive-chewers-usa-made): Shop the USA-made SodaPup Bone eChew, a nylon chew toy for medium and large dogs. Supervise chewing and replace when worn.
-  Updated: 2026-12-22T14:15:35Z
+  Updated: 2026-12-29T20:27:56Z
   Vendor: SodaPup/True Dogs, LLC
   Product Type: Nylon Dog Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/bone-echew-ultra-durable-nylon-dog-chew-toy-for-aggressive-chewers-usa-made-4100801.jpg?v=1796923388
   Price: $12.99 USD
 - [KONG ZoomGroom Dog Grooming & Bath Brush | PawHaven](https://pawhaven84.myshopify.com/products/kong-zoomgroom-dog-grooming-bath-brush): Shop the KONG ZoomGroom rubber dog brush for dry grooming or bath time. Flexible rubber tips help lift loose hair and distribute shampoo.
-  Updated: 2026-12-21T23:14:36Z
+  Updated: 2026-12-30T01:14:36Z
   Vendor: Jeffers
   Product Type: Animal & Pet Supplies > Pet Grooming > Pet Combs & Brushes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/kong-zoomgroom-dog-grooming-bath-brush-7700330.jpg?v=1796923385
   Price: $7.99 USD
 - [Farm to Pet Elk Antler Dog Chews | PawHaven](https://pawhaven84.myshopify.com/products/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs): Shop whole and split elk antler chews in multiple sizes. Choose by your dog's weight and chewing style; supervise and follow safety guidance.
-  Updated: 2026-12-23T22:42:31Z
+  Updated: 2026-12-30T22:43:45Z
   Vendor: Farm To Pet
   Product Type: Antler Dog Chew
   Availability: Available
@@ -75,7 +75,7 @@
     Image: https://cdn.shopify.com/s/files/1/0849/1171/8639/files/elk-antler-dog-chews-all-natural-whole-and-split-elk-antler-chews-for-dogs-7075882.png?v=1796923690
     Price: $59.95 USD
 - [Flapping Bird Interactive Cat Toy | PawHaven](https://pawhaven84.myshopify.com/products/flapping-bird-interactive-cat-toy): Keep indoor cats engaged with a flapping bird toy featuring chirping sounds and soft faux fur. Explore this interactive cat toy at PawHaven.
-  Updated: 2026-12-22T18:14:43Z
+  Updated: 2026-12-27T17:14:34Z
   Vendor: Midfox
   Product Type: Pet Toys
   Availability: Available
