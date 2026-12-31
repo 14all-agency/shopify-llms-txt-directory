@@ -6,7 +6,7 @@
 - Timezone: Europe/Vilnius
 - Created At: 2024-10-31T17:49:19Z
 - Contact Email: hello@ciatau.com
-- Updated At: 2026-12-24T00:39:11.885Z
+- Updated At: 2026-12-31T00:41:41.293Z
 
 ## Products
 
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Blue_Folk_Pattern_Ribbon_Scarf_Box_CIATAU.jpg?v=1784725711
   Price: €35.00 EUR
 - [Lilac Baltic Sashes Silk Ribbon, 100% Silk | CIATAU](https://ciatau.com/products/lilac-baltic-sashes-silk-ribbon-scarf): Lilac Baltic sash pattern on 100% silk. Style as a headband, ponytail wrap, or bag charm. 85x5cm / 34x2in, hand-sewn hem.
-  Updated: 2026-12-23T00:00:10Z
+  Updated: 2026-12-26T06:35:51Z
   Vendor: CIATAU
   Product Type: Silk Ribbon Scarf
   Availability: Available
@@ -74,7 +74,7 @@
   Image: https://cdn.shopify.com/s/files/1/0861/1440/2569/files/Latte_Folk_Pattern_Ribbon_Scarf_Box_CIATAU.jpg?v=1784725633
   Price: €35.00 EUR
 - [Coral Baltic Sashes Silk Ribbon, 100% Silk | CIATAU](https://ciatau.com/products/coral-baltic-sashes-silk-ribbon-scarf): Coral Baltic sash pattern on 100% silk. Style as a headband, ponytail wrap, or bag charm. 85x5cm / 34x2in, hand-sewn hem.
-  Updated: 2026-12-23T00:00:11Z
+  Updated: 2026-12-27T00:59:00Z
   Vendor: CIATAU
   Product Type: Silk Ribbon Scarf
   Availability: Available
