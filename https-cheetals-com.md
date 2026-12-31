@@ -6,7 +6,7 @@
 - Timezone: America/Halifax
 - Created At: 2023-03-08T15:01:41Z
 - Contact Email: info@cheetals.com
-- Updated At: 2026-12-23T01:07:32.169Z
+- Updated At: 2026-12-31T01:04:56.621Z
 
 ## Products
 
@@ -197,6 +197,14 @@
     Updated: 2026-12-22T12:00:46Z
     Author: CHEETALS
     Tags: cash flow, earn money from rental properties, first time home buyers, generate income through real estate, home buyer due-diligence, income, , passive income, property management, real estate
+  - [Must-Know Due-Diligence Tips for Future Home Buyers](https://cheetals.com/blogs/news/must-know-due-diligence-tips-for-future-home-buyers): Must-Know Due-Diligence Tips for Future Home Buyers
+    Updated: 2026-12-24T12:00:58Z
+    Author: CHEETALS
+    Tags: buyer due diligence, finance, first time home buyers, home buyer due-diligence, home buying, , passive income, property research, real estate investing, realty
+  - [Passive Income Mastery for First-Time Home Buyers](https://cheetals.com/blogs/news/passive-income-mastery-for-first-time-home-buyers): Passive Income Mastery for First-Time Home Buyers
+    Updated: 2026-12-29T12:01:03Z
+    Author: CHEETALS
+    Tags: first time home buyers, home buyer due-diligence, home buying, investing, passive income, passive income for buyers, property investing, real estate, real estate wealth building, rental
 
 ## Store Pages
 
