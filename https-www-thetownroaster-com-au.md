@@ -8,12 +8,12 @@
 - Timezone: Australia/Melbourne
 - Created At: 2021-03-17T00:53:52Z
 - Contact Email: contact@thetownroaster.com.au
-- Updated At: 2026-12-24T00:43:26.686Z
+- Updated At: 2026-12-31T00:45:10.011Z
 
 ## Products
 
 - [Big Easy Espresso Blend coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/big-easy-espresso-blend): Buy our most popular coffee, Big Easy Espresso Blend coffee beans from The Town Roaster. A rich coffee with a sweet chocolate finish. Free Delivery for orders over $30.
-  Updated: 2026-12-22T22:27:38Z
+  Updated: 2026-12-27T22:30:25Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -73,7 +73,7 @@
     Availability: Available
     Price: $68.00 AUD
 - [Coffee Espresso Blend Subscription at The Town Roaster](https://www.thetownroaster.com.au/products/espresso-blend-subscription): Never run out of coffee again with Espresso Blend Subscription coffee beans from The Town Roaster. With Free Delivery for all subscriptions.
-  Updated: 2026-12-19T04:04:13Z
+  Updated: 2026-12-29T07:28:31Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -133,7 +133,7 @@
     Availability: Available
     Price: $62.00 AUD
 - [Coffee Single Origin Espresso Subscription at The Town Roaster](https://www.thetownroaster.com.au/products/single-origin-espresso-subscription): Never run out of coffee again with Single Origin Espresso Roast Subscription coffee beans from The Town Roaster. With Free Delivery for all subscriptions.
-  Updated: 2026-12-18T20:46:45Z
+  Updated: 2026-12-27T03:45:07Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -214,7 +214,7 @@
   Image: https://cdn.shopify.com/s/files/1/0554/8756/1911/files/Aeropress_Filters.png?v=1774053346
   Price: $16.50 AUD
 - [Colombia Popayan Decaf coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/colombia-decaf): Buy Colombia Popayan Decaf coffee beans from The Town Roaster. This coffee is nicely balanced with a chocolate sweetness. With Free Delivery for orders over $30.
-  Updated: 2026-12-16T21:11:13Z
+  Updated: 2026-12-30T11:56:36Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -514,7 +514,7 @@
     Availability: Available
     Price: $73.00 AUD
 - [Organic Espresso Blend coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/organic-blend): Buy Organic Espresso Blend coffee beans from The Town Roaster. Sourced from Fair-Trade & Organic coffee producers. With Free Delivery for orders over $30.
-  Updated: 2026-12-16T21:11:19Z
+  Updated: 2026-12-30T11:56:36Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -698,7 +698,7 @@
     Availability: Available
     Price: $83.00 AUD
 - [Single Origin Sumatra Asman Gayo Mill coffee beans at The Town Roaster](https://www.thetownroaster.com.au/products/sumatra-asman-gayo-mill): Buy Single Origin Sumatra Asman Gayo Mill Light Espresso Roast coffee beans from The Town Roaster. With Free Delivery for orders over $30.
-  Updated: 2026-12-20T20:54:32Z
+  Updated: 2026-12-28T08:59:42Z
   Vendor: The Town Roaster
   Product Type: Coffee
   Availability: Available
@@ -761,10 +761,10 @@
 ## Collections
 
 - [Coffee Beans](https://www.thetownroaster.com.au/collections/products): Buy coffee beans online from The Town Roaster. Espresso blends, Single Origins and Filter Roast coffee beans available.
-  Updated: 2026-12-22T12:09:35Z
+  Updated: 2026-12-28T12:07:39Z
   Total Products: 45
 - [Coffee Subscriptions](https://www.thetownroaster.com.au/collections/subscriptions): Buy The Town Roaster Coffee Subscription and never run out of coffee
-  Updated: 2026-12-22T12:09:35Z
+  Updated: 2026-12-29T12:08:49Z
   Total Products: 7
 - [Equipment](https://www.thetownroaster.com.au/collections/equipment): Filter papers and reuasble cups for your coffee making needs.
   Updated: 2026-12-17T12:07:48Z
