@@ -6,7 +6,7 @@
 - Timezone: Africa/Monrovia
 - Created At: 2024-10-22T09:47:11Z
 - Contact Email: barnabilar@barnabilar.is
-- Updated At: 2026-12-23T00:49:31.786Z
+- Updated At: 2026-12-31T00:48:10.276Z
 
 Barnabilar.is is an Iceland-based e-commerce store specializing in electric ride-on cars, buggies, and vehicles for children. The store offers high-powered battery-operated cars designed for outdoor and indoor use, combining safety, durability, and fun.
 
@@ -17,28 +17,28 @@ Barnabilar.is serves families across Iceland with delivery options, local pickup
 ## Products
 
 - [Auka fjarstýring](https://barnabilar.is/products/fjarstyring): Auka Buggy fjarstýring.
-  Updated: 2026-12-16T17:44:34Z
+  Updated: 2026-12-24T00:03:54Z
   Vendor: My Store
   Product Type: Fjarstýring
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/5435/2058/files/Screenshot2024-11-25at16.12.49.png?v=1732551246
   Price: kr 9,800.00 ISK
 - [Framdekk](https://barnabilar.is/products/framdekk): Auka buggy framdekk.
-  Updated: 2026-12-16T17:44:35Z
+  Updated: 2026-12-24T00:03:56Z
   Vendor: My Store
   Product Type: Dekk
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/5435/2058/files/C63404BD-0858-4895-A5F9-3781CC48D176_2000x_jpg.webp?v=1732617764
   Price: kr 14,900.00 ISK
 - [Afturdekk](https://barnabilar.is/products/afturdekk): Auka buggy afturdekk.
-  Updated: 2026-12-16T17:44:35Z
+  Updated: 2026-12-24T00:03:57Z
   Vendor: My Store
   Product Type: Dekk
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/5435/2058/files/C63404BD-0858-4895-A5F9-3781CC48D176_2000x_jpg_ab1b2a48-54d6-45bb-bae1-070b505fb025.webp?v=1732617999
   Price: kr 14,900.00 ISK
 - [Framljós](https://barnabilar.is/products/framljos): Hægt er að fá stakt framljós eða sett.
-  Updated: 2026-12-16T17:44:36Z
+  Updated: 2026-12-24T00:03:59Z
   Vendor: My Store
   Product Type: Ljós
   Availability: Available
@@ -52,42 +52,42 @@ Barnabilar.is serves families across Iceland with delivery options, local pickup
     Image: https://cdn.shopify.com/s/files/1/0680/5435/2058/files/Screenshot_2024-11-26_at_10.53.52_c586749d-9d56-46fa-8346-156715e940c0.png?v=1732619153
     Price: kr 8,900.00 ISK
 - [Buggy aftur fjöðrun](https://barnabilar.is/products/buggy-aftur-fjodrun): Auka buggy aftur fjöðrun selst í setti.
-  Updated: 2026-12-16T17:44:36Z
+  Updated: 2026-12-24T00:04:00Z
   Vendor: My Store
   Product Type: Fjöðrun
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/5435/2058/files/0ECF87D8-0E41-453E-AC8B-815A22443E0A_2000x_jpg.webp?v=1732621070
   Price: kr 21,900.00 ISK
 - [Auka hleðslutæki](https://barnabilar.is/products/auka-hledslutaeki): Auka hleðslutæki- CHALLENGER EÐA BUGGY.
-  Updated: 2026-12-16T17:44:36Z
+  Updated: 2026-12-24T00:04:01Z
   Vendor: My Store
   Product Type: Hleðsla
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/5435/2058/files/326976D0-A3DE-407A-846D-262FDEEA0BCE_2000x_jpg.webp?v=1732628513
   Price: kr 8,900.00 ISK
 - [Auka sæti](https://barnabilar.is/products/auka-saeti): Auka sæti fyrir buggy.
-  Updated: 2026-12-16T17:44:36Z
+  Updated: 2026-12-24T00:04:02Z
   Vendor: My Store
   Product Type: Sæti
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/5435/2058/files/H21db64e0f2e9425094c5db769695e3c92_webp.jpg?v=1732628837
   Price: kr 30,900.00 ISK
 - [Samsetning á Barnabíl ( báðar gerðir)](https://barnabilar.is/products/samsetning-a-barnabil): Meðalmaður er ca 35 minútur að setja saman barnabíl. ef þú treystir þér ekki í það þá getum við gert það fyrir þig. athugið þó að þá þurfum við að taka hann úr umbúðunum og getum ekki sent hann á landsbyggðina. þetta er gert utan hefðbundins verslunartíma og gæti tafið afhendingu.
-  Updated: 2026-12-16T17:44:38Z
+  Updated: 2026-12-24T00:04:03Z
   Vendor: Barnabílar
   Product Type: Samsetning
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/5435/2058/files/il_fullxfull.2952514006_hia9.webp?v=1742134416
   Price: kr 20,000.00 ISK
 - [Ofur Buggy Neon Green](https://barnabilar.is/products/nyr-ofur-buggy-neon-green): Ítarlegir lúxuseiginleikar: ✅ Mótorar 4 x 795W fyrir öfluga frammistöðu✅ Hámarkshraði: Nær allt að 12 km/h - 3 hraða stillingar í boði.✅ Hámarksburðargeta: 75 kg✅ Langur notkunartími: 24V7Ah rafhlaða, yfir 1 klst leiktími.✅ Dekk: Gúmmídekk fyrir gott grip á grasi, möl og mold.✅ Stillanleg sæti með öryggisbelti.✅ Fjöðrunarbúnaður: Fram og aftur með fjaðrun fyrir mjúka torfæruför.✅ Fjarstýring: 2.4GHz Bluetooth RC fyrir foreldrastýringu. 🎵 Afþreying & Tækni: MP3 tónlistarkerfi með skjá USB tengi LED fram- og afturljós Auðveld ræsing með hnappi ✅ Aðrir eiginleikar: Tvö rúmgóð sæti Mjúk ræsing fyrir jafna hröðun Undirvagnsvörn sem eykur endingu Afturhleri fyrir raunhæft UTV útlit Aldursbil: Hentar börnum frá 3 til 8 ára
-  Updated: 2026-12-16T17:44:39Z
+  Updated: 2026-12-24T00:04:05Z
   Vendor: Barnabílar
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0680/5435/2058/files/zforce-rzr-turbo-24v-ride-on-buggy-4x795w-motors-2-seater-utv-15-kmh-220-lbs-capacity-leather-seats-eva-tires-mp4-remote-control-642862.webp?v=1765197789
   Price: kr 149,900.00 ISK
 - [Rafmagnshjól jafnvægishjól 250W Brushless Motor 24V götu/torfæru !](https://barnabilar.is/products/rafmagnshjol-jafnvaegishjol-250w-brushless-motor-24v-gotu-torfaeru): ✅ Öflugur mótor og rafhlaða: Útbúið með 24V + 250W burstalausum mótor og fjarlægjanlegri Li-on rafhlöðu fyrir hnökralausa frammistöðu. ✅ Stillanlegir hraðahamir: Býður upp á þrjú hraðastig – Lágt: 11 km/klst, Mið: 19 km/klst, Hátt: 23 km/klst. ✅ Traust hönnun: Smíðað úr álblendigrind og loftdekkjum með slöngu fyrir stöðugan og mjúkan akstur. ✅ Þægindaeiginleikar: Inniheldur leðursæti, fóthvílu og þægilegt handfang fyrir notalega upplifun. ✅ Öryggiskerfi: Búið diskabremsu með straumrofi og handbremsu fyrir hámarksöryggi. ✅ Þyngdaeiginleikar: Ber allt að 60 kg þyngd, og nettóþyngd 13,2 kg. ✅ Þéttar mál: Vöru sem auðveldar geymslu og flutning.
-  Updated: 2026-12-16T17:44:39Z
+  Updated: 2026-12-24T00:04:05Z
   Vendor: Barnabílar
   Product Type: 
   Availability: Available
@@ -136,7 +136,7 @@ Barnabilar.is serves families across Iceland with delivery options, local pickup
 ## Policies
 
 - [Privacy Policy](https://barnabilar.is/policies/privacy-policy)
-  Updated: 2026-12-15T16:24:26Z
+  Updated: 2026-12-24T02:26:08Z
 
 ## Key Product Categories
 
