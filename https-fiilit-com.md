@@ -6,12 +6,12 @@
 - Timezone: Europe/Paris
 - Created At: 2017-10-12T15:13:09Z
 - Contact Email: fiilit@parfumduvoyage.com
-- Updated At: 2026-12-23T00:41:40.568Z
+- Updated At: 2026-12-31T00:39:37.640Z
 
 ## Products
 
-- [SURYA Bali, eau de parfum 50 ml, florale solaire, frangipanier et ylang | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-voyage-surya-bali): Surya : le soleil, en balinais. C'est un parfum qui irradie la volupté. La fleur solaire du frangipanier s'associe à l'élégance de la tubéreuse et à la chaleur de l'Ylang Ylang. Les notes enivrantes de vanille et les baumes miellés d'élémi signent ce sillage d'une sensualité absolue. Osez un parfum aussi ardent que le soleil.
-  Updated: 2026-12-22T15:10:53Z
+- [SURYA Bali, eau de parfum 50 ml, florale solaire, frangipanier et ylang | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-voyage-surya-bali): Surya Bali, eau de parfum : bergamote, fleur de frangipanier et santal. Solaire, floral, crémeux. L'île des Dieux. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T23:11:55Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -40,8 +40,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/surya-bali-eau-de-parfum-7251186.jpg?v=1769187696
     Price: 189,00 € EUR
-- [TUMBAO Cuba, eau de parfum 50 ml, boisée épicée, tabac et rhum | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-tumbao-cuba): Tumbao : le rythme de Cuba, cette manière charmante de danser. Cette création capture l'esprit d'une bodeguita festive : elle s’ouvre sur des notes  de citron vert, de gingembre bleu et de cardamome. Le tabac blond et le rhum brun apportent une chaleur mystérieuse, tandis que le piri-piri signe le sillage d'une touche sensuelle et piquante. Un parfum puissant et vibrant. Osez un sillage qui a le rythme dans la peau.
-  Updated: 2026-12-22T10:14:25Z
+- [TUMBAO Cuba, eau de parfum 50 ml, boisée épicée, tabac et rhum | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-tumbao-cuba): Tumbao Cuba, eau de parfum : mojito, cardamome et vétiver. Chaleureux, épicé, addictif. Le son de Cuba. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T03:09:30Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -70,8 +70,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/tumbao-cuba-eau-de-parfum-3781548.jpg?v=1769187691
     Price: 189,00 € EUR
-- [IRIDA Cyclades, eau de parfum 50 ml, ambrée marine, mastic et néroli | Parfum du Voyage by FiiLiT](https://fiilit.com/products/irida-cyclades-eau-de-parfum): Dans ce parfum évolutif, la fraîcheur lumineuse du petit-grain et de la bergamote évoquent l’air marin d’un matin en Méditerranée. Les notes de terre corsées de la myrrhe et de l’ambre rappellent le soleil sur la peau. Tandis que l’élégance du patchouli, sa puissance de feu, équilibre les éléments dans cette invocation à Irida, divinité grecque de l’arc-en-ciel reliant le ciel et la terre. Osez un parfum qui connecte vos rêves à la réalité.
-  Updated: 2026-12-22T14:55:08Z
+- [IRIDA Cyclades, eau de parfum 50 ml, ambrée marine, mastic et néroli | Parfum du Voyage by FiiLiT](https://fiilit.com/products/irida-cyclades-eau-de-parfum): Irida Cyclades, eau de parfum : bergamote, lentisque pistachier et patchouli. Vert, résineux, minéral. L'éclat des Cyclades. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T03:09:26Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -101,14 +101,14 @@
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/irida-cyclades-eau-de-parfum-8024189.jpg?v=1769187693
     Price: 49,00 € EUR
 - [Coffret parfum découverte : 14 fioles de 1,5 mL | Parfum du Voyage by FiiLiT](https://fiilit.com/products/set-decouverte): 14 eaux de parfum en fioles de 1,5 mL pour trouver celle qui vous ressemble. Bon de 20 € dès 70 € d'achat. De 87 à 100 % d'origine naturelle.
-  Updated: 2026-12-21T14:39:39Z
+  Updated: 2026-12-30T03:09:32Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2447/7731/files/Discover-set-samples-Set-echantillons-hero-image-principale-produit.jpg?v=1773331692
   Price: 20,00 € EUR
-- [Coffret parfum Collector 50 mL + 11 mL, dernier exemplaire | Parfum du Voyage by FiiLiT](https://fiilit.com/products/coffret-eau-de-parfum-edition-limitee): Le dernier Coffret Collector : eau de parfum 50 mL scellée et son vaporisateur 11 mL, à 54 €. Au choix : Mazhar, Irida ou Mushussu. Fabriqué en France.
-  Updated: 2026-12-18T01:28:44Z
+- [Coffret parfum Collector 50 mL + 11 mL, derniers exemplaires | Parfum du Voyage by FiiLiT](https://fiilit.com/products/coffret-eau-de-parfum-edition-limitee): Les derniers Coffrets Collector : eau de parfum 50 mL scellée et son vaporisateur 11 mL, à 54 €. Au choix : Mazhar, Irida ou Mushussu. Fabriqué en France.
+  Updated: 2026-12-30T03:09:25Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -126,81 +126,77 @@
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/le-coffret-collector-offre-2eme-a-50-7494620.jpg?v=1769187676
     Price: 54,00 € EUR
 - [Pack de 10 minis 1,5 ml d'un même parfum | Parfum du Voyage by FiiLiT](https://fiilit.com/products/pack-de-10-echantillon): Pack de 10 formats mini de 1,5 ml d'un même parfum
-  Updated: 2026-12-22T16:15:54Z
+  Updated: 2026-12-25T17:11:31Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-surya-bali-pack-10-minis-1-5ml-v25.jpg?v=1796643382
+  Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-surya-bali-pack-10-minis-1-5ml.jpg?v=1798047812
   - [SURYA - BALI](https://fiilit.com/products/pack-de-10-echantillon?variant=45146493845668)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-surya-bali-pack-10-minis-1-5ml-v25.jpg?v=1796643382
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-surya-bali-pack-10-minis-1-5ml.jpg?v=1798047812
     Price: 12,00 € EUR
   - [TUMBAO - CUBA](https://fiilit.com/products/pack-de-10-echantillon?variant=45146493878436)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-tumbao-cuba-pack-10-minis-1-5ml-v25.jpg?v=1796643385
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-tumbao-cuba-pack-10-minis-1-5ml.jpg?v=1798047812
     Price: 12,00 € EUR
   - [IRIDA - CYCLADES](https://fiilit.com/products/pack-de-10-echantillon?variant=45146493911204)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-irida-cyclades-pack-10-minis-1-5ml-v25.jpg?v=1796643388
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-irida-cyclades-pack-10-minis-1-5ml.jpg?v=1798047812
     Price: 12,00 € EUR
   - [SAUDADE - AMAZONIA](https://fiilit.com/products/pack-de-10-echantillon?variant=45146493943972)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-saudade-amazonia-pack-10-minis-1-5ml-v25.jpg?v=1796643391
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-saudade-amazonia-pack-10-minis-1-5ml.jpg?v=1798047812
     Price: 12,00 € EUR
   - [MAZHAR - ATLAS](https://fiilit.com/products/pack-de-10-echantillon?variant=45146493976740)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-mazhar-atlas-pack-10-minis-1-5ml-v25.jpg?v=1796643393
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-mazhar-atlas-pack-10-minis-1-5ml.jpg?v=1798047815
     Price: 12,00 € EUR
   - [KADO - JAPON](https://fiilit.com/products/pack-de-10-echantillon?variant=45146494009508)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-kado-japon-pack-10-minis-1-5ml-v25.jpg?v=1796643396
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-kado-japon-pack-10-minis-1-5ml.jpg?v=1798047815
     Price: 12,00 € EUR
   - [WAKA - MADAGASCAR](https://fiilit.com/products/pack-de-10-echantillon?variant=45146494042276)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-waka-madagascar-pack-10-minis-1-5ml-v25.jpg?v=1796643398
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-waka-madagascar-pack-10-minis-1-5ml.jpg?v=1798047815
     Price: 12,00 € EUR
   - [TEHANI - POLYNÉSIE](https://fiilit.com/products/pack-de-10-echantillon?variant=45146494075044)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-tehani-polynesie-pack-10-minis-1-5ml-v25.jpg?v=1796643401
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-tehani-polynesie-pack-10-minis-1-5ml.jpg?v=1798047816
     Price: 12,00 € EUR
   - [MUSHUSSU - BABYLONIA](https://fiilit.com/products/pack-de-10-echantillon?variant=45146494107812)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-mushussu-babylonia-pack-10-minis-1-5ml-v25.jpg?v=1796643404
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-mushussu-babylonia-pack-10-minis-1-5ml.jpg?v=1798047818
     Price: 12,00 € EUR
   - [JOLI COEUR - LA RÉUNION](https://fiilit.com/products/pack-de-10-echantillon?variant=45146494173348)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-joli-coeur-la-reunion-pack-10-minis-1-5ml-v25.jpg?v=1796643406
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-joli-coeur-la-reunion-pack-10-minis-1-5ml.jpg?v=1798047818
     Price: 12,00 € EUR
   - [PATCHILAI - INDIA](https://fiilit.com/products/pack-de-10-echantillon?variant=45146494206116)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-patchilai-india-pack-10-minis-1-5ml-v25.jpg?v=1796643409
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-patchilai-india-pack-10-minis-1-5ml.jpg?v=1798047818
     Price: 12,00 € EUR
   - [AMANTE - ANDALUCÍA](https://fiilit.com/products/pack-de-10-echantillon?variant=45146494238884)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-amante-andalucia-pack-10-minis-1-5ml-v25.jpg?v=1796643412
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-amante-andalucia-pack-10-minis-1-5ml.jpg?v=1798047818
     Price: 12,00 € EUR
   - [ICE - BORÉAL](https://fiilit.com/products/pack-de-10-echantillon?variant=45146494271652)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-ice-boreal-pack-10-minis-1-5ml-v25.jpg?v=1796643414
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-ice-boreal-pack-10-minis-1-5ml.jpg?v=1798047821
     Price: 12,00 € EUR
   - [LA PERLA MAYA - YUCATÁN](https://fiilit.com/products/pack-de-10-echantillon?variant=45146494304420)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-la-perla-maya-yucatan-pack-10-minis-1-5ml-v25.jpg?v=1796643417
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-la-perla-maya-yucatan-pack-10-minis-1-5ml.jpg?v=1798047821
     Price: 12,00 € EUR
   - [ROSE DÉSIR - DAMAS](https://fiilit.com/products/pack-de-10-echantillon?variant=45146494337188)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-rose-desir-damas-pack-10-minis-1-5ml-v25.jpg?v=1796643419
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-rose-desir-damas-pack-10-minis-1-5ml.jpg?v=1798047822
     Price: 12,00 € EUR
   - [LE TEMPS DES SONGES - AUSTRALIA](https://fiilit.com/products/pack-de-10-echantillon?variant=45146494369956)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/fiilit-le-temps-des-songes-australia-pack-10-minis-1-5ml-v25.jpg?v=1796643422
-    Price: 12,00 € EUR
-  - [CAMINA - PROVENCE](https://fiilit.com/products/pack-de-10-echantillon?variant=57816733876606)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/2447/7731/products/554.jpg?v=1709565554
+    Image: https://cdn.shopify.com/s/files/1/2447/7731/files/parfum-du-voyage-le-temps-des-songes-australia-pack-10-minis-1-5ml.jpg?v=1798047822
     Price: 12,00 € EUR
 - [Testeur eau de parfum 11 ml avec écrin de voyage en bois | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-11ml-avec-ecrin-de-voyage): Testeur 11 ml dans son écrin de bois pour vos présentations Choisissez le testeur ou les testeurs désirés Vaporisateur de voyage au choix
-  Updated: 2026-12-22T15:14:27Z
+  Updated: 2026-12-25T17:11:30Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -270,14 +266,14 @@
     Image: https://cdn.shopify.com/s/files/1/2447/7731/products/testeur-eau-de-parfum-11ml-avec-ecrin-bois-de-voyage-7820508.jpg?v=1769187746
     Price: 29,00 € EUR
 - [100 Touches à parfum FiiLiT](https://fiilit.com/products/100-touches-a-parfum): 100 Touches à parfum personnalisées FiiLiT
-  Updated: 2026-12-10T23:11:52Z
+  Updated: 2026-12-29T10:41:30Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Display
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2447/7731/products/100-touches-a-parfum-3633911.jpg?v=1769187673
   Price: 8,00 € EUR
-- [SAUDADE Amazonie, eau de parfum 50 ml, hespéridée épicée, passion et piment | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-saudade-amazonia): Saudade : ce mot unique pour une délicieuse nostalgie, ce désir d'ailleurs. C'est un parfum-voyage, une création 100% naturelle, fraîche, pétillante et sensuelle qui capture l'âme de l'Amazonie. Sentez le soleil des agrumes et les fruits colorés s'épanouir sur la fraîcheur de la jungle luxuriante. Osez le désir d'un ailleurs.
-  Updated: 2026-12-22T13:13:38Z
+- [SAUDADE Amazonie, eau de parfum 11 ml, agrumes et épices, passion et piment | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-saudade-amazonia): Saudade Amazonia, eau de parfum : cocktail d'agrumes, fleur de la passion et fève tonka. Vert, luxuriant, boisé. Le poumon du monde. Édition limitée, fabriquée en France.
+  Updated: 2026-12-30T03:09:26Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -298,8 +294,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/saudade-amazonia-eau-de-parfum-recharge-200ml-agrumes-fruit-passion-sous-bois-monstera-mousse-parfum-du-voyage-fiilit.webp?v=1796896837
     Price: 189,00 € EUR
-- [KADO Japon, eau de parfum 50 ml, florale, yuzu et fleur de cerisier | Parfum du Voyage by FiiLiT](https://fiilit.com/products/kado-japon-eau-de-parfum): KADŌ est 'l'art de faire vivre les fleurs'. C'est la quête japonaise de l'harmonie parfaite entre la nature et l'esprit. Plus qu'un parfum, c'est un rituel. Une façon de trouver son équilibre intérieur et de projeter une élégance sereine. Un sillage discret et envoûtant, aussi pur qu'un jardin japonais après la pluie. Osez le sillage de l'harmonie.
-  Updated: 2026-12-22T14:56:37Z
+- [KADO Japon, eau de parfum 50 ml, florale, yuzu et fleur de cerisier | Parfum du Voyage by FiiLiT](https://fiilit.com/products/kado-japon-eau-de-parfum): Kadō Japon, eau de parfum : yuzu, fleur de cerisier et vétiver. Pur, délicat, spirituel. L'âme du Japon. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T10:49:52Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -324,8 +320,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/kado-japon-eau-de-parfum-2376160.jpg?v=1769187735
     Price: 189,00 € EUR
-- [MAZHAR Atlas, eau de parfum 50 ml, florale, fleur d'oranger et néroli | Parfum du Voyage by FiiLiT](https://fiilit.com/products/mazhar-atlas-eau-de-parfum): Mazhar est une invitation à la gourmandise des sens. C'est l'évasion vers un oasis perdu de l'Atlas. Sentez la fraîcheur du Mandora plonger dans un cœur addictif de fleur d'oranger, avant de se fondre dans la douceur enveloppante du Néroli. Un sillage sensuel et réconfortant. Osez la douceur d'une évasion.
-  Updated: 2026-12-16T13:01:23Z
+- [MAZHAR Atlas, eau de parfum 50 ml, florale, fleur d'oranger et néroli | Parfum du Voyage by FiiLiT](https://fiilit.com/products/mazhar-atlas-eau-de-parfum): Mazhar Atlas, eau de parfum : bigarade, fleur d'oranger et fève tonka. Solaire, miellé, enveloppant. Le Maroc en fleur. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T12:38:47Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -354,12 +350,12 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/mazhar-atlas-eau-de-parfum-9102668.jpg?v=1769187696
     Price: 49,00 € EUR
-- [TEHANI Polynésie, eau de parfum 50 ml, florale solaire, fleur de tiaré et coco | Parfum du Voyage by FiiLiT](https://fiilit.com/products/tehani-polynesie-eau-de-parfum): La fleur de Tiaré est l’une des plantes les plus rares et les plus belles au monde. Elle ne pousse que sur l’archipel des îles polynésiennes de la planète, surtout de Raiatea, aux flancs du volcan éteint du mont Temehani. Dans la création Tehani, l’huile de monoï et la fraîcheur du Citrus offrent à la fleur polynésienne toute la volupté d’une caresse de paradis.
-  Updated: 2026-12-22T15:11:24Z
+- [TEHANI Polynésie, eau de parfum 50 ml, florale solaire, fleur de tiaré et coco | Parfum du Voyage by FiiLiT](https://fiilit.com/products/tehani-polynesie-eau-de-parfum): Tehani Polynésie, eau de parfum : noix de coco, ylang-ylang et benjoin. Solaire, crémeux, exotique. L'âme de la Polynésie. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T03:09:26Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2447/7731/files/tehani-polynesie-eau-de-parfum-5716732.jpg?v=1769187737
+  Image: https://cdn.shopify.com/s/files/1/2447/7731/files/tehani-polynesie-eau-de-parfum-2412687.jpg?v=1769187694
   - [50mL](https://fiilit.com/products/tehani-polynesie-eau-de-parfum?variant=45146550206628)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/tehani-polynesie-eau-de-parfum-2412687.jpg?v=1769187694
@@ -388,8 +384,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/tehani-polynesie-eau-de-parfum-7297793.jpg?v=1769187691
     Price: 189,00 € EUR
-- [MUSHUSSU Babylonia, eau de parfum 50 ml, boisée orientale, oud et encens | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-mushussu-babylonia): Cette création évoque les jardins suspendus de Babylone, où veille le génie protecteur Mušhuššu. L’essence noble et puissante du bois de Oud accueille des feuilles de menthe givrée. Sur un fond ténébreux de bois et d’épices, ce parfum possède l’intensité fauve d’une alliance de sensualité racée et de fraîcheur enivrante.
-  Updated: 2026-12-22T10:14:27Z
+- [MUSHUSSU Babylonia, eau de parfum 50 ml, boisée ambrée, oud et encens | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-mushussu-babylonia): Mushussu Babylonia, eau de parfum : poivre noir, encens et bois de oud. Mystique, puissant, boisé. Le souffle de Babylone. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T03:09:25Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -422,8 +418,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/mushussu-babylonia-eau-de-parfum-3769123.jpg?v=1769187730
     Price: 49,00 € EUR
-- [WAKA Madagascar, eau de parfum 50 ml, chyprée épicée, ravintsara et vanille | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-waka-madagascar): WAKA est un parfum-énergie, un sillage charnel qui capture l'âme de Madagascar. C'est une synergie vibrante où l'éclat du Gingembre bleu et la fraîcheur camphrée du Ravintsara se mêlent aux épices et à la flore tropicale. Plus qu'un parfum : un voyage olfactif vers l'île rouge, frais, épicé et profondément boisé. Osez un sillage plein d'énergie.
-  Updated: 2026-12-22T11:32:22Z
+- [WAKA Madagascar, eau de parfum 11 ml, chyprée épicée, ravintsara et vanille | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-waka-madagascar): Waka Madagascar, eau de parfum : ravintsara, géranium et benjoin. Épicé, boisé, vibrant. L'énergie de Madagascar. Édition limitée, fabriquée en France.
+  Updated: 2026-12-30T03:09:25Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -445,7 +441,7 @@
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/waka-madagascar-eau-de-parfum-recharge-200ml-chypre-gingembre-tronc-jardin-tropical-ravenala-parfum-du-voyage-fiilit.webp?v=1796835998
     Price: 189,00 € EUR
 - [Pochon en lin pour minis et coffrets | FiiLiT](https://fiilit.com/products/pochon): Pochon en lin réutilisable : petit format pour les minis de 1,5 ml, grand format pour les sets cadeaux FiiLiT.
-  Updated: 2026-12-21T11:14:41Z
+  Updated: 2026-12-29T10:41:27Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Accessories
   Availability: Available
@@ -459,7 +455,7 @@
     Image: https://cdn.shopify.com/s/files/1/2447/7731/products/sac-en-lin-9304638.jpg?v=1776180336
     Price: 2,57 € EUR
 - [Testeur eau de parfum 11 ml | Parfum du Voyage by FiiLiT](https://fiilit.com/products/tester-11ml): Testeur
-  Updated: 2026-12-22T15:13:27Z
+  Updated: 2026-12-29T10:35:41Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -536,18 +532,18 @@
   Image: https://cdn.shopify.com/s/files/1/2447/7731/files/Carte-pliante_jpg.jpg?v=1776769939
   Price: 0,10 € EUR
 - [Présentoir 5 eaux de parfum best-sellers 11mL avec testeurs](https://fiilit.com/products/presentoir-edp-11ml): Présentoir de 20 x 11mL et ses 5 testeurs (1 testeur 11mL par référence)Le présentoir est constitué de 5 références parfum 'Best-sellers', nos meilleures ventes suggérées (la sélection est modifiable si vous nous envoyez un message en passant la commande)- Joli Coeur La réunion- Kado Japon- Surya Bali - Tumbao Cuba - Amante Andalucia
-  Updated: 2026-12-10T23:11:57Z
+  Updated: 2026-12-29T10:41:26Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Display
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2447/7731/files/presentoir-5-eaux-de-parfum-best-sellers-11ml-avec-testeurs-2327251.jpg?v=1769187680
   Price: 340,00 € EUR
 - [Coffret parfum découverte à composer, 1,5 mL | Parfum du Voyage by FiiLiT](https://fiilit.com/products/set-decouverte-personnalisable): Composez votre set découverte parfum par parfum : vos eaux de parfum en fioles de 1,5 mL, 2 € l'unité. De 87 à 100 % d'origine naturelle.
-  Updated: 2026-12-17T19:30:18Z
+  Updated: 2026-12-29T10:41:24Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2447/7731/products/set-echantillons-personnalisable-2064415.jpg?v=1769187752
+  Image: https://cdn.shopify.com/s/files/1/2447/7731/files/PDV_coffret-fioles-studio_a68a2740-a5c2-4f62-a360-67365cb17b5e.jpg?v=1798193425
   - [1,5mL / JOLI COEUR - LA RÉUNION 1.5mL](https://fiilit.com/products/set-decouverte-personnalisable?variant=45235880460452)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/set-echantillons-personnalisable-5477039.jpg?v=1769187748
@@ -613,7 +609,7 @@
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/set-echantillons-personnalisable-8015940.jpg?v=1769187749
     Price: 2,00 € EUR
 - [Testeur eau de parfum 50 ml | Parfum du Voyage by FiiLiT](https://fiilit.com/products/eau-de-parfum-50-ml-rechargeable): Testeurs 50 mL rechargeables pour démonstration en boutique (sans packaging)
-  Updated: 2026-12-22T15:15:15Z
+  Updated: 2026-12-25T17:11:31Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -682,8 +678,8 @@
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/WAKA-MADAGASCAR-Eau-de-Parfum-50mL.jpg?v=1762952013
     Price: 74,00 € EUR
-- [ICE Boréal, eau de parfum 50 ml, boisée marine, eucalyptus et cèdre | Parfum du Voyage by FiiLiT](https://fiilit.com/products/ice-boreal-eau-de-parfum): ICE est un mystère boréal. Une création ambrée, marine et pleine de fraîcheur. Sentez l'air glacial et marin de l'eucalyptus et du poivre se fondre dans la puissance des forêts millénaires de cèdre et de mousse de chêne. Une touche amandée de gurjum signe ce sillage d'une élégance polaire. Osez un parfum aussi vif qu'une aurore boréale.
-  Updated: 2026-12-19T13:25:58Z
+- [ICE Boréal, eau de parfum 50 ml, boisée marine, eucalyptus et cèdre | Parfum du Voyage by FiiLiT](https://fiilit.com/products/ice-boreal-eau-de-parfum): Ice Boréal, eau de parfum : bergamote, gurjum et mousse de chêne. Glacial, boisé, puissant. Le souffle des forêts boréales. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T12:38:47Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -712,8 +708,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/ice-boreal-eau-de-parfum-9440818.jpg?v=1769187686
     Price: 189,00 € EUR
-- [JOLI COEUR La Réunion, eau de parfum 50 ml, gourmande, vanille, cacao et tonka | Parfum du Voyage by FiiLiT](https://fiilit.com/products/joli-coeur-la-reunion-eau-de-parfum): Joli Coeur est un sourire insulaire, une gourmandise de La Réunion enrobée de tendresse. C'est une création irrésistible où le souffle d’une vanille chaude et sensuelle caresse une amande poudrée. Porté par la fève Tonka, le drapé du cacao et un accord caramel, ce sillage est une caresse. Osez la plus douce des gourmandises.
-  Updated: 2026-12-22T15:10:20Z
+- [JOLI COEUR La Réunion, eau de parfum 50 ml, gourmande, vanille, cacao et tonka | Parfum du Voyage by FiiLiT](https://fiilit.com/products/joli-coeur-la-reunion-eau-de-parfum): Joli Cœur La Réunion, eau de parfum : cacao, fève de tonka et santal. Élégant, gourmand, subtil. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T03:09:27Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -738,8 +734,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/joli-coeur-la-reunion-eau-de-parfum-1339584.jpg?v=1776154746
     Price: 189,00 € EUR
-- [PATCHILAÏ Inde, eau de parfum 50 ml, chyprée, patchouli et encens | Parfum du Voyage by FiiLiT](https://fiilit.com/products/india-patchilai-eau-de-parfum): Pour cette création, la sensualité enveloppante de l’essence de Patchouli est sculptée par la douceur miellée du benjoin. Cette fragrance profonde s’imagine éthérée par des notes de bergamote acidulée et de cardamone légèrement mentholée. Un soupçon de magie, un pétale d’ylang-ylang, revisite cet oriental boisé.
-  Updated: 2026-12-22T15:09:26Z
+- [PATCHILAÏ Inde, eau de parfum 50 ml, chyprée, patchouli et encens | Parfum du Voyage by FiiLiT](https://fiilit.com/products/india-patchilai-eau-de-parfum): Patchilaï India, eau de parfum : bergamote, encens et benjoin. Boisé, épicé, mystique. L'âme de l'Inde. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T03:09:26Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -764,8 +760,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/patchilai-india-eau-de-parfum-6687571.jpg?v=1769187692
     Price: 189,00 € EUR
-- [AMANTE Andalousie, eau de parfum 50 ml, hespéridée, néroli et figue | Parfum du Voyage by FiiLiT](https://fiilit.com/products/amante-andalucia-eau-de-parfum): C’est l’histoire d’un été andalou. Tandis qu’on discute sur la place, linge blanc aux fenêtres, un léger parfum de mandora nous fait tourner la tête. Une silhouette diaphane s’esquisse. Amante est un parfum frais et gorgé d’agrumes. Des feuilles de figues, étoffes vacillantes, dansent entre ses notes aériennes.
-  Updated: 2026-12-19T13:25:53Z
+- [AMANTE Andalousie, eau de parfum 50 ml, agrumes, néroli et figue | Parfum du Voyage by FiiLiT](https://fiilit.com/products/amante-andalucia-eau-de-parfum): Amante Andalucía, eau de parfum : mandora, feuille de figuier et muscs blancs. Solaire, vert, racé. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T03:09:25Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -794,8 +790,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/amante-andalucia-eau-de-parfum-6068284.jpg?v=1769187691
     Price: 189,00 € EUR
-- [LE TEMPS DES SONGES Australie, eau de parfum 50 ml, boisée, santal blanc et eucalyptus | Parfum du Voyage by FiiLiT](https://fiilit.com/products/le-temps-des-songes-australia-eau-de-parfum): La fraîcheur de l’eucalyptus et les notes florales aux facettes animales de l'Osmanthus provoquent une rencontre magnétique avec le bois de santal australien, nous ouvrant aux plus beaux rêves olfactifs. Le temps du rêve désigne l’ère qui précède la création de la Terre, une période où tout n’était que spirituel et immatériel. Les aborigènes utilisent les émanations de fumée pour communiquer avec ce temps onirique.
-  Updated: 2026-12-22T11:32:27Z
+- [LE TEMPS DES SONGES Australie, eau de parfum 50 ml, boisée, santal blanc et eucalyptus | Parfum du Voyage by FiiLiT](https://fiilit.com/products/le-temps-des-songes-australia-eau-de-parfum): Le Temps des Songes Australia, eau de parfum : eucalyptus, osmanthus et santal blanc d'Australie. Aromatique, boisé, apaisant. L'esprit de l'Australie. Flacon rechargeable.
+  Updated: 2026-12-30T03:09:25Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -824,8 +820,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/le-temps-des-songes-australia-eau-de-parfum-3352413.jpg?v=1769187697
     Price: 189,00 € EUR
-- [LA PERLA MAYA Yucatán, eau de parfum 50 ml, florale, tubéreuse et mimosa | Parfum du Voyage by FiiLiT](https://fiilit.com/products/la-perla-maya-yucatan-eau-de-parfum): La Tubéreuse, 'reine de nuit', 'la perle' des Mayas. C'est une fleur mythique qui s'ouvre à la nuit tombée, dégageant une fragrance blanche, puissante et voluptueuse. Un sillage étourdissant, un don légendaire capturé dans un flacon, conçu pour éveiller les sens et habiller la peau d'une aura mystique. Osez le pouvoir d'une fleur divine.
-  Updated: 2026-12-22T13:13:33Z
+- [LA PERLA MAYA Yucatán, eau de parfum 50 ml, florale, tubéreuse et mimosa | Parfum du Voyage by FiiLiT](https://fiilit.com/products/la-perla-maya-yucatan-eau-de-parfum): La Perla Maya Yucatán, eau de parfum : citron vert du Mexique, tubéreuse et vanille. Solaire, narcotique, crémeux. L'or des Mayas. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T03:09:25Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -854,8 +850,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2447/7731/files/la-perla-maya-yucatan-eau-de-parfum-3945098.jpg?v=1769187690
     Price: 189,00 € EUR
-- [ROSE DÉSIR Damas, eau de parfum 50 ml, florale épicée, rose de Damas et safran | Parfum du Voyage by FiiLiT](https://fiilit.com/products/rose-desir-damas-eau-de-parfum): ROSE DÉSIR n'est pas un parfum, c'est une ivresse olfactive. Une fragrance qui ne se contente pas de charmer : elle capture. Conçue pour révéler votre pouvoir de séduction absolu, c'est une invitation à vivre une légende. Osez le plus désirable des voyages.
-  Updated: 2026-12-22T11:32:26Z
+- [ROSE DÉSIR Damas, eau de parfum 50 ml, florale épicée, rose de Damas et safran | Parfum du Voyage by FiiLiT](https://fiilit.com/products/rose-desir-damas-eau-de-parfum): Rose Désir Damas, eau de parfum : bergamote, rose de Damas et vanille verte. Floral, épicé, charnel. La Rose de Damas réinventée. Flacon rechargeable, fabriqué en France.
+  Updated: 2026-12-30T03:09:24Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
@@ -891,58 +887,157 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2447/7731/files/GeneratedImageApril14_2026-4_33PM.jpg?v=1776180449
   Price: 17,00 € EUR
-- [Carte Cadeau Parfum FiiLiT, de 30 € à 200 € | Parfum du Voyage](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage): Offrez le choix : carte cadeau valable sur toute la boutique FiiLiT, de 30 à 200 €. Eaux de parfum naturelles et rechargeables, fabriquées en France. Envoi par e-mail.
-  Updated: 2026-12-10T23:12:03Z
+- [Carte Cadeau Parfum FiiLiT, de 26 € à 138 € | Parfum du Voyage](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage): Offrez le choix : carte cadeau valable sur toute la boutique FiiLiT, de 26 à 138 €. Eaux de parfum naturelles et rechargeables, fabriquées en France. Envoi par e-mail.
+  Updated: 2026-12-28T18:33:33Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Carte-cadeau
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2447/7731/files/carte-cadeau-parfum-du-voyage-7885317.jpg?v=1769187614
-  - [La Découverte](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=45228330614948)
+  - [26 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=45228330614948)
+    Availability: Available
+    Price: 26,00 € EUR
+  - [30 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900292993406)
     Availability: Available
     Price: 30,00 € EUR
-  - [Le Best-Seller](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=45509699109028)
+  - [35 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293026174)
+    Availability: Available
+    Price: 35,00 € EUR
+  - [40 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293058942)
+    Availability: Available
+    Price: 40,00 € EUR
+  - [45 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293091710)
+    Availability: Available
+    Price: 45,00 € EUR
+  - [50 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293124478)
+    Availability: Available
+    Price: 50,00 € EUR
+  - [55 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293157246)
+    Availability: Available
+    Price: 55,00 € EUR
+  - [60 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293190014)
+    Availability: Available
+    Price: 60,00 € EUR
+  - [65 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293222782)
+    Availability: Available
+    Price: 65,00 € EUR
+  - [70 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293255550)
+    Availability: Available
+    Price: 70,00 € EUR
+  - [74 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=45509699109028)
+    Availability: Available
+    Price: 74,00 € EUR
+  - [75 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293288318)
     Availability: Available
     Price: 75,00 € EUR
-  - [L'International](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=45228330647716)
+  - [80 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293321086)
+    Availability: Available
+    Price: 80,00 € EUR
+  - [85 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293353854)
+    Availability: Available
+    Price: 85,00 € EUR
+  - [88 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=45228330647716)
+    Availability: Available
+    Price: 88,00 € EUR
+  - [90 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293386622)
+    Availability: Available
+    Price: 90,00 € EUR
+  - [95 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293419390)
+    Availability: Available
+    Price: 95,00 € EUR
+  - [100 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293452158)
+    Availability: Available
+    Price: 100,00 € EUR
+  - [105 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293484926)
+    Availability: Available
+    Price: 105,00 € EUR
+  - [110 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293517694)
+    Availability: Available
+    Price: 110,00 € EUR
+  - [115 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293550462)
+    Availability: Available
+    Price: 115,00 € EUR
+  - [120 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293583230)
     Availability: Available
     Price: 120,00 € EUR
-  - [L'Exceptionnel](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=45509699141796)
+  - [125 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293615998)
     Availability: Available
-    Price: 200,00 € EUR
+    Price: 125,00 € EUR
+  - [130 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293648766)
+    Availability: Available
+    Price: 130,00 € EUR
+  - [135 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293681534)
+    Availability: Available
+    Price: 135,00 € EUR
+  - [138 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=45509699141796)
+    Availability: Available
+    Price: 138,00 € EUR
+  - [140 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293714302)
+    Availability: Available
+    Price: 140,00 € EUR
+  - [145 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293747070)
+    Availability: Available
+    Price: 145,00 € EUR
+  - [150 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293779838)
+    Availability: Available
+    Price: 150,00 € EUR
+  - [155 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293812606)
+    Availability: Available
+    Price: 155,00 € EUR
+  - [160 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293845374)
+    Availability: Available
+    Price: 160,00 € EUR
+  - [165 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293878142)
+    Availability: Available
+    Price: 165,00 € EUR
+  - [170 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293910910)
+    Availability: Available
+    Price: 170,00 € EUR
+  - [175 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293943678)
+    Availability: Available
+    Price: 175,00 € EUR
+  - [180 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900293976446)
+    Availability: Available
+    Price: 180,00 € EUR
+  - [185 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58900294009214)
+    Availability: Available
+    Price: 185,00 € EUR
+  - [189 €](https://fiilit.com/products/carte-cadeau-fiilit-parfum-du-voyage?variant=58896772497790)
+    Availability: Available
+    Price: 189,00 € EUR
 - [Coffret parfum Trio Collector : 3 flacons 50 mL | Parfum du Voyage by FiiLiT](https://fiilit.com/products/trio-collector): Trois eaux de parfum 50 mL scellées pour 98 €, deux achetées, le troisième offert : environ 32,67 € le flacon. Édition limitée, fabriqué en France.
-  Updated: 2026-12-10T23:12:03Z
+  Updated: 2026-12-28T16:31:01Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2447/7731/files/Trio-parfums-Mazhar-Irida-Mushussu.jpg?v=1792141492
   Price: 98,00 € EUR
-- [La Sacoche des Sens, set de voyage personnalisable, flacons 11 ml en pochon de lin | Parfum du Voyage by FiiLiT](https://fiilit.com/products/travel-set): Pourquoi choisir un seul voyage ? Composez votre propre set de voyage. Choisissez vos flacons 11 ml préférés parmi toute la collection : ils sont glissés dans un pochon en lin sur-mesure, réutilisable. Des remises selon le nombre de parfums 5 parfums et plus : -20 % 9 parfums et plus : -25 % 14 parfums et plus : -30 % Pour qui ? Pour partir avec plusieurs destinations dans un sac, offrir un coffret qui ressemble à la personne, ou composer une collection de voyage au fil des saisons. Pour qui ce n'est pas fait Si vous découvrez la collection et ne savez pas encore ce qui vous plaît, le Set Découverte en format mini 1,5 ml vous permet d'essayer les 14 parfums avant de composer le vôtre. Questions fréquentes Les flacons sont-ils rechargeables ? Oui, les flacons 11 ml se rechargent avec nos recharges de 100 ml et 200 ml.Puis-je me rétracter ? Oui, 14 jours à compter de la réception, selon nos conditions de retour.
-  Updated: 2026-12-10T23:12:04Z
+- [La Sacoche des Sens, set de voyage personnalisable, flacons 11 ml en pochon de lin | Parfum du Voyage by FiiLiT](https://fiilit.com/products/travel-set): Vos parfums de 11 mL, réunis dans une sacoche en lin. Cinq vaporisateurs pour commencer, puis autant que vous voulez, au choix dans la collection -20 % dès 5 parfums, -25 % dès 9, -30 % dès 14 Rechargeables, dans un pochon en lin réutilisable 14 jours pour changer d'avis, selon nos conditions de retour. Vous hésitez encore ? Le Set Découverte fait essayer les 14 parfums en 1,5 mL.
+  Updated: 2026-12-30T03:09:31Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2447/7731/files/Travel-Set-La-Sacoche-Des-Sens-3_3ea19ef5-a8e4-411a-b892-a704cc5c7195.jpg?v=1774022596
   Price: 68,00 € EUR
 - [Coffret parfum 3 vaporisateurs 11 mL + écrin bois | Parfum du Voyage by FiiLiT](https://fiilit.com/products/coffret-du-voyage-personnalisable): Composez votre trio : 3 vaporisateurs 11 mL (33 mL) parmi 16 parfums, dont un dans son écrin en bois. Rechargeables, fabriqués en France.
-  Updated: 2026-12-13T07:14:31Z
+  Updated: 2026-12-30T03:09:25Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2447/7731/files/surya-bali-eau-de-parfum-11ml-wooden-case-frangipani-ylang-tuberose-travel-gift-natural-box-two-parfum-du-voyage-fiilit.jpg?v=1796314220
   Price: 54,00 € EUR
 - [Coffret parfum 2 flacons 50 mL + 11 mL offert | Parfum du Voyage by FiiLiT](https://fiilit.com/products/offre-speciale-2-parfums-50-ml-achetes-1-parfum-11ml-cadeau-offert): Deux eaux de parfum 50 mL au choix et un vaporisateur 11 mL offert (valeur 17 €). Fabriqué en France.
-  Updated: 2026-12-12T22:04:49Z
+  Updated: 2026-12-28T16:31:01Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/2447/7731/files/escale-offerte-perfume-offer-50ml-glass-bottles-close-up-irida-ice-yellow-background-parfum-du-voyage-fiilit.png?v=1793968311
   Price: 138,00 € EUR
 - [Le Duo Signature : eau de parfum 50 mL et un 11 mL en écrin de bois](https://fiilit.com/products/coffret-duo): Votre eau de parfum 50 ml rechargeable et son vaporisateur 11 ml en écrin bois, à composer, dans un pochon de lin. Fabriqué en France.
-  Updated: 2026-12-10T23:12:05Z
+  Updated: 2026-12-30T03:09:26Z
   Vendor: FiiLiT Parfum du Voyage
   Product Type: Eau de Parfum
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2447/7731/files/le-duo-signature-personnalisable-3783574.jpg?v=1769187619
+  Image: https://cdn.shopify.com/s/files/1/2447/7731/files/PDV_duo-signature-ice-boreal-50ml-ecrin-bois-11ml.jpg?v=1798482947
   Price: 88,00 € EUR
 - [Écrin de voyage en bois pour vaporisateur 11 mL | Parfum du Voyage by FiiLiT](https://fiilit.com/products/ecrin-bois-voyage-11-ml): Un écrin en bois de frêne teinté, aimanté, pour glisser votre vaporisateur 11 mL dans un sac. Quatre couleurs : noir, vert, rouge, violet.
   Updated: 2026-12-17T13:07:23Z
@@ -969,94 +1064,80 @@
 
 ## Collections
 
-- [Eaux de Parfum : Vos Carnets de Voyage](https://fiilit.com/collections/parfums): 16 eaux de parfum mixtes et vegan, de 87 % à 100 % d'origine naturelle, composées à Grasse. Flacons 11 et 50 ml rechargeables, recharges 100 et 200 ml.
-  Updated: 2026-12-22T12:06:04Z
+- [Eaux de Parfum : Vos Carnets de Voyage](https://fiilit.com/collections/parfums): 16 parfums rechargeables, un par destination : Kyoto, Bali, Cuba, l'Atlas... Eaux de parfum mixtes, 87 à 100 % d'origine naturelle, fabriquées en France. Les 14 parfums à essayer : 20 €.
+  Updated: 2026-12-30T12:07:50Z
   Total Products: 19
 - [Idées Cadeaux : L'Art d'Offrir le Voyage](https://fiilit.com/collections/idees-cadeaux): Coffret parfum femme, homme ou mixte, Set Découverte de 14 parfums en 1,5 ml, coffrets à composer et carte cadeau. Composés à Grasse.
-  Updated: 2026-12-17T13:28:37Z
+  Updated: 2026-12-25T16:55:30Z
   Total Products: 12
 - [Recharges](https://fiilit.com/collections/recharges): Rechargez vos parfums préférés avec nos recharges de 200mL. Suivez nos étapes simples pour remplir vos flacons de 11mL ou 50mL facilement.
   Updated: 2026-12-10T20:36:08Z
   Total Products: 2
 - [Professionnels](https://fiilit.com/collections/professionnels): Outils de ventes, testeurs, présentation
-  Updated: 2026-12-18T12:09:48Z
+  Updated: 2026-12-24T12:05:39Z
   Total Products: 13
 - [Collection limitée](https://fiilit.com/collections/collection-limitee): Bienvenue dans notre univers parfumé en édition limitée, où l'exclusivité rencontre l'opportunité. Venez explorer, découvrir et vous laisser séduire par nos offres spéciales et nos parfums uniques. Profitez d'une sélection d'articles à -20%. C'est le moment de vous offrir le luxe à prix réduit, avec notre collection exclusive en édition limitée. Attention, les flacons 50mL et 100mL en édition limitée ne sont pas rechargeables ! La différence avec les autres flacons concerne seulement les packagings et non les fragrances.
-  Updated: 2026-12-22T12:06:04Z
+  Updated: 2026-12-30T12:07:50Z
   Total Products: 4
 - [L'Intégrale du Voyage : Toutes Nos Créations](https://fiilit.com/collections/all): Parfums de niche composés à Grasse, de 87 % à 100 % d'origine naturelle : eaux de parfum, formats voyage, recharges et coffrets.
-  Updated: 2026-12-22T12:06:04Z
+  Updated: 2026-12-30T12:07:50Z
   Total Products: 29
 - [Digital Goods VAT Tax](https://fiilit.com/collections/digital-goods-vat-tax)
   Updated: 2026-12-10T20:36:09Z
   Total Products: 0
 - [New! Shopify performance sharing is now turned on](https://fiilit.com/collections/for-shopify-performance-tracking): This collection was automatically created by Faire as part of the "Performance sharing" feature which shares product performance data from Shopify to optimize your Faire catalog. Please do not modify or delete this collection, as it is used for analytics and sales insights. You can manage the "Performance sharing" feature from the Preferences page within the Faire sales channel.
-  Updated: 2026-12-22T12:06:04Z
+  Updated: 2026-12-30T12:07:50Z
   Total Products: 71
 - [Matériel de vente & Outils de Découverte](https://fiilit.com/collections/materiel-de-vente-outils-de-decouverte): Transformez chaque visite en voyage olfactif. Équipez votre point de vente avec nos outils de découverte professionnels. Un parfum testé est un parfum adopté : offrez à vos clients l'expérience complète FiiLiT Parfum du Voyage grâce à nos testeurs, présentoirs et touches à parfum. 💡 Astuce Pro : Complétez votre assortiment ! Pour accompagner vos ventes, nos testeurs 50mL vous sont offerts par palier selon vos volumes de commande de parfums.
-  Updated: 2026-12-18T12:09:48Z
+  Updated: 2026-12-24T12:05:39Z
   Total Products: 13
 
 ## Blogs
 
 - [Parfum](https://fiilit.com/blogs/parfum)
   - [Faire plaisir à ses proches avec un coffret parfum, voici quelques idées](https://fiilit.com/blogs/parfum/faire-plaisir-a-ses-proches-avec-un-coffret-parfum-voici-quelques-idees): Choisir un coffret parfum comme cadeau n’est pas aisé. Mais pour être sûr de faire plaisir à vos proches à coup sûr, optez pour les coffrets parfum FiiLiT.
-    Updated: 2026-11-05T15:04:11Z
+    Updated: 2026-12-25T18:17:13Z
     Author: Regis Pautrat
 
 ## Store Pages
 
-- [Livraison, retours et paiement sécurisé](https://fiilit.com/pages/livraison-retours-et-paiement-securise): Chez Parfum du Voyage, nous mettons un point d'honneur à assurer des livraisons rapides, sécurisées et transparentes pour que vous puissiez profite...
-  Updated: 2026-10-30T17:44:17Z
-- [Mentions légales](https://fiilit.com/pages/mentions-legales): Mentions légales Editeur et hébergeur du site, immatriculation et collecte des données Le site https://fiilit.com est édité par Feel Diffusion SAS,...
-  Updated: 2026-10-23T13:33:06Z
+- [Livraison, retours et paiement sécurisé](https://fiilit.com/pages/livraison-retours-et-paiement-securise): Livraison : dès 5 € en France, offerte dès 74 € en France et dans l'Union européenne.Délais : départ en général sous 1 jour ouvré, puis 2 à 3 jours...
+  Updated: 2026-12-30T11:56:00Z
+- [Mentions légales](https://fiilit.com/pages/mentions-legales): Le site https://www.fiilit.com est édité par Feel Diffusion SAS, société par actions simplifiée au capital de 10 000 €, immatriculée au RCS d'Évry ...
+  Updated: 2026-12-25T11:32:37Z
 - [Conditions générales de ventes (CGU-CGV)](https://fiilit.com/pages/conditions-generales-de-ventes): Nos Conditions Générales de Vente (CGV), y compris le droit de rétractation, les retours, les remboursements et les garanties légales, sont réunies...
   Updated: 2026-09-29T17:14:19Z
-- [FAQS](https://fiilit.com/pages/faqs): Quesako ? Sur cette page vous trouvez un petit lexique de vulgarisation et des réponses pédagogique, sans être exhaustif, aux questions généralemen...
-  Updated: 2026-11-05T15:04:09Z
+- [Questions fréquentes : livraison, recharge, tenue | Parfum du Voyage by FiiLiT](https://fiilit.com/pages/faqs): Quesako ? Sur cette page vous trouvez un petit lexique de vulgarisation et des réponses pédagogique, sans être exhaustif, aux questions généralemen...
+  Updated: 2026-12-25T14:12:17Z
 - [Vos choix en matière de confidentialité](https://fiilit.com/pages/data-sharing-opt-out): Comme indiqué dans notre politique de confidentialité, nous collectons vos données personnelles issues de vos interactions avec notre site web, not...
   Updated: 2026-09-08T10:31:41Z
-- [iFrame Video model](https://fiilit.com/pages/label): La philosophie FiiLiT Chez FiiLiT Parfum du Voyage, nous sommes convaincus que le parfum est bien plus qu'une simple fragrance agréable ou qu'un si...
-  Updated: 2024-03-11T16:06:26Z
-- [Nous contacter](https://fiilit.com/pages/nous-contacter): Une demande spéciale, une collaboration, un partenariat ou revendre les parfums, n'hésitez pas c'est ici !
-  Updated: 2024-03-11T15:19:47Z
-- [Avis Clients](https://fiilit.com/pages/avis-clients): Explorez notre collection de parfums, où chaque essence a été méticuleusement conçue pour capturer l'essence même de l'individualité. Que vous rech...
-  Updated: 2024-03-15T15:20:33Z
-- [Voyage avec des Parfums Engagés](https://fiilit.com/pages/fiilit): /* Style de base pour la page */ body { font-family: 'Inter', sans-serif; background-color: #fdfdfd; color: #333; } /* Style pour la carte Leaflet ...
-  Updated: 2025-08-06T16:51:03Z
-- [Où nous trouver ?](https://fiilit.com/pages/boutique): Découvrez au plus proche de chez vous, l'univers enivrant des parfums du voyage dans l'une de nos boutiques partenaires FiiLiT. Plongez dans un voy...
-  Updated: 2026-09-24T14:56:25Z
-- [Suivi Colissimo](https://fiilit.com/pages/suivi-colissimo): 
-  Updated: 2026-11-10T07:17:28Z
-- [Retour Colissimo](https://fiilit.com/pages/retour-colissimo): Vous souhaitez retourner un colis ? Voici comment faire, en trois étapes. Prévenez-nous dans les 14 jours suivant la réception : formulaire « Se ré...
-  Updated: 2026-10-23T13:33:06Z
-- [Collabs](https://fiilit.com/pages/collab): 
-  Updated: 2026-11-10T07:17:26Z
-- [Quiz diagnostic](https://fiilit.com/pages/diagnostic-olfactif): 
-  Updated: 2026-11-10T07:17:27Z
-- [Mix and Match](https://fiilit.com/pages/collection-bundle): 
-  Updated: 2026-11-10T07:17:30Z
+- [Avis clients : ce que vous en dites | Parfum du Voyage by FiiLiT](https://fiilit.com/pages/avis-clients): Explorez notre collection de parfums, où chaque essence a été méticuleusement conçue pour capturer l'essence même de l'individualité. Que vous rech...
+  Updated: 2026-12-30T12:14:45Z
+- [Nos adresses : où sentir les parfums près de chez vous | Parfum du Voyage by FiiLiT](https://fiilit.com/pages/boutique): Découvrez au plus proche de chez vous, l'univers enivrant des parfums du voyage dans l'une de nos boutiques partenaires FiiLiT. Plongez dans un voy...
+  Updated: 2026-12-24T20:31:43Z
+- [Créateurs et affiliés : partagez un parfum qui se vit | Parfum du Voyage by FiiLiT](https://fiilit.com/pages/collab): 
+  Updated: 2026-12-25T17:16:39Z
+- [Quiz parfum : trouvez le vôtre en 5 questions | Parfum du Voyage by FiiLiT](https://fiilit.com/pages/diagnostic-olfactif): 
+  Updated: 2026-12-23T10:51:53Z
 - [Espace B2B & Revendeurs | FiiLiT Parfum du Voyage Naturel](https://fiilit.com/pages/b2b): Bienvenue dans votre espace privilégié. Composez votre sélection de Parfums Vivants et offrez à vos clients un véritable voyage intérieur. Saisisse...
   Updated: 2026-04-28T09:44:24Z
-- [Partagez plus qu'un parfum : une expérience sensorielle vivante qui vous reconnecte à la nature et à vos sens.](https://fiilit.com/pages/la-maison): Notre Mission : Éveiller les sens à une beauté plus profonde et plus authentique : loin de la parfumerie standardisée, nous imaginons des parfums q...
-  Updated: 2026-11-05T15:04:08Z
-- [Bienvenue dans la Maison Parfum du Voyage](https://fiilit.com/pages/bienvenue-dans-la-maison-fiilit): Félicitations pour avoir rejoint notre programme d'affiliation ! Ce centre de ressources a été spécialement conçu pour vous fournir tous les outils...
-  Updated: 2025-04-29T13:14:38Z
-- [Tri des emballages et informations réglementaires](https://fiilit.com/pages/tri): Tri des emballages et informations réglementaires Parfum du Voyage by FiiLiT, marque de FEEL DIFFUSION SAS. Cette page explique comment trier chaqu...
-  Updated: 2026-12-09T10:35:29Z
-- [Passeport Olfactif](https://fiilit.com/pages/passeport-olfactif): .pdv-passport { --pdv-bg: #F8F4EF; --pdv-card: #FFFFFF; --pdv-ink: #1D1B18; --pdv-muted: #6B655D; --pdv-teal: #007377; --pdv-teal-dark: #00585B; --...
-  Updated: 2026-12-15T17:04:47Z
+- [L'atelier : des lieux vrais, composés par trois parfumeuses | Parfum du Voyage by FiiLiT](https://fiilit.com/pages/la-maison): Notre Mission : Éveiller les sens à une beauté plus profonde et plus authentique : loin de la parfumerie standardisée, nous imaginons des parfums q...
+  Updated: 2026-12-26T17:47:26Z
+- [Garder, recharger, trier](https://fiilit.com/pages/tri): Avant de trier, pensez à garder. Votre flacon de 50 mL se dévisse et se remplit, l'écrin en bois et le pochon en lin durent des années. Et quand vi...
+  Updated: 2026-12-30T11:56:01Z
+- [Passeport olfactif : notez vos parfums, tampon après tampon | Parfum du Voyage by FiiLiT](https://fiilit.com/pages/passeport-olfactif): .pdv-passport { --pdv-bg: #F8F4EF; --pdv-card: #FFFFFF; --pdv-ink: #1D1B18; --pdv-muted: #6B655D; --pdv-teal: #007377; --pdv-teal-dark: #00585B; --...
+  Updated: 2026-12-23T10:42:31Z
 
 ## Policies
 
 - [Privacy Policy](https://fiilit.com/policies/privacy-policy)
-  Updated: 2026-10-23T13:33:04Z
+  Updated: 2026-12-25T14:25:17Z
 - [Shipping Policy](https://fiilit.com/policies/shipping-policy)
-  Updated: 2026-10-23T13:33:05Z
+  Updated: 2026-12-25T12:52:36Z
 - [Refund Policy](https://fiilit.com/policies/refund-policy)
   Updated: 2026-10-23T13:33:04Z
 - [Terms of Service](https://fiilit.com/policies/terms-of-service)
-  Updated: 2026-10-23T13:33:05Z
+  Updated: 2026-12-25T11:32:55Z
 - [Contact Information](https://fiilit.com/policies/contact-information)
   Updated: 2024-04-03T18:44:28Z
 
