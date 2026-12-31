@@ -6,7 +6,7 @@
 - Timezone: Asia/Phnom_Penh
 - Created At: 2025-12-30T03:37:42Z
 - Contact Email: franceajluxe@gmail.com
-- Updated At: 2026-12-23T00:43:38.070Z
+- Updated At: 2026-12-31T00:38:06.757Z
 
 ## Products
 
@@ -231,14 +231,14 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/gilet-rafraichissant-chien-arc-en-ciel.jpg?v=1796279820
     Price: 24,00 € EUR
 - [Traceur GPS Chien en Temps Réel | Balise GPS Anti-Perte](https://ajeuro.com/products/traceur-gps-chien-temps-reel-balise-anti-perte): Traceur GPS pour chien en temps réel avec zone de sécurité, alarme sonore et lumineuse et QR code. Étanche IP67. Abonnement requis. Livraison offerte dès 30 €.
-  Updated: 2026-12-16T18:40:21Z
+  Updated: 2026-12-26T11:26:42Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/traceur-gps-chien-chat-localisation-application-mobile.jpg?v=1796278430
   Price: 19,99 € EUR
 - [Sweat Chauffant Homme à Capuche | Hoodie Chauffant USB](https://ajeuro.com/products/sweat-chauffant-homme-capuche-usb-double-polaire): Sweat chauffant homme à capuche, chauffage USB et doublure polaire pour l'hiver. Du S au 5XL, gris, noir, bordeaux ou bleu marine. Livraison offerte dès 30 €.
-  Updated: 2026-12-16T18:40:21Z
+  Updated: 2026-12-26T11:26:36Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -438,7 +438,7 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/bague-connectee-r6-argentee-capteurs-interieurs.jpg?v=1796273812
     Price: 28,00 € EUR
 - [Biberon Mains Libres Bébé 150ml — Rose & Bleu Tétine Souple | AJ Euro](https://ajeuro.com/products/biberon-mains-libres-bebe-150ml-rose-bleu-tetine-souple): Biberon mains libres 150ml pour bébé. Forme droite, tétine souple, disponible en rose et bleu. Livré en France.
-  Updated: 2026-12-16T18:40:22Z
+  Updated: 2026-12-28T02:26:42Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -525,7 +525,7 @@
     Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/mini-lisseur-cheveux-violet-peigne-chauffant.jpg?v=1796272148
     Price: 24,00 € EUR
 - [Sorbetière Électrique 500 ml | Machine à Glace Maison](https://ajeuro.com/products/household-electric-ice-cream-maker): Sorbetière électrique 500 ml pour glaces, sorbets et frozen yogurt maison. Compacte, sécurité anti-surchauffe, pêche ou bleu clair. Livraison offerte dès 30 €.
-  Updated: 2026-12-16T18:40:24Z
+  Updated: 2026-12-30T10:28:07Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
@@ -550,26 +550,28 @@
   - [Cream Yellow / EU](https://ajeuro.com/products/distributeur-eau-chaude-instantane-bureau-2000w-portable?variant=51128027119808)
     Availability: Available
     Price: 39,99 € EUR
-- [Vidéoprojecteur Android M300 MAX avec 2 manettes sans fil : films, str](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p): Vidéoprojecteur Android M300 MAX avec 2 manettes sans fil : films, streaming et jeux jusqu'à 150 pouces, résolution 720p, 35W. Livré en France.
-  Updated: 2026-12-16T18:40:25Z
+- [Vidéoprojecteur M300 MAX avec 2 Manettes — Android 720p | AJ Euro](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p): Vidéoprojecteur Android M300 MAX avec 2 manettes sans fil : films, streaming et jeux jusqu'à 150 pouces, résolution 720p, 35W. Livré en France.
+  Updated: 2026-12-30T20:19:24Z
   Vendor: Company of Animals
   Product Type: Electronics, Mobile communication and ac
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/Projecteur_HY300___divertissement_grand_ecran.png?v=1797228099
-  - [Red packaging 1080p / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51306894885056)
+  Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/FRENCH.png?v=1798618741
+  - [Red packaging 1080p / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51596531925184)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/8c06628f-3823-4ff5-88ec-70d77f42777c.jpg?v=1796978100
-    Price: 59,99 € EUR
-  - [Red packaging 4k / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51306895016128)
+    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/8c06628f-3823-4ff5-88ec-70d77f42777c.jpg?v=1798189411
+    Price: 69,99 € EUR
+  - [Red packaging 4k / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51596532056256)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/8c06628f-3823-4ff5-88ec-70d77f42777c.jpg?v=1796978100
-    Price: 59,99 € EUR
-  - [White packaging 1080p / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51306895147200)
+    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/8c06628f-3823-4ff5-88ec-70d77f42777c.jpg?v=1798189411
+    Price: 69,99 € EUR
+  - [White packaging 1080p / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51596532187328)
     Availability: Available
-    Price: 59,99 € EUR
-  - [White packaging 4k / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51306895278272)
+    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/9e378106-ada7-4d04-8959-ca1924f23a30_83f5b504-ff0e-4413-b36c-7e7bd0e8bdde.jpg?v=1798189411
+    Price: 69,99 € EUR
+  - [White packaging 4k / EU](https://ajeuro.com/products/videoprojecteur-android-m300-max-2-manettes-720p?variant=51596532318400)
     Availability: Available
-    Price: 59,99 € EUR
+    Image: https://cdn.shopify.com/s/files/1/0736/6311/9552/files/9e378106-ada7-4d04-8959-ca1924f23a30_83f5b504-ff0e-4413-b36c-7e7bd0e8bdde.jpg?v=1798189411
+    Price: 69,99 € EUR
 
 ## Collections
 
@@ -627,7 +629,7 @@
 ## Policies
 
 - [Privacy Policy](https://ajeuro.com/policies/privacy-policy)
-  Updated: 2026-12-15T18:36:00Z
+  Updated: 2026-12-30T03:09:20Z
 
 ## Optional
 
