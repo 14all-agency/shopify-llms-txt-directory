@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-11-16T02:56:27Z
 - Contact Email: support@peamactees.com
-- Updated At: 2026-12-23T00:54:42.419Z
+- Updated At: 2026-12-31T00:49:37.780Z
 
 PeaMacTees is a Canadian online apparel brand offering fun, expressive, and giftable graphic t-shirts and accessories. Our collections focus on hobbies, lifestyle passions, and feel-good self-expression, including pickleball, pets, positivity themes, and playful personality statements.
 
@@ -588,7 +588,7 @@ The official website is https://www.peamactees.com
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Personalized-Pickleball-Outdoor-Rug-Custom-Welcome-Message-or-Name-Doormat-60x84-PeaMacTees.jpg?v=1788453477
     Price: $110.00 USD
 - [002 Pickleball T-Shirt | Tri-Blend Premium Unisex Tee - GameStart Green](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green): GameStart green, first-serve energy on a soft, breathable tri-blend 002 Tee. Premium lightweight activewear — printed on demand, ships worldwide.
-  Updated: 2026-12-16T17:50:04Z
+  Updated: 2026-12-29T06:20:58Z
   Vendor: PeaMac Pickleball
   Product Type: T-Shirt
   Availability: Available
@@ -596,205 +596,205 @@ The official website is https://www.peamactees.com
   - [Solid Black Triblend / XS](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985976713582)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Solid-Black-front-PeaMacTees.png?v=1789954651
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / S](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985976746350)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Solid-Black-front-PeaMacTees.png?v=1789954651
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / M](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985976779118)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Solid-Black-front-PeaMacTees.png?v=1789954651
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / L](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985976811886)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Solid-Black-front-PeaMacTees.png?v=1789954651
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985976844654)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Solid-Black-front-PeaMacTees.png?v=1789954651
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / 2XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985976877422)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Solid-Black-front-PeaMacTees.png?v=1789954651
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Solid Black Triblend / 3XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985976910190)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Solid-Black-front-PeaMacTees.png?v=1789954651
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Emerald Triblend / XS](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985976942958)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Emerald-front-PeaMacTees.png?v=1789933890
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / S](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985976975726)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Emerald-front-PeaMacTees.png?v=1789933890
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / M](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977008494)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Emerald-front-PeaMacTees.png?v=1789933890
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / L](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977041262)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Emerald-front-PeaMacTees.png?v=1789933890
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977074030)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Emerald-front-PeaMacTees.png?v=1789933890
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / 2XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977106798)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Emerald-front-PeaMacTees.png?v=1789933890
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Emerald Triblend / 3XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977139566)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Emerald-front-PeaMacTees.png?v=1789933890
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Berry Triblend / XS](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977172334)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Berry-front-PeaMacTees.png?v=1789930992
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / S](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977205102)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Berry-front-PeaMacTees.png?v=1789930992
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / M](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977237870)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Berry-front-PeaMacTees.png?v=1789930992
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / L](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977270638)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Berry-front-PeaMacTees.png?v=1789930992
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977303406)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Berry-front-PeaMacTees.png?v=1789930992
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / 2XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977336174)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Berry-front-PeaMacTees.png?v=1789930992
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Berry Triblend / 3XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977368942)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Berry-front-PeaMacTees.png?v=1789930992
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Purple Triblend / XS](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977401710)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Purple-front-PeaMacTees.png?v=1789936411
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / S](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977434478)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Purple-front-PeaMacTees.png?v=1789936411
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / M](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977467246)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Purple-front-PeaMacTees.png?v=1789936411
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / L](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977500014)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Purple-front-PeaMacTees.png?v=1789936411
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977532782)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Purple-front-PeaMacTees.png?v=1789936411
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / 2XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977565550)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Purple-front-PeaMacTees.png?v=1789936411
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Purple Triblend / 3XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977598318)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Purple-front-PeaMacTees.png?v=1789936411
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Red Triblend / XS](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977631086)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Red-front-PeaMacTees.png?v=1789940002
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Red Triblend / S](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977663854)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Red-front-PeaMacTees.png?v=1789940002
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Red Triblend / M](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977696622)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Red-front-PeaMacTees.png?v=1789940002
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Red Triblend / L](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977729390)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Red-front-PeaMacTees.png?v=1789940002
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Red Triblend / XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977762158)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Red-front-PeaMacTees.png?v=1789940002
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Red Triblend / 2XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977794926)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Red-front-PeaMacTees.png?v=1789940002
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Red Triblend / 3XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977827694)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Red-front-PeaMacTees.png?v=1789940002
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Blue triblend / XS](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977860462)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Blue-front-PeaMacTees.png?v=1789934004
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / S](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977893230)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Blue-front-PeaMacTees.png?v=1789934004
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / M](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977925998)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Blue-front-PeaMacTees.png?v=1789934004
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / L](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977958766)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Blue-front-PeaMacTees.png?v=1789934004
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985977991534)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Blue-front-PeaMacTees.png?v=1789934004
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / 2XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985978024302)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Blue-front-PeaMacTees.png?v=1789934004
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Blue triblend / 3XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985978057070)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Blue-front-PeaMacTees.png?v=1789934004
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Athletic Grey Triblend / XS](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985978089838)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Athletic-Grey-front-PeaMacTees.png?v=1789930958
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / S](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985978122606)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Athletic-Grey-front-PeaMacTees.png?v=1789930958
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / M](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985978155374)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Athletic-Grey-front-PeaMacTees.png?v=1789930958
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / L](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985978188142)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Athletic-Grey-front-PeaMacTees.png?v=1789930958
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985978220910)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Athletic-Grey-front-PeaMacTees.png?v=1789930958
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / 2XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985978253678)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Athletic-Grey-front-PeaMacTees.png?v=1789930958
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Athletic Grey Triblend / 3XL](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985978286446)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Athletic-Grey-front-PeaMacTees.png?v=1789930958
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Solid White Triblend / XS](https://peamactees.com/products/002-pickleball-tshirt-gamestart-green?variant=53985978319214)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-T-Shirt-Tri-Blend-Performance-Unisex-Tee-GameStart-Green-Solid-White-front-PeaMacTees.png?v=1789956135
-    Price: $32.00 USD
+    Price: $40.00 USD
 - [002 Pickleball Pride Tee — Unisex Performance Fit](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee): 002 Pickleball Pride tee, unisex performance fit. Classic court-ID style with pride, humor, and competitive energy.
-  Updated: 2026-12-16T17:50:04Z
+  Updated: 2026-12-29T06:21:00Z
   Vendor: PeaMac Pickleball
   Product Type: T-Shirt
   Availability: Available
@@ -802,205 +802,205 @@ The official website is https://www.peamactees.com
   - [Solid Black Triblend / XS](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961548142)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-solid-black-triblend-front-6ab01a7b9a2a8.jpg?v=1789926019
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / S](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961580910)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Solid-Black-front-PeaMacTees.jpg?v=1789956451
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / M](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961613678)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Solid-Black-front-PeaMacTees.jpg?v=1789956451
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / L](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961646446)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Solid-Black-front-PeaMacTees.jpg?v=1789956451
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961679214)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Solid-Black-front-PeaMacTees.jpg?v=1789956451
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / 2XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961711982)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Solid-Black-front-PeaMacTees.jpg?v=1789956451
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Solid Black Triblend / 3XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961744750)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Solid-Black-front-PeaMacTees.jpg?v=1789956451
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Charcoal Black Triblend / XS](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961777518)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Charcoal-Black-front-PeaMacTees.jpg?v=1789966445
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Charcoal Black Triblend / S](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961810286)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Charcoal-Black-left-front-PeaMacTees.png?v=1789957881
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Charcoal Black Triblend / M](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961843054)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Charcoal-Black-left-front-PeaMacTees.png?v=1789957881
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Charcoal Black Triblend / L](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961875822)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Charcoal-Black-left-front-PeaMacTees.png?v=1789957881
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Charcoal Black Triblend / XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961908590)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Charcoal-Black-left-front-PeaMacTees.png?v=1789957881
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Charcoal Black Triblend / 2XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961941358)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Charcoal-Black-left-front-PeaMacTees.png?v=1789957881
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Charcoal Black Triblend / 3XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213961974126)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Charcoal-Black-left-front-PeaMacTees.png?v=1789957881
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Athletic Grey Triblend / XS](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962006894)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Athletic-Grey-front-2-PeaMacTees.jpg?v=1789966349
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / S](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962039662)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Athletic-Grey-left-front-PeaMacTees.png?v=1789959791
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / M](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962072430)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Athletic-Grey-left-front-PeaMacTees.png?v=1789959791
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / L](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962105198)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Athletic-Grey-left-front-PeaMacTees.png?v=1789959791
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962137966)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Athletic-Grey-left-front-PeaMacTees.png?v=1789959791
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / 2XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962170734)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Athletic-Grey-left-front-PeaMacTees.png?v=1789959791
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Athletic Grey Triblend / 3XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962203502)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Athletic-Grey-left-front-PeaMacTees.png?v=1789959791
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Emerald Triblend / XS](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962236270)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Emerald-front-PeaMacTees.jpg?v=1789966476
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / S](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962269038)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Emerald-left-front-PeaMacTees.png?v=1789964245
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / M](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962301806)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Emerald-left-front-PeaMacTees.png?v=1789964245
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / L](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962334574)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Emerald-left-front-PeaMacTees.png?v=1789964245
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962367342)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Emerald-left-front-PeaMacTees.png?v=1789964245
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / 2XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962400110)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Emerald-left-front-PeaMacTees.png?v=1789964245
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Emerald Triblend / 3XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962432878)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Emerald-left-front-PeaMacTees.png?v=1789964245
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Aqua Triblend / XS](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54218165125486)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Aqua-front-PeaMacTees.jpg?v=1789959778
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / S](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54218165158254)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Aqua-front-PeaMacTees.jpg?v=1789959778
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / M](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54218165191022)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Aqua-front-PeaMacTees.jpg?v=1789959778
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / L](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54218165223790)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Aqua-front-PeaMacTees.jpg?v=1789959778
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54218165256558)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Aqua-front-PeaMacTees.jpg?v=1789959778
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / 2XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54218165289326)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Aqua-front-PeaMacTees.jpg?v=1789959778
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Aqua Triblend / 3XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54218165322094)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Aqua-front-PeaMacTees.jpg?v=1789959778
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [True Royal Triblend / XS](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962465646)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-true-royal-triblend-front-6ab01b201e378.jpg?v=1789926187
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / S](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962498414)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-True-Royal-right-front-PeaMacTees.png?v=1789964254
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / M](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962531182)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-True-Royal-right-front-PeaMacTees.png?v=1789964254
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / L](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962563950)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-True-Royal-right-front-PeaMacTees.png?v=1789964254
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962596718)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-True-Royal-right-front-PeaMacTees.png?v=1789964254
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / 2XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962629486)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-True-Royal-right-front-PeaMacTees.png?v=1789964254
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [True Royal Triblend / 3XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962662254)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-True-Royal-right-front-PeaMacTees.png?v=1789964254
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Blue triblend / XS](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962695022)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Blue-front-2-PeaMacTees.jpg?v=1789966417
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / S](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962727790)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Blue-left-front-PeaMacTees.png?v=1789966256
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / M](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962760558)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Blue-left-front-PeaMacTees.png?v=1789966256
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / L](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962793326)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Blue-left-front-PeaMacTees.png?v=1789966256
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962826094)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Blue-left-front-PeaMacTees.png?v=1789966256
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / 2XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962858862)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Blue-left-front-PeaMacTees.png?v=1789966256
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Blue triblend / 3XL](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962891630)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/002-Pickleball-Pride-T-Shirt-Unisex-Performance-LGBTQ2-Blue-left-front-PeaMacTees.png?v=1789966256
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Navy Triblend / XS](https://peamactees.com/products/002-pickleball-t-shirt-unisex-performance-pride-tee?variant=54213962924398)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-navy-triblend-front-6ab01a24c489b.jpg?v=1789925937
-    Price: $32.00 USD
+    Price: $40.00 USD
 - [We Meet at Dawn Pickleball T-Shirt — Premium Unisex Lifestyle Tee](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee): The court is empty, the sun is rising — this tee is for the ones who live it. Premium lightweight activewear — printed on demand, ships worldwide.
-  Updated: 2026-12-16T17:50:05Z
+  Updated: 2026-12-29T06:21:02Z
   Vendor: PeaMac Pickleball
   Product Type: T-Shirt
   Availability: Available
@@ -1008,205 +1008,205 @@ The official website is https://www.peamactees.com
   - [Solid Black Triblend / XS](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797263214)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Solid-Black-front-PeaMacTees.jpg?v=1789601580
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / S](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797295982)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Solid-Black-front-PeaMacTees.jpg?v=1789601580
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / M](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797328750)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Solid-Black-front-PeaMacTees.jpg?v=1789601580
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / L](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797361518)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Solid-Black-front-PeaMacTees.jpg?v=1789601580
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797394286)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Solid-Black-front-PeaMacTees.jpg?v=1789601580
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / 2XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797427054)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Solid-Black-front-PeaMacTees.jpg?v=1789601580
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Solid Black Triblend / 3XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797459822)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Solid-Black-front-PeaMacTees.jpg?v=1789601580
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Emerald Triblend / XS](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797492590)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Emerald-front-PeaMacTees.jpg?v=1789601585
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / S](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797525358)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Emerald-front-PeaMacTees.jpg?v=1789601585
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / M](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797558126)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Emerald-front-PeaMacTees.jpg?v=1789601585
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / L](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797590894)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Emerald-front-PeaMacTees.jpg?v=1789601585
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797623662)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Emerald-front-PeaMacTees.jpg?v=1789601585
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / 2XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797656430)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Emerald-front-PeaMacTees.jpg?v=1789601585
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Emerald Triblend / 3XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797689198)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Emerald-front-PeaMacTees.jpg?v=1789601585
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Navy Triblend / XS](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797721966)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Navy-front-PeaMacTees.jpg?v=1789601576
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / S](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797754734)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Navy-front-PeaMacTees.jpg?v=1789601576
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / M](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797787502)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Navy-front-PeaMacTees.jpg?v=1789601576
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / L](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797820270)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Navy-front-PeaMacTees.jpg?v=1789601576
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797853038)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Navy-front-PeaMacTees.jpg?v=1789601576
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / 2XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797885806)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Navy-front-PeaMacTees.jpg?v=1789601576
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Navy Triblend / 3XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797918574)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Navy-front-PeaMacTees.jpg?v=1789601576
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Clay Triblend / XS](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797951342)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Clay-front-PeaMacTees.jpg?v=1789601589
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Clay Triblend / S](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214797984110)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Clay-front-PeaMacTees.jpg?v=1789601589
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Clay Triblend / M](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798016878)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Clay-front-PeaMacTees.jpg?v=1789601589
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Clay Triblend / L](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798049646)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Clay-front-PeaMacTees.jpg?v=1789601589
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Clay Triblend / XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798082414)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Clay-front-PeaMacTees.jpg?v=1789601589
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Clay Triblend / 2XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798115182)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Clay-front-PeaMacTees.jpg?v=1789601589
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Clay Triblend / 3XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798147950)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Clay-front-PeaMacTees.jpg?v=1789601589
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Blue triblend / XS](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798180718)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Blue-front-PeaMacTees.jpg?v=1789601594
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / S](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798213486)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Blue-front-PeaMacTees.jpg?v=1789601594
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / M](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798246254)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Blue-front-PeaMacTees.jpg?v=1789601594
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / L](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798279022)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Blue-front-PeaMacTees.jpg?v=1789601594
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798311790)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Blue-front-PeaMacTees.jpg?v=1789601594
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / 2XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798344558)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Blue-front-PeaMacTees.jpg?v=1789601594
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Blue triblend / 3XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798377326)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Blue-front-PeaMacTees.jpg?v=1789601594
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Aqua Triblend / XS](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798410094)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Aqua-front-PeaMacTees.jpg?v=1789601599
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / S](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798442862)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Aqua-front-PeaMacTees.jpg?v=1789601599
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / M](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798475630)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Aqua-front-PeaMacTees.jpg?v=1789601599
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / L](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798508398)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Aqua-front-PeaMacTees.jpg?v=1789601599
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798541166)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Aqua-front-PeaMacTees.jpg?v=1789601599
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / 2XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798573934)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Aqua-front-PeaMacTees.jpg?v=1789601599
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Aqua Triblend / 3XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798606702)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Aqua-front-PeaMacTees.jpg?v=1789601599
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Athletic Grey Triblend / XS](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798639470)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Athletic-Grey-front-PeaMacTees.jpg?v=1789601603
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / S](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798672238)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Athletic-Grey-front-PeaMacTees.jpg?v=1789601603
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / M](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798705006)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Athletic-Grey-front-PeaMacTees.jpg?v=1789601603
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / L](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798737774)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Athletic-Grey-front-PeaMacTees.jpg?v=1789601603
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798770542)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Athletic-Grey-front-PeaMacTees.jpg?v=1789601603
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / 2XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798803310)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Athletic-Grey-front-PeaMacTees.jpg?v=1789601603
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Athletic Grey Triblend / 3XL](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798836078)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-Athletic-Grey-front-PeaMacTees.jpg?v=1789601603
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [White Fleck Triblend / XS](https://peamactees.com/products/we-meet-at-dawn-pickleball-t-shirt-premium-unisex-lifestyle-tee?variant=54214798868846)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/We-Meet-at-Dawn-Pickleball-T-Shirt-Premium-Unisex-Lifestyle-Tee-White-Fleck-front-PeaMacTees.jpg?v=1789601608
-    Price: $32.00 USD
+    Price: $40.00 USD
 - [Pickleball Word Cloud Tee — Dink • Pickle • Kitchen - Graphic Shirt](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1): Dink, pickle, kitchen — every bit of court lingo lives on this graphic tee. Premium lightweight activewear — printed on demand, ships worldwide.
-  Updated: 2026-12-16T17:50:05Z
+  Updated: 2026-12-29T06:21:04Z
   Vendor: PeaMac Pickleball
   Product Type: T-Shirt
   Availability: Available
@@ -1214,205 +1214,205 @@ The official website is https://www.peamactees.com
   - [Solid Black Triblend / XS](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224107886)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789601641
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / S](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224140654)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789601641
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / M](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224173422)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789601641
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / L](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224206190)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789601641
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224238958)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789601641
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / 2XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224271726)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789601641
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Solid Black Triblend / 3XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224304494)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789601641
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [True Royal Triblend / XS](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224337262)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789601672
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / S](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224370030)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789601672
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / M](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224402798)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789601672
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / L](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224435566)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789601672
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224468334)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789601672
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / 2XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224501102)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789601672
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [True Royal Triblend / 3XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224533870)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789601672
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Navy Triblend / XS](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224566638)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Navy-front-PeaMacTees.jpg?v=1789601677
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / S](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224599406)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Navy-front-PeaMacTees.jpg?v=1789601677
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / M](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224632174)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Navy-front-PeaMacTees.jpg?v=1789601677
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / L](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224664942)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Navy-front-PeaMacTees.jpg?v=1789601677
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224697710)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Navy-front-PeaMacTees.jpg?v=1789601677
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / 2XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224730478)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Navy-front-PeaMacTees.jpg?v=1789601677
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Navy Triblend / 3XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224763246)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Navy-front-PeaMacTees.jpg?v=1789601677
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Maroon Triblend / XS](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224796014)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Maroon-front-PeaMacTees.jpg?v=1789601682
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Maroon Triblend / S](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224828782)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Maroon-front-PeaMacTees.jpg?v=1789601682
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Maroon Triblend / M](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224861550)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Maroon-front-PeaMacTees.jpg?v=1789601682
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Maroon Triblend / L](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224894318)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Maroon-front-PeaMacTees.jpg?v=1789601682
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Maroon Triblend / XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224927086)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Maroon-front-PeaMacTees.jpg?v=1789601682
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Maroon Triblend / 2XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224959854)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Maroon-front-PeaMacTees.jpg?v=1789601682
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Maroon Triblend / 3XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218224992622)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Maroon-front-PeaMacTees.jpg?v=1789601682
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Berry Triblend / XS](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225025390)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Berry-front-PeaMacTees.jpg?v=1789601686
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / S](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225058158)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Berry-front-PeaMacTees.jpg?v=1789601686
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / M](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225090926)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Berry-front-PeaMacTees.jpg?v=1789601686
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / L](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225123694)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Berry-front-PeaMacTees.jpg?v=1789601686
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225156462)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Berry-front-PeaMacTees.jpg?v=1789601686
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / 2XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225189230)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Berry-front-PeaMacTees.jpg?v=1789601686
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Berry Triblend / 3XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225221998)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Berry-front-PeaMacTees.jpg?v=1789601686
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Blue triblend / XS](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225254766)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Blue-front-PeaMacTees.jpg?v=1789601691
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / S](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225287534)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Blue-front-PeaMacTees.jpg?v=1789601691
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / M](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225320302)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Blue-front-PeaMacTees.jpg?v=1789601691
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / L](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225353070)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Blue-front-PeaMacTees.jpg?v=1789601691
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225385838)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Blue-front-PeaMacTees.jpg?v=1789601691
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / 2XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225418606)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Blue-front-PeaMacTees.jpg?v=1789601691
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Blue triblend / 3XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225451374)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Blue-front-PeaMacTees.jpg?v=1789601691
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Aqua Triblend / XS](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225484142)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-aqua-triblend-front-6aadf56c8dc51.jpg?v=1789785458
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / S](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225516910)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Aqua-front-PeaMacTees.jpg?v=1789601696
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / M](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225549678)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Aqua-front-PeaMacTees.jpg?v=1789601696
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / L](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225582446)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Aqua-front-PeaMacTees.jpg?v=1789601696
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225615214)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Aqua-front-PeaMacTees.jpg?v=1789601696
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / 2XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225647982)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Aqua-front-PeaMacTees.jpg?v=1789601696
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Aqua Triblend / 3XL](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225680750)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Aqua-front-PeaMacTees.jpg?v=1789601696
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Athletic Grey Triblend / XS](https://peamactees.com/products/pickleball-word-cloud-tee-dink-pickle-kitchen-graphic-shirt-1?variant=54218225713518)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Pickleball-Word-Cloud-Tee-Dink-Pickle-Kitchen-Graphic-Shirt-Athletic-Grey-front-PeaMacTees.jpg?v=1789601700
-    Price: $32.00 USD
+    Price: $40.00 USD
 - [Matrix Burst Pickleball Tee — Retro Court Graphic](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt): Matrix Burst pickleball tee in fresh green tones. Lightweight classic fit for players who live for the court.
-  Updated: 2026-12-16T17:50:05Z
+  Updated: 2026-12-29T06:21:07Z
   Vendor: PeaMac Pickleball
   Product Type: T-Shirt
   Availability: Available
@@ -1420,205 +1420,205 @@ The official website is https://www.peamactees.com
   - [Solid Black Triblend / XS](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578603426158)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620434
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / S](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578603458926)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620434
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / M](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578603491694)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620434
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / L](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578603524462)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620434
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578603557230)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620434
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / 2XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578603589998)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620434
-    Price: $36.00 USD
+    Price: $42.00 USD
   - [Solid Black Triblend / 3XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578603622766)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620434
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [True Royal Triblend / XS](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578603884910)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620450
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / S](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578603917678)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620450
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / M](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578603950446)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620450
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / L](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578603983214)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620450
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604015982)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620450
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / 2XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604048750)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620450
-    Price: $36.00 USD
+    Price: $42.00 USD
   - [True Royal Triblend / 3XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604081518)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620450
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Navy Triblend / XS](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604114286)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620465
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / S](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604147054)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620465
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / M](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604179822)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620465
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / L](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604212590)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620465
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604245358)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620465
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / 2XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604278126)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620465
-    Price: $36.00 USD
+    Price: $42.00 USD
   - [Navy Triblend / 3XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604310894)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620465
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Blue triblend / XS](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604343662)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620480
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Blue triblend / S](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604376430)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620480
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Blue triblend / M](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604409198)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620480
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Blue triblend / L](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604441966)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620480
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Blue triblend / XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604474734)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620480
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Blue triblend / 2XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604507502)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620480
-    Price: $36.00 USD
+    Price: $42.00 USD
   - [Blue triblend / 3XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604540270)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620480
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Aqua Triblend / XS](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604573038)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Aqua-front-PeaMacTees.jpg?v=1789620495
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / S](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604605806)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Aqua-front-PeaMacTees.jpg?v=1789620495
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / M](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604638574)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Aqua-front-PeaMacTees.jpg?v=1789620495
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / L](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604671342)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Aqua-front-PeaMacTees.jpg?v=1789620495
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604704110)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Aqua-front-PeaMacTees.jpg?v=1789620495
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / 2XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604736878)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Aqua-front-PeaMacTees.jpg?v=1789620495
-    Price: $36.00 USD
+    Price: $42.00 USD
   - [Aqua Triblend / 3XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604769646)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Aqua-front-PeaMacTees.jpg?v=1789620495
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Maroon Triblend / XS](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604802414)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Maroon-front-PeaMacTees.jpg?v=1789620502
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Maroon Triblend / S](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604835182)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Maroon-front-PeaMacTees.jpg?v=1789620502
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Maroon Triblend / M](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604867950)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Maroon-front-PeaMacTees.jpg?v=1789620502
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Maroon Triblend / L](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604900718)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Maroon-front-PeaMacTees.jpg?v=1789620502
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Maroon Triblend / XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604933486)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Maroon-front-PeaMacTees.jpg?v=1789620502
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Maroon Triblend / 2XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604966254)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Maroon-front-PeaMacTees.jpg?v=1789620502
-    Price: $36.00 USD
+    Price: $42.00 USD
   - [Maroon Triblend / 3XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578604999022)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Maroon-front-PeaMacTees.jpg?v=1789620502
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Berry Triblend / XS](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578605031790)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Berry-front-PeaMacTees.jpg?v=1789620573
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / S](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578605064558)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Berry-front-PeaMacTees.jpg?v=1789620573
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / M](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578605097326)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Berry-front-PeaMacTees.jpg?v=1789620573
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / L](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578605130094)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Berry-front-PeaMacTees.jpg?v=1789620573
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578605162862)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Berry-front-PeaMacTees.jpg?v=1789620573
-    Price: $36.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / 2XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578605195630)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Berry-front-PeaMacTees.jpg?v=1789620573
-    Price: $36.00 USD
+    Price: $42.00 USD
   - [Berry Triblend / 3XL](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578605228398)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Berry-front-PeaMacTees.jpg?v=1789620573
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Clay Triblend / XS](https://peamactees.com/products/matrix-burst-pickleball-tee-classic-retro-court-graphic-tshirt?variant=54578605261166)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Matrix-Burst-Pickleball-Tee-Classic-Retro-Court-Graphic-T-Shirt-Clay-front-PeaMacTees.jpg?v=1789620589
-    Price: $36.00 USD
+    Price: $40.00 USD
 - [Dinks Responsibly Pickleball Tee — Funny Graphic Tee](https://peamactees.com/products/dinks-responsibly-pickleball-teeball): Dinks Responsibly pickleball tee. Premium tri-blend, bold graphic, a wink built right into the fabric.
-  Updated: 2026-12-16T17:50:05Z
+  Updated: 2026-12-29T06:21:09Z
   Vendor: PeaMac Pickleball
   Product Type: T-Shirt
   Availability: Available
@@ -1626,205 +1626,205 @@ The official website is https://www.peamactees.com
   - [Purple Triblend / XS](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742497646)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Purple-front-PeaMacTees.jpg?v=1789604360
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / S](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742530414)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Purple-front-PeaMacTees.jpg?v=1789604360
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / M](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742563182)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Purple-front-PeaMacTees.jpg?v=1789604360
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / L](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742595950)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Purple-front-PeaMacTees.jpg?v=1789604360
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742628718)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Purple-front-PeaMacTees.jpg?v=1789604360
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / 2XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742661486)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Purple-front-PeaMacTees.jpg?v=1789604360
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Purple Triblend / 3XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742694254)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Purple-front-PeaMacTees.jpg?v=1789604360
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Olive Triblend / XS](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742727022)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Olive-front-PeaMacTees.jpg?v=1789604383
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Olive Triblend / S](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742759790)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Olive-front-PeaMacTees.jpg?v=1789604383
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Olive Triblend / M](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742792558)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Olive-front-PeaMacTees.jpg?v=1789604383
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Olive Triblend / L](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742825326)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Olive-front-PeaMacTees.jpg?v=1789604383
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Olive Triblend / XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742858094)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Olive-front-PeaMacTees.jpg?v=1789604383
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Olive Triblend / 2XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742890862)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Olive-front-PeaMacTees.jpg?v=1789604383
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Olive Triblend / 3XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54218742923630)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Olive-front-PeaMacTees.jpg?v=1789604383
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Berry Triblend / XS](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223713960302)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Berry-front-PeaMacTees.jpg?v=1789604391
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / S](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223713993070)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Berry-front-PeaMacTees.jpg?v=1789604391
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / M](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714025838)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Berry-front-PeaMacTees.jpg?v=1789604391
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / L](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714058606)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Berry-front-PeaMacTees.jpg?v=1789604391
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714091374)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Berry-front-PeaMacTees.jpg?v=1789604391
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Berry Triblend / 2XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714124142)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Berry-front-PeaMacTees.jpg?v=1789604391
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Berry Triblend / 3XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714156910)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Berry-front-PeaMacTees.jpg?v=1789604391
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Clay Triblend / XS](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714189678)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Clay-front-PeaMacTees.jpg?v=1789604405
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Clay Triblend / S](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714222446)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Clay-front-PeaMacTees.jpg?v=1789604405
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Clay Triblend / M](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714255214)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Clay-front-PeaMacTees.jpg?v=1789604405
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Clay Triblend / L](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714287982)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Clay-front-PeaMacTees.jpg?v=1789604405
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Clay Triblend / XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714320750)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Clay-front-PeaMacTees.jpg?v=1789604405
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Clay Triblend / 2XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714353518)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Clay-front-PeaMacTees.jpg?v=1789604405
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Clay Triblend / 3XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714386286)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Clay-front-PeaMacTees.jpg?v=1789604405
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Blue triblend / XS](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714419054)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Blue-front-PeaMacTees.jpg?v=1789604424
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / S](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714451822)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Blue-front-PeaMacTees.jpg?v=1789604424
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / M](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714484590)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Blue-front-PeaMacTees.jpg?v=1789604424
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / L](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714517358)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Blue-front-PeaMacTees.jpg?v=1789604424
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714550126)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Blue-front-PeaMacTees.jpg?v=1789604424
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / 2XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714582894)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Blue-front-PeaMacTees.jpg?v=1789604424
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Blue triblend / 3XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714615662)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Blue-front-PeaMacTees.jpg?v=1789604424
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Aqua Triblend / XS](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714648430)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Aqua-front-PeaMacTees.jpg?v=1789619977
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / S](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714681198)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Aqua-front-PeaMacTees.jpg?v=1789619977
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / M](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714713966)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Aqua-front-PeaMacTees.jpg?v=1789619977
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / L](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714746734)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Aqua-front-PeaMacTees.jpg?v=1789619977
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714779502)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Aqua-front-PeaMacTees.jpg?v=1789619977
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Aqua Triblend / 2XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714812270)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Aqua-front-PeaMacTees.jpg?v=1789619977
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Aqua Triblend / 3XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714845038)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Aqua-front-PeaMacTees.jpg?v=1789619977
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Athletic Grey Triblend / XS](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714877806)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Athletic-Grey-front-PeaMacTees.jpg?v=1789619992
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / S](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714910574)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Athletic-Grey-front-PeaMacTees.jpg?v=1789619992
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / M](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714943342)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Athletic-Grey-front-PeaMacTees.jpg?v=1789619992
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / L](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223714976110)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Athletic-Grey-front-PeaMacTees.jpg?v=1789619992
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223715008878)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Athletic-Grey-front-PeaMacTees.jpg?v=1789619992
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / 2XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223715041646)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Athletic-Grey-front-PeaMacTees.jpg?v=1789619992
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Athletic Grey Triblend / 3XL](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223715074414)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-Athletic-Grey-front-PeaMacTees.jpg?v=1789619992
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [White Fleck Triblend / XS](https://peamactees.com/products/dinks-responsibly-pickleball-teeball?variant=54223715107182)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Dinks-Responsibly-Pickleball-Tee-Funny-Pickleball-Shirt-with-Paddle-and-Ball-Graphic-White-Fleck-front-PeaMacTees.jpg?v=1789620008
-    Price: $32.00 USD
+    Price: $40.00 USD
 - [LOVE Pickleball Tee — Neon Pop Art Design](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1): LOVE Pickleball tee in neon pop-art yellow. Bright, sporty, and unmistakably court-ready.
-  Updated: 2026-12-16T17:50:06Z
+  Updated: 2026-12-29T06:21:12Z
   Vendor: PeaMac Pickleball
   Product Type: T-Shirt
   Availability: Available
@@ -1832,205 +1832,205 @@ The official website is https://www.peamactees.com
   - [Solid Black Triblend / XS](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223796765038)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620254
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / S](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223796797806)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620254
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / M](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223796830574)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620254
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / L](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223796863342)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620254
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223796896110)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620254
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / 2XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223796928878)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620254
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Solid Black Triblend / 3XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223796961646)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Solid-Black-front-PeaMacTees.jpg?v=1789620254
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Emerald Triblend / XS](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223796994414)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Emerald-front-PeaMacTees.jpg?v=1789620285
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / S](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797027182)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Emerald-front-PeaMacTees.jpg?v=1789620285
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / M](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797059950)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Emerald-front-PeaMacTees.jpg?v=1789620285
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / L](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797092718)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Emerald-front-PeaMacTees.jpg?v=1789620285
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797125486)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Emerald-front-PeaMacTees.jpg?v=1789620285
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / 2XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797158254)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Emerald-front-PeaMacTees.jpg?v=1789620285
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Emerald Triblend / 3XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797191022)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Emerald-front-PeaMacTees.jpg?v=1789620285
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [True Royal Triblend / XS](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797223790)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620293
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / S](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797256558)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620293
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / M](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797289326)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620293
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / L](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797322094)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620293
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797354862)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620293
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / 2XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797387630)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620293
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [True Royal Triblend / 3XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797420398)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-True-Royal-front-PeaMacTees.jpg?v=1789620293
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Navy Triblend / XS](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797453166)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620300
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / S](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797485934)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620300
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / M](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797518702)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620300
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / L](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797551470)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620300
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797584238)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620300
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / 2XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797617006)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620300
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Navy Triblend / 3XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797649774)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Navy-front-PeaMacTees.jpg?v=1789620300
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Teal Triblend / XS](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797682542)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Teal-front-PeaMacTees.jpg?v=1789620309
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Teal Triblend / S](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797715310)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Teal-front-PeaMacTees.jpg?v=1789620309
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Teal Triblend / M](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797748078)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Teal-front-PeaMacTees.jpg?v=1789620309
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Teal Triblend / L](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797780846)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Teal-front-PeaMacTees.jpg?v=1789620309
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Teal Triblend / XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797813614)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Teal-front-PeaMacTees.jpg?v=1789620309
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Teal Triblend / 2XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797846382)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Teal-front-PeaMacTees.jpg?v=1789620309
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Teal Triblend / 3XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797879150)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Teal-front-PeaMacTees.jpg?v=1789620309
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Purple Triblend / XS](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797911918)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Purple-front-PeaMacTees.jpg?v=1789620317
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / S](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797944686)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Purple-front-PeaMacTees.jpg?v=1789620317
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / M](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223797977454)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Purple-front-PeaMacTees.jpg?v=1789620317
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / L](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798010222)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Purple-front-PeaMacTees.jpg?v=1789620317
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798042990)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Purple-front-PeaMacTees.jpg?v=1789620317
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / 2XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798075758)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Purple-front-PeaMacTees.jpg?v=1789620317
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Purple Triblend / 3XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798108526)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Purple-front-PeaMacTees.jpg?v=1789620317
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Blue Triblend / XS](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798141294)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620324
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue Triblend / S](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798174062)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620324
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue Triblend / M](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798206830)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620324
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue Triblend / L](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798239598)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620324
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue Triblend / XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798272366)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620324
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue Triblend / 2XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798305134)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620324
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Blue Triblend / 3XL](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798337902)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Blue-front-PeaMacTees.jpg?v=1789620324
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Aqua Triblend / XS](https://peamactees.com/products/love-pickleball-tee-neon-pop-art-premium-t-shirt-1?variant=54223798370670)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/LOVE-Pickleball-Tee-Neon-Pop-Art-Premium-T-Shirt-Aqua-front-PeaMacTees.jpg?v=1789620333
-    Price: $32.00 USD
+    Price: $40.00 USD
 - [Classic Pickleball Script Tee — Red & Blue Paddle & Ball Design](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1): Elegant script and a retro red-and-blue paddle-and-ball graphic tee. Premium lightweight activewear — printed on demand, ships worldwide.
-  Updated: 2026-12-16T17:50:06Z
+  Updated: 2026-12-29T06:21:14Z
   Vendor: PeaMac Pickleball
   Product Type: T-Shirt
   Availability: Available
@@ -2038,117 +2038,117 @@ The official website is https://www.peamactees.com
   - [Blue triblend / XS](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844245870)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Blue-front-PeaMacTees.jpg?v=1789621326
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / S](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844278638)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Blue-front-PeaMacTees.jpg?v=1789621326
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / M](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844311406)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Blue-front-PeaMacTees.jpg?v=1789621326
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / L](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844344174)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Blue-front-PeaMacTees.jpg?v=1789621326
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844376942)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Blue-front-PeaMacTees.jpg?v=1789621326
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / 2XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844409710)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Blue-front-PeaMacTees.jpg?v=1789621326
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Blue triblend / 3XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844442478)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Blue-front-PeaMacTees.jpg?v=1789621326
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Athletic Grey Triblend / XS](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844475246)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Athletic-Grey-front-PeaMacTees.jpg?v=1789621334
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / S](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844508014)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Athletic-Grey-front-PeaMacTees.jpg?v=1789621334
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / M](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844540782)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Athletic-Grey-front-PeaMacTees.jpg?v=1789621334
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / L](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844573550)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Athletic-Grey-front-PeaMacTees.jpg?v=1789621334
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844606318)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Athletic-Grey-front-PeaMacTees.jpg?v=1789621334
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Athletic Grey Triblend / 2XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844639086)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Athletic-Grey-front-PeaMacTees.jpg?v=1789621334
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Athletic Grey Triblend / 3XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844671854)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Athletic-Grey-front-PeaMacTees.jpg?v=1789621334
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [White Fleck Triblend / XS](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844704622)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-White-Fleck-front-PeaMacTees.jpg?v=1789621318
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [White Fleck Triblend / S](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844737390)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-White-Fleck-front-PeaMacTees.jpg?v=1789621318
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [White Fleck Triblend / M](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844770158)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-White-Fleck-front-PeaMacTees.jpg?v=1789621318
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [White Fleck Triblend / L](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844802926)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-White-Fleck-front-PeaMacTees.jpg?v=1789621318
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [White Fleck Triblend / XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844835694)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-White-Fleck-front-PeaMacTees.jpg?v=1789621318
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [White Fleck Triblend / 2XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844868462)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-White-Fleck-front-PeaMacTees.jpg?v=1789621318
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [White Fleck Triblend / 3XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844901230)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-White-Fleck-front-PeaMacTees.jpg?v=1789621318
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Solid White Triblend / XS](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844933998)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Solid-White-front-PeaMacTees.jpg?v=1789621311
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid White Triblend / S](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844966766)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Solid-White-front-PeaMacTees.jpg?v=1789621311
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid White Triblend / M](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223844999534)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Solid-White-front-PeaMacTees.jpg?v=1789621311
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid White Triblend / L](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223845032302)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Solid-White-front-PeaMacTees.jpg?v=1789621311
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid White Triblend / XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223845065070)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Solid-White-front-PeaMacTees.jpg?v=1789621311
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid White Triblend / 2XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223845097838)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Solid-White-front-PeaMacTees.jpg?v=1789621311
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Solid White Triblend / 3XL](https://peamactees.com/products/classic-pickleball-script-tee-red-blue-paddle-ball-design-1?variant=54223845130606)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/Classic-Pickleball-Script-Tee-Red-and-Blue-Paddle-and-Ball-Design-Solid-White-front-PeaMacTees.jpg?v=1789621311
-    Price: $36.00 USD
+    Price: $44.00 USD
 - [LOVE Pickleball Graphic T-Shirt — Bold Red Pop Art Unisex Tee](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee): A bold red pop-art LOVE graphic swaps the O for a pickleball on this tee. Premium lightweight activewear — printed on demand, ships worldwide.
-  Updated: 2026-12-16T17:50:06Z
+  Updated: 2026-12-29T06:21:16Z
   Vendor: PeaMac Pickleball
   Product Type: T-Shirt
   Availability: Available
@@ -2156,203 +2156,203 @@ The official website is https://www.peamactees.com
   - [Solid Black Triblend / XS](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223872655726)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-solid-black-triblend-front-6a4336a1e9e8f.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / S](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223872688494)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-solid-black-triblend-front-6a4336a1e9e8f.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / M](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223872721262)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-solid-black-triblend-front-6a4336a1e9e8f.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / L](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223872754030)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-solid-black-triblend-front-6a4336a1e9e8f.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223872786798)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-solid-black-triblend-front-6a4336a1e9e8f.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Solid Black Triblend / 2XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223872819566)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-solid-black-triblend-front-6a4336a1e9e8f.jpg?v=1782789825
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Solid Black Triblend / 3XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223872852334)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-solid-black-triblend-front-6a4336a1e9e8f.jpg?v=1782789825
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Emerald Triblend / XS](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223872885102)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-emerald-triblend-front-6a4336a1f18ea.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / S](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223872917870)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-emerald-triblend-front-6a4336a1f18ea.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / M](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223872950638)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-emerald-triblend-front-6a4336a1f18ea.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / L](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223872983406)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-emerald-triblend-front-6a4336a1f18ea.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873016174)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-emerald-triblend-front-6a4336a1f18ea.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Emerald Triblend / 2XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873048942)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-emerald-triblend-front-6a4336a1f18ea.jpg?v=1782789825
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Emerald Triblend / 3XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873081710)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-emerald-triblend-front-6a4336a1f18ea.jpg?v=1782789825
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [True Royal Triblend / XS](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873114478)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-true-royal-triblend-front-6a4336a1f2fb8.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / S](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873147246)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-true-royal-triblend-front-6a4336a1f2fb8.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / M](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873180014)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-true-royal-triblend-front-6a4336a1f2fb8.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / L](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873212782)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-true-royal-triblend-front-6a4336a1f2fb8.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873245550)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-true-royal-triblend-front-6a4336a1f2fb8.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [True Royal Triblend / 2XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873278318)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-true-royal-triblend-front-6a4336a1f2fb8.jpg?v=1782789825
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [True Royal Triblend / 3XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873311086)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-true-royal-triblend-front-6a4336a1f2fb8.jpg?v=1782789825
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Navy Triblend / XS](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873343854)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-navy-triblend-front-6a4336a2013f0.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / S](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873376622)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-navy-triblend-front-6a4336a2013f0.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / M](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873409390)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-navy-triblend-front-6a4336a2013f0.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / L](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873442158)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-navy-triblend-front-6a4336a2013f0.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873474926)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-navy-triblend-front-6a4336a2013f0.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Navy Triblend / 2XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873507694)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-navy-triblend-front-6a4336a2013f0.jpg?v=1782789825
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Navy Triblend / 3XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873540462)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-navy-triblend-front-6a4336a2013f0.jpg?v=1782789825
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Teal Triblend / XS](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873573230)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-teal-triblend-front-6a4336a205853.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Teal Triblend / S](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873605998)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-teal-triblend-front-6a4336a205853.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Teal Triblend / M](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873638766)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-teal-triblend-front-6a4336a205853.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Teal Triblend / L](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873671534)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-teal-triblend-front-6a4336a205853.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Teal Triblend / XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873704302)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-teal-triblend-front-6a4336a205853.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Teal Triblend / 2XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873737070)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-teal-triblend-front-6a4336a205853.jpg?v=1782789825
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Teal Triblend / 3XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873769838)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-teal-triblend-front-6a4336a205853.jpg?v=1782789825
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Purple Triblend / XS](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873802606)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-purple-triblend-front-6a4336a20b7d0.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / S](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873835374)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-purple-triblend-front-6a4336a20b7d0.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / M](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873868142)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-purple-triblend-front-6a4336a20b7d0.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / L](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873900910)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-purple-triblend-front-6a4336a20b7d0.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873933678)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-purple-triblend-front-6a4336a20b7d0.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Purple Triblend / 2XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873966446)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-purple-triblend-front-6a4336a20b7d0.jpg?v=1782789825
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Purple Triblend / 3XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223873999214)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-purple-triblend-front-6a4336a20b7d0.jpg?v=1782789825
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Blue triblend / XS](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223874031982)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-blue-triblend-front-6a4336a21165c.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / S](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223874064750)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-blue-triblend-front-6a4336a21165c.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / M](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223874097518)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-blue-triblend-front-6a4336a21165c.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / L](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223874130286)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-blue-triblend-front-6a4336a21165c.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223874163054)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-blue-triblend-front-6a4336a21165c.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
   - [Blue triblend / 2XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223874195822)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-blue-triblend-front-6a4336a21165c.jpg?v=1782789825
-    Price: $34.00 USD
+    Price: $42.00 USD
   - [Blue triblend / 3XL](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223874228590)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-blue-triblend-front-6a4336a21165c.jpg?v=1782789825
-    Price: $36.00 USD
+    Price: $44.00 USD
   - [Aqua Triblend / XS](https://peamactees.com/products/love-pickleball-graphic-t-shirt-bold-red-pop-art-unisex-tee?variant=54223874261358)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0957/0130/3662/files/unisex-tri-blend-t-shirt-aqua-triblend-front-6a4336a2173f3.jpg?v=1782789825
-    Price: $32.00 USD
+    Price: $40.00 USD
 [List Continued](https://peamactees.com/a/llms-agent/llms.txt?shop=b4u0m5-b4.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTEwOTk3MjAwMTEzNCwibGFzdF92YWx1ZSI6IjE1MTA5OTcyMDAxMTM0In0%3D)
 
 ## Collections
@@ -2361,13 +2361,13 @@ The official website is https://www.peamactees.com
   Updated: 2026-12-16T17:49:54Z
   Total Products: 5
 - [002 Signature Collection](https://peamactees.com/collections/002-signature-collection): Shop the 002 Signature pickleball collection — bold vertical 002 graphic tees, water bottles & luggage tags. A unique pickleball gift for players who know the score.
-  Updated: 2026-12-16T17:49:54Z
+  Updated: 2026-12-29T06:21:56Z
   Total Products: 10
 - [Auto Magnets](https://peamactees.com/collections/car-magnets): Shop pickleball car magnets — weatherproof, UV-resistant, and boldly designed. A fun pickleball gift for players, coaches & teammates. Multiple sizes available.
   Updated: 2026-12-16T17:49:54Z
   Total Products: 5
 - [Pickleball Pride Collection - LGBTQ2 Collection - Inclusive Apparel](https://peamactees.com/collections/pride-collection): Shop pride pickleball apparel and accessories — bold Pride graphic tees, luggage tags & water bottles. Inclusive designs for players who play loud and proud.
-  Updated: 2026-12-16T17:49:54Z
+  Updated: 2026-12-29T06:22:06Z
   Total Products: 10
 - [Luggage Tags](https://peamactees.com/collections/luggage-tags): Shop pickleball luggage tags — durable acrylic with bold graphics, leather strap & privacy window. Perfect for tournaments, travel & pickleball gifts.
   Updated: 2026-12-16T17:49:54Z
@@ -2376,16 +2376,16 @@ The official website is https://www.peamactees.com
   Updated: 2026-12-16T17:49:54Z
   Total Products: 7
 - [Cellular Phone Cases](https://peamactees.com/collections/cellular-phone-cases): Shop pickleball phone cases — dual-layer drop protection, MagSafe compatible, glossy or matte finish. Bold pickleball designs & a perfect pickleball gift.
-  Updated: 2026-12-16T17:49:54Z
+  Updated: 2026-12-23T12:23:30Z
   Total Products: 8
 - [Dink the Halls](https://peamactees.com/collections/dink-the-halls): Dink the Halls - Holiday Gifts for Players Shop pickleball Christmas ornaments & holiday gifts — festive ornaments, HO Ho Ho short and long sleeve tees. Unique pickleball gifts for players.
-  Updated: 2026-12-16T17:49:54Z
+  Updated: 2026-12-29T06:22:29Z
   Total Products: 4
 - [Pickler Funny Definition Collection](https://peamactees.com/collections/picklers): Shop the Pickler Funny Definition collection — witty His & Hers pickleball tees, mugs & tote bags. A top funny pickleball gift for devoted players and couples.
-  Updated: 2026-12-20T12:19:52Z
+  Updated: 2026-12-29T06:22:13Z
   Total Products: 6
 - [PickleTOwn (Toronto, The 6ix, City Pride)](https://peamactees.com/collections/pickletown-toronto-6ix-city-pride): Shop PickleTOwn — Toronto's signature pickleball tees and caps with CN Tower & pickleball typography. A unique Toronto pickleball gift for players who love The 6ix.
-  Updated: 2026-12-16T17:49:54Z
+  Updated: 2026-12-29T06:22:24Z
   Total Products: 2
 - [Hats](https://peamactees.com/collections/hats): Shop pickleball hats and baseball caps built for court comfort and bold style. Low-profile, breathable cotton caps with pickleball graphics. Free shipping available.
   Updated: 2026-12-16T17:49:54Z
@@ -2400,64 +2400,64 @@ The official website is https://www.peamactees.com
   Updated: 2026-12-16T17:49:54Z
   Total Products: 0
 - [Recommended products (Seguno)](https://peamactees.com/collections/recommended-products-seguno): This collection was generated by the Seguno app for use in email marketing and is not available on any sales channels. By default, it is configured to show your best- products that are in stock and not free.
-  Updated: 2026-12-20T22:04:58Z
-  Total Products: 120
+  Updated: 2026-12-29T06:22:29Z
+  Total Products: 121
 - [Youth Graphic Tees](https://peamactees.com/collections/youth): Shop pickleball t-shirts for kids — soft, breathable youth tees with bold pickleball graphics for boys and girls. Perfect for play, tournaments & pickleball gifts.
   Updated: 2026-12-16T17:49:54Z
   Total Products: 5
-- [*Personalized Pickleball T-Shirts](https://peamactees.com/collections/personalized-tees): Shop personalized pickleball t-shirts — custom name, club logo, or crest. Premium cotton, DTF/DTG printing. Perfect for pickleball clubs & tournaments.
-  Updated: 2026-12-19T06:36:57Z
+- [Customize it! 👕Personalized Pickleball T-Shirts](https://peamactees.com/collections/customize-your-t-shirt): Shop personalized pickleball t-shirts — custom name, club logo, or crest. Premium cotton, DTF/DTG printing. Perfect for pickleball clubs & tournaments.
+  Updated: 2026-12-29T06:17:52Z
   Total Products: 4
 - [Momentum Collection](https://peamactees.com/collections/momentum-collection): Shop the Momentum Collection featuring artistic pickleball shirts inspired by movement, energy, and flow. Stylish, breathable pickleball apparel for on and off the court.
-  Updated: 2026-12-16T17:49:54Z
+  Updated: 2026-12-29T06:21:52Z
   Total Products: 6
 - [Women's Pickleball Apparel & Accessories — Female Graphics](https://peamactees.com/collections/female-graphics): Shop women's pickleball apparel and accessories — Dinking Diva tees, hats, mugs & tote bags. Bold female-forward designs for confident women who love the game.
-  Updated: 2026-12-16T17:49:55Z
+  Updated: 2026-12-29T06:22:22Z
   Total Products: 13
 - [Men's Pickleball Apparel & Accessories — Male Graphics](https://peamactees.com/collections/male-graphics): Shop men's pickleball apparel and accessories — bold graphic tees, hats, mugs & water bottles. Sport-inspired designs for men who play with confidence and style.
   Updated: 2026-12-16T17:49:55Z
   Total Products: 2
 - [Unisex T-Shirts](https://peamactees.com/collections/unisex-t-shirts): Shop unisex pickleball t-shirts — original bold graphic designs in relaxed fits for every player. Premium soft cotton, multiple colours & sizes. Ships Canada & US.
-  Updated: 2026-12-16T17:49:55Z
+  Updated: 2026-12-29T06:22:24Z
   Total Products: 3
 - [Accessories](https://peamactees.com/collections/accessories): Shop pickleball accessories including tote bags, hats, mugs, phone cases & home decor. Bold original designs for players who live the pickleball lifestyle.
-  Updated: 2026-12-20T12:19:52Z
+  Updated: 2026-12-23T12:23:30Z
   Total Products: 60
 - [Funny Pickleball Tees & Accessories](https://peamactees.com/collections/funny-pickleball-tees): Shop funny pickleball t-shirts with clever sayings and original designs. Soft, comfortable tees perfect for players and as pickleball gifts for any occasion.
-  Updated: 2026-12-20T22:04:33Z
+  Updated: 2026-12-29T06:22:29Z
   Total Products: 11
 - [Graphic Lifestyle Tees & Accessories](https://peamactees.com/collections/graphic-lifestyle-tees): Shop original pickleball graphic tees for players who live the game on and off the court. Bold designs, premium soft cotton, relaxed fit. Ships across Canada & the US.
-  Updated: 2026-12-20T21:49:18Z
-  Total Products: 29
+  Updated: 2026-12-29T06:22:24Z
+  Total Products: 30
 - [LOVE Pickleball Shirts, Tote Bags, Mugs & Pride Apparel | PeaMac Tees](https://peamactees.com/collections/love-collection): Celebrate the spirit of pickleball with LOVE-inspired shirts, tote bags, and LGBTQ2+ apparel. Unique pickleball gifts and stylish court-ready designs for players across Canada and the USA.
-  Updated: 2026-12-16T17:49:55Z
+  Updated: 2026-12-29T06:22:06Z
   Total Products: 10
 - [Pickleball Gifts](https://peamactees.com/collections/pickleball-gifts): Find the perfect pickleball gift — premium tees, hats, mugs, tote bags, and accessories for every player on your list.
-  Updated: 2026-12-20T22:04:58Z
-  Total Products: 70
+  Updated: 2026-12-29T06:22:29Z
+  Total Products: 71
 - [New Arrivals](https://peamactees.com/collections/new-arrivals): Fresh off the court. PeaMac Tees' newest designs — check back often as new pickleball apparel drops regularly.
-  Updated: 2026-12-20T22:04:58Z
-  Total Products: 117
+  Updated: 2026-12-29T06:22:29Z
+  Total Products: 118
 - [T-Shirts](https://peamactees.com/collections/t-shirts): Shop premium pickleball tees for men, women, and kids. Bold graphics, soft fabrics, and styles made for players who love the game.
-  Updated: 2026-12-20T21:49:18Z
-  Total Products: 45
+  Updated: 2026-12-29T06:22:29Z
+  Total Products: 46
 - [Matrix Collection](https://peamactees.com/collections/matrix-collection)
-  Updated: 2026-12-16T17:49:55Z
+  Updated: 2026-12-29T06:22:11Z
   Total Products: 22
 - [THE 002 Collection](https://peamactees.com/collections/the-002-collection)
-  Updated: 2026-12-16T17:49:55Z
+  Updated: 2026-12-29T06:21:56Z
   Total Products: 10
 - [Dinking Diva](https://peamactees.com/collections/dinking-diva)
-  Updated: 2026-12-16T17:49:55Z
+  Updated: 2026-12-29T06:22:22Z
   Total Products: 8
 - [Best Pickleball Outfits for Summer](https://peamactees.com/collections/best-pickleball-outfits-for-summer): Find summer pickleball outfits with court-to-café style at PeaMac Tees. Shop women's and men's pickleball tees for sunny court days and relaxed post-game plans.
-  Updated: 2026-12-16T17:49:55Z
+  Updated: 2026-12-29T06:22:11Z
   Total Products: 12
 - [Southampton Ontario Canada](https://peamactees.com/collections/southampton-ontario-canada): A classic take on Southampton, a vintage graphic that showcases the Chantry Island Lighthouse and keeper’s cottage surrounded by Lake Huron, sandy shoreline and windswept dunes.
-  Updated: 2026-12-16T17:49:55Z
+  Updated: 2026-12-29T06:22:27Z
   Total Products: 16
 - [Christmas & Holiday Collection](https://peamactees.com/collections/christmas-holiday-collection): Bring a little pickleball spirit to the most wonderful time of the year! 🎄 Our Christmas Collection combines festive fun with a touch of court-inspired creativity, making it easy to share your love of pickleball throughout the holiday season. Discover four beautifully designed Christmas ornaments, each bringing its own festive personality to your tree, along with our playful HO HO HO Christmas shirts, available in both short and long sleeves. Whether you're decorating your home, looking for a thoughtful gift for your favourite pickleball partner, or adding a little holiday humour to your wardrobe, there's something here to make the season extra special. Because Christmas is even better when there's a little pickleball in it! Perfect for pickleball players, holiday gift-giving, and anyone who believes that Christmas and a little court time make a wonderful combination.
-  Updated: 2026-12-16T17:49:55Z
+  Updated: 2026-12-29T06:22:29Z
   Total Products: 3
 
 ## Blogs
@@ -2487,6 +2487,10 @@ The official website is https://www.peamactees.com
     Updated: 2026-10-24T22:04:23Z
     Author: Patricia MacPherson
     Tags: active lifestyle, pickleball, pickleball accessories, pickleball basics, pickleball benefits over 50, pickleball community benefits, pickleball confidence building, pickleball essentials, pickleball for older adults, pickleball gear, pickleball gift ideas, pickleball gifts, pickleball improvement, pickleball lifestyle, pickleball lifestyle over 40, pickleball tips, pickleball tips & tricks, pickleballcanada, PickleballLife, PickleballLifestyle, shipsworldwide, social benefits of pickleball
+  - [Pickleball Resolutions for 2027: Drills, Stretches, Aquafit](https://peamactees.com/blogs/pickleball-tips-tricks/pickleball-resolutions-drills-stretches-aquafit-coffee): Pickleball Resolutions for 2027: Drills, Stretches, Aquafit
+    Updated: 2026-12-30T12:30:04Z
+    Author: Patricia MacPherson
+    Tags: active lifestyle, aquafit for hips and knees, pickleball improvement, pickleball lifestyle, pickleball resolutions, pickleball tips, pickleball tips & tricks, PickleballCommunity, social benefits of pickleball, stretches for&nbsp;pickleball over 50
 - [Gear Guides](https://peamactees.com/blogs/gear-guides): Discover the best pickleball gear, from t-shirts to water bottles and hats. Our guides help players choose gear for comfort, style, and performance.
   - [How to Choose the Best Pickleball Water Bottle + Hydration Tips](https://peamactees.com/blogs/gear-guides/how-to-choose-the-best-pickleball-water-bottle): <p>Choosing the best pickleball water bottle is about more than thirst. Learn what size, material, and features matter most to stay hydrated, comfortable, and stylish on and off the court.</p>
     Updated: 2026-09-16T17:21:38Z
@@ -2561,7 +2565,7 @@ The official website is https://www.peamactees.com
 ## Policies
 
 - [Privacy Policy](https://peamactees.com/policies/privacy-policy)
-  Updated: 2026-12-15T19:33:18Z
+  Updated: 2026-12-28T13:13:20Z
 - [Shipping Policy](https://peamactees.com/policies/shipping-policy)
   Updated: 2026-10-22T03:19:13Z
 - [Refund Policy](https://peamactees.com/policies/refund-policy)
