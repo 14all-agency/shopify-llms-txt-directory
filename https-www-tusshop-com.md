@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-23T05:33:08Z
 - Contact Email: 119074729@qq.com
-- Updated At: 2026-12-23T00:30:44.024Z
+- Updated At: 2026-12-31T00:22:56.930Z
 
 ## Products
 
@@ -194,7 +194,7 @@ This is a modal window.
                                                                      Travel Lighted Makeup Mirror with Magnification                                              
    
                                      Ideal for Mother's Day presents, Valentine's Day presents, birthday presents, or Christmas presents.
-  Updated: 2026-12-17T09:25:07Z
+  Updated: 2026-12-26T23:27:39Z
   Vendor: https://www.amazon.com/dp/B0D6B7X41L
   Product Type: 
   Availability: Available
@@ -325,7 +325,7 @@ This is a modal window.
 
 
                                                                      Perfect Gifts at at Any time, Like Christmas, Birthday, Valentine's Day Ect.
-  Updated: 2026-12-17T09:25:07Z
+  Updated: 2026-12-26T23:27:40Z
   Vendor: https://www.amazon.com/dp/B0BRVDPBKZ
   Product Type: 
   Availability: Available
@@ -536,7 +536,7 @@ This is a modal window.
                                         
                                           Ideal Gift for Lover     
                                      It's the best gift for lover in Halloween, Christmas, New Year, Valentine's Day, Mother's Day, Birthday, Party, Performance, Special occasions, etc
-  Updated: 2026-12-17T09:25:08Z
+  Updated: 2026-12-26T23:27:41Z
   Vendor: https://www.amazon.com/dp/B08ZN2JNPY
   Product Type: 
   Availability: Available
@@ -579,7 +579,7 @@ This is a modal window.
       
 
                                                                      Built-in 5000 mAh rechargeable lithium battery, make your life more convenient
-  Updated: 2026-12-17T09:25:08Z
+  Updated: 2026-12-26T23:27:41Z
   Vendor: https://www.amazon.com/dp/B0FS17Z2P8
   Product Type: 
   Availability: Available
@@ -601,7 +601,7 @@ This is a modal window.
     Image: https://cdn.shopify.com/s/files/1/0728/1770/5043/files/006af586_7e189f83-2a57-49c8-a812-fd8d4ac78890.jpg?v=1784798786
     Price: $53.98 USD
 - [FUNTOUCH 5000mAh Rechargeable Wall Mounted Lighted Makeup Vanity Mirrors, Double Sided 1X 30X Magnifying, 3 Color Lighting, Touch Screen Dimming, Extended Arm 360 Rotation Shaving Bathroom Mirror](https://www.tusshop.com/products/funtouch-5000mah-rechargeable-wall-mounted-lighted-makeup-vanity-mirrors-double-sided-1x-30x-magnifying-3-color-lighting-touch-screen-dimming-extended-arm-360-rotation-shaving-bathroom-mirror)
-  Updated: 2026-12-17T09:25:09Z
+  Updated: 2026-12-26T23:27:41Z
   Vendor: https://www.amazon.com/dp/B08XYPP3FQ
   Product Type: 
   Availability: Available
@@ -684,7 +684,7 @@ This is a modal window.
                                                                      Why Choose FUNTOUCH?                                              
    
                                      ✓ Travel-Friendly Design ✓ Space-saving for small vanities   ✓ no more AA hassles!  ✓ Scratch-protected with included pouch
-  Updated: 2026-12-17T09:25:09Z
+  Updated: 2026-12-26T23:27:43Z
   Vendor: https://www.amazon.com/dp/B0CW5MK5TR
   Product Type: 
   Availability: Available
@@ -737,7 +737,7 @@ This is a modal window.
       
 
                                                                      BEST GIFT
-  Updated: 2026-12-17T09:25:10Z
+  Updated: 2026-12-26T23:27:43Z
   Vendor: https://www.amazon.com/dp/B07Y885ZWD
   Product Type: 
   Availability: Available
@@ -1229,7 +1229,7 @@ wall mounted mirror
                                         
                                           Wall Mounted Vanity Makeup Mirror Dimensions     
                                      This makeup mirror wall mounted can be extended to 19.6-inch，you can freely adjust its distance according to your needs, flexible folding design without worrying about occupying space when you're not using.
-  Updated: 2026-12-17T09:25:13Z
+  Updated: 2026-12-26T23:27:43Z
   Vendor: https://www.amazon.com/dp/B0CWXVGDYV
   Product Type: 
   Availability: Available
@@ -1347,14 +1347,14 @@ Restores Normal Eye Function: Supports the restoration of normal eye function.
 Balancer pH 🌟- Helps balance pH levels.- Prevents eye issues.  
 Easy to Use
 Experience the ultimate in eye care with Eelhoe Cooling Eye Drops. Enjoy healthier, clearer vision with our easy-to-use, convenient, and portable solution.
-  Updated: 2026-12-17T09:25:13Z
+  Updated: 2026-12-26T23:27:44Z
   Vendor: https://www.tiktok.com/shop/pdp/1731063682917765641?source=product_detail
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/1770/5043/files/146b5ce9_8cbfc591-6538-4ab0-9da8-96143b0a0d29.jpg?v=1784809002
   Price: $19.98 USD
 - [Car Sun Visor Mirror Car Makeup Mirror Car Interior Decoration Mirror HD Foldable Universal car sun visor vanity foldable mirror](https://www.tusshop.com/products/car-sun-visor-mirror-car-makeup-mirror-car-interior-decoration-mirror-hd-foldable-universal-car-sun-visor-vanity-foldable-mirror): Why Choose a Foldable Mirror for Your Car Sun Visor? Color: Black, White Weight: 260g without packaging, 325g with packaging Size: 304*141*10mm Material: Main body ABS, glass Packaging: Double Bubble Wrap Packaging This product can be freely hung on the sun visor with excellent visibility effect and bright decorative effect, adding style to your car and easily solving your driving troubles. It provides you with more thoughtful design and service, making your driving journey feel like home Convenience and Portability in One Compact Design The portable car vanity mirror is an essential accessory for anyone who values convenience and style while on the road. Designed to be lightweight and foldable, this mirror easily attaches to your car sun visor, making it perfectly accessible without taking up much space. You can quickly check your makeup, adjust your hairstyle, or freshen your appearance during stops or before meetings. Its compactness also means it won’t obstruct your view or clutter your vehicle interior, ensuring both safety and neatness. High Definition Clarity for Precise Reflection This car sun visor mirror offers exceptional HD clarity, allowing you to see every detail with sharpness and precision. Whether you’re applying makeup or adjusting your sunglasses, the HD reflection helps you achieve flawless results every time. The mirror’s high-quality glass reduces distortion and enhances visibility, even in low light conditions. This makes it a reliable tool for daily use and adds a touch of luxury to your car’s interior features. Universal Compatibility and Easy Installation One of the standout features of this portable car vanity mirror is its universal design, fitting virtually all car sun visors regardless of make or model. Installation is straightforward and tool-free, allowing you to clip the mirror securely onto your visor in seconds. The foldable mechanism ensures that it can be tucked away neatly when not in use and unfolded with ease when needed. This versatility makes it an excellent choice for drivers who frequently switch vehicles or share rides with family and friends. High-Definition Clarity for Precise Use The foldable mirror offers crystal-clear HD reflection, making it ideal for quick makeup checks, grooming, or enhancing your appearance on the go. Designed to provide sharp, distortion-free images, this mirror ensures you can confidently rely on it during your daily commute or long drives. Its compact form, combined with high-definition clarity, makes it a must-have accessory for anyone who values convenience and precision in their car interior. Compact and Foldable Design for Easy Storage This foldable mirror is designed with portability and space-saving in mind. The compact design allows it to easily fold flat against your car’s sun visor, preventing distraction and maximizing space. When needed, it unfolds quickly to provide a large reflective surface, making it highly convenient without sacrificing visibility. Its foldable nature also protects the mirror from scratches and dust, increasing durability and maintaining its pristine condition. Universal Compatibility for All Vehicle Types Engineered to fit universally on almost any car sun visor, this foldable mirror is easy to install and remove. Its adjustable clips and flexible design accommodate a wide range of vehicle models, ensuring a secure attachment without leaving marks. Whether you drive a sedan, SUV, or truck, this universal vanity mirror improves your driving experience by offering quick access to a reliable reflection anytime, enhancing both car functionality and aesthetic appeal. High-Definition Clarity for Precise Use The foldable mirror offers crystal-clear HD reflection, making it ideal for quick makeup checks, grooming, or enhancing your appearance on the go. Designed to provide sharp, distortion-free images, this mirror ensures you can confidently rely on it during your daily commute or long drives. Its compact form, combined with high-definition clarity, makes it a must-have accessory for anyone who values convenience and precision in their car interior. Compact and Foldable Design for Easy Storage This foldable mirror is designed with portability and space-saving in mind. The compact design allows it to easily fold flat against your car’s sun visor, preventing distraction and maximizing space. When needed, it unfolds quickly to provide a large reflective surface, making it highly convenient without sacrificing visibility. Its foldable nature also protects the mirror from scratches and dust, increasing durability and maintaining its pristine condition. Universal Compatibility for All Vehicle Types Engineered to fit universally on almost any car sun visor, this foldable mirror is easy to install and remove. Its adjustable clips and flexible design accommodate a wide range of vehicle models, ensuring a secure attachment without leaving marks. Whether you drive a sedan, SUV, or truck, this universal vanity mirror improves your driving experience by offering quick access to a reliable reflection anytime, enhancing both car functionality and aesthetic appeal.
-  Updated: 2026-12-17T09:25:14Z
+  Updated: 2026-12-26T23:27:44Z
   Vendor: TUSSHOP
   Product Type: 
   Availability: Available
@@ -1422,14 +1422,14 @@ Experience the ultimate in eye care with Eelhoe Cooling Eye Drops. Enjoy healthi
     Image: https://cdn.shopify.com/s/files/1/0728/1770/5043/files/8b29afd1_8ca97772-952e-4600-b76d-6c0d2cd88009.jpg?v=1784880886
     Price: $19.99 USD
 - [Best Lip Plumping Gloss – Clear Moisturizing Oil Gloss](https://www.tusshop.com/products/plump-lab-lip-plumper-lip-oil-plumping-essence-lip-gloss-clear-moisturizing-softening-sleek-silver-tube): Discover the best lip plumping gloss that hydrates and adds shine with a sleek tube design for easy application and long-lasting moisture.
-  Updated: 2026-12-17T09:25:14Z
+  Updated: 2026-12-26T23:27:45Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/1770/5043/files/dbdc82ba_89b5b9b0-bc73-41d1-9b8b-5d6730e8bb77.jpg?v=1784880887
   Price: $19.99 USD
 - [Best Toothpaste for Whitening – Brightening Daily Care](https://www.tusshop.com/products/oralhoe-brightening-toothpaste-gentle-daily-care-toothpaste-for-removing-stains-brightening-and-refreshing-and-reducing-odors): Discover the best toothpaste for whitening that gently brightens your smile with daily oral care. Safe, effective, and perfect for sensitive teeth.
-  Updated: 2026-12-17T09:25:15Z
+  Updated: 2026-12-26T23:27:45Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
@@ -1509,7 +1509,7 @@ Experience the ultimate in eye care with Eelhoe Cooling Eye Drops. Enjoy healthi
     Image: https://cdn.shopify.com/s/files/1/0728/1770/5043/files/5ea7670e_2f3949c8-3262-4951-b697-ac8bbc5372d3.jpg?v=1784880896
     Price: $24.99 USD
 - [Multi-Use Lip Tint - 2-in-1 Matte Lipstick & Gloss](https://www.tusshop.com/products/teayason-2-in-1-double-ended-lipstick-lip-gloss-long-lasting-waterproof-matte-lipstick-multi-use-lip-tint-for-lips-cheeks-eyes-12-colors): Discover the perfect multi-use lip tint with our 2-in-1 matte lipstick and lip gloss for versatile, long-lasting lip color.
-  Updated: 2026-12-17T09:25:16Z
+  Updated: 2026-12-26T23:27:45Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
@@ -1577,21 +1577,21 @@ Experience the ultimate in eye care with Eelhoe Cooling Eye Drops. Enjoy healthi
     Image: https://cdn.shopify.com/s/files/1/0728/1770/5043/files/4d5e8962_673fd5cd-c3ce-408d-9105-05da1de4f3fc.jpg?v=1784880899
     Price: $19.99 USD
 - [Effective Toothpaste for Stain Removal | Oralhoe Whitening Care](https://www.tusshop.com/products/whitening-tooth-care-toothpaste-daily-gingiva-care-gently-cleans-stains-and-tartar-freshen-breath): Discover Oralhoe whitening toothpaste for stain removal that gently cleans, cares for gingiva, and freshens breath daily.
-  Updated: 2026-12-17T09:25:17Z
+  Updated: 2026-12-26T23:27:45Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/1770/5043/files/e5617ecd_08de248a-41ea-4688-bb45-999ae98aedea.jpg?v=1784880900
   Price: $9.99 USD
 - [Cervical Neck Pillow Memory Foam - Ergonomic Sleep Support](https://www.tusshop.com/products/cerrvical-neck-pillow-ergonomic-memory-foam-pillows-for-sleeping-dual-ear-relief-zone-contour-pillow-neck-support-pillows-for-side-back-stomach-sleeper-white): Experience ultimate comfort with our cervical neck pillow memory foam, designed for side, back, and stomach sleepers seeking neck support and ear relief.
-  Updated: 2026-12-17T09:25:17Z
+  Updated: 2026-12-26T23:27:46Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0728/1770/5043/files/3f1c6468_b4284447-3807-4952-ac20-52a02e9c8646.jpg?v=1784880902
   Price: $39.99 USD
 - [Vacuum Cleaner with Water Filter - Cordless 55KPa 650W Stick](https://www.tusshop.com/products/vacuum-cleaner-with-water-filter): Experience powerful cleaning with our vacuum cleaner with water filter, 55KPa suction, 650W motor, 70-minute cordless use, and 8-stage filtration.
-  Updated: 2026-12-17T09:25:17Z
+  Updated: 2026-12-26T23:27:46Z
   Vendor: COLMAGIC
   Product Type: 
   Availability: Available
@@ -1833,6 +1833,13 @@ Bring Back the Look of Volume — Anytime, AnywhereThe PDRN Pink Collagen Volume
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0728/1770/5043/files/O1CN01KYvKLumNT1L1chua__2222224359275-0-cib.jpg?v=1788775909
     Price: $39.99 USD
+- [Valentine's Day squishy toy + greeting card](https://www.tusshop.com/products/valentines-day-squishy-toy-greeting-card): Cute Animal Finger Puppets with Paper Cup Set, featuring a variety of adorable animal designs, complete with paper cup bases for fun role-playing. The puppets are made of soft TPR material, offering a soft and flexible feel that fits directly onto the fingers. They are durable and resistant to breakage, providing a comfortable grip. The paper cup bases are made of ABS plastic, boasting vibrant colors, exquisite designs, and smooth, burr-free edgesThe set includes a variety of animal figures such as hippos, lambs, pandas, and elephants, offering a wide range of styles. These figures can be used individually as finger puppets for storytelling and imaginative play, or the little animals can be placed inside paper cups for combined play, stimulating children's imagination and developing their language skills and finger dexteritySmall and compact, perfect for little hands. Lightweight and easy to carry, ideal for indoor play and outdoor fun. Great for early childhood education and interactive learning, party favors, and wholesale export. Features a variety of unique cartoon characters, ensuring endless hours of fun for kidsSuitable for children aged 3 and above, it's perfect as a small holiday gift or a classroom reward toy. One set unlocks multiple ways to play, keeping kids entertained for hours of fun
+  Updated: 2026-12-26T03:55:27Z
+  Vendor: TUSSHOP
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0728/1770/5043/files/9u2Ai0c2bfU81zb8.png?v=1798213509
+  Price: $13.92 USD
 
 ## Collections
 
