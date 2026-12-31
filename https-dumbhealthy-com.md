@@ -5,7 +5,7 @@
 - Currency: USD
 - Timezone: America/New_York
 - Created At: 2023-01-10T17:18:42Z
-- Updated At: 2026-12-23T00:33:24.713Z
+- Updated At: 2026-12-31T00:28:59.465Z
 
 ## Products
 
@@ -2696,33 +2696,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/f570a98786f74c3ab0b892a58e673558.png?v=1785609048
     Price: $40.00 USD
-- [Weber x Dumb Healthy Boxy Oversized Hoodie | Collab Drop](https://dumbhealthy.com/products/boxy-oversized-hoodie-3): The Weber x Dumb Healthy Boxy Oversized Hoodie. 420 g/m² pure cotton, drop-shoulder fit, built for recovery and everyday wear. Unisex S–2XL.
-  Updated: 2026-12-17T12:16:39Z
-  Vendor: Weber x Dumb Healthy
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/208e5be5232149959fd08acad553560f.png?v=1785609123
-  - [Black / S](https://dumbhealthy.com/products/boxy-oversized-hoodie-3?variant=55404866011427)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/208e5be5232149959fd08acad553560f.png?v=1785609123
-    Price: $40.00 USD
-  - [Black / M](https://dumbhealthy.com/products/boxy-oversized-hoodie-3?variant=55404866044195)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/208e5be5232149959fd08acad553560f.png?v=1785609123
-    Price: $40.00 USD
-  - [Black / L](https://dumbhealthy.com/products/boxy-oversized-hoodie-3?variant=55404866076963)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/208e5be5232149959fd08acad553560f.png?v=1785609123
-    Price: $40.00 USD
-  - [Black / XL](https://dumbhealthy.com/products/boxy-oversized-hoodie-3?variant=55404866109731)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/208e5be5232149959fd08acad553560f.png?v=1785609123
-    Price: $40.00 USD
-  - [Black / 2XL](https://dumbhealthy.com/products/boxy-oversized-hoodie-3?variant=55404866142499)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0706/1471/2611/files/208e5be5232149959fd08acad553560f.png?v=1785609123
-    Price: $40.00 USD
-[List Continued](https://dumbhealthy.com/a/llms-agent/llms.txt?shop=dumb-healthy.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDMxMjYxMjExODgxOSwibGFzdF92YWx1ZSI6IjEwMzEyNjEyMTE4ODE5In0%3D)
+[List Continued](https://dumbhealthy.com/a/llms-agent/llms.txt?shop=dumb-healthy.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDMxMjYxMTg4OTQ0MywibGFzdF92YWx1ZSI6IjEwMzEyNjExODg5NDQzIn0%3D)
 
 ## Collections
 
@@ -3129,6 +3103,15 @@
     Author: A.
   - [Energize and Detoxify: Embrace Mushroom Supplements for Better Home Wellness](https://dumbhealthy.com/blogs/news/energize-and-detoxify-embrace-mushroom-supplements-for-better-home-wellness): Energize and Detoxify: Embrace Mushroom Supplements for Better Home Wellness
     Updated: 2026-12-19T07:01:14Z
+    Author: A.
+  - [The Wonder of Elderberry: Your Path to Enhanced Environmental Wellness](https://dumbhealthy.com/blogs/news/the-wonder-of-elderberry-your-path-to-enhanced-environmental-wellness): The Wonder of Elderberry: Your Path to Enhanced Environmental Wellness
+    Updated: 2026-12-24T07:00:29Z
+    Author: A.
+  - [Improve Your Focus: How Adaptogens and Clean Living Go Hand in Hand](https://dumbhealthy.com/blogs/news/improve-your-focus-how-adaptogens-and-clean-living-go-hand-in-hand): Improve Your Focus: How Adaptogens and Clean Living Go Hand in Hand
+    Updated: 2026-12-25T07:02:58Z
+    Author: A.
+  - [Beat Inflammation with Beetroot: The Ultimate Detoxifying Powerhouse](https://dumbhealthy.com/blogs/news/beat-inflammation-with-beetroot-the-ultimate-detoxifying-powerhouse): Beat Inflammation with Beetroot: The Ultimate Detoxifying Powerhouse
+    Updated: 2026-12-26T07:01:24Z
     Author: A.
 
 ## Store Pages
