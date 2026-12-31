@@ -8,7 +8,7 @@
 - Timezone: Europe/Amsterdam
 - Created At: 2022-04-02T11:58:25Z
 - Contact Email: order@kingsday1967.com
-- Updated At: 2026-12-23T00:32:07.457Z
+- Updated At: 2026-12-31T00:36:41.655Z
 
 Kingsday 1967 is het premium Koningsdag kledingmerk van Nederland, opgericht in 2022. Wij ontwerpen exclusieve, eigen oranje streetwear voor Koningsdag (27 april) en voor het Nederlands elftal: T-shirts, hoodies, sweaters, longsleeves, bucket hats en accessoires. Geen standaard oranje feestkleding, maar unieke designs zoals Prins Pils, Prestige, Lion en Nassau.
 Goed om te weten:
@@ -21,185 +21,185 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
 ## Products
 
 - [Lion Shirt - Premium Shirt voor Koningsdag](https://kingsday1967.com/products/lion-shirt): Scoor deze exclusieve Lion oranje shirt voor Koningsdag. Gemaakt van premium biologisch katoen, perfect voor festivals, de vrijmibo of gewoon een stijlvolle oranje look. Uniek design voor de echte koning. Verkrijgbaar in oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:35Z
+  Updated: 2026-12-26T21:51:42Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/58f5985e862be81d6ee1d55245e0eebd46aa72f6-_1.png?v=1696101892
-  - [Zwart / XS](https://kingsday1967.com/products/lion-shirt?variant=40261136580689)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d3af2574a7ca27b0f6836b15f8ce747409cc51fd.png?v=1798144931
+  - [Black / XS](https://kingsday1967.com/products/lion-shirt?variant=40261136580689)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/58f5985e862be81d6ee1d55245e0eebd46aa72f6-_1.png?v=1696101892
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/14f15b0b9d2e9e13cc06b97fbe33dd3de338fc44.png?v=1798144927
     Price: € 34,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/lion-shirt?variant=40261136613457)
+  - [Black / S](https://kingsday1967.com/products/lion-shirt?variant=40261136613457)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/58f5985e862be81d6ee1d55245e0eebd46aa72f6-_1.png?v=1696101892
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/14f15b0b9d2e9e13cc06b97fbe33dd3de338fc44.png?v=1798144927
     Price: € 34,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/lion-shirt?variant=40261136646225)
+  - [Black / M](https://kingsday1967.com/products/lion-shirt?variant=40261136646225)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/58f5985e862be81d6ee1d55245e0eebd46aa72f6-_1.png?v=1696101892
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/14f15b0b9d2e9e13cc06b97fbe33dd3de338fc44.png?v=1798144927
     Price: € 34,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/lion-shirt?variant=40261136678993)
+  - [Black / L](https://kingsday1967.com/products/lion-shirt?variant=40261136678993)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/58f5985e862be81d6ee1d55245e0eebd46aa72f6-_1.png?v=1696101892
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/14f15b0b9d2e9e13cc06b97fbe33dd3de338fc44.png?v=1798144927
     Price: € 34,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/lion-shirt?variant=40261136711761)
+  - [Black / XL](https://kingsday1967.com/products/lion-shirt?variant=40261136711761)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/58f5985e862be81d6ee1d55245e0eebd46aa72f6-_1.png?v=1696101892
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/14f15b0b9d2e9e13cc06b97fbe33dd3de338fc44.png?v=1798144927
     Price: € 34,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/lion-shirt?variant=40261136744529)
+  - [Black / 2XL](https://kingsday1967.com/products/lion-shirt?variant=40261136744529)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/58f5985e862be81d6ee1d55245e0eebd46aa72f6-_1.png?v=1696101892
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/14f15b0b9d2e9e13cc06b97fbe33dd3de338fc44.png?v=1798144927
     Price: € 34,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/lion-shirt?variant=40261136777297)
+  - [Black / 3XL](https://kingsday1967.com/products/lion-shirt?variant=40261136777297)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/58f5985e862be81d6ee1d55245e0eebd46aa72f6-_1.png?v=1696101892
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/14f15b0b9d2e9e13cc06b97fbe33dd3de338fc44.png?v=1798144927
     Price: € 34,95 EUR
-  - [Wit / XS](https://kingsday1967.com/products/lion-shirt?variant=40261136351313)
+  - [White / XS](https://kingsday1967.com/products/lion-shirt?variant=40261136351313)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/900a389bfb2b62cbd8b1005cdc64872abea589d4.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d3af2574a7ca27b0f6836b15f8ce747409cc51fd.png?v=1798144931
     Price: € 34,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/lion-shirt?variant=40261136384081)
+  - [White / S](https://kingsday1967.com/products/lion-shirt?variant=40261136384081)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/900a389bfb2b62cbd8b1005cdc64872abea589d4.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d3af2574a7ca27b0f6836b15f8ce747409cc51fd.png?v=1798144931
     Price: € 34,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/lion-shirt?variant=40261136416849)
+  - [White / M](https://kingsday1967.com/products/lion-shirt?variant=40261136416849)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/900a389bfb2b62cbd8b1005cdc64872abea589d4.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d3af2574a7ca27b0f6836b15f8ce747409cc51fd.png?v=1798144931
     Price: € 34,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/lion-shirt?variant=40261136449617)
+  - [White / L](https://kingsday1967.com/products/lion-shirt?variant=40261136449617)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/900a389bfb2b62cbd8b1005cdc64872abea589d4.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d3af2574a7ca27b0f6836b15f8ce747409cc51fd.png?v=1798144931
     Price: € 34,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/lion-shirt?variant=40261136482385)
+  - [White / XL](https://kingsday1967.com/products/lion-shirt?variant=40261136482385)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/900a389bfb2b62cbd8b1005cdc64872abea589d4.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d3af2574a7ca27b0f6836b15f8ce747409cc51fd.png?v=1798144931
     Price: € 34,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/lion-shirt?variant=40261136515153)
+  - [White / 2XL](https://kingsday1967.com/products/lion-shirt?variant=40261136515153)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/900a389bfb2b62cbd8b1005cdc64872abea589d4.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d3af2574a7ca27b0f6836b15f8ce747409cc51fd.png?v=1798144931
     Price: € 34,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/lion-shirt?variant=40261136547921)
+  - [White / 3XL](https://kingsday1967.com/products/lion-shirt?variant=40261136547921)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/900a389bfb2b62cbd8b1005cdc64872abea589d4.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d3af2574a7ca27b0f6836b15f8ce747409cc51fd.png?v=1798144931
     Price: € 34,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/lion-shirt?variant=39853232848977)
+  - [Bright Orange / XS](https://kingsday1967.com/products/lion-shirt?variant=39853232848977)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/622d6df7e59d8eac73c54ae9a8407021143fa06c-_5.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6b0ffc3680cc3b736c3e86eab20e1de6fd0e3e54.png?v=1798144936
     Price: € 34,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/lion-shirt?variant=39853232881745)
+  - [Bright Orange / S](https://kingsday1967.com/products/lion-shirt?variant=39853232881745)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/622d6df7e59d8eac73c54ae9a8407021143fa06c-_5.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6b0ffc3680cc3b736c3e86eab20e1de6fd0e3e54.png?v=1798144936
     Price: € 34,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/lion-shirt?variant=39853232914513)
+  - [Bright Orange / M](https://kingsday1967.com/products/lion-shirt?variant=39853232914513)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/622d6df7e59d8eac73c54ae9a8407021143fa06c-_5.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6b0ffc3680cc3b736c3e86eab20e1de6fd0e3e54.png?v=1798144936
     Price: € 34,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/lion-shirt?variant=39853232947281)
+  - [Bright Orange / L](https://kingsday1967.com/products/lion-shirt?variant=39853232947281)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/622d6df7e59d8eac73c54ae9a8407021143fa06c-_5.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6b0ffc3680cc3b736c3e86eab20e1de6fd0e3e54.png?v=1798144936
     Price: € 34,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/lion-shirt?variant=39853232980049)
+  - [Bright Orange / XL](https://kingsday1967.com/products/lion-shirt?variant=39853232980049)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/622d6df7e59d8eac73c54ae9a8407021143fa06c-_5.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6b0ffc3680cc3b736c3e86eab20e1de6fd0e3e54.png?v=1798144936
     Price: € 34,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/lion-shirt?variant=39853233012817)
+  - [Bright Orange / 2XL](https://kingsday1967.com/products/lion-shirt?variant=39853233012817)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/622d6df7e59d8eac73c54ae9a8407021143fa06c-_5.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6b0ffc3680cc3b736c3e86eab20e1de6fd0e3e54.png?v=1798144936
     Price: € 34,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/lion-shirt?variant=39853233045585)
+  - [Bright Orange / 3XL](https://kingsday1967.com/products/lion-shirt?variant=39853233045585)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/622d6df7e59d8eac73c54ae9a8407021143fa06c-_5.png?v=1773695928
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6b0ffc3680cc3b736c3e86eab20e1de6fd0e3e54.png?v=1798144936
     Price: € 34,95 EUR
 - [Lion Hoodie - Hoodie voor Koningsdag in Premium Kwaliteit](https://kingsday1967.com/products/lion-hoodie): Vier Koningsdag in stijl met onze Lion oranje hoodie. Premium kwaliteit, zachte stof en een opvallend design. Ideaal voor feestjes, koude ochtenden of om op te vallen tijdens Koningsnacht. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:37Z
+  Updated: 2026-12-26T21:51:41Z
   Vendor: Kingsday 1967
   Product Type: Hoodie
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b62ae6e00f6042fa0360f3bb5d0649ba4faf557d-_1.png?v=1740839802
-  - [Wit / XS](https://kingsday1967.com/products/lion-hoodie?variant=39857610588241)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/93201882f73781479c6b0dbfa70d048555b2c503.png?v=1798144820
+  - [White / XS](https://kingsday1967.com/products/lion-hoodie?variant=39857610588241)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4bd222995e25953e0c8c9d7f8f2ca6c3652dcac5.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/lion-hoodie?variant=39857610621009)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/93201882f73781479c6b0dbfa70d048555b2c503.png?v=1798144820
+    Price: € 44,95 EUR
+  - [White / S](https://kingsday1967.com/products/lion-hoodie?variant=39857610621009)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4bd222995e25953e0c8c9d7f8f2ca6c3652dcac5.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/lion-hoodie?variant=39857610653777)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/93201882f73781479c6b0dbfa70d048555b2c503.png?v=1798144820
+    Price: € 44,95 EUR
+  - [White / M](https://kingsday1967.com/products/lion-hoodie?variant=39857610653777)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4bd222995e25953e0c8c9d7f8f2ca6c3652dcac5.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/lion-hoodie?variant=39857610686545)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/93201882f73781479c6b0dbfa70d048555b2c503.png?v=1798144820
+    Price: € 44,95 EUR
+  - [White / L](https://kingsday1967.com/products/lion-hoodie?variant=39857610686545)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4bd222995e25953e0c8c9d7f8f2ca6c3652dcac5.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/lion-hoodie?variant=39857610719313)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/93201882f73781479c6b0dbfa70d048555b2c503.png?v=1798144820
+    Price: € 44,95 EUR
+  - [White / XL](https://kingsday1967.com/products/lion-hoodie?variant=39857610719313)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4bd222995e25953e0c8c9d7f8f2ca6c3652dcac5.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/lion-hoodie?variant=39857610752081)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/93201882f73781479c6b0dbfa70d048555b2c503.png?v=1798144820
+    Price: € 44,95 EUR
+  - [White / 2XL](https://kingsday1967.com/products/lion-hoodie?variant=39857610752081)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4bd222995e25953e0c8c9d7f8f2ca6c3652dcac5.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/lion-hoodie?variant=39857610784849)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/93201882f73781479c6b0dbfa70d048555b2c503.png?v=1798144820
+    Price: € 44,95 EUR
+  - [White / 3XL](https://kingsday1967.com/products/lion-hoodie?variant=39857610784849)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4bd222995e25953e0c8c9d7f8f2ca6c3652dcac5.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Zwart / XS](https://kingsday1967.com/products/lion-hoodie?variant=39857610817617)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/93201882f73781479c6b0dbfa70d048555b2c503.png?v=1798144820
+    Price: € 44,95 EUR
+  - [Black / XS](https://kingsday1967.com/products/lion-hoodie?variant=39857610817617)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b62ae6e00f6042fa0360f3bb5d0649ba4faf557d-_1.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/lion-hoodie?variant=39857610850385)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e7ef69d311bd91be660789fd19e0e25eaa3df1fd.png?v=1798144825
+    Price: € 44,95 EUR
+  - [Black / S](https://kingsday1967.com/products/lion-hoodie?variant=39857610850385)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b62ae6e00f6042fa0360f3bb5d0649ba4faf557d-_1.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/lion-hoodie?variant=39857610883153)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e7ef69d311bd91be660789fd19e0e25eaa3df1fd.png?v=1798144825
+    Price: € 44,95 EUR
+  - [Black / M](https://kingsday1967.com/products/lion-hoodie?variant=39857610883153)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b62ae6e00f6042fa0360f3bb5d0649ba4faf557d-_1.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/lion-hoodie?variant=39857610915921)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e7ef69d311bd91be660789fd19e0e25eaa3df1fd.png?v=1798144825
+    Price: € 44,95 EUR
+  - [Black / L](https://kingsday1967.com/products/lion-hoodie?variant=39857610915921)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b62ae6e00f6042fa0360f3bb5d0649ba4faf557d-_1.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/lion-hoodie?variant=39857610948689)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e7ef69d311bd91be660789fd19e0e25eaa3df1fd.png?v=1798144825
+    Price: € 44,95 EUR
+  - [Black / XL](https://kingsday1967.com/products/lion-hoodie?variant=39857610948689)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b62ae6e00f6042fa0360f3bb5d0649ba4faf557d-_1.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/lion-hoodie?variant=39857610981457)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e7ef69d311bd91be660789fd19e0e25eaa3df1fd.png?v=1798144825
+    Price: € 44,95 EUR
+  - [Black / 2XL](https://kingsday1967.com/products/lion-hoodie?variant=39857610981457)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b62ae6e00f6042fa0360f3bb5d0649ba4faf557d-_1.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/lion-hoodie?variant=39857611014225)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e7ef69d311bd91be660789fd19e0e25eaa3df1fd.png?v=1798144825
+    Price: € 44,95 EUR
+  - [Black / 3XL](https://kingsday1967.com/products/lion-hoodie?variant=39857611014225)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b62ae6e00f6042fa0360f3bb5d0649ba4faf557d-_1.png?v=1740839802
-    Price: € 48,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/lion-hoodie?variant=39857611046993)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e7ef69d311bd91be660789fd19e0e25eaa3df1fd.png?v=1798144825
+    Price: € 44,95 EUR
+  - [Orange / XS](https://kingsday1967.com/products/lion-hoodie?variant=39857611046993)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef87ca633ca21cbee90a50433a76cb686d565ea9-_5.png?v=1686840934
-    Price: € 48,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/lion-hoodie?variant=39857611079761)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0191758c95f3ec05b2af6bab8436a8f92a748050.png?v=1798144830
+    Price: € 44,95 EUR
+  - [Orange / S](https://kingsday1967.com/products/lion-hoodie?variant=39857611079761)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef87ca633ca21cbee90a50433a76cb686d565ea9-_5.png?v=1686840934
-    Price: € 48,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/lion-hoodie?variant=39857611112529)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0191758c95f3ec05b2af6bab8436a8f92a748050.png?v=1798144830
+    Price: € 44,95 EUR
+  - [Orange / M](https://kingsday1967.com/products/lion-hoodie?variant=39857611112529)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef87ca633ca21cbee90a50433a76cb686d565ea9-_5.png?v=1686840934
-    Price: € 48,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/lion-hoodie?variant=39857611145297)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0191758c95f3ec05b2af6bab8436a8f92a748050.png?v=1798144830
+    Price: € 44,95 EUR
+  - [Orange / L](https://kingsday1967.com/products/lion-hoodie?variant=39857611145297)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef87ca633ca21cbee90a50433a76cb686d565ea9-_5.png?v=1686840934
-    Price: € 48,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/lion-hoodie?variant=39857611178065)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0191758c95f3ec05b2af6bab8436a8f92a748050.png?v=1798144830
+    Price: € 44,95 EUR
+  - [Orange / XL](https://kingsday1967.com/products/lion-hoodie?variant=39857611178065)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef87ca633ca21cbee90a50433a76cb686d565ea9-_5.png?v=1686840934
-    Price: € 48,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/lion-hoodie?variant=39857611210833)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0191758c95f3ec05b2af6bab8436a8f92a748050.png?v=1798144830
+    Price: € 44,95 EUR
+  - [Orange / 2XL](https://kingsday1967.com/products/lion-hoodie?variant=39857611210833)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef87ca633ca21cbee90a50433a76cb686d565ea9-_5.png?v=1686840934
-    Price: € 48,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/lion-hoodie?variant=39857611243601)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0191758c95f3ec05b2af6bab8436a8f92a748050.png?v=1798144830
+    Price: € 44,95 EUR
+  - [Orange / 3XL](https://kingsday1967.com/products/lion-hoodie?variant=39857611243601)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef87ca633ca21cbee90a50433a76cb686d565ea9-_5.png?v=1686840934
-    Price: € 48,95 EUR
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0191758c95f3ec05b2af6bab8436a8f92a748050.png?v=1798144830
+    Price: € 44,95 EUR
 - [Kings' Shirt - Shirt voor Koningsdag](https://kingsday1967.com/products/kings-shirt): Draag het Kings' Crewneck oranje shirt als een baas. Premium kwaliteit en uniek design voor Koningsdag. Perfect voor festivals, straatfeesten of chillen in stijl met vrienden. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
   Updated: 2026-12-17T00:05:38Z
   Vendor: Kingsday 1967
@@ -291,7 +291,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1e601d2713dc60162be141dc931be83f6ba2adc4-_5.png?v=1686840878
     Price: € 34,95 EUR
 - [Prince Pils Koningsdag Hoodie | Kingsday 1967](https://kingsday1967.com/products/prince-pils-hoodie): De meest unieke Koningsdag outfit. Karakterstiek door het design met Prince Pils. Voor degenen die niet meer standaard oranje hoodies met Koningsdag willen dragen, maar iets echt unieks zoeken.
-  Updated: 2026-12-17T00:05:39Z
+  Updated: 2026-12-23T12:02:58Z
   Vendor: Kingsday 1967
   Product Type: Hoodie
   Availability: Available
@@ -741,97 +741,97 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a8a954e177106be5cdaafd8f340be1186cae2393-_3.png?v=1686840994
     Price: € 29,95 EUR
 - [Willem the II Shirt - Koninklijk Shirt voor Koningsdag](https://kingsday1967.com/products/willem-ii-shirt): Geschiedenis gemixt met oranje. Dit Willem the I shirt is stijlvol, uniek en perfect voor Koningsdag. Premium kwaliteit voor de moderne royalist. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:41Z
+  Updated: 2026-12-26T21:51:40Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/795f8ddc98ad839f69e7122989cc62ed64ee0db0.png?v=1711902923
-  - [Zwart / XS](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524535125)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/948397c3b6a0f196b2b0dfacd5005834388012b0.png?v=1798143781
+  - [Black / XS](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524535125)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96794f7132b9e11687519e55d52ca5b9f417a6c7.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d47189338928db5a23cdaa394d5840ab57b0c0f5.png?v=1798143777
     Price: € 34,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524567893)
+  - [Black / S](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524567893)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96794f7132b9e11687519e55d52ca5b9f417a6c7.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d47189338928db5a23cdaa394d5840ab57b0c0f5.png?v=1798143777
     Price: € 34,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524600661)
+  - [Black / M](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524600661)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96794f7132b9e11687519e55d52ca5b9f417a6c7.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d47189338928db5a23cdaa394d5840ab57b0c0f5.png?v=1798143777
     Price: € 34,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524633429)
+  - [Black / L](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524633429)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96794f7132b9e11687519e55d52ca5b9f417a6c7.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d47189338928db5a23cdaa394d5840ab57b0c0f5.png?v=1798143777
     Price: € 34,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524666197)
+  - [Black / XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524666197)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96794f7132b9e11687519e55d52ca5b9f417a6c7.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d47189338928db5a23cdaa394d5840ab57b0c0f5.png?v=1798143777
     Price: € 34,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524698965)
+  - [Black / 2XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524698965)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96794f7132b9e11687519e55d52ca5b9f417a6c7.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d47189338928db5a23cdaa394d5840ab57b0c0f5.png?v=1798143777
     Price: € 34,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524731733)
+  - [Black / 3XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524731733)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96794f7132b9e11687519e55d52ca5b9f417a6c7.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d47189338928db5a23cdaa394d5840ab57b0c0f5.png?v=1798143777
     Price: € 34,95 EUR
-  - [Wit / XS](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524305749)
+  - [White / XS](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524305749)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/028850f09c989de9c68404421a21eefc0798a27c.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/948397c3b6a0f196b2b0dfacd5005834388012b0.png?v=1798143781
     Price: € 34,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524338517)
+  - [White / S](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524338517)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/028850f09c989de9c68404421a21eefc0798a27c.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/948397c3b6a0f196b2b0dfacd5005834388012b0.png?v=1798143781
     Price: € 34,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524371285)
+  - [White / M](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524371285)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/028850f09c989de9c68404421a21eefc0798a27c.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/948397c3b6a0f196b2b0dfacd5005834388012b0.png?v=1798143781
     Price: € 34,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524404053)
+  - [White / L](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524404053)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/028850f09c989de9c68404421a21eefc0798a27c.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/948397c3b6a0f196b2b0dfacd5005834388012b0.png?v=1798143781
     Price: € 34,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524436821)
+  - [White / XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524436821)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/028850f09c989de9c68404421a21eefc0798a27c.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/948397c3b6a0f196b2b0dfacd5005834388012b0.png?v=1798143781
     Price: € 34,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524469589)
+  - [White / 2XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524469589)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/028850f09c989de9c68404421a21eefc0798a27c.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/948397c3b6a0f196b2b0dfacd5005834388012b0.png?v=1798143781
     Price: € 34,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524502357)
+  - [White / 3XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878524502357)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/028850f09c989de9c68404421a21eefc0798a27c.png?v=1773696268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/948397c3b6a0f196b2b0dfacd5005834388012b0.png?v=1798143781
     Price: € 34,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/willem-ii-shirt?variant=47878433997141)
+  - [Bright Orange / XS](https://kingsday1967.com/products/willem-ii-shirt?variant=47878433997141)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/795f8ddc98ad839f69e7122989cc62ed64ee0db0.png?v=1711902923
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7666fb7a2edd32a606bdf0c6e29a688879fea6d0.png?v=1798143786
     Price: € 34,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434029909)
+  - [Bright Orange / S](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434029909)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/795f8ddc98ad839f69e7122989cc62ed64ee0db0.png?v=1711902923
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7666fb7a2edd32a606bdf0c6e29a688879fea6d0.png?v=1798143786
     Price: € 34,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434062677)
+  - [Bright Orange / M](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434062677)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/795f8ddc98ad839f69e7122989cc62ed64ee0db0.png?v=1711902923
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7666fb7a2edd32a606bdf0c6e29a688879fea6d0.png?v=1798143786
     Price: € 34,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434095445)
+  - [Bright Orange / L](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434095445)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/795f8ddc98ad839f69e7122989cc62ed64ee0db0.png?v=1711902923
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7666fb7a2edd32a606bdf0c6e29a688879fea6d0.png?v=1798143786
     Price: € 34,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434128213)
+  - [Bright Orange / XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434128213)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/795f8ddc98ad839f69e7122989cc62ed64ee0db0.png?v=1711902923
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7666fb7a2edd32a606bdf0c6e29a688879fea6d0.png?v=1798143786
     Price: € 34,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434160981)
+  - [Bright Orange / 2XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434160981)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/795f8ddc98ad839f69e7122989cc62ed64ee0db0.png?v=1711902923
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7666fb7a2edd32a606bdf0c6e29a688879fea6d0.png?v=1798143786
     Price: € 34,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434193749)
+  - [Bright Orange / 3XL](https://kingsday1967.com/products/willem-ii-shirt?variant=47878434193749)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/795f8ddc98ad839f69e7122989cc62ed64ee0db0.png?v=1711902923
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7666fb7a2edd32a606bdf0c6e29a688879fea6d0.png?v=1798143786
     Price: € 34,95 EUR
 - [Willem the II Hoodie - Koninklijke Hoodie voor Koningsdag](https://kingsday1967.com/products/willem-the-ii-hoodie): Koninklijke flair in hoodieformaat. De Willem the II oranje hoodie combineert comfort en stijl voor een onvergetelijke Koningsdag. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:42Z
+  Updated: 2026-12-23T12:03:00Z
   Vendor: Kingsday 1967
   Product Type: Hoodie
   Availability: Available
@@ -1191,277 +1191,277 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6d8105a3113dab3b8ffe03334f40a9e8016ede51.png?v=1713016228
     Price: € 34,95 EUR
 - [Prestige T-Shirt - Luxe Koningsdag Shirt | Kingsday 1967](https://kingsday1967.com/products/prestige-shirt): Voor de stijlvolle feestvierder. Het Prestige oranje shirt is subtiel, hoogwaardig en perfect voor Koningsdag. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:44Z
+  Updated: 2026-12-26T21:51:39Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b4200c03efe77d20dfd23a1a2c6bd8c02a7a283.png?v=1774042543
-  - [Wit / XS](https://kingsday1967.com/products/prestige-shirt?variant=50358436102485)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/db2d377122dfba859b3e7e595109b9672c529152.png?v=1798143718
+  - [Black / XS](https://kingsday1967.com/products/prestige-shirt?variant=50358435873109)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b4200c03efe77d20dfd23a1a2c6bd8c02a7a283.png?v=1774042543
-    Price: € 34,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/prestige-shirt?variant=50358436135253)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c794dad88924571abdd6539c6733c5c73bbc0e07.png?v=1798143713
+    Price: € 35,95 EUR
+  - [Black / S](https://kingsday1967.com/products/prestige-shirt?variant=50358435905877)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b4200c03efe77d20dfd23a1a2c6bd8c02a7a283.png?v=1774042543
-    Price: € 34,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/prestige-shirt?variant=50358436168021)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c794dad88924571abdd6539c6733c5c73bbc0e07.png?v=1798143713
+    Price: € 35,95 EUR
+  - [Black / M](https://kingsday1967.com/products/prestige-shirt?variant=50358435938645)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b4200c03efe77d20dfd23a1a2c6bd8c02a7a283.png?v=1774042543
-    Price: € 34,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/prestige-shirt?variant=50358436200789)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c794dad88924571abdd6539c6733c5c73bbc0e07.png?v=1798143713
+    Price: € 35,95 EUR
+  - [Black / L](https://kingsday1967.com/products/prestige-shirt?variant=50358435971413)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b4200c03efe77d20dfd23a1a2c6bd8c02a7a283.png?v=1774042543
-    Price: € 34,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436233557)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c794dad88924571abdd6539c6733c5c73bbc0e07.png?v=1798143713
+    Price: € 35,95 EUR
+  - [Black / XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436004181)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b4200c03efe77d20dfd23a1a2c6bd8c02a7a283.png?v=1774042543
-    Price: € 34,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436266325)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c794dad88924571abdd6539c6733c5c73bbc0e07.png?v=1798143713
+    Price: € 35,95 EUR
+  - [Black / 2XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436036949)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b4200c03efe77d20dfd23a1a2c6bd8c02a7a283.png?v=1774042543
-    Price: € 34,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436299093)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c794dad88924571abdd6539c6733c5c73bbc0e07.png?v=1798143713
+    Price: € 35,95 EUR
+  - [Black / 3XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436069717)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b4200c03efe77d20dfd23a1a2c6bd8c02a7a283.png?v=1774042543
-    Price: € 34,95 EUR
-  - [Zwart / XS](https://kingsday1967.com/products/prestige-shirt?variant=50358435873109)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c794dad88924571abdd6539c6733c5c73bbc0e07.png?v=1798143713
+    Price: € 35,95 EUR
+  - [White / XS](https://kingsday1967.com/products/prestige-shirt?variant=50358436102485)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/39fa10dfe8948a9f07fcfc8af1e867cbce7cc08f.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/prestige-shirt?variant=50358435905877)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/db2d377122dfba859b3e7e595109b9672c529152.png?v=1798143718
+    Price: € 35,95 EUR
+  - [White / S](https://kingsday1967.com/products/prestige-shirt?variant=50358436135253)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/39fa10dfe8948a9f07fcfc8af1e867cbce7cc08f.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/prestige-shirt?variant=50358435938645)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/db2d377122dfba859b3e7e595109b9672c529152.png?v=1798143718
+    Price: € 35,95 EUR
+  - [White / M](https://kingsday1967.com/products/prestige-shirt?variant=50358436168021)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/39fa10dfe8948a9f07fcfc8af1e867cbce7cc08f.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/prestige-shirt?variant=50358435971413)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/db2d377122dfba859b3e7e595109b9672c529152.png?v=1798143718
+    Price: € 35,95 EUR
+  - [White / L](https://kingsday1967.com/products/prestige-shirt?variant=50358436200789)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/39fa10dfe8948a9f07fcfc8af1e867cbce7cc08f.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436004181)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/db2d377122dfba859b3e7e595109b9672c529152.png?v=1798143718
+    Price: € 35,95 EUR
+  - [White / XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436233557)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/39fa10dfe8948a9f07fcfc8af1e867cbce7cc08f.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436036949)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/db2d377122dfba859b3e7e595109b9672c529152.png?v=1798143718
+    Price: € 35,95 EUR
+  - [White / 2XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436266325)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/39fa10dfe8948a9f07fcfc8af1e867cbce7cc08f.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436069717)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/db2d377122dfba859b3e7e595109b9672c529152.png?v=1798143718
+    Price: € 35,95 EUR
+  - [White / 3XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436299093)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/39fa10dfe8948a9f07fcfc8af1e867cbce7cc08f.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/prestige-shirt?variant=50358436331861)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/db2d377122dfba859b3e7e595109b9672c529152.png?v=1798143718
+    Price: € 35,95 EUR
+  - [Bright Orange / XS](https://kingsday1967.com/products/prestige-shirt?variant=50358436331861)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/641f374af0fe3f9c85606766dadd966a13207b4d.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/prestige-shirt?variant=50358436364629)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6533d563e5d4b7e58c390341b1f1056980184cf9.png?v=1798143723
+    Price: € 35,95 EUR
+  - [Bright Orange / S](https://kingsday1967.com/products/prestige-shirt?variant=50358436364629)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/641f374af0fe3f9c85606766dadd966a13207b4d.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/prestige-shirt?variant=50358436397397)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6533d563e5d4b7e58c390341b1f1056980184cf9.png?v=1798143723
+    Price: € 35,95 EUR
+  - [Bright Orange / M](https://kingsday1967.com/products/prestige-shirt?variant=50358436397397)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/641f374af0fe3f9c85606766dadd966a13207b4d.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/prestige-shirt?variant=50358436430165)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6533d563e5d4b7e58c390341b1f1056980184cf9.png?v=1798143723
+    Price: € 35,95 EUR
+  - [Bright Orange / L](https://kingsday1967.com/products/prestige-shirt?variant=50358436430165)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/641f374af0fe3f9c85606766dadd966a13207b4d.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436462933)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6533d563e5d4b7e58c390341b1f1056980184cf9.png?v=1798143723
+    Price: € 35,95 EUR
+  - [Bright Orange / XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436462933)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/641f374af0fe3f9c85606766dadd966a13207b4d.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436495701)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6533d563e5d4b7e58c390341b1f1056980184cf9.png?v=1798143723
+    Price: € 35,95 EUR
+  - [Bright Orange / 2XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436495701)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/641f374af0fe3f9c85606766dadd966a13207b4d.png?v=1773695301
-    Price: € 34,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436528469)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6533d563e5d4b7e58c390341b1f1056980184cf9.png?v=1798143723
+    Price: € 35,95 EUR
+  - [Bright Orange / 3XL](https://kingsday1967.com/products/prestige-shirt?variant=50358436528469)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/641f374af0fe3f9c85606766dadd966a13207b4d.png?v=1773695301
-    Price: € 34,95 EUR
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6533d563e5d4b7e58c390341b1f1056980184cf9.png?v=1798143723
+    Price: € 35,95 EUR
 - [Prins Pils T-Shirt - Grappig Koningsdag Shirt | Kingsday 1967](https://kingsday1967.com/products/prins-pils-shirt): Prins Pils T-Shirt is onze iconische Koningsdag bestseller. Mega tof design. Oranje, zwart of wit · maten XS–3XL · gratis verzending · op tijd voor Koningsdag.
-  Updated: 2026-12-17T00:05:44Z
+  Updated: 2026-12-26T21:51:44Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a908eeafd9ed5ae451c7cf3d0a6cc8fd14fb6538.png?v=1742990407
-  - [Oranje / XS](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619710805)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1d12a73a8bc2b9cbabb7ab86fbbefa04bd56fa96.png?v=1798151008
+  - [Black / XS](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619252053)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a908eeafd9ed5ae451c7cf3d0a6cc8fd14fb6538.png?v=1742990407
-    Price: € 34,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619743573)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/cb7dee4bfb2f7c38b5d85270e54405662bf01f87.png?v=1798151004
+    Price: € 35,95 EUR
+  - [Black / S](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619284821)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a908eeafd9ed5ae451c7cf3d0a6cc8fd14fb6538.png?v=1742990407
-    Price: € 34,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619776341)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/cb7dee4bfb2f7c38b5d85270e54405662bf01f87.png?v=1798151004
+    Price: € 35,95 EUR
+  - [Black / M](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619317589)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a908eeafd9ed5ae451c7cf3d0a6cc8fd14fb6538.png?v=1742990407
-    Price: € 34,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619809109)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/cb7dee4bfb2f7c38b5d85270e54405662bf01f87.png?v=1798151004
+    Price: € 35,95 EUR
+  - [Black / L](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619350357)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a908eeafd9ed5ae451c7cf3d0a6cc8fd14fb6538.png?v=1742990407
-    Price: € 34,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619841877)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/cb7dee4bfb2f7c38b5d85270e54405662bf01f87.png?v=1798151004
+    Price: € 35,95 EUR
+  - [Black / XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619383125)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a908eeafd9ed5ae451c7cf3d0a6cc8fd14fb6538.png?v=1742990407
-    Price: € 34,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619874645)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/cb7dee4bfb2f7c38b5d85270e54405662bf01f87.png?v=1798151004
+    Price: € 35,95 EUR
+  - [Black / 2XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619415893)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a908eeafd9ed5ae451c7cf3d0a6cc8fd14fb6538.png?v=1742990407
-    Price: € 34,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619907413)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/cb7dee4bfb2f7c38b5d85270e54405662bf01f87.png?v=1798151004
+    Price: € 35,95 EUR
+  - [Black / 3XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619448661)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a908eeafd9ed5ae451c7cf3d0a6cc8fd14fb6538.png?v=1742990407
-    Price: € 34,95 EUR
-  - [Wit / XS](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619481429)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/cb7dee4bfb2f7c38b5d85270e54405662bf01f87.png?v=1798151004
+    Price: € 35,95 EUR
+  - [White / XS](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619481429)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/863bba8c71b449830cee0bf60d5854ba5894e7c9.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619514197)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1d12a73a8bc2b9cbabb7ab86fbbefa04bd56fa96.png?v=1798151008
+    Price: € 35,95 EUR
+  - [White / S](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619514197)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/863bba8c71b449830cee0bf60d5854ba5894e7c9.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619546965)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1d12a73a8bc2b9cbabb7ab86fbbefa04bd56fa96.png?v=1798151008
+    Price: € 35,95 EUR
+  - [White / M](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619546965)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/863bba8c71b449830cee0bf60d5854ba5894e7c9.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619579733)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1d12a73a8bc2b9cbabb7ab86fbbefa04bd56fa96.png?v=1798151008
+    Price: € 35,95 EUR
+  - [White / L](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619579733)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/863bba8c71b449830cee0bf60d5854ba5894e7c9.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619612501)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1d12a73a8bc2b9cbabb7ab86fbbefa04bd56fa96.png?v=1798151008
+    Price: € 35,95 EUR
+  - [White / XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619612501)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/863bba8c71b449830cee0bf60d5854ba5894e7c9.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619645269)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1d12a73a8bc2b9cbabb7ab86fbbefa04bd56fa96.png?v=1798151008
+    Price: € 35,95 EUR
+  - [White / 2XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619645269)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/863bba8c71b449830cee0bf60d5854ba5894e7c9.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619678037)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1d12a73a8bc2b9cbabb7ab86fbbefa04bd56fa96.png?v=1798151008
+    Price: € 35,95 EUR
+  - [White / 3XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619678037)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/863bba8c71b449830cee0bf60d5854ba5894e7c9.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Zwart / XS](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619252053)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1d12a73a8bc2b9cbabb7ab86fbbefa04bd56fa96.png?v=1798151008
+    Price: € 35,95 EUR
+  - [Bright Orange / XS](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619710805)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a37eebe94ecf31fcd02051dcc340cc784586931e.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619284821)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2ab291839c11b25712b1fde07766b0f1ac538b7c.png?v=1798151013
+    Price: € 35,95 EUR
+  - [Bright Orange / S](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619743573)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a37eebe94ecf31fcd02051dcc340cc784586931e.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619317589)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2ab291839c11b25712b1fde07766b0f1ac538b7c.png?v=1798151013
+    Price: € 35,95 EUR
+  - [Bright Orange / M](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619776341)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a37eebe94ecf31fcd02051dcc340cc784586931e.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619350357)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2ab291839c11b25712b1fde07766b0f1ac538b7c.png?v=1798151013
+    Price: € 35,95 EUR
+  - [Bright Orange / L](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619809109)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a37eebe94ecf31fcd02051dcc340cc784586931e.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619383125)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2ab291839c11b25712b1fde07766b0f1ac538b7c.png?v=1798151013
+    Price: € 35,95 EUR
+  - [Bright Orange / XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619841877)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a37eebe94ecf31fcd02051dcc340cc784586931e.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619415893)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2ab291839c11b25712b1fde07766b0f1ac538b7c.png?v=1798151013
+    Price: € 35,95 EUR
+  - [Bright Orange / 2XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619874645)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a37eebe94ecf31fcd02051dcc340cc784586931e.png?v=1774176547
-    Price: € 34,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619448661)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2ab291839c11b25712b1fde07766b0f1ac538b7c.png?v=1798151013
+    Price: € 35,95 EUR
+  - [Bright Orange / 3XL](https://kingsday1967.com/products/prins-pils-shirt?variant=50380619907413)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a37eebe94ecf31fcd02051dcc340cc784586931e.png?v=1774176547
-    Price: € 34,95 EUR
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2ab291839c11b25712b1fde07766b0f1ac538b7c.png?v=1798151013
+    Price: € 35,95 EUR
 - [Prins Pils Koningsdag Hoodie - Willem-Alexander | Kingsday 1967](https://kingsday1967.com/products/prins-pils-hoodie): De legendarische Prins Pils oranje hoodie. Comfortabel, grappig en ideaal voor elk Koningsdagfeest. Premium kwaliteit en gegarandeerd bekijks. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:44Z
+  Updated: 2026-12-26T21:51:45Z
   Vendor: Kingsday 1967
   Product Type: Hoodie
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/76ac340a38f88b53e0fd003362b842581ad933f5.png?v=1774042555
-  - [Wit / XS](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536592213)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fbd89c6f708cb4bd9a17251d25a1583f44226f65.png?v=1798151059
+  - [White / XS](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536592213)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/76ac340a38f88b53e0fd003362b842581ad933f5.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fbd89c6f708cb4bd9a17251d25a1583f44226f65.png?v=1798151059
     Price: € 48,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536624981)
+  - [White / S](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536624981)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/76ac340a38f88b53e0fd003362b842581ad933f5.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fbd89c6f708cb4bd9a17251d25a1583f44226f65.png?v=1798151059
     Price: € 48,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536657749)
+  - [White / M](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536657749)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/76ac340a38f88b53e0fd003362b842581ad933f5.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fbd89c6f708cb4bd9a17251d25a1583f44226f65.png?v=1798151059
     Price: € 48,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536690517)
+  - [White / L](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536690517)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/76ac340a38f88b53e0fd003362b842581ad933f5.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fbd89c6f708cb4bd9a17251d25a1583f44226f65.png?v=1798151059
     Price: € 48,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536723285)
+  - [White / XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536723285)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/76ac340a38f88b53e0fd003362b842581ad933f5.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fbd89c6f708cb4bd9a17251d25a1583f44226f65.png?v=1798151059
     Price: € 48,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536756053)
+  - [White / 2XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536756053)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/76ac340a38f88b53e0fd003362b842581ad933f5.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fbd89c6f708cb4bd9a17251d25a1583f44226f65.png?v=1798151059
     Price: € 48,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536788821)
+  - [White / 3XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536788821)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/76ac340a38f88b53e0fd003362b842581ad933f5.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fbd89c6f708cb4bd9a17251d25a1583f44226f65.png?v=1798151059
     Price: € 48,95 EUR
-  - [Zwart / XS](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536821589)
+  - [Black / XS](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536821589)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5178750f41a443d6097c9581a7a2111c414a1bb7.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96771162892fd4e2b00646562b48ba7b1993a33d.png?v=1798151064
     Price: € 48,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536854357)
+  - [Black / S](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536854357)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5178750f41a443d6097c9581a7a2111c414a1bb7.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96771162892fd4e2b00646562b48ba7b1993a33d.png?v=1798151064
     Price: € 48,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536887125)
+  - [Black / M](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536887125)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5178750f41a443d6097c9581a7a2111c414a1bb7.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96771162892fd4e2b00646562b48ba7b1993a33d.png?v=1798151064
     Price: € 48,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536919893)
+  - [Black / L](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536919893)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5178750f41a443d6097c9581a7a2111c414a1bb7.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96771162892fd4e2b00646562b48ba7b1993a33d.png?v=1798151064
     Price: € 48,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536952661)
+  - [Black / XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536952661)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5178750f41a443d6097c9581a7a2111c414a1bb7.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96771162892fd4e2b00646562b48ba7b1993a33d.png?v=1798151064
     Price: € 48,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536985429)
+  - [Black / 2XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381536985429)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5178750f41a443d6097c9581a7a2111c414a1bb7.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96771162892fd4e2b00646562b48ba7b1993a33d.png?v=1798151064
     Price: € 48,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537018197)
+  - [Black / 3XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537018197)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5178750f41a443d6097c9581a7a2111c414a1bb7.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/96771162892fd4e2b00646562b48ba7b1993a33d.png?v=1798151064
     Price: € 48,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537050965)
+  - [Orange / XS](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537050965)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70eee441a972f7ba09636e2c7a4898ab07f983ab.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b53b6d1c4b4a8f919891f9b6a5c70d8352901146.png?v=1798151069
     Price: € 48,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537083733)
+  - [Orange / S](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537083733)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70eee441a972f7ba09636e2c7a4898ab07f983ab.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b53b6d1c4b4a8f919891f9b6a5c70d8352901146.png?v=1798151069
     Price: € 48,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537116501)
+  - [Orange / M](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537116501)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70eee441a972f7ba09636e2c7a4898ab07f983ab.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b53b6d1c4b4a8f919891f9b6a5c70d8352901146.png?v=1798151069
     Price: € 48,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537149269)
+  - [Orange / L](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537149269)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70eee441a972f7ba09636e2c7a4898ab07f983ab.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b53b6d1c4b4a8f919891f9b6a5c70d8352901146.png?v=1798151069
     Price: € 48,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537182037)
+  - [Orange / XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537182037)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70eee441a972f7ba09636e2c7a4898ab07f983ab.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b53b6d1c4b4a8f919891f9b6a5c70d8352901146.png?v=1798151069
     Price: € 48,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537214805)
+  - [Orange / 2XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537214805)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70eee441a972f7ba09636e2c7a4898ab07f983ab.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b53b6d1c4b4a8f919891f9b6a5c70d8352901146.png?v=1798151069
     Price: € 48,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537247573)
+  - [Orange / 3XL](https://kingsday1967.com/products/prins-pils-hoodie?variant=50381537247573)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70eee441a972f7ba09636e2c7a4898ab07f983ab.png?v=1774042555
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b53b6d1c4b4a8f919891f9b6a5c70d8352901146.png?v=1798151069
     Price: € 48,95 EUR
 - [Celebrate Like A Royal T-Shirt - Koningsdag | Kingsday 1967](https://kingsday1967.com/products/celebrate-like-a-royal-shirt): Vier als een koning(in) met dit stijlvolle oranje shirt. Comfort, kwaliteit en een uniek design voor een vorstelijke Koningsdag. Premium shirt in oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:45Z
+  Updated: 2026-12-23T12:03:05Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
@@ -1551,7 +1551,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9ebaa19b62e52a1df865c754f3775cd55bba5d21.png?v=1741897322
     Price: € 34,95 EUR
 - [Celebrate Like A Royal Koningsdag Hoodie | Kingsday 1967](https://kingsday1967.com/products/celebrate-like-a-royal-hoodie): Vier Koningsdag in stijl met deze Celebrate Like A Royal oranje hoodie. Hoogwaardige materialen, uniek ontwerp en heerlijk warm. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:45Z
+  Updated: 2026-12-23T23:47:54Z
   Vendor: Kingsday 1967
   Product Type: Hoodie
   Availability: Available
@@ -1641,97 +1641,97 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/88b508b02a9beef1e2dd031f1f99719b5b28a9a1.png?v=1741897362
     Price: € 39,95 EUR
 - [Prestige Hoodie - Tijdloze Koningsdag Hoodie | Kingsday 1967](https://kingsday1967.com/products/prestige-hoodie): Premium hoodie in oranje voor Koningsdag. Zacht, stijlvol en perfect voor wie comfort en klasse wil combineren op het feest. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:46Z
+  Updated: 2026-12-26T21:51:37Z
   Vendor: Kingsday 1967
   Product Type: Hoodie
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/65062eca619116dbfc1dabc2e188332caa06a654.png?v=1741897387
-  - [Wit / XS](https://kingsday1967.com/products/prestige-hoodie?variant=50416632234325)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3e3b661b64057cf5361a04dc465a5dbffb2c8a17.png?v=1798142555
+  - [White / XS](https://kingsday1967.com/products/prestige-hoodie?variant=50416632234325)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3caa3c8263814135d5d76338d138cada5b6f74c7.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3e3b661b64057cf5361a04dc465a5dbffb2c8a17.png?v=1798142555
     Price: € 48,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/prestige-hoodie?variant=50416632267093)
+  - [White / S](https://kingsday1967.com/products/prestige-hoodie?variant=50416632267093)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3caa3c8263814135d5d76338d138cada5b6f74c7.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3e3b661b64057cf5361a04dc465a5dbffb2c8a17.png?v=1798142555
     Price: € 48,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/prestige-hoodie?variant=50416632299861)
+  - [White / M](https://kingsday1967.com/products/prestige-hoodie?variant=50416632299861)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3caa3c8263814135d5d76338d138cada5b6f74c7.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3e3b661b64057cf5361a04dc465a5dbffb2c8a17.png?v=1798142555
     Price: € 48,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/prestige-hoodie?variant=50416632332629)
+  - [White / L](https://kingsday1967.com/products/prestige-hoodie?variant=50416632332629)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3caa3c8263814135d5d76338d138cada5b6f74c7.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3e3b661b64057cf5361a04dc465a5dbffb2c8a17.png?v=1798142555
     Price: € 48,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632365397)
+  - [White / XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632365397)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3caa3c8263814135d5d76338d138cada5b6f74c7.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3e3b661b64057cf5361a04dc465a5dbffb2c8a17.png?v=1798142555
     Price: € 48,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632398165)
+  - [White / 2XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632398165)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3caa3c8263814135d5d76338d138cada5b6f74c7.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3e3b661b64057cf5361a04dc465a5dbffb2c8a17.png?v=1798142555
     Price: € 48,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632430933)
+  - [White / 3XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632430933)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3caa3c8263814135d5d76338d138cada5b6f74c7.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3e3b661b64057cf5361a04dc465a5dbffb2c8a17.png?v=1798142555
     Price: € 48,95 EUR
-  - [Zwart / XS](https://kingsday1967.com/products/prestige-hoodie?variant=50416632463701)
+  - [Black / XS](https://kingsday1967.com/products/prestige-hoodie?variant=50416632463701)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/65062eca619116dbfc1dabc2e188332caa06a654.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef2ad25b4f65cd90a484eec82cf2358a3730c085.png?v=1798142560
     Price: € 48,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/prestige-hoodie?variant=50416632496469)
+  - [Black / S](https://kingsday1967.com/products/prestige-hoodie?variant=50416632496469)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/65062eca619116dbfc1dabc2e188332caa06a654.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef2ad25b4f65cd90a484eec82cf2358a3730c085.png?v=1798142560
     Price: € 48,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/prestige-hoodie?variant=50416632529237)
+  - [Black / M](https://kingsday1967.com/products/prestige-hoodie?variant=50416632529237)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/65062eca619116dbfc1dabc2e188332caa06a654.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef2ad25b4f65cd90a484eec82cf2358a3730c085.png?v=1798142560
     Price: € 48,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/prestige-hoodie?variant=50416632562005)
+  - [Black / L](https://kingsday1967.com/products/prestige-hoodie?variant=50416632562005)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/65062eca619116dbfc1dabc2e188332caa06a654.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef2ad25b4f65cd90a484eec82cf2358a3730c085.png?v=1798142560
     Price: € 48,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632594773)
+  - [Black / XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632594773)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/65062eca619116dbfc1dabc2e188332caa06a654.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef2ad25b4f65cd90a484eec82cf2358a3730c085.png?v=1798142560
     Price: € 48,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632627541)
+  - [Black / 2XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632627541)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/65062eca619116dbfc1dabc2e188332caa06a654.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef2ad25b4f65cd90a484eec82cf2358a3730c085.png?v=1798142560
     Price: € 48,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632660309)
+  - [Black / 3XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632660309)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/65062eca619116dbfc1dabc2e188332caa06a654.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/ef2ad25b4f65cd90a484eec82cf2358a3730c085.png?v=1798142560
     Price: € 48,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/prestige-hoodie?variant=50416632693077)
+  - [Orange / XS](https://kingsday1967.com/products/prestige-hoodie?variant=50416632693077)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e51e2995c780446b21bef272bf3310501469383a.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d796883a02db2f2819d7c10e3d406a3023b654aa.png?v=1798142565
     Price: € 48,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/prestige-hoodie?variant=50416632725845)
+  - [Orange / S](https://kingsday1967.com/products/prestige-hoodie?variant=50416632725845)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e51e2995c780446b21bef272bf3310501469383a.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d796883a02db2f2819d7c10e3d406a3023b654aa.png?v=1798142565
     Price: € 48,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/prestige-hoodie?variant=50416632758613)
+  - [Orange / M](https://kingsday1967.com/products/prestige-hoodie?variant=50416632758613)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e51e2995c780446b21bef272bf3310501469383a.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d796883a02db2f2819d7c10e3d406a3023b654aa.png?v=1798142565
     Price: € 48,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/prestige-hoodie?variant=50416632791381)
+  - [Orange / L](https://kingsday1967.com/products/prestige-hoodie?variant=50416632791381)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e51e2995c780446b21bef272bf3310501469383a.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d796883a02db2f2819d7c10e3d406a3023b654aa.png?v=1798142565
     Price: € 48,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632824149)
+  - [Orange / XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632824149)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e51e2995c780446b21bef272bf3310501469383a.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d796883a02db2f2819d7c10e3d406a3023b654aa.png?v=1798142565
     Price: € 48,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632856917)
+  - [Orange / 2XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632856917)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e51e2995c780446b21bef272bf3310501469383a.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d796883a02db2f2819d7c10e3d406a3023b654aa.png?v=1798142565
     Price: € 48,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632889685)
+  - [Orange / 3XL](https://kingsday1967.com/products/prestige-hoodie?variant=50416632889685)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e51e2995c780446b21bef272bf3310501469383a.png?v=1741897387
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d796883a02db2f2819d7c10e3d406a3023b654aa.png?v=1798142565
     Price: € 48,95 EUR
 - [Royal Chaos Hoodie - Koningsdag Streetwear | Kingsday 1967](https://kingsday1967.com/products/royal-chaos-hoodie): De Royal Chaos Hoodie van Kingsday 1967. Gave Koningsdag hoodie voor wie opvalt. Verkrijgbaar in zwart. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:47Z
+  Updated: 2026-12-23T23:47:52Z
   Vendor: Kingsday 1967
   Product Type: Hoodie
   Availability: Available
@@ -1821,95 +1821,95 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7d2f737d00dff435442c416fba582a5cc49f49c4.png?v=1741897468
     Price: € 39,95 EUR
 - [Butterfly Shirt - Festival en Koningsdag Look | Kingsday 1967](https://kingsday1967.com/products/butterfly-shirt): Deze Butterfly oranje shirt is vrolijk, kleurrijk en gemaakt van premium katoen. Perfect voor een speelse Koningsdag vol plezier. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:47Z
+  Updated: 2026-12-26T21:51:38Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4f4e8fa9d3667a257ea0b65884908eb4ae41d449.png?v=1743003118
-  - [Zwart / XS](https://kingsday1967.com/products/butterfly-shirt?variant=50501754028373)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/dad15806fff78c4defba1274057ab51a389aa6f6.png?v=1798143378
+  - [Black / XS](https://kingsday1967.com/products/butterfly-shirt?variant=50501754028373)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4f4e8fa9d3667a257ea0b65884908eb4ae41d449.png?v=1743003118
-    Price: € 34,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/butterfly-shirt?variant=50501754061141)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0005e4273d25343d9fff80f23a685fee4503775f.png?v=1798143374
+    Price: € 35,95 EUR
+  - [Black / S](https://kingsday1967.com/products/butterfly-shirt?variant=50501754061141)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4f4e8fa9d3667a257ea0b65884908eb4ae41d449.png?v=1743003118
-    Price: € 34,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/butterfly-shirt?variant=50501754093909)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0005e4273d25343d9fff80f23a685fee4503775f.png?v=1798143374
+    Price: € 35,95 EUR
+  - [Black / M](https://kingsday1967.com/products/butterfly-shirt?variant=50501754093909)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4f4e8fa9d3667a257ea0b65884908eb4ae41d449.png?v=1743003118
-    Price: € 34,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/butterfly-shirt?variant=50501754126677)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0005e4273d25343d9fff80f23a685fee4503775f.png?v=1798143374
+    Price: € 35,95 EUR
+  - [Black / L](https://kingsday1967.com/products/butterfly-shirt?variant=50501754126677)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4f4e8fa9d3667a257ea0b65884908eb4ae41d449.png?v=1743003118
-    Price: € 34,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754159445)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0005e4273d25343d9fff80f23a685fee4503775f.png?v=1798143374
+    Price: € 35,95 EUR
+  - [Black / XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754159445)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4f4e8fa9d3667a257ea0b65884908eb4ae41d449.png?v=1743003118
-    Price: € 34,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754192213)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0005e4273d25343d9fff80f23a685fee4503775f.png?v=1798143374
+    Price: € 35,95 EUR
+  - [Black / 2XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754192213)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4f4e8fa9d3667a257ea0b65884908eb4ae41d449.png?v=1743003118
-    Price: € 34,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754224981)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0005e4273d25343d9fff80f23a685fee4503775f.png?v=1798143374
+    Price: € 35,95 EUR
+  - [Black / 3XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754224981)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4f4e8fa9d3667a257ea0b65884908eb4ae41d449.png?v=1743003118
-    Price: € 34,95 EUR
-  - [Wit / XS](https://kingsday1967.com/products/butterfly-shirt?variant=50501754257749)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0005e4273d25343d9fff80f23a685fee4503775f.png?v=1798143374
+    Price: € 35,95 EUR
+  - [White / XS](https://kingsday1967.com/products/butterfly-shirt?variant=50501754257749)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70df9b5721c5b4b9f12d714d1de78ce250173e38.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/butterfly-shirt?variant=50501754290517)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/dad15806fff78c4defba1274057ab51a389aa6f6.png?v=1798143378
+    Price: € 35,95 EUR
+  - [White / S](https://kingsday1967.com/products/butterfly-shirt?variant=50501754290517)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70df9b5721c5b4b9f12d714d1de78ce250173e38.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/butterfly-shirt?variant=50501754323285)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/dad15806fff78c4defba1274057ab51a389aa6f6.png?v=1798143378
+    Price: € 35,95 EUR
+  - [White / M](https://kingsday1967.com/products/butterfly-shirt?variant=50501754323285)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70df9b5721c5b4b9f12d714d1de78ce250173e38.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/butterfly-shirt?variant=50501754356053)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/dad15806fff78c4defba1274057ab51a389aa6f6.png?v=1798143378
+    Price: € 35,95 EUR
+  - [White / L](https://kingsday1967.com/products/butterfly-shirt?variant=50501754356053)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70df9b5721c5b4b9f12d714d1de78ce250173e38.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754388821)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/dad15806fff78c4defba1274057ab51a389aa6f6.png?v=1798143378
+    Price: € 35,95 EUR
+  - [White / XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754388821)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70df9b5721c5b4b9f12d714d1de78ce250173e38.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754421589)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/dad15806fff78c4defba1274057ab51a389aa6f6.png?v=1798143378
+    Price: € 35,95 EUR
+  - [White / 2XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754421589)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70df9b5721c5b4b9f12d714d1de78ce250173e38.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754454357)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/dad15806fff78c4defba1274057ab51a389aa6f6.png?v=1798143378
+    Price: € 35,95 EUR
+  - [White / 3XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754454357)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/70df9b5721c5b4b9f12d714d1de78ce250173e38.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/butterfly-shirt?variant=50501754487125)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/dad15806fff78c4defba1274057ab51a389aa6f6.png?v=1798143378
+    Price: € 35,95 EUR
+  - [Bright Orange / XS](https://kingsday1967.com/products/butterfly-shirt?variant=50501754487125)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/455033a03389030dd1651358b6a9cbf04a72d646.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/butterfly-shirt?variant=50501754519893)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/379fb0ec283416d0ed5173c21506c9bc4e4f25ce.png?v=1798143383
+    Price: € 35,95 EUR
+  - [Bright Orange / S](https://kingsday1967.com/products/butterfly-shirt?variant=50501754519893)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/455033a03389030dd1651358b6a9cbf04a72d646.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/butterfly-shirt?variant=50501754552661)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/379fb0ec283416d0ed5173c21506c9bc4e4f25ce.png?v=1798143383
+    Price: € 35,95 EUR
+  - [Bright Orange / M](https://kingsday1967.com/products/butterfly-shirt?variant=50501754552661)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/455033a03389030dd1651358b6a9cbf04a72d646.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/butterfly-shirt?variant=50501754585429)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/379fb0ec283416d0ed5173c21506c9bc4e4f25ce.png?v=1798143383
+    Price: € 35,95 EUR
+  - [Bright Orange / L](https://kingsday1967.com/products/butterfly-shirt?variant=50501754585429)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/455033a03389030dd1651358b6a9cbf04a72d646.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754618197)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/379fb0ec283416d0ed5173c21506c9bc4e4f25ce.png?v=1798143383
+    Price: € 35,95 EUR
+  - [Bright Orange / XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754618197)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/455033a03389030dd1651358b6a9cbf04a72d646.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754650965)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/379fb0ec283416d0ed5173c21506c9bc4e4f25ce.png?v=1798143383
+    Price: € 35,95 EUR
+  - [Bright Orange / 2XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754650965)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/455033a03389030dd1651358b6a9cbf04a72d646.png?v=1773696392
-    Price: € 34,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754683733)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/379fb0ec283416d0ed5173c21506c9bc4e4f25ce.png?v=1798143383
+    Price: € 35,95 EUR
+  - [Bright Orange / 3XL](https://kingsday1967.com/products/butterfly-shirt?variant=50501754683733)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/455033a03389030dd1651358b6a9cbf04a72d646.png?v=1773696392
-    Price: € 34,95 EUR
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/379fb0ec283416d0ed5173c21506c9bc4e4f25ce.png?v=1798143383
+    Price: € 35,95 EUR
 - [Ariane Koningsdag Zonnebril - Licht & Stijlvol | Kingsday 1967](https://kingsday1967.com/products/ariane-zonnebril-1): De Ariane Zonnebril van Kingsday 1967. Stijlvol accessoire voor Koningsdag. Nu met korting.
   Updated: 2026-12-17T00:05:48Z
   Vendor: Kingsday 1967
@@ -1918,613 +1918,613 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
   Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/Ariane_zonnebril.png?v=1741865171
   Price: € 17,95 EUR
 - [Amalia  Koningsdag Zonnebril - Licht & Stijlvol | Kingsday 1967](https://kingsday1967.com/products/amalia-zonnebril): Ben jij al klaar om deze Koningsdag nog beter te maken met de Amalia zonnebril? Een unieke en tijdloze zonnebril met oranje glazen. Nu met korting.
-  Updated: 2026-12-17T00:05:49Z
+  Updated: 2026-12-23T23:47:55Z
   Vendor: Kingsday 1967
   Product Type: Brillen
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/Amalia_zonnebril_zijkant.png?v=1774975859
   Price: € 19,95 EUR
 - [King of Hearts T-Shirt - Koningsdag Shirt | Kingsday 1967](https://kingsday1967.com/products/king-of-hearts-shirt): King of Hearts T-Shirt - uniek Koningsdag design met speelkaart-king in oranje gradient. Premium shirt. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:49Z
+  Updated: 2026-12-26T21:51:41Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d11b6eb1a5698ec8bc00f8efd8b0b62bc7aa7e9f.png?v=1774087301
-  - [Wit / XS](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176059733)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/baad0bf4df88336e48e6d3046198f19791230763.png?v=1798144779
+  - [Black / XS](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175830357)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d11b6eb1a5698ec8bc00f8efd8b0b62bc7aa7e9f.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7108a13e8820650f036c050d8d3095a4a2668b0e.png?v=1798144775
     Price: € 34,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176092501)
+  - [Black / S](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175863125)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d11b6eb1a5698ec8bc00f8efd8b0b62bc7aa7e9f.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7108a13e8820650f036c050d8d3095a4a2668b0e.png?v=1798144775
     Price: € 34,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176125269)
+  - [Black / M](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175895893)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d11b6eb1a5698ec8bc00f8efd8b0b62bc7aa7e9f.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7108a13e8820650f036c050d8d3095a4a2668b0e.png?v=1798144775
     Price: € 34,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176158037)
+  - [Black / L](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175928661)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d11b6eb1a5698ec8bc00f8efd8b0b62bc7aa7e9f.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7108a13e8820650f036c050d8d3095a4a2668b0e.png?v=1798144775
     Price: € 34,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176190805)
+  - [Black / XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175961429)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d11b6eb1a5698ec8bc00f8efd8b0b62bc7aa7e9f.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7108a13e8820650f036c050d8d3095a4a2668b0e.png?v=1798144775
     Price: € 34,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176223573)
+  - [Black / 2XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175994197)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d11b6eb1a5698ec8bc00f8efd8b0b62bc7aa7e9f.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7108a13e8820650f036c050d8d3095a4a2668b0e.png?v=1798144775
     Price: € 34,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176256341)
+  - [Black / 3XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176026965)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d11b6eb1a5698ec8bc00f8efd8b0b62bc7aa7e9f.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/7108a13e8820650f036c050d8d3095a4a2668b0e.png?v=1798144775
     Price: € 34,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176289109)
+  - [White / XS](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176059733)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe6089f987d7d713415138e11b919c47745f73dd.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/baad0bf4df88336e48e6d3046198f19791230763.png?v=1798144779
     Price: € 34,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176321877)
+  - [White / S](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176092501)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe6089f987d7d713415138e11b919c47745f73dd.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/baad0bf4df88336e48e6d3046198f19791230763.png?v=1798144779
     Price: € 34,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176354645)
+  - [White / M](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176125269)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe6089f987d7d713415138e11b919c47745f73dd.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/baad0bf4df88336e48e6d3046198f19791230763.png?v=1798144779
     Price: € 34,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176387413)
+  - [White / L](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176158037)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe6089f987d7d713415138e11b919c47745f73dd.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/baad0bf4df88336e48e6d3046198f19791230763.png?v=1798144779
     Price: € 34,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176420181)
+  - [White / XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176190805)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe6089f987d7d713415138e11b919c47745f73dd.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/baad0bf4df88336e48e6d3046198f19791230763.png?v=1798144779
     Price: € 34,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176452949)
+  - [White / 2XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176223573)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe6089f987d7d713415138e11b919c47745f73dd.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/baad0bf4df88336e48e6d3046198f19791230763.png?v=1798144779
     Price: € 34,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176485717)
+  - [White / 3XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176256341)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe6089f987d7d713415138e11b919c47745f73dd.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/baad0bf4df88336e48e6d3046198f19791230763.png?v=1798144779
     Price: € 34,95 EUR
-  - [Zwart / XS](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175830357)
+  - [Bright Orange / XS](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176289109)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f8d0e56f8528b8423e6d3b92b71f6e410a9deabf.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d883a775c78795fb8df181cf373de7d0ac8c4255.png?v=1798144784
     Price: € 34,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175863125)
+  - [Bright Orange / S](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176321877)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f8d0e56f8528b8423e6d3b92b71f6e410a9deabf.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d883a775c78795fb8df181cf373de7d0ac8c4255.png?v=1798144784
     Price: € 34,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175895893)
+  - [Bright Orange / M](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176354645)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f8d0e56f8528b8423e6d3b92b71f6e410a9deabf.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d883a775c78795fb8df181cf373de7d0ac8c4255.png?v=1798144784
     Price: € 34,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175928661)
+  - [Bright Orange / L](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176387413)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f8d0e56f8528b8423e6d3b92b71f6e410a9deabf.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d883a775c78795fb8df181cf373de7d0ac8c4255.png?v=1798144784
     Price: € 34,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175961429)
+  - [Bright Orange / XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176420181)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f8d0e56f8528b8423e6d3b92b71f6e410a9deabf.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d883a775c78795fb8df181cf373de7d0ac8c4255.png?v=1798144784
     Price: € 34,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518175994197)
+  - [Bright Orange / 2XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176452949)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f8d0e56f8528b8423e6d3b92b71f6e410a9deabf.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d883a775c78795fb8df181cf373de7d0ac8c4255.png?v=1798144784
     Price: € 34,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176026965)
+  - [Bright Orange / 3XL](https://kingsday1967.com/products/king-of-hearts-shirt?variant=53518176485717)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f8d0e56f8528b8423e6d3b92b71f6e410a9deabf.png?v=1774087301
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d883a775c78795fb8df181cf373de7d0ac8c4255.png?v=1798144784
     Price: € 34,95 EUR
 - [Toeter des Vaderlands - Grappig Koningsdag Shirt | Kingsday 1967](https://kingsday1967.com/products/toeter-des-vaderlands-shirt): De Toeter des Vaderlands - het grappigste Koningsdag shirt van 2027. Koninklijk design met humor. Drie kleuren. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:50Z
+  Updated: 2026-12-26T21:51:43Z
   Vendor: Kingsday 1967
   Product Type: T-Shirt
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c2ace325dba7da71f7a74a338ac07c198b454638.png?v=1775201701
-  - [Wit / XS](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177206613)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0403554bec338ed807f3b73380d4c8e947cde13d.png?v=1798150956
+  - [Black / XS](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518176977237)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c2ace325dba7da71f7a74a338ac07c198b454638.png?v=1775201701
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/797d24ade1f66c260c609215f3443b3a98f9bd7f.png?v=1798150951
     Price: € 34,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177239381)
+  - [Black / S](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177010005)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c2ace325dba7da71f7a74a338ac07c198b454638.png?v=1775201701
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/797d24ade1f66c260c609215f3443b3a98f9bd7f.png?v=1798150951
     Price: € 34,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177272149)
+  - [Black / M](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177042773)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c2ace325dba7da71f7a74a338ac07c198b454638.png?v=1775201701
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/797d24ade1f66c260c609215f3443b3a98f9bd7f.png?v=1798150951
     Price: € 34,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177304917)
+  - [Black / L](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177075541)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c2ace325dba7da71f7a74a338ac07c198b454638.png?v=1775201701
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/797d24ade1f66c260c609215f3443b3a98f9bd7f.png?v=1798150951
     Price: € 34,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177337685)
+  - [Black / XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177108309)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c2ace325dba7da71f7a74a338ac07c198b454638.png?v=1775201701
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/797d24ade1f66c260c609215f3443b3a98f9bd7f.png?v=1798150951
     Price: € 34,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177370453)
+  - [Black / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177141077)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c2ace325dba7da71f7a74a338ac07c198b454638.png?v=1775201701
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/797d24ade1f66c260c609215f3443b3a98f9bd7f.png?v=1798150951
     Price: € 34,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177403221)
+  - [Black / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177173845)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c2ace325dba7da71f7a74a338ac07c198b454638.png?v=1775201701
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/797d24ade1f66c260c609215f3443b3a98f9bd7f.png?v=1798150951
     Price: € 34,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177435989)
+  - [White / XS](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177206613)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/69e450091885c6ee123cb150fd108919f51fdad7.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0403554bec338ed807f3b73380d4c8e947cde13d.png?v=1798150956
     Price: € 34,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177468757)
+  - [White / S](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177239381)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/69e450091885c6ee123cb150fd108919f51fdad7.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0403554bec338ed807f3b73380d4c8e947cde13d.png?v=1798150956
     Price: € 34,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177501525)
+  - [White / M](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177272149)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/69e450091885c6ee123cb150fd108919f51fdad7.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0403554bec338ed807f3b73380d4c8e947cde13d.png?v=1798150956
     Price: € 34,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177534293)
+  - [White / L](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177304917)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/69e450091885c6ee123cb150fd108919f51fdad7.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0403554bec338ed807f3b73380d4c8e947cde13d.png?v=1798150956
     Price: € 34,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177567061)
+  - [White / XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177337685)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/69e450091885c6ee123cb150fd108919f51fdad7.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0403554bec338ed807f3b73380d4c8e947cde13d.png?v=1798150956
     Price: € 34,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177599829)
+  - [White / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177370453)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/69e450091885c6ee123cb150fd108919f51fdad7.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0403554bec338ed807f3b73380d4c8e947cde13d.png?v=1798150956
     Price: € 34,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177632597)
+  - [White / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177403221)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/69e450091885c6ee123cb150fd108919f51fdad7.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/0403554bec338ed807f3b73380d4c8e947cde13d.png?v=1798150956
     Price: € 34,95 EUR
-  - [Zwart / XS](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518176977237)
+  - [Bright Orange / XS](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177435989)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2edea338302313cc50abc2719ee877385be6a0e8.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/05cbc5c8f09d03b8bdbac7dcaf7074061cb62a5f.png?v=1798150961
     Price: € 34,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177010005)
+  - [Bright Orange / S](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177468757)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2edea338302313cc50abc2719ee877385be6a0e8.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/05cbc5c8f09d03b8bdbac7dcaf7074061cb62a5f.png?v=1798150961
     Price: € 34,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177042773)
+  - [Bright Orange / M](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177501525)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2edea338302313cc50abc2719ee877385be6a0e8.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/05cbc5c8f09d03b8bdbac7dcaf7074061cb62a5f.png?v=1798150961
     Price: € 34,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177075541)
+  - [Bright Orange / L](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177534293)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2edea338302313cc50abc2719ee877385be6a0e8.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/05cbc5c8f09d03b8bdbac7dcaf7074061cb62a5f.png?v=1798150961
     Price: € 34,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177108309)
+  - [Bright Orange / XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177567061)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2edea338302313cc50abc2719ee877385be6a0e8.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/05cbc5c8f09d03b8bdbac7dcaf7074061cb62a5f.png?v=1798150961
     Price: € 34,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177141077)
+  - [Bright Orange / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177599829)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2edea338302313cc50abc2719ee877385be6a0e8.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/05cbc5c8f09d03b8bdbac7dcaf7074061cb62a5f.png?v=1798150961
     Price: € 34,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177173845)
+  - [Bright Orange / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-shirt?variant=53518177632597)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2edea338302313cc50abc2719ee877385be6a0e8.png?v=1774087371
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/05cbc5c8f09d03b8bdbac7dcaf7074061cb62a5f.png?v=1798150961
     Price: € 34,95 EUR
 - [Toeter des Vaderlands Koningsdag Trui | Kingsday 1967](https://kingsday1967.com/products/toeter-des-vaderlands-sweater): De Toeter des Vaderlands - de grappigste Koningsdag sweater van 2027. Koninklijk design met humor. Oranje. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:50Z
+  Updated: 2026-12-26T21:51:43Z
   Vendor: Kingsday 1967
   Product Type: Sweater
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174944155.png?v=1774175009
-  - [Wit / XS](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177730901)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/72b80737be252276478ae8be739dcbc1636657b5.png?v=1798150977
+  - [White / XS](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177730901)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174944155.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177763669)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/72b80737be252276478ae8be739dcbc1636657b5.png?v=1798150977
+    Price: € 44,95 EUR
+  - [White / S](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177763669)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174944155.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177796437)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/72b80737be252276478ae8be739dcbc1636657b5.png?v=1798150977
+    Price: € 44,95 EUR
+  - [White / M](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177796437)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174944155.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177829205)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/72b80737be252276478ae8be739dcbc1636657b5.png?v=1798150977
+    Price: € 44,95 EUR
+  - [White / L](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177829205)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174944155.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177861973)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/72b80737be252276478ae8be739dcbc1636657b5.png?v=1798150977
+    Price: € 44,95 EUR
+  - [White / XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177861973)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174944155.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177894741)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/72b80737be252276478ae8be739dcbc1636657b5.png?v=1798150977
+    Price: € 44,95 EUR
+  - [White / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177894741)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174944155.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177927509)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/72b80737be252276478ae8be739dcbc1636657b5.png?v=1798150977
+    Price: € 44,95 EUR
+  - [White / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177927509)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174944155.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178189653)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/72b80737be252276478ae8be739dcbc1636657b5.png?v=1798150977
+    Price: € 44,95 EUR
+  - [Black / XS](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177960277)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/bb0ed15664c9f2289ddabd2396073e47c1ccd861.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178222421)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/59e88b17b00bd6c4739a69d2ebd4cacabe51b909.png?v=1798150981
+    Price: € 44,95 EUR
+  - [Black / S](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177993045)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/bb0ed15664c9f2289ddabd2396073e47c1ccd861.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178255189)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/59e88b17b00bd6c4739a69d2ebd4cacabe51b909.png?v=1798150981
+    Price: € 44,95 EUR
+  - [Black / M](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178025813)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/bb0ed15664c9f2289ddabd2396073e47c1ccd861.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178287957)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/59e88b17b00bd6c4739a69d2ebd4cacabe51b909.png?v=1798150981
+    Price: € 44,95 EUR
+  - [Black / L](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178058581)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/bb0ed15664c9f2289ddabd2396073e47c1ccd861.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178320725)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/59e88b17b00bd6c4739a69d2ebd4cacabe51b909.png?v=1798150981
+    Price: € 44,95 EUR
+  - [Black / XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178091349)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/bb0ed15664c9f2289ddabd2396073e47c1ccd861.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178353493)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/59e88b17b00bd6c4739a69d2ebd4cacabe51b909.png?v=1798150981
+    Price: € 44,95 EUR
+  - [Black / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178124117)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/bb0ed15664c9f2289ddabd2396073e47c1ccd861.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178386261)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/59e88b17b00bd6c4739a69d2ebd4cacabe51b909.png?v=1798150981
+    Price: € 44,95 EUR
+  - [Black / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178156885)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/bb0ed15664c9f2289ddabd2396073e47c1ccd861.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Zwart / XS](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177960277)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/59e88b17b00bd6c4739a69d2ebd4cacabe51b909.png?v=1798150981
+    Price: € 44,95 EUR
+  - [Orange / XS](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178189653)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b7d43ff323c0101e69bcf334d4fafd82914cdf4f.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518177993045)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/097b8d9b9c907a17b0a85ec9a086d4fa785ed308.png?v=1798150986
+    Price: € 44,95 EUR
+  - [Orange / S](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178222421)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b7d43ff323c0101e69bcf334d4fafd82914cdf4f.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178025813)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/097b8d9b9c907a17b0a85ec9a086d4fa785ed308.png?v=1798150986
+    Price: € 44,95 EUR
+  - [Orange / M](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178255189)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b7d43ff323c0101e69bcf334d4fafd82914cdf4f.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178058581)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/097b8d9b9c907a17b0a85ec9a086d4fa785ed308.png?v=1798150986
+    Price: € 44,95 EUR
+  - [Orange / L](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178287957)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b7d43ff323c0101e69bcf334d4fafd82914cdf4f.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178091349)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/097b8d9b9c907a17b0a85ec9a086d4fa785ed308.png?v=1798150986
+    Price: € 44,95 EUR
+  - [Orange / XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178320725)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b7d43ff323c0101e69bcf334d4fafd82914cdf4f.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178124117)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/097b8d9b9c907a17b0a85ec9a086d4fa785ed308.png?v=1798150986
+    Price: € 44,95 EUR
+  - [Orange / 2XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178353493)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b7d43ff323c0101e69bcf334d4fafd82914cdf4f.png?v=1774175009
-    Price: € 49,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178156885)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/097b8d9b9c907a17b0a85ec9a086d4fa785ed308.png?v=1798150986
+    Price: € 44,95 EUR
+  - [Orange / 3XL](https://kingsday1967.com/products/toeter-des-vaderlands-sweater?variant=53518178386261)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b7d43ff323c0101e69bcf334d4fafd82914cdf4f.png?v=1774175009
-    Price: € 49,95 EUR
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/097b8d9b9c907a17b0a85ec9a086d4fa785ed308.png?v=1798150986
+    Price: € 44,95 EUR
 - [King of Hearts Koningsdag Trui - Sweater | Kingsday 1967](https://kingsday1967.com/products/king-of-hearts-sweater): De King of Hearts Sweater - uniek Koningsdag design met speelkaart-king in oranje gradient. Premium sweater. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:51Z
+  Updated: 2026-12-26T21:51:41Z
   Vendor: Kingsday 1967
   Product Type: Sweater
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6e973be9fe7a9c79134d4df61173eaa82cf8ca06.png?v=1774096953
-  - [Wit / XS](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178615637)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/13684a572b888e203eb9983c232eb5cce0c3b1a3.png?v=1798144797
+  - [White / XS](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178615637)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6e973be9fe7a9c79134d4df61173eaa82cf8ca06.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178648405)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/13684a572b888e203eb9983c232eb5cce0c3b1a3.png?v=1798144797
+    Price: € 44,95 EUR
+  - [White / S](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178648405)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6e973be9fe7a9c79134d4df61173eaa82cf8ca06.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178681173)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/13684a572b888e203eb9983c232eb5cce0c3b1a3.png?v=1798144797
+    Price: € 44,95 EUR
+  - [White / M](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178681173)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6e973be9fe7a9c79134d4df61173eaa82cf8ca06.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178713941)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/13684a572b888e203eb9983c232eb5cce0c3b1a3.png?v=1798144797
+    Price: € 44,95 EUR
+  - [White / L](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178713941)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6e973be9fe7a9c79134d4df61173eaa82cf8ca06.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178746709)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/13684a572b888e203eb9983c232eb5cce0c3b1a3.png?v=1798144797
+    Price: € 44,95 EUR
+  - [White / XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178746709)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6e973be9fe7a9c79134d4df61173eaa82cf8ca06.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178779477)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/13684a572b888e203eb9983c232eb5cce0c3b1a3.png?v=1798144797
+    Price: € 44,95 EUR
+  - [White / 2XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178779477)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6e973be9fe7a9c79134d4df61173eaa82cf8ca06.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178812245)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/13684a572b888e203eb9983c232eb5cce0c3b1a3.png?v=1798144797
+    Price: € 44,95 EUR
+  - [White / 3XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178812245)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6e973be9fe7a9c79134d4df61173eaa82cf8ca06.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179074389)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/13684a572b888e203eb9983c232eb5cce0c3b1a3.png?v=1798144797
+    Price: € 44,95 EUR
+  - [Black / XS](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178845013)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2b6c2b99a860e35f4b699ecff438cda8e7c61a44.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179107157)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b0570860c4cba8a2e23447426229aa12e3adf94c.png?v=1798144802
+    Price: € 44,95 EUR
+  - [Black / S](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178877781)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2b6c2b99a860e35f4b699ecff438cda8e7c61a44.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179139925)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b0570860c4cba8a2e23447426229aa12e3adf94c.png?v=1798144802
+    Price: € 44,95 EUR
+  - [Black / M](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178910549)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2b6c2b99a860e35f4b699ecff438cda8e7c61a44.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179172693)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b0570860c4cba8a2e23447426229aa12e3adf94c.png?v=1798144802
+    Price: € 44,95 EUR
+  - [Black / L](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178943317)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2b6c2b99a860e35f4b699ecff438cda8e7c61a44.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179205461)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b0570860c4cba8a2e23447426229aa12e3adf94c.png?v=1798144802
+    Price: € 44,95 EUR
+  - [Black / XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178976085)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2b6c2b99a860e35f4b699ecff438cda8e7c61a44.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179238229)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b0570860c4cba8a2e23447426229aa12e3adf94c.png?v=1798144802
+    Price: € 44,95 EUR
+  - [Black / 2XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179008853)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2b6c2b99a860e35f4b699ecff438cda8e7c61a44.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179270997)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b0570860c4cba8a2e23447426229aa12e3adf94c.png?v=1798144802
+    Price: € 44,95 EUR
+  - [Black / 3XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179041621)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2b6c2b99a860e35f4b699ecff438cda8e7c61a44.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Zwart / XS](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178845013)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/b0570860c4cba8a2e23447426229aa12e3adf94c.png?v=1798144802
+    Price: € 44,95 EUR
+  - [Orange / XS](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179074389)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/00f21cd0d6a066851d3cbea6527c5eae3d6d9c9a.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178877781)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe604a6bc800f2fdba48c8863ad21d77498ad98d.png?v=1798144807
+    Price: € 44,95 EUR
+  - [Orange / S](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179107157)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/00f21cd0d6a066851d3cbea6527c5eae3d6d9c9a.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178910549)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe604a6bc800f2fdba48c8863ad21d77498ad98d.png?v=1798144807
+    Price: € 44,95 EUR
+  - [Orange / M](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179139925)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/00f21cd0d6a066851d3cbea6527c5eae3d6d9c9a.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178943317)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe604a6bc800f2fdba48c8863ad21d77498ad98d.png?v=1798144807
+    Price: € 44,95 EUR
+  - [Orange / L](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179172693)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/00f21cd0d6a066851d3cbea6527c5eae3d6d9c9a.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518178976085)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe604a6bc800f2fdba48c8863ad21d77498ad98d.png?v=1798144807
+    Price: € 44,95 EUR
+  - [Orange / XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179205461)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/00f21cd0d6a066851d3cbea6527c5eae3d6d9c9a.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179008853)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe604a6bc800f2fdba48c8863ad21d77498ad98d.png?v=1798144807
+    Price: € 44,95 EUR
+  - [Orange / 2XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179238229)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/00f21cd0d6a066851d3cbea6527c5eae3d6d9c9a.png?v=1774096953
-    Price: € 49,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179041621)
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe604a6bc800f2fdba48c8863ad21d77498ad98d.png?v=1798144807
+    Price: € 44,95 EUR
+  - [Orange / 3XL](https://kingsday1967.com/products/king-of-hearts-sweater?variant=53518179270997)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/00f21cd0d6a066851d3cbea6527c5eae3d6d9c9a.png?v=1774096953
-    Price: € 49,95 EUR
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/fe604a6bc800f2fdba48c8863ad21d77498ad98d.png?v=1798144807
+    Price: € 44,95 EUR
 - [Prins Pils Koningsdag Trui - Oranje Sweater | Kingsday 1967](https://kingsday1967.com/products/prins-pils-sweater): De Prins Pils Sweater - het iconische bier-plus-royalty design als premium sweater. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending, op tijd voor 27 april.
-  Updated: 2026-12-17T00:05:51Z
+  Updated: 2026-12-26T21:51:44Z
   Vendor: Kingsday 1967
   Product Type: Sweater
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c359d2d54e54d2e4b1ef21dcb4e67fc932f64964.png?v=1774174894
-  - [Oranje / XS](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181597525)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/48ce29013f01bd8568baf26543864c3d45bb3ee0.png?v=1798151028
+  - [White / XS](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181138773)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c359d2d54e54d2e4b1ef21dcb4e67fc932f64964.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/48ce29013f01bd8568baf26543864c3d45bb3ee0.png?v=1798151028
     Price: € 49,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181630293)
+  - [White / S](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181171541)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c359d2d54e54d2e4b1ef21dcb4e67fc932f64964.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/48ce29013f01bd8568baf26543864c3d45bb3ee0.png?v=1798151028
     Price: € 49,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181663061)
+  - [White / M](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181204309)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c359d2d54e54d2e4b1ef21dcb4e67fc932f64964.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/48ce29013f01bd8568baf26543864c3d45bb3ee0.png?v=1798151028
     Price: € 49,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181695829)
+  - [White / L](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181237077)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c359d2d54e54d2e4b1ef21dcb4e67fc932f64964.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/48ce29013f01bd8568baf26543864c3d45bb3ee0.png?v=1798151028
     Price: € 49,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181728597)
+  - [White / XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181269845)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c359d2d54e54d2e4b1ef21dcb4e67fc932f64964.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/48ce29013f01bd8568baf26543864c3d45bb3ee0.png?v=1798151028
     Price: € 49,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181761365)
+  - [White / 2XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181302613)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c359d2d54e54d2e4b1ef21dcb4e67fc932f64964.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/48ce29013f01bd8568baf26543864c3d45bb3ee0.png?v=1798151028
     Price: € 49,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181794133)
+  - [White / 3XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181335381)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/c359d2d54e54d2e4b1ef21dcb4e67fc932f64964.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/48ce29013f01bd8568baf26543864c3d45bb3ee0.png?v=1798151028
     Price: € 49,95 EUR
-  - [Wit / XS](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181138773)
+  - [Black / XS](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181368149)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174819931.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2358bea66173c6620ef065bf77c7ffe7710c11fe.png?v=1798151033
     Price: € 49,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181171541)
+  - [Black / S](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181400917)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174819931.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2358bea66173c6620ef065bf77c7ffe7710c11fe.png?v=1798151033
     Price: € 49,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181204309)
+  - [Black / M](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181433685)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174819931.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2358bea66173c6620ef065bf77c7ffe7710c11fe.png?v=1798151033
     Price: € 49,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181237077)
+  - [Black / L](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181466453)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174819931.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2358bea66173c6620ef065bf77c7ffe7710c11fe.png?v=1798151033
     Price: € 49,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181269845)
+  - [Black / XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181499221)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174819931.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2358bea66173c6620ef065bf77c7ffe7710c11fe.png?v=1798151033
     Price: € 49,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181302613)
+  - [Black / 2XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181531989)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174819931.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2358bea66173c6620ef065bf77c7ffe7710c11fe.png?v=1798151033
     Price: € 49,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181335381)
+  - [Black / 3XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181564757)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174819931.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2358bea66173c6620ef065bf77c7ffe7710c11fe.png?v=1798151033
     Price: € 49,95 EUR
-  - [Zwart / XS](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181368149)
+  - [Orange / XS](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181597525)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a40085b19647d7b494f18fc66d4f55ae34cc3518.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/de84612726d6f846ed8e377899fcc4d63fe2562b.png?v=1798151038
     Price: € 49,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181400917)
+  - [Orange / S](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181630293)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a40085b19647d7b494f18fc66d4f55ae34cc3518.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/de84612726d6f846ed8e377899fcc4d63fe2562b.png?v=1798151038
     Price: € 49,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181433685)
+  - [Orange / M](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181663061)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a40085b19647d7b494f18fc66d4f55ae34cc3518.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/de84612726d6f846ed8e377899fcc4d63fe2562b.png?v=1798151038
     Price: € 49,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181466453)
+  - [Orange / L](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181695829)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a40085b19647d7b494f18fc66d4f55ae34cc3518.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/de84612726d6f846ed8e377899fcc4d63fe2562b.png?v=1798151038
     Price: € 49,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181499221)
+  - [Orange / XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181728597)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a40085b19647d7b494f18fc66d4f55ae34cc3518.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/de84612726d6f846ed8e377899fcc4d63fe2562b.png?v=1798151038
     Price: € 49,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181531989)
+  - [Orange / 2XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181761365)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a40085b19647d7b494f18fc66d4f55ae34cc3518.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/de84612726d6f846ed8e377899fcc4d63fe2562b.png?v=1798151038
     Price: € 49,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181564757)
+  - [Orange / 3XL](https://kingsday1967.com/products/prins-pils-sweater?variant=53518181794133)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/a40085b19647d7b494f18fc66d4f55ae34cc3518.png?v=1774174894
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/de84612726d6f846ed8e377899fcc4d63fe2562b.png?v=1798151038
     Price: € 49,95 EUR
 - [Prestige Koningsdag Trui - Vintage Sweater | Kingsday 1967](https://kingsday1967.com/products/prestige-sweater): De Prestige Sweater - tijdloos Koningsdag design met vintage streetwear-look. Elk jaar weer goed. Oranje, zwart of wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T00:05:52Z
+  Updated: 2026-12-26T21:51:40Z
   Vendor: Kingsday 1967
   Product Type: Sweater
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/195b-1774086957526_20b3b623-b5bc-4ef6-b491-603ce61aeff3.png?v=1774950268
-  - [Wit / XS](https://kingsday1967.com/products/prestige-sweater?variant=53518181925205)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/31cbb1f41916439a6317e14f301efe95e43dd964.png?v=1798143735
+  - [White / XS](https://kingsday1967.com/products/prestige-sweater?variant=53518181925205)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/195b-1774086957526_20b3b623-b5bc-4ef6-b491-603ce61aeff3.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/31cbb1f41916439a6317e14f301efe95e43dd964.png?v=1798143735
     Price: € 49,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/prestige-sweater?variant=53518181957973)
+  - [White / S](https://kingsday1967.com/products/prestige-sweater?variant=53518181957973)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/195b-1774086957526_20b3b623-b5bc-4ef6-b491-603ce61aeff3.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/31cbb1f41916439a6317e14f301efe95e43dd964.png?v=1798143735
     Price: € 49,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/prestige-sweater?variant=53518181990741)
+  - [White / M](https://kingsday1967.com/products/prestige-sweater?variant=53518181990741)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/195b-1774086957526_20b3b623-b5bc-4ef6-b491-603ce61aeff3.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/31cbb1f41916439a6317e14f301efe95e43dd964.png?v=1798143735
     Price: € 49,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/prestige-sweater?variant=53518182023509)
+  - [White / L](https://kingsday1967.com/products/prestige-sweater?variant=53518182023509)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/195b-1774086957526_20b3b623-b5bc-4ef6-b491-603ce61aeff3.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/31cbb1f41916439a6317e14f301efe95e43dd964.png?v=1798143735
     Price: € 49,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182056277)
+  - [White / XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182056277)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/195b-1774086957526_20b3b623-b5bc-4ef6-b491-603ce61aeff3.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/31cbb1f41916439a6317e14f301efe95e43dd964.png?v=1798143735
     Price: € 49,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182089045)
+  - [White / 2XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182089045)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/195b-1774086957526_20b3b623-b5bc-4ef6-b491-603ce61aeff3.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/31cbb1f41916439a6317e14f301efe95e43dd964.png?v=1798143735
     Price: € 49,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182121813)
+  - [White / 3XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182121813)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/195b-1774086957526_20b3b623-b5bc-4ef6-b491-603ce61aeff3.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/31cbb1f41916439a6317e14f301efe95e43dd964.png?v=1798143735
     Price: € 49,95 EUR
-  - [Zwart / XS](https://kingsday1967.com/products/prestige-sweater?variant=53518182154581)
+  - [Black / XS](https://kingsday1967.com/products/prestige-sweater?variant=53518182154581)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/230ce3097f1d5cdd583dce42de8465e637093083.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b832817b690381263c89215485fa634e88adee0.png?v=1798143740
     Price: € 49,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/prestige-sweater?variant=53518182187349)
+  - [Black / S](https://kingsday1967.com/products/prestige-sweater?variant=53518182187349)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/230ce3097f1d5cdd583dce42de8465e637093083.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b832817b690381263c89215485fa634e88adee0.png?v=1798143740
     Price: € 49,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/prestige-sweater?variant=53518182220117)
+  - [Black / M](https://kingsday1967.com/products/prestige-sweater?variant=53518182220117)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/230ce3097f1d5cdd583dce42de8465e637093083.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b832817b690381263c89215485fa634e88adee0.png?v=1798143740
     Price: € 49,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/prestige-sweater?variant=53518182252885)
+  - [Black / L](https://kingsday1967.com/products/prestige-sweater?variant=53518182252885)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/230ce3097f1d5cdd583dce42de8465e637093083.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b832817b690381263c89215485fa634e88adee0.png?v=1798143740
     Price: € 49,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182285653)
+  - [Black / XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182285653)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/230ce3097f1d5cdd583dce42de8465e637093083.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b832817b690381263c89215485fa634e88adee0.png?v=1798143740
     Price: € 49,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182318421)
+  - [Black / 2XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182318421)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/230ce3097f1d5cdd583dce42de8465e637093083.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b832817b690381263c89215485fa634e88adee0.png?v=1798143740
     Price: € 49,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182351189)
+  - [Black / 3XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182351189)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/230ce3097f1d5cdd583dce42de8465e637093083.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/9b832817b690381263c89215485fa634e88adee0.png?v=1798143740
     Price: € 49,95 EUR
-  - [Oranje / XS](https://kingsday1967.com/products/prestige-sweater?variant=53518182383957)
+  - [Orange / XS](https://kingsday1967.com/products/prestige-sweater?variant=53518182383957)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2f87cc71f650c27747c0ec4f2a7fe6a46e68d7b9.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e1b59f0697d84ada35c63f31be68b1993c70aeec.png?v=1798143745
     Price: € 49,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/prestige-sweater?variant=53518182416725)
+  - [Orange / S](https://kingsday1967.com/products/prestige-sweater?variant=53518182416725)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2f87cc71f650c27747c0ec4f2a7fe6a46e68d7b9.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e1b59f0697d84ada35c63f31be68b1993c70aeec.png?v=1798143745
     Price: € 49,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/prestige-sweater?variant=53518182449493)
+  - [Orange / M](https://kingsday1967.com/products/prestige-sweater?variant=53518182449493)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2f87cc71f650c27747c0ec4f2a7fe6a46e68d7b9.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e1b59f0697d84ada35c63f31be68b1993c70aeec.png?v=1798143745
     Price: € 49,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/prestige-sweater?variant=53518182482261)
+  - [Orange / L](https://kingsday1967.com/products/prestige-sweater?variant=53518182482261)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2f87cc71f650c27747c0ec4f2a7fe6a46e68d7b9.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e1b59f0697d84ada35c63f31be68b1993c70aeec.png?v=1798143745
     Price: € 49,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182515029)
+  - [Orange / XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182515029)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2f87cc71f650c27747c0ec4f2a7fe6a46e68d7b9.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e1b59f0697d84ada35c63f31be68b1993c70aeec.png?v=1798143745
     Price: € 49,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182547797)
+  - [Orange / 2XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182547797)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2f87cc71f650c27747c0ec4f2a7fe6a46e68d7b9.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e1b59f0697d84ada35c63f31be68b1993c70aeec.png?v=1798143745
     Price: € 49,95 EUR
-  - [Oranje / 3XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182580565)
+  - [Orange / 3XL](https://kingsday1967.com/products/prestige-sweater?variant=53518182580565)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/2f87cc71f650c27747c0ec4f2a7fe6a46e68d7b9.png?v=1774950268
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/e1b59f0697d84ada35c63f31be68b1993c70aeec.png?v=1798143745
     Price: € 49,95 EUR
 - [Lion Koningsdag Trui met Leeuw - Sweater | Kingsday 1967](https://kingsday1967.com/products/lion-sweater): De Lion Sweater met de Nederlandse leeuw. Premium Koningsdag sweater in oranje, zwart of wit. Maten XS–3XL. Gratis verzending, op tijd voor 27 april.
-  Updated: 2026-12-17T00:05:52Z
+  Updated: 2026-12-26T21:51:43Z
   Vendor: Kingsday 1967
   Product Type: Sweater
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f89aaaeaa5c6d1ad09844da02a37604824f59f26.png?v=1774174354
-  - [Zwart / XS](https://kingsday1967.com/products/lion-sweater?variant=53518183203157)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4e57e1cb8962f3540b4d108a183a05663459a8b3.png?v=1798144948
+  - [White / XS](https://kingsday1967.com/products/lion-sweater?variant=53518184677717)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f89aaaeaa5c6d1ad09844da02a37604824f59f26.png?v=1774174354
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4e57e1cb8962f3540b4d108a183a05663459a8b3.png?v=1798144948
     Price: € 49,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/lion-sweater?variant=53518183235925)
+  - [White / S](https://kingsday1967.com/products/lion-sweater?variant=53518184710485)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f89aaaeaa5c6d1ad09844da02a37604824f59f26.png?v=1774174354
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4e57e1cb8962f3540b4d108a183a05663459a8b3.png?v=1798144948
     Price: € 49,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/lion-sweater?variant=53518183268693)
+  - [White / M](https://kingsday1967.com/products/lion-sweater?variant=53518184743253)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f89aaaeaa5c6d1ad09844da02a37604824f59f26.png?v=1774174354
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4e57e1cb8962f3540b4d108a183a05663459a8b3.png?v=1798144948
     Price: € 49,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/lion-sweater?variant=53518183301461)
+  - [White / L](https://kingsday1967.com/products/lion-sweater?variant=53518184776021)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f89aaaeaa5c6d1ad09844da02a37604824f59f26.png?v=1774174354
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4e57e1cb8962f3540b4d108a183a05663459a8b3.png?v=1798144948
     Price: € 49,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/lion-sweater?variant=53518183334229)
+  - [White / XL](https://kingsday1967.com/products/lion-sweater?variant=53518184808789)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f89aaaeaa5c6d1ad09844da02a37604824f59f26.png?v=1774174354
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4e57e1cb8962f3540b4d108a183a05663459a8b3.png?v=1798144948
     Price: € 49,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/lion-sweater?variant=53518183366997)
+  - [White / 2XL](https://kingsday1967.com/products/lion-sweater?variant=53518184841557)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f89aaaeaa5c6d1ad09844da02a37604824f59f26.png?v=1774174354
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4e57e1cb8962f3540b4d108a183a05663459a8b3.png?v=1798144948
     Price: € 49,95 EUR
-  - [Zwart / 3XL](https://kingsday1967.com/products/lion-sweater?variant=53518183399765)
+  - [White / 3XL](https://kingsday1967.com/products/lion-sweater?variant=53518184874325)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/f89aaaeaa5c6d1ad09844da02a37604824f59f26.png?v=1774174354
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4e57e1cb8962f3540b4d108a183a05663459a8b3.png?v=1798144948
     Price: € 49,95 EUR
-  - [Wit / XS](https://kingsday1967.com/products/lion-sweater?variant=53518184677717)
+  - [Black / XS](https://kingsday1967.com/products/lion-sweater?variant=53518183203157)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174663067.png?v=1774174712
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3c3d3c985e708f519dcc97191a9b27376a5bbc17.png?v=1798144953
     Price: € 49,95 EUR
-  - [Wit / S](https://kingsday1967.com/products/lion-sweater?variant=53518184710485)
+  - [Black / S](https://kingsday1967.com/products/lion-sweater?variant=53518183235925)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174663067.png?v=1774174712
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3c3d3c985e708f519dcc97191a9b27376a5bbc17.png?v=1798144953
     Price: € 49,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/lion-sweater?variant=53518184743253)
+  - [Black / M](https://kingsday1967.com/products/lion-sweater?variant=53518183268693)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174663067.png?v=1774174712
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3c3d3c985e708f519dcc97191a9b27376a5bbc17.png?v=1798144953
     Price: € 49,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/lion-sweater?variant=53518184776021)
+  - [Black / L](https://kingsday1967.com/products/lion-sweater?variant=53518183301461)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174663067.png?v=1774174712
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3c3d3c985e708f519dcc97191a9b27376a5bbc17.png?v=1798144953
     Price: € 49,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/lion-sweater?variant=53518184808789)
+  - [Black / XL](https://kingsday1967.com/products/lion-sweater?variant=53518183334229)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174663067.png?v=1774174712
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3c3d3c985e708f519dcc97191a9b27376a5bbc17.png?v=1798144953
     Price: € 49,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/lion-sweater?variant=53518184841557)
+  - [Black / 2XL](https://kingsday1967.com/products/lion-sweater?variant=53518183366997)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174663067.png?v=1774174712
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3c3d3c985e708f519dcc97191a9b27376a5bbc17.png?v=1798144953
     Price: € 49,95 EUR
-  - [Wit / 3XL](https://kingsday1967.com/products/lion-sweater?variant=53518184874325)
+  - [Black / 3XL](https://kingsday1967.com/products/lion-sweater?variant=53518183399765)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/1200b-1774174663067.png?v=1774174712
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/3c3d3c985e708f519dcc97191a9b27376a5bbc17.png?v=1798144953
     Price: € 49,95 EUR
 - [Kingsday Original 1967 Koningsdag Longsleeve | Kingsday 1967](https://kingsday1967.com/products/kingsday-original-1967-longsleeve): Kingsday Original 1967 Longsleeve kopen voor Koningsdag? Dit iconische design is dé bestseller voor 27 april. Verkrijgbaar in wit, maten S t/m 2XL. Premium kwaliteit, comfortabele fit en perfect voor festivals, vrijmarkt en feestjes. Gratis verzending en op tijd in huis voor Koningsdag.
   Updated: 2026-12-17T00:05:53Z
@@ -2553,7 +2553,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/Kingsday_Original_1967_Longsleeve_Back_v2.png?v=1775051039
     Price: € 42,95 EUR
 - [Prins Pils Koningsdag Longsleeve | Kingsday 1967](https://kingsday1967.com/products/prins-pils-longsleeve): Prins Pils Longsleeve voor Koningsdag - het iconische design in zwart en wit met oranje opdruk. 100% biologisch katoen, 180 g/m², dikke stof. Gratis verzending.
-  Updated: 2026-12-22T21:16:36Z
+  Updated: 2026-12-30T21:39:18Z
   Vendor: Kingsday 1967
   Product Type: Longsleeve
   Availability: Available
@@ -2619,7 +2619,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/dbc05e4f0ba44f4f6ab5533ba45cd407f0d59b26.png?v=1775908477
     Price: € 42,95 EUR
 - [Prestige Koningsdag Longsleeve - Vintage | Kingsday 1967](https://kingsday1967.com/products/prestige-longsleeve): Prestige Longsleeve kopen voor Koningsdag? Premium vintage streetwear in zwart en wit met oranje opdruk. 100% biologisch katoen, 180 g/m². Gratis verzending.
-  Updated: 2026-12-22T21:16:37Z
+  Updated: 2026-12-30T21:39:18Z
   Vendor: Kingsday 1967
   Product Type: Longsleeve
   Availability: Available
@@ -2665,88 +2665,92 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
     Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/94c0982dbfd6c9595ed837cc1fb8fdfe74e25ebc.png?v=1775314063
     Price: € 42,95 EUR
 - [Anti Royal Royal Club Koningsdag Longsleeve | Kingsday 1967](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve): Anti Royal Royal Club Longsleeve voor Koningsdag. Oranje, wit of zwart, 190 g/m² katoen, maten S t/m 2XL. Premium stof. Gratis verzending via PostNL.
-  Updated: 2026-12-22T21:16:36Z
+  Updated: 2026-12-30T21:39:18Z
   Vendor: Kingsday 1967
-  Product Type: Longsleeve
+  Product Type: T-Shirt
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4_190cdb1a-a912-40c7-b67a-6958b58f765d.png?v=1775908668
-  - [Wit / S](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662368825685)
+  Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d95e58a71b9fc834d99da9ff6bb30761afb83813.png?v=1798144842
+  - [Black / XS](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=56516490756437)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4_190cdb1a-a912-40c7-b67a-6958b58f765d.png?v=1775908668
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/46b95fc00a8abd823758dd8f4438f846316008c4.png?v=1798144846
     Price: € 42,95 EUR
-  - [Wit / M](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662368858453)
+  - [White / S](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662368825685)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4_190cdb1a-a912-40c7-b67a-6958b58f765d.png?v=1775908668
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d95e58a71b9fc834d99da9ff6bb30761afb83813.png?v=1798144842
     Price: € 42,95 EUR
-  - [Wit / L](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662368891221)
+  - [Black / S](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369022293)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4_190cdb1a-a912-40c7-b67a-6958b58f765d.png?v=1775908668
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/46b95fc00a8abd823758dd8f4438f846316008c4.png?v=1798144846
     Price: € 42,95 EUR
-  - [Wit / XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662368923989)
+  - [Orange / S](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369186133)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4_190cdb1a-a912-40c7-b67a-6958b58f765d.png?v=1775908668
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5ea64296b2c06fb81e293736ad39b950711f38a0.png?v=1798144850
     Price: € 42,95 EUR
-  - [Wit / 2XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662368956757)
+  - [White / M](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662368858453)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/4_190cdb1a-a912-40c7-b67a-6958b58f765d.png?v=1775908668
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d95e58a71b9fc834d99da9ff6bb30761afb83813.png?v=1798144842
     Price: € 42,95 EUR
-  - [Oranje / S](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369186133)
+  - [Black / M](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369055061)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6.png?v=1775908972
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/46b95fc00a8abd823758dd8f4438f846316008c4.png?v=1798144846
     Price: € 42,95 EUR
-  - [Oranje / M](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369218901)
+  - [Orange / M](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369218901)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6.png?v=1775908972
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5ea64296b2c06fb81e293736ad39b950711f38a0.png?v=1798144850
     Price: € 42,95 EUR
-  - [Oranje / L](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369251669)
+  - [White / L](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662368891221)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6.png?v=1775908972
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d95e58a71b9fc834d99da9ff6bb30761afb83813.png?v=1798144842
     Price: € 42,95 EUR
-  - [Oranje / XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369284437)
+  - [Black / L](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369087829)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6.png?v=1775908972
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/46b95fc00a8abd823758dd8f4438f846316008c4.png?v=1798144846
     Price: € 42,95 EUR
-  - [Oranje / 2XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369317205)
+  - [Orange / L](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369251669)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/6.png?v=1775908972
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5ea64296b2c06fb81e293736ad39b950711f38a0.png?v=1798144850
     Price: € 42,95 EUR
-  - [Zwart / S](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369022293)
+  - [White / XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662368923989)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5_447c7ec4-4c96-4273-b823-b64a1d1b3b0b.png?v=1775908972
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d95e58a71b9fc834d99da9ff6bb30761afb83813.png?v=1798144842
     Price: € 42,95 EUR
-  - [Zwart / M](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369055061)
+  - [Black / XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369120597)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5_447c7ec4-4c96-4273-b823-b64a1d1b3b0b.png?v=1775908972
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/46b95fc00a8abd823758dd8f4438f846316008c4.png?v=1798144846
     Price: € 42,95 EUR
-  - [Zwart / L](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369087829)
+  - [Orange / XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369284437)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5_447c7ec4-4c96-4273-b823-b64a1d1b3b0b.png?v=1775908972
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5ea64296b2c06fb81e293736ad39b950711f38a0.png?v=1798144850
     Price: € 42,95 EUR
-  - [Zwart / XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369120597)
+  - [White / 2XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662368956757)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5_447c7ec4-4c96-4273-b823-b64a1d1b3b0b.png?v=1775908972
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/d95e58a71b9fc834d99da9ff6bb30761afb83813.png?v=1798144842
     Price: € 42,95 EUR
-  - [Zwart / 2XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369153365)
+  - [Black / 2XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369153365)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5_447c7ec4-4c96-4273-b823-b64a1d1b3b0b.png?v=1775908972
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/46b95fc00a8abd823758dd8f4438f846316008c4.png?v=1798144846
+    Price: € 42,95 EUR
+  - [Orange / 2XL](https://kingsday1967.com/products/anti-royal-royal-club-longsleeve?variant=53662369317205)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0557/7038/2417/files/5ea64296b2c06fb81e293736ad39b950711f38a0.png?v=1798144850
     Price: € 42,95 EUR
 
 ## Collections
 
 - [Koningsdag Kleding](https://kingsday1967.com/collections/koningsdag-kleding): Shop koningsdag kleding voor heren en dames. Oranje shirts, hoodies en accessoires. Unieke designs, maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T02:58:28Z
+  Updated: 2026-12-24T23:00:11Z
   Total Products: 34
 - [Koningsnacht Kleding](https://kingsday1967.com/collections/koningsnacht-kleding): Koningsnacht outfit voor de avond van 26 april. Premium shirts, longsleeves en hoodies in oranje, zwart en wit. Gratis verzending in 1 tot 3 werkdagen.
-  Updated: 2026-12-17T02:58:28Z
+  Updated: 2026-12-24T23:00:03Z
   Total Products: 11
 - [2024 Collection](https://kingsday1967.com/collections/2024-collection)
-  Updated: 2026-12-16T15:34:55Z
+  Updated: 2026-12-24T23:00:03Z
   Total Products: 5
 - [Koningsdag Shirts](https://kingsday1967.com/collections/shirts): Ontdek de premium Koningsdag shirts van Kingsday 1967. Exclusieve designs in oranje, zwart en wit. Maten XS–3XL. Gratis verzending.
-  Updated: 2026-12-17T02:58:28Z
+  Updated: 2026-12-24T23:00:12Z
   Total Products: 30
 - [Koningsdag Hoodies & Sweaters](https://kingsday1967.com/collections/koningsdag-truien-hoodies): Premium Koningsdag truien en hoodies met exclusieve designs. Oranje, zwart en wit, maten XS tot en met 3XL. Gratis verzending, in 1 tot 3 werkdagen in huis.
-  Updated: 2026-12-16T15:34:55Z
+  Updated: 2026-12-24T23:00:11Z
   Total Products: 14
 - [Outlet](https://kingsday1967.com/collections/outlet)
   Updated: 2026-12-17T02:58:28Z
@@ -2755,7 +2759,7 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
   Updated: 2026-12-17T02:58:28Z
   Total Products: 2
 - [Nieuwe collectie](https://kingsday1967.com/collections/nieuw): Nieuwe Koningsdag collectie 2027 - nu met longsleeeves. Premium shirts, hoodies en longsleeves voor 27 april. Gratis verzending, snel geleverd.
-  Updated: 2026-12-16T15:34:56Z
+  Updated: 2026-12-24T23:00:12Z
   Total Products: 12
 - [Koningsdag Accessoires](https://kingsday1967.com/collections/accessoires): Koningsdag accessoires van Kingsday 1967. Schmink, zonnebrillen en meer voor een complete look op 27 april. Gratis verzending.
   Updated: 2026-12-17T02:58:28Z
@@ -2767,17 +2771,17 @@ Maatadvies: shirts vallen een halve maat kleiner uit. Bij twijfel een maat grote
   Updated: 2026-12-16T15:34:56Z
   Total Products: 3
 - [Oranje Kleding](https://kingsday1967.com/collections/oranje-kleding): Oranje shirts en hoodies voor Koningsdag en voetbal. 100% katoen XS–3XL. Premium kwaliteit voor elk oranje-moment. Gratis verzending.
-  Updated: 2026-12-17T02:58:28Z
+  Updated: 2026-12-24T23:00:12Z
   Total Products: 28
 - [Koningsdag Shirts Dames](https://kingsday1967.com/collections/koningsdag-shirts-dames): Premium Koningsdag shirts voor dames. 100% katoen, vegan, regular fit XS–3XL. Draag oranje met stijl op 27 april. Gratis verzending.
-  Updated: 2026-12-17T02:58:28Z
+  Updated: 2026-12-24T23:00:12Z
   Total Products: 31
 - [Koningsdag Sweaters](https://kingsday1967.com/collections/koningsdag-sweaters): Premium Koningsdag sweaters van Kingsday 1967. Exclusieve designs in oranje, zwart en wit. Maten XS–3XL. Gratis verzending, op tijd voor 27 april.
-  Updated: 2026-12-16T15:34:56Z
+  Updated: 2026-12-24T23:00:11Z
   Total Products: 5
 - [Koningsdag Longsleeves](https://kingsday1967.com/collections/koningsdag-longsleeves): Premium koningsdag longsleeves in oranje, zwart en wit. Luchtig overdag, warm genoeg 's avonds. Gratis verzending in 1 tot 3 werkdagen.
-  Updated: 2026-12-16T15:34:57Z
-  Total Products: 4
+  Updated: 2026-12-24T20:41:22Z
+  Total Products: 3
 
 ## Blogs
 
