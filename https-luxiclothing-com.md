@@ -10,7 +10,7 @@
 - Contact Email: jason-fashion222@qq.com
 - Contact Phone: +852 52603229
 - Address: 5788 Century Blvd, Los Angeles, CA, USA
-- Updated At: 2026-12-23T13:56:42.060Z
+- Updated At: 2026-12-31T00:25:58.444Z
 
 ## Products
 
@@ -2272,14 +2272,14 @@ Flap Bags of the Cruise 2021/22 collection: Mini Flap Bag, calfskin, imitation p
   Updated: 2026-06-02T02:30:20Z
   Total Products: 4
 - [Louis Vuitton New Handbags](https://luxiclothing.com/collections/louis-vuitton-new-handbags): Louis Vuitton New Handbags
-  Updated: 2026-12-22T14:48:34Z
-  Total Products: 3973
+  Updated: 2026-12-29T11:04:49Z
+  Total Products: 3977
 - [Bottega Veneta New Bags](https://luxiclothing.com/collections/bottega-veneta-new-bags): Bottega Veneta New Bags
   Updated: 2026-09-27T02:21:07Z
   Total Products: 651
 - [Dior New Bags](https://luxiclothing.com/collections/dior-new-bags): Dior New Bags
-  Updated: 2026-12-22T14:47:54Z
-  Total Products: 1456
+  Updated: 2026-12-26T07:46:14Z
+  Total Products: 1492
 - [Fendi New Bags](https://luxiclothing.com/collections/fendi-new-bags): Fendi New Bags
   Updated: 2026-12-21T03:13:46Z
   Total Products: 1020
@@ -2342,23 +2342,23 @@ Flap Bags of the Cruise 2021/22 collection: Mini Flap Bag, calfskin, imitation p
   Total Products: 8
 - [Chanel Flap Bags](https://luxiclothing.com/collections/chanel-flap-bags): Chanel Flap Bags 
 Featured creations from the latest collections.
-  Updated: 2026-12-21T03:13:09Z
-  Total Products: 1719
+  Updated: 2026-12-29T11:42:58Z
+  Total Products: 1731
 - [Chanel Hobo Bag](https://luxiclothing.com/collections/chanel-hobo-bag): The hobo bags of the latest Fashion collections on the CHANEL official website.
-  Updated: 2026-12-21T03:13:15Z
-  Total Products: 749
+  Updated: 2026-12-29T11:03:54Z
+  Total Products: 750
 - [Chanel New Handbags](https://luxiclothing.com/collections/chanel-new-handbags): Chanel New Handbags
   Updated: 2026-12-21T03:13:15Z
   Total Products: 3050
 - [Chanel Shopping Bags](https://luxiclothing.com/collections/chanel-shopping-bags): The Shopping and bowling bags of the latest Fashion collections on the CHANEL official website.
-  Updated: 2026-12-21T03:13:15Z
-  Total Products: 822
+  Updated: 2026-12-29T11:43:36Z
+  Total Products: 834
 - [Chanel Shoulder Bags](https://luxiclothing.com/collections/chanel-shoulder-bags): Chanel Shoulder Bags
   Updated: 2026-07-28T15:44:00Z
   Total Products: 33
 - [Chanel Top Handle Bag](https://luxiclothing.com/collections/chanel-top-handle-bag): Chanel Top Handle Bag
-  Updated: 2026-12-21T03:10:49Z
-  Total Products: 664
+  Updated: 2026-12-29T11:04:12Z
+  Total Products: 667
 - [Chanel Vanity Case](https://luxiclothing.com/collections/chanel-vanity-case): The Vanity bags from the latest fashion collections on the official CHANEL website.
   Updated: 2026-12-21T03:10:52Z
   Total Products: 350
@@ -2375,8 +2375,8 @@ Featured creations from the latest collections.
   Updated: 2026-11-26T05:50:28Z
   Total Products: 819
 - [Cartier Jewelry](https://luxiclothing.com/collections/cartier-jewelry): Cartier Jewelry
-  Updated: 2026-12-22T06:06:21Z
-  Total Products: 92
+  Updated: 2026-12-24T05:14:07Z
+  Total Products: 108
 - [Chanel Jewelry](https://luxiclothing.com/collections/chanel-jewelry): Rings, bracelets, necklaces and earrings in BEIGE GOLD, as well as yellow, white and pink gold or ceramic and set with diamonds
   Updated: 2026-12-22T06:01:01Z
   Total Products: 289
@@ -2384,8 +2384,8 @@ Featured creations from the latest collections.
   Updated: 2026-12-21T03:11:47Z
   Total Products: 40
 - [Louis Vuitton Jewelry](https://luxiclothing.com/collections/louis-vuitton-jewelry): Louis Vuitton Jewelry
-  Updated: 2026-12-22T14:46:27Z
-  Total Products: 90
+  Updated: 2026-12-26T07:44:30Z
+  Total Products: 96
 - [Van Cleef Arpels Jewelry](https://luxiclothing.com/collections/van-cleef-arpels-jewelry): Van Cleef Arpels Jewelry
   Updated: 2026-12-23T12:29:35Z
   Total Products: 82
@@ -2432,7 +2432,7 @@ Featured creations from the latest collections.
   Updated: 2026-07-28T15:44:01Z
   Total Products: 22
 - [Louis Vuitton Alma BB Bags](https://luxiclothing.com/collections/louis-vuitton-alma-bb-bags): Louis Vuitton Alma BB Bags
-  Updated: 2026-12-14T03:51:39Z
+  Updated: 2026-12-24T12:30:24Z
   Total Products: 106
 - [Louis Vuitton Backpacks Bags](https://luxiclothing.com/collections/louis-vuitton-backpacks-bags): Louis Vuitton Backpacks Bags
   Updated: 2026-12-22T14:48:09Z
@@ -2474,8 +2474,8 @@ Featured creations from the latest collections.
   Updated: 2026-12-05T05:30:38Z
   Total Products: 73
 - [Louis Vuitton Speedy Bags](https://luxiclothing.com/collections/louis-vuitton-speedy-bags): Louis Vuitton Speedy Bags
-  Updated: 2026-10-15T05:00:40Z
-  Total Products: 264
+  Updated: 2026-12-29T11:04:56Z
+  Total Products: 265
 - [Louis Vuitton Travel Bags](https://luxiclothing.com/collections/louis-vuitton-travel-bags): Louis Vuitton Travel Bags
   Updated: 2026-07-28T15:44:02Z
   Total Products: 109
@@ -2567,8 +2567,8 @@ Featured creations from the latest collections.
   Updated: 2026-11-13T13:20:10Z
   Total Products: 135
 - [Dior Wallets](https://luxiclothing.com/collections/dior-wallets): Dior Wallets
-  Updated: 2026-12-22T14:56:22Z
-  Total Products: 101
+  Updated: 2026-12-26T07:47:55Z
+  Total Products: 137
 - [Goyard Wallets](https://luxiclothing.com/collections/goyard-wallets): Goyard Wallets
   Updated: 2026-07-28T15:44:03Z
   Total Products: 69
@@ -2606,8 +2606,8 @@ Featured creations from the latest collections.
   Updated: 2026-10-04T06:15:47Z
   Total Products: 835
 - [Key Holder](https://luxiclothing.com/collections/key-holder): Key Holder
-  Updated: 2026-12-23T12:29:35Z
-  Total Products: 103
+  Updated: 2026-12-28T13:28:27Z
+  Total Products: 111
 - [Dolce&Gabbana Bags](https://luxiclothing.com/collections/dolce-gabbana-bags): Dolce&Gabbana Bags
   Updated: 2026-07-28T15:44:04Z
   Total Products: 2
@@ -2838,17 +2838,17 @@ Discover the latest BOY CHANEL bags collections on the CHANEL official website.
   Updated: 2026-12-21T03:12:44Z
   Total Products: 55
 - [Louis Vuitton Vanity Case bag](https://luxiclothing.com/collections/louis-vuitton-vanity-case-bag): Louis Vuitton Vanity Case bag
-  Updated: 2026-11-13T13:21:34Z
-  Total Products: 76
+  Updated: 2026-12-26T07:48:05Z
+  Total Products: 79
 - [Chanel Evening bag](https://luxiclothing.com/collections/chanel-evening-bag): Chanel Evening bag The evening bags of the latest Fashion collections on the CHANEL official website.
-  Updated: 2026-12-21T03:10:42Z
-  Total Products: 171
+  Updated: 2026-12-26T07:48:08Z
+  Total Products: 172
 - [Dior Micro Lady Bag](https://luxiclothing.com/collections/dior-micro-lady-bag): Dior Micro Lady Bag
   Updated: 2026-07-28T15:44:07Z
   Total Products: 60
 - [Chanel Clutches Bag](https://luxiclothing.com/collections/chanel-clutches): Chanel Clutches Bag
-  Updated: 2026-12-14T03:54:53Z
-  Total Products: 281
+  Updated: 2026-12-26T07:48:11Z
+  Total Products: 282
 - [Fred Jewelry](https://luxiclothing.com/collections/fred-jewelry): Fred Jewelry
   Updated: 2026-12-22T08:36:07Z
   Total Products: 27
@@ -3145,8 +3145,8 @@ The moccasins of the latest Fashion collections on the CHANEL official website.
   Updated: 2026-12-05T05:33:07Z
   Total Products: 102
 - [Louis Vuitton Keepall Travel Bags 45](https://luxiclothing.com/collections/louis-vuitton-keepall-travel-bags-45): Louis Vuitton Keepall Travel Bags 45
-  Updated: 2026-09-27T01:58:29Z
-  Total Products: 36
+  Updated: 2026-12-26T07:48:13Z
+  Total Products: 37
 - [MiuMiu Loafers](https://luxiclothing.com/collections/miumiu-loafers): MiuMiu Loafers
   Updated: 2026-07-28T15:44:11Z
   Total Products: 11
@@ -3320,8 +3320,8 @@ The moccasins of the latest Fashion collections on the CHANEL official website.
   Updated: 2026-12-22T15:01:06Z
   Total Products: 93
 - [Louis Vuitton LV Speedy P9](https://luxiclothing.com/collections/louis-vuitton-lv-speedy-p9): Louis Vuitton LV Speedy P9
-  Updated: 2026-11-05T15:32:03Z
-  Total Products: 90
+  Updated: 2026-12-29T11:05:54Z
+  Total Products: 95
 - [Louis Vuitton LV Speedy 20](https://luxiclothing.com/collections/louis-vuitton-lv-speedy-20): Louis Vuitton LV Speedy 20
   Updated: 2026-12-05T05:33:29Z
   Total Products: 64
@@ -3356,8 +3356,8 @@ The moccasins of the latest Fashion collections on the CHANEL official website.
   Updated: 2026-06-02T02:30:23Z
   Total Products: 0
 - [Product Home Page](https://luxiclothing.com/collections/product-home-page): Product Home Page
-  Updated: 2026-12-14T05:34:08Z
-  Total Products: 35
+  Updated: 2026-12-28T13:24:37Z
+  Total Products: 42
 - [Sunglasses Pouch](https://luxiclothing.com/collections/sunglasses-pouch): Sunglasses Pouch
   Updated: 2026-09-26T02:51:15Z
   Total Products: 8
@@ -3382,6 +3382,9 @@ The moccasins of the latest Fashion collections on the CHANEL official website.
 - [Tiffany Jewelry](https://luxiclothing.com/collections/tiffany): Tiffany Jewelry
   Updated: 2026-12-22T05:59:32Z
   Total Products: 52
+- [Dior Women��s Boots](https://luxiclothing.com/collections/dior-women-s-boots)
+  Updated: 2026-12-26T07:56:25Z
+  Total Products: 8
 
 ## Store Pages
 
