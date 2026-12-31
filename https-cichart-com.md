@@ -16,7 +16,7 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
 - Created At: 2025-05-06T13:37:57Z
 - Contact Email: contact@ringuhr.com
 - Address: Königstraße 27, 70173 Stuttgart, Germany
-- Updated At: 2026-12-23T00:43:46.343Z
+- Updated At: 2026-12-31T00:39:54.245Z
 
 ## Collections
 
@@ -92,8 +92,8 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
   Updated: 2026-12-16T12:26:40Z
 - [Kontaktform Antwort](https://cichart.com/pages/de-kontaktform-antwort): Vielen Dank für Ihre unverbindliche Reservierung. Wir melden uns bei Ihnen , sobald die Uhren zum Verkauf stehen, damit Sie Ihre gewünschte Limited...
   Updated: 2026-07-28T03:28:12Z
-- [Geschichte der Ringuhr: Von der Renaissance bis zu CICHART](https://cichart.com/pages/die-geschichte-der-ringuhr): 
-  Updated: 2026-10-03T12:37:05Z
+- [Made in Germany – Die Ringuhr aus dem Schwarzwald | CICHART](https://cichart.com/pages/made-in-germany): 
+  Updated: 2026-12-24T14:30:28Z
 - [Stornierungen und Widerruf](https://cichart.com/pages/stornierungen-und-widerruf): Vorbestellungen Bei einer Vorbestellung erwerben Sie ein Produkt, das noch nicht auf Lager ist. Bei der Bestellung wird eine Anzahlung von 30 % des...
   Updated: 2026-07-28T03:28:20Z
 - [HTML Sitemap](https://cichart.com/pages/html-sitemap): Products 104 - Black - Vorbestellen 104 - Türkis - Vorbestellen Collections CICHART Ringuhren Blogs News Blogs Posts CICHART – Zeit neu gedacht War...
@@ -106,7 +106,7 @@ The technical centerpiece is a custom-engineered joint mechanism that allows the
 ## Policies
 
 - [Privacy Policy](https://cichart.com/policies/privacy-policy)
-  Updated: 2026-12-14T08:26:52Z
+  Updated: 2026-12-29T07:08:00Z
 - [Shipping Policy](https://cichart.com/policies/shipping-policy)
   Updated: 2025-07-01T11:28:32Z
 - [Refund Policy](https://cichart.com/policies/refund-policy)
