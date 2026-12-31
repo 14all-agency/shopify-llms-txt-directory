@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2024-09-09T14:59:06Z
 - Contact Email: contact@raya-boutique.fr
-- Updated At: 2026-12-24T00:35:20.836Z
+- Updated At: 2026-12-31T00:37:01.121Z
 
 ## Products
 
@@ -83,7 +83,7 @@
     Availability: Available
     Price: 69,00 € EUR
 - [Dattes Kabkab d'Iran juteuse: Une spécialité rare et succulente - Raya Boutique](https://raya-boutique.fr/products/dattes_kabkab): « Délicieusement juteuses et gourmandes, ces dattes Kabkab d'Iran sauront ravir petits et grands par ses notes caramélisées et mielleuses ».
-  Updated: 2026-12-23T15:39:39Z
+  Updated: 2026-12-27T12:15:54Z
   Vendor: Raya
   Product Type: Produit
   Availability: Available
@@ -153,7 +153,7 @@
     Availability: Available
     Price: 40,45 € EUR
 - [Boutons de Roses BIO de damas : Richesse de Couleur et Parfum - Raya Boutique](https://raya-boutique.fr/products/boutons_de_roses-_bio): Laissez-vous envoûter par nos boutons de roses de Damas BIO, cultivés chacun avec soin et séchés pour préserver leur parfum et leur beauté naturelle.
-  Updated: 2026-12-22T21:07:32Z
+  Updated: 2026-12-28T13:04:12Z
   Vendor: Raya
   Product Type: Produit
   Availability: Available
@@ -419,7 +419,7 @@
     Availability: Available
     Price: 27,22 € EUR
 - [figues sauvages BIO d'iran: Petites, intenses et parfumées - Raya Boutique](https://raya-boutique.fr/products/figues_sauvages_bio): Les figues sauvages BIO d'iran sont une délicieuse découverte des montagnes Iraniennes. Savourez leur goût unique et leurs arômes envoûtants.
-  Updated: 2026-12-23T15:40:02Z
+  Updated: 2026-12-27T12:15:58Z
   Vendor: Raya
   Product Type: Produit
   Availability: Available
@@ -636,7 +636,7 @@
     Availability: Available
     Price: 48,74 € EUR
 - [Poires déshydratées naturelles – Encas sain, cocktails & infusions](https://raya-boutique.fr/products/poire): Poires déshydratées au goût fondant et sucré, idéales pour cocktails, infusions, snacks et pâtisseries. Sans sucre ajouté, riches en fibres et nutriments.
-  Updated: 2026-12-22T21:07:28Z
+  Updated: 2026-12-28T16:27:56Z
   Vendor: Raya
   Product Type: Produit
   Availability: Available
@@ -780,7 +780,7 @@
     Availability: Available
     Price: 48,61 € EUR
 - [Orange sanguine déshydratés fruits séchés : Sans sucre, sans colorant](https://raya-boutique.fr/products/oranges_sanguines): Oranges sanguines déshydratées sans sucre ajouté, idéales pour cocktails, infusions et pâtisseries. Saveur intense et couleur rouge rubis pour des créations saines et gourmandes.
-  Updated: 2026-12-22T21:07:27Z
+  Updated: 2026-12-28T13:04:16Z
   Vendor: Raya
   Product Type: Produit
   Availability: Available
@@ -1071,7 +1071,7 @@
     Availability: Available
     Price: 36,71 € EUR
 - [Menthe Poivrée Séchée et Sauvage : Infusez et Savourez](https://raya-boutique.fr/products/menthe_poivree_bio): Découvrez notre menthe poivrée séchée sauvage, récoltée à la main. Infusez-la seule ou en mélange avec d'autres herbes aromatiques.
-  Updated: 2026-12-22T21:07:25Z
+  Updated: 2026-12-27T12:15:59Z
   Vendor: Raya
   Product Type: Produit
   Availability: Available
@@ -1218,7 +1218,7 @@
     Availability: Available
     Price: 49,12 € EUR
 - [Pistaches torréfiées et parfumées au sumac brun - Raya Boutique](https://raya-boutique.fr/products/pistaches_au_sumac_bio): Optez pour la fraîcheur et la qualité de nos pistaches au sumac brun bio. Découvrez un goût unique, Commandez dès maintenant!
-  Updated: 2026-12-22T21:07:24Z
+  Updated: 2026-12-30T20:46:37Z
   Vendor: Raya
   Product Type: Produit
   Availability: Available
@@ -1262,7 +1262,7 @@
     Availability: Available
     Price: 49,12 € EUR
 - [Pistaches vertes émondées: Couleurs intenses et goût savoureux - Raya Boutique](https://raya-boutique.fr/products/pistaches_emondees_bio): Offrez-vous la meilleure qualité avec nos pistaches vertes émondées, un goût irrésistible. Un vrai délice pour tous les instants!
-  Updated: 2026-12-22T21:07:24Z
+  Updated: 2026-12-30T23:24:31Z
   Vendor: Raya
   Product Type: Produit
   Availability: Available
@@ -1358,7 +1358,7 @@
     Availability: Not Available
     Price: 109,72 € EUR
 - [Citrons Verts Déshydratés, pour Cocktail Fruits déshydratés Sans sucre](https://raya-boutique.fr/products/citrons_verts): Citrons verts déshydratés en tranches : saveur acidulée et naturelle, idéals pour cocktails, infusions, pâtisseries et cuisine créative. En décor pour mixologue
-  Updated: 2026-12-22T21:07:23Z
+  Updated: 2026-12-28T13:04:16Z
   Vendor: Raya
   Product Type: Produit
   Availability: Available
@@ -1394,7 +1394,7 @@
     Availability: Available
     Price: 48,61 € EUR
 - [Pistaches au zaatar BIO Iran: Un mélange savoureux et biologique - Raya Boutique](https://raya-boutique.fr/products/pistaches_au_zaatar_bio): Craquez pour nos délicieuses pistaches d'Iran au zaatar BIO. Un mélange subtil de sumac, thym et sésame torréfié, un régal pour les papilles! 😋
-  Updated: 2026-12-22T21:07:23Z
+  Updated: 2026-12-30T20:46:40Z
   Vendor: Raya
   Product Type: Produit
   Availability: Available
@@ -1905,7 +1905,7 @@
     Availability: Available
     Price: 24,69 € EUR
 - [Pistaches torréfiées et salées BIO - Saveur et fraîcheur garanties - Raya Boutique](https://raya-boutique.fr/products/pistaches-torrefiees-et-salees-bio): Dégustez nos pistaches torréfiées (grillées) et salées certifiées BIO. Un délice, croquant à savourer, cultivé avec passion depuis des générations.
-  Updated: 2026-12-22T21:07:19Z
+  Updated: 2026-12-30T20:46:45Z
   Vendor: Raya
   Product Type: Produit
   Availability: Available
@@ -2221,43 +2221,43 @@
 ## Collections
 
 - [Les plus populaires](https://raya-boutique.fr/collections/les-plus-populaires): Les plus populaires
-  Updated: 2026-12-23T12:19:57Z
+  Updated: 2026-12-29T12:23:04Z
   Total Products: 12
 - [Les nouveautés](https://raya-boutique.fr/collections/les-produits): Les nouveautés
-  Updated: 2026-12-21T12:23:21Z
+  Updated: 2026-12-24T12:23:41Z
   Total Products: 13
 - [Baies](https://raya-boutique.fr/collections/baies): Baies
-  Updated: 2026-12-21T12:23:21Z
+  Updated: 2026-12-28T12:19:17Z
   Total Products: 2
 - [Epices et condiments](https://raya-boutique.fr/collections/epices-et-condiments): Epices et condiments
-  Updated: 2026-12-22T20:44:44Z
+  Updated: 2026-12-24T12:23:41Z
   Total Products: 23
 - [Fruits à coques](https://raya-boutique.fr/collections/fruits-a-coques): Fruits à coques
-  Updated: 2026-12-22T12:22:01Z
+  Updated: 2026-12-28T12:19:17Z
   Total Products: 17
 - [Fruits séchés](https://raya-boutique.fr/collections/fruits-seches): Fruits séchés
-  Updated: 2026-12-21T12:23:21Z
+  Updated: 2026-12-29T12:23:04Z
   Total Products: 24
 - [Hydrolat](https://raya-boutique.fr/collections/hydrolat): Hydrolat
   Updated: 2026-12-23T12:19:57Z
   Total Products: 2
 - [Pistaches](https://raya-boutique.fr/collections/pistaches): Pistaches
-  Updated: 2026-12-22T12:22:01Z
+  Updated: 2026-12-28T12:19:17Z
   Total Products: 15
 - [Plantes et fleurs séchées](https://raya-boutique.fr/collections/plantes-et-fleurs-sechees): Plantes et fleurs séchées
-  Updated: 2026-12-21T12:23:21Z
+  Updated: 2026-12-29T12:23:04Z
   Total Products: 7
 - [Riz](https://raya-boutique.fr/collections/riz): Riz
-  Updated: 2026-12-19T12:21:42Z
+  Updated: 2026-12-24T12:23:41Z
   Total Products: 1
 - [Safran](https://raya-boutique.fr/collections/safran): Safran
   Updated: 2026-12-22T20:02:33Z
   Total Products: 3
 - [Tous les produits](https://raya-boutique.fr/collections/tous-les-produits): Tous les produits
-  Updated: 2026-12-23T12:19:57Z
+  Updated: 2026-12-29T12:23:04Z
   Total Products: 78
 - [Tous les produits pour TVA 5.5%](https://raya-boutique.fr/collections/tous-les-produits-pour-tva-5-5)
-  Updated: 2026-12-23T12:19:57Z
+  Updated: 2026-12-29T12:23:04Z
   Total Products: 135
 - [Livre de cuisine](https://raya-boutique.fr/collections/livre-de-cuisine)
   Updated: 2026-12-16T22:06:44Z
@@ -2266,7 +2266,7 @@
   Updated: 2026-12-16T22:06:44Z
   Total Products: 0
 - [Catalogue B2B](https://raya-boutique.fr/collections/catalogue-b2b): Catalogue B2B
-  Updated: 2026-12-23T12:19:57Z
+  Updated: 2026-12-29T12:23:04Z
   Total Products: 115
 
 ## Store Pages
