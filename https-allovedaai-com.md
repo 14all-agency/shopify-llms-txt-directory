@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2025-07-21T05:22:02Z
 - Contact Email: ascorenutra@gmail.com
-- Updated At: 2026-12-23T00:32:33.061Z
+- Updated At: 2026-12-31T00:26:30.905Z
 
 ## Products
 
 - [Anti Inflammatory Supplements to Support Your Body’s Natural Balance](https://allovedaai.com/products/alloveda-ai-capsules): Discover Alloveda AI Ayurvedic anti-inflammatory supplement formulated with powerful herbs to support inflammation balance, immunity, and overall wellness naturally.
-  Updated: 2026-12-16T17:52:03Z
+  Updated: 2026-12-28T04:40:46Z
   Vendor: Alloveda
   Product Type: 
   Availability: Available
@@ -28,7 +28,7 @@
 ## Collections
 
 - [Home page](https://allovedaai.com/collections/frontpage)
-  Updated: 2026-12-16T17:43:27Z
+  Updated: 2026-12-28T12:17:54Z
   Total Products: 3
 
 ## Blogs
@@ -226,7 +226,7 @@
 ## Policies
 
 - [Privacy Policy](https://allovedaai.com/policies/privacy-policy)
-  Updated: 2026-12-15T18:05:19Z
+  Updated: 2026-12-26T07:25:26Z
 - [Shipping Policy](https://allovedaai.com/policies/shipping-policy)
   Updated: 2025-11-28T06:08:38Z
 - [Refund Policy](https://allovedaai.com/policies/refund-policy)
