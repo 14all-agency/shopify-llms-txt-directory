@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-06-09T00:13:32Z
 - Contact Email: pdfdepository.shopify@gmail.com
-- Updated At: 2026-12-23T00:34:27.275Z
+- Updated At: 2026-12-31T00:34:14.200Z
 
 ## Products
 
@@ -579,6 +579,22 @@
     Updated: 2026-12-21T00:49:53Z
     Author: PDF Depository
     Tags: budgeting, budgeting & finance, family budgeting, financial management, health, improve financial health, money, parenting & family, prioritize family finances, relationships, self-help tips, wellness, what are career growth strategies, what is the difference between health an
+  - [Navigating the Balance: Effective Budgeting for Career and Family Needs](https://www.pdfdepository.com/blogs/news/navigating-the-balance-effective-budgeting-for-career-and-family-needs): Navigating the Balance: Effective Budgeting for Career and Family Needs
+    Updated: 2026-12-23T01:01:52Z
+    Author: PDF Depository
+    Tags: balance, budgeting, budgeting & finance, career planning, family budget, money, parenting & family, relationships, self-care budgeting, wellness, what are career growth strategies, what is the difference between health an, work-life balance
+  - [Relationship Building through Financial and Wellness Education](https://www.pdfdepository.com/blogs/news/relationship-building-through-financial-and-wellness-education): Relationship Building through Financial and Wellness Education
+    Updated: 2026-12-25T01:01:48Z
+    Author: PDF Depository
+    Tags: budgeting, budgeting & finance, financial wellness, financial wellness education, money, parenting & family, personal finance, relationship building skills, relationships, self care, wellness, what are career growth strategies, what is the difference between health an
+  - [Exploring Parenting and Family Finance for Better Relationships and Budgets](https://www.pdfdepository.com/blogs/news/exploring-parenting-and-family-finance-for-better-relationships-and-budgets): Exploring Parenting and Family Finance for Better Relationships and Budgets
+    Updated: 2026-12-28T01:07:40Z
+    Author: PDF Depository
+    Tags: budgeting, budgeting & finance, family finance, family financial wellness, mindful spending, money, parenting, parenting & family, parenting budget tips, relationship budgeting, relationships, wellness, what are career growth strategies, what is the difference between health an
+  - [Increasing Personal Well-being through Effective Money Management](https://www.pdfdepository.com/blogs/news/increasing-personal-well-being-through-effective-money-management): Increasing Personal Well-being through Effective Money Management
+    Updated: 2026-12-30T00:51:31Z
+    Author: PDF Depository
+    Tags: budgeting, budgeting & finance, effective money management, financial wellness, mindful spending, mindfulness, money, money management, parenting & family, personal financial wellness, relationships, wellness, what are career growth strategies, what is the difference between health an
 
 ## Store Pages
 
