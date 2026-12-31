@@ -6,7 +6,7 @@
 - Timezone: America/Mexico_City
 - Created At: 2016-12-13T17:20:00Z
 - Contact Email: virgilio@great-mini.mx
-- Updated At: 2026-12-24T00:25:33.984Z
+- Updated At: 2026-12-31T00:28:15.648Z
 
 # GREAT + MINI · Mobiliario Corporativo y Equipamiento Integral
 
