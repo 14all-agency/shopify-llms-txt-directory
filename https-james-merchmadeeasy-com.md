@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2025-12-01T19:12:19Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-23T01:35:20.292Z
+- Updated At: 2026-12-31T01:06:33.473Z
 
 ## Products
 
@@ -112,7 +112,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Mosaic Flower Tee - Cool Blue](https://james.merchmadeeasy.com/products/mosaic-flower-tee-cool-blue): 100% combed ring-spun cotton t-shirt in cool blue
-  Updated: 2026-12-21T21:46:46Z
+  Updated: 2026-12-26T21:25:17Z
   Vendor: James US
   Product Type: T-Shirt
   Availability: Available
@@ -160,7 +160,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Flower Logo Tee - Maroon](https://james.merchmadeeasy.com/products/flower-logo-tee-maroon): 100% combed ring-spun cotton t-shirt in maroon
-  Updated: 2026-12-17T02:27:56Z
+  Updated: 2026-12-26T21:25:15Z
   Vendor: James US
   Product Type: T-Shirt
   Availability: Available
@@ -184,7 +184,7 @@ your agent can transact everywhere.
     Availability: Available
     Price: $20.00 USD
 - [Embroidered Flower Hoodie](https://james.merchmadeeasy.com/products/embroidered-flower-hoodie): 80/20 ring-spun cotton/polyester hoodie with contrast hood in jet black/orange
-  Updated: 2026-12-17T02:27:56Z
+  Updated: 2026-12-26T19:08:11Z
   Vendor: James US
   Product Type: Hoodie
   Availability: Available
@@ -246,16 +246,16 @@ your agent can transact everywhere.
 ## Collections
 
 - [Home page](https://james.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-22T12:19:02Z
+  Updated: 2026-12-27T12:16:05Z
   Total Products: 13
 - [Apparel](https://james.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-22T12:19:02Z
+  Updated: 2026-12-27T12:16:05Z
   Total Products: 5
 - [Accessories](https://james.merchmadeeasy.com/collections/accessories)
   Updated: 2026-12-21T12:15:26Z
   Total Products: 8
 - [All](https://james.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-22T12:19:02Z
+  Updated: 2026-12-27T12:16:05Z
   Total Products: 13
 
 ## Store Pages
