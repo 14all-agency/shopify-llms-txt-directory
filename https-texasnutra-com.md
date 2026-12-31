@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-10-20T23:19:34Z
 - Contact Email: noreply@texasnutra.com
-- Updated At: 2026-12-23T00:59:20.258Z
+- Updated At: 2026-12-31T00:55:31.564Z
 
 # Texas Nutra
 
@@ -396,6 +396,10 @@ Customers can shop individual products, build personalized wellness bundles, or 
     Updated: 2026-12-13T02:10:39Z
     Author: Texas Nutra
     Tags: Active Lifestyle, Everyday Wellness, Healthy Aging, Healthy Habits, Nutrition, Preventive Wellness, Texas Nutra Wellness Journal, Women's Wellness
+  - [The Quiet Days Between Christmas and New Year's](https://texasnutra.com/blogs/news/quiet-days-between-christmas-and-new-years): The Quiet Days Between Christmas and New Year's
+    Updated: 2026-12-25T15:00:02Z
+    Author: Texas Nutra
+    Tags: Christmas, Holiday Reflections, Mindful Living, New Year, Personal Wellbeing, Seasonal Wellness, Texas Lifestyle, Texas Nutra Wellness Journal
 
 ## Store Pages
 
