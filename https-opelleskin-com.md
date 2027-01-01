@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-29T19:10:10Z
 - Contact Email: info@opelleskin.com
-- Updated At: 2026-12-24T01:34:54.079Z
+- Updated At: 2027-01-01T00:17:53.139Z
 
 ## Products
 
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/0818/5774/1029/files/opelle-triple-peptide-copper-serum-2.jpg?v=1792432632
   Price: $100.00 USD
 - [Opélle Gift Card | Skincare Gift Card, $50–$250](https://opelleskin.com/products/gift-card): Give a considered skincare routine. Opélle gift cards from $50 to $250, redeemable on our pharmacist-developed serums.
-  Updated: 2026-12-17T04:32:00Z
+  Updated: 2026-12-29T22:24:56Z
   Vendor: Opélle
   Product Type: Gift Card
   Availability: Available
