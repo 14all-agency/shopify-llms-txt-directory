@@ -6,7 +6,7 @@
 - Timezone: America/Phoenix
 - Created At: 2026-06-21T13:13:20Z
 - Contact Email: legend1apparel@gmail.com
-- Updated At: 2026-12-25T13:07:06.374Z
+- Updated At: 2027-01-01T17:05:00.823Z
 
 ## Products
 
@@ -4515,7 +4515,7 @@
 ## Collections
 
 - [Home page](https://legend1apparel.com/collections/frontpage)
-  Updated: 2026-12-23T12:34:55Z
+  Updated: 2027-01-01T12:23:50Z
   Total Products: 419
 - [Route 66 Centennial T-Shirt](https://legend1apparel.com/collections/route-66-centennial-t-shirt): Route 66 Centennial T-Shirt. Featuring Different Classic cars or Trucks on Route 66 100 Year anniversary. All watermarks will be removed on the final print on shirt.
   Updated: 2026-12-23T12:34:55Z
@@ -4527,13 +4527,13 @@
   Updated: 2026-12-21T12:21:43Z
   Total Products: 62
 - [American Classic T-shirt](https://legend1apparel.com/collections/american-classic-t-shirt): Shop American Classic graphic tees with bold retro Americana designs. Premium quality t-shirts for car and vintage culture enthusiasts.
-  Updated: 2026-12-22T12:29:30Z
+  Updated: 2027-01-01T12:23:50Z
   Total Products: 86
 - [Route 66 America's Heartland](https://legend1apparel.com/collections/route-66-americas-heartland): Shop Route 66 America's Heartland graphic tees. Bold Americana designs inspired by the iconic highway and classic roadside culture.
   Updated: 2026-12-18T12:27:42Z
   Total Products: 84
 - [Your Car Custom T-shirt](https://legend1apparel.com/collections/your-car-custom-t-shirt)
-  Updated: 2026-12-16T19:19:53Z
+  Updated: 2026-12-30T12:27:35Z
   Total Products: 16
 
 ## Store Pages
@@ -4546,7 +4546,7 @@
 ## Policies
 
 - [Privacy Policy](https://legend1apparel.com/policies/privacy-policy)
-  Updated: 2026-12-15T21:08:30Z
+  Updated: 2026-12-31T21:24:16Z
 - [Shipping Policy](https://legend1apparel.com/policies/shipping-policy)
   Updated: 2026-08-07T12:19:48Z
 - [Refund Policy](https://legend1apparel.com/policies/refund-policy)
