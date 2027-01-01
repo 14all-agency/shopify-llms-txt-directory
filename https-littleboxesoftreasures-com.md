@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2025-12-03T03:35:56Z
 - Contact Email: gabbie2026@littleboxesoftreasures.com
-- Updated At: 2026-12-25T01:09:53.509Z
+- Updated At: 2027-01-01T01:13:40.171Z
 
 ## Products
 
@@ -2512,13 +2512,13 @@
   Updated: 2026-12-16T17:51:01Z
   Total Products: 1
 - [Little Box of Treasures Apparel](https://littleboxesoftreasures.com/collections/little-box-of-treasures-apparel): Shop Little Boxes of Treasures branded apparel — graphic tees, sweatshirts, and hoodies for the woman who loves a little luxury every day.
-  Updated: 2026-12-24T01:19:52Z
-  Total Products: 349
+  Updated: 2026-12-29T21:06:21Z
+  Total Products: 351
 - [Little Box of Treasures Artwork](https://littleboxesoftreasures.com/collections/little-box-of-treasures-artwork): Shop The Little Box of Treasures artwork collection, featuring expressive designs created to bring warmth, beauty, and personality into your space. From peaceful scenes and florals to striking statement pieces, each design offers an easy way to add a little something special to the walls you call home.
-  Updated: 2026-12-20T03:47:42Z
+  Updated: 2026-12-29T21:07:53Z
   Total Products: 87
 - [Little Box of Treasures Drinkware](https://littleboxesoftreasures.com/collections/little-box-of-treasures-drinkware): Discover drinkware designed to inspire every sip. The Little Box of Treasures Drinkware Collection features stainless-steel tumblers, and latte mugs adorned with uplifting messages, expressive graphics, and graceful lotus designs. Whether you are enjoying your morning coffee, relaxing with an evening beverage, or searching for a meaningful gift, each piece brings encouragement, personality, and beauty to everyday moments.
-  Updated: 2026-12-20T03:05:48Z
+  Updated: 2026-12-29T21:04:57Z
   Total Products: 83
 - [Featured Products](https://littleboxesoftreasures.com/collections/featured-products)
   Updated: 2026-12-16T17:51:02Z
@@ -2527,7 +2527,7 @@
   Updated: 2026-12-16T17:51:02Z
   Total Products: 7
 - [Holidays & Seasonal](https://littleboxesoftreasures.com/collections/holidays-seasonal): Holiday & Seasonal brings together warm, festive artwork designed to celebrate the feeling of the season. From glowing Christmas trees and cozy fireplaces to richly decorated interiors, these pieces add warmth, nostalgia, and holiday charm to your home.
-  Updated: 2026-12-16T17:51:02Z
+  Updated: 2026-12-29T21:07:26Z
   Total Products: 27
 - [Quiet Escape / Garden & Autumn](https://littleboxesoftreasures.com/collections/quiet-escape-garden-autumn): Quiet Escape / Garden & Autumn brings together peaceful outdoor scenes, garden retreats, and warm seasonal landscapes designed to create a sense of calm and escape. These pieces add softness, warmth, and a reflective atmosphere to bedrooms, reading spaces, entryways, and living areas.
   Updated: 2026-12-16T17:51:02Z
@@ -2536,26 +2536,26 @@
   Updated: 2026-12-16T17:51:02Z
   Total Products: 2
 - [All Products (AI Product Description-ChatGPT)](https://littleboxesoftreasures.com/collections/all-products-ai-product-description-chatgpt): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (AI Product Description-ChatGPT) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-12-24T01:19:52Z
-  Total Products: 1130
+  Updated: 2026-12-31T20:15:04Z
+  Total Products: 1136
 - [Home and Living](https://littleboxesoftreasures.com/collections/home-and-living)
-  Updated: 2026-12-23T07:37:05Z
-  Total Products: 176
+  Updated: 2026-12-31T20:37:47Z
+  Total Products: 178
 - [The Treasure Club](https://littleboxesoftreasures.com/collections/the-treasure-club): Explore The Treasure Club, our paid monthly membership with digital downloads.
   Updated: 2026-12-16T17:51:02Z
   Total Products: 1
 - [Kids Korner](https://littleboxesoftreasures.com/collections/kids-korner)
-  Updated: 2026-12-23T08:25:13Z
+  Updated: 2026-12-29T21:07:53Z
   Total Products: 57
 - [Treasured Gift Card](https://littleboxesoftreasures.com/collections/treasured-gift-card)
   Updated: 2026-12-16T17:51:03Z
   Total Products: 1
 - [Men’s Apparel](https://littleboxesoftreasures.com/collections/men-s-apparel): Discover apparel that combines everyday comfort with distinctive style. From powerful imagery to understated designs, this collection celebrates individuality, confidence, and character.
-  Updated: 2026-12-24T01:19:52Z
-  Total Products: 215
+  Updated: 2026-12-31T20:37:01Z
+  Total Products: 218
 - [Women’s Apparel](https://littleboxesoftreasures.com/collections/women-s-apparel): Celebrate your individuality with a collection of apparel designed to express confidence, personality, and style. From bold statement pieces to everyday favorites, discover designs that speak to the many sides of you.
-  Updated: 2026-12-23T07:15:08Z
-  Total Products: 288
+  Updated: 2026-12-29T21:06:21Z
+  Total Products: 291
 
 ## Blogs
 
@@ -2590,6 +2590,15 @@
   - [Why Light Luxuries Are Gaining Popularity Worldwide](https://littleboxesoftreasures.com/blogs/news/why-light-luxuries-are-gaining-popularity-worldwide): Why Light Luxuries Are Gaining Popularity Worldwide
     Updated: 2026-12-24T00:05:51Z
     Author: Little Box of Treasures
+  - [A Deep Dive into Learning Touches for Everyday Elegance](https://littleboxesoftreasures.com/blogs/news/a-deep-dive-into-learning-touches-for-everyday-elegance): A Deep Dive into Learning Touches for Everyday Elegance
+    Updated: 2026-12-28T01:06:06Z
+    Author: Little Box of Treasures
+  - [Choose Eco-Friendly Gifts for a Greener World](https://littleboxesoftreasures.com/blogs/news/eco-friendly-gifts-the-greener-choice): Choose Eco-Friendly Gifts for a Greener World
+    Updated: 2026-12-30T18:30:02Z
+    Author: Little Box Of Treasures
+  - [Your Guide to Mastering the Art of Subtle Luxury](https://littleboxesoftreasures.com/blogs/news/your-guide-to-mastering-the-art-of-subtle-luxury): Your Guide to Mastering the Art of Subtle Luxury
+    Updated: 2026-12-31T00:05:17Z
+    Author: Little Box of Treasures
 
 ## Store Pages
 
@@ -2601,7 +2610,7 @@
 ## Policies
 
 - [Privacy Policy](https://littleboxesoftreasures.com/policies/privacy-policy)
-  Updated: 2026-12-15T17:59:32Z
+  Updated: 2026-12-26T17:03:02Z
 - [Shipping Policy](https://littleboxesoftreasures.com/policies/shipping-policy)
   Updated: 2026-02-06T04:12:55Z
 - [Refund Policy](https://littleboxesoftreasures.com/policies/refund-policy)
