@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-04-20T15:23:14Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-25T00:19:46.671Z
+- Updated At: 2027-01-01T00:29:19.504Z
 
 ## Products
 
@@ -330,7 +330,7 @@
     Availability: Available
     Price: $35.00 USD
 - [Hot and Healed Photo Tee](https://jvn.merchmadeeasy.com/products/hot-and-healed-photo-tee): The Jonathan Van Ness Hot and Healed Live On Tour charcoal t-shirt is made of 100% cotton and features a graphic with a photo of Jonathan Van Ness on the front.
-  Updated: 2026-12-17T08:18:31Z
+  Updated: 2026-12-30T17:00:21Z
   Vendor: Jonathan Van Ness
   Product Type: T-Shirt
   Availability: Available
@@ -373,7 +373,7 @@
   Updated: 2026-12-16T18:09:36Z
   Total Products: 6
 - [Apparel](https://jvn.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-16T18:09:36Z
+  Updated: 2026-12-31T12:22:45Z
   Total Products: 12
 - [Accessories](https://jvn.merchmadeeasy.com/collections/accessories)
   Updated: 2026-12-16T18:09:36Z
@@ -385,19 +385,19 @@
   Updated: 2026-12-16T18:09:36Z
   Total Products: 0
 - [All](https://jvn.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-16T18:09:37Z
+  Updated: 2026-12-31T12:22:45Z
   Total Products: 20
 - [Tour](https://jvn.merchmadeeasy.com/collections/tour)
-  Updated: 2026-12-16T18:09:37Z
+  Updated: 2026-12-31T12:22:45Z
   Total Products: 7
 - [Black Friday Markdowns](https://jvn.merchmadeeasy.com/collections/black-friday-markdowns)
-  Updated: 2026-12-16T18:09:37Z
+  Updated: 2026-12-31T12:22:45Z
   Total Products: 17
 - [EG All Products - DO NOT EDIT](https://jvn.merchmadeeasy.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu'elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-16T18:09:37Z
+  Updated: 2026-12-31T12:22:45Z
   Total Products: 22
 - [$20.26 ](https://jvn.merchmadeeasy.com/collections/20-26-)
-  Updated: 2026-12-16T18:09:37Z
+  Updated: 2026-12-31T12:22:45Z
   Total Products: 2
 
 ## Store Pages
