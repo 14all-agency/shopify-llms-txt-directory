@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-08-09T10:55:08Z
 - Contact Email: help@indiangoods.shop
-- Updated At: 2026-12-25T16:47:09.025Z
+- Updated At: 2027-01-01T20:47:06.351Z
 
 ## Products
 
@@ -576,6 +576,8 @@
   Price: $21.99 USD — $273.67 USD
 - [Everest Ayurveda Rasnasapthakam Kashaya Sookshma Choornam](https://www.indiangoods.shop/products/everest-ayurveda-rasnasapthakam-kashaya-sookshma-choornam)
   Price: $12.99 USD
+- [Inatur Almond Oil](https://www.indiangoods.shop/products/inatur-almond-oil-1)
+  Price: $9.51 USD — $44.38 USD
 - [Avene Cleanance Very High Protection SPF 50+](https://www.indiangoods.shop/products/avene-cleanance-very-high-protection-spf-50)
   Price: $49.01 USD — $228.73 USD
 - [Everest Ayurveda Sathavaryadi Kashaya Sookshma Choornam](https://www.indiangoods.shop/products/everest-ayurveda-sathavaryadi-kashaya-sookshma-choornam)
@@ -700,6 +702,8 @@
   Price: $18.31 USD — $85.45 USD
 - [Chemist At Play Intensely Hydrating Gel Sunscreen SPF 50+](https://www.indiangoods.shop/products/chemist-at-play-intensely-hydrating-gel-sunscreen-spf-50)
   Price: $12.07 USD — $56.33 USD
+- [Bath & Body Works Champagne Toast Lip Gloss](https://www.indiangoods.shop/products/bath-body-works-champagne-toast-lip-gloss)
+  Price: $30.99 USD — $144.63 USD
 - [Bath & Body Works Mahogany Teakwood Body Scrub](https://www.indiangoods.shop/products/bath-body-works-mahogany-teakwood-body-scrub)
   Price: $55.99 USD — $261.31 USD
 - [Bath & Body Works Gingham Gorgeous Daily Nourishing Body Lotion](https://www.indiangoods.shop/products/bath-body-works-gingham-gorgeous-daily-nourishing-body-lotion-1)
@@ -2062,6 +2066,8 @@
   Price: $16.45 USD — $76.77 USD
 - [The Plant Fix Plix 23% Vitamin C Guava Face Serum & Vitamin C Guava Juicy Face Wash Combo](https://www.indiangoods.shop/products/the-plant-fix-plix-23-vitamin-c-guava-face-serum-vitamin-c-guava-juicy-face-wash-combo)
   Price: $31.61 USD — $147.52 USD
+- [Blue Heaven Butter & Balm Peptide Infused Tinted Lip Balm with SPF20 PA++ 15g - Cherry](https://www.indiangoods.shop/products/blue-heaven-butter-balm-peptide-infused-tinted-lip-balm-with-spf20-pa-15g-cherry)
+  Price: $8.00 USD — $37.34 USD
 - [Bakson's Homeopathy Immuno Aid Drops](https://www.indiangoods.shop/products/baksons-homeopathy-immuno-aid-drops)
   Price: $9.22 USD
 - [Plum Oat & 1% Ceramide Barrier Care Face Wash](https://www.indiangoods.shop/products/plum-oat-1-ceramide-barrier-care-face-wash)
@@ -2132,8 +2138,6 @@
   Price: $12.00 USD — $56.00 USD
 - [Arata Body Wash Nourishing Calming And Rejuvenating - Cherry Blossom](https://www.indiangoods.shop/products/arata-body-wash-nourishing-calming-and-rejuvenating-cherry-blossom)
   Price: $14.00 USD — $65.34 USD
-- [Santhigiri Sirupeelai Choornam](https://www.indiangoods.shop/products/santhigiri-sirupeelai-choornam)
-  Price: $6.95 USD
 - [Hamdard Zamad Shabab](https://www.indiangoods.shop/products/hamdard-zamad-shabab)
   Price: $3.23 USD
 - [Hamdard Qurs Sj](https://www.indiangoods.shop/products/hamdard-qurs-sj)
@@ -2216,8 +2220,6 @@
   Price: $5.24 USD
 - [Santhigiri Thriphala Choornam](https://www.indiangoods.shop/products/santhigiri-thriphala-choornam)
   Price: $6.13 USD — $14.37 USD
-- [Hamdard Maul Laham Do-Atisha](https://www.indiangoods.shop/products/hamdard-maul-laham-do-atisha)
-  Price: $18.18 USD
 - [Santhigiri CP Gulika](https://www.indiangoods.shop/products/santhigiri-cp-gulika)
   Price: $11.86 USD
 - [Hamdard Maussehat](https://www.indiangoods.shop/products/hamdard-maussehat)
@@ -2358,30 +2360,28 @@
   Price: $61.59 USD — $287.44 USD
 - [Hamdard Sharbat Ushba Khas](https://www.indiangoods.shop/products/hamdard-sharbat-ushba-khas)
   Price: $18.10 USD
-- [Santhigiri Patoladi Ghritham](https://www.indiangoods.shop/products/santhigiri-patoladi-ghritham)
-  Price: $8.86 USD
-[List Continued](https://www.indiangoods.shop/a/llms-agent/llms.txt?shop=indiangoodsgenie.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NzM5NjAwNDMzMzE0LCJsYXN0X3ZhbHVlIjoiODczOTYwMDQzMzMxNCJ9)
+[List Continued](https://www.indiangoods.shop/a/llms-agent/llms.txt?shop=indiangoodsgenie.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NzM5NjAwMzAyMjQyLCJsYXN0X3ZhbHVlIjoiODczOTYwMDMwMjI0MiJ9)
 
 ## Collections
 
 - [Himalaya Herbals](https://www.indiangoods.shop/collections/himalaya-products)
   Total Products: 404
 - [Health & Wellness](https://www.indiangoods.shop/collections/health-wellness)
-  Total Products: 29497
+  Total Products: 29507
 - [Kottakkal Arya Vaidya Sala](https://www.indiangoods.shop/collections/kottakkal-arya-vaidya-sala)
   Total Products: 353
 - [Beauty & Personal Care](https://www.indiangoods.shop/collections/beauty-personal-care)
-  Total Products: 58879
+  Total Products: 59859
 - [Homeopathy Products](https://www.indiangoods.shop/collections/homeopathy-products)
   Total Products: 7092
 - [Ayurvedic Products](https://www.indiangoods.shop/collections/ayurvedic-products)
-  Total Products: 21212
+  Total Products: 21219
 - [Food](https://www.indiangoods.shop/collections/food)
-  Total Products: 31650
+  Total Products: 31658
 - [all](https://www.indiangoods.shop/collections/all)
-  Total Products: 123193
+  Total Products: 124570
 - [Baby & Kids](https://www.indiangoods.shop/collections/baby-kids)
-  Total Products: 4214
+  Total Products: 4221
 - [Dhootapapeswar](https://www.indiangoods.shop/collections/dhootapapeswar)
   Total Products: 256
 - [Patanjali](https://www.indiangoods.shop/collections/patanjali)
@@ -2399,13 +2399,13 @@
 - [Bjain Homeopathy](https://www.indiangoods.shop/collections/bjain-homeopathy)
   Total Products: 317
 - [Aaryanveda](https://www.indiangoods.shop/collections/aaryanveda)
-  Total Products: 65
+  Total Products: 66
 - [Add Me Foods](https://www.indiangoods.shop/collections/add-me-foods)
   Total Products: 21
 - [Aqualogica](https://www.indiangoods.shop/collections/aqualogica)
   Total Products: 70
 - [Bare Anatomy](https://www.indiangoods.shop/collections/bare-anatomy)
-  Total Products: 53
+  Total Products: 58
 - [Boldfit](https://www.indiangoods.shop/collections/boldfit)
   Total Products: 52
 - [Chemist At Play](https://www.indiangoods.shop/collections/chemist-at-play)
@@ -2435,7 +2435,7 @@
 - [Kimirica](https://www.indiangoods.shop/collections/kimirica)
   Total Products: 93
 - [Krishna's Herbal & Ayurveda](https://www.indiangoods.shop/collections/krishnas-herbal-ayurveda)
-  Total Products: 152
+  Total Products: 161
 - [Kudos Ayurveda](https://www.indiangoods.shop/collections/kudos-ayurveda)
   Total Products: 25
 - [Lama Ayurvedic Products](https://www.indiangoods.shop/collections/lama-ayurvedic-products)
@@ -2443,7 +2443,7 @@
 - [LDD Bioscience Homeopathy](https://www.indiangoods.shop/collections/ldd-bioscience-homeopathy)
   Total Products: 77
 - [Lord's Homeopathy](https://www.indiangoods.shop/collections/lords-homeopathy)
-  Total Products: 263
+  Total Products: 264
 - [Maharishi Ayurveda](https://www.indiangoods.shop/collections/maharishi-ayurveda)
   Total Products: 172
 - [Man Matters](https://www.indiangoods.shop/collections/man-matters)
@@ -2461,7 +2461,7 @@
 - [Ayurvedic Creams](https://www.indiangoods.shop/collections/ayurvedic-creams)
   Total Products: 141
 - [Ayurvedic Drinks](https://www.indiangoods.shop/collections/ayurvedic-drinks)
-  Total Products: 753
+  Total Products: 758
 - [Ayurvedic Drops](https://www.indiangoods.shop/collections/ayurvedic-drops)
   Total Products: 295
 - [Ayurvedic Gels](https://www.indiangoods.shop/collections/ayurvedic-gels)
@@ -2469,7 +2469,7 @@
 - [Ayurvedic Granules](https://www.indiangoods.shop/collections/ayurvedic-granules)
   Total Products: 76
 - [Ayurvedic Gummies](https://www.indiangoods.shop/collections/ayurvedic-gummies)
-  Total Products: 148
+  Total Products: 149
 - [Ayurvedic Kits](https://www.indiangoods.shop/collections/ayurvedic-kits)
   Total Products: 113
 - [Ayurvedic Massage Oils](https://www.indiangoods.shop/collections/ayurvedic-massage-oils)
@@ -2521,67 +2521,67 @@
 - [Unani Products](https://www.indiangoods.shop/collections/unani-products)
   Total Products: 996
 - [Hair Care Products](https://www.indiangoods.shop/collections/hair-care-products)
-  Total Products: 8062
+  Total Products: 8154
 - [Conditioners](https://www.indiangoods.shop/collections/conditioners)
-  Total Products: 1127
+  Total Products: 1138
 - [Dry Shampoo](https://www.indiangoods.shop/collections/dry-shampoo)
-  Total Products: 70
+  Total Products: 72
 - [Hair Cleansers](https://www.indiangoods.shop/collections/hair-cleansers)
-  Total Products: 169
+  Total Products: 185
 - [Hair Kit](https://www.indiangoods.shop/collections/hair-kit)
-  Total Products: 140
+  Total Products: 147
 - [Hair Masks](https://www.indiangoods.shop/collections/hair-masks)
-  Total Products: 1317
+  Total Products: 1342
 - [Hair Oils](https://www.indiangoods.shop/collections/hair-oils)
-  Total Products: 2151
+  Total Products: 2164
 - [Hair Serums](https://www.indiangoods.shop/collections/hair-serums)
-  Total Products: 748
+  Total Products: 757
 - [Hair Supplements](https://www.indiangoods.shop/collections/hair-supplements)
-  Total Products: 176
+  Total Products: 183
 - [Shampoos](https://www.indiangoods.shop/collections/shampoo)
-  Total Products: 2510
+  Total Products: 2532
 - [Hair Creams](https://www.indiangoods.shop/collections/hair-creams)
   Total Products: 91
 - [Hair Removal](https://www.indiangoods.shop/collections/hair-removal)
-  Total Products: 153
+  Total Products: 163
 - [Hair Styling](https://www.indiangoods.shop/collections/hair-styling)
-  Total Products: 1309
+  Total Products: 1327
 - [Gels & Waxes](https://www.indiangoods.shop/collections/gels-waxes)
-  Total Products: 230
+  Total Products: 237
 - [Hair Colors](https://www.indiangoods.shop/collections/hair-colors)
-  Total Products: 944
+  Total Products: 954
 - [Hair Spray](https://www.indiangoods.shop/collections/hair-spray)
-  Total Products: 181
+  Total Products: 184
 - [Hair Combs](https://www.indiangoods.shop/collections/hair-combs)
-  Total Products: 256
+  Total Products: 278
 - [Eye Care Products](https://www.indiangoods.shop/collections/eye-care-products)
   Total Products: 552
 - [Eye Makeup Remover](https://www.indiangoods.shop/collections/eye-makeup-remover)
-  Total Products: 13
+  Total Products: 14
 - [Eye Shadow](https://www.indiangoods.shop/collections/eye-shadow)
-  Total Products: 1187
+  Total Products: 1188
 - [Eyebrow Enhancer](https://www.indiangoods.shop/collections/eyebrow-enhancer)
-  Total Products: 352
+  Total Products: 356
 - [Eyeliner](https://www.indiangoods.shop/collections/eyeliner)
-  Total Products: 881
+  Total Products: 933
 - [Eyelashes](https://www.indiangoods.shop/collections/eyelashes)
-  Total Products: 179
+  Total Products: 190
 - [Kajal](https://www.indiangoods.shop/collections/kajal)
-  Total Products: 380
+  Total Products: 382
 - [Mascara](https://www.indiangoods.shop/collections/mascara)
-  Total Products: 232
+  Total Products: 235
 - [Face Care Products](https://www.indiangoods.shop/collections/face-care-products)
-  Total Products: 6782
+  Total Products: 6928
 - [Hand Wash](https://www.indiangoods.shop/collections/hand-wash)
   Total Products: 42
 - [BB and CC Creams](https://www.indiangoods.shop/collections/bb-and-cc-creams)
   Total Products: 186
 - [Blush](https://www.indiangoods.shop/collections/blush)
-  Total Products: 866
+  Total Products: 867
 - [Bronzer](https://www.indiangoods.shop/collections/bronzer)
   Total Products: 95
 - [Compact Powder](https://www.indiangoods.shop/collections/compact-powder)
-  Total Products: 631
+  Total Products: 640
 - [Concealer](https://www.indiangoods.shop/collections/concealer)
   Total Products: 1044
 - [Contour](https://www.indiangoods.shop/collections/contour)
@@ -2589,87 +2589,87 @@
 - [Setting Spray](https://www.indiangoods.shop/collections/setting-spray)
   Total Products: 71
 - [Face Primer](https://www.indiangoods.shop/collections/face-primer)
-  Total Products: 375
+  Total Products: 406
 - [Foundation](https://www.indiangoods.shop/collections/foundation)
-  Total Products: 1972
+  Total Products: 1981
 - [Highlighters](https://www.indiangoods.shop/collections/highlighters)
-  Total Products: 439
+  Total Products: 440
 - [Loose Powder](https://www.indiangoods.shop/collections/loose-powder)
-  Total Products: 316
+  Total Products: 324
 - [Makeup Remover](https://www.indiangoods.shop/collections/makeup-remover)
-  Total Products: 125
+  Total Products: 130
 - [Sindoor](https://www.indiangoods.shop/collections/sindoor)
   Total Products: 65
 - [Lip Care Products](https://www.indiangoods.shop/collections/lip-care-products)
-  Total Products: 1447
+  Total Products: 1448
 - [Lip Crayon](https://www.indiangoods.shop/collections/lip-crayon)
-  Total Products: 419
+  Total Products: 496
 - [Lip Gloss](https://www.indiangoods.shop/collections/lip-gloss)
-  Total Products: 786
+  Total Products: 847
 - [Lip Liner](https://www.indiangoods.shop/collections/lip-liner)
-  Total Products: 360
+  Total Products: 361
 - [Lip Tint](https://www.indiangoods.shop/collections/lip-tint)
-  Total Products: 591
+  Total Products: 592
 - [Lipstick](https://www.indiangoods.shop/collections/lipstick)
-  Total Products: 2959
+  Total Products: 3001
 - [Liquid Lipstick](https://www.indiangoods.shop/collections/liquid-lipstick)
-  Total Products: 2011
+  Total Products: 2019
 - [Nails](https://www.indiangoods.shop/collections/nails)
-  Total Products: 626
+  Total Products: 630
 - [Tools & Brushes](https://www.indiangoods.shop/collections/tools-brushes)
-  Total Products: 1249
+  Total Products: 1353
 - [Blush Brush](https://www.indiangoods.shop/collections/blush-brush)
-  Total Products: 67
+  Total Products: 74
 - [Eye Brush](https://www.indiangoods.shop/collections/eye-brush)
-  Total Products: 254
+  Total Products: 268
 - [Face Brush](https://www.indiangoods.shop/collections/face-brush)
-  Total Products: 687
+  Total Products: 705
 - [Lip Brush](https://www.indiangoods.shop/collections/lip-brush)
-  Total Products: 34
+  Total Products: 35
 - [Bath & Shower](https://www.indiangoods.shop/collections/bath-shower)
-  Total Products: 3615
+  Total Products: 3686
 - [Bath Powder](https://www.indiangoods.shop/collections/bath-powder)
-  Total Products: 50
+  Total Products: 52
 - [Bath Salts](https://www.indiangoods.shop/collections/bath-salts)
-  Total Products: 111
+  Total Products: 114
 - [Bath Scrubs](https://www.indiangoods.shop/collections/bath-scrubs)
-  Total Products: 219
+  Total Products: 230
 - [Body Wash](https://www.indiangoods.shop/collections/body-wash)
-  Total Products: 939
+  Total Products: 942
 - [Shower Gel](https://www.indiangoods.shop/collections/shower-gel)
-  Total Products: 425
+  Total Products: 436
 - [Soaps](https://www.indiangoods.shop/collections/soaps)
-  Total Products: 1903
+  Total Products: 1917
 - [Bath Accessories](https://www.indiangoods.shop/collections/bath-accessories)
-  Total Products: 134
+  Total Products: 169
 - [Body Care Products](https://www.indiangoods.shop/collections/body-care-products)
-  Total Products: 5397
+  Total Products: 5452
 - [Body Butter](https://www.indiangoods.shop/collections/body-butter)
-  Total Products: 293
+  Total Products: 297
 - [Body Care Tools](https://www.indiangoods.shop/collections/body-care-tools)
-  Total Products: 39
+  Total Products: 43
 - [Body Creams](https://www.indiangoods.shop/collections/body-creams)
   Total Products: 197
 - [Body Lotions](https://www.indiangoods.shop/collections/body-lotions)
-  Total Products: 1396
+  Total Products: 1406
 - [Body Mists](https://www.indiangoods.shop/collections/body-mists)
-  Total Products: 191
+  Total Products: 195
 - [Body Oils](https://www.indiangoods.shop/collections/body-oils)
-  Total Products: 471
+  Total Products: 480
 - [Essential Oils](https://www.indiangoods.shop/collections/essential-oils)
-  Total Products: 1641
+  Total Products: 1643
 - [Massage Oils](https://www.indiangoods.shop/collections/massage-oils)
-  Total Products: 262
+  Total Products: 263
 - [Perfumes & Deodorants](https://www.indiangoods.shop/collections/perfumes-deodorants)
-  Total Products: 660
+  Total Products: 684
 - [Talcum Powder](https://www.indiangoods.shop/collections/talcum-powder)
   Total Products: 127
 - [Under Arm Creams](https://www.indiangoods.shop/collections/under-arm-creams)
   Total Products: 114
 - [Cleansers](https://www.indiangoods.shop/collections/cleansers)
-  Total Products: 1342
+  Total Products: 1345
 - [Face Wash](https://www.indiangoods.shop/collections/face-wash)
-  Total Products: 2292
+  Total Products: 2298
 - [Face Wipes](https://www.indiangoods.shop/collections/face-wipes)
   Total Products: 44
 - [Micellar Water](https://www.indiangoods.shop/collections/micellar-water)
@@ -2683,9 +2683,9 @@
 - [Under Eye Creams and Serums](https://www.indiangoods.shop/collections/under-eye-creams-and-serums)
   Total Products: 474
 - [Feminine Hygiene](https://www.indiangoods.shop/collections/feminine-hygiene)
-  Total Products: 294
+  Total Products: 295
 - [Intimate Care](https://www.indiangoods.shop/collections/intimate-care)
-  Total Products: 100
+  Total Products: 101
 - [Intimate Wash](https://www.indiangoods.shop/collections/intimate-wash)
   Total Products: 91
 - [Menstrual Cups](https://www.indiangoods.shop/collections/menstrual-cups)
@@ -2697,15 +2697,15 @@
 - [Tampons](https://www.indiangoods.shop/collections/tampons)
   Total Products: 11
 - [Foot Creams](https://www.indiangoods.shop/collections/foot-cream)
-  Total Products: 175
+  Total Products: 178
 - [Hand Creams](https://www.indiangoods.shop/collections/hand-creams)
   Total Products: 240
 - [Manicure Pedicure Tools & Kits](https://www.indiangoods.shop/collections/manicure-pedicure-tools-kits)
-  Total Products: 77
+  Total Products: 91
 - [Sanitizers](https://www.indiangoods.shop/collections/sanitizers)
   Total Products: 0
 - [Lip Balms](https://www.indiangoods.shop/collections/lip-balms)
-  Total Products: 1138
+  Total Products: 1139
 - [Lip Masks](https://www.indiangoods.shop/collections/lip-masks)
   Total Products: 96
 - [Lip Oils](https://www.indiangoods.shop/collections/lip-oil)
@@ -2713,19 +2713,19 @@
 - [Lip Scrubs](https://www.indiangoods.shop/collections/lip-scrubs)
   Total Products: 123
 - [Masks](https://www.indiangoods.shop/collections/masks)
-  Total Products: 3015
+  Total Products: 3082
 - [Face Bleach](https://www.indiangoods.shop/collections/face-bleach)
   Total Products: 69
 - [Face Masks](https://www.indiangoods.shop/collections/face-masks)
   Total Products: 1164
 - [Face Packs](https://www.indiangoods.shop/collections/face-packs)
-  Total Products: 1336
+  Total Products: 1393
 - [Facial Kit](https://www.indiangoods.shop/collections/facial-kit)
-  Total Products: 353
+  Total Products: 359
 - [Sheet Masks](https://www.indiangoods.shop/collections/sheet-masks)
-  Total Products: 343
+  Total Products: 350
 - [Face Care Tools](https://www.indiangoods.shop/collections/face-care-tools)
-  Total Products: 115
+  Total Products: 129
 - [Maternity Care](https://www.indiangoods.shop/collections/maternity-care)
   Total Products: 121
 - [Breast Firming Cream & Oil](https://www.indiangoods.shop/collections/breast-firming-cream-oil)
@@ -2735,11 +2735,11 @@
 - [Stretch Mark Cream & Oil](https://www.indiangoods.shop/collections/stretch-mark-cream-oil)
   Total Products: 75
 - [Men's Grooming](https://www.indiangoods.shop/collections/mens-grooming)
-  Total Products: 686
+  Total Products: 697
 - [Beard Color](https://www.indiangoods.shop/collections/beard-color)
   Total Products: 28
 - [Beard Oil & Cream](https://www.indiangoods.shop/collections/beard-oil-cream)
-  Total Products: 128
+  Total Products: 132
 - [Mustache Oil](https://www.indiangoods.shop/collections/mustache-oil)
   Total Products: 13
 - [Beard Wash](https://www.indiangoods.shop/collections/beard-wash)
@@ -2749,7 +2749,7 @@
 - [Men Body Oils](https://www.indiangoods.shop/collections/men-body-oils)
   Total Products: 6
 - [Men Body Wash](https://www.indiangoods.shop/collections/men-body-wash)
-  Total Products: 57
+  Total Products: 58
 - [Men Cleansers](https://www.indiangoods.shop/collections/men-cleansers)
   Total Products: 7
 - [Men Conditioners](https://www.indiangoods.shop/collections/men-conditioners)
@@ -2759,7 +2759,7 @@
 - [Men Face Scrubs](https://www.indiangoods.shop/collections/men-face-scrubs)
   Total Products: 17
 - [Available Products](https://www.indiangoods.shop/collections/available-products)
-  Total Products: 123193
+  Total Products: 124570
 - [Men Face Wash](https://www.indiangoods.shop/collections/men-face-wash)
   Total Products: 89
 - [Men Hair Color](https://www.indiangoods.shop/collections/men-hair-color)
@@ -2775,21 +2775,21 @@
 - [Men Lip Balms](https://www.indiangoods.shop/collections/men-lip-balms)
   Total Products: 13
 - [Men Powder](https://www.indiangoods.shop/collections/men-powder)
-  Total Products: 2
+  Total Products: 4
 - [Men Shampoo](https://www.indiangoods.shop/collections/men-shampoo)
   Total Products: 19
 - [Men Soaps](https://www.indiangoods.shop/collections/men-soaps)
   Total Products: 17
 - [Pre & Post Shaves](https://www.indiangoods.shop/collections/pre-post-shaves)
-  Total Products: 48
+  Total Products: 50
 - [Shaving Creams](https://www.indiangoods.shop/collections/shaving-creams)
-  Total Products: 34
+  Total Products: 35
 - [Shaving Foams](https://www.indiangoods.shop/collections/shaving-foams)
   Total Products: 29
 - [Shaving Gel](https://www.indiangoods.shop/collections/shaving-gel)
-  Total Products: 21
+  Total Products: 22
 - [Moisturizers](https://www.indiangoods.shop/collections/moisturizers)
-  Total Products: 8543
+  Total Products: 8572
 - [Anti Wrinkle Creams](https://www.indiangoods.shop/collections/anti-wrinkle-creams)
   Total Products: 44
 - [Carrier Oil](https://www.indiangoods.shop/collections/carrier-oil)
@@ -2797,51 +2797,51 @@
 - [Day Creams](https://www.indiangoods.shop/collections/day-creams)
   Total Products: 428
 - [Face Cream](https://www.indiangoods.shop/collections/face-cream)
-  Total Products: 1638
+  Total Products: 1642
 - [Face Gels](https://www.indiangoods.shop/collections/face-gels)
-  Total Products: 792
+  Total Products: 797
 - [Face Moisturizers](https://www.indiangoods.shop/collections/face-moisturizers)
-  Total Products: 1102
+  Total Products: 1107
 - [Face Oils](https://www.indiangoods.shop/collections/face-oils)
-  Total Products: 584
+  Total Products: 587
 - [Neck Cream](https://www.indiangoods.shop/collections/neck-cream)
   Total Products: 25
 - [Night Creams](https://www.indiangoods.shop/collections/night-creams)
   Total Products: 477
 - [Serums and Essence](https://www.indiangoods.shop/collections/serums-and-essence)
-  Total Products: 2749
+  Total Products: 2752
 - [Sunscreen](https://www.indiangoods.shop/collections/sunscreen)
-  Total Products: 1336
+  Total Products: 1343
 - [Oral Care](https://www.indiangoods.shop/collections/oral-care)
-  Total Products: 477
+  Total Products: 637
 - [Mouthwash](https://www.indiangoods.shop/collections/mouthwash)
-  Total Products: 1
+  Total Products: 17
 - [Tooth Powder](https://www.indiangoods.shop/collections/tooth-powder)
-  Total Products: 77
+  Total Products: 80
 - [Tooth Powder](https://www.indiangoods.shop/collections/tooth-powder-1)
-  Total Products: 77
+  Total Products: 80
 - [Toothbrush](https://www.indiangoods.shop/collections/toothbrush)
-  Total Products: 44
+  Total Products: 101
 - [Toothpaste](https://www.indiangoods.shop/collections/toothpaste)
-  Total Products: 186
+  Total Products: 273
 - [Tongue Cleaners](https://www.indiangoods.shop/collections/tongue-cleaners)
-  Total Products: 28
+  Total Products: 68
 - [Skin Supplements](https://www.indiangoods.shop/collections/skin-supplements)
-  Total Products: 323
+  Total Products: 324
 - [Gummies](https://www.indiangoods.shop/collections/gummies)
   Total Products: 112
 - [Toners & Mists](https://www.indiangoods.shop/collections/toners-mists)
-  Total Products: 1156
+  Total Products: 1162
 - [Face Mists](https://www.indiangoods.shop/collections/face-mists)
-  Total Products: 223
+  Total Products: 225
 - [Face Toner](https://www.indiangoods.shop/collections/face-toner)
-  Total Products: 956
+  Total Products: 960
 - [Makeup](https://www.indiangoods.shop/collections/makeup)
-  Total Products: 18202
+  Total Products: 18574
 - [Cosmetics](https://www.indiangoods.shop/collections/cosmetics)
-  Total Products: 18202
+  Total Products: 18574
 - [Beauty Care Products](https://www.indiangoods.shop/collections/beauty-care-products)
-  Total Products: 26493
+  Total Products: 26920
 - [Sweets](https://www.indiangoods.shop/collections/sweets)
   Total Products: 3145
 - [Indian Sweets](https://www.indiangoods.shop/collections/indian-sweets)
@@ -2933,11 +2933,11 @@
 - [Green Tea](https://www.indiangoods.shop/collections/green-tea)
   Total Products: 825
 - [Herbal Tea](https://www.indiangoods.shop/collections/herbal-tea)
-  Total Products: 1306
+  Total Products: 1307
 - [Masala Tea](https://www.indiangoods.shop/collections/masala-tea)
   Total Products: 209
 - [Coffee Powders](https://www.indiangoods.shop/collections/coffee-powders)
-  Total Products: 402
+  Total Products: 408
 - [Coffee Beans](https://www.indiangoods.shop/collections/coffee-beans)
   Total Products: 23
 - [Drinks & Beverages](https://www.indiangoods.shop/collections/drinks-beverages)
@@ -2975,7 +2975,7 @@
 - [Bilona Ghee](https://www.indiangoods.shop/collections/bilona-ghee)
   Total Products: 101
 - [Oils](https://www.indiangoods.shop/collections/oils)
-  Total Products: 656
+  Total Products: 657
 - [Sesame Oil](https://www.indiangoods.shop/collections/sesame-oil)
   Total Products: 104
 - [Castor Oil](https://www.indiangoods.shop/collections/castor-oil)
@@ -3109,7 +3109,7 @@
 - [Oats](https://www.indiangoods.shop/collections/oats)
   Total Products: 132
 - [Salt](https://www.indiangoods.shop/collections/salt)
-  Total Products: 188
+  Total Products: 208
 - [Sugar](https://www.indiangoods.shop/collections/sugar)
   Total Products: 190
 - [Sugar Free](https://www.indiangoods.shop/collections/sugar-free)
@@ -3161,7 +3161,7 @@
 - [Ready Meals](https://www.indiangoods.shop/collections/ready-meals)
   Total Products: 386
 - [Mouth Freshener](https://www.indiangoods.shop/collections/mouth-freshener)
-  Total Products: 406
+  Total Products: 407
 - [Instant Mixes](https://www.indiangoods.shop/collections/instant-mixes)
   Total Products: 428
 - [Dosa Mix](https://www.indiangoods.shop/collections/dosa-mix)
@@ -3171,17 +3171,17 @@
 - [Men Hair Masks](https://www.indiangoods.shop/collections/men-hair-masks)
   Total Products: 2
 - [Men Grooming Kit](https://www.indiangoods.shop/collections/men-grooming-kit)
-  Total Products: 34
+  Total Products: 35
 - [Men Face Toner & Mask](https://www.indiangoods.shop/collections/men-face-toner-mask)
   Total Products: 3
 - [Makeup Pouches](https://www.indiangoods.shop/collections/makeup-pouches)
-  Total Products: 62
+  Total Products: 80
 - [Nail Polish](https://www.indiangoods.shop/collections/nail-polish)
-  Total Products: 252
+  Total Products: 254
 - [Nail Art Kits](https://www.indiangoods.shop/collections/nail-art-kits)
-  Total Products: 373
+  Total Products: 377
 - [Make Up Kit](https://www.indiangoods.shop/collections/make-up-kit)
-  Total Products: 90
+  Total Products: 217
 - [Kumkum](https://www.indiangoods.shop/collections/kumkum)
   Total Products: 8
 - [Medilexicon Homeopathy](https://www.indiangoods.shop/collections/medilexicon-homeopathy)
@@ -3285,7 +3285,7 @@
 - [Wagh Bakri](https://www.indiangoods.shop/collections/wagh-bakri)
   Total Products: 16
 - [Face Makeup](https://www.indiangoods.shop/collections/face-makeup)
-  Total Products: 6146
+  Total Products: 6292
 - [Sadar Dawakhana](https://www.indiangoods.shop/collections/sadar-dawakhana)
   Total Products: 24
 - [Sagar Ayurveda](https://www.indiangoods.shop/collections/sagar-ayurveda)
@@ -3329,7 +3329,7 @@
 - [Sri Jain Ayurvedic Pharmacy](https://www.indiangoods.shop/collections/sri-jain-ayurvedic-pharmacy)
   Total Products: 68
 - [Sri Sri Tattva](https://www.indiangoods.shop/collections/sri-sri-tattva)
-  Total Products: 364
+  Total Products: 363
 - [St. George's Homeopathy](https://www.indiangoods.shop/collections/st-georges-homeopathy)
   Total Products: 223
 - [Sun Scoop](https://www.indiangoods.shop/collections/sun-scoop)
@@ -3369,7 +3369,7 @@
 - [Vanarc Organic Rituals](https://www.indiangoods.shop/collections/vanarc-organic-rituals)
   Total Products: 13
 - [Vasu Health Care](https://www.indiangoods.shop/collections/vasu-health-care)
-  Total Products: 53
+  Total Products: 0
 - [Vedi Herbals](https://www.indiangoods.shop/collections/vedi-herbals)
   Total Products: 19
 - [VedicTrust](https://www.indiangoods.shop/collections/vedictrust)
@@ -3417,13 +3417,13 @@
 - [Men Hair Care](https://www.indiangoods.shop/collections/men-hair-care)
   Total Products: 57
 - [Men Body Care](https://www.indiangoods.shop/collections/men-body-care)
-  Total Products: 107
+  Total Products: 108
 - [Garnier](https://www.indiangoods.shop/collections/garnier)
   Total Products: 84
 - [Top Picks](https://www.indiangoods.shop/collections/top-picks)
-  Total Products: 123193
+  Total Products: 124570
 - [New Arrivals](https://www.indiangoods.shop/collections/new-arrivals)
-  Total Products: 123193
+  Total Products: 124570
 - [Dhootapapeshwar](https://www.indiangoods.shop/collections/dhootapapeshwar)
   Total Products: 256
 - [Reginald Men](https://www.indiangoods.shop/collections/reginald-men)
@@ -3441,7 +3441,7 @@
 - [WishCare](https://www.indiangoods.shop/collections/wishcare)
   Total Products: 108
 - [Forest Essentials](https://www.indiangoods.shop/collections/forest-essentials)
-  Total Products: 280
+  Total Products: 281
 - [L'Oreal Paris](https://www.indiangoods.shop/collections/loreal-paris)
   Total Products: 294
 - [Professional O3+](https://www.indiangoods.shop/collections/professional-o3)
@@ -3471,11 +3471,11 @@
 - [Indulekha](https://www.indiangoods.shop/collections/indulekha)
   Total Products: 11
 - [BeBodywise](https://www.indiangoods.shop/collections/bebodywise)
-  Total Products: 113
+  Total Products: 114
 - [Britannia](https://www.indiangoods.shop/collections/britannia)
   Total Products: 18
 - [Cleansing](https://www.indiangoods.shop/collections/cleansing)
-  Total Products: 4281
+  Total Products: 4295
 - [Skin Brightening](https://www.indiangoods.shop/collections/skin-brightening)
   Total Products: 141
 - [Shop By Skin Concern](https://www.indiangoods.shop/collections/shop-by-skin-concern)
@@ -3485,7 +3485,7 @@
 - [Pigmentation](https://www.indiangoods.shop/collections/pigmentation)
   Total Products: 68
 - [Anti Ageing](https://www.indiangoods.shop/collections/anti-ageing)
-  Total Products: 440
+  Total Products: 443
 - [Laddu](https://www.indiangoods.shop/collections/laddu)
   Total Products: 601
 - [Motichoor Ladoo](https://www.indiangoods.shop/collections/motichoor-ladoo)
@@ -3541,19 +3541,19 @@
 - [Giloy (Guduchi) -](https://www.indiangoods.shop/collections/giloy-guduchi)
   Total Products: 135
 - [Neem](https://www.indiangoods.shop/collections/neem)
-  Total Products: 160
+  Total Products: 163
 - [Brahmi](https://www.indiangoods.shop/collections/brahmi)
-  Total Products: 181
+  Total Products: 182
 - [Shatavari](https://www.indiangoods.shop/collections/shatavari)
   Total Products: 115
 - [Tulsi](https://www.indiangoods.shop/collections/tulsi)
-  Total Products: 145
+  Total Products: 146
 - [Haritaki](https://www.indiangoods.shop/collections/haritaki)
   Total Products: 69
 - [Avipattikar](https://www.indiangoods.shop/collections/avipattikar)
   Total Products: 36
 - [Isabgol (Psyllium Husk)](https://www.indiangoods.shop/collections/isabgol-psyllium-husk)
-  Total Products: 25
+  Total Products: 26
 - [Trikatu](https://www.indiangoods.shop/collections/trikatu)
   Total Products: 40
 - [Pippali](https://www.indiangoods.shop/collections/pippali)
@@ -3597,13 +3597,13 @@
 - [Dot & Key](https://www.indiangoods.shop/collections/dot-key)
   Total Products: 140
 - [L'Occitane](https://www.indiangoods.shop/collections/loccitane)
-  Total Products: 178
+  Total Products: 197
 - [Glenmark](https://www.indiangoods.shop/collections/glenmark)
   Total Products: 7
 - [Fixderma](https://www.indiangoods.shop/collections/fixderma)
   Total Products: 98
 - [Beauty BOGO](https://www.indiangoods.shop/collections/beauty-bogo)
-  Total Products: 554
+  Total Products: 559
 - [Modak-Sweets](https://www.indiangoods.shop/collections/modak-sweets)
   Total Products: 29
 - [God Idols](https://www.indiangoods.shop/collections/god-idols)
@@ -3611,31 +3611,31 @@
 - [Blood Sugar Wellness](https://www.indiangoods.shop/collections/blood-sugar-wellness)
   Total Products: 44
 - [Copper Bottle](https://www.indiangoods.shop/collections/copper-bottle)
-  Total Products: 71
+  Total Products: 70
 - [Indian Kitchen](https://www.indiangoods.shop/collections/indian-kitchen)
   Total Products: 284
 - [Taste of India](https://www.indiangoods.shop/collections/taste-of-india)
-  Total Products: 3770
+  Total Products: 3763
 - [Diabetic Wellness](https://www.indiangoods.shop/collections/diabetic-wellness)
   Total Products: 21
 - [Immunity Wellness](https://www.indiangoods.shop/collections/immunity-wellness)
   Total Products: 99
 - [Womens Wellness](https://www.indiangoods.shop/collections/womens-wellness)
-  Total Products: 25
+  Total Products: 24
 - [Black Friday Deals](https://www.indiangoods.shop/collections/black-friday-deals)
-  Total Products: 2044
+  Total Products: 2035
 - [Winter Wellness](https://www.indiangoods.shop/collections/winter-wellness)
   Total Products: 163
 - [Gifting Supplies](https://www.indiangoods.shop/collections/gifting-supplies)
   Total Products: 110
 - [Gift](https://www.indiangoods.shop/collections/gift)
-  Total Products: 447
+  Total Products: 441
 - [Books](https://www.indiangoods.shop/collections/books)
-  Total Products: 31655
+  Total Products: 31602
 - [Cookware Sets](https://www.indiangoods.shop/collections/cookware-sets)
   Total Products: 199
 - [Dinner Sets](https://www.indiangoods.shop/collections/dinner-sets)
-  Total Products: 94
+  Total Products: 104
 
 ## Blogs
 
