@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-09-09T16:09:52Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-24T01:17:39.248Z
+- Updated At: 2027-01-01T01:09:16.972Z
 
 ## Products
 
@@ -18,26 +18,26 @@
   Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/168477_1_310509_d_jpg.png?v=1789575323
   Price: $25.00 USD
 - [TOUR T-SHIRT - BLACK](https://tenoutwest.shop/products/photo-tour-tee): TEN US SHOWCASE PHOTO TOUR TEE in black with print on front and dates on back. 100% Cotton
-  Updated: 2026-12-18T17:33:22Z
+  Updated: 2026-12-30T06:54:36Z
   Vendor: TEN Official Store
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/168449_1_310452_d_jpg.png?v=1789576193
   - [S](https://tenoutwest.shop/products/photo-tour-tee?variant=53296412950709)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://tenoutwest.shop/products/photo-tour-tee?variant=53296412983477)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://tenoutwest.shop/products/photo-tour-tee?variant=53296413016245)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [XL](https://tenoutwest.shop/products/photo-tour-tee?variant=53296413049013)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [2XL](https://tenoutwest.shop/products/photo-tour-tee?variant=53296413081781)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [TOUR HOODIE](https://tenoutwest.shop/products/photo-tour-hoodie): TEN US SHOWCASE PHOTO TOUR HOODIE in shade "cement" with front and back print. 100% Cotton
   Updated: 2026-12-22T05:13:04Z
   Vendor: TEN Official Store
@@ -60,33 +60,33 @@
     Availability: Available
     Price: $70.00 USD
 - [TOUR CAP](https://tenoutwest.shop/products/outwest-hat): TEN OUTWEST HAT in lavender with front and back embroidery. Adjustable back closure / 100% cotton Bill/ Brim Length: 2 3/4" Crown Height: 3" Hat Sizing: 6 5/8" - 7 3/8"
-  Updated: 2026-12-21T18:26:08Z
+  Updated: 2026-12-29T22:10:07Z
   Vendor: TEN Official Store
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TENOUTWESTHAT.png?v=1789576954
-  Price: $45.00 USD
+  Price: $20.26 USD
 - [TOUR T-SHIRT (ARTWORK BY TEN) - NATURAL](https://tenoutwest.shop/products/west-tour-tee): TEN WEST TOUR TEE in shade "natural" with print on front and dates on back. 100% Cotton
-  Updated: 2026-12-21T07:13:46Z
+  Updated: 2026-12-30T04:03:27Z
   Vendor: TEN Official Store
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TENTOURTEE-NATURAL_e120102d-202f-4020-81ae-52cdbcf86fdb.png?v=1790797163
   - [S](https://tenoutwest.shop/products/west-tour-tee?variant=53296506339509)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [M](https://tenoutwest.shop/products/west-tour-tee?variant=53296506372277)
     Availability: Not Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [L](https://tenoutwest.shop/products/west-tour-tee?variant=53296506405045)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [XL](https://tenoutwest.shop/products/west-tour-tee?variant=53296506437813)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
   - [2XL](https://tenoutwest.shop/products/west-tour-tee?variant=53296506470581)
     Availability: Available
-    Price: $40.00 USD
+    Price: $20.26 USD
 - [PENDANT KEYCHAIN](https://tenoutwest.shop/products/outwest-irl-keychain): OUTWEST + IRL PENDANT KEYCHAIN SET Acrylic charms with steel wire rings OUTWEST pendant dimensions: 2.4in x .6in IRL pendant dimensions: .8in x .6in
   Updated: 2026-12-16T21:01:30Z
   Vendor: TEN Official Store
@@ -301,7 +301,7 @@
     Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TEN_CITY_EXCLUSIVE_HOODIE_CHI.png?v=1793645754
     Price: $100.00 USD
 - [CITY EXCLUSIVE TOUR CAP](https://tenoutwest.shop/products/city-exclusive-tour-cap): TEN OUTWEST HAT in black with logo on front and city specific embroidery on back. Adjustable back closure / 100% cotton Bill/ Brim Length: 2 3/4" Crown Height: 3" Hat Sizing: 6 5/8" - 7 3/8"
-  Updated: 2026-12-18T17:33:24Z
+  Updated: 2026-12-28T15:46:39Z
   Vendor: TEN Official Store
   Product Type: Accessories
   Availability: Available
@@ -309,62 +309,62 @@
   - [PORTLAND](https://tenoutwest.shop/products/city-exclusive-tour-cap?variant=53570844819637)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TEN_OUTWEST_CITY_HAT_PORTLAND.png?v=1792506498
-    Price: $50.00 USD
+    Price: $20.26 USD
   - [LOS ANGELES](https://tenoutwest.shop/products/city-exclusive-tour-cap?variant=53606849544373)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TEN_CITY_EXCLUSIVE_HAT_LA.png?v=1793026288
-    Price: $50.00 USD
+    Price: $20.26 USD
   - [HOUSTON](https://tenoutwest.shop/products/city-exclusive-tour-cap?variant=53639400423605)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TEN_CITY_EXCLUSIVE_HAT_HOUSTON.png?v=1793370649
-    Price: $50.00 USD
+    Price: $20.26 USD
   - [DALLAS](https://tenoutwest.shop/products/city-exclusive-tour-cap?variant=53639400456373)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TEN_CITY_EXCLUSIVE_HAT_DALLAS.png?v=1793370660
-    Price: $50.00 USD
+    Price: $20.26 USD
   - [CHICAGO](https://tenoutwest.shop/products/city-exclusive-tour-cap?variant=53663729418421)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TEN_CITY_EXCLUSIVE_HAT_CHI.png?v=1793645826
-    Price: $50.00 USD
+    Price: $20.26 USD
   - [ATLANTA](https://tenoutwest.shop/products/city-exclusive-tour-cap?variant=53703987626165)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TEN_CITY_EXCLUSIVE_HAT_ATLANTA.png?v=1793909114
-    Price: $50.00 USD
+    Price: $20.26 USD
   - [BALTIMORE](https://tenoutwest.shop/products/city-exclusive-tour-cap?variant=53728867909813)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TEN_CITY_EXCLUSIVE_HAT_BALT.png?v=1794249614
-    Price: $50.00 USD
+    Price: $20.26 USD
   - [BOSTON](https://tenoutwest.shop/products/city-exclusive-tour-cap?variant=53728867942581)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TEN_CITY_EXCLUSIVE_HAT_BOSTON.png?v=1794249625
-    Price: $50.00 USD
+    Price: $20.26 USD
   - [NEW YORK](https://tenoutwest.shop/products/city-exclusive-tour-cap?variant=53754276642997)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1030/7492/2677/files/TEN_CITY_EXCLUSIVE_HAT_NEW_YORK.png?v=1794504796
-    Price: $50.00 USD
+    Price: $20.26 USD
 
 ## Collections
 
 - [Home page](https://tenoutwest.shop/collections/frontpage)
-  Updated: 2026-12-23T12:25:09Z
+  Updated: 2026-12-30T12:23:44Z
   Total Products: 8
 - [Apparel](https://tenoutwest.shop/collections/apparel)
-  Updated: 2026-12-23T12:25:09Z
+  Updated: 2026-12-30T12:23:44Z
   Total Products: 4
 - [Accessories](https://tenoutwest.shop/collections/accessories)
-  Updated: 2026-12-22T12:24:54Z
+  Updated: 2026-12-30T12:23:44Z
   Total Products: 4
 - [Hats](https://tenoutwest.shop/collections/hats)
-  Updated: 2026-12-22T12:24:54Z
+  Updated: 2026-12-30T12:23:44Z
   Total Products: 2
 - [Music](https://tenoutwest.shop/collections/music)
   Updated: 2026-12-16T20:16:27Z
   Total Products: 0
 - [All](https://tenoutwest.shop/collections/all)
-  Updated: 2026-12-23T12:25:09Z
+  Updated: 2026-12-30T12:23:44Z
   Total Products: 8
 - [$20.26 Merch](https://tenoutwest.shop/collections/20-26-merch)
-  Updated: 2026-12-22T12:24:54Z
+  Updated: 2026-12-30T12:23:44Z
   Total Products: 4
 
 ## Store Pages
