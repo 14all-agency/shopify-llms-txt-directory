@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2020-01-08T15:55:40Z
 - Contact Email: info@nameplatedepot.com
-- Updated At: 2026-12-24T01:02:28.151Z
+- Updated At: 2027-01-01T00:51:04.588Z
 
 ## Products
 
 - [Sterling Silver Classic Name Necklace at NamePlateDepot](https://www.nameplatedepot.com/products/sterling-silver-classic-name-necklace): Here it is! The perfect silver name necklace. Our Personalized Classic Name Necklace in .925 Sterling Silver is a favorite. This beautiful necklace  - NamePlateDepot
-  Updated: 2026-12-15T14:36:06Z
+  Updated: 2026-12-29T01:11:56Z
   Vendor: nameplatedepot
   Product Type: Name Necklace
   Availability: Available
@@ -556,7 +556,7 @@
     Image: https://cdn.shopify.com/s/files/1/0305/6625/2589/products/JME001-3.jpg?v=1766256561
     Price: $615.50 USD
 - [Big 3D Double Plated CZ Nameplate Necklace with Crown at NamePlateDepot](https://www.nameplatedepot.com/products/big-3d-double-plated-cz-nameplate-necklace-with-crown): Admirably opulent, this Big 3D Double Plated CZ Nameplate Necklace with Crown is the perfect statement piece for the modern queen. Featuring a  - NamePlateDepot
-  Updated: 2026-12-10T20:23:14Z
+  Updated: 2026-12-24T22:03:59Z
   Vendor: nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1546,7 +1546,7 @@
     Availability: Not Available
     Price: $2,846.50 USD
 - [Our Everlasting Love: 3D Name Plate Necklace in 10K / 14K Gold -](https://www.nameplatedepot.com/products/custom-3d-name-plate-necklace-in-10k-14k-gold): Our Everlasting Love Nameplate Necklace serves as a beautiful reminder of the ones we hold dear. Expertly personalized and custom-made, this piece  - NamePlateDepot
-  Updated: 2026-12-10T20:23:25Z
+  Updated: 2026-12-24T22:04:02Z
   Vendor: Nameplatedepot
   Product Type: Double Plated / 3D
   Availability: Available
@@ -1936,10 +1936,10 @@
 ## Collections
 
 - [Personalized Name Necklaces & Nameplate Necklaces](https://www.nameplatedepot.com/collections/my-name-necklaces): Shop personalized nameplate necklaces and custom name necklaces in classic, old-school, vintage-inspired, script, block, Old English and statement styles.
-  Updated: 2026-12-23T12:07:08Z
+  Updated: 2026-12-29T12:04:57Z
   Total Products: 61
 - [Sterling Silver Name Necklaces](https://www.nameplatedepot.com/collections/sterling-silver-name-necklaces): Shop personalized sterling silver name necklaces in classic, cursive, block and Old English styles. Custom-made in .925 silver with your name or word.
-  Updated: 2026-12-23T12:07:08Z
+  Updated: 2026-12-29T12:04:57Z
   Total Products: 22
 - [Sterling Silver 3D Nameplate Necklaces](https://www.nameplatedepot.com/collections/silver-3d-double-plate): Shop personalized sterling silver 3D nameplate necklaces with double-plate, raised and CZ-accent styles. Customize a bold silver nameplate with your name.
   Updated: 2026-12-10T20:23:00Z
@@ -1951,7 +1951,7 @@
   Updated: 2026-12-10T20:23:00Z
   Total Products: 144
 - [Personalized Name Bracelets](https://www.nameplatedepot.com/collections/name-bracelets): Shop personalized name bracelets with names, children’s names, grandkids’ names, birthstones and family details in silver, plated and select gold styles.
-  Updated: 2026-12-22T12:06:23Z
+  Updated: 2026-12-26T12:03:41Z
   Total Products: 20
 - [Sterling Silver Name Rings & Nameplate Rings](https://www.nameplatedepot.com/collections/silver-name-ring): Shop personalized sterling silver name rings with names, two-name styles, birthstones, script and block fonts, kids’ designs and statement nameplates.
   Updated: 2026-12-10T20:23:00Z
@@ -1981,7 +1981,7 @@
   Updated: 2026-12-10T20:23:01Z
   Total Products: 0
 - [Personalized Engraved Bracelets](https://www.nameplatedepot.com/collections/engraved-bracelet): Shop personalized engraved bracelets with names, dates, messages, handwriting, coordinates and family details in cuff, leather, beaded and charm styles.
-  Updated: 2026-12-22T12:06:23Z
+  Updated: 2026-12-26T12:03:41Z
   Total Products: 19
 - [Personalized Monogram Necklaces](https://www.nameplatedepot.com/collections/monogram-necklace): Shop personalized monogram necklaces with two or more initials. Explore interlocking, disc and statement monogram styles for gifts, weddings and everyday wear.
   Updated: 2026-12-10T20:23:01Z
@@ -1990,16 +1990,16 @@
   Updated: 2026-12-10T20:23:01Z
   Total Products: 47
 - [Personalized Engraved Necklaces](https://www.nameplatedepot.com/collections/engraved-necklaces): Shop personalized engraved necklaces with names, dates, messages, handwriting, fingerprints and photos across hearts, bars, discs and keepsake styles.
-  Updated: 2026-12-10T20:23:01Z
+  Updated: 2026-12-26T12:03:41Z
   Total Products: 172
 - [Personalized Mother's Day Gifts & Jewelry](https://www.nameplatedepot.com/collections/mothers_day_gifts): Shop personalized Mother's Day jewelry gifts with children's names, initials, birthstones, family details and meaningful engraving for Mom and Grandma.
-  Updated: 2026-12-22T12:06:23Z
+  Updated: 2026-12-26T12:03:41Z
   Total Products: 46
 - [Personalized Jewelry Gifts by Occasion & Recipient](https://www.nameplatedepot.com/collections/gifts-for-occasions): Shop personalized jewelry gifts with names, initials, dates and birthstones. Find custom necklaces, rings and bracelets for birthdays, family and more.
   Updated: 2026-12-10T21:46:56Z
   Total Products: 18
 - [Personalized Birthday Gifts & Birthday Jewelry](https://www.nameplatedepot.com/collections/birthday-gifts): Shop personalized birthday jewelry gifts with names, initials, birthstones, dates and meaningful engraving across necklaces, rings and bracelets.
-  Updated: 2026-12-16T12:07:01Z
+  Updated: 2026-12-29T12:04:57Z
   Total Products: 24
 - [Personalized Anniversary Gifts & Jewelry](https://www.nameplatedepot.com/collections/anniversary-gifts): Shop personalized anniversary jewelry with two names, initials, dates, coordinates, fingerprints and matching pieces for couples and milestone years.
   Updated: 2026-12-10T21:46:56Z
@@ -2017,7 +2017,7 @@
   Updated: 2026-12-10T20:23:02Z
   Total Products: 16
 - [Personalized Valentine's Day Gifts & Jewelry](https://www.nameplatedepot.com/collections/valentines-day-gifts): Shop personalized Valentine's Day jewelry gifts including name necklaces, initials, engraved pieces and meaningful jewelry for partners and loved ones.
-  Updated: 2026-12-14T12:06:09Z
+  Updated: 2026-12-26T12:03:41Z
   Total Products: 23
 - [Personalized Christmas Gifts & Jewelry](https://www.nameplatedepot.com/collections/christmas-gifts): Shop personalized Christmas jewelry gifts including custom name necklaces, initial jewelry, engraved rings and meaningful keepsakes for family and loved ones.
   Updated: 2026-12-22T12:06:23Z
@@ -2041,10 +2041,10 @@
   Updated: 2026-12-10T20:23:02Z
   Total Products: 4
 - [Personalized Gifts for Him & Men's Jewelry](https://www.nameplatedepot.com/collections/for-him): Shop personalized jewelry gifts for him including name necklaces, signet rings, men’s name rings, engraved bracelets, initials, dog tags and custom styles.
-  Updated: 2026-12-10T21:46:56Z
+  Updated: 2026-12-26T12:03:41Z
   Total Products: 44
 - [Shop All Necklace Styles](https://www.nameplatedepot.com/collections/personalized_necklace_name): Discover beautiful personalized necklace names that reflect your style. Create a meaningful piece today!
-  Updated: 2026-12-23T12:07:08Z
+  Updated: 2026-12-29T12:04:57Z
   Total Products: 511
 - [Personalized Gifts for Her & Jewelry for Women](https://www.nameplatedepot.com/collections/gifts-for-her): Shop personalized jewelry gifts for her with names, initials, birthstones and family details across necklaces, rings and bracelets for women, Mom, Grandma and Daughter.
   Updated: 2026-12-22T12:06:23Z
@@ -2053,13 +2053,13 @@
   Updated: 2026-12-10T20:23:02Z
   Total Products: 26
 - [Personalized Gifts for Couples & Couple Jewelry](https://www.nameplatedepot.com/collections/gift-ideas-for-couples): Shop personalized gifts for couples including matching necklaces, two-name rings, initials, dates, birthstones, fingerprints and engraved jewelry sets.
-  Updated: 2026-12-10T20:23:02Z
+  Updated: 2026-12-26T12:03:41Z
   Total Products: 32
 - [Personalized Necklaces](https://www.nameplatedepot.com/collections/necklaces): Shop personalized necklaces by style and customization, including name, initial, engraved, heart, bar, cross and monogram designs.
-  Updated: 2026-12-23T12:07:08Z
+  Updated: 2026-12-26T12:03:41Z
   Total Products: 467
 - [Best- Personalized Name Necklaces](https://www.nameplatedepot.com/collections/necklace-best-sellers): Shop best- personalized name necklaces in sterling silver, solid gold, Carrie, Old English, birthstone, heart and 3D nameplate styles.
-  Updated: 2026-12-23T12:07:08Z
+  Updated: 2026-12-29T12:04:57Z
   Total Products: 13
 - [Today's Deals](https://www.nameplatedepot.com/collections/deals): Enjoy Online Deals &amp; Surprise Discounts on Surprise Days&amp;nbspfrom NamePlateDepot. Plus, free ground shipping on all orders to the U.S. &amp; Canada.
   Updated: 2026-12-10T20:23:03Z
@@ -2071,7 +2071,7 @@
   Updated: 2026-12-14T12:06:09Z
   Total Products: 132
 - [Personalized Cross Necklaces](https://www.nameplatedepot.com/collections/personalized-cross-necklaces): Shop personalized cross necklaces engraved with names, initials, birthstones and meaningful messages. Explore classic, Orthodox, Jerusalem and modern cross styles.
-  Updated: 2026-12-10T20:23:03Z
+  Updated: 2026-12-26T12:03:41Z
   Total Products: 25
 - [Personalized Bar Necklaces](https://www.nameplatedepot.com/collections/personalized-bar-necklaces): Shop personalized bar necklaces engraved with names, initials, dates, coordinates, handwriting, birthstones and messages in horizontal, vertical and 3D styles.
   Updated: 2026-12-10T20:23:03Z
@@ -2083,7 +2083,7 @@
   Updated: 2026-12-14T12:06:09Z
   Total Products: 40
 - [Personalized Gifts for Dad & Dad Jewelry](https://www.nameplatedepot.com/collections/personalized-gifts-for-dad): Shop personalized jewelry gifts for Dad including name necklaces, signet and name rings, leather bracelets, kids’ names and custom engraved styles.
-  Updated: 2026-12-12T12:10:36Z
+  Updated: 2026-12-26T12:03:41Z
   Total Products: 14
 - [Personalized Gifts for Grandma](https://www.nameplatedepot.com/collections/personalized-gifts-for-grandma): Shop personalized gifts for Grandma with grandchildren’s names, birthstones and family details across necklaces, rings and bracelets made to celebrate her family.
   Updated: 2026-12-22T12:06:23Z
@@ -2104,7 +2104,7 @@
   Updated: 2026-12-10T20:23:03Z
   Total Products: 17
 - [Personalized Heart Necklaces](https://www.nameplatedepot.com/collections/personalized-heart-necklaces): Shop personalized heart necklaces with names, initials, birthstones, handwriting and engraving across heart nameplates, couples and keepsake styles.
-  Updated: 2026-12-10T20:23:04Z
+  Updated: 2026-12-26T12:03:41Z
   Total Products: 33
 - [Personalized Gifts for Girlfriend](https://www.nameplatedepot.com/collections/personalized-gifts-for-girlfriend): Shop personalized gifts for your girlfriend made around the details that matter in your relationship: her name, your initials, an anniversary date, birthstone, meaningful location or a private message. This collection includes personalized name necklaces, initial and heart jewelry, Roman-numeral date pieces, coordinates necklaces, engraved bars, birthstone jewelry and promise rings. Choose a gift that feels specific to her rather than a generic piece of jewelry. Personalized Necklace Gifts for Girlfriend A personalized necklace for your girlfriend is a strong starting point when you want something she can wear regularly. Current options include name necklaces, two-initial designs, heart necklaces, date necklaces, engraved bars and coordinates pendants. If you want the personalization to be immediately visible, choose her name or initial. If you want something more private, consider a meaningful date, location or hidden message. Name & Initial Necklaces for Girlfriend A girlfriend name necklace puts her own name at the center of the design, while an initial necklace can represent her letter, your two initials together or both of you within a heart or infinity motif. Two-name and two-initial jewelry works especially well when you want the gift to represent the relationship rather than only the wearer. For more styles beyond this gift edit, browse our personalized name necklaces and initial necklaces. Anniversary Gifts for Girlfriend For an anniversary gift for your girlfriend, jewelry built around a date or shared milestone can make the meaning clearer. Current options include Roman-numeral necklaces and rings, initial-and-date necklaces, coordinates jewelry, two-name rings and matching relationship pieces. A date can mark when you met, your first date or another milestone. Coordinates can represent where you met, where you became a couple, a favorite trip or another location that belongs to your story. See more ideas in our personalized anniversary gifts. Valentine's Day Gifts for Girlfriend For Valentine's Day gifts for your girlfriend, heart details, initials, names and hidden-message jewelry are natural fits. The collection includes heart name designs, key-to-my-heart pendants, cutout-heart rings and other romantic styles that can still be personalized around your relationship. If Valentine's Day is the main shopping occasion, browse our broader personalized Valentine's Day gifts. Birthday Gifts for Girlfriend A birthday gift for your girlfriend can focus more on her than on the relationship. Consider her name, initial or birthstone when you want the jewelry to feel personal to her, or add a meaningful date or message when you want the piece to reflect both of you. Birthstone bar necklaces are especially useful when you want both personalization and a birthday connection. Explore more personalized birthday gifts. Promise Rings & Personalized Rings for Girlfriend A personalized ring can mark commitment without needing to be an engagement ring. Current options include a custom diamond promise ring, Roman-numeral date rings, secret-message bands, heart designs, two-name rings and birthstone rings. Before ordering a ring, confirm her ring size and check whether the design uses a name, date, message, birthstone or multiple personalization fields. Choose the Meaning First If you want to represent... Good starting point Her identity Name necklace, initial necklace or birthstone jewelry Your relationship Two initials, two names, heart or infinity jewelry A special date Roman-numeral necklace or ring, initial-and-date necklace A meaningful place Coordinates necklace A private message Hidden-message necklace or secret-engraving ring Commitment Personalized promise ring One-Person Gift vs. Couple Jewelry Some girlfriend gifts are designed mainly for her, such as a name necklace, birthstone piece or promise ring. Others represent both partners through two names, initials, dates or matching elements. If you want a piece or matching set specifically built for both people, browse our personalized gifts for couples. What to Check Before Ordering Spelling: enter names and words exactly as they should appear. Initial order: confirm which letter comes first on two-initial designs. Date format: check whether the product uses a standard date or Roman numerals. Coordinates: verify the latitude and longitude before submitting them. Ring size: confirm the correct size for personalized rings. Material: options vary by product and may include sterling silver, plated finishes and selected real-gold choices. Chain length: review the available lengths on necklaces rather than assuming one standard fit. Message length: hidden-message and engraved pieces have product-specific space limits. Frequently Asked Questions What is a good personalized gift for a girlfriend? A good personalized gift uses a detail that matters to her or to the relationship, such as her name, an initial, a meaningful date, a birthstone, coordinates or a private message. The best choice depends on what she normally wears and how visible you want the personalization to be. What necklace should I get my girlfriend? For a simple everyday option, start with her name or initial. For a romantic gift, consider two initials, a heart, a meaningful date or coordinates. Check her preferred metal color and the necklace length she usually wears. Can I personalize a girlfriend gift with our anniversary date? Yes. Several current necklaces and rings are designed for dates, including Roman-numeral styles and initial-and-date jewelry. Do you have personalized promise rings for girlfriends? Yes. The collection includes personalized promise-ring and engraved-ring options that can use names, dates, messages or other available details. Can I use both of our names or initials? Yes. Selected necklaces and rings are specifically made for two names or two initials. Review the product's order and character limits before checkout. Explore Related Personalized Gifts Shop anniversary gifts, Valentine's Day gifts, birthday gifts, couples gifts, name necklaces and engraved necklaces.
   Updated: 2026-12-10T20:23:04Z
@@ -2146,10 +2146,10 @@
   Updated: 2026-12-10T20:23:04Z
   Total Products: 5
 - [Personalized 21st Birthday Gifts & Jewelry](https://www.nameplatedepot.com/collections/personalized-21st-birthday-gifts-jewelry): Celebrate turning 21 with personalized 21st birthday gifts and jewelry made around a name, initial, birthstone, birth year or meaningful date. This collection is curated for a young- milestone, with personalized necklaces, rings and bracelets for her and him rather than kid-focused birthday styles.
-  Updated: 2026-12-16T12:07:01Z
+  Updated: 2026-12-29T12:04:57Z
   Total Products: 17
 - [Personalized Milestone Birthday Gifts & Jewelry](https://www.nameplatedepot.com/collections/personalized-milestone-birthday-gifts-jewelry): Celebrate a significant birthday with personalized milestone birthday gifts and jewelry made around a name, birthstone, birth year, meaningful date or personal message. This collection is curated for milestone ages such as the 30th, 40th, 50th, 60th and 70th birthday, with more substantial name, engraved, birthstone and real-gold options than the general Birthday collection.
-  Updated: 2026-12-16T12:07:01Z
+  Updated: 2026-12-29T12:04:57Z
   Total Products: 16
 - [Personalized Bar & Bat Mitzvah Gifts & Jewish Jewelry](https://www.nameplatedepot.com/collections/personalized-bar-bat-mitzvah-gifts-jewish-jewelry): Celebrate a Bar or Bat Mitzvah with personalized Jewish jewelry and Mitzvah gifts made around a Hebrew name, initial, meaningful word or Star of David design. This collection is curated specifically for the milestone, with Hebrew-name necklaces and rings, personalized Star of David jewelry and faith- or heritage-inspired pieces that can remain meaningful after the celebration. Rather than separating Bar Mitzvah and Bat Mitzvah into near-duplicate pages, this collection serves both occasions while helping shoppers choose by jewelry style, personalization and recipient.
   Updated: 2026-12-10T20:23:05Z
