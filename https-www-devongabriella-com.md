@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2026-11-10T20:51:38Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-24T00:19:44.195Z
+- Updated At: 2027-01-01T00:20:09.923Z
 
 ## Products
 
@@ -170,8 +170,8 @@ your agent can transact everywhere.
   Updated: 2026-12-16T21:57:24Z
   Total Products: 1
 - [All](https://www.devongabriella.com/collections/all)
-  Updated: 2026-12-16T21:57:24Z
-  Total Products: 4
+  Updated: 2026-12-30T21:37:03Z
+  Total Products: 5
 
 ## Store Pages
 
