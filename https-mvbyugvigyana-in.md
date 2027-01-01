@@ -6,7 +6,7 @@
 - Timezone: Asia/Kolkata
 - Created At: 2026-01-20T18:12:09Z
 - Contact Email: yugvigyana@gmail.com
-- Updated At: 2026-12-24T00:44:27.701Z
+- Updated At: 2027-01-01T00:34:43.507Z
 
 ## Products
 
@@ -325,8 +325,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/SB721.jpg?v=1770576656
   Price: ₹799.00 INR
-- [Marble Meenakari Work Pen Holder | Hand-Painted Enamel Art | MVB](https://mvbyugvigyana.in/products/marble-meenakari-work-pen-holder): Buy MVB Marble Meenakari Work Pen Holder – traditional hand-painted enamel art, pure white marble, 5x2.5 inch. Premium desk décor & gifting. Made in India.
-  Updated: 2026-12-17T06:09:44Z
+- [Marble Meenakari Pen Holder, Hand-Painted Enamel Art](https://mvbyugvigyana.in/products/marble-meenakari-work-pen-holder): Buy MVB Marble Meenakari Work Pen Holder – traditional hand-painted enamel art, pure white marble, 5x2.5 inch. Premium desk décor & gifting. Made in India.
+  Updated: 2026-12-25T17:20:39Z
   Vendor: MVB YUGVIGYANA
   Product Type: Pen Holder
   Availability: Available
@@ -360,8 +360,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/Marble-Flower-Coaster-Set-MVB-YUGVIGYANA-53334478815596.jpg?v=1772364661
   Price: ₹1,184.00 INR
-- [Marble Hanging & Table Top Laltain | Hand-Carved Lantern | MVB](https://mvbyugvigyana.in/products/marble-hanging-and-table-top-laltain): Buy MVB Marble Hanging & Table Top Laltain – dual-purpose hand-carved pure marble lantern. 6 inch, unique natural veining. Perfect for home décor & gifting.
-  Updated: 2026-12-17T06:09:45Z
+- [Marble Hanging & Tabletop Lantern, Hand-Carved Laltain](https://mvbyugvigyana.in/products/marble-hanging-and-table-top-laltain): Buy MVB Marble Hanging & Table Top Laltain – dual-purpose hand-carved pure marble lantern. 6 inch, unique natural veining. Perfect for home décor & gifting.
+  Updated: 2026-12-25T17:20:40Z
   Vendor: MVB YUGVIGYANA
   Product Type: Marbel Laltain
   Availability: Available
@@ -676,8 +676,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/DBS1612.jpg?v=1771334298
     Price: ₹1,299.00 INR
-- [i Mandala Double Bedsheet Set | Cotton](https://mvbyugvigyana.in/products/majestic-jaipuri-mandala-double-bedsheet-pure-cotton): Buy MVB Jaipuri Mandala Double Bedsheet Set — 100% pure cotton, 153 GSM, traditional mandala design, 2 pillow covers. Breathable & skin-friendly. ₹999.
-  Updated: 2026-12-17T06:09:52Z
+- [Double Bedsheet Set, Cotton, Majestic Mandala](https://mvbyugvigyana.in/products/majestic-jaipuri-mandala-double-bedsheet-pure-cotton): Buy MVB Jaipuri Mandala Double Bedsheet Set — 100% pure cotton, 153 GSM, traditional mandala design, 2 pillow covers. Breathable & skin-friendly. ₹999.
+  Updated: 2026-12-25T17:20:44Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -742,8 +742,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/DBS1628.jpg?v=1771241331
     Price: ₹1,299.00 INR
-- [Geometric Ikat Mosaic Double Bedsheet Set | Cotton | Bedding](https://mvbyugvigyana.in/products/geometric-ikat-mosaic-double-bedsheet-pure-cotton): Buy MVB Geometric Ikat Mosaic 100% Cotton Double Bedsheet Set with 2 pillow covers. 153 GSM, bold ikat design, breathable & skin-friendly. Ships across India & USA.
-  Updated: 2026-12-17T06:09:53Z
+- [Double Bedsheet Set, Cotton, Geometric Ikat Mosaic](https://mvbyugvigyana.in/products/geometric-ikat-mosaic-double-bedsheet-pure-cotton): Buy MVB Geometric Ikat Mosaic 100% Cotton Double Bedsheet Set with 2 pillow covers. 153 GSM, bold ikat design, breathable & skin-friendly. Ships across India & USA.
+  Updated: 2026-12-25T17:20:51Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -874,8 +874,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/KBS1362_1.jpg?v=1771606287
     Price: ₹1,750.00 INR
-- [Tribal Folk Art Cotton King Size Bedsheet Set | Cotton](https://mvbyugvigyana.in/products/tribal-folk-art-design-essence-pure-cotton-bedsheet): Buy MVB Tribal Folk Art 100% Cotton King Size Bedsheet Set with 2 pillow covers. 153 GSM, breathable & skin-friendly. 4 colors. Ships across India & USA.
-  Updated: 2026-12-17T06:09:55Z
+- [King Size Cotton Bedsheet Set, Tribal Folk Art](https://mvbyugvigyana.in/products/tribal-folk-art-design-essence-pure-cotton-bedsheet): Buy MVB Tribal Folk Art 100% Cotton King Size Bedsheet Set with 2 pillow covers. 153 GSM, breathable & skin-friendly. 4 colors. Ships across India & USA.
+  Updated: 2026-12-25T17:20:42Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -896,8 +896,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/KBS1366.jpg?v=1770659144
     Price: ₹1,750.00 INR
-- [Pure Natural Cotton King Size Bedsheet Set | Cotton](https://mvbyugvigyana.in/products/pure-natural-cotton-king-size-bedsheet): Buy MVB Pure Natural 100% Cotton King Size Bedsheet Set with 2 pillow covers. 153 GSM, breathable & skin-friendly. 4 colors. Ships across India & USA.
-  Updated: 2026-12-17T06:09:55Z
+- [King Size Bedsheet Set, Pure Cotton, 2 Pillow Covers](https://mvbyugvigyana.in/products/pure-natural-cotton-king-size-bedsheet): Buy MVB Pure Natural 100% Cotton King Size Bedsheet Set with 2 pillow covers. 153 GSM, breathable & skin-friendly. 4 colors. Ships across India & USA.
+  Updated: 2026-12-25T17:20:41Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -918,8 +918,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/KBS1374.jpg?v=1771243042
     Price: ₹1,750.00 INR
-- [Cotton King Size Bedsheet Set | Cotton | Bedding](https://mvbyugvigyana.in/products/luxury-cotton-fabric-king-size-bedsheet): Buy MVB Luxury 100% Cotton King Size Bedsheet Set with 2 pillow covers. 153 GSM, 150 TC, breathable & skin-friendly. 4 colors. Ships across India & USA.
-  Updated: 2026-12-17T06:09:55Z
+- [King Size Cotton Bedsheet Set with 2 Pillow Covers](https://mvbyugvigyana.in/products/luxury-cotton-fabric-king-size-bedsheet): Buy MVB Luxury 100% Cotton King Size Bedsheet Set with 2 pillow covers. 153 GSM, 150 TC, breathable & skin-friendly. 4 colors. Ships across India & USA.
+  Updated: 2026-12-25T17:20:47Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -940,8 +940,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/KBS1373.jpg?v=1770658500
     Price: ₹1,750.00 INR
-- [Classic Cotton King Size Bedsheet Set | Cotton | Bedding](https://mvbyugvigyana.in/products/premium-natural-fiber-king-size-bedsheet): Buy MVB Classic 100% Cotton King Size Bedsheet Set with 2 pillow covers. 153 GSM, 150 TC, breathable & skin-friendly. 4 colors. Ships across India & USA.
-  Updated: 2026-12-17T06:09:55Z
+- [King Size Cotton Bedsheet Set, Classic, 2 Pillow Covers](https://mvbyugvigyana.in/products/premium-natural-fiber-king-size-bedsheet): Buy MVB Classic 100% Cotton King Size Bedsheet Set with 2 pillow covers. 153 GSM, 150 TC, breathable & skin-friendly. 4 colors. Ships across India & USA.
+  Updated: 2026-12-25T17:20:42Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1090,8 +1090,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CT66_2.jpg?v=1770812835
     Price: ₹799.00 INR
-- [i Boota Print Curtains - Pink Mustard Floral & Brown Leaf](https://mvbyugvigyana.in/products/jaipuri-boota-print-curtains-pink-mustard-floral-brown-leaf-design-100-cotton): Jaipuri Boota print curtains with pink mustard floral and brown leaf design. 100% cotton, traditional hand block craftsmanship. Premium home textiles.
-  Updated: 2026-12-17T06:09:59Z
+- [Cotton Boota Print Curtains, Pink-Mustard Floral, Brown Leaf](https://mvbyugvigyana.in/products/jaipuri-boota-print-curtains-pink-mustard-floral-brown-leaf-design-100-cotton): Jaipuri Boota print curtains with pink mustard floral and brown leaf design. 100% cotton, traditional hand block craftsmanship. Premium home textiles.
+  Updated: 2026-12-25T17:20:45Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1126,8 +1126,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CT69_2.jpg?v=1770812260
     Price: ₹799.00 INR
-- [Jaipuri Mocha Garden Block Print Curtains - Hand Block Cotton Drapes | MVB](https://mvbyugvigyana.in/products/jaipuri-mocha-garden-block-print-curtains): Jaipuri Mocha Garden hand block print curtains in 100% cotton. Traditional artisan craftsmanship with elegant garden design. Premium home decor.
-  Updated: 2026-12-17T06:10:00Z
+- [Cotton Hand Block Print Curtains, Mocha Garden](https://mvbyugvigyana.in/products/jaipuri-mocha-garden-block-print-curtains): Jaipuri Mocha Garden hand block print curtains in 100% cotton. Traditional artisan craftsmanship with elegant garden design. Premium home decor.
+  Updated: 2026-12-25T17:20:46Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1162,8 +1162,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CT71_2.jpg?v=1771097809
     Price: ₹799.00 INR
-- [Ethnic Padma Block Print Curtains - i Kairi Floral Green](https://mvbyugvigyana.in/products/ethnic-padma-block-print-curtains-jaipuri-kairi-floral-design-in-green-100-cotton): Ethnic Padma block print curtains with Jaipuri Kairi floral design in green. 100% cotton, traditional hand block craftsmanship. Premium home textiles.
-  Updated: 2026-12-17T06:10:00Z
+- [Cotton Block Print Curtains, Green Kairi Floral Padma](https://mvbyugvigyana.in/products/ethnic-padma-block-print-curtains-jaipuri-kairi-floral-design-in-green-100-cotton): Ethnic Padma block print curtains with Jaipuri Kairi floral design in green. 100% cotton, traditional hand block craftsmanship. Premium home textiles.
+  Updated: 2026-12-25T17:20:47Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1180,8 +1180,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CT72_2.jpg?v=1771098120
     Price: ₹799.00 INR
-- [Floral Valley Kairi Hand Block Curtains - Bunai Pattern Cotton | MVB](https://mvbyugvigyana.in/products/floral-valley-kairi-print-curtains-hand-block-bunai-pattern-in-cotton): Floral Valley Kairi print curtains with hand block Bunai pattern. 100% cotton, authentic Indian craftsmanship. Traditional home decor textiles.
-  Updated: 2026-12-17T06:10:00Z
+- [Cotton Hand Block Curtains, Floral Valley Kairi Bunai](https://mvbyugvigyana.in/products/floral-valley-kairi-print-curtains-hand-block-bunai-pattern-in-cotton): Floral Valley Kairi print curtains with hand block Bunai pattern. 100% cotton, authentic Indian craftsmanship. Traditional home decor textiles.
+  Updated: 2026-12-25T17:20:43Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1216,8 +1216,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CT74_2.jpg?v=1770814698
     Price: ₹799.00 INR
-- [Ocean Enclave Floral Hand Block Curtains - Harmony Cotton Drapes | MVB](https://mvbyugvigyana.in/products/ocean-enclave-floral-harmony-curtains-hand-block-print-in-cotton): Ocean Enclave floral harmony hand block print curtains in 100% cotton. Traditional artisan craftsmanship with elegant design. Premium home textiles.
-  Updated: 2026-12-17T06:10:01Z
+- [Cotton Hand Block Curtains, Ocean Enclave Floral Harmony](https://mvbyugvigyana.in/products/ocean-enclave-floral-harmony-curtains-hand-block-print-in-cotton): Ocean Enclave floral harmony hand block print curtains in 100% cotton. Traditional artisan craftsmanship with elegant design. Premium home textiles.
+  Updated: 2026-12-25T17:20:48Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1234,8 +1234,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CT75_2.jpg?v=1771099073
     Price: ₹799.00 INR
-- [i Aachho Block Print Curtains - Blue Floral Cotton Drapes](https://mvbyugvigyana.in/products/jaipuri-aachho-block-print-curtains-blue-floral-elegance-in-cotton): Elegant Jaipuri Aachho block print curtains with blue floral design. 100% cotton, traditional hand block craftsmanship. Premium home decor textiles.
-  Updated: 2026-12-17T06:10:01Z
+- [Cotton Block Print Curtains, Blue Floral](https://mvbyugvigyana.in/products/jaipuri-aachho-block-print-curtains-blue-floral-elegance-in-cotton): Elegant Jaipuri Aachho block print curtains with blue floral design. 100% cotton, traditional hand block craftsmanship. Premium home decor textiles.
+  Updated: 2026-12-25T17:20:49Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1324,8 +1324,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/CT80_2.jpg?v=1771097501
     Price: ₹799.00 INR
-- [Blue Pottery Hand Block Cotton Curtains | Design | Cotton](https://mvbyugvigyana.in/products/timeless-blue-pottery-hand-block-print-cotton-curtains-jaipur): Buy MVB Blue Pottery curtains — iconic Jaipur blue pottery block print, 100% pure cotton, 180 GSM. Available 5ft, 7ft & 9ft. Timeless Urban Jaipur artisan craft.
-  Updated: 2026-12-17T06:10:02Z
+- [Cotton Hand Block Print Curtains, Blue Pottery](https://mvbyugvigyana.in/products/timeless-blue-pottery-hand-block-print-cotton-curtains-jaipur): Buy MVB Blue Pottery curtains — iconic Jaipur blue pottery block print, 100% pure cotton, 180 GSM. Available 5ft, 7ft & 9ft. Timeless Urban Jaipur artisan craft.
+  Updated: 2026-12-25T17:20:50Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1439,29 +1439,29 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/Elegant-Printed-Cotton-Bedsheets-MVB-YUGVIGYANA-53401866731884.jpg?v=1772369145
   Price: ₹1,100.00 INR
-- [180TC Cotton Printed Double Bedsheet Set | Soft & Elegant | MVB YUGVIGYANA](https://mvbyugvigyana.in/products/180tc-pure-cotton-printed-double-bedsheet-set-with-2-pillow-covers): Buy 180TC pure cotton printed double bedsheet set (90x108") with 2 pillow covers. Elegant printed design, soft, breathable & machine washable. Free shipping India.
-  Updated: 2026-12-17T06:10:05Z
+- [Double Bedsheet Set, 180 TC Cotton, 2 Pillow Covers](https://mvbyugvigyana.in/products/180tc-pure-cotton-printed-double-bedsheet-set-with-2-pillow-covers): Buy 180TC pure cotton printed double bedsheet set (90x108") with 2 pillow covers. Elegant printed design, soft, breathable & machine washable. Free shipping India.
+  Updated: 2026-12-25T17:20:51Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/DBS8606.jpg?v=1771489526
   Price: ₹1,100.00 INR
-- [Cotton Printed 180TC Double Bedsheet Set for Double Bed | MVB YUGVIGYANA](https://mvbyugvigyana.in/products/cotton-printed-180tc-double-bedsheet-set-for-double-bed): Buy Cotton Printed 180TC pure cotton double bedsheet set (90x108") with 2 pillow covers. Stylish printed design, soft, breathable & machine washable. Free shipping India.
-  Updated: 2026-12-17T06:10:05Z
+- [Double Bedsheet Set, Printed Cotton, 180 TC](https://mvbyugvigyana.in/products/cotton-printed-180tc-double-bedsheet-set-for-double-bed): Buy Cotton Printed 180TC pure cotton double bedsheet set (90x108") with 2 pillow covers. Stylish printed design, soft, breathable & machine washable. Free shipping India.
+  Updated: 2026-12-25T17:20:52Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/DBS8609.jpg?v=1771488280
   Price: ₹1,100.00 INR
-- [Cotton Printed 180TC Double Bedsheet Set | Elegant Print | MVB YUGVIGYANA](https://mvbyugvigyana.in/products/cotton-printed-180tc-double-bedsheet-set-with-2-pillow-covers): Buy Cotton Printed 180TC pure cotton double bedsheet set (90x108") with 2 pillow covers. Elegant printed design, soft, breathable & machine washable. Free shipping India.
-  Updated: 2026-12-17T06:10:05Z
+- [Double Bedsheet Set, 180 TC Cotton, Elegant Print](https://mvbyugvigyana.in/products/cotton-printed-180tc-double-bedsheet-set-with-2-pillow-covers): Buy Cotton Printed 180TC pure cotton double bedsheet set (90x108") with 2 pillow covers. Elegant printed design, soft, breathable & machine washable. Free shipping India.
+  Updated: 2026-12-25T17:20:55Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/DBS8610.jpg?v=1771487703
   Price: ₹1,100.00 INR
-- [Printed Cotton 180TC Double Bedsheet Set | Stylish Print | MVB YUGVIGYANA](https://mvbyugvigyana.in/products/printed-cotton-180tc-double-bedsheet-set-with-2-pillow-covers): Buy Printed Cotton 180TC pure cotton double bedsheet set (90x108") with 2 pillow covers. Gorgeous printed design, soft, breathable & machine washable. Free shipping India.
-  Updated: 2026-12-17T06:10:05Z
+- [Double Bedsheet Set, 180 TC Cotton, Stylish Print](https://mvbyugvigyana.in/products/printed-cotton-180tc-double-bedsheet-set-with-2-pillow-covers): Buy Printed Cotton 180TC pure cotton double bedsheet set (90x108") with 2 pillow covers. Gorgeous printed design, soft, breathable & machine washable. Free shipping India.
+  Updated: 2026-12-25T17:20:53Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1474,8 +1474,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/Soft-Sleep-Printed-Cotton-Bedsheets-MVB-YUGVIGYANA-53401934954860.jpg?v=1772369128
   Price: ₹1,100.00 INR
-- [Soft Sleep Cotton 180TC Double Bedsheet Set | Printed Design | MVB YUGVIGYANA](https://mvbyugvigyana.in/products/soft-sleep-cotton-180tc-double-bedsheet-set): Buy Soft Sleep Cotton 180TC pure cotton double bedsheet set (90x108") with 2 pillow covers. Gorgeous printed design, soft, breathable & machine washable. Free shipping India.
-  Updated: 2026-12-17T06:10:06Z
+- [Double Bedsheet Set, 180 TC Cotton, Soft Sleep Print](https://mvbyugvigyana.in/products/soft-sleep-cotton-180tc-double-bedsheet-set): Buy Soft Sleep Cotton 180TC pure cotton double bedsheet set (90x108") with 2 pillow covers. Gorgeous printed design, soft, breathable & machine washable. Free shipping India.
+  Updated: 2026-12-25T17:20:54Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1488,8 +1488,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/Stylish-Cotton-Double-Bedsheets-MVB-YUGVIGYANA-53401980207468.jpg?v=1772369090
   Price: ₹1,100.00 INR
-- [Cotton Comfort 180TC Double Bedsheet Set | Soft & Breathable | MVB YUGVIGYANA](https://mvbyugvigyana.in/products/cotton-comfort-180tc-double-bedsheet-set): Buy Cotton Comfort 180TC pure cotton double bedsheet set (90x108") with 2 pillow covers. Lovely printed design, soft, breathable & machine washable. Free shipping India.
-  Updated: 2026-12-17T06:10:07Z
+- [Double Bedsheet Set, 180 TC, Cotton Comfort](https://mvbyugvigyana.in/products/cotton-comfort-180tc-double-bedsheet-set): Buy Cotton Comfort 180TC pure cotton double bedsheet set (90x108") with 2 pillow covers. Lovely printed design, soft, breathable & machine washable. Free shipping India.
+  Updated: 2026-12-25T17:20:56Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1730,8 +1730,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/DBS1497-01.jpg?v=1771233628
   Price: ₹1,399.00 INR
-- [Sacred Shells 240TC Cotton Double Bedsheet Set | Shell Print | MVB YUGVIGYANA](https://mvbyugvigyana.in/products/sacred-shells-240tc-cotton-double-bedsheet-set): Buy Sacred Shells 240TC pure cotton double bedsheet set (108x100") with 2 pillow covers. Soft, breathable shell print bedding in Peach, Brown & Green. Free shipping India.
-  Updated: 2026-12-17T06:10:13Z
+- [Double Bedsheet Set, 240 TC Cotton, Sacred Shells](https://mvbyugvigyana.in/products/sacred-shells-240tc-cotton-double-bedsheet-set): Buy Sacred Shells 240TC pure cotton double bedsheet set (108x100") with 2 pillow covers. Soft, breathable shell print bedding in Peach, Brown & Green. Free shipping India.
+  Updated: 2026-12-25T17:20:56Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1784,8 +1784,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/DBS2041-02.jpg?v=1771169863
     Price: ₹1,599.00 INR
-- [Ganpati Grace 240 TC Pure Cotton Double Bedsheet With 2 Pillow Covers | MVB Yugvigyana](https://mvbyugvigyana.in/products/ganpati-grace-240tc-cotton-bedsheet-set): Buy Ganpati Grace 240 TC 100% pure cotton double bedsheet with 2 pillow covers. Divine ethnic print, colorfast, breathable & machine washable. Perfect festive gift. Shop now.
-  Updated: 2026-12-17T06:10:14Z
+- [Double Bedsheet, 240 TC Cotton, Ganpati Grace Ethnic Print](https://mvbyugvigyana.in/products/ganpati-grace-240tc-cotton-bedsheet-set): Buy Ganpati Grace 240 TC 100% pure cotton double bedsheet with 2 pillow covers. Divine ethnic print, colorfast, breathable & machine washable. Perfect festive gift. Shop now.
+  Updated: 2026-12-25T17:20:59Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1870,8 +1870,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/DBS2056-02.jpg?v=1771148147
     Price: ₹1,599.00 INR
-- [Floral Bliss Hand Block Print Double Bedsheet](https://mvbyugvigyana.in/products/floral-bliss-cotton-bedsheet-set): Buy Floral Bliss Hand Block Print 240 TC 100% pure cotton double bedsheet with 2 pillow covers (90x108"). Available in Green, Pink & Blue. Charming floral design, handcrafted. Made in India.
-  Updated: 2026-12-17T06:10:16Z
+- [Double Bedsheet, Hand Block Print Cotton, Floral Bliss](https://mvbyugvigyana.in/products/floral-bliss-cotton-bedsheet-set): Buy Floral Bliss Hand Block Print 240 TC 100% pure cotton double bedsheet with 2 pillow covers (90x108"). Available in Green, Pink & Blue. Charming floral design, handcrafted. Made in India.
+  Updated: 2026-12-25T17:20:57Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -1930,8 +1930,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/DBS2443-02.jpg?v=1771001708
     Price: ₹1,999.00 INR
-- [Blossom Checks Floral Checkered Hand Block Print Double Bedsheet | 240 TC 100% Cotton | MVB Yugvigyana](https://mvbyugvigyana.in/products/blossom-checks-cotton-bedsheet): Buy Blossom Checks Floral Checkered Hand Block Print 240 TC 100% pure cotton double bedsheet with 2 pillow covers (90x108"). Vibrant multicolour, handcrafted Indian art. Made in India.
-  Updated: 2026-12-17T06:10:17Z
+- [Double Bedsheet, Hand Block Print, Blossom Checks, 240 TC](https://mvbyugvigyana.in/products/blossom-checks-cotton-bedsheet): Buy Blossom Checks Floral Checkered Hand Block Print 240 TC 100% pure cotton double bedsheet with 2 pillow covers (90x108"). Vibrant multicolour, handcrafted Indian art. Made in India.
+  Updated: 2026-12-25T17:20:58Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -2802,7 +2802,7 @@
   Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/Reversible-Quilt-Rajai-with-Turquoise-Medallion-Dual-Design-Print-MVB-YUGVIGYANA-53429400699244.jpg?v=1772369381
   Price: ₹2,999.00 INR
 - [Blue Paan Grey Rangoli Border Quilt Rajai | Cotton Cover](https://mvbyugvigyana.in/products/blue-paan-grey-rangoli-border-microfiber-fill-cotton-cover-double-bed-quilt): Buy Blue Paan Grey Rangoli Border quilt rajai. 200 GSM microfiber fill, cotton cover, 260x223cm, hand-quilted tagaai, all-season comfort. ₹2,100 only.
-  Updated: 2026-12-17T06:10:37Z
+  Updated: 2026-12-25T02:13:15Z
   Vendor: MVB YUGVIGYANA
   Product Type: Fabrics
   Availability: Available
@@ -3018,7 +3018,25 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/Mulmul-Magic-Reversible-Cotton-Dohar-Super-King-Persian-Blue-Carrot-Yellow-Ocean-Blue-MVB-YUGVIGYANA-53435045740908.jpg?v=1772371730
     Price: ₹1,799.00 INR
-[List Continued](https://mvbyugvigyana.in/a/llms-agent/llms.txt?shop=hzm1z2-e9.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTAxMjYyNzg3NDE1NiwibGFzdF92YWx1ZSI6IjE1MDEyNjI3ODc0MTU2In0%3D)
+- [Mulmul Serenity 150 GSM Pure MulMul Cotton Reversible AC Dohar | Super King | Green Grey Yellow | MVB Yugvigyana](https://mvbyugvigyana.in/products/mulmul-serenity-collection-super-king-ac-dohars): Buy Mulmul Serenity 150 GSM pure mulmul cotton reversible AC dohar online — super king, green, grey & yellow. Lightweight summer dohar. Free delivery India.
+  Updated: 2026-12-17T06:10:41Z
+  Vendor: MVB YUGVIGYANA
+  Product Type: Fabrics
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/Mulmul-Serenity-Collection-Super-King-AC-Dohars-MVB-YUGVIGYANA-53435067990380.jpg?v=1772371215
+  - [Green](https://mvbyugvigyana.in/products/mulmul-serenity-collection-super-king-ac-dohars?variant=53140483178860)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/Mulmul-Serenity-Collection-Super-King-AC-Dohars-MVB-YUGVIGYANA-53435067990380.jpg?v=1772371215
+    Price: ₹1,799.00 INR
+  - [Grey](https://mvbyugvigyana.in/products/mulmul-serenity-collection-super-king-ac-dohars?variant=53140483211628)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/Mulmul-Serenity-Collection-Super-King-AC-Dohars-MVB-YUGVIGYANA-53435068186988.jpg?v=1772371219
+    Price: ₹1,799.00 INR
+  - [Yellow](https://mvbyugvigyana.in/products/mulmul-serenity-collection-super-king-ac-dohars?variant=53140483244396)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0969/5789/0924/files/Mulmul-Serenity-Collection-Super-King-AC-Dohars-MVB-YUGVIGYANA-53435068350828.jpg?v=1772371222
+    Price: ₹1,799.00 INR
+[List Continued](https://mvbyugvigyana.in/a/llms-agent/llms.txt?shop=hzm1z2-e9.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTAxMjYyNzkwNjkyNCwibGFzdF92YWx1ZSI6IjE1MDEyNjI3OTA2OTI0In0%3D)
 
 ## Collections
 
@@ -3228,7 +3246,7 @@
 ## Policies
 
 - [Privacy Policy](https://mvbyugvigyana.in/policies/privacy-policy)
-  Updated: 2026-12-15T19:10:35Z
+  Updated: 2026-12-29T12:45:08Z
 - [Shipping Policy](https://mvbyugvigyana.in/policies/shipping-policy)
   Updated: 2026-01-23T18:32:09Z
 - [Refund Policy](https://mvbyugvigyana.in/policies/refund-policy)
