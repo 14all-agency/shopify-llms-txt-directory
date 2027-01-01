@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2026-11-23T12:48:24Z
 - Contact Email: waykodudesert@gmail.com
-- Updated At: 2026-12-25T00:17:46.960Z
+- Updated At: 2027-01-01T00:20:35.230Z
 
 ## Products
 
@@ -272,7 +272,7 @@
     Image: https://cdn.shopify.com/s/files/1/1074/8415/2156/files/1000010303_d0b3fe83-3d75-4e4b-bbb4-75edeb4e1a30.jpg?v=1797019500
     Price: 51,99 € EUR
 - [Lampe LED imprimée en 3D – Design Moderne et Épuré](https://dragonix-store.fr/products/lampe-led): Lampe d'ambiance LED imprimée en 3D, disponible en 2 designs géométriques modernes. Éclairage doux basse consommation pour bureau ou table de chevet
-  Updated: 2026-12-17T23:00:42Z
+  Updated: 2026-12-25T07:21:46Z
   Vendor: Dragonix Store 
   Product Type: Décoration 3D
   Availability: Available
@@ -310,16 +310,16 @@
   Updated: 2026-12-17T20:21:33Z
   Total Products: 2
 - [Décorations 3D](https://dragonix-store.fr/collections/decorations-3d): Une sélection d'objets décoratifs imprimés en 3D pour personnaliser votre intérieur.
-  Updated: 2026-12-17T20:21:33Z
+  Updated: 2026-12-25T12:18:31Z
   Total Products: 5
 - [All Products (AI Product Description-ChatGPT)](https://dragonix-store.fr/collections/all-products-ai-product-description-chatgpt): Bulk Description Generator This hidden collection is created exclusively to help you generate product descriptions for all your products at once—it remains hidden from your storefront. Steps to Generate All Product Descriptions: Start on the Home Screen: Open the app's home screen and follow the easy flow for content generation. Select "Entire Collection" to be redirected to the collection order page and click Start. Select Your Collection: Choose this collection All Products (AI Product Description-ChatGPT) for which you want to generate descriptions. Generate Descriptions: Click the Generate button to automatically create new product descriptions for all the products in the selected collection. This streamlined process lets you update your product details quickly and efficiently, boosting your store's SEO and customer engagement without affecting your live storefront.
-  Updated: 2026-12-17T20:21:33Z
+  Updated: 2026-12-25T12:18:31Z
   Total Products: 14
 - [Dji](https://dragonix-store.fr/collections/drones-accessoires-dji): Découvrez notre sélection DJI : drones haute précision, stabilisateurs et accessoires indispensables. Captation vidéo 4K fluide et livraison rapide en France
   Updated: 2026-12-17T20:21:33Z
   Total Products: 0
 - [Lampes](https://dragonix-store.fr/collections/lampe)
-  Updated: 2026-12-17T20:21:34Z
+  Updated: 2026-12-25T12:18:31Z
   Total Products: 2
 - [Figurines](https://dragonix-store.fr/collections/figurines)
   Updated: 2026-12-17T20:21:34Z
