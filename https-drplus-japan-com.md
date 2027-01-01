@@ -6,7 +6,7 @@
 - Timezone: Asia/Tokyo
 - Created At: 2022-09-30T02:43:56Z
 - Contact Email: help@drplus-usa.com
-- Updated At: 2026-12-24T00:43:43.273Z
+- Updated At: 2027-01-01T00:41:48.132Z
 
 ## Products
 
@@ -32,7 +32,7 @@
   Image: https://cdn.shopify.com/s/files/1/0666/2039/1663/products/90277d8cbf1db87f05474327d1f68ec1.png?v=1666165184
   Price: ￥4,690.00 JPY
 - [高濃度 リポソーム ビタミンC 1000mg](https://drplus-japan.com/products/liposome-vitamin-c): アメリカの医師が調合したサプリメント・高濃度リポソームビタミンC・従来のカプセルなどのビタミンCに比べて高い吸収率・リポソーム化することにより、胃や消化管の酵素が成分を分解しないように働き、効率的に吸収することができます。
-  Updated: 2026-12-16T21:57:29Z
+  Updated: 2026-12-24T23:27:20Z
   Vendor: Dr.Plus formula
   Product Type: 
   Availability: Available
@@ -45,13 +45,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0666/2039/1663/products/C_2.png?v=1678133230
   Price: ￥4,890.00 JPY
-- [高吸収 コエンザイム CoQ10 200mg 120カプセル [4ヶ月分] ドクタープラス+](https://drplus-japan.com/products/coenzyme-q10-200mg): 【予約販売商品】発送予定：2027年初旬現在在庫切れのため、予約注文を承っております。本商品は入荷後の発送となります。発送予定をご確認のうえ、ご注文ください。 コエンザイムQ10は体内で合成される脂溶性の化合物で、体内でのエネルギーの消費に欠かせない成分です。近年ではエネルギーの消費サポートだけではなく、健康サポートの働きが注目され、幅広い方々から高い支持を得ています。肉や魚に含まれているものの十分な量を補うのは難しく、また加齢に伴い体内の量も減ってしまうので、サプリでの補給がお勧めです！1カプセルで200mg の高配合！大容量の４ヶ月分！ 【肌のハリにも効果的！】 コエンザイムCoQ10は、体内にあるサビの原因「活性酸素」を取り除く働きをサポートし、身体の老化、生活習慣病を予防する効果があるだけでなく、シワやたるみなどの老化現象を改善し、若々しい肌を保つ効果があります。
-  Updated: 2026-12-16T21:57:30Z
-  Vendor: Dr.Plus Japan
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0666/2039/1663/products/CoQ10_1.png?v=1678151170
-  Price: ￥3,490.00 JPY
 - [スーパー EPA + DHA オメガ３ 2500mg １回分(EPA 800mg DHA 600mg) フィッシュオイル 180ソフトジェル 3ヶ月分](https://drplus-japan.com/products/super-epa-dha): Dr.Plus のサプリメントは、アメリカの基準で作られたDHA & EPA サプリメントです。Dr.Plus の Super EPA サプリメントは、１回の摂取２粒でEPA 800mg DHA 600mg オメガ３2500mg と高濃度。 今までのオメガ３、DHAのサプリメントで効果が分かりにくかった方におすすめです。
   Updated: 2026-12-16T21:57:30Z
   Vendor: Dr.Plus Japan
@@ -108,7 +101,7 @@
   Updated: 2026-12-16T16:35:31Z
   Total Products: 2
 - [全ての商品](https://drplus-japan.com/collections/all)
-  Updated: 2026-12-16T16:35:31Z
+  Updated: 2026-12-27T12:30:01Z
   Total Products: 16
 - [商品の形状](https://drplus-japan.com/collections/material)
   Updated: 2026-12-16T16:35:31Z
@@ -117,7 +110,7 @@
   Updated: 2026-12-16T16:35:31Z
   Total Products: 4
 - [カプセル](https://drplus-japan.com/collections/capsule)
-  Updated: 2026-12-16T16:35:31Z
+  Updated: 2026-12-27T12:30:01Z
   Total Products: 5
 - [セラム](https://drplus-japan.com/collections/serum)
   Updated: 2026-12-16T16:35:31Z
@@ -156,7 +149,7 @@
   Updated: 2026-12-16T16:35:32Z
   Total Products: 3
 - [肌のハリ](https://drplus-japan.com/collections/firmness)
-  Updated: 2026-12-16T16:35:32Z
+  Updated: 2026-12-27T12:30:01Z
   Total Products: 3
 - [髪の毛のハリ](https://drplus-japan.com/collections/firmness-hair)
   Updated: 2026-12-16T16:35:32Z
@@ -183,7 +176,7 @@
   Updated: 2026-12-16T16:35:33Z
   Total Products: 1
 - [コエンザイム](https://drplus-japan.com/collections/コエンザイム)
-  Updated: 2026-12-16T16:35:33Z
+  Updated: 2026-12-27T12:30:01Z
   Total Products: 2
 - [パウダー・粉末](https://drplus-japan.com/collections/パウダー-粉末)
   Updated: 2026-12-16T16:35:33Z
@@ -301,6 +294,9 @@
     Author: Dr.Plus Formula
   - [スーパーフードの選び方と取り入れ方｜カムカムパウダーで無理なく続ける食習慣](https://drplus-japan.com/blogs/ブログ/カムカムパウダーの健康効果と使い方)
     Updated: 2026-12-22T23:22:39Z
+    Author: Dr.Plus Formula
+  - [ビタミンCを含む食べ物と摂り方｜果物・野菜の調理のコツとサプリの選び方](https://drplus-japan.com/blogs/ブログ/自然由来のビタミンcを含む食材とその利点)
+    Updated: 2026-12-30T00:00:01Z
     Author: Dr.Plus Formula
 
 ## Store Pages
