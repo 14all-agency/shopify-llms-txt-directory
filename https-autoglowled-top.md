@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-21T02:25:02Z
 - Contact Email: support@autoglowled.top
-- Updated At: 2026-12-24T01:13:55.174Z
+- Updated At: 2027-01-01T01:14:26.776Z
 
 ## Products
 
@@ -1881,7 +1881,7 @@
   Updated: 2026-11-23T11:06:19Z
   Total Products: 113
 - [AutoGlowLED](https://autoglowled.top/collections/autoglowled): AutoGlowLED interior LED kits for Nissan Sentra, BMW E30, Ford Fiesta MK7, and more. CANBUS-ready dome, map, and trunk bulbs in multiple colors.
-  Updated: 2026-12-22T12:11:56Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 6324
 - [Acura](https://autoglowled.top/collections/acura): Shop AutoGlowLED Acura LED interior light kits for MDX, RDX, TSX, RSX, TL, ILX, and RL. Plug-and-play 6000K or 3000K bulbs with CANBUS-ready options.
   Updated: 2026-10-15T06:25:52Z
@@ -1935,7 +1935,7 @@
   Updated: 2026-10-15T06:27:40Z
   Total Products: 171
 - [Toyota](https://autoglowled.top/collections/toyota): Shop AutoGlowLED Toyota LED interior light kits with dome, map, and trunk bulbs. CANBUS-ready options and 6000K white. Check fitment by model and year.
-  Updated: 2026-12-07T12:08:40Z
+  Updated: 2026-12-29T12:09:59Z
   Total Products: 859
 - [Fiat](https://autoglowled.top/collections/fiat): Shop 27 AutoGlowLED Fiat LED interior light kits for 500, Panda, Punto, Tipo, Doblo and Abarth. CANBUS-ready, cool white, warm white, color-changing options.
   Updated: 2026-11-23T11:06:20Z
