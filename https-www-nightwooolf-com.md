@@ -6,7 +6,7 @@
 - Timezone: Europe/Dublin
 - Created At: 2026-05-03T14:41:45Z
 - Contact Email: ztopp_gift@outlook.com
-- Updated At: 2026-12-25T00:53:04.695Z
+- Updated At: 2027-01-01T01:11:11.316Z
 
 ## Products
 
@@ -46,7 +46,7 @@
   Image: https://cdn.shopify.com/s/files/1/0994/6107/1134/files/3_in_1_Bluetooth_Transmitter_Receiver_Wireless_Audio_Adapter_with_aptX_Adaptive_Support_2_AirPods_or_Headphones_3.5mm_AUX_Adapter_for_Planes_Cars_Travel_TV_PC_Gym_-_Airplane_Travel_Essentials.jpg?v=1790606137
   Price: $34.99 USD
 - [Wireless TV Headphones For Seniors with Large Buttons](https://www.nightwooolf.com/products/wireless-tv-headphones-for-seniors-with-large-buttons): Large easy-press buttons, 2.4GHz zero-lag audio and 30-hour battery, so seniors hear the TV clearly without turning it up for the whole room.
-  Updated: 2026-12-23T00:14:43Z
+  Updated: 2026-12-28T19:11:40Z
   Vendor: Nightwooolf
   Product Type: 
   Availability: Available
@@ -80,13 +80,13 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0994/6107/1134/files/Wireless_Learning_Headphones.jpg?v=1791732955
     Price: $54.99 USD
-- [TV Hearing Amplifier Earbuds, 2.4G + Bluetooth Dual Mode | Nightwooolf](https://www.nightwooolf.com/products/wireless-neckband-earbuds): Turn any TV into clear, amplified speech. 2.4G + Bluetooth 6.0 dual mode, transmitter box included, independent L/R volume for hearing loss.
-  Updated: 2026-12-22T00:26:24Z
+- [2.4G & Bluetooth Wireless Neckband TV Earbuds  | Nightwooolf](https://www.nightwooolf.com/products/wireless-neckband-earbuds): 2.4G and Bluetooth Dual-Mode Wireless, Low-Latency Audio and Comfort Design,Wireless Neckband Earbuds for Watching TV/Phone/PC,Audio Amplifier Support,Balanced L/R Volume for Seniors,transmitter box included, independent L/R volume for hearing loss.
+  Updated: 2026-12-29T11:54:00Z
   Vendor: Nightwooolf
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0994/6107/1134/files/1_7d14b76f-2772-4909-864a-b90cb72863fb.jpg?v=1794229136
-  Price: $89.99 USD
+  Price: $79.99 USD
 - [Bluetooth APTX Transmitter Receiver](https://www.nightwooolf.com/products/bluetooth-transmitter-receiver): 5.3 Bluetooth Transmitter,Ultra-Low Latency Audio Sync,Revive Vintage Audio & Wide Compatibility,Dual Link Sharing,33FT Long Range,24-Hour Playtime
   Updated: 2026-12-17T04:56:02Z
   Vendor: Nightwooolf
@@ -98,7 +98,7 @@
 ## Collections
 
 - [Over-Ear TV Headphones](https://www.nightwooolf.com/collections/over-ear-headphones): Over-ear wireless TV headphones for seniors with cushioned cups, padded headbands and up to 30 hours of playback. Comfortable with glasses and hearing aids.
-  Updated: 2026-12-22T12:14:28Z
+  Updated: 2026-12-29T12:20:13Z
   Total Products: 3
 - [TV Speakers for Seniors](https://www.nightwooolf.com/collections/seniors-tv-speakers): Wireless TV speakers built for seniors and hard-of-hearing viewers. One-dial volume, no pairing, no hearing aid needed. Compare models and pick the right one.
   Updated: 2026-12-22T06:41:40Z
@@ -107,22 +107,22 @@
   Updated: 2026-12-16T20:38:57Z
   Total Products: 2
 - [Best Sellers](https://www.nightwooolf.com/collections/best-sellers): Shop Nightwooolf's best- wireless TV headphones and speakers for seniors. Top-rated audio devices with clear sound and easy wireless setup.
-  Updated: 2026-12-22T12:14:28Z
+  Updated: 2026-12-29T12:20:13Z
   Total Products: 8
 - [Memory & Language Learning Headsets](https://www.nightwooolf.com/collections/memory-learning-headphones): Echo feedback learning headset with Bluetooth and offline TF card playback. Hear your own voice while reading aloud to correct pronunciation and rhythm.
   Updated: 2026-12-20T14:14:22Z
   Total Products: 2
 - [Wireless TV Headphones](https://www.nightwooolf.com/collections/tv-headphones): Wireless TV headphones for seniors: 20–30 hour battery, 30m range through walls and independent left/right volume. Compare over-ear and neckband models.
-  Updated: 2026-12-22T12:14:28Z
+  Updated: 2026-12-29T12:20:13Z
   Total Products: 4
 - [Dual Wireless TV Headphones](https://www.nightwooolf.com/collections/dual-wireless-headphones): Dual-mode wireless TV headphones: low-latency 2.4GHz for TV and Bluetooth for phone or tablet. Switch sources without re-pairing. Compare both models.
   Updated: 2026-12-16T20:38:57Z
   Total Products: 2
 - [Neckband TV Earbuds](https://www.nightwooolf.com/collections/neckband-tv-earbuds): Semi-in-ear neckband TV earbuds for seniors: independent left and right volume, 40ms latency and 20 hours of playback. No deep ear insertion.
-  Updated: 2026-12-21T12:26:13Z
+  Updated: 2026-12-25T14:11:50Z
   Total Products: 2
 - [All products](https://www.nightwooolf.com/collections/all-products): Browse all Nightwooolf wireless headphones, TV speakers, and Bluetooth adapters designed for seniors. Clear sound, easy setup, reliable performance.
-  Updated: 2026-12-22T12:14:28Z
+  Updated: 2026-12-29T12:20:13Z
   Total Products: 10
 
 ## Blogs
@@ -165,7 +165,7 @@
     Updated: 2026-11-29T12:42:40Z
     Author: NightWooolf
   - [2.4GHz vs Bluetooth TV Headphones: Which Wins for Seniors?](https://www.nightwooolf.com/blogs/news/2-4ghz-vs-bluetooth-tv-headphones): 2.4GHz vs Bluetooth TV Headphones: Which Wins for Seniors?
-    Updated: 2026-12-20T04:37:08Z
+    Updated: 2026-12-28T13:02:45Z
     Author: NightWooolf
   - [Best TV Headphones for Grandparents in 2026 (Gift Guide)](https://www.nightwooolf.com/blogs/news/best-tv-headphones-for-grandparents): Best TV Headphones for Grandparents in 2026 (Gift Guide)
     Updated: 2026-12-20T04:37:25Z
