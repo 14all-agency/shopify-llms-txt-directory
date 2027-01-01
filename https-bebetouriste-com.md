@@ -6,7 +6,7 @@
 - Timezone: Europe/Paris
 - Created At: 2024-10-08T02:07:04Z
 - Contact Email: info@bebetouriste.com
-- Updated At: 2026-12-24T00:58:26.009Z
+- Updated At: 2027-01-01T00:49:29.246Z
 
 ## Products
 
@@ -2659,29 +2659,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0689/0530/4121/files/pot-bebe-apprentissage-bleu-vert.webp?v=1776531885
     Price: 29,99 € EUR
-- [Pot de voyage pliable | BabyStep™](https://bebetouriste.com/products/pot-de-voyage-pliable-babystep): 🚽 Découvrez notre pot de voyage pliable pour votre petit : apprentissage facile, hygiène garantie et transition en douceur vers l'autonomie. Commandez maintenant !
-  Updated: 2026-12-17T10:24:02Z
-  Vendor: mutualdropshopping
-  Product Type: mutual
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0689/0530/4121/files/pot-pliable4.jpg?v=1780939859
-  - [Vert](https://bebetouriste.com/products/pot-de-voyage-pliable-babystep?variant=44889145835577)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/0530/4121/files/pot-pliable3.jpg?v=1780939840
-    Price: 38,99 € EUR
-  - [Orange](https://bebetouriste.com/products/pot-de-voyage-pliable-babystep?variant=44889145868345)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/0530/4121/files/pot-pliable2.jpg?v=1780939828
-    Price: 38,99 € EUR
-  - [Argent](https://bebetouriste.com/products/pot-de-voyage-pliable-babystep?variant=44889145901113)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/0530/4121/files/pot-pliable1.jpg?v=1780939772
-    Price: 38,99 € EUR
-  - [Rose](https://bebetouriste.com/products/pot-de-voyage-pliable-babystep?variant=44889145933881)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0689/0530/4121/files/pot-pliable.jpg?v=1780939757
-    Price: 38,99 € EUR
-[List Continued](https://bebetouriste.com/a/llms-agent/llms.txt?shop=750a41-4e.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MDI1MTE0NjA3NjczLCJsYXN0X3ZhbHVlIjoiODAyNTExNDYwNzY3MyJ9)
+[List Continued](https://bebetouriste.com/a/llms-agent/llms.txt?shop=750a41-4e.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4MDI1MDg5NDQxODQ5LCJsYXN0X3ZhbHVlIjoiODAyNTA4OTQ0MTg0OSJ9)
 
 ## Collections
 
@@ -2734,7 +2712,7 @@
   Updated: 2026-12-16T16:29:29Z
   Total Products: 13
 - [GIGOTEUSE](https://bebetouriste.com/collections/gigoteuse): Gigoteuse bébé douce et sécurisée pour des nuits paisibles. Découvrez nos modèles adaptés à chaque saison, confortables et recommandés par les pédiatres.
-  Updated: 2026-12-16T16:29:29Z
+  Updated: 2026-12-28T04:21:35Z
   Total Products: 9
 - [CHAPEAU BEBE](https://bebetouriste.com/collections/chapeaux): Protégez bébé en voyage avec nos chapeaux anti-UV confortables. Bob, chapeau soleil UPF 50+ : découvrez notre sélection pour tous les temps !
   Updated: 2026-12-16T16:29:29Z
@@ -3033,6 +3011,20 @@
 <p>Un bébé change de peau beaucoup plus souvent qu'un adulte durant sa première année de vie, c'est pour cela qu'il faut choisir des matières très douces comme le coton bio !</p>
 </blockquote>
     Updated: 2026-12-23T03:29:27Z
+    Author: carmen camelia schneider
+  - [Livre Montessori Bébé : Le Guide Complet pour Éveiller Votre Enfant Dès la Naissance](https://bebetouriste.com/blogs/infos/livre-montessori-bebe): <p>Le <strong>livre Montessori bébé</strong> est un outil formidable pour accompagner le développement de votre enfant dès les premiers mois. Que ce soit pour stimuler sa vue, son toucher, ou son langage, ces livres offrent une approche douce et naturelle de l'apprentissage.</p>
+    Updated: 2026-12-24T05:30:27Z
+    Author: carmen camelia schneider
+    Tags: AI Generated, Content
+  - [Le Jouet Crabe Bébé, Un Indispensable Pour l'Éveil De Votre Enfant!](https://bebetouriste.com/blogs/infos/le-jouet-crabe-bebe-un-indispensable-pour-leveil-de-votre-enfant): <p><span>Un <strong>jouet crabe bébé</strong>, c'est un petit jouet en forme de crabe, coloré et rigolo, qui bouge tout seul, fait de la musique, et parfois même avance en marchant comme un vrai crabe ! </span></p>
+<p><span>Ce jouet est pensé spécialement pour les bébés de 6 mois à 3 ans. </span></p>
+<p><span>Il stimule plusieurs sens à la fois : la vue avec ses couleurs vives, l'ouïe avec sa petite musique, et le toucher grâce à sa texture agréable.</span></p>
+    Updated: 2026-12-26T15:24:14Z
+    Author: carmen camelia schneider
+  - [Gigoteuse de Transport : Le Guide Complet pour les Parents Voyageurs](https://bebetouriste.com/blogs/infos/gigoteuse-de-transport): <p>Une bonne gigoteuse de transport, c'est un bébé qui dort bien et des parents qui voyagent sereinement ! 😴</p>
+<p>Une gigoteuse, c'est comme une couverture en forme de sac. Bébé rentre dedans et ne peut pas donner de coups de pied pour l'enlever pendant la nuit.&nbsp;</p>
+<p>La version "transport" est spécialement conçue pour être utilisée dans un siège auto, une poussette ou même dans l'avion.</p>
+    Updated: 2026-12-28T04:17:12Z
     Author: carmen camelia schneider
 - [collection Halloween des bébés](https://bebetouriste.com/blogs/collection-halloween-des-bebes)
   - [Collection Halloween des bébés](https://bebetouriste.com/blogs/collection-halloween-des-bebes/collection-halloween-des-bebes): Collection Halloween des bébés
