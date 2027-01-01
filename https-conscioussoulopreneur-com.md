@@ -6,7 +6,7 @@
 - Timezone: Australia/Adelaide
 - Created At: 2025-06-21T06:21:38Z
 - Contact Email: carlos.r.lauthier@gmail.com
-- Updated At: 2026-12-24T01:20:06.533Z
+- Updated At: 2027-01-01T01:06:25.532Z
 
 ## Products
 
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/0764/5256/1139/files/zmn7nn8-front-shortedge-384.jpg?v=1789606891
   Price: $44.00 USD
 - [Who Do You Think You Are? — Hardcover | Spiritual Self-Discovery](https://conscioussoulopreneur.com/products/spiritual-self-discovery-book-hardcover): Who Do You Think You Are? in hardcover, a spiritual memoir exploring identity, consciousness, purpose, and self-discovery. By Ruben Lauthier Wendt.
-  Updated: 2026-12-18T22:21:16Z
+  Updated: 2026-12-25T22:21:36Z
   Vendor: CONSCIOUS SOULOPRENEUR
   Product Type: Hardcover
   Availability: Available
@@ -125,7 +125,7 @@
 ## Policies
 
 - [Privacy Policy](https://conscioussoulopreneur.com/policies/privacy-policy)
-  Updated: 2026-12-15T18:27:57Z
+  Updated: 2026-12-26T09:39:48Z
 - [Shipping Policy](https://conscioussoulopreneur.com/policies/shipping-policy)
   Updated: 2026-10-18T21:38:56Z
 - [Refund Policy](https://conscioussoulopreneur.com/policies/refund-policy)
