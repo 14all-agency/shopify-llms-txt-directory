@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2018-01-16T03:31:48Z
 - Contact Email: help@tcou.online
-- Updated At: 2026-12-25T00:26:25.085Z
+- Updated At: 2027-01-01T00:27:03.590Z
 
 ## Products
 
@@ -53,7 +53,7 @@
   Image: https://cdn.shopify.com/s/files/1/2779/2954/products/new_TCoU_card-A_beacon_of_HOPE-final_0574457a-9ab6-429d-85d3-e4a58d2b19d0.jpg?v=1572169638
   Price: $6.50 USD
 - [TCoU--TAKE CARE OF YOU GIFT CARD-ALL OCCASIONS](https://tcou.net/products/tcou-take-care-of-you-gift-card-all-occassions): Give and share the Hope with a GIFT CARD from TCoU-Take Care of You Store TCoU--ALL OCCASIONS--GIFT CARD -- Pick the gift size you want to give to someone special -- $10.00 min (four value options)
-  Updated: 2026-12-17T00:16:37Z
+  Updated: 2026-12-26T20:58:03Z
   Vendor: TCoU - Take Care of You, LLC
   Product Type: GIFT CARD-TCOU
   Availability: Available
@@ -97,7 +97,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/products/A1.png?v=1680231058
     Price: $100.00 USD
 - [TCoU-Share a Heart--Gift Card](https://tcou.net/products/tcou-share-a-heart-gift-card): TCoU-Share a Heart--Gift Card-$10.00 min (four value options)
-  Updated: 2026-12-17T00:16:38Z
+  Updated: 2026-12-26T20:58:03Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: GIFT CARD-TCOU
   Availability: Available
@@ -119,7 +119,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/products/A-TCOU.png?v=1680231510
     Price: $100.00 USD
 - [TCoU--Happy Birthday--Gift Card](https://tcou.net/products/tcou-happy-birthday-gift-card): TCoU--Happy Birthday--Gift Card -- Pick the gift size you want to give to someone special -- $10.00 min (four value options)
-  Updated: 2026-12-17T00:16:38Z
+  Updated: 2026-12-26T20:58:03Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: GIFT CARD-TCOU
   Availability: Available
@@ -141,7 +141,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/products/TCOU-HAPPYBIRTHDAY-GIFTCARD.png?v=1680231874
     Price: $100.00 USD
 - [TCoU--YOU ARE NOT ALONE--GIFT CARD](https://tcou.net/products/tcou-you-are-not-alone-gift-card): TCoU--YOU ARE NOT ALONE--GIFT CARD -- Pick the gift size you want to give to someone special -- --$10.00 min (four value options)
-  Updated: 2026-12-17T00:16:39Z
+  Updated: 2026-12-26T20:58:04Z
   Vendor: TCoU, Take Care of you, LLC
   Product Type: GIFT CARD-TCOU
   Availability: Available
@@ -217,7 +217,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/4ee739023eaa47d995a3087212e7495f-Max-Origin.webp?v=1769270888
     Price: $21.50 USD
 - [Footwear-Mesh Point Toe Flat Slip-Ons](https://tcou.net/products/mesh-point-toe-flat-slip-ons): Fit: True to size, order usual size. Includes: Box not included Heel height: Flats Material: Mesh, Rubber Imported Product Measurements (Measurements by inches) & Size Conversion Size Foot length 36(US5) 9 37(US6) 9.2 38(US7) 9.4 39(US8) 9.6 40(US9) 9.8 41(US10) 10 42(US10.5) 10.2 43(US11) 10.4
-  Updated: 2026-12-17T00:16:39Z
+  Updated: 2026-12-26T20:58:05Z
   Vendor: Trendsi
   Product Type: shoes
   Availability: Available
@@ -287,7 +287,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/ecd912c5-6cc0-4210-bfba-e76a47bc7770-Max.webp?v=1769271188
     Price: $28.75 USD
 - [Footwear--Round Toe Lace Up Platform Sneakers](https://tcou.net/products/round-toe-lace-up-platform-sneakers): Fit: True to size, order usual size. Includes: Box not included Heel height: Flats Material: Canvas, Rubber Imported Product Measurements (Measurements by inches) & Size Conversion Size Foot length 35(US4) 8.8 36(US5) 9 37(US6) 9.2 38(US7) 9.4 39(US8) 9.6 40(US9) 9.8 41(US10) 10 42(US10.5) 10.2 43(US11) 10.4 44(US12) 10.6
-  Updated: 2026-12-17T00:16:40Z
+  Updated: 2026-12-29T18:53:47Z
   Vendor: Trendsi
   Product Type: sneakers
   Availability: Available
@@ -373,7 +373,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/00f9e55f-7690-433f-9a4e-47bbacccda32-Max.webp?v=1769271501
     Price: $42.25 USD
 - [Headgear--Fringe Knitted Beanie Hat](https://tcou.net/products/fringe-knitted-beanie-hat): Pieces:1-piece Material:plush Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Height One Size 9.4
-  Updated: 2026-12-17T00:16:40Z
+  Updated: 2026-12-26T20:58:05Z
   Vendor: Trendsi
   Product Type: BEANIE
   Availability: Available
@@ -399,7 +399,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/58707e8f-01bb-4863-86f6-72ae3809f495-Max-Origin.webp?v=1769271843
     Price: $15.25 USD
 - [Headgear --Plush Pom-pom Hat](https://tcou.net/products/plush-pom-pom-hat): Pieces:1-piece Material:Polyester fiber Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Height One Size 11.8
-  Updated: 2026-12-17T00:16:40Z
+  Updated: 2026-12-26T20:58:05Z
   Vendor: Trendsi
   Product Type: HAT
   Availability: Available
@@ -413,7 +413,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/fc84a7ff-b9f1-4d3b-aa81-1c2666d4bb2a-Max-Origin.webp?v=1769272010
     Price: $18.00 USD
 - [Headgear - Baseball Cap--Embroidered Heart Washed Cotton](https://tcou.net/products/embroidered-heart-washed-cotton-baseball-cap): Pieces: 1-piece Material: Wash cotton Imported Product measurements: Brim 2.95 inBrim width 6.3 inHeight 5.5 inCircumference 22.04 in - 23.62 in (adjustable)
-  Updated: 2026-12-21T20:37:36Z
+  Updated: 2026-12-26T20:58:06Z
   Vendor: Trendsi
   Product Type: HAT
   Availability: Available
@@ -443,7 +443,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/bf1856b3-a07d-430a-b988-61c08b6665b7-Max.webp?v=1769272473
     Price: $16.75 USD
 - [Several-Fun Patterns of RED Knitted Touchscreen Gloves](https://tcou.net/products/heart-pattern-knitted-touchscreen-gloves): Pieces:1-pair Material: Wool Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length One Size 10.2
-  Updated: 2026-12-17T00:16:41Z
+  Updated: 2026-12-26T20:58:07Z
   Vendor: Trendsi
   Product Type: gloves
   Availability: Available
@@ -525,28 +525,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/74ce3100bb1049f0840d736297b40f95-Max-Origin.webp?v=1769276503
     Price: $36.75 USD
-- [Sweatshirt - CANDY - Valentine’s Day- Sequin Heart Long Sleeve](https://tcou.net/products/valentine-s-day-sequin-heart-long-sleeve-sweatshirt): Features: Sequin Sheer: Opaque Stretch: Slightly stretchy Material composition: 75% polyester, 20% viscose, 5% elastane Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Shoulder Bust Sleeve Length Hem S 4 26.6 26 44.9 17.5 42.5 M 6/8 27.4 27.2 47.2 17.7 44.9 L 10/12 28.1 28.3 49.6 17.9 47.2 XL 14/16 28.9 29.9 52.8 17.9 50.4
-  Updated: 2026-12-17T00:16:42Z
-  Vendor: Trendsi
-  Product Type: Sweatshirt
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2779/2954/files/e0e75dbb-ddcb-4b9c-ac1d-c9343f091d46-Max.webp?v=1769276664
-  - [Blush Pink / S](https://tcou.net/products/valentine-s-day-sequin-heart-long-sleeve-sweatshirt?variant=42495243157591)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/e0e75dbb-ddcb-4b9c-ac1d-c9343f091d46-Max.webp?v=1769276664
-    Price: $44.00 USD
-  - [Blush Pink / M](https://tcou.net/products/valentine-s-day-sequin-heart-long-sleeve-sweatshirt?variant=42495243190359)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/e0e75dbb-ddcb-4b9c-ac1d-c9343f091d46-Max.webp?v=1769276664
-    Price: $44.00 USD
-  - [Blush Pink / L](https://tcou.net/products/valentine-s-day-sequin-heart-long-sleeve-sweatshirt?variant=42495243223127)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/e0e75dbb-ddcb-4b9c-ac1d-c9343f091d46-Max.webp?v=1769276664
-    Price: $44.00 USD
-  - [Blush Pink / XL](https://tcou.net/products/valentine-s-day-sequin-heart-long-sleeve-sweatshirt?variant=42495243255895)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/e0e75dbb-ddcb-4b9c-ac1d-c9343f091d46-Max.webp?v=1769276664
-    Price: $44.00 USD
 - [T-shirt - BE KIND-T-Shirt--Cuffed--T-Shirt](https://tcou.net/products/simply-love-slogan-graphic-cuffed-t-shirt): The Slogan Graphic Cuffed T-Shirt features a kind slogan emblazoned across its front. With its cuffed sleeves, this shirt adds a trendy and stylish flair to your outfit, effectively making a statement and showcasing your personality in a fashionable way. Features: Basic style Sheer: Opaque Stretch: Slightly stretchy Material composition: 95% polyester, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Model information: Curve model-height 5'9", bust 46", waist 37", hip 48", size 1X, jeans size 14WRegular size model-height 5'9", bust 34", waist 25", hip 35", size S, jeans size 3Product measurements:S: bust 39 in, shoulder 16 in, sleeve length 7 in, length 25 inM: bust 41 in, shoulder 16 in, sleeve length 7 in, length 26 inL: bust 43 in, shoulder 17 in, sleeve length 8 in, length 27 inXL: bust 46 in, shoulder 17 in, sleeve length 8 in, length 28 in2XL: bust 49 in, shoulder 18 in, sleeve length 9 in, length 28 in
   Updated: 2026-12-17T00:16:42Z
   Vendor: Trendsi
@@ -588,7 +566,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/a2300e82-72c6-4b21-978b-d0a47f99f850-Max.webp?v=1769277924
     Price: $24.75 USD
 - [Handbag - Owl Design Leather Crossbody Bag](https://tcou.net/products/owl-design-leather-crossbody-bag): Bag size: Mini Material: PU Leather Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length ONESIZE 7.5
-  Updated: 2026-12-17T00:16:43Z
+  Updated: 2026-12-26T20:58:07Z
   Vendor: Trendsi
   Product Type: bag
   Availability: Available
@@ -619,30 +597,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/325e6a2a9c28491ba3674543737acfc6-Max-Origin.webp?v=1769282759
     Price: $21.45 USD
-- [Handbag--Heart Pattern -- Knitted Handbag](https://tcou.net/products/heart-pattern-knitted-handbag): Bag size: Medium Material: Polyester Imported Product Measurements (Measurements by inches) & Size Conversion Size Actual Length One Size 16.5
-  Updated: 2026-12-23T22:11:51Z
-  Vendor: Trendsi
-  Product Type: bag
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2779/2954/files/434f1f6418e04c0a85da5a2efb13ff0b-Max-Origin.webp?v=1769283921
-  - [Cream / One Size](https://tcou.net/products/heart-pattern-knitted-handbag?variant=42495310364759)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/434f1f6418e04c0a85da5a2efb13ff0b-Max-Origin.webp?v=1769283921
-    Price: $16.50 USD
-  - [Khaki / One Size](https://tcou.net/products/heart-pattern-knitted-handbag?variant=42495310397527)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/dde77f1c-2dbf-4c35-bf27-8380147b0545-Max-Origin.webp?v=1769283922
-    Price: $16.50 USD
-  - [Sky Blue / One Size](https://tcou.net/products/heart-pattern-knitted-handbag?variant=42495310430295)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/15dc49fa87734b90bd6e143e53f1e998-Max-Origin.webp?v=1769283922
-    Price: $16.50 USD
-  - [Gum Leaf / One Size](https://tcou.net/products/heart-pattern-knitted-handbag?variant=42495310463063)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/662573f2f0b8406dba1d253ae834325b-Max-Origin.webp?v=1769283922
-    Price: $16.50 USD
 - [Headgear - Thermal Knit Hat with Pompom](https://tcou.net/products/thermal-knit-hat-with-pompom): Pieces: 1-piece Material: Acrylic Imported Product measurements: Circumference 22-22.8 in
-  Updated: 2026-12-17T00:16:45Z
+  Updated: 2026-12-26T20:58:07Z
   Vendor: Trendsi
   Product Type: BEANIE
   Availability: Available
@@ -976,7 +932,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/kindness-is-free-but-so-is-disrespect-watch-your-mouth-tee-pink-s-peachy-sunday-t-shirt-35426856173726_b5294e8e-fc23-4cf7-bd8f-bbbca6a5ea1f.png?v=1769778819
     Price: $30.99 USD
 - [T-shirt - Magic Dust T-Shirt](https://tcou.net/products/magic-dust-t-shirt): "Indulge in the beauty of this digitally printed tee, thoughtfully made and printed in the USA. Crafted from 100% soft and ring-spun cotton, it guarantees a smooth and one-of-a-kind experience. Embrace the uniqueness and upgrade your wardrobe with this Magic Dust T-Shirt."
-  Updated: 2026-12-17T00:16:47Z
+  Updated: 2026-12-26T20:58:07Z
   Vendor: MerchMallow
   Product Type: T-SHIRT
   Availability: Available
@@ -1180,7 +1136,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/1632724781_Lowkeywhite.png?v=1769778820
     Price: $30.99 USD
 - [T-shirt, Loyalty Is When You Have My Back, Behind My Back!](https://tcou.net/products/loyalty-is-when-you-have-my-back-tee): Unisex Jersey Short Sleeve Tee – Timeless Comfort & Style • Perfect Fit: Crafted to feel like a well-loved favorite with a retail fit that adapts to any wardrobe. • Premium Material: Soft cotton with quality printing ensures lasting comfort and vibrant designs. • High-Quality Material: Made from 100% Airlume combed and ring-spun cotton, offering a soft, breathable, and lightweight feel (4.2 oz/yd²). • Durable & Ethical: Manufactured sustainably by Bella+Canvas in the US and internationally, adhering to no-sweatshop and humane labor practices (Platinum WRAP ). • Enhanced Features: o Ribbed Knit Collar: Elastic and durable, retains shape over time. o Shoulder Tape: Stabilizes the back of the garment and prevents stretching. o Side Seams: Maintain structure and provide long-lasting shape. • Custom Printing Options: o Sleeve Printing: High-quality Direct-to-Film (DTF) or Direct-to-Garment (DTG) methods for crisp, vibrant designs. o Neck Label Printing: Detailed and durable designs using DTF or DTG techniques. This versatile tee is ideal for casual wear, layering, and custom printing, making it a go-to favorite for any occasion!
-  Updated: 2026-12-17T00:16:47Z
+  Updated: 2026-12-26T20:58:08Z
   Vendor: MerchMallow
   Product Type: T-SHIRT
   Availability: Available
@@ -1282,7 +1238,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/loyalty-is-when-you-have-my-back-tee-heather-prism-peach-s-peachy-sunday-t-shirt-35267214213278_09cb62cf-0879-4318-a339-74056a039b45.png?v=1769778806
     Price: $30.99 USD
 - [Headgear - Heart Cotton Baseball Cap](https://tcou.net/products/heart-cotton-baseball-cap): Pieces: 1-piece Material: Cotton Imported Product measurements: Height 5.1 in, Brim 2.8 in, Circumference 22-23.6 in
-  Updated: 2026-12-17T00:16:48Z
+  Updated: 2026-12-26T20:58:08Z
   Vendor: Trendsi
   Product Type: hat
   Availability: Available
@@ -1307,32 +1263,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/97863f67-49bd-4495-bf56-c01e962dd4c8-Max.webp?v=1770225761
     Price: $17.55 USD
-- [Sweater -- Fuzzy Heart Shape, Button-Up Cardigan](https://tcou.net/products/fuzzy-heart-shape-button-up-cardigan): Features: Buttoned Stretch: Slightly stretchy Material composition:100% polyester Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length One Size 17.3 32.3 22.4
-  Updated: 2026-12-23T22:11:52Z
-  Vendor: Trendsi
-  Product Type: SWEATER
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/2779/2954/files/486d8f9df1cd4f6a86ceaffc7c8f971b-Max-Origin.webp?v=1770225861
-  - [Purple / One Size](https://tcou.net/products/fuzzy-heart-shape-button-up-cardigan?variant=42511584100439)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/486d8f9df1cd4f6a86ceaffc7c8f971b-Max-Origin.webp?v=1770225861
-    Price: $33.00 USD
-  - [Black / One Size](https://tcou.net/products/fuzzy-heart-shape-button-up-cardigan?variant=42511584133207)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/cc4a8d5b5460411cb6eb7d0ac6c33db2-Max-Origin.webp?v=1770225861
-    Price: $33.00 USD
-  - [Pink / One Size](https://tcou.net/products/fuzzy-heart-shape-button-up-cardigan?variant=42511584165975)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/dbff3f160a864f608abfe5b66dd6ccf3-Max-Origin.webp?v=1770225861
-    Price: $33.00 USD
-  - [White / One Size](https://tcou.net/products/fuzzy-heart-shape-button-up-cardigan?variant=42511584198743)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/1ef900f5139546b38a979b79dfde56a2-Max-Origin.webp?v=1770225861
-    Price: $33.00 USD
-  - [Yellow / One Size](https://tcou.net/products/fuzzy-heart-shape-button-up-cardigan?variant=42511584231511)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/2779/2954/files/c4002f41c00640fc9758c4a9130ae80f-Max-Origin.webp?v=1770225861
-    Price: $33.00 USD
 - [Sweater - Big Sleeve Sweater, red heart contrast Trim and Round Neck](https://tcou.net/products/contrast-trim-round-neck-sweater): Features: Basic style Stretch: Slightly stretchy Material composition:100% acrylic Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Shoulder Bust Sleeve Length S 20.9 23.6 42.5 17.3 M 21.3 24 44.1 17.7 L 21.7 24.6 46.5 18.1
   Updated: 2026-12-23T22:11:53Z
   Vendor: Trendsi
@@ -1352,7 +1282,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/48750c5f998a4cd6bff670291d9e8f6c-Max-Origin.webp?v=1770225952
     Price: $45.00 USD
 - [Heart Pattern, Button-Up Cardigan](https://tcou.net/products/heart-pattern-button-up-cardigan): Features: Buttoned Stretch: Slightly stretchy Material composition:100% acrylic Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length S 20.5 42.5 20.5 M 21.1 44.1 20.9 L 21.7 45.7 21.3 XL 22.2 48 21.7
-  Updated: 2026-12-23T22:11:54Z
+  Updated: 2026-12-31T00:34:23Z
   Vendor: Trendsi
   Product Type: SWEATER
   Availability: Available
@@ -1490,7 +1420,7 @@
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/8ce556fb-4a78-4e73-af2f-7c1f568e6b20-Max-Origin.webp?v=1770226648
   Price: $26.75 USD
 - [Earrings - Artificial Turquoise and Red Stone- Heart Dangle Earrings](https://tcou.net/products/artificial-turquoise-alloy-heart-dangle-earrings): Pieces: 1-pair Material: Alloy, Silver-plated, Artificial Turquoise Care instructions: Avoid wearing during exercise, as sweat will react with the jewelry to produce silver chloride and copper sulfide, which causes the jewelry to deteriorate and corrode over time. Imported Product measurements:One Size: Actual Length 1.6 in, Actual Width 0.9 in, Weight 0.5 oz (14 g)
-  Updated: 2026-12-17T00:16:50Z
+  Updated: 2026-12-26T20:58:08Z
   Vendor: Trendsi
   Product Type: earrings
   Availability: Available
@@ -1526,7 +1456,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/b1c354fd-0e25-4b3e-9b0e-4ea7071326e2-Max.webp?v=1770227511
     Price: $35.00 USD
 - [Footwear - Round Toe - Block Heels Boots-fun colors](https://tcou.net/products/round-toe-block-heels-boots): Heel height: Low heels Material: Suede, Fluff, Rubber Imported Product Measurements (Measurements by inches) & Size Conversion Size Foot length 35(US4) 8.8 36(US5) 9 37(US6) 9.2 38(US7) 9.4 39(US8) 9.6 40(US9) 9.8 41(US10) 10 42(US10.5) 10.2 43(US11) 10.4
-  Updated: 2026-12-17T00:16:51Z
+  Updated: 2026-12-26T20:58:08Z
   Vendor: Trendsi
   Product Type: boots
   Availability: Available
@@ -1734,7 +1664,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/1129495353449454541_2048.jpg?v=1791234481
     Price: $42.99 USD
 - [T-shirt -- Find Your Happy Tee — Inspirational 'Find Your Happy' Motivational T-Shirt](https://tcou.net/products/find-your-happy-tee-inspirational-find-your-happy-motivational-t-shirt): This lightweight tee quietly encourages a gentler, more intentional day. Soft Airlume cotton sits close to the skin, carrying the simple reminder—Find Your Happy—like a small, steady compass. Wear it on morning walks, between meetings, or curled up with a book; the message nudges you to notice what brings peace and satisfaction and to make space for it. The retail cut keeps the silhouette clean so the words remain the focus. Built to move with you, it pairs naturally with denim, leggings, or a layered cardigan when the light falls late and you need a moment of calm.Product features- 100% Airlume combed and ring-spun cotton for a soft, breathable feel- Retail fit with ribbed knit crew neckline for a clean, versatile silhouette- Side seams and shoulder tape for shape retention and durable wear- Tear-away label to minimize skin irritation; REACH - Sleeve and neck prints applied with DTF/DTG techniques for crisp, vibrant designsCare instructions- Machine wash: cold (max 30C or 90F) -- do not bleach- Tumble dry: low heat- Iron, steam or dry: medium heat- Do not dryclean
-  Updated: 2026-12-17T00:16:52Z
+  Updated: 2026-12-26T20:58:08Z
   Vendor: Printify
   Product Type: T-Shirt
   Availability: Available
@@ -1776,7 +1706,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/1447590032879079304_2048.jpg?v=1771347400
     Price: $55.15 USD
 - [Sweatshirt + - Hoodie - Hi-End - Embroidery - TCoU-Take Care of You, Full Zip Sweatshirt, Unisex Heavy Blend™ (cotton/polyester blend)](https://tcou.net/products/tcou-take-care-of-you-full-zip-sweatshirt-unisex-heavy-blend™-cotton-polyester-blend): A classic sweatshirt, comfy, zip-up, soft fleece, so soft, once you put it on, you will not want to take it off. S M L XL 2XL 3XL Width, in 19.25 21.26 23.23 25.24 27.24 29.25 Length, in 26.97 27.99 28.98 30.00 30.98 31.97 Sleeve length, in 33.98 35.00 35.98 36.97 37.99 37.99 .: 50% cotton, 50% polyester.: Medium-heavy fabric (8 oz/yd² (271 g/m²)).: Classic fit.: Sewn-in label.: Runs true to size
-  Updated: 2026-12-17T00:16:52Z
+  Updated: 2026-12-26T20:58:08Z
   Vendor: Printify
   Product Type: Hoodie
   Availability: Available
@@ -1813,7 +1743,7 @@
   Image: https://cdn.shopify.com/s/files/1/2779/2954/files/521aaa25b6e14a0bb9438b798e28d293-Max.jpg?v=1772332011
   Price: $27.00 USD
 - [Men's "LOVE" Letter Print Long Sleeve Shirt](https://tcou.net/products/mens-plus-size-letter-print-long-sleeve-shirt): Features: Buttoned Stretch: No stretch Material composition: 95% cotton, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length M 27.6 40.2 22.8 L 28.3 41.7 23.2 XL 29.1 43.3 23.6 2XL 29.5 44.9 24 3XL 29.9 46.5 24.4
-  Updated: 2026-12-17T00:16:55Z
+  Updated: 2026-12-26T20:58:09Z
   Vendor: Trendsi
   Product Type: Shirt
   Availability: Available
@@ -1839,7 +1769,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/914554e2a6d84d269f9ec32e4565d714-Max-Origin.webp?v=1773605208
     Price: $76.70 USD
 - [T-shirt - Men's T-Shirt. "Ace of Spades"](https://tcou.net/products/mens-full-size-ace-of-spades-graphic-print-t-shirt-plus-size): Features: Washed Stretch: Slightly stretchy Material composition: 70% cotton, 30% polyester Care instructions: Machine wash cold. Tumble dry low. Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Shoulder Sleeve Length S 25.6 36.2 17.3 7.1 M 26.4 37.8 17.7 7.1 L 27.2 40.2 18.1 7.9 XL 28.3 42.5 18.9 7.9 2XL 29.5 44.1 19.3 7.9 3XL 29.9 46.5 20.5 8.7 4XL 30.3 48.8 20.5 8.7 5XL 31.9 50.4 21.3 9.1
-  Updated: 2026-12-17T00:16:55Z
+  Updated: 2026-12-26T20:58:09Z
   Vendor: Trendsi
   Product Type: T-SHIRT
   Availability: Available
@@ -2045,7 +1975,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/69a968746b8645c9a75a59d98744b1da-Max-Origin.webp?v=1773605682
     Price: $19.90 USD
 - [T-shirt - Men's T-Shirt-"Whispering Winds", "do things one day at a time, Graphic Vintage, Round Neck T-Shirt](https://tcou.net/products/mens-whispering-winds-graphic-vintage-round-neck-t-shirt): Features: Washed Stretch: Slightly stretchy Material composition: 95%cotton, 5%spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Shoulder Sleeve Length S 26.4 42.5 18.9 7.5 M 28.3 44.9 19.7 8.3 L 29.5 47.2 20.9 8.7 XL 31.1 48 21.7 9.1 2XL 31.5 50.4 22 9.1
-  Updated: 2026-12-17T00:16:55Z
+  Updated: 2026-12-26T20:58:10Z
   Vendor: Trendsi
   Product Type: T-SHIRT
   Availability: Available
@@ -2071,7 +2001,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/0b0ff39f-4cfa-4ea1-8886-dc89fdfe49d4-Max-Origin.webp?v=1773606024
     Price: $46.50 USD
 - [T-shirt - Fearless Men' s T-Shirt --Round Neck Wash](https://tcou.net/products/men-s-fearless-round-neck-wash-t-shirt): Features: Basic style Stretch: No stretch Material composition: 95% cotton, 5% spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Shoulder Sleeve Length S 27.6 44.1 20.1 8.7 M 28.3 45.7 20.9 9.1 L 29.1 47.2 21.7 9.4 XL 29.9 48.8 22.4 9.8 2XL 30.7 50.4 23.2 10.2
-  Updated: 2026-12-17T00:16:56Z
+  Updated: 2026-12-26T20:58:10Z
   Vendor: Trendsi
   Product Type: T-SHIRT
   Availability: Available
@@ -2137,7 +2067,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/908f8e62-397a-4e37-a518-724779a81e8e-Max-Origin.webp?v=1773606127
     Price: $48.92 USD
 - [T-shirt - Men's T-Shirt--Don't Give up--Letter Graphic Crew Neck](https://tcou.net/products/mens-letter-graphic-crew-neck-t-shirt): Features: Basic style Stretch: No stretch Material composition: 95%cotton,5%spandex Care instructions: Machine wash cold. Tumble dry low. Imported Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Shoulder Sleeve Length S 26.8 41.7 20.1 7.5 M 27.6 43.3 20.9 7.9 L 28.7 45.7 22 8.3 XL 29.9 48 23.2 8.7 2XL 31.1 49.6 24 9.1
-  Updated: 2026-12-17T00:16:56Z
+  Updated: 2026-12-26T20:58:10Z
   Vendor: Trendsi
   Product Type: T-SHIRT
   Availability: Available
@@ -2223,7 +2153,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/89f4bd60-7fa1-42af-9fae-83249dde7213-Max-Origin.webp?v=1773606199
     Price: $33.22 USD
 - [Headgear - Heart -- Adjustable Baseball Cap](https://tcou.net/products/heart-adjustable-baseball-cap): Pieces: 1-piece Material: cotton Product Measurements (Measurements by inches) & Size Conversion Size Circumference Actual Height Brim Length Actual Width One Size 21.7-23.2 5.1 3 6.7
-  Updated: 2026-12-17T00:16:57Z
+  Updated: 2026-12-26T20:58:10Z
   Vendor: Trendsi
   Product Type: HAT
   Availability: Available
@@ -2253,7 +2183,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/b949f4dc-41c9-4953-81b0-eec66e565ec4-Max-Origin.webp?v=1774113033
     Price: $19.50 USD
 - [T-shirt - Short Sleeve T-Shirt -- Love Yourself -- round neck](https://tcou.net/products/heart-round-neck-short-sleeve-t-shirt): Features: Oversized, Washed Stretch: No stretch Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Product Measurements (Measurements by inches) & Size Conversion Size Top Length Bust Sleeve Length Shoulder M 28.3 44.1 8.3 20.9 L 29.1 45.7 9.1 21.7 XL 29.9 48 9.4 22.4 2XL 31.1 50.4 9.8 23.6
-  Updated: 2026-12-17T00:16:58Z
+  Updated: 2026-12-26T20:58:10Z
   Vendor: Trendsi
   Product Type: T-SHIRT
   Availability: Available
@@ -2323,7 +2253,7 @@
     Image: https://cdn.shopify.com/s/files/1/2779/2954/files/63175bfe-e028-4183-8775-401195b6c0a9-Max-Origin.webp?v=1774113189
     Price: $40.00 USD
 - [T-shirt - Short Sleeve T-Shirt "Love is Love"](https://tcou.net/products/graphic-round-neck-short-sleeve-t-shirt): Fun "Love is Love" t-shirt Features: Basic style Sheer: Opaque Stretch: Slightly stretchy Material composition: 100% polyester Care instructions: Machine wash cold. Tumble dry low. Product Measurements (Measurements by inches) & Size Conversion Size US Top Length Bust S 4 26.8 38.6 M 6/8 27.6 40.2 L 10/12 28.3 42.5 XL 14 29.1 44.9 2XL 16 29.9 47.2
-  Updated: 2026-12-17T00:16:58Z
+  Updated: 2026-12-26T20:58:10Z
   Vendor: Trendsi
   Product Type: T-Shirt, Hippie, Fun
   Availability: Available
@@ -2502,7 +2432,7 @@
   Updated: 2026-12-16T15:57:30Z
   Total Products: 30
 - [Jewelry, Bags & Accessories](https://tcou.net/collections/tcou-collection-to-take-care-of-you-fun-accessories): Accessories can carry meaning, express personality and turn an everyday outfit into something personal. TCoU shares jewelry, bags and accessories that range from simple and practical to colorful, symbolic and fun. Many pieces feature hearts, hope, nature and other reminders connected to kindness and caring for yourself and others. NOTE: Amazon  Notice Products with titles beginning with “x-Amazon Best Finds” are part of our curated Amazon Best Finds selection. As an Amazon Associate, TCoU earns a small  from qualifying purchases for the referral, at no additional cost to you.
-  Updated: 2026-12-16T15:57:30Z
+  Updated: 2026-12-31T08:01:52Z
   Total Products: 96
 - [Wearing Apparel](https://tcou.net/collections/tcou-take-care-of-you-company-fun-wearing-apparel): What we wear can offer comfort, express personality and carry a message that matters. The TCoU Wearing Apparel collection includes everyday clothing, inspirational designs and fun styles for different ages and preferences. From kindness reminders to comfortable basics and seasonal favorites, these pieces are selected to help shoppers feel comfortable, confident, sometimes a little sassy, and authentically themselves. NOTE: Amazon  Notice Products with titles beginning with “x-Amazon Best Finds” are part of our curated Amazon Best Finds selection. As an Amazon Associate, TCoU earns a small  from qualifying purchases for the referral, at no additional cost to you.
   Updated: 2026-12-23T08:01:48Z
