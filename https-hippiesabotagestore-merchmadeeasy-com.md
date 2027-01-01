@@ -6,50 +6,50 @@
 - Timezone: America/Chicago
 - Created At: 2020-02-14T17:55:05Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-24T01:24:00.664Z
+- Updated At: 2027-01-01T00:59:25.220Z
 
 ## Products
 
 - [Enter The Unknown Tour Poster](https://hippiesabotagestore.merchmadeeasy.com/products/enter-the-unknown-tour-poster): Unsigned poster from the Enter The Unknown tour! 12x18 in
-  Updated: 2026-12-22T15:55:56Z
+  Updated: 2026-12-29T00:08:56Z
   Vendor: Hippie Sabotage
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HIPPIE-SABOTAGE-UNKNOWN-TOUR-POSTER-2024.png?v=1710448264
   Price: $5.00 USD
 - [Trailblazer - Standard Black Vinyl](https://hippiesabotagestore.merchmadeeasy.com/products/trailblazer-vinyl): Trailblazer now available on Double LP Vinyl!
-  Updated: 2026-12-23T04:50:37Z
+  Updated: 2026-12-31T00:27:55Z
   Vendor: Hippie Sabotage
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HIPPIE-SABOTAGE-TRAIL-BLAZER-VINYL.png?v=1710449317
   Price: $34.99 USD
 - [Echoes of Time Tour Tee](https://hippiesabotagestore.merchmadeeasy.com/products/echoes-of-time-tour-tee): Echoes of Time mushroom tour tee in black with FALL DATES on the back. Front and back print / 100% Cotton
-  Updated: 2026-12-18T17:44:05Z
+  Updated: 2026-12-30T17:13:11Z
   Vendor: HippieSabotageStore
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HSECHOESOFTIMETEEFRONT.png?v=1744316775
   - [S](https://hippiesabotagestore.merchmadeeasy.com/products/echoes-of-time-tour-tee?variant=52396381438112)
     Availability: Available
-    Price: $20.00 USD
+    Price: $20.26 USD
   - [M](https://hippiesabotagestore.merchmadeeasy.com/products/echoes-of-time-tour-tee?variant=52396381470880)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $20.26 USD
   - [L](https://hippiesabotagestore.merchmadeeasy.com/products/echoes-of-time-tour-tee?variant=52396381503648)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $20.26 USD
   - [XL](https://hippiesabotagestore.merchmadeeasy.com/products/echoes-of-time-tour-tee?variant=52396381536416)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $20.26 USD
   - [XXL](https://hippiesabotagestore.merchmadeeasy.com/products/echoes-of-time-tour-tee?variant=52396381569184)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $20.26 USD
   - [XXXL](https://hippiesabotagestore.merchmadeeasy.com/products/echoes-of-time-tour-tee?variant=52396391104672)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $20.26 USD
 - [Echoes of Time Hoodie](https://hippiesabotagestore.merchmadeeasy.com/products/echoes-of-time-tour-hoodie): Echoes of Time clock tour hoodie in black with front and back print. 50% Cotton / 50% Polyester
-  Updated: 2026-12-17T05:47:57Z
+  Updated: 2026-12-30T16:45:56Z
   Vendor: Hippie Sabotage
   Product Type: Apparel
   Availability: Available
@@ -73,7 +73,7 @@
     Availability: Not Available
     Price: $40.00 USD
 - [Echoes of Time Poster](https://hippiesabotagestore.merchmadeeasy.com/products/echoes-of-time-fall-poster): Unsigned poster from the Echoes of Time fall tour! 11x17 in
-  Updated: 2026-12-23T04:50:32Z
+  Updated: 2026-12-29T06:50:35Z
   Vendor: Hippie Sabotage
   Product Type: Accessories
   Availability: Available
@@ -87,50 +87,50 @@
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HSGIVEANDTAKESTICKER.png?v=1773772645
   Price: $5.00 USD
 - [Give and Take Tour Tee](https://hippiesabotagestore.merchmadeeasy.com/products/give-and-take-tour-tee): Give and Take Tour Tee in black with show cities on the back. Front and back print / 100% Cotton
-  Updated: 2026-12-18T17:44:06Z
+  Updated: 2026-12-29T16:41:16Z
   Vendor: HippieSabotageStore
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HSGIVEANDTAKETEE.png?v=1773772877
   - [S](https://hippiesabotagestore.merchmadeeasy.com/products/give-and-take-tour-tee?variant=56839654604960)
     Availability: Available
-    Price: $20.00 USD
+    Price: $20.26 USD
   - [M](https://hippiesabotagestore.merchmadeeasy.com/products/give-and-take-tour-tee?variant=56839654637728)
     Availability: Available
-    Price: $20.00 USD
+    Price: $20.26 USD
   - [L](https://hippiesabotagestore.merchmadeeasy.com/products/give-and-take-tour-tee?variant=56839654670496)
     Availability: Available
-    Price: $20.00 USD
+    Price: $20.26 USD
   - [XL](https://hippiesabotagestore.merchmadeeasy.com/products/give-and-take-tour-tee?variant=56839654703264)
     Availability: Not Available
-    Price: $20.00 USD
+    Price: $20.26 USD
   - [XXL](https://hippiesabotagestore.merchmadeeasy.com/products/give-and-take-tour-tee?variant=56839654736032)
     Availability: Available
-    Price: $20.00 USD
+    Price: $20.26 USD
   - [XXXL](https://hippiesabotagestore.merchmadeeasy.com/products/give-and-take-tour-tee?variant=56839654768800)
     Availability: Available
-    Price: $20.00 USD
+    Price: $20.26 USD
 - [Tie Dye Logo Tee](https://hippiesabotagestore.merchmadeeasy.com/products/tie-dye-logo-tee): Tie Dye Logo Tee in shade Zero G. Front print only / 100% Cotton
-  Updated: 2026-12-22T00:53:56Z
+  Updated: 2026-12-29T16:41:06Z
   Vendor: HippieSabotageStore
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HSTIEDYELOGOTEE.png?v=1773773137
   - [S](https://hippiesabotagestore.merchmadeeasy.com/products/tie-dye-logo-tee?variant=56839658569888)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [M](https://hippiesabotagestore.merchmadeeasy.com/products/tie-dye-logo-tee?variant=56839658602656)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [L](https://hippiesabotagestore.merchmadeeasy.com/products/tie-dye-logo-tee?variant=56839658635424)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XL](https://hippiesabotagestore.merchmadeeasy.com/products/tie-dye-logo-tee?variant=56839658668192)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XXL](https://hippiesabotagestore.merchmadeeasy.com/products/tie-dye-logo-tee?variant=56839658700960)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
 - [Cloud Tote](https://hippiesabotagestore.merchmadeeasy.com/products/cloud-tote): Hippie Sabotage Logo Tote in shade "Cloudy Blue"
   Updated: 2026-12-16T14:58:23Z
   Vendor: Hippie Sabotage
@@ -170,29 +170,29 @@
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HSTWOTONEBEANIE.png?v=1773773717
   Price: $35.00 USD
 - [4/20 Bus Tee](https://hippiesabotagestore.merchmadeeasy.com/products/4-20-bus-tee): Take a trip on the 4/20 Bus 🚌 LIMITED EDITION 2026 4/20 tee in black Front print only / 100% Cotton
-  Updated: 2026-12-18T17:44:07Z
+  Updated: 2026-12-29T04:12:45Z
   Vendor: HippieSabotageStore
   Product Type: Apparel
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HS420TEE.png?v=1774456465
   - [S](https://hippiesabotagestore.merchmadeeasy.com/products/4-20-bus-tee?variant=56857954418848)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [M](https://hippiesabotagestore.merchmadeeasy.com/products/4-20-bus-tee?variant=56857954451616)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [L](https://hippiesabotagestore.merchmadeeasy.com/products/4-20-bus-tee?variant=56857954484384)
     Availability: Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XL](https://hippiesabotagestore.merchmadeeasy.com/products/4-20-bus-tee?variant=56857954517152)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
   - [XXL](https://hippiesabotagestore.merchmadeeasy.com/products/4-20-bus-tee?variant=56857954549920)
-    Availability: Available
-    Price: $35.00 USD
+    Availability: Not Available
+    Price: $20.26 USD
   - [XXXL](https://hippiesabotagestore.merchmadeeasy.com/products/4-20-bus-tee?variant=56857958547616)
     Availability: Not Available
-    Price: $35.00 USD
+    Price: $20.26 USD
 - [Mushroom Sticker](https://hippiesabotagestore.merchmadeeasy.com/products/mystery-sticker): 4x4
   Updated: 2026-12-23T22:59:07Z
   Vendor: HippieSabotageStore
@@ -201,7 +201,7 @@
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HSMUSHROOMSTICKER.png?v=1776796879
   Price: $5.00 USD
 - [High Off Revolution Hoodie](https://hippiesabotagestore.merchmadeeasy.com/products/high-off-revolution-hoodie): High Off Revolution Hoodie in Vintage Black with front and back print. 100% cotton, mineral washed
-  Updated: 2026-12-22T06:43:28Z
+  Updated: 2026-12-30T05:46:06Z
   Vendor: Hippie Sabotage
   Product Type: Apparel
   Availability: Available
@@ -250,7 +250,7 @@
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HSMAYDAYHAT.png?v=1796247602
   Price: $35.00 USD
 - [Album Long Sleeve](https://hippiesabotagestore.merchmadeeasy.com/products/dna-long-sleeve): Album Long Sleeve in Ivory with front and sleeve print. 100% Cotton
-  Updated: 2026-12-22T06:41:48Z
+  Updated: 2026-12-25T17:56:56Z
   Vendor: Hippie Sabotage
   Product Type: Apparel
   Availability: Available
@@ -271,7 +271,7 @@
     Availability: Available
     Price: $55.00 USD
 - [High Off Revolution - Standard Black Vinyl](https://hippiesabotagestore.merchmadeeasy.com/products/high-off-revolution-standard-black-vinyl): High Off Revolution on Standard Black Vinyl This item is a pre-order that will ship February 2027. All items in your order will ship together. *This vinyl ships from our U.S. Warehouse. Please order from our International Vinyl Store for cheaper rates when shipping outside of North America. Vinyl elements are subject to change!
-  Updated: 2026-12-16T14:58:26Z
+  Updated: 2026-12-30T20:22:47Z
   Vendor: Hippie Sabotage
   Product Type: Accessories
   Availability: Available
@@ -285,14 +285,14 @@
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HSHORSPLATTERVINYL.png?v=1796325226
   Price: $34.99 USD
 - [High Off Revolution - Exclusive Splatter Vinyl [SIGNED]](https://hippiesabotagestore.merchmadeeasy.com/products/high-off-revolution-exclusive-splatter-vinyl-signed): SIGNED copy of High Off Revolution on Exclusive Splatter Vinyl This item is a pre-order that will ship February 2027. All items in your order will ship together. *This vinyl ships from our U.S. Warehouse. Please order from our International Vinyl Store for cheaper rates when shipping outside of North America. Vinyl elements are subject to change!
-  Updated: 2026-12-23T04:50:37Z
+  Updated: 2026-12-30T05:46:07Z
   Vendor: Hippie Sabotage
   Product Type: Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0315/2769/8491/files/HSHORSPLATTERVINYL_1c408bea-ce8f-4204-98e8-2217d9f18f53.png?v=1796325248
   Price: $44.99 USD
 - [High Off Revolution Standard Vinyl + Tee](https://hippiesabotagestore.merchmadeeasy.com/products/high-off-revolution-standard-vinyl-tee): This bundle contains (1) Album Tee + (1) High Off Revolution Standard Black Vinyl This item is a pre-order that will ship February 2027. All items in your order will ship together. Vinyl elements are subject to change!
-  Updated: 2026-12-23T14:51:47Z
+  Updated: 2026-12-30T20:22:52Z
   Vendor: HippieSabotageStore
   Product Type: 
   Availability: Available
@@ -313,7 +313,7 @@
     Availability: Available
     Price: $54.99 USD
 - [High Off Revolution Splatter Vinyl [SIGNED] + Hoodie](https://hippiesabotagestore.merchmadeeasy.com/products/high-off-revolution-splatter-vinyl-signed-hoodie): This bundle contains (1) SIGNED High Off Revolution Splatter Vinyl + (1) High Off Revolution Hoodie This item is a pre-order that will ship February 2027. All items in your order will ship together. Vinyl elements are subject to change!
-  Updated: 2026-12-23T04:50:51Z
+  Updated: 2026-12-30T05:46:19Z
   Vendor: HippieSabotageStore
   Product Type: 
   Availability: Available
@@ -334,7 +334,7 @@
     Availability: Available
     Price: $99.99 USD
 - [High Off Revolution Splatter Vinyl [SIGNED] + Hoodie + Hat](https://hippiesabotagestore.merchmadeeasy.com/products/high-off-revolution-splatter-vinyl-signed-hoodie-hat): This bundle contains (1) SIGNED High Off Revolution Splatter Vinyl, (1) High Off Revolution Hoodie, and (1) Mayday Hat This item is a pre-order that will ship February 2027. All items in your order will ship together. Vinyl elements are subject to change!
-  Updated: 2026-12-23T04:50:51Z
+  Updated: 2026-12-30T05:46:19Z
   Vendor: HippieSabotageStore
   Product Type: 
   Availability: Available
@@ -358,46 +358,46 @@
 ## Collections
 
 - [Home page](https://hippiesabotagestore.merchmadeeasy.com/collections/frontpage)
-  Updated: 2026-12-23T12:07:27Z
+  Updated: 2026-12-31T12:05:32Z
   Total Products: 81
 - [Apparel](https://hippiesabotagestore.merchmadeeasy.com/collections/apparel)
-  Updated: 2026-12-23T12:07:27Z
+  Updated: 2026-12-30T12:06:59Z
   Total Products: 56
 - [Accessories](https://hippiesabotagestore.merchmadeeasy.com/collections/accessories)
-  Updated: 2026-12-23T12:07:27Z
+  Updated: 2026-12-31T12:05:32Z
   Total Products: 40
 - [All Products](https://hippiesabotagestore.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-23T12:07:27Z
-  Total Products: 106
+  Updated: 2026-12-31T12:05:32Z
+  Total Products: 107
 - [Echoes of Time](https://hippiesabotagestore.merchmadeeasy.com/collections/echoes-of-time)
-  Updated: 2026-12-18T12:05:53Z
+  Updated: 2026-12-29T12:06:01Z
   Total Products: 8
 - [BOGO TEES](https://hippiesabotagestore.merchmadeeasy.com/collections/bogo-tees)
-  Updated: 2026-12-19T12:06:54Z
+  Updated: 2026-12-29T12:06:01Z
   Total Products: 9
 - [Posters](https://hippiesabotagestore.merchmadeeasy.com/collections/posters)
-  Updated: 2026-12-19T12:06:54Z
+  Updated: 2026-12-29T12:06:01Z
   Total Products: 6
 - [Tie-Dye Collection](https://hippiesabotagestore.merchmadeeasy.com/collections/tie-dye-collection)
-  Updated: 2026-12-23T12:07:27Z
+  Updated: 2026-12-30T12:06:59Z
   Total Products: 5
 - [Give and Take Tour Collection](https://hippiesabotagestore.merchmadeeasy.com/collections/give-and-take-tour-collection)
-  Updated: 2026-12-23T12:07:27Z
+  Updated: 2026-12-30T12:06:59Z
   Total Products: 9
 - [4/20 Tee](https://hippiesabotagestore.merchmadeeasy.com/collections/4-20-tee)
-  Updated: 2026-12-19T12:06:54Z
+  Updated: 2026-12-29T12:06:01Z
   Total Products: 1
 - [UPSELL](https://hippiesabotagestore.merchmadeeasy.com/collections/upsell)
   Updated: 2026-12-16T14:52:58Z
   Total Products: 4
 - [High Off Revolution Collection](https://hippiesabotagestore.merchmadeeasy.com/collections/high-off-revolution-collection)
-  Updated: 2026-12-23T12:07:27Z
+  Updated: 2026-12-31T12:05:32Z
   Total Products: 10
 - [Music](https://hippiesabotagestore.merchmadeeasy.com/collections/music)
-  Updated: 2026-12-23T12:07:27Z
+  Updated: 2026-12-31T12:05:32Z
   Total Products: 4
 - [$20.26 Tees](https://hippiesabotagestore.merchmadeeasy.com/collections/20-26-tees)
-  Updated: 2026-12-23T12:07:27Z
+  Updated: 2026-12-30T12:06:59Z
   Total Products: 4
 
 ## Store Pages
