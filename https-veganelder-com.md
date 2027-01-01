@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2025-06-09T18:02:34Z
 - Contact Email: beepeewms@gmail.com
-- Updated At: 2026-12-24T01:25:23.449Z
+- Updated At: 2027-01-01T01:08:27.022Z
 
 ## Products
 
@@ -52,7 +52,7 @@
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/IMG_0381.heic?v=1758738378
   Price: $10.50 USD
 - [Freeze Dried Vegan Ice Cream Sandwich - Crunchy Plant-Based Treat](https://veganelder.com/products/freeze-dried-vegan-ice-cream-sandwich): Unique freeze dried vegan dessert! Plant-based ice cream sandwiches with a satisfying crunch that melts in your mouth. 2 per pouch, 2.5oz total.
-  Updated: 2026-12-22T20:12:16Z
+  Updated: 2026-12-25T15:53:08Z
   Vendor: My Store
   Product Type: Candy Lane
   Availability: Available
@@ -73,7 +73,7 @@
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/E1007FD7-B751-4186-A0E0-33937CF5C018.jpg?v=1763062423
   Price: $8.50 USD
 - [Barbecue Protein Strips - Vegan Freeze Dried Soy Curls | 2 Servings](https://veganelder.com/products/barbecue-protein-strips-2-servings): Vegan jerky alternative & plant-based protein snack! Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, BBQ flavor. Perfect for backpacking, emergency food & quick meals.
-  Updated: 2026-12-22T20:11:52Z
+  Updated: 2026-12-26T07:47:32Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
@@ -122,7 +122,7 @@
   Image: https://cdn.shopify.com/s/files/1/0934/2418/9737/files/Italian_Sausage_Protein_Strips_from_Jar.jpg?v=1778516848
   Price: $7.00 USD
 - [Italian Sausage Protein Strips - Vegan Freeze Dried Soy Curls | 2 Servings](https://veganelder.com/products/italian-sausage-protein-strips-2-servings): Vegan jerky alternative & plant-based protein snack! Eat dry like jerky or rehydrate in 5 min. Freeze-dried soy curls, Italian sausage flavor. Perfect for backpacking & meal prep.
-  Updated: 2026-12-21T02:02:27Z
+  Updated: 2026-12-25T15:53:09Z
   Vendor: VeganElder's Freeze Dried Pantry
   Product Type: Plant Protein Strips and Jerky Alternative
   Availability: Available
@@ -195,13 +195,13 @@
 ## Collections
 
 - [Home Page](https://veganelder.com/collections/frontpage): Shop premium freeze-dried vegan foods, plant-based protein strips, and delicious treats. Perfect for emergency prep, camping, and quick healthy meals.
-  Updated: 2026-12-23T12:30:07Z
+  Updated: 2026-12-26T12:20:48Z
   Total Products: 8
 - [Freeze Dried Ready to Eat](https://veganelder.com/collections/freez-dried-and-ready-to-eat-meals): Instant vegan protein meals ready in 5 minutes! Freeze-dried soy curls perfect for camping, emergency food storage, and busy weeknight dinners.
-  Updated: 2026-12-23T12:30:07Z
+  Updated: 2026-12-26T12:20:48Z
   Total Products: 8
 - [All](https://veganelder.com/collections/all): Shop all freeze-dried vegan products from VeganElder's Freeze Dried Pantry. Browse our complete selection of delicious freeze-dried treats.
-  Updated: 2026-12-23T12:30:07Z
+  Updated: 2026-12-26T12:20:48Z
   Total Products: 42
 - [Veganelder's Freeze Dried Sides](https://veganelder.com/collections/veganelders-freeze-dried-sides): 🍽️ Veganelder's Freeze Dried Sides Welcome to the ultimate collection of pantry staples and quick-prep solutions! Veganelder's Freeze Dried Sides offers wholesome, flavorful side dishes that are perfect for any lifestyle—from busy weeknights to back-country adventures and reliable emergency food storage. Convenience Meets Quality We take simple, clean ingredients and use the advanced technique of freeze drying to lock in the freshest flavor and peak nutritional value. Just add hot water, and in minutes, you have a perfectly prepared, hearty side dish ready to serve. Why Choose Veganelder's Freeze Dried Sides? ⚡ Ready in Minutes: The fastest way to get quality food on the table. 🌱 100% Plant-Based: Every item in this category is naturally vegan and made with clean ingredients. 🚫 No Added Oil or Fat: Focus on healthy, whole-food ingredients. ⏳ Incredible Shelf Life: An essential addition to your emergency food supply or prepper pantry. 🏞️ Trail Ready: Lightweight, nutrient-dense options perfect for camping and backpacking food. Current Favorites (And More to Come!) Explore our current lineup, including the hearty, whole-food Rustic Mashed Potatoes (made with the peel on for texture!) and our essential Fluffy White Rice. Check back often as we expand our selection of wholesome, freeze-dried vegetables, grains, and other quick-prep staples!
   Updated: 2026-12-22T12:36:14Z
@@ -213,7 +213,7 @@
   Updated: 2026-12-16T18:08:26Z
   Total Products: 6
 - [Protein Strips](https://veganelder.com/collections/protein-strips): Shop our freeze-dried protein strips made from Butler Foods Soy Curls. Lightweight, shelf-stable, plant-based protein perfect for backpacking, emergency food, and meal prep.
-  Updated: 2026-12-23T12:30:07Z
+  Updated: 2026-12-26T12:20:48Z
   Total Products: 21
 - [Freeze Dried Candy and Sweets](https://veganelder.com/collections/freeze-dried-candy-and-sweets): We've curated a selection of plant based candy and sweets for your enjoyment!
   Updated: 2026-12-23T12:30:07Z
@@ -336,7 +336,7 @@
 ## Policies
 
 - [Privacy Policy](https://veganelder.com/policies/privacy-policy)
-  Updated: 2026-12-15T17:36:54Z
+  Updated: 2026-12-26T18:54:47Z
 - [Shipping Policy](https://veganelder.com/policies/shipping-policy)
   Updated: 2025-11-04T22:40:59Z
 - [Refund Policy](https://veganelder.com/policies/refund-policy)
