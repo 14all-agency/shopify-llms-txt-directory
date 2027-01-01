@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2023-08-30T23:56:20Z
 - Contact Email: hello@legacygoods.co
-- Updated At: 2026-12-24T00:29:59.215Z
+- Updated At: 2027-01-01T00:35:27.911Z
 
 Legacy Goods Co. is a Florida-based leather goods studio founded by Alexandre Vallières-Lagacé, a self-taught leathercrafter and security engineer. Every product is 100% handmade in Florida, USA — no mass production. Leather comes exclusively from two of the last remaining vegetable-tanning tanneries in the United States, Wickett & Craig and Horween, using natural bark-tannin methods that take months rather than the chrome-tanning process used by most modern leather goods. Hardware is selected for durability over cost. The product range includes belts, wallets, accessories, pet supplies (including dog collars), personalized/custom leather goods, and custom bulk orders for corporate gifts. The brand name comes from the founder's surname, Lagacé, which English speakers often pronounce as "Legacy" — a deliberate nod to the brand's focus on durable, heirloom-quality pieces meant to last.
 
@@ -71,7 +71,7 @@ Legacy Goods Co. is a Florida-based leather goods studio founded by Alexandre Va
     Image: https://cdn.shopify.com/s/files/1/0822/3873/4638/files/m1-wallet-handcrafted-leather-good-buck-brown-1.jpg?v=1694976690
     Price: $58.00 USD
 - [H1 Wallet](https://legacygoods.co/products/h1-wallet): Our horizontal minimalist wallet. Made from vegetable tanned leather, it has a capacity of 6 cards and is hand-stitched with Japanese bonded nylon thread.
-  Updated: 2026-12-17T11:14:42Z
+  Updated: 2026-12-25T01:18:18Z
   Vendor: Legacy Goods Co.
   Product Type: Wallets
   Availability: Available
@@ -85,14 +85,14 @@ Legacy Goods Co. is a Florida-based leather goods studio founded by Alexandre Va
     Image: https://cdn.shopify.com/s/files/1/0822/3873/4638/files/h1-wallet-handcrafted-leather-good-black.jpg?v=1694976379
     Price: $58.00 USD
 - [FN1 Notebook Cover](https://legacygoods.co/products/fn1-field-notes-cover): Get the perfect companion for your Field Notes notebooks - a smooth vegetable tanned leather cover with pen loop. Free Field Notes notebook is included!
-  Updated: 2026-12-17T11:14:43Z
+  Updated: 2026-12-24T09:06:35Z
   Vendor: Legacy Goods Co.
   Product Type: Field Notes Cover
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0822/3873/4638/files/field-notes-leather-cover-with-pen.jpg?v=1697157706
   Price: $61.00 USD
 - [Dog Collar (1-inch)](https://legacygoods.co/products/dog-collar-1-inch-black): Get the best collar for your furry friend! Handmade from premium vegetable tanned leather, this 1-inch wide dog collar is perfect for medium to large dogs.
-  Updated: 2026-12-17T11:14:44Z
+  Updated: 2026-12-25T01:18:17Z
   Vendor: Legacy Goods Co.
   Product Type: Dog Collars
   Availability: Available
@@ -166,7 +166,7 @@ Legacy Goods Co. is a Florida-based leather goods studio founded by Alexandre Va
   Image: https://cdn.shopify.com/s/files/1/0822/3873/4638/files/Camera-Strap-with-Peak-Design-Anchor-Links.jpg?v=1701038256
   Price: $109.00 USD
 - [Dog Poop Bag Holder](https://legacygoods.co/products/dog-poop-bag-holder): Shop our Premium Leather Dog Poop Bag Holder, crafted from eco-friendly leather. Stylish, durable and attaches to leashes. Available in black and chestnut.
-  Updated: 2026-12-17T11:14:45Z
+  Updated: 2026-12-25T01:18:20Z
   Vendor: Legacy Goods Co.
   Product Type: Dog Accessories
   Availability: Available
@@ -180,7 +180,7 @@ Legacy Goods Co. is a Florida-based leather goods studio founded by Alexandre Va
     Image: https://cdn.shopify.com/s/files/1/0822/3873/4638/files/wickett-craig-leather-bag-holder.jpg?v=1701553326
     Price: $47.00 USD
 - [Dog Walker Bundle](https://legacygoods.co/products/dog-walker-bundle): Upgrade your dog-walking experience with our durable, stylish Legacy Goods Dog Leash and Premium Leather Poop Bag Holder. Colors are Chestnut or Black!
-  Updated: 2026-12-17T11:14:46Z
+  Updated: 2026-12-25T01:18:19Z
   Vendor: Legacy Goods Co.
   Product Type: Dog Accessories
   Availability: Available
@@ -216,7 +216,7 @@ Legacy Goods Co. is a Florida-based leather goods studio founded by Alexandre Va
     Image: https://cdn.shopify.com/s/files/1/0822/3873/4638/files/compact-c2-wallet.jpg?v=1707684599
     Price: $48.00 USD
 - [M1 Wallet with AirTag](https://legacygoods.co/products/m1-wallet-with-airtag): Discover our M1 slim front-pocket wallet with an AirTag pocket, crafted from vegetable-tanned leather, fits 6 cards, and comes in black or buck brown.
-  Updated: 2026-12-17T11:14:46Z
+  Updated: 2026-12-25T01:18:20Z
   Vendor: Legacy Goods Co.
   Product Type: Wallets
   Availability: Available
@@ -435,7 +435,7 @@ Legacy Goods Co. is a Florida-based leather goods studio founded by Alexandre Va
     Image: https://cdn.shopify.com/s/files/1/0822/3873/4638/files/timeless-belt-dark-brown-and-brass_4ee531bb-4f2e-44bd-bda2-b3d05c91f987.jpg?v=1718395033
     Price: $95.00 USD
 - [NATO Leather Watch Band](https://legacygoods.co/products/nato-leather-watch-band-20mm): Upgrade your watch with our Classic NATO Style Watch Band, crafted from Wickett & Craig Traditional Harness leather, featuring a 20mm matte stainless steel buckle.
-  Updated: 2026-12-17T11:14:47Z
+  Updated: 2026-12-25T01:18:21Z
   Vendor: Legacy Goods Co.
   Product Type: Watch Bands
   Availability: Available
@@ -478,7 +478,7 @@ Legacy Goods Co. is a Florida-based leather goods studio founded by Alexandre Va
     Availability: Available
     Price: $25.00 USD
 - [Apple Watch Band - Handmade Harness Leather](https://legacygoods.co/products/apple-watch-leather-band): Upgrade your Apple Watch with our premium Wickett & Craig leather band. Durable, eco-friendly, and elegant, it fits Series 0-10, Ultra, and Ultra 2 models.
-  Updated: 2026-12-17T11:14:48Z
+  Updated: 2026-12-25T01:18:22Z
   Vendor: Legacy Goods Co.
   Product Type: Accessories
   Availability: Available
