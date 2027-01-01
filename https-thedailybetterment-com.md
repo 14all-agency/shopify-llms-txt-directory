@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-09-08T17:39:28Z
 - Contact Email: thedailybetterment@zohomail.com
-- Updated At: 2026-12-24T01:14:37.620Z
+- Updated At: 2027-01-01T01:03:14.202Z
 
 ## Products
 
@@ -258,6 +258,18 @@
     Author: The Daily Betterment
   - [The Benefits of Accessing Self Help Books to Read Online for Free](https://thedailybetterment.com/blogs/the-daily-read/the-benefits-of-accessing-self-help-books-to-read-online-for-free): The Benefits of Accessing Self Help Books to Read Online for Free
     Updated: 2026-12-22T07:01:02Z
+    Author: The Daily Betterment
+  - [Step-by-Step Guide to Downloading Self Help PDF Books for a Better Mindset](https://thedailybetterment.com/blogs/the-daily-read/step-by-step-guide-to-downloading-self-help-pdf-books-for-a-better-mindset): Step-by-Step Guide to Downloading Self Help PDF Books for a Better Mindset
+    Updated: 2026-12-24T07:01:17Z
+    Author: The Daily Betterment
+  - [Frequently Overlooked Mindset Books for Beginners Available as PDFs](https://thedailybetterment.com/blogs/the-daily-read/frequently-overlooked-mindset-books-for-beginners-available-as-pdfs): Frequently Overlooked Mindset Books for Beginners Available as PDFs
+    Updated: 2026-12-27T07:00:22Z
+    Author: The Daily Betterment
+  - [Comparing Free Online Mindset Books for Absolute Beginners](https://thedailybetterment.com/blogs/the-daily-read/comparing-free-online-mindset-books-for-absolute-beginners): Comparing Free Online Mindset Books for Absolute Beginners
+    Updated: 2026-12-29T07:01:24Z
+    Author: The Daily Betterment
+  - [Educational Insight: Self Help Books to Read Online for Free](https://thedailybetterment.com/blogs/the-daily-read/educational-insight-self-help-books-to-read-online-for-free): Educational Insight: Self Help Books to Read Online for Free
+    Updated: 2026-12-31T07:01:08Z
     Author: The Daily Betterment
 
 ## Store Pages
