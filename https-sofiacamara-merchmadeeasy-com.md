@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-09-16T19:14:07Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-25T01:01:48.727Z
+- Updated At: 2027-01-01T01:10:55.060Z
 
 ## Products
 
