@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-06-06T14:33:56Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-24T01:30:09.249Z
+- Updated At: 2027-01-01T01:02:59.240Z
 
 ## Products
 
@@ -87,7 +87,7 @@
     Availability: Available
     Price: $19.60 USD
 - [We Must Respond Hoodie](https://store.bethelmusic.com/products/we-must-respond-hoodie): WE MUST RESPOND HOODIE Red hoodie with white screen print CARE INSTRUCTIONS Machine wash cold, with like colors Only non-chlorine bleach Tumble dry low Low iron if needed Do not dry clean
-  Updated: 2026-12-24T01:25:03Z
+  Updated: 2026-12-29T06:46:27Z
   Vendor: Bethel Music Store
   Product Type: Outerwear
   Availability: Available
@@ -108,7 +108,7 @@
     Availability: Available
     Price: $31.50 USD
 - [There Is One On The Throne Long Sleeve](https://store.bethelmusic.com/products/there-is-one-on-the-throne-l-s): THERE IS ONE ON THE THRONE Long sleeve in black Graphic on the sleeves We Must Respond on the chest Product Details + 100% ring spun cotton + Machine wash cold with like colors, tumble dry low + Unisex fit + Pre-laundered
-  Updated: 2026-12-20T02:14:36Z
+  Updated: 2026-12-28T20:11:46Z
   Vendor: Bethel Music Store
   Product Type: T-Shirts
   Availability: Available
@@ -129,7 +129,7 @@
     Availability: Available
     Price: $25.20 USD
 - [The Church Tee](https://store.bethelmusic.com/products/the-church-s-s): The Church Tee in white has a boxy vintage style feel. This premium style is pigment-dyed, which creates a unique look. Heavyweight fabric with an oversized fit. Product Details + 100% ring spun cotton + Machine wash cold with like colors, tumble dry low + Unisex fit + Pre-laundered
-  Updated: 2026-12-22T03:25:10Z
+  Updated: 2026-12-28T20:11:48Z
   Vendor: Bethel Music Store
   Product Type: T-Shirts
   Availability: Available
@@ -171,7 +171,7 @@
   Image: https://cdn.shopify.com/s/files/1/0705/0097/4781/files/SHT10-7027.png?v=1749227707
   Price: $14.00 USD
 - [The Church Crew Fleece](https://store.bethelmusic.com/products/the-church-crew-fleece): THE CHURCH CREW FLEECE 9.5 oz., 80% ring spun usa cotton, 20% polyester Preshrunk, soft-washed, garment-dyed fabric Made with 80% sustainably and fairly grown usa cotton and sewn with usa cotton thread Set-in sleeves Sideseamed body Forward rolled shoulder 1x1 rib on collar, cuffs and relaxed waistband Double-needle stitched CARE INSTRUCTIONS To avoid bleeding issues, garment-dyed styles should always be washed separately (from other clothing) before wearing. Only wash with the same colored garments Some of the pigment dyes may stain light-or white-colored garments in the wash cycle Wash in cold water Our garments are pre-shrunk during the garment dye and wash processes for almost no shrinkage at home PRODUCT MEASUREMENTS Sizing tolerance +/- 1 inch S M L XL 2XL Body Length 27.5 28.5 29.5 30.5 31.5 Chest Width 22 23.5 25 26.5 28 Sleeve Length 23 23.5 24 24.5 25
-  Updated: 2026-12-22T02:58:57Z
+  Updated: 2026-12-28T20:54:15Z
   Vendor: Bethel Music Store
   Product Type: Outerwear
   Availability: Available
@@ -192,7 +192,7 @@
     Availability: Not Available
     Price: $33.25 USD
 - [We Must Respond Camo Long Sleeve](https://store.bethelmusic.com/products/we-must-respond-camo-l-s-tee): WE MUST RESPOND CAMO LONG SLEEVE Classic long-sleeve t-shirt is made with super soft thermal waffle fabric and features an all-over camo pattern. Crew neckline, long sleeves. Imported. Body:60% Cotton, 40% Polyester CARE INSTRUCTIONS Machine wash cold, with like colors Only non-chlorine bleach Tumble dry low Low iron if needed Do not dry clean
-  Updated: 2026-12-17T14:57:46Z
+  Updated: 2027-01-01T00:33:55Z
   Vendor: Bethel Music Store
   Product Type: T-Shirts
   Availability: Available
@@ -213,31 +213,10 @@
     Availability: Available
     Price: $31.50 USD
   - [2XL](https://store.bethelmusic.com/products/we-must-respond-camo-l-s-tee?variant=45132053479613)
-    Availability: Available
+    Availability: Not Available
     Price: $31.50 USD
-- [No One Like The Lord Hoodie](https://store.bethelmusic.com/products/no-one-like-the-lord): 'No One Like The Lord' Hoodie Mid weight 9.4-ounce, 80% cotton / 20% recycled polyester CVC fleece Pre shrunk to minimize shrinkage Pulloverhood Drop shoulder Kangaroo pocket Self-fabric lined hood No drawcord Garment dyed Sleeve cuff ribbing CARE INSTRUCTIONS Maximum wash with like colours Do not bleach Do not tumble dry Do not dry clean Do not iron Line dry in shade
-  Updated: 2026-12-22T03:25:06Z
-  Vendor: Bethel Music Store
-  Product Type: Outerwear
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0705/0097/4781/files/SSH10-7015B.png?v=1772035459
-  - [S](https://store.bethelmusic.com/products/no-one-like-the-lord?variant=45132053774525)
-    Availability: Not Available
-    Price: $38.68 USD
-  - [M](https://store.bethelmusic.com/products/no-one-like-the-lord?variant=45132053807293)
-    Availability: Available
-    Price: $38.68 USD
-  - [L](https://store.bethelmusic.com/products/no-one-like-the-lord?variant=45132053840061)
-    Availability: Not Available
-    Price: $38.68 USD
-  - [XL](https://store.bethelmusic.com/products/no-one-like-the-lord?variant=45132053872829)
-    Availability: Not Available
-    Price: $38.68 USD
-  - [2XL](https://store.bethelmusic.com/products/no-one-like-the-lord?variant=45132053905597)
-    Availability: Not Available
-    Price: $38.68 USD
 - [The Lord's Been Good To Me Tee](https://store.bethelmusic.com/products/the-lord-s-been-good-to-me-tee): 'The Lord's Been Good To Me' Bone Tee Fit - Regular, slight boxy Fabric - Mid weight, 5.9 oz, 20-singles, 100% carded cotton Featuring - Neck ribbing, side seamed, shoulder to shoulder tape, double needle hems, preshrunk to minimize shrinkage CARE INSTRUCTIONS Machine wash cold with like colors. Do not bleach. Do not tumble dry. Do not dry clean. Do not iron over print. Line dry in shade. PRODUCT MEASUREMENTS Sizing tolerance +/- 1 inch S M L XL 2XL Body Length 28 1/2 29 1/4 30 1/2 31 3/4 32 3/4 Chest Width 18 20 22 24 26
-  Updated: 2026-12-20T03:20:56Z
+  Updated: 2026-12-28T20:54:22Z
   Vendor: Bethel Music Store
   Product Type: T-Shirts
   Availability: Available
@@ -279,14 +258,14 @@
     Availability: Available
     Price: $16.80 USD
 - [Holy Ghost Tunes Trucker Hat](https://store.bethelmusic.com/products/holy-ghost-tunes-trucker-hat): Holy Ghost Tunes Trucker Hat 100% Polyester Front 100% Polyester Mesh Back Seamless Foam Front Panel Lining Matching Color Braid 8 Rows Stitching on Visor Matching Fabric Undervisor Matching Color Sweatband Plastic Adjustable Snap OSFM -  (6 1/2 - 7 5/8)
-  Updated: 2026-12-17T14:57:49Z
+  Updated: 2026-12-26T15:40:16Z
   Vendor: Bethel Music Store
   Product Type: Hat
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0705/0097/4781/files/SHT10X3527_2.png?v=1749227829
   Price: $14.00 USD
 - [Made for More - Vinyl](https://store.bethelmusic.com/products/made-for-more-vinyl): ‘Made For More’ is the second live worship album from Bethel Music songwriter and artist Josh Baldwin, following his 2022 release, ‘Where the Glory Is’. Each of the 8 songs on ‘Made For More’ centers around one central theme––the unifying sound of corporate worship for the local church. Throughout each track, Baldwin leads listeners back to the true intention and purpose of worship music. With inspiration from Isaiah 43:1, which says, “Fear not, for I have redeemed you; I have called you by name, you are mine,” each song on 'Made For More' was written to inspire, encourage, and point hearts back to their Creator. Throughout the album, listeners will hear powerful songs that remind them of their purpose as a child of God (“Made For More”) and melodies born out of a personal encounter with Jesus through a battle with anxiety (“Prince Of Peace”). The album also includes songs that act as a beautiful offering of worship and center around the holiness of God (“Crowns Down”). Each track is both relatable and uplifting, with captivating melodies designed for both corporate worship and intimate times of reflection before God. 'Made For More' will encourage its listeners to point their eyes and hearts to the God who is worthy of praise and leave them in awe and wonder of the person and power of Jesus. This vinyl features a Made For More Poster Insert featuring photos from the Live Album recording.
-  Updated: 2026-12-17T19:00:37Z
+  Updated: 2026-12-26T01:44:17Z
   Vendor: Bethel Music Shop
   Product Type: Media
   Availability: Available
@@ -366,7 +345,7 @@
     Availability: Available
     Price: $33.60 USD
 - [Holy Ghost Tunes Shorts](https://store.bethelmusic.com/products/holy-ghost-tunes-shorts): HOLY GHOST TUNES SHORTS PRODUCT DETAILS Sold individually. 220gsm single-layer mesh. Unisex fit. 5.5-inch inseams. Pairs well with Solid Basics T-Shirt Two front deep pockets. Stay true to size for above-the-knee fit. 100% polyester
-  Updated: 2026-12-17T14:57:53Z
+  Updated: 2026-12-28T18:57:10Z
   Vendor: Bethel Music Store
   Product Type: Bottoms
   Availability: Available
@@ -429,7 +408,7 @@
   Image: https://cdn.shopify.com/s/files/1/0705/0097/4781/files/OntheThroneHat.png?v=1752160123
   Price: $16.80 USD
 - [No Fear in Death Tee | Bethel Music Official Store](https://store.bethelmusic.com/products/no-fear-in-death-tee): NO FEAR IN DEATH Bethel Music smiley face screen print on the front chest No fear in death graphic on the back Premium tee in washed black 100% cotton Unisex, boxy fit CARE INSTRUCTIONS Machine wash cold, with like colors Only non-chlorine bleach Tumble dry low Low iron on reverse side if needed Do not dry clean
-  Updated: 2026-12-17T14:58:15Z
+  Updated: 2026-12-30T20:14:27Z
   Vendor: Bethel Music Store
   Product Type: T-Shirts
   Availability: Available
@@ -453,7 +432,7 @@
     Availability: Not Available
     Price: $22.40 USD
 - [We Must Respond CD](https://store.bethelmusic.com/products/we-must-respond-cd): Tracklist The Lamb (Alleluia) [Live] by Bethel Music & John Wilds No One Like The Lord (Live) by Bethel Music & Jenn Johnson The Church (Live) by Bethel Music & Jenn Johnson Holy Song (Live) by Bethel Music & Brooke Ligertwood He Has Done Great Things (Live) by Bethel Music & Brian Johnson (Bethel) If The Lord (Live) by Bethel Music & Zahriya Zachary Even Though I Walk (Live) by Bethel Music & Hannah McClure Center (Live) by Bethel Music & Abbie Gamboa My Hallelujah (Live) by Bethel Music, Aodhán King & Hannah McClure Another Like You (Live) by Bethel Music & David Funk The Christ And Cornerstone (Live) by Bethel Music & Josh Baldwin He's The One (Live) by Bethel Music & Emmy Rose Praise Chorus (Live) by Bethel Music, Kristene DiMarco & Brian Johnson (Bethel) Made For More (Live) by Bethel Music, Jenn Johnson & Josh Baldwin Oh What Love (Live) by Bethel Music & Paul McClure Sing Of This (Live) by Bethel Music & Bethany Wohrle One (Live) by Bethel Music & Brian Johnson (Bethel) Jesus Have It All (Live) by Bethel Music & Edward Rivera
-  Updated: 2026-12-17T14:58:16Z
+  Updated: 2026-12-27T19:07:33Z
   Vendor: Bethel Music Store
   Product Type: CD
   Availability: Available
@@ -491,7 +470,7 @@
     Availability: Not Available
     Price: $22.40 USD
 - [Joy Joy Joy Joy Tee  | Bethel Music Official Store](https://store.bethelmusic.com/products/joy-joy-joy-joy-tee): 'happy' script screen printed on the front chest Song lyrics printed on the back Premium custom made tee in washed blue 100% long-staple cotton Timeless, boxy fit Breathable and durable Unisex
-  Updated: 2026-12-21T02:58:04Z
+  Updated: 2026-12-30T05:15:15Z
   Vendor: Bethel Music Store
   Product Type: T-Shirts
   Availability: Available
@@ -512,7 +491,7 @@
     Availability: Available
     Price: $21.00 USD
 - [HAPPY Hoodie](https://store.bethelmusic.com/products/happy-hoodie): Custom pink hoodie 'HAPPY' printed on the front chest
-  Updated: 2026-12-17T14:58:17Z
+  Updated: 2026-12-27T20:21:18Z
   Vendor: Bethel Music Store
   Product Type: Outerwear
   Availability: Available
@@ -540,7 +519,7 @@
   Image: https://cdn.shopify.com/s/files/1/0705/0097/4781/files/Happy-Tote_f1341a24-a780-4e0c-8979-cd3a9c1d361d.png?v=1772035818
   Price: $28.00 USD
 - [HAPPY CD](https://store.bethelmusic.com/products/happy-cd): HAPPY marks the debut album from Bethel Music artist, songwriter, and worship leader Jenn Johnson. This 12-track collection blends authentic worship, country warmth, and pop influences into a sound that feels both deeply personal and widely accessible. Featuring guest appearances from Abbie Gamboa, Tiffany Hudson, Brooke Ligertwood, and more, the album reflects our deep need for God, our longing to know Him more deeply, and the joy found in walking with Him each day.Blending songs that are both intimate and worshipful, HAPPY offers a soundtrack for both Sunday mornings and everyday life — a reminder that true happiness is found in his presence. Tracklist Walk With Me by Jenn Johnson & Tiffany Hudson Great I Am by Jenn Johnson I've Gotta Know by Jenn Johnson & Gable Price Thank You Lord by Jenn Johnson & Brooke Ligertwood Father We Thank Tee by Jenn Johnson Mourning To Dancing by Jenn Johnson, Manuchie, The Unveiled, & Silas Magalhães Happy by Jenn Johnson & Abbie Gamboa Here In Your Arms by Jenn Johnson & Brian Johnson Love Of Christ by Jenn Johnson and Kari Jobe Mad At God by Jenn Johnson Great Is Thy Faithfulness by Jenn Johnson and Leonard Ray Jarman I've Got The Joy by Jenn Johnson and Malachi Johnson
-  Updated: 2026-12-17T14:58:17Z
+  Updated: 2026-12-25T22:38:07Z
   Vendor: Bethel Music Store
   Product Type: CD
   Availability: Available
@@ -561,7 +540,7 @@
   Image: https://cdn.shopify.com/s/files/1/0705/0097/4781/files/Happy-Digital-Download.png?v=1773693727
   Price: $7.99 USD
 - [Most High Tee  | Bethel Music Official Store](https://store.bethelmusic.com/products/most-high-tee): Most High graphic screen printed in pink 100% cotton tee in Espresso Breathable and durable Unisex SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 26 3/5 18 1/4 M 28 20 1/4 L 29 2/5 22 XL 30 3/4 24 2XL 31 3/5 26
-  Updated: 2026-12-17T14:58:19Z
+  Updated: 2026-12-27T00:15:26Z
   Vendor: Bethel Music Store
   Product Type: T-Shirts
   Availability: Available
@@ -603,7 +582,7 @@
     Availability: Available
     Price: $24.50 USD
 - [Navy Hallelujah Tee](https://store.bethelmusic.com/products/the-blood-tee): Graphic screen printed on the front and back 100% cotton tee in Navy Breathable and durable Unisex SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 26 3/5 18 1/4 M 28 20 1/4 L 29 2/5 22 XL 30 3/4 24 2XL 31 3/5 26
-  Updated: 2026-12-20T07:21:46Z
+  Updated: 2026-12-29T16:47:14Z
   Vendor: Bethel Music Store
   Product Type: T-Shirts
   Availability: Available
@@ -612,7 +591,7 @@
     Availability: Available
     Price: $24.50 USD
   - [M](https://store.bethelmusic.com/products/the-blood-tee?variant=46666582491325)
-    Availability: Not Available
+    Availability: Available
     Price: $24.50 USD
   - [L](https://store.bethelmusic.com/products/the-blood-tee?variant=46666582524093)
     Availability: Not Available
@@ -624,7 +603,7 @@
     Availability: Not Available
     Price: $24.50 USD
 - [Jesus Loves The World Tee](https://store.bethelmusic.com/products/jesus-loves-the-world-tee): Graphic screen printed on the front and back 100% cotton tee in Pepper Breathable and durable Unisex SIZE CHART Size Body Length (in) Chest Width (Laid Flat) S 26 3/5 18 1/4 M 28 20 1/4 L 29 2/5 22 XL 30 3/4 24 2XL 31 3/5 26
-  Updated: 2026-12-20T00:26:52Z
+  Updated: 2026-12-29T16:47:13Z
   Vendor: Bethel Music Store
   Product Type: T-Shirts
   Availability: Available
@@ -666,7 +645,7 @@
   Image: https://cdn.shopify.com/s/files/1/0705/0097/4781/files/STARHAT.png?v=1776970200
   Price: $21.00 USD
 - [Center Hoodie](https://store.bethelmusic.com/products/center-hoodie): 'Center' Hoodie Mid weight 9.4-ounce, 80% cotton / 20% recycled polyester CVC fleece Pre shrunk to minimize shrinkage CARE INSTRUCTIONS Maximum wash with like colours Do not bleach Do not tumble dry Do not dry clean Do not iron Line dry in shade
-  Updated: 2026-12-20T13:35:58Z
+  Updated: 2026-12-30T16:16:37Z
   Vendor: Bethel Music Store
   Product Type: Outerwear
   Availability: Available
@@ -785,7 +764,7 @@
     Availability: Available
     Price: $26.60 USD
 - [Living Towards Eternity Hoodie](https://store.bethelmusic.com/products/living-towards-eternity-hoodie): Screen print on front and back Luxury heavyweight zip hoodie Oversized, relaxed fit 600gsm heavyweight terry 100% long-staple cotton
-  Updated: 2026-12-23T01:40:11Z
+  Updated: 2026-12-26T00:35:16Z
   Vendor: Bethel Music Store
   Product Type: Hoodie
   Availability: Available
@@ -806,7 +785,7 @@
     Availability: Available
     Price: $49.00 USD
 - [Ask Me About Jesus Hoodie](https://store.bethelmusic.com/products/ask-me-about-jesus-hoodie): Screen print on front over zipper and back Luxury heavyweight zip hoodie Oversized, relaxed fit 600gsm heavyweight terry 100% long-staple cotton
-  Updated: 2026-12-23T06:07:47Z
+  Updated: 2026-12-29T23:52:59Z
   Vendor: Bethel Music Store
   Product Type: Hoodie
   Availability: Available
@@ -827,7 +806,7 @@
     Availability: Not Available
     Price: $49.00 USD
 - [Worth Everything CD](https://store.bethelmusic.com/products/worth-everything-cd): Track List Spirit Of The Living God Whole Heart The Stone Is Rolled Worth Everything All My Life Sovereign Strong Worthy Of Praise Look What The Lord Has Done Great Is The Lord feat. (Kristian Stanfill) How Many Hallelujahs
-  Updated: 2026-12-23T01:40:11Z
+  Updated: 2026-12-25T22:38:06Z
   Vendor: Bethel Music Store
   Product Type: CD
   Availability: Available
@@ -844,61 +823,61 @@
 ## Collections
 
 - [Apparel](https://store.bethelmusic.com/collections/apparel)
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-31T12:15:57Z
   Total Products: 52
 - [Accessories](https://store.bethelmusic.com/collections/accessories)
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-27T12:22:38Z
   Total Products: 24
 - [Music](https://store.bethelmusic.com/collections/music)
-  Updated: 2026-12-21T12:14:44Z
+  Updated: 2026-12-28T12:16:15Z
   Total Products: 28
 - [Tour](https://store.bethelmusic.com/collections/tour)
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-31T12:15:57Z
   Total Products: 32
 - [We Must Respond](https://store.bethelmusic.com/collections/we-must-respond): Bethel Music’s new album, We Must Respond, is a Live worship album recorded at the Cascade Theatre in Redding, California. This new project features 18 tracks led by the collective, and guest artists including Brooke Ligertwood, Abbie Gamboa, and Aodhán King. “We must respond” is a call to action from Bill Johnson out of a season of waiting on the Lord. Psalms 46:10 “Be still, and know that I am God,” invites believers into a holy exchange between the Spirit of God and the hearts of those who seek Him and long to know Him. There in that place of deep surrender is where genuine, true worship takes place.
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-31T12:15:57Z
   Total Products: 18
 - [New Arrivals](https://store.bethelmusic.com/collections/new-arrivals)
-  Updated: 2026-12-22T12:20:35Z
+  Updated: 2026-12-31T12:15:57Z
   Total Products: 26
 - [All](https://store.bethelmusic.com/collections/all)
-  Updated: 2026-12-23T12:24:50Z
-  Total Products: 62
+  Updated: 2026-12-31T12:15:57Z
+  Total Products: 61
 - [Goodness of God](https://store.bethelmusic.com/collections/goodness-of-god)
   Updated: 2026-12-16T17:20:46Z
   Total Products: 13
 - [Accessories](https://store.bethelmusic.com/collections/accessories-1)
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-27T12:22:38Z
   Total Products: 24
 - [Hats](https://store.bethelmusic.com/collections/hats)
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-27T12:22:38Z
   Total Products: 9
 - [Regular Price](https://store.bethelmusic.com/collections/regular-price)
-  Updated: 2026-12-22T12:20:35Z
+  Updated: 2026-12-31T12:15:57Z
   Total Products: 60
 - [Outerwear](https://store.bethelmusic.com/collections/outerwear)
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-31T12:15:57Z
   Total Products: 36
 - [EG All Products - DO NOT EDIT](https://store.bethelmusic.com/collections/eg-all-products-do-not-edit): Please do not edit this collection, as the  logic requires this to be configured as EG creates it. Veuillez ne pas modifier cette collection, car la logique de remise exige qu’elle soit configurée telle que créée par EG. Bitte bearbeiten Sie diese Kollektion nicht, da die Rabattlogik erfordert, dass sie so konfiguriert bleibt, wie sie von EG erstellt wurde. No edite esta colección, ya que la lógica de descuento requiere que esté configurada tal como la crea EG. Non modificare questa collezione, perché la logica dello sconto richiede che rimanga configurata così come viene creata da EG. Não edite esta coleção, pois a lógica de desconto exige que ela seja configurada exatamente como criada pela EG. Bewerk deze collectie niet, omdat de kortingslogica vereist dat deze zo blijft zoals EG deze aanmaakt. このコレクションは編集しないでください。割引ロジックの都合上、EG が作成した状態のままにしておく必要があります。 请不要编辑此系列，因为折扣逻辑要求其保持由 EG 创建时的配置。 請不要編輯此系列，因為折扣邏輯要求其保持 EG 建立時的設定。 이 컬렉션은 EG가 생성한 구성 그대로 유지해야 하므로 수정하지 마십시오.
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-31T12:15:57Z
   Total Products: 256
 - [Happy](https://store.bethelmusic.com/collections/happy)
-  Updated: 2026-12-22T12:20:35Z
+  Updated: 2026-12-30T12:21:07Z
   Total Products: 12
 - [Memorial Day ](https://store.bethelmusic.com/collections/memorial-day-)
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-31T12:15:57Z
   Total Products: 255
 - [Physical Product](https://store.bethelmusic.com/collections/physical-product)
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-31T12:15:57Z
   Total Products: 255
 - [Worth Everything](https://store.bethelmusic.com/collections/worth-everything)
-  Updated: 2026-12-16T17:20:46Z
+  Updated: 2026-12-26T12:14:44Z
   Total Products: 2
 - [Stocking Stuffers](https://store.bethelmusic.com/collections/stocking-stuffers)
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-28T12:16:15Z
   Total Products: 138
 - [Holiday ](https://store.bethelmusic.com/collections/black-friday-)
-  Updated: 2026-12-23T12:24:50Z
+  Updated: 2026-12-31T12:15:57Z
   Total Products: 57
 
 ## Store Pages
