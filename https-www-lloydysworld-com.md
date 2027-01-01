@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2026-01-10T16:02:05Z
 - Contact Email: Contact@lloydysworld.co.uk
-- Updated At: 2026-12-24T00:47:49.057Z
+- Updated At: 2027-01-01T00:42:59.668Z
 
 ## Products
 
@@ -1893,6 +1893,18 @@ Choosing UK sourced preloved skirts reduces waste, saves money and supports sust
     Updated: 2026-12-20T11:01:13Z
     Author: lloydysworld CIC
     Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
+  - [Reusing Clothes for Immediate Help After Prison Release in Portsmouth](https://www.lloydysworld.com/blogs/news/reusing-clothes-for-immediate-help-after-prison-release-in-portsmouth): Reusing Clothes for Immediate Help After Prison Release in Portsmouth
+    Updated: 2026-12-25T11:01:04Z
+    Author: lloydysworld CIC
+    Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
+  - [Community Support Through Preloved Donations: A Portsmouth Perspective](https://www.lloydysworld.com/blogs/news/community-support-through-preloved-donations-a-portsmouth-perspective): Community Support Through Preloved Donations: A Portsmouth Perspective
+    Updated: 2026-12-26T11:04:32Z
+    Author: lloydysworld CIC
+    Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
+  - [Sustainable Fashion’s Role in Safe Communities Post-Prison](https://www.lloydysworld.com/blogs/news/sustainable-fashion-s-role-in-safe-communities-post-prison): Sustainable Fashion’s Role in Safe Communities Post-Prison
+    Updated: 2026-12-27T11:01:26Z
+    Author: lloydysworld CIC
+    Tags: clothing parcel, community support, community support portsmouth, donation, help, practical support after prison, preloved, prison release support portsmouth, rehabilitation, reintegration, reuse, safe guarding communities, support, sustainable clothing
 
 ## Store Pages
 
@@ -1962,7 +1974,7 @@ Choosing UK sourced preloved skirts reduces waste, saves money and supports sust
 ## Policies
 
 - [Privacy Policy](https://www.lloydysworld.com/policies/privacy-policy)
-  Updated: 2026-12-15T23:13:46Z
+  Updated: 2026-12-28T12:37:48Z
 - [Shipping Policy](https://www.lloydysworld.com/policies/shipping-policy)
   Updated: 2026-01-19T12:14:46Z
 - [Refund Policy](https://www.lloydysworld.com/policies/refund-policy)
