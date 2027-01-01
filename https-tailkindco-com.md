@@ -6,7 +6,7 @@
 - Timezone: Pacific/Pago_Pago
 - Created At: 2026-10-16T11:33:08Z
 - Contact Email: kathrynfig1392@outlook.com
-- Updated At: 2026-12-24T01:25:44.191Z
+- Updated At: 2027-01-01T01:29:45.239Z
 
 ## Products
 
@@ -30,7 +30,7 @@
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/28d015d04471e7934f7dba76e9997f9d.jpg?v=1795442771
   Price: $19.80 USD
 - [Center Console Dog Seat for Small Dogs | tailkindco](https://tailkindco.com/products/tailkindco-console-dog-seat): Discover the tailkindco center-console dog seat for small dogs. A compact car seat with a removable cushion, gingham liner, side pocket and adjustable attachment straps.
-  Updated: 2026-12-21T07:04:16Z
+  Updated: 2026-12-29T17:18:35Z
   Vendor: tailkindco
   Product Type: Dog Car Seats
   Availability: Available
@@ -66,7 +66,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/LOGO_2.jpg?v=1795442775
     Price: $29.80 USD
 - [No-Spill Pet Water Bowl | Tailkindco](https://tailkindco.com/products/floating-pet-water-bowl): Explore the Tailkindco floating pet water bowl, designed to reduce splashes during drinking and available in four colors.
-  Updated: 2026-12-19T18:11:05Z
+  Updated: 2026-12-24T09:27:45Z
   Vendor: tailkindco
   Product Type: Pet Water Bowls
   Availability: Available
@@ -77,21 +77,25 @@
     Price: $39.99 USD
   - [Blue](https://tailkindco.com/products/floating-pet-water-bowl?variant=68358444843157)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/6ff7d5528715baa848ad7fd10a88c405.jpg?v=1795442776
     Price: $39.99 USD
   - [Gray](https://tailkindco.com/products/floating-pet-water-bowl?variant=68358444875925)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/6ff7d5528715baa848ad7fd10a88c405.jpg?v=1795442776
     Price: $39.99 USD
   - [Pink](https://tailkindco.com/products/floating-pet-water-bowl?variant=68358444908693)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/6ff7d5528715baa848ad7fd10a88c405.jpg?v=1795442776
     Price: $39.99 USD
 - [Pet Dental Bubble Tablets for Dogs & Cats | Tailkindco](https://tailkindco.com/products/pet-dental-cleaning-tablets): Explore dissolvable pet dental bubble tablets for dogs and cats. Choose a single or two-pack option and follow the product label.
-  Updated: 2026-12-17T20:13:59Z
+  Updated: 2026-12-24T09:27:45Z
   Vendor: tailkindco
   Product Type: Pet Dental Care
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ae640699326a38b589b641e1fe703651.png?v=1795442781
   - [Buy 1](https://tailkindco.com/products/pet-dental-cleaning-tablets?variant=68358446579861)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ae640699326a38b589b641e1fe703651.png?v=1795442781
     Price: $19.90 USD
   - [Buy 2](https://tailkindco.com/products/pet-dental-cleaning-tablets?variant=68358446612629)
     Availability: Available
@@ -111,7 +115,7 @@
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/01-main-ad-en.jpg?v=1795442781
   Price: $19.99 USD
 - [Portable Plush Cat Cave Bed | Tailkindco](https://tailkindco.com/products/dog-bed): Give your cat a cozy retreat with this semi-enclosed plush cave bed, available in two sizes and green or gray.
-  Updated: 2026-12-17T20:14:00Z
+  Updated: 2026-12-31T13:54:44Z
   Vendor: tailkindco
   Product Type: Cat Beds
   Availability: Available
@@ -124,6 +128,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/06-bpt-portable-pet-cave-gray.jpg?v=1795442783
     Price: $29.80 USD
+  - [M · 15.7x11.8 in / Coffee color](https://tailkindco.com/products/dog-bed?variant=69444992106645)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/3b9802058a0e72bbce972947f0cfa183.webp?v=1798725246
+    Price: $29.80 USD
   - [L · 17.7x15.7 in / green](https://tailkindco.com/products/dog-bed?variant=68358448808085)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/05-bpt-portable-pet-cave-green.jpg?v=1795442783
@@ -132,6 +140,10 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/06-bpt-portable-pet-cave-gray.jpg?v=1795442783
     Price: $39.80 USD
+  - [L · 17.7x15.7 in / Coffee color](https://tailkindco.com/products/dog-bed?variant=69444992237717)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/3b9802058a0e72bbce972947f0cfa183.webp?v=1798725246
+    Price: $29.80 USD
 - [Sisal Cat Sofa Scratching Bed | Tailkindco](https://tailkindco.com/products/cat-scratcher-sofa-bed): Explore a sisal cat sofa scratching bed that offers a dedicated space for scratching and lounging, available in three colors.
   Updated: 2026-12-17T20:14:00Z
   Vendor: tailkindco
@@ -151,7 +163,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/c3e72cc2414bf2f950dc3cfbfcd6c04f.jpg?v=1795442784
     Price: $49.80 USD
 - [3.8L Gravity Pet Water Dispenser | tailkindco](https://tailkindco.com/products/3-8l-gravity-pet-water-dispenser): Shop the tailkindco 3.8L gravity pet water dispenser in three colors. A no-electricity, easy-to-clean waterer for cats and small, medium or large dogs.
-  Updated: 2026-12-24T01:24:29Z
+  Updated: 2026-12-24T09:18:37Z
   Vendor: tailkindco
   Product Type: Pet Water Dispensers
   Availability: Available
@@ -169,7 +181,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ae23adf31426bcb3274de6c9e914d6f3.jpg?v=1795442786
     Price: $23.80 USD
 - [Foldable Pet Grooming Hammock Stand | tailkindco](https://tailkindco.com/products/foldable-pet-bathing-rack): Shop the tailkindco foldable pet grooming hammock stand for cats and dogs. A raised fabric support surface, sturdy metal frame and three color options.
-  Updated: 2026-12-17T20:14:01Z
+  Updated: 2026-12-24T09:18:33Z
   Vendor: tailkindco
   Product Type: Pet Grooming
   Availability: Available
@@ -556,7 +568,7 @@
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ag_mole_01.jpg?v=1795594136
   Price: $49.80 USD
 - [Adjustable Dog Ear Muffs S–L | tailkindco](https://tailkindco.com/products/adjustable-dog-ear-muffs): Shop tailkindco adjustable dog ear muffs in Blue, Gray or Orange, sizes S–L. Soft neoprene construction, breathable coverage and thickened noise-reducing padding.
-  Updated: 2026-12-17T20:14:03Z
+  Updated: 2026-12-24T09:18:48Z
   Vendor: tailkindco
   Product Type: Dog Ear Protection
   Availability: Available
@@ -598,7 +610,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/5ae190b019a240d57de72e040bd12313.jpg?v=1795594729
     Price: $19.99 USD
 - [Christmas Dog Toy 3-Piece Set | tailkindco](https://tailkindco.com/products/christmas-dog-toy-3-piece-set): Shop the tailkindco Christmas dog toy 3-piece set in Santa or Snowman styles. Each set includes a plush toy, tennis ball and knotted chew rope.
-  Updated: 2026-12-17T20:14:03Z
+  Updated: 2026-12-24T09:18:46Z
   Vendor: tailkindco
   Product Type: Dog Toys
   Availability: Available
@@ -612,7 +624,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/8e81ace457c6e8661e2b1ad6f1960eca.jpg?v=1795597024
     Price: $19.99 USD
 - [Pet Birthday Hat & Bib Set | tailkindco](https://tailkindco.com/products/pet-birthday-hat-bib-set): Celebrate your cat or dog with the tailkindco A07D birthday set, including a matching cone hat and bib. Available in eight coordinated colors.
-  Updated: 2026-12-17T20:14:03Z
+  Updated: 2026-12-24T09:27:45Z
   Vendor: tailkindco
   Product Type: Pet Accessories
   Availability: Available
@@ -623,27 +635,34 @@
     Price: $9.99 USD
   - [Yellow](https://tailkindco.com/products/pet-birthday-hat-bib-set?variant=68375623663765)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/26a3c592fc663136fdb9fe8faa688986.jpg?v=1795598972
     Price: $9.99 USD
   - [Purple](https://tailkindco.com/products/pet-birthday-hat-bib-set?variant=68375623696533)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/f77c312aa35933ac0c82705afbc5dd6f.jpg?v=1795598972
     Price: $9.99 USD
   - [Light Blue](https://tailkindco.com/products/pet-birthday-hat-bib-set?variant=68375623729301)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/725acd37d1a0d55f28ed794d2fdbbc30.jpg?v=1795598972
     Price: $9.99 USD
   - [Orange](https://tailkindco.com/products/pet-birthday-hat-bib-set?variant=68375623762069)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ee6cf504f2add565d07da1c6d2440667.jpg?v=1795598972
     Price: $9.99 USD
   - [Deep Blue](https://tailkindco.com/products/pet-birthday-hat-bib-set?variant=68375623794837)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/c20e155aaf69702bb2241d8d17a751e0.jpg?v=1795598972
     Price: $9.99 USD
   - [Green](https://tailkindco.com/products/pet-birthday-hat-bib-set?variant=68375623827605)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/1939e45812b98ad1a15ca926a2c54ab5.jpg?v=1795598972
     Price: $9.99 USD
   - [Red](https://tailkindco.com/products/pet-birthday-hat-bib-set?variant=68375623860373)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/fd0fcd5406e5f88418ef00c85f708ddc.jpg?v=1795598972
     Price: $9.99 USD
 - [Six-Light Dog Stomp Ball | Interactive Disc & Bounce Toy](https://tailkindco.com/products/six-light-shape-shifting-dog-stomp-ball): Give your dog a new kind of bounce. This six-light interactive toy switches from a wide disc into a bouncing ball, creating a fresh target to chase and investigate. Available in five colors from tailkindco.
-  Updated: 2026-12-17T20:14:04Z
+  Updated: 2026-12-24T09:18:57Z
   Vendor: tailkindco
   Product Type: Dog Toys
   Availability: Available
@@ -669,22 +688,26 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ee91150a6edc172cd7cb34f00ac6ea9c.png?v=1795873667
     Price: $19.99 USD
 - [Soft Console Pet Bed for Small Dogs & Cats | Tailkindco](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats): Give your small dog or cat a soft, cushioned spot on compatible car center consoles. Choose from five colors and two sizes at Tailkindco.
-  Updated: 2026-12-17T20:14:04Z
+  Updated: 2026-12-24T09:27:46Z
   Vendor: tailkindco
   Product Type: Pet Beds
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/f69edc1c51f9e6dfd4a304c54e036956.png?v=1796218767
   - [Black Stripe / S](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664752277)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/3b757a9bcd35acff1a607cb683997e77.png?v=1796218832
     Price: $49.99 USD
   - [Champagne / S](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664785045)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/83aacbbbbd0696d7016c11fedccd222f.png?v=1796218767
     Price: $49.99 USD
   - [Washed Blue / S](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664817813)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/63fa2fb98292c521a3e4450c7af2604e.png?v=1796218843
     Price: $49.99 USD
   - [Light Gray / S](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664850581)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/8ba5876451bb29aab8ff3b8c46b5a1e9.png?v=1796218837
     Price: $39.99 USD
   - [Coffee / S](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664883349)
     Availability: Available
@@ -692,22 +715,26 @@
     Price: $39.99 USD
   - [Black Stripe / M](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664916117)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/3b757a9bcd35acff1a607cb683997e77.png?v=1796218832
     Price: $49.99 USD
   - [Champagne / M](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664948885)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/83aacbbbbd0696d7016c11fedccd222f.png?v=1796218767
     Price: $49.99 USD
   - [Washed Blue / M](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472664981653)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/63fa2fb98292c521a3e4450c7af2604e.png?v=1796218843
     Price: $49.99 USD
   - [Light Gray / M](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472665014421)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/8ba5876451bb29aab8ff3b8c46b5a1e9.png?v=1796218837
     Price: $39.99 USD
   - [Coffee / M](https://tailkindco.com/products/soft-console-pet-bed-small-dogs-cats?variant=68472665047189)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/6233bbc3687679fe20a76026a8ad365b.png?v=1796218839
     Price: $39.99 USD
 - [Muscle Arm Pet Costume & Funny Photo Prop | Tailkindco](https://tailkindco.com/products/muscle-arm-pet-costume): Give your pet a funny photo-ready look with this lightweight 3D-printed muscle arm prop. Choose Power Fist or Pointing Hand in three colors and two sizes.
-  Updated: 2026-12-23T20:01:46Z
+  Updated: 2026-12-31T13:42:56Z
   Vendor: tailkindco
   Product Type: Pet Costumes
   Availability: Available
@@ -716,45 +743,45 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/392c189f70de1056eff28264ecaee126.png?v=1796278008
     Price: $19.80 USD
-  - [S (6.3 × 5.9 × 3.1 in) / White / Power Fist](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883001493)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/5c1618909872757f5d7c0532009b10d3.png?v=1796278008
-    Price: $19.80 USD
-  - [S (6.3 × 5.9 × 3.1 in) / Beige / Power Fist](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883034261)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/8f633248df9ab31aa99abe129790e7bd.png?v=1796278009
-    Price: $19.80 USD
-  - [L (7.1 × 6.7 × 3.5 in) / Black / Power Fist](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883067029)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/392c189f70de1056eff28264ecaee126.png?v=1796278008
-    Price: $19.80 USD
-  - [L (7.1 × 6.7 × 3.5 in) / White / Power Fist](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883099797)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/5c1618909872757f5d7c0532009b10d3.png?v=1796278008
-    Price: $19.80 USD
-  - [L (7.1 × 6.7 × 3.5 in) / Beige / Power Fist](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883132565)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/8f633248df9ab31aa99abe129790e7bd.png?v=1796278009
-    Price: $19.80 USD
   - [S (6.3 × 5.9 × 3.1 in) / Black / Pointing Hand](https://tailkindco.com/products/muscle-arm-pet-costume?variant=69190239748245)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/4e6d9d528f782a22fc1fda1a248104c6.png?v=1796278009
+    Price: $19.80 USD
+  - [S (6.3 × 5.9 × 3.1 in) / White / Power Fist](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883001493)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/5c1618909872757f5d7c0532009b10d3.png?v=1796278008
     Price: $19.80 USD
   - [S (6.3 × 5.9 × 3.1 in) / White / Pointing Hand](https://tailkindco.com/products/muscle-arm-pet-costume?variant=69190239781013)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/af0bbf6008d126cece0504f085e2fd75_813b386d-5a1f-4a9a-b901-4347604c7382.jpg?v=1797645068
     Price: $19.80 USD
+  - [S (6.3 × 5.9 × 3.1 in) / Beige / Power Fist](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883034261)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/8f633248df9ab31aa99abe129790e7bd.png?v=1796278009
+    Price: $19.80 USD
   - [S (6.3 × 5.9 × 3.1 in) / Beige / Pointing Hand](https://tailkindco.com/products/muscle-arm-pet-costume?variant=69190239813781)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/800fb783d6fcae64ea554fb424ec9c73.png?v=1796278009
+    Price: $19.80 USD
+  - [L (7.1 × 6.7 × 3.5 in) / Black / Power Fist](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883067029)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/392c189f70de1056eff28264ecaee126.png?v=1796278008
     Price: $19.80 USD
   - [L (7.1 × 6.7 × 3.5 in) / Black / Pointing Hand](https://tailkindco.com/products/muscle-arm-pet-costume?variant=69190239846549)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/4e6d9d528f782a22fc1fda1a248104c6.png?v=1796278009
     Price: $19.80 USD
+  - [L (7.1 × 6.7 × 3.5 in) / White / Power Fist](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883099797)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/5c1618909872757f5d7c0532009b10d3.png?v=1796278008
+    Price: $19.80 USD
   - [L (7.1 × 6.7 × 3.5 in) / White / Pointing Hand](https://tailkindco.com/products/muscle-arm-pet-costume?variant=69190239879317)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/af0bbf6008d126cece0504f085e2fd75_52c5da6a-a74e-4265-acf0-e7946f5afeca.jpg?v=1797645116
+    Price: $19.80 USD
+  - [L (7.1 × 6.7 × 3.5 in) / Beige / Power Fist](https://tailkindco.com/products/muscle-arm-pet-costume?variant=68492883132565)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/8f633248df9ab31aa99abe129790e7bd.png?v=1796278009
     Price: $19.80 USD
   - [L (7.1 × 6.7 × 3.5 in) / Beige / Pointing Hand](https://tailkindco.com/products/muscle-arm-pet-costume?variant=69190239912085)
     Availability: Available
@@ -765,18 +792,22 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/20261221135609_2709_1.png?v=1797833503
     Price: $19.80 USD
   - [One Size / Beige / Middle Finger](https://tailkindco.com/products/muscle-arm-pet-costume?variant=69212682453141)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/20261221135726_2710_1.png?v=1797833503
     Price: $19.80 USD
+  - [Pink Glam Girl / Pink / Bag](https://tailkindco.com/products/muscle-arm-pet-costume?variant=69444852514965)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/d7d48aae08b65c6d3e529bc183852c2e.webp?v=1798724373
+    Price: $19.80 USD
 - [Automatic Wall-Mounted Cat Teaser \| Tailkindco](https://tailkindco.com/products/automatic-wall-mounted-cat-teaser): A hands-free cat teaser that mounts on walls and doors and whips a retractable rope on its own. Two speeds, foldable, rechargeable.
-  Updated: 2026-12-17T20:14:05Z
+  Updated: 2026-12-24T09:19:03Z
   Vendor: tailkindco
   Product Type: Cat Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ea96767543f6a44754e04c8f64ddb1b2.png?v=1796280305
   Price: $25.99 USD
 - [Santa Riding Dog Costume \| Holiday Outfit \| Tailkindco](https://tailkindco.com/products/dog-christmas-outfit): A plush Santa riding your dog's back — one-piece Christmas costume with red cape, faux fur trim, and rope rein. Fits small dogs under 10 kg.
-  Updated: 2026-12-17T20:14:05Z
+  Updated: 2026-12-24T09:19:17Z
   Vendor: tailkindco
   Product Type: Dog Costumes
   Availability: Available
@@ -798,22 +829,26 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/12.png?v=1796796689
     Price: $9.80 USD
 - [Neck-Worn Cat Teaser Collar · Spring Feather Wand \| Tailkindco](https://tailkindco.com/products/neck-worn-cat-teaser-collar): Adjustable rubber collar with a spring-steel feather wand. Worn on your cat's neck or your wrist for supervised play. Fits 6–12 cm neck, four colors.
-  Updated: 2026-12-17T20:14:06Z
+  Updated: 2026-12-24T09:27:46Z
   Vendor: tailkindco
   Product Type: Cat Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/f4af18e66185c1a069a3d61033c33200.png?v=1796735307
   - [Black](https://tailkindco.com/products/neck-worn-cat-teaser-collar?variant=68698658111637)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/765b956a3a227cac76e35acc31ff4db8.png?v=1796735306
     Price: $9.90 USD
   - [Blue](https://tailkindco.com/products/neck-worn-cat-teaser-collar?variant=68698658144405)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/f2766bcfe1d8a2257845001b7641278c.png?v=1796735308
     Price: $9.90 USD
   - [Pink](https://tailkindco.com/products/neck-worn-cat-teaser-collar?variant=68698658177173)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/f2766bcfe1d8a2257845001b7641278c.png?v=1796735308
     Price: $9.90 USD
   - [Green](https://tailkindco.com/products/neck-worn-cat-teaser-collar?variant=68698658209941)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/f2766bcfe1d8a2257845001b7641278c.png?v=1796735308
     Price: $9.90 USD
 - [Transparent Cat Grooming Hood | Small & Large | Tailkindco](https://tailkindco.com/products/transparent-cat-grooming-hood): Shop a transparent cat grooming hood with ventilation openings and an adjustable strap. Choose Small or Large and always use under direct supervision.
   Updated: 2026-12-23T15:47:18Z
@@ -865,29 +900,32 @@
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/meowbacco-cat-clean_800x800_4d8f524a-e357-4e44-88bb-190496af3921.jpg?v=1797577702
   Price: $29.99 USD
 - [Merry Mischief Holiday Pet Mask](https://tailkindco.com/products/merry-mischief-holiday-pet-mask): A fluffy green holiday mask for supervised pet portraits. Choose S, M or L using the size guide.
-  Updated: 2026-12-24T01:24:34Z
+  Updated: 2026-12-24T13:24:40Z
   Vendor: tailkindco
   Product Type: Pet Costumes
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/holiday-pet-mask-1.jpg?v=1797907206
   - [S](https://tailkindco.com/products/merry-mischief-holiday-pet-mask?variant=69225448538261)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/holiday-pet-mask-1.jpg?v=1797907206
     Price: $19.80 USD
   - [M](https://tailkindco.com/products/merry-mischief-holiday-pet-mask?variant=69225448571029)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/holiday-pet-mask-1.jpg?v=1797907206
     Price: $19.80 USD
   - [L](https://tailkindco.com/products/merry-mischief-holiday-pet-mask?variant=69225448603797)
     Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/holiday-pet-mask-1.jpg?v=1797907206
     Price: $19.80 USD
 - [Christmas Pig Squeaky Dog Toy | Tailkindco](https://tailkindco.com/products/christmas-pig-squeaky-dog-toy): A festive pig-shaped dog toy with a Santa hat and squeaker for supervised holiday play.
-  Updated: 2026-12-24T01:24:35Z
+  Updated: 2026-12-24T13:24:40Z
   Vendor: tailkindco
   Product Type: Dog Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/tailkindco-xmas-pig-15666997985429.png?v=1797912280
   Price: $19.80 USD
 - [Deep Purple No-Pull Dog Headcollar | Tailkindco](https://tailkindco.com/products/no-pull-dog-headcollar): Explore five sizes, compare weight ranges and learn how to introduce a padded dog headcollar for loose-leash walks.
-  Updated: 2026-12-24T01:24:35Z
+  Updated: 2026-12-27T00:37:30Z
   Vendor: tailkindco
   Product Type: Dog Headcollars
   Availability: Available
@@ -913,14 +951,14 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/PetSafe-Gentle-Leader-Headcollar-No-Pull-Dog-Collar-Medium-Deep-Purple_96403382-bb89-4833-8e7e-5aa84b4fd983.5f3661c21805a4dfb3dc3e372ae555f1.jpg?v=1797911679
     Price: $19.99 USD
 - [Wearable Cat Toy Collar with Feather Teaser](https://tailkindco.com/products/wearable-cat-toy-collar-with-feather-teaser): A feather that moves with every paw tapGive your cat a new way to play. The flexible wand bobs as your cat moves, putting the feather within reach for another swat.Product details Style Wearable teaser collar Attachment Feather lure For Cats Before playCheck the fit and inspect the wand and feathers. Keep play short and supervise every session. Remove the toy after play or immediately if your cat seems uncomfortable. Never use it as an everyday collar or attach a leash.
-  Updated: 2026-12-24T01:24:35Z
+  Updated: 2026-12-24T13:24:40Z
   Vendor: tailkindco
   Product Type: Interactive Cat Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/cat-feather-teaser-02002-1.jpg?v=1797912531
   Price: $8.99 USD
 - [Egg-Shaped Dog Chase & Herding Toy](https://tailkindco.com/products/egg-shaped-dog-chase-herding-toy): One nudge, a new directionThe oval shape makes each roll unpredictable. Your dog can push the egg with a nose or paw, then chase it as it turns away. Try it in an open play area or during supervised water play.Choose your eggSmall measures 8 inches and Large measures 12 inches. Choose red, yellow or purple. Each order includes one egg in your selected size and color.For chasing onlyDo not let your dog chew the egg. Prolonged biting can wear down teeth. Supervise play and discard the toy if it cracks or any part comes loose.
-  Updated: 2026-12-24T01:24:36Z
+  Updated: 2026-12-27T00:37:31Z
   Vendor: tailkindco
   Product Type: Dog Toys
   Availability: Available
@@ -949,8 +987,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/Purple_Egg_400x_899d8ba3-b694-47d2-8e24-976e3c0dff3e.jpg?v=1797912761
     Price: $21.99 USD
-- [Plush Mallard Duck Dog Chew Toy with Squeaker](https://tailkindco.com/products/plush-mallard-duck-dog-chew-toy-with-squeaker): A duck for fetch and cuddle breaksGive the duck a squeeze to start a game of fetch. A soft grey belly and textured brown wings give your dog different spots to grab and carry.Choose your style Plush Feet — soft webbed feet for dogs who like to carry their toys around. Rope Legs — braided orange legs for a gentle game of tug. Each order includes one squeaky duck in your selected style.Play and careBest for light to moderate chewers. Supervise play and remove the toy if seams open, stuffing shows or rope starts to unravel. Spot clean with mild soap and air dry.
-  Updated: 2026-12-22T05:32:21Z
+- [Squeaky Mallard Duck Dog Toy | Plush Feet or Rope Legs](https://tailkindco.com/products/plush-mallard-duck-dog-chew-toy-with-squeaker): Choose soft plush feet for fetch and carrying or braided rope legs for gentle tug. Both duck toys have a squeaker. Includes one duck in your chosen style.
+  Updated: 2026-12-27T00:37:32Z
   Vendor: tailkindco
   Product Type: Dog Toys
   Availability: Available
@@ -1026,7 +1064,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/3316bd64-d53a-45b7-a5e5-98d339a53407.jpg?v=1797919320
     Price: $139.97 USD
 - [Reflective Cat Location Tracker Collar](https://tailkindco.com/products/reflective-cat-location-tracker-collar): Check where your cat was last seenCheck the latest location reported by the collar in your compatible tracking app. Updates depend on nearby devices and may be delayed.Made for everyday wearA reflective strip catches light in dim spaces. The paw-shaped tracker sits along the band, with a small bell beside it.Measure before orderingAdjustable from approximately 7 to 12 inches (18–30 cm). Measure around your cat’s neck where the collar sits, leaving room for two fingers. Check the fit regularly.Getting started Activate the tracker following the included instructions. Use Apple Find My for the iOS model or follow the pairing guide for your Android device. Follow the prompts, name the collar and check that it appears on the map before fitting it. Choose your color Frequently asked questionsDoes it provide continuous GPS tracking?No. The map shows the most recent location reported through the Find My network. Check the timestamp when searching.Which phone do I need?Choose Apple iOS for iPhone, Android for an Android phone, or the dual version for either platform.
-  Updated: 2026-12-22T18:06:42Z
+  Updated: 2026-12-27T00:37:33Z
   Vendor: tailkindco
   Product Type: Cat Collars
   Availability: Available
@@ -1068,7 +1106,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/pawsify-cat-gps-location-tracker-collarpawsifypets-9005491.jpg?v=1797919576
     Price: $39.99 USD
 - [Dog Potty Tray with Splash Guard](https://tailkindco.com/products/dog-potty-tray-with-splash-guard): A familiar potty spot for small dogsGive your dog a consistent place to go on rainy mornings or between walks. The low tray is easy to step onto, and the upright back panel helps catch splashes when your dog lifts a leg.Check the fitMeasure the floor space and make sure your dog can stand comfortably on the tray with all four paws. Tray 13.4 × 18.5 × 1.8 in (34 × 47 × 4.5 cm) Back panel 12.8 × 7.7 in (32.5 × 19.5 cm) Material Plastic Getting startedPlace the tray on a level surface with the guard facing the wall. Bring your dog to the same spot after meals and naps, and reward successful visits. Empty and rinse the tray regularly.What’s includedOne small dog potty tray with a back panel in your selected color.
-  Updated: 2026-12-22T18:10:16Z
+  Updated: 2026-12-27T00:37:33Z
   Vendor: tailkindco
   Product Type: Dog Potty Training
   Availability: Available
@@ -1115,14 +1153,14 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/Sc68cf4bbfd9d46ca915981dc8a97fb03R.jpg?v=1797920322
     Price: $24.99 USD
 - [Interactives - Wack'A'Worm Post Cat Toy](https://tailkindco.com/products/interactives-wackaworm-post-cat-toy): Lifelike Hunting SimulationThe Interactive Wack’A’Worm Post features a realistic caterpillar design with unpredictable movements. Its fluffy tail darts through holes, mimicking live prey to trigger your cat’s hunting instincts and encourage engaging play.Versatile & Space-Saving MountingEquipped with vacuum-lock silicone cups, this toy attaches to smooth surfaces such as windows, doors and tiles.Mental & Physical WorkoutEncourages jumping, pouncing and batting to keep your cat active, agile and mentally stimulated.USB Rechargeable & Motion-ActivatedUSB rechargeable operation and motion activation make playtime convenient and help keep cats entertained.Durable Everyday DesignMade from sturdy ABS plastic and designed for everyday play. Clean as needed and supervise your pet during use.Bonding & EntertainmentEnjoy independent play or join your cat for interactive bonding time.
-  Updated: 2026-12-24T01:24:36Z
+  Updated: 2026-12-27T00:37:34Z
   Vendor: tailkindco
   Product Type: Interactive Cat Toy
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/3241-AFP-Interactive-Wack_A_WormPost-cat-toy-1_c400efbd-2a30-4276-bd60-c187d257f0bc.jpg?v=1797922403
   Price: $22.99 USD
 - [Dog is Human DM-01 Daily Multivitamin for Dogs — 60 Soft Chews](https://tailkindco.com/products/dog-is-human-dm-01-daily-multivitamin-for-dogs-60-soft-chews): Dog is Human DM-01 is a daily multivitamin for dogs. Each jar contains 60 soft chews made with 12 active ingredients.Choose a flavorChicken · Made with real chicken liver.Beef · Made with real beef liver.How long does one jar last? At one chew a day, a jar lasts 60 days. At two chews a day, it lasts 30 days. At three chews a day, it lasts 20 days.Follow the feeding chart on the jar for your dog’s weight. Both flavors contain ingredients from fish, shellfish and pork. Check the full ingredient list before serving. For supplemental feeding only.
-  Updated: 2026-12-24T01:24:36Z
+  Updated: 2026-12-31T23:09:00Z
   Vendor: tailkindco
   Product Type: 
   Availability: Available
@@ -1178,7 +1216,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/3fa711a5-eadc-4882-833c-42b0986ef19c.jpg?v=1797993326
     Price: $23.99 USD
 - [Five-Finger Pet Grooming Glove for Dogs & Cats | Tailkindco](https://tailkindco.com/products/five-finger-pet-grooming-glove): Remove loose pet hair as you gently groom your cat or dog. Choose a blue or pink five-finger silicone grooming glove for your left or right hand.
-  Updated: 2026-12-24T01:24:37Z
+  Updated: 2026-12-24T13:24:41Z
   Vendor: tailkindco
   Product Type: Pet Grooming
   Availability: Available
@@ -1200,7 +1238,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/c4c18299-745e-42f6-a94a-a75f060a0d1e.jpg?v=1798007498
     Price: $19.99 USD
 - [Paw-Shaped Silicone Lick Mat for Dogs & Cats](https://tailkindco.com/products/paw-silicone-lick-mat): A textured mat encourages pets to lick soft treats slowly.Why Pet Parents Love ItRaised textures hold food, flexible reusable silicone, optional suction-cup base, three colors.Product Details & CareSpread pet-safe soft food, place on the floor or a smooth surface for the suction version, supervise use, wash after every use. Not a chew toy.
-  Updated: 2026-12-24T01:24:37Z
+  Updated: 2026-12-24T13:24:41Z
   Vendor: tailkindco
   Product Type: Pet Lick Mat
   Availability: Available
@@ -1230,7 +1268,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/684742c9-35af-4d48-ab45-ca2e82ff70f5.jpg?v=1798011333
     Price: $24.99 USD
 - [Self-Rolling Interactive Pet Ball with LED Light](https://tailkindco.com/products/self-rolling-interactive-pet-ball): Keeps playtime moving with automatic changes of direction and a glowing LED stripe.Why Pet Parents Love ItRechargeable design, optional paw-shaped remote, smart mode in three colors, lighter gravity bounce ball in blue or orange.Product Details & CarePress and hold to turn on. Supervise play and discontinue use if damaged or chewed. Not a chew toy.
-  Updated: 2026-12-24T01:24:37Z
+  Updated: 2026-12-24T13:24:42Z
   Vendor: tailkindco
   Product Type: Interactive Pet Toy
   Availability: Available
@@ -1268,14 +1306,14 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/a6d32534-7325-4766-b102-c1c06236dd26.jpg?v=1798011337
     Price: $39.99 USD
 - [4L Cordless Stainless Steel Pet Water Fountain with Motion Sensor](https://tailkindco.com/products/stainless-steel-pet-water-fountain): The 4000mAh rechargeable battery lets you place the fountain where your pet drinks. Manufacturer-rated up to 60 days in sensor mode, charging in about 4.5 hours.Why Pet Parents Love ItTruly cordless, 4L capacity (135 fl oz), three operating modes, 304 stainless steel bowl, water-level window, filter cotton and core included.Product Details & CareSensor mode detects approach within 59 in across a 120° arc. Timed mode runs 15 seconds every 15 minutes; continuous mode requires power. USB 5V DC (1A), 1190 g empty. Includes bowl, pump, filters, USB cable, US plug and manual. Rinse regularly and replace filter when flow slows.
-  Updated: 2026-12-24T01:24:37Z
+  Updated: 2026-12-24T13:24:42Z
   Vendor: tailkindco
   Product Type: Pet Water Fountain
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/4L_Cordless_Stainless_Steel_Pet_Water_Fountain_with_Motion_Sensor.jpg?v=1798011342
   Price: $79.99 USD
 - [Reusable Washable Pee Pads for Dogs & Cats](https://tailkindco.com/products/reusable-washable-pee-pads): Absorbent reusable pads with waterproof backing for potty training, crates, carriers and bowls.Why Pet Parents Love ItSoft polyester top, absorbent layers, TPU waterproof backing, anti-slip grip dots, nine prints and four sizes.Product Details & CareS 30×30 cm; M 40×60 cm; L 70×80 cm; XL 80×90 cm. Rinse solids before machine washing, avoid fabric softener, dry fully. Replace worn pads and remove if chewed.
-  Updated: 2026-12-24T01:24:38Z
+  Updated: 2026-12-24T13:24:43Z
   Vendor: tailkindco
   Product Type: Washable Pee Pad
   Availability: Available
@@ -1425,21 +1463,21 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/04d17fb5-ea06-4c35-a3df-db7513839b35.jpg?v=1798011699
     Price: $59.99 USD
 - [Pet Grooming Vacuum & Clipper Kit](https://tailkindco.com/products/pet-grooming-vacuum-kit): Capture loose fur in a collection bin while grooming at home.Why Pet Parents Love ItClipper, brushes, deshedding head, nozzle, guide combs, see-through bin, carry handle and US plug.Product Details & CareConnect attachment, brush first then clip if needed, work slowly with coat direction, empty bin after use. Introduce noise gradually and keep nozzle away from eyes, ears and loose skin. Unplug before changing attachments or cleaning.
-  Updated: 2026-12-24T01:24:38Z
+  Updated: 2026-12-24T13:24:43Z
   Vendor: tailkindco
   Product Type: Pet Grooming Vacuum
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/hf_20261001_000822_733e31f4-a93a-48ae-a135-4eb8bb2069c3.jpg?v=1798011352
   Price: $129.99 USD
 - [Reusable Pet Hair Remover Glove – Removes Fur from Furniture, Clothes & Pets](https://tailkindco.com/products/pet-hair-remover-glove): Swipe away stubborn pet hairA reusable electrostatic grooming and cleaning glove for collecting loose fur from sofas, clothes, bedding, blankets and car seats. The glove combines a hair-collecting fabric surface and breathable mesh backing.Simple, reusable cleaningSwipe over dry upholstery or fabric to collect loose pet hair.Remove the gathered hair, rinse when necessary and allow to air-dry.Test on an inconspicuous area before using on delicate fabrics.Use gently if grooming your pet.
-  Updated: 2026-12-24T01:24:38Z
+  Updated: 2026-12-24T13:24:43Z
   Vendor: tailkindco
   Product Type: Pet Hair Removers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/1_97e520d6-a795-4933-b821-05dd99f8f56a.jpg?v=1798016638
   Price: $19.99 USD
 - [Reusable Lint & Pet Hair Remover for Carpets & Furniture](https://tailkindco.com/products/pet-hair-remover-for-fabrics-and-carpets): Lift embedded fur from upholstery and carpets using a textured metal edge.Why Pet Parents Love ItCopper-toned scraping edge, stainless steel frame, rounded grip, reusable with no batteries or refills. Head width approx. 4.9 in, height 6.3 in.Product Details & CareHold at a slight angle, pull in short strokes and collect fur. For fabric only, not pets. Test an inconspicuous area and handle delicate fabrics gently.
-  Updated: 2026-12-24T01:24:39Z
+  Updated: 2026-12-24T13:24:44Z
   Vendor: tailkindco
   Product Type: Pet Hair Remover
   Availability: Available
@@ -1457,7 +1495,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/d5bc980b-4136-4ab0-afcd-9c17df6953ef.jpg?v=1798011364
     Price: $21.99 USD
 - [2-Speed Rechargeable LED Pet Nail Grinder for Dogs & Cats](https://tailkindco.com/products/led-pet-nail-grinder-dogs-cats): Cordless nail grooming with two speeds and built-in LED illumination.Why Pet Parents Love ItManufacturer-listed 7000/8000 RPM, 800mAh battery, USB-C charging (approx. 1.5h), approximately 50dB, ABS housing, interchangeable grinding heads.Product Details & CareIntroduce grinder gradually, select speed and opening, work in short controlled passes, check nail frequently and avoid the quick. Supervise grooming and stop if pet is distressed.
-  Updated: 2026-12-24T01:24:39Z
+  Updated: 2026-12-24T13:24:44Z
   Vendor: tailkindco
   Product Type: Pet Nail Grinder
   Availability: Available
@@ -1475,7 +1513,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/8.jpg?v=1798011370
     Price: $54.99 USD
 - [Washable Cooling Mat for Dogs & Cats](https://tailkindco.com/products/dog-cat-cooling-mat-washable): Thin, quilted pet comfort pad for floors, crates or sofas.Why Pet Parents Love ItHoneycomb quilting, piped edges, polyester throughout, flat foldable design, five sizes in blue or gray.Product Details & CareWash with water and dry fully; no filling, freezing or electricity required. A comfort accessory, not a substitute for shade, drinking water or comfortable room temperature. Check regularly for wear.
-  Updated: 2026-12-24T01:24:39Z
+  Updated: 2026-12-24T13:24:44Z
   Vendor: tailkindco
   Product Type: Pet Cooling Mat
   Availability: Available
@@ -1521,7 +1559,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/hf_20260917_223521_99b8aa4e-f5e1-4585-bd89-b48e6093a732.jpg?v=1798011376
     Price: $49.99 USD
 - [Reflective Padded No-Pull Dog Harness](https://tailkindco.com/products/reflective-padded-no-pull-dog-harness): A padded vest with front and back leash attachment points and reflective strips. Harness only; leash not included.Why Pet Parents Love ItOxford cloth, PP cotton lining, broad vest panels, five colors, 230 g.Product Details & CareManufacturer weight bands: S 0–22 lb; M 44–88 lb; L 88–132 lb; XL 110 lb+. Bands have a gap and overlap; measure chest girth behind front legs and consult sizing before buying.
-  Updated: 2026-12-24T01:24:39Z
+  Updated: 2026-12-24T13:24:45Z
   Vendor: tailkindco
   Product Type: Dog Harness
   Availability: Available
@@ -1607,7 +1645,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/00f566f1-ecd3-4ec0-9cd3-ed0ff7434157.jpg?v=1798011382
     Price: $35.99 USD
 - [Donut Orthopedic Dog Bed](https://tailkindco.com/products/donut-orthopedic-dog-bed): A cozy donut-shaped bed with supportive high-density foam and a soft raised bolster for pets that love to curl up.Orthopedic foam and polypropylene-filled edges.Soft cotton fleece and velveteen, with fuzzy options for extra warmth.Waterproof inner cover and non-slip base.Removable, machine-washable cover.Materials: Cotton, velveteen, foam, polypropylene.Size guideM: 65 × 45 × 18 cm / 25.6 × 17.7 × 7.1 inL: 80 × 60 × 18 cm / 31.5 × 23.6 × 7.1 inXL: 100 × 70 × 20 cm / 39.4 × 27.6 × 7.9 in2XL: 120 × 80 × 21 cm / 47.2 × 31.5 × 8.3 inHuman Size: 170 × 90 × 27 cm / 66.9 × 35.4 × 10.6 in
-  Updated: 2026-12-24T01:24:40Z
+  Updated: 2026-12-27T00:37:35Z
   Vendor: tailkindco
   Product Type: Dog Beds
   Availability: Available
@@ -1704,140 +1742,8 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/FunnyFuzzy_SuperLargeLuxurySleepDeeperHumanDogBedC4_1080x_26b64a53-8c8b-4eb7-81b9-ca2cf1217e54.jpg?v=1798012856
     Price: $199.99 USD
-- [Donut Fluffy Orthopedic Cat Bed Dog Bed](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed): A cozy donut-shaped bed with supportive high-density foam and a soft raised bolster for pets that love to curl up.Orthopedic foam and polypropylene-filled edges.Soft cotton fleece and velveteen, with fuzzy options for extra warmth.Waterproof inner cover and non-slip base.Removable, machine-washable cover.Materials: Cotton, velveteen, foam, polypropylene.Size guideM: 65 × 45 × 18 cm / 25.6 × 17.7 × 7.1 inL: 80 × 60 × 18 cm / 31.5 × 23.6 × 7.1 inXL: 100 × 70 × 20 cm / 39.4 × 27.6 × 7.9 in
-  Updated: 2026-12-24T01:24:40Z
-  Vendor: tailkindco
-  Product Type: Cat Beds
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/FunnyFuzzy_dogbedfluffydonut13_fee87a05-5e8b-4b3e-8687-e0605f522c6e.jpg?v=1798012865
-  - [Fuzzy Green / M](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875464341)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/FunnyFuzzy_dogbedfluffydonut13_fee87a05-5e8b-4b3e-8687-e0605f522c6e.jpg?v=1798012865
-    Price: $54.99 USD
-  - [Fuzzy Green / L](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875497109)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/FunnyFuzzy_dogbedfluffydonut13_fee87a05-5e8b-4b3e-8687-e0605f522c6e.jpg?v=1798012865
-    Price: $71.99 USD
-  - [Fuzzy Green / XL](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875529877)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/FunnyFuzzy_dogbedfluffydonut13_fee87a05-5e8b-4b3e-8687-e0605f522c6e.jpg?v=1798012865
-    Price: $94.99 USD
-  - [Fuzzy Brown / M](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875562645)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DogBed-Donut_FuzzyBrown_af75ca98-ba63-40dd-a4fc-ac804ff6cb10.jpg?v=1798012865
-    Price: $54.99 USD
-  - [Fuzzy Brown / L](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875595413)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DogBed-Donut_FuzzyBrown_af75ca98-ba63-40dd-a4fc-ac804ff6cb10.jpg?v=1798012865
-    Price: $71.99 USD
-  - [Fuzzy Brown / XL](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875628181)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DogBed-Donut_FuzzyBrown_af75ca98-ba63-40dd-a4fc-ac804ff6cb10.jpg?v=1798012865
-    Price: $94.99 USD
-  - [Fuzzy Grey / M](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875660949)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DonutFluffyOrthopedicDogBed_FuzzyGrey-M_1384108b-0b9d-4ee5-8780-020a60be5b30.jpg?v=1798012865
-    Price: $54.99 USD
-  - [Fuzzy Grey / L](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875693717)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DonutFluffyOrthopedicDogBed_FuzzyGrey-M_1384108b-0b9d-4ee5-8780-020a60be5b30.jpg?v=1798012865
-    Price: $71.99 USD
-  - [Fuzzy Grey / XL](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875726485)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DonutFluffyOrthopedicDogBed_FuzzyGrey-M_1384108b-0b9d-4ee5-8780-020a60be5b30.jpg?v=1798012865
-    Price: $94.99 USD
-  - [Grey / M](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875759253)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DonutFluffyOrthopedicDogBed_Grey_XL_M_L.jpg?v=1798012865
-    Price: $47.99 USD
-  - [Grey / L](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875792021)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DonutFluffyOrthopedicDogBed_Grey_XL_M_L.jpg?v=1798012865
-    Price: $63.99 USD
-  - [Grey / XL](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875824789)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DonutFluffyOrthopedicDogBed_Grey_XL_M_L.jpg?v=1798012865
-    Price: $87.99 USD
-  - [Ginkgo Yellow / M](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875857557)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DogBed-Donut_GinkgoYellow_XL_d70596d8-3785-415e-8fc3-00436926529d.jpg?v=1798012865
-    Price: $47.99 USD
-  - [Ginkgo Yellow / L](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875890325)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DogBed-Donut_GinkgoYellow_XL_d70596d8-3785-415e-8fc3-00436926529d.jpg?v=1798012865
-    Price: $63.99 USD
-  - [Ginkgo Yellow / XL](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875923093)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DogBed-Donut_GinkgoYellow_XL_d70596d8-3785-415e-8fc3-00436926529d.jpg?v=1798012865
-    Price: $87.99 USD
-  - [Lake Green / M](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875955861)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DonutFluffyOrthopedicDogBed_LakeGreen_XL_M_L.jpg?v=1798012865
-    Price: $47.99 USD
-  - [Lake Green / L](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241875988629)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DonutFluffyOrthopedicDogBed_LakeGreen_XL_M_L.jpg?v=1798012865
-    Price: $63.99 USD
-  - [Lake Green / XL](https://tailkindco.com/products/donut-fluffy-orthopedic-dog-bed?variant=69241876021397)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DonutFluffyOrthopedicDogBed_LakeGreen_XL_M_L.jpg?v=1798012865
-    Price: $87.99 USD
-- [Waterproof Dog Car Seat Bed - First Class](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass): Give your dog a comfortable place to rest on everyday drives and road trips. This cushioned car seat bed doubles as a travel bed at your destination.Front and back padded bolsters, adjustable fixing straps and built-in attachment buckle.Two carrying methods, side pockets and reversible cushion.Removable machine-washable cover and anti-slip base.Measure your pet before ordering. Always follow the manufacturer's vehicle installation instructions; this is not a claim of crash-test certification.Materials: Waterproof Oxford fabric and polypropylene fiber.SizesSingle Seat: 55 × 55 × 35 cm / 21.7 × 21.7 × 13.8 in.Double Seat: 75 × 60 × 35 cm / 29.5 × 23.6 × 13.8 in.
-  Updated: 2026-12-24T01:24:40Z
-  Vendor: tailkindco
-  Product Type: Dog Car Seat
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/FunnyFuzzy_waterprooffirstclassE__1_15.jpg?v=1798012873
-  - [Charcoal grey / Single Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877561493)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/7_d616fd75-a17c-49cd-b0f9-0cb2cf0f7ff7.webp?v=1798012873
-    Price: $71.99 USD
-  - [Charcoal grey / Double Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877594261)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/7_d616fd75-a17c-49cd-b0f9-0cb2cf0f7ff7.webp?v=1798012873
-    Price: $93.99 USD
-  - [Olive Green / Single Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877627029)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/WaterproofDogCarSeatBed-FirstClass_OliveGreen-SingleSeat.jpg?v=1798012873
-    Price: $71.99 USD
-  - [Olive Green / Double Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877659797)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/WaterproofDogCarSeatBed-FirstClass_OliveGreen-SingleSeat.jpg?v=1798012873
-    Price: $93.99 USD
-  - [Lace Stripe / Single Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877692565)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/LaceStripes.jpg?v=1798012873
-    Price: $69.99 USD
-  - [Lace Stripe / Double Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877725333)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/LaceStripes.jpg?v=1798012873
-    Price: $92.99 USD
-  - [Light Green / Single Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877758101)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/FunnyFuzzy_waterprooffirstclassE__1_15.jpg?v=1798012873
-    Price: $71.99 USD
-  - [Light Green / Double Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877790869)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/FunnyFuzzy_waterprooffirstclassE__1_15.jpg?v=1798012873
-    Price: $93.99 USD
-  - [Pink / Single Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877823637)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DogCarSeatBed-FirstClass_PinkHeart-SingleSeat_c9ba2694-530b-491b-aea2-1fbe7b9c1685.jpg?v=1798012873
-    Price: $71.99 USD
-  - [Pink / Double Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877856405)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DogCarSeatBed-FirstClass_PinkHeart-SingleSeat_c9ba2694-530b-491b-aea2-1fbe7b9c1685.jpg?v=1798012873
-    Price: $93.99 USD
-  - [Brown / Single Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877889173)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DogCarSeatBed-FirstClass_WaterproofBrown_25b9e68c-8967-4c6c-9b3f-1db1491ae2df.jpg?v=1798012873
-    Price: $71.99 USD
-  - [Brown / Double Seat](https://tailkindco.com/products/waterproof-dog-car-seat-bed-firstclass?variant=69241877921941)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DogCarSeatBed-FirstClass_WaterproofBrown_25b9e68c-8967-4c6c-9b3f-1db1491ae2df.jpg?v=1798012873
-    Price: $93.99 USD
 - [Leaf Shape Dog Blanket](https://tailkindco.com/products/leaf-dog-mat): A soft, leaf-shaped pet blanket that works as a cozy mat, couch throw or decorative resting spot.Soft cotton and polyester.Machine washable; retains its shape.Multiple botanical shapes and generous sizes.Choose the color and dimensions from the options above.Care: wash at up to 30°C, do not bleach, dry flat.
-  Updated: 2026-12-24T01:24:41Z
+  Updated: 2026-12-27T00:37:36Z
   Vendor: tailkindco
   Product Type: Blankets
   Availability: Available
@@ -1867,7 +1773,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/DSC9460.jpg?v=1798012877
     Price: $69.99 USD
 - [Reflective All-weather Waterproof Cool Dog Accessories Rain Coat](https://tailkindco.com/products/reflective-all-weather-jacket): Designed for walks in wet, windy weather, this reflective dog raincoat increases visibility when illuminated by headlights.All-around reflective finish.Water-, dirt- and wind-resistant design.Adjustable fit, seamless zip to reduce hair pulling, and collar or harness opening.Washable, with interchangeable Velcro emblems.Available coat sizes: S, M, L, XL. Please measure your dog before ordering.
-  Updated: 2026-12-24T01:24:41Z
+  Updated: 2026-12-27T00:37:36Z
   Vendor: tailkindco
   Product Type: Dog Apparel
   Availability: Available
@@ -1889,7 +1795,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/1.jpg?v=1798012884
     Price: $44.99 USD
 - [Dog Car Seat Bed - First Class](https://tailkindco.com/products/dog-car-seat-bed-first-class): Give your dog a comfortable place to rest on everyday drives and road trips. This cushioned car seat bed doubles as a travel bed at your destination.Front and back padded bolsters, adjustable fixing straps and built-in attachment buckle.Two carrying methods, side pockets and reversible cushion.Removable machine-washable cover and anti-slip base.Measure your pet before ordering. Always follow the manufacturer's vehicle installation instructions; this is not a claim of crash-test certification.Standard fabric: viscose fiber, nylon, polypropylene. Waterproof styles: Oxford fabric and polypropylene. Choose Single Seat or Two Seat.
-  Updated: 2026-12-24T01:24:41Z
+  Updated: 2026-12-27T00:37:38Z
   Vendor: tailkindco
   Product Type: Dog Car Seat
   Availability: Available
@@ -2014,8 +1920,16 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/PortableLeisureOutingPetBolsterDogCarSeatBed_DarkGreen-TwoSeat_10309b6d-e3f7-4b4e-a58f-62c45f6308a6.jpg?v=1798012890
     Price: $94.99 USD
+  - [Lace Stripe / Single Seat](https://tailkindco.com/products/dog-car-seat-bed-first-class?variant=69274647265429)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/LaceStripes.jpg?v=1798012873
+    Price: $69.99 USD
+  - [Lace Stripe / Two Seat](https://tailkindco.com/products/dog-car-seat-bed-first-class?variant=69274647298197)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/LaceStripes.jpg?v=1798012873
+    Price: $92.99 USD
 - [ISOFIX Dog Car Seat Bed with LATCH System - First Class](https://tailkindco.com/products/isofix-dog-car-seat-bed-with-latch-system-first-class): Give your dog a comfortable place to rest on everyday drives and road trips. This cushioned car seat bed doubles as a travel bed at your destination.Front and back padded bolsters, adjustable fixing straps and built-in attachment buckle.Two carrying methods, side pockets and reversible cushion.Removable machine-washable cover and anti-slip base.Measure your pet before ordering. Always follow the manufacturer's vehicle installation instructions; this is not a claim of crash-test certification.ISOFIX/LATCH attachment system. Confirm your vehicle's compatibility before use.Standard fabric: viscose fiber, nylon, polypropylene. Waterproof styles: Oxford fabric and polypropylene.
-  Updated: 2026-12-24T01:24:42Z
+  Updated: 2026-12-27T00:37:37Z
   Vendor: tailkindco
   Product Type: Dog Car Seat
   Availability: Available
@@ -2133,7 +2047,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/SKU_2-_-jpg_37971a53-f906-4648-ba02-943d79b8bfee.webp?v=1798012896
     Price: $99.99 USD
 - [Adjustable Nylon Tactical Dog Collar - Sizes M, L, XL](https://tailkindco.com/products/adjustable-nylon-dog-collar): Everyday walks. A fit you can adjust.An adjustable tactical nylon collar for everyday walks, outdoor outings, and training.Why you'll like itAdjustable fitDurable nylon constructionTactical collar, leash and double-buckle stylesChoose M, L or XLSpecificationsItemDetailsSizeM, L, XLMaterialNylonStyleTactical collar, leash or double-buckle collarChoose the right fitMeasure your dog's neck before choosing a size; check your selected option for fit. Select your preferred color, style and size.
-  Updated: 2026-12-24T01:24:42Z
+  Updated: 2026-12-24T13:24:48Z
   Vendor: tailkindco
   Product Type: Dog Collars & Leashes
   Availability: Available
@@ -2283,14 +2197,14 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ef1ee327-e23c-441a-ae78-e3a1afbeaa4f.jpg?v=1798014188
     Price: $16.99 USD
 - [Foldable Cat Scratcher with Magnetic Ball - Corrugated Paper](https://tailkindco.com/products/organ-shaped-cat-scratcher): OverviewA foldable corrugated-paper scratcher with a magnetic ball for interactive scratching and play.Why you'll like itMagnetic ball for playFoldable for easy storageWear-resistant corrugated paperTransformable structure for different play modesSpecificationsItemDetailsMaterialCorrugated paperFeaturesMagnetic ball, foldable, transformableWhat's includedCat scratch board with ball ×1.
-  Updated: 2026-12-24T01:24:42Z
+  Updated: 2026-12-24T13:24:47Z
   Vendor: tailkindco
   Product Type: Cat Scratchers
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/740df6f4-6228-44fb-b237-f507589cd19a.jpg?v=1798014193
   Price: $19.99 USD
 - [Dog & Cat Deshedding Brush with One-Click Fur Release](https://tailkindco.com/products/pet-dog-deshedding-brush): OverviewA grooming brush for dogs and cats with an easy one-click fur release.Why you'll like itRemoves loose furRounded comb tipsShort- and long-haired coat optionsOne-click cleaningErgonomic non-slip gripSpecificationsItemDetailsProduct typePet grooming brushSizesDog short-haired M/L, dog long-haired M/L, cat short-haired or long-hairedMaterialPlastic and metal comb teethWhat's includedPet grooming brush ×1.
-  Updated: 2026-12-24T01:24:43Z
+  Updated: 2026-12-27T00:37:37Z
   Vendor: tailkindco
   Product Type: Pet Grooming
   Availability: Available
@@ -2320,7 +2234,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/6f503820-e0f8-46bf-9710-a1f4ec45f987.jpg?v=1798014197
     Price: $19.99 USD
 - [Dog Treat Puzzle Book - Interactive Plush Snuffle Toy](https://tailkindco.com/products/dog-treat-puzzle-book-toy): OverviewA plush puzzle book with treat-hiding pockets and flaps for interactive dog play.Why you'll like itInteractive book designMental enrichment through foragingEncourages slower eatingSoft plush fabricPortable and foldableSpecificationsItemDetailsMaterialPlushSize15 × 14.5 cmStyleInteractive snuffle puzzle bookColorsBlue, Red, GreenWhat's includedDog treat puzzle book ×1.
-  Updated: 2026-12-24T01:24:43Z
+  Updated: 2026-12-27T00:37:38Z
   Vendor: tailkindco
   Product Type: Dog Toys
   Availability: Available
@@ -2338,7 +2252,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/31c33db6-4ac1-4ae2-b980-b70b51aa28fc.jpg?v=1798014201
     Price: $24.49 USD
 - [Electric Pet Paw Cleaner - Rechargeable Automatic Paw Washer Cup](https://tailkindco.com/products/automatic-pet-paw-cleaner-electric-foot-washing-cup): OverviewAn electric paw washing cup for cleaning muddy paws with gentle silicone bristles.Why you'll like itAutomatic cleaningGentle silicone bristlesWater-resistant construction for normal paw washingRechargeable and portableSpecificationsItemDetailsDimensions11.2 × 15.4 cmBattery1200 mAhPower4.4 W, 3.7 VMaterialABSColorsGrey, Pink, BlueWhat's includedAutomatic paw cleaner ×1, USB charging cable ×1, user manual ×1.
-  Updated: 2026-12-24T01:24:43Z
+  Updated: 2026-12-27T00:37:38Z
   Vendor: tailkindco
   Product Type: Pet Grooming
   Availability: Available
@@ -2356,7 +2270,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/1f767363-0bad-44c5-bef8-057a3790b172.jpg?v=1798014206
     Price: $39.49 USD
 - [Silicone Lick Mat for Dogs & Cats - Slow Feeding Pad](https://tailkindco.com/products/silicone-slow-feed-lick-mat-pet-feeding-pad): OverviewA textured silicone lick mat for dogs and cats that makes mealtime an engaging activity.Why you'll like itSlow-feeding textureFood-grade silicone, dishwasher-friendlyOptional suction cups anchor the mat to flat surfacesChoose pink, light yellow or brownSpecificationsItemDetailsMaterialFood-grade siliconeColorsPink, Light yellow, BrownVariantsWith or without suction cupWhat's includedSilicone lick pad ×1; suction cup included on selected variants.
-  Updated: 2026-12-24T01:24:43Z
+  Updated: 2026-12-24T13:24:48Z
   Vendor: tailkindco
   Product Type: Feeding Accessories
   Availability: Available
@@ -2385,19 +2299,19 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/4e018c3a-1707-41ee-8b8d-f31e9cf34020.jpg?v=1798014210
     Price: $16.49 USD
-- [Flapping Bird Cat Toy with Chirping Sound | FlutterBird](https://tailkindco.com/products/flapping-bird-cat-toy-usb-rechargeable-interactive-kitten-toy-with-chirping-sound): OverviewA rechargeable plush bird toy with flapping wings and chirping sounds to encourage cats to play.Why you'll like itRealistic flapping wingsChirping soundsUSB rechargeableRemovable washable exteriorEncourages active indoor playSpecificationsItemDetailsDimensions14 × 7.5 × 12 cmNet weight115 gBatteryLithium polymer (model 602535)MaterialPlush exteriorWhat's includedCat toy ×1, USB cable ×1.
-  Updated: 2026-12-24T01:24:44Z
+- [Flapping Bird Cat Toy with Chirping Sound | Tailkindco](https://tailkindco.com/products/flapping-bird-cat-toy-usb-rechargeable-interactive-kitten-toy-with-chirping-sound): Rechargeable plush bird cat toy with bird-inspired motion and chirping sounds. Choose from five styles for supervised indoor play. Free standard U.S. shipping.
+  Updated: 2026-12-31T15:42:17Z
   Vendor: tailkindco
   Product Type: Cat Toys
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/eec29a20-4775-4238-9729-fc2b76c06ee6.jpg?v=1798014215
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/20261231102624_80_1.png?v=1798684009
   - [Lomi Brown Sparrow](https://tailkindco.com/products/flapping-bird-cat-toy-usb-rechargeable-interactive-kitten-toy-with-chirping-sound?variant=69242248003733)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/082ed9a1-8f2e-490f-a220-10a3b4f66b6e.jpg?v=1798014215
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/082ed9a1-8f2e-490f-a220-10a3b4f66b6e.jpg?v=1798682358
     Price: $22.99 USD
   - [Green Leaf Warbler](https://tailkindco.com/products/flapping-bird-cat-toy-usb-rechargeable-interactive-kitten-toy-with-chirping-sound?variant=69242248036501)
     Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/a8962917-d2f7-4a97-a6f5-da8ca9a37f2c.jpg?v=1798014215
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/a8962917-d2f7-4a97-a6f5-da8ca9a37f2c.jpg?v=1798683186
     Price: $16.99 USD
   - [Large-Billed Bird](https://tailkindco.com/products/flapping-bird-cat-toy-usb-rechargeable-interactive-kitten-toy-with-chirping-sound?variant=69242248069269)
     Availability: Available
@@ -2412,7 +2326,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/94a02757-c4c4-4369-a8e8-ae62ad2cc5a4.jpg?v=1798014215
     Price: $22.99 USD
 - [Potaroma 3-in-1 Hide-and-Seek Cat Toy](https://tailkindco.com/products/potaroma-3-in-1-hide-and-seek-cat-toy): Potaroma 3-in-1 Hide-and-Seek Cat ToyThree ways to play: fluttering butterfly, hidden moving feather and exposed feather with removable coverirregular motion encourages chasing and pouncingmultiple rotating modes and rechargeable battery.
-  Updated: 2026-12-24T01:24:44Z
+  Updated: 2026-12-24T13:24:50Z
   Vendor: tailkindco
   Product Type: Multifunctional Electric Toys
   Availability: Available
@@ -2430,14 +2344,14 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/Potaroma3-in-1Hide-and-SeekCatToy_BlueBohemian.jpg?v=1798014919
     Price: $31.23 USD
 - [Potaroma Cat Toy Rechargeable Flapping Bird Sandpiper](https://tailkindco.com/products/potaroma-cat-toys-rechargeable-flapping-bird-sandpiper): Potaroma Cat Toy Rechargeable Flapping Bird SandpiperTouch-activated flapping wingsrealistic sandpiper chirpingsoft plush exterior with catnip pouchUSB rechargeable mechanism is removable for cleaningthis toy flaps but does not fly.
-  Updated: 2026-12-24T01:24:45Z
+  Updated: 2026-12-31T07:29:39Z
   Vendor: tailkindco
   Product Type: Cat toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/PotaromaCatToysRechargeableFlappingBirdSandpiper.jpg?v=1798014931
-  Price: $17.98 USD
+  Price: $26.99 USD
 - [Potaroma Cat Toys Flopping Fish with Silvervine and Catnip](https://tailkindco.com/products/potaroma-cat-toys-flopping-fish-with-silvervine-and-catnip-red-koi): Potaroma Cat Toys Flopping Fish with Silvervine and CatnipTouch-responsive wiggling fish toy for interactive playrealistic fish design encourages chasing, biting and kickingincludes catnip and silvervine.
-  Updated: 2026-12-24T01:24:45Z
+  Updated: 2026-12-27T00:37:39Z
   Vendor: tailkindco
   Product Type: Cat toys
   Availability: Available
@@ -2467,7 +2381,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/PotaromaCatToysFloppingFishwithSilverVineandCatnip_Gemfish.jpg?v=1798014938
     Price: $19.99 USD
 - [Potaroma Cat Toys 3-in-1 Automatic Interactive Kitten Toy](https://tailkindco.com/products/potaroma-cat-toys-3-in-1-automatic-interactive-kitten-toy): Potaroma Cat Toys 3-in-1 Automatic Interactive Kitten ToyThree interactive features: unpredictable pop-up feather, fluttering butterfly and track ballsfive-minute play cycles and four-hour touch-activated standbypowered by four AA batteries (not included) or USB connectionreplacement feather and butterfly options sold separately.
-  Updated: 2026-12-24T01:24:45Z
+  Updated: 2026-12-24T13:24:51Z
   Vendor: tailkindco
   Product Type: Multifunctional Electric Toys
   Availability: Available
@@ -2497,21 +2411,21 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/Refills_Butterflyx2_Featherx1.jpg?v=1798014943
     Price: $12.99 USD
 - [Potaroma 3-Pack Catnip Crinkle Kicker Plush Toys](https://tailkindco.com/products/potaroma-3-pack-catnip-crinkle-kicker-plush-toys): Potaroma 3-Pack Catnip Crinkle Kicker Plush ToysThree colorful 7.8-inch plush kickers in green, yellow and violetsoft cotton filling, organic catnip and crinkle texturedesigned for cuddling, swatting, pouncing and supervised play.
-  Updated: 2026-12-24T01:24:46Z
+  Updated: 2026-12-27T00:37:40Z
   Vendor: tailkindco
   Product Type: Cat Pillow Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/Potaroma3-PackCatnipCrinkleKickerPlushToys.jpg?v=1798014948
   Price: $10.98 USD
 - [Potaroma Interactive Catnip Chew Toy with [6000mg A+ Organic Catnip], Soft Sisal Material Scratching and Kicker Cat Toys for Indoor Kittens, Drives Bored Cats Crazy with Fun](https://tailkindco.com/products/potaroma-interactive-catnip-chew-toy-with-6000mg-a-organic-catnip-soft-sisal-material-scratching-and-kicker-cat-toys-for-indoor-kittens-drives-bored-cats-crazy-with-fun): Potaroma Interactive Catnip Chew Toy with [6000mg A+ Organic Catnip], Soft Sisal Material Scratching and Kicker Cat Toys for Indoor Kittens, Drives Bored Cats Crazy with FunA large 13.4 x 3.7 inch cat kicker filled with 6000mg catnip plus silvervine and gall fruitwoven sisal texture, reinforced stitching and soft pillow shape for hugging, scratching and kicking.
-  Updated: 2026-12-24T01:24:46Z
+  Updated: 2026-12-27T00:37:39Z
   Vendor: tailkindco
   Product Type: Cat Pillow Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/1_a4b16fec-6648-4239-88e9-0211308f7617.jpg?v=1798014958
   Price: $12.99 USD
 - [Potaroma Catnip Silvervine Balls 4 Pcs](https://tailkindco.com/products/potaroma-4-pack-catnip-ball-toys-3-silvervine-catnip-toys-and-1-cat-sugar-for-cats-lick-edible-and-natural-catmint-chew-toys-rotatable-cat-treat-ball-toys-for-kitten-teeth-cleaning): Potaroma Catnip Silvervine Balls 4 PcsFour plant-based cat attractant balls: catnip, silvervine, silvervine fruit and cat energy ballrotating 360-degree design with adhesive backing for suitable surfacescats may respond differently, particularly kittens under three months.
-  Updated: 2026-12-24T01:24:46Z
+  Updated: 2026-12-27T00:37:40Z
   Vendor: tailkindco
   Product Type: Catnip Toys
   Availability: Available
@@ -2529,7 +2443,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/PotaromaCatnipSilvervineBalls4Pcs_Grey_Board.jpg?v=1798014966
     Price: $10.99 USD
 - [Potaroma Natural Silvervine Sticks Cat Toys, Catmint Silvervine Blend Sticks](https://tailkindco.com/products/potaroma-3-pack-natural-silvervine-sticks-cat-toys-catmint-silvervine-blend-sticks-catnip-chew-toys-for-kittens-teeth-cleaning-matatabi-dental-care-cat-treat-toys-edible-kitty-toys-for-cats-lick): Potaroma Natural Silvervine Sticks Cat Toys, Catmint Silvervine Blend SticksNatural silvervine sticks wrapped in raffia and sisal rope with silvervine gall fruitsupports chewing and playful explorationavailable in packs of three or six. Supervise your cat during use.
-  Updated: 2026-12-24T01:24:46Z
+  Updated: 2026-12-24T13:24:55Z
   Vendor: tailkindco
   Product Type: Natural Catnip Toys
   Availability: Available
@@ -2543,35 +2457,35 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/PotaromaNaturalSilvervineSticks_6Pcs.jpg?v=1798014971
     Price: $12.99 USD
 - [Potaroma Cat Toys Chirping Birds 2 Pcs: Sparrow & Northern Cardinal](https://tailkindco.com/products/potaroma-cat-toys-chirping-birds): Potaroma Cat Toys Chirping Birds 2 Pcs: Sparrow & Northern CardinalTwo 4-inch plush bird toys with natural featherslifelike chirps when played with and quiet when idlefresh catnip and silvervine pouch includedremove insulation tab before use.
-  Updated: 2026-12-24T01:24:47Z
+  Updated: 2026-12-24T13:24:54Z
   Vendor: tailkindco
   Product Type: Simulated Animal Cat Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/PotaromaCatToysChirpingBirds.jpg?v=1798014976
   Price: $15.99 USD
 - [Potaroma Hide and Seek Cat Toys, in-The-Cover Unpredicatable Moving Feather, Interactive Kitten Wand Toy](https://tailkindco.com/products/potaroma-hide-and-seek-cat-toys-in-the-cover-unpredicatable-moving-feather-interactive-kitten-wand-toy): Potaroma Hide and Seek Cat Toys, in-The-Cover Unpredicatable Moving Feather, Interactive Kitten Wand ToyUnpredictably moving feather beneath a floral covertouch-activated motion sensor and normal, active and interactive modesmouse-like squeaking soundsUSB rechargeable battery for indoor enrichment.
-  Updated: 2026-12-24T01:24:47Z
+  Updated: 2026-12-27T00:37:40Z
   Vendor: tailkindco
   Product Type: Multifunctional Electric Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/1_4ef9f985-4649-4cac-ac89-9ddf06a7af6b.jpg?v=1798014982
   Price: $29.98 USD
 - [Potaroma Cat Nail Clipper with Adjustable 3-Size Trimming Hole & Hidden Nail File | Safe Toenail Trimmer for Kittens & Indoor Cats | Anti-Splash Claw Cutter for Pet Grooming (Blue)](https://tailkindco.com/products/potaroma-cat-nail-clipper-with-adjustable-3-size-trimming-hole-hidden-nail-file-safe-toenail-trimmer-for-kittens-indoor-cats-anti-splash-claw-cutter-for-pet-grooming-blue): Potaroma Cat Nail Clipper with Adjustable 3-Size Trimming Hole & Hidden Nail File | Safe Toenail Trimmer for Kittens & Indoor Cats | Anti-Splash Claw Cutter for Pet Grooming (Blue)Three adjustable trimming hole sizes (1–3.5 mm) for controlled claw trimmingtransparent clipping guardslide-out nail filecurved nonslip handle. Trim only the tips, avoiding the quick.
-  Updated: 2026-12-24T01:24:47Z
+  Updated: 2026-12-24T13:24:54Z
   Vendor: tailkindco
   Product Type: Pet Daily Supplies
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/71EDzDiIwWL.jpg?v=1798014985
   Price: $9.99 USD
 - [Potaroma Cat Toys Cat Pillows, Set of 3 Soft and Durable Cat Crinkle Sound Catnip Toys](https://tailkindco.com/products/potaroma-cat-toys-cat-pillows-set-of-3-soft-and-durable-cat-crinkle-sound-catnip-toys): Potaroma Cat Toys Cat Pillows, Set of 3 Soft and Durable Cat Crinkle Sound Catnip ToysSet of three soft pastel cat pillows with cotton filling and organic catnipcrinkling paper creates playful soundsuited for kicking, snuggling, chewing and pouncing.
-  Updated: 2026-12-24T01:24:48Z
+  Updated: 2026-12-24T13:24:53Z
   Vendor: tailkindco
   Product Type: Cat Pillow Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/71p1_7XwL2L._AC_SL1500.jpg?v=1798014990
   Price: $11.99 USD
 - [Potaroma Dog Puzzle Toy 2 Levels, Slow Feeder](https://tailkindco.com/products/potaroma-dog-puzzle-toy-2-levels-slow-feeder-for-large-small-dogs-dog-food-treat-feeding-toys-for-iq-training-dog-entertainment-toys-4-2-inch-height): Potaroma Dog Puzzle Toy 2 Levels, Slow FeederTwo difficulty levels: nudge base compartment lids for treats, then press the top dispenser to release treats into the basetransparent food reservoir and slow-feeding designweighted base with four nonslip rubber padsfood-grade PP and no assembly required.
-  Updated: 2026-12-24T01:24:48Z
+  Updated: 2026-12-27T00:37:40Z
   Vendor: tailkindco
   Product Type: Dog Toys
   Availability: Available
@@ -2589,14 +2503,14 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/PotaromaDogSlowFeederPuzzleToy_red_blue.jpg?v=1798014996
     Price: $39.99 USD
 - [Potaroma Dog Ball Toys, Interactive Motion Activated 3 Mode Automatic Bouncing Ball Toys Durable E-TPU Material for Medium/Large Dogs, USB Rechargeable 3.2 Inches](https://tailkindco.com/products/potaroma-dog-ball-toys-interactive-motion-activated-3-mode-automatic-bouncing-ball-toys-durable-e-tpu-material-for-medium-large-dogs-usb-rechargeable-3-2-inches): Potaroma Dog Ball Toys, Interactive Motion Activated 3 Mode Automatic Bouncing Ball Toys Durable E-TPU Material for Medium/Large Dogs, USB Rechargeable 3.2 InchesMotion-activated 3.2-inch bouncing ball with durable textured E-TPUthree LED-indicated modes: red active bounce, green gentle bounce, and blue interactive modeUSB rechargeablesized for medium and large dogs around 35 lb and up. Supervise during use.
-  Updated: 2026-12-24T01:24:48Z
+  Updated: 2026-12-24T13:24:53Z
   Vendor: tailkindco
   Product Type: Dog Toys
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/711qDSswwjL.jpg?v=1798015001
   Price: $45.99 USD
 - [Reusable Self-Cleaning Pet Hair Remover](https://tailkindco.com/products/furfree-reusable-pet-hair-remover): Freshen up clothes and furniture in secondsRemove loose pet hair from dry fabric with a compact, reusable brush. The convenient self-cleaning mechanism keeps the brush ready for its next use, without disposable refills.Compact and easy to store: approximately 4.3 × 4.3 × 18.3 cm.Reusable plastic design with built-in cleaning mechanism.For dry clothing, sofas, bedding and other suitable fabrics.Choose a single brush or two in the same color.Test on an inconspicuous area of delicate fabric before use.
-  Updated: 2026-12-24T01:24:48Z
+  Updated: 2026-12-27T00:37:40Z
   Vendor: tailkindco
   Product Type: Pet Hair Removers
   Availability: Available
@@ -2634,7 +2548,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/furfree-white-clean.jpg?v=1798016644
     Price: $24.99 USD
 - [Automatic Rolling Cat Ball – Rechargeable with Faux Tail](https://tailkindco.com/products/automatic-rolling-cat-ball-faux-tail): Keep your cat moving and curiousBring playtime to life with a rechargeable rolling ball and a trailing faux tail that encourages chasing, pouncing and exploration.Three play modes: fast, slow and interactive, with colored indicators.Motion-activated play: enters standby after five minutes; touch to restart.Soft silicone ball with a clear plastic frame and trailing rope.Built-in 130 mAh rechargeable battery; USB-C charging cable included.Compact size: approximately 6 × 7 cm.Supervise your cat during play and remove damaged toys.
-  Updated: 2026-12-24T01:24:49Z
+  Updated: 2026-12-24T13:24:56Z
   Vendor: tailkindco
   Product Type: Cat Toys
   Availability: Available
@@ -2680,7 +2594,7 @@
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/automatic-rolling-cat-ball-faux-tail-3-pack-gray-green-red_6ab51d04-6ad0-47f1-94b8-e3f298c77f8e.jpg?v=1798016648
     Price: $59.99 USD
 - [3-in-1 Pet Steam Brush – Electric Spray Grooming & Hair Removal](https://tailkindco.com/products/3-in-1-pet-steam-brush): Brush, mist and massage in one stepA rechargeable grooming comb for cats and dogs that combines a light mist with soft silicone bristles to help lift loose fur and reduce static while brushing.Three-in-one design for brushing, detangling and gentle massage.Soft silicone bristles and a comfortable rotating handle.USB rechargeable cordless design.ABS construction; choose Milk Brown or Porcelain White.Use gently, avoid eyes and ears, and stop if your pet becomes uncomfortable. Do not use on irritated skin.
-  Updated: 2026-12-24T01:24:49Z
+  Updated: 2026-12-27T00:37:40Z
   Vendor: tailkindco
   Product Type: Pet Grooming
   Availability: Available
@@ -2701,6 +2615,431 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/f015378b-94d4-49af-9a65-16642d82bde6.jpg?v=1798016716
     Price: $28.99 USD
+- [Swivel Bin & Rake Dog Waste Scoop](https://tailkindco.com/products/arm-hammer-swivel-bin-rake-dog-waste-scoop): A long-handled dog waste cleanup set for yards and outdoor spaces. The rotating collection bin and separate rake help collect pet waste without bending down.Adjustable handle extends to 32 inches.Use on grass, gravel or paved surfaces.Swiveling bin for convenient disposal.Includes two waste bags.Size: 9 × 7 × 32 in when assembled.Color: Black.Manufacturer item: 71034.For pet waste cleanup only. Keep bags away from children and pets.
+  Updated: 2026-12-30T21:18:45Z
+  Vendor: Arm & Hammer
+  Product Type: Dog Waste Cleanup
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/71034_ah_swivel_bin_rake_assembled.jpg?v=1798077528
+  Price: $34.99 USD
+- [Fitwarm Rubber Duck Fleece Dog Pajamas – Yellow, Medium](https://tailkindco.com/products/fitwarm-rubber-duck-fleece-dog-pajamas-yellow-medium): A cozy yellow one-piece pajama for small dogs and cats, with a playful rubber-duck print and orange trim.Full-body coverage for lounging and bedtime.Soft velvet fabric: 95% polyester, 5% spandex.Stretchy fabric for comfortable movement.Color: Yellow. Size: Medium. Check the included size chart and measure your pet before ordering. Remove if the garment restricts movement.
+  Updated: 2026-12-27T00:37:41Z
+  Vendor: Fitwarm
+  Product Type: Pet Apparel
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/IMG_0240-1_9bc6874c-dbff-4ef4-be67-15e6ac932093.jpg?v=1798078124
+  Price: $19.99 USD
+- [Ruffwear Hydro Plane Floating Throw Toy – Purple Orchid, Medium](https://tailkindco.com/products/ruffwear-hydro-plane-floating-throw-toy-purple-orchid-medium): A soft, buoyant ring-shaped fetch toy for outdoor play, with a design that floats for retrieval in water and on snow.Lightweight foam construction.Oversized circular shape is easy for dogs to pick up.Designed for gentle fetch and interactive play.Size: Medium, 9 in (23 cm) diameter. Color: Purple Orchid.Use during supervised play; discard damaged toys or loose parts.
+  Updated: 2026-12-27T00:37:41Z
+  Vendor: Ruffwear
+  Product Type: Dog Fetch Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/CompressedPNG-60152_Hydro-Plane-Toy_Purple-Orchid_Top_STUDIO.png?v=1798078124
+  Price: $29.99 USD
+- [Ruffwear Palisades Sleep Poncho – Red Currant, Small](https://tailkindco.com/products/ruffwear-palisades-sleep-poncho-red-currant-small): A packable insulated wearable sleep layer for dogs on camping and overnight outings. Lightweight ripstop shell and synthetic insulation help keep your companion comfortable during rest.Insulated neck baffle helps reduce drafts.Adjustable, flexible leg loops help hold the garment in place.Designed to pack away between uses.Size: Small, 22–27 in girth. Color: Red Currant. Measure your dog and consult the manufacturer's size chart.Supervise use and remove if your dog becomes too warm or uncomfortable.
+  Updated: 2026-12-24T09:20:21Z
+  Vendor: Ruffwear
+  Product Type: Dog Outdoor Apparel
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/CompressedPNG-0525_Palisades-Poncho_Red-Currant_Main_STUDIO.png?v=1798078125
+  Price: $104.99 USD
+- [Chuckit! Indoor Soft Fetch Ball – Orange & Blue, One Size](https://tailkindco.com/products/chuckit-indoor-soft-fetch-ball-orange-blue): Keep indoor fetch fun on rainy days with a lightweight, soft-textured orange and blue ball designed for gentle bouncing. Its layered construction and chenille exterior make it suited to interactive play with small dogs and puppies.Approximately 4.7-inch ball diameterSoft chenille exterior and Bounceflex CoreOne size; orange and blueFor supervised play only. Select a suitable toy for your dog and remove it if damaged. Not a chew toy.
+  Updated: 2026-12-31T21:33:57Z
+  Vendor: Chuckit!
+  Product Type: Dog Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/B004T5X0N6_PT02.jpg?v=1798079802
+  Price: $20.99 USD
+- [Coolaroo Original Elevated Dog Bed – Large](https://tailkindco.com/products/coolaroo-original-elevated-dog-bed-large): A breathable raised dog bed for indoor or outdoor lounging, with a suspended fabric surface and a sturdy coated steel frame. The elevated design allows air to circulate beneath your pet.Large size: 51 × 31.5 × 7.6 inchesMaximum pet weight: 100 lbRequires assembly; tools includedRinse the fabric with water or wipe clean and air dryPlace on a level surface. Check the frame and fabric regularly, and do not allow your pet to chew the bed.
+  Updated: 2026-12-24T02:44:56Z
+  Vendor: Coolaroo
+  Product Type: Dog Beds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/436087-dogbed-og-lrg-grey-1.jpg?v=1798080281
+  - [Gray](https://tailkindco.com/products/coolaroo-original-elevated-dog-bed-large?variant=69259351720085)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/436087-dogbed-og-lrg-grey-1.jpg?v=1798080281
+    Price: $49.99 USD
+  - [Nutmeg](https://tailkindco.com/products/coolaroo-original-elevated-dog-bed-large?variant=69259351752853)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/458959-dogbed-og-lrg-nutmeg-1.jpg?v=1798080281
+    Price: $49.99 USD
+  - [Aquatic Blue](https://tailkindco.com/products/coolaroo-original-elevated-dog-bed-large?variant=69259351785621)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/459758-dogbed-og-lrg-aquaticblue-1.jpg?v=1798080281
+    Price: $49.99 USD
+- [Arm & Hammer Easy-Tear Dog Waste Bag Refills – 180 Count, Assorted Colors](https://tailkindco.com/products/arm-hammer-easy-tear-dog-waste-bags-180-count): Stay prepared for everyday dog walks with a 180-count refill pack of compact, perforated waste bags. The bags fit most standard roll dispensers and feature baking soda with a fresh scent.180 disposable bags in assorted colorsBag size: 9 × 14 inchesEasy-tear perforations for convenient cleanupKeep plastic bags away from children and pets to avoid suffocation hazards. Dispose of used bags responsibly.
+  Updated: 2026-12-24T02:44:58Z
+  Vendor: Arm & Hammer
+  Product Type: Dog Waste Bags
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/71039.ASSORTED_COLORS_180CT.jpg?v=1798080282
+  Price: $22.99 USD
+- [Earth Rated Unscented Dog Waste Bag Refills – 270 Count](https://tailkindco.com/products/earth-rated-unscented-dog-waste-bags-270-count): Keep your daily dog walks tidy with unscented Earth Rated waste bag refill rolls. The 270-bag pack offers a convenient supply for everyday cleanup at home, on walks, and while traveling.270 unscented bagsEach bag measures 9 × 13 inches15-micron bag thicknessMade with at least 65% post-consumer recycled plastic, according to the manufacturerCompatible with Earth Rated leash dispensers and most standard roll dispensersFor pet waste disposal only. Keep plastic bags away from children and pets. Dispenser not included.
+  Updated: 2026-12-27T00:37:42Z
+  Vendor: Earth Rated
+  Product Type: Dog Waste Bags
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ER_web_Refill_270-front-Unscent_900x1200_ceba8cda-ce05-440e-b0b2-4111800c088e-659127.png?v=1798082770
+  Price: $19.99 USD
+- [DogBuddy Portable Dog Pooper Scooper – Large, Kiwi](https://tailkindco.com/products/dogbuddy-portable-dog-pooper-scooper-large-kiwi): Make daily cleanup easier with the portable DogBuddy Large Pooper Scooper in Kiwi. Clip it to your dog's leash and carry waste bag rolls in its built-in compartment. The expandable back provides additional room for cleanup.Large size, Kiwi colorIntegrated bag compartmentLeash clip for portable useExpandable scoopCompatible with standard waste bag rollsFor animal waste cleanup only. Keep away from children when not in use. Clean after use.
+  Updated: 2026-12-27T00:37:42Z
+  Vendor: DogBuddy
+  Product Type: Dog Waste Scoops
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/01-Large-Kiwi_1200x_180b5035-b860-410c-859c-182d8088834c.jpg?v=1798089465
+  Price: $21.99 USD
+- [Portable Mesh Pet Gate – Black | Tailkindco](https://tailkindco.com/products/portable-mesh-pet-gate-black): Choose a small or large black mesh pet gate with six strong adhesive hooks for supervised indoor doorway use.
+  Updated: 2026-12-24T18:27:54Z
+  Vendor: tailkindco
+  Product Type: Pet Gates & Barriers
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/71Xqz2t2I9L._AC_SL1196.jpg?v=1798093120
+  - [Small – 43.3 × 28.35 in](https://tailkindco.com/products/portable-mesh-pet-gate-black?variant=69264351887509)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/20261224143001_2839_1.png?v=1798093997
+    Price: $29.99 USD
+  - [Large – 70.86 × 28.35 in](https://tailkindco.com/products/portable-mesh-pet-gate-black?variant=69264351953045)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/20261224142955_2838_1.png?v=1798093997
+    Price: $36.88 USD
+- [PET N PET Dog Waste Bags – Green, 1,080 Count](https://tailkindco.com/products/pet-n-pet-green-dog-waste-bags-1080-count): Stock up for daily dog walksKeep a supply of green waste bags on hand for walks, trips and backyard cleanup. Each pack includes 60 rolls with 1,080 bags in total.Color: GreenCount: 1,080 bags (60 rolls)Individual bag size: 9 × 13 inchesEasy-tear perforations and a roll format compatible with standard leash dispensersDispose of used bags in accordance with local waste rules. Keep plastic bags away from children and pets.
+  Updated: 2026-12-24T09:20:21Z
+  Vendor: PET N PET
+  Product Type: Dog Waste Bags
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/dog-poop-bags-1080-count-usda--biobased-41-1598954.jpg?v=1798093337
+  Price: $28.99 USD
+- [PetPivot AutoScooper 11 Waste Bags – 60 Count, 3 Rolls](https://tailkindco.com/products/petpivot-autoscooper-11-waste-bags-60-count): Refills for the AutoScooper 11 waste drawerKeep spare liners close by for litter changes. These drawstring bags are sized for the PetPivot AutoScooper 11 waste drawer.60 bags across 3 rollsEach bag measures 23.6 × 11.8 inchesDrawstring closure for removal and disposalCheck your model before ordering. Follow the drawer fitting instructions in your product guide. Bags only. Litter box sold separately. Keep unused bags away from children and pets.
+  Updated: 2026-12-27T00:37:42Z
+  Vendor: PetPivot
+  Product Type: Cat Litter Box Liners
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/GIVEAWAY_11.png?v=1798097088
+  Price: $29.99 USD
+- [Dancing Cactus – Interactive Dog Toy](https://tailkindco.com/products/dancing-cactus-interactive-dog-toy): Product InformationIncludes one dancing cactus and one user manual. Dimensions: 13.5 × 14.5 × 33.5 cm (5.3 × 5.7 × 13.2 in). Materials: TPR and plush with PP cotton filling.Shipping & DeliverySee shipping detailsReturnsRead our return policyMeet Your Dog’s Dancing PlaymateSet the cactus upright on a flat surface and give your dog room to watch. Start with a short session and let your dog approach at their own pace.What Makes It Wiggle?Sound or movement starts the dance. When the room settles down, the cactus pauses until the next cue.Play TogetherKeep the toy within your reach. Stop play if your dog tries to chew the pot or pull at the fabric. Put the cactus away between sessions.Frequently Asked QuestionsHow tall is the cactus?It stands 13.2 inches (33.5 cm) tall.Can I leave it with my dog?Always supervise play. Keep the electronic components out of your dog’s mouth and discontinue use if the casing or seams are damaged.How do I get started?Follow the included manual for power and setup instructions before the first play session.
+  Updated: 2026-12-24T21:00:04Z
+  Vendor: Tailkindco
+  Product Type: 
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/Dancing-Cactus.jpg?v=1798102787
+  Price: $22.90 USD
+- [Portable Eight-Claw Dog Pooper Scooper with Built-In Bag Dispenser](https://tailkindco.com/products/portable-eight-claw-dog-pooper-scooper): OverviewEasy waste pickup. The eight claws close around waste so you can scoop and bag it in one motion.Built-in bag dispenser. Keep a roll in the handle and pull out a fresh bag when you need it.Compact for walks. The tubular body and carry strap make it easy to take along on a neighborhood walk or a trip to the dog park.Wide opening. The claws spread out to reach around waste on grass and pavement.Product informationMaterial: PlasticColors: Blue, Blue Grey and OrangeSingle-color option: 1 scooper. For sets, see the selected photo.Refills only: The 5pcs Pickup Bags and Garbage Bag 8pcs options do not include a scooper.
+  Updated: 2026-12-27T00:37:42Z
+  Vendor: Tailkindco
+  Product Type: Dog Waste Scoopers
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/9a8a5f7a-cfb4-4e25-b397-9c0fa6acb9aa.jpg?v=1798103342
+  - [Blue](https://tailkindco.com/products/portable-eight-claw-dog-pooper-scooper?variant=69274488340629)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/9a8a5f7a-cfb4-4e25-b397-9c0fa6acb9aa.jpg?v=1798103342
+    Price: $18.76 USD
+  - [Blue Grey](https://tailkindco.com/products/portable-eight-claw-dog-pooper-scooper?variant=69274488373397)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/7c3bbbe6-c706-46a1-9e94-b3b16190b32a.jpg?v=1798103342
+    Price: $18.76 USD
+  - [Blue Grey Set](https://tailkindco.com/products/portable-eight-claw-dog-pooper-scooper?variant=69274488406165)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/64ea0211-ac27-424c-867c-05d7a72a4f2d.jpg?v=1798103342
+    Price: $23.45 USD
+  - [Orange](https://tailkindco.com/products/portable-eight-claw-dog-pooper-scooper?variant=69274488438933)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/19aeea03-0bb8-47f9-ac4b-9344cf1ec5b7.jpg?v=1798103342
+    Price: $18.76 USD
+  - [Orange Set](https://tailkindco.com/products/portable-eight-claw-dog-pooper-scooper?variant=69274488471701)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ae92064c-05dd-454b-a5dd-760098916664.jpg?v=1798103342
+    Price: $23.45 USD
+  - [5pcs Pickup Bags](https://tailkindco.com/products/portable-eight-claw-dog-pooper-scooper?variant=69274488504469)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/6e92681c-d655-4581-ad71-df65767873a9.jpg?v=1798103342
+    Price: $11.25 USD
+  - [Garbage Bag 8pcs](https://tailkindco.com/products/portable-eight-claw-dog-pooper-scooper?variant=69274488537237)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/b220f131-38e4-48fb-9606-3f81610f19a9_fine.jpg?v=1798103342
+    Price: $18.76 USD
+- [Pet Shower Hose w/ Spout](https://tailkindco.com/products/pet-shower-hose-with-spout): Turn a showerhead or sink faucet into a handheld pet rinse. Slip the flexible connector over the fixture and guide the spout where you need it, from muddy paws to the underside of your dog’s coat.Fits showerheads up to 4 inches (10.2 cm) wide.DescriptionSee in actionSlip-On Shower HoseFlexible connection with no permanent installation.Direct the water by hand to rinse your pet or wash down the shower after bath time.See In ActionWatch the Rinseroo demonstration on YouTube ↗Before You OrderMeasure across the widest part of your showerhead to check the fit.Shipping · Returns · Contact us
+  Updated: 2026-12-24T21:13:52Z
+  Vendor: Tailkindco
+  Product Type: Pet Bathing Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/1_7fab31d4-b647-47b1-b947-5a62e15f0df8.jpg?v=1798103615
+  Price: $25.95 USD
+- [Collapsible Spiral Cat Tunnel with Feather & Bell](https://tailkindco.com/products/potaroma-spiral-tunnel-cat-toy): Give curious cats a springy hideout for chasing, pouncing and exploring. This collapsible spiral tunnel combines mesh sides, a flexible spring frame, and dangling feather and bell toys for everyday interactive play.20 in (50.8 cm) unfolded length9.8 in (24.9 cm) diameterMesh and spring construction folds down for compact storageIncludes dangling feather, bells and catnip birdSupervise play and replace the toy if damaged.
+  Updated: 2026-12-30T15:54:23Z
+  Vendor: Tailkindco
+  Product Type: Cat Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/81KvKFPkivL._AC_SL1500.jpg?v=1798445367
+  Price: $12.98 USD
+- [Pet Ear Cleaning Cotton Swabs – 100 Count](https://tailkindco.com/products/pawfirst-ear-cleaning-swabs-100): Keep routine ear grooming simple with individually wrapped break-to-release cotton swabs for dogs and cats. Each box contains 100 swabs. The cleaning solution includes aloe vera, witch hazel and chamomile.100 individually wrapped single-use cotton swabsBreak-to-release liquid designDesigned for external ear cleaningFollow the product label. Use only on the outer ear; never insert deeply. Consult your veterinarian if discomfort or irritation persists.
+  Updated: 2026-12-31T14:46:33Z
+  Vendor: Tailkindco
+  Product Type: Pet Grooming
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/c4ba61be9860410bb5b6a66bbefed16d_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798445519
+  Price: $15.98 USD
+- [Rechargeable Remote-Control Pet Treat Feeder – 280 ml](https://tailkindco.com/products/potaroma-remote-treat-feeder): Make treat time an interactive training activity with a rechargeable dispenser and push-button remote. The adjustable dispensing mechanism accommodates many dry treats and kibble sizes, and the 280 ml container is suitable for short enrichment sessions.280 ml capacityRemote range up to 80 ft (24.4 m), depending on conditionsAdjustable dispensing amountUSB rechargeable; nine pre-set sounds and one recorded soundSupervise initial use and follow the manufacturer's instructions.
+  Updated: 2026-12-28T21:29:48Z
+  Vendor: Tailkindco
+  Product Type: Interactive Pet Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/1_cd4d9521-216b-4ddb-bc39-18513ad92793.jpg?v=1798445571
+  Price: $57.99 USD
+- [Pet Grooming Finger Wipes – 60 Count](https://tailkindco.com/products/potaroma-pet-grooming-finger-wipes): Soft, disposable finger-shaped wipes for convenient routine pet grooming at home or on the go. Choose the formula intended for your pet's ears, teeth or general grooming.60 pre-moistened wipes per containerFinger-fit design for controlled cleaningPortable, resealable containerAvailable in ear, teeth and general grooming versionsUse only as directed on the specific variant's packaging.
+  Updated: 2026-12-28T20:14:44Z
+  Vendor: Tailkindco
+  Product Type: Pet Grooming
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/367d8ec335fe406aad5495876ff60188_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798445576
+  - [Ear Finger Wipes](https://tailkindco.com/products/potaroma-pet-grooming-finger-wipes?variant=69337164316821)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/02d531386b0145cd82380dfdaff81518_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798445576
+    Price: $15.98 USD
+  - [Teeth Finger Wipes](https://tailkindco.com/products/potaroma-pet-grooming-finger-wipes?variant=69337164349589)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/367d8ec335fe406aad5495876ff60188_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798445576
+    Price: $15.98 USD
+  - [Pet General Finger Wipes](https://tailkindco.com/products/potaroma-pet-grooming-finger-wipes?variant=69337164382357)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/0f6d4400486e4daeb70f86d9ad836c3a_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798445572
+    Price: $15.98 USD
+- [Quick-Dry Absorbent Pet Feeding Mat – Dark Gray](https://tailkindco.com/products/quick-dry-absorbent-pet-feeding-mat): Keep the area around food and water bowls tidy with this quick-drying absorbent mat. The dark gray polyester surface and non-slip rubber backing help protect floors from everyday splashes.Absorbent polyester surfaceNon-slip rubber bottomThree sizes for different feeding stationsHand wash or wipe clean according to care instructions
+  Updated: 2026-12-28T20:12:59Z
+  Vendor: tailkindco
+  Product Type: Pet Feeding Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/e4962aeab94d4c0280dd252467cca6a3_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798445573
+  - [S (12 x 20 in)](https://tailkindco.com/products/quick-dry-absorbent-pet-feeding-mat?variant=69337164447893)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/9d2f920a482c4a379d469a616db3c709_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798445573
+    Price: $13.39 USD
+  - [M (16 x 23.6 in)](https://tailkindco.com/products/quick-dry-absorbent-pet-feeding-mat?variant=69337164480661)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/6ff7e72d271f43ecb8e9a7ecf3cc9c98_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798445573
+    Price: $13.39 USD
+  - [L (20 x 32 in)](https://tailkindco.com/products/quick-dry-absorbent-pet-feeding-mat?variant=69337164513429)
+    Availability: Available
+    Price: $13.39 USD
+- [Pet Eye Cleaning Wipes – 60 Count](https://tailkindco.com/products/pawfirst-pet-eye-cleaning-wipes): Make routine grooming around your pet’s eyes simple with soft, pre-moistened double-layer pads. This 60-count pack is designed for dogs and cats and uses a fragrance-free, alcohol-free formula containing vitamin B5.60 finger-fit cleaning padsDouble-layer soft pad constructionFor external grooming around the eyesFollow the label. Do not place wipes directly into the eyes; seek veterinary advice for ongoing irritation.
+  Updated: 2026-12-28T21:29:44Z
+  Vendor: Tailkindco
+  Product Type: Pet Grooming
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/164d18d4081c432caad5391ebd0bed82_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798446088
+  Price: $15.98 USD
+- [Portable Pop-Up Pet Playpen with Carrying Case – Gray](https://tailkindco.com/products/portable-pop-up-pet-playpen-gray): Create a portable, familiar space for supervised pet play and rest. This gray pop-up playpen has a removable zippered top, mesh panels and a carrying case for convenient storage and travel.Three size options (see measurements)Foldable pop-up designRemovable zippered top and carrying bagFor small dogs, cats or suitably sized rabbitsChoose the correct size and supervise your pet. This lightweight playpen is not intended as a permanent kennel.
+  Updated: 2026-12-28T21:34:11Z
+  Vendor: Tailkindco
+  Product Type: Pet Playpens
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/ffafd2904da4493f9477439de4cf0adb_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798446088
+  - [S (29 x 29 x 17 in)](https://tailkindco.com/products/portable-pop-up-pet-playpen-gray?variant=69337279430805)
+    Availability: Available
+    Price: $19.99 USD
+  - [M (36 x 36 x 23 in)](https://tailkindco.com/products/portable-pop-up-pet-playpen-gray?variant=69337279463573)
+    Availability: Available
+    Price: $19.99 USD
+  - [L (45 x 45 x 23 in)](https://tailkindco.com/products/portable-pop-up-pet-playpen-gray?variant=69337279496341)
+    Availability: Available
+    Price: $19.99 USD
+- [Kawiwi Coconut-Scented Pet Grooming Wipe Gloves – 32 Count](https://tailkindco.com/products/kawiwi-coconut-pet-grooming-wipe-gloves-32): Freshen up your pet between baths with coconut-scented, double-sided grooming wipe gloves. The no-rinse format fits over your hand for easy cleaning of paws and coat.32 disposable grooming glovesDouble-sided wiping surfaceCoconut scent and alcohol-free formulaSuitable for routine dog and cat groomingUse externally as directed on the label.
+  Updated: 2026-12-29T02:00:33Z
+  Vendor: Kawiwi
+  Product Type: Pet Grooming
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/45ddf4890681474ba077f31b215a7acb_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798446089
+  Price: $19.90 USD
+- [Cat Grooming Wrap – 2-Piece Set](https://tailkindco.com/products/potaroma-cat-grooming-wrap-two-pack): A two-piece fabric grooming-wrap set for short, supervised cat-care sessions. Flexible self-fastening material makes it easier to adjust the wrap around your pet for routine nail care.Two sizes included: 13.8 × 13.8 in and 21.7 × 21.7 inFlexible self-fastening fabricSpecified for cats and kittens up to 10 lbNever wrap tightly or obstruct breathing. Use briefly under direct  supervision; stop immediately if your cat becomes distressed.
+  Updated: 2026-12-30T15:54:24Z
+  Vendor: Tailkindco
+  Product Type: Cat Grooming
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/4eb80b7e90d94e3cb6844a9d85922bf3_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798446100
+  Price: $41.00 USD
+- [Holiday Plush Fox Catnip Toy – Red](https://tailkindco.com/products/kong-holiday-cat-luvs-fox-red): A festive red plush fox for cats that enjoy wrestling, pouncing and kicking. The elongated body combines crinkly textures with catnip to encourage interactive play.Soft textured plush with crinkle soundsFilled with North American catnipApprox. 8.75 × 3.5 × 3.5 inchesOne red fox toy per packSupervise play and remove the toy if damaged.
+  Updated: 2026-12-28T21:29:44Z
+  Vendor: Tailkindco
+  Product Type: Cat Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/H26C154_OFF_PK_1_large_3f1fc7ba-b813-42d5-80c9-a0bdfbc2a609.png?v=1798446437
+  Price: $14.69 USD
+- [Floating E-TPU Dog Fetch Balls – 3-Pack, 2.8 in](https://tailkindco.com/products/potaroma-floating-etpu-dog-fetch-balls-3-pack): Bring variety to fetch with three brightly colored, lightweight E-TPU balls. The textured surface is easy to grip, and the buoyant construction is suitable for supervised outdoor and water play.Three balls in one pack2.8-inch diameter eachFloats on water; easy to rinseDesigned for bouncing, fetching and interactive playChoose a toy appropriate for your dog's size. Supervise play and discard if damaged.
+  Updated: 2026-12-28T21:29:43Z
+  Vendor: Tailkindco
+  Product Type: Dog Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/Potaroma-3-pack-Dog-Ball-Toy-E-TPU-Bouncy-Floating-Fetch-Ball-for-Small-Large-Dogs-Indoor-Outdoor-2-8-inch-Diameter_a0babd10-f8e3-434a-bb73-520eee92eb53.0c00dfbdabdd8331a033240d9ff651.jpg?v=1798446441
+  Price: $23.77 USD
+- [Squeaky Dog Tennis Balls – Medium, 3-Pack](https://tailkindco.com/products/kong-squeakair-dog-tennis-balls-medium-3-pack): Three medium-size squeaky tennis balls designed for active games of fetch. The textured tennis-style covering and built-in squeaker add variety to play.Medium size, three balls per packYellow, with built-in squeakersNon-abrasive tennis-style feltFor supervised fetching and interactive playChoose the right size for your dog and discard any damaged toy.
+  Updated: 2026-12-28T20:27:56Z
+  Vendor: Tailkindco
+  Product Type: Dog Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/KONG_SqueakAir_Tennis_Ball_-_Medium_-_3_Pack__78211.1743051629.jpg?v=1798446473
+  Price: $15.99 USD
+- [Holiday Capybara Squeaky Plush Dog Toy – Medium](https://tailkindco.com/products/kong-holiday-comfort-wuzzeez-capybara-medium): A fuzzy holiday capybara for gentle play and cozy downtime. Its removable low-pitched squeaker allows you to switch between play and quieter cuddles.Medium brown plush with festive stylingRemovable low-pitched squeakerLined backing for added resilienceOne toy per packDesigned for gentle supervised play. Remove if damaged.
+  Updated: 2026-12-28T21:29:43Z
+  Vendor: Tailkindco
+  Product Type: Dog Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/H26D117_OFF_PK_1_1024x1024_4cc17345-9411-4e30-885f-892552d6eb61.png?v=1798446450
+  Price: $26.39 USD
+- [Plant-Based Puppy Chew Treats – Medium/Large, 5 Count](https://tailkindco.com/products/kong-enhanced-ziggies-puppy-chews-5-count): Five plant-based puppy chew treats with sea kelp and DHA, shaped for supervised chewing or use with appropriately sized puppy treat-dispensing toys.Medium/Large size5 chews per bagPuppy formulaFollow the feeding and age/weight guidance on the package. Supervise use, provide fresh water and do not use as a complete diet.
+  Updated: 2026-12-31T14:46:34Z
+  Vendor: Tailkindco
+  Product Type: Dog Treats
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/3000_7154364_07.jpg?v=1798446767
+  Price: $16.99 USD
+- [Dog Probiotic Powder Supplement – 30 Sachets](https://tailkindco.com/products/purina-pro-plan-fortiflora-dog-probiotic-30-sachets): This canine probiotic powder supplement is supplied in convenient single-serving sachets.Formulated for dogs only30 individually packaged sachets, 1 g eachContains the SF68 probiotic strainPowder format, intended to be added to foodFollow the label and consult your veterinarian before use, especially if your dog is unwell. Stop use and consult your veterinarian if the condition worsens or does not improve.
+  Updated: 2026-12-31T02:00:16Z
+  Vendor: Tailkindco
+  Product Type: Dog Supplements
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/image_processing20231122-1-ljpsmj.jpg?v=1798550717
+  Price: $34.88 USD
+- [Cat Probiotic Powder Supplement – 30 Sachets](https://tailkindco.com/products/purina-pro-plan-fortiflora-cat-probiotic-30-sachets): This feline probiotic powder supplement is packaged in single-serving sachets for convenient use with food.Formulated for cats only30 individual sachets, 1 g eachContains SF68 probiotic and taurinePowder formatFollow the product label and your veterinarian's guidance. Consult a veterinarian for persistent or worsening digestive symptoms.
+  Updated: 2026-12-28T21:29:39Z
+  Vendor: Tailkindco
+  Product Type: Cat Supplements
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/64893_MAIN._AC_SS1800_V1697726564.jpg?v=1798446673
+  Price: $43.29 USD
+- [Plant-Based Dog Chew Treats](https://tailkindco.com/products/kong-enhanced-ziggies-plant-based-dog-chews): Plant-based chew treats for dogs, with sea kelp and a textured shape for treat time or stuffing compatible treat-dispensing toys.Small: 12 countMedium/Large: 5 countChoose the size appropriate for your dog.Feed as an occasional treat in accordance with the package instructions. Supervise chewing and provide fresh drinking water. Not a complete diet.
+  Updated: 2026-12-31T14:46:35Z
+  Vendor: Tailkindco
+  Product Type: Dog Treats
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/79d9c64f-3cd9-49f9-885c-5ee3bb6ef0f7_large__00180.1798438795.jpg?v=1798446784
+  - [Small – 12 Count](https://tailkindco.com/products/kong-enhanced-ziggies-plant-based-dog-chews?variant=69337541935253)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/79d9c64f-3cd9-49f9-885c-5ee3bb6ef0f7_large__00180.1798438795.jpg?v=1798446784
+    Price: $16.99 USD
+  - [Medium/Large – 5 Count](https://tailkindco.com/products/kong-enhanced-ziggies-plant-based-dog-chews?variant=69337541968021)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/img-124203._AC_SL1200_QL100_V1.jpg?v=1798446686
+    Price: $16.99 USD
+- [Freeze-Dried Cat Grass & Chicken Treats](https://tailkindco.com/products/pawfirst-hairballgo-freeze-dried-cat-grass-chicken-treats): Crunchy freeze-dried cat treats made with chicken and plant fiber, including barley grass and bamboo cellulose. Serve as a small snack or crumble over regular food.Chicken and plant fiber recipeFreeze-dried crunchy bite-sized piecesGrain-free formulaIntended for cats over six months, subject to label instructionsSupplemental feeding only. Follow the manufacturer's feeding guidance; consult a veterinarian if your cat has ongoing digestive symptoms.
+  Updated: 2026-12-28T21:29:38Z
+  Vendor: Tailkindco
+  Product Type: Cat Treats
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/PawFirst-Freeze-Dried-Cat-Grass-Treats-Hairball-Control-Digestive-Health-Chicken-Natural-Barley-Grass-Plant-Fiber-Grain-Free-Chew-Toy-Dehydrated-Crun_e74aa372-41d8-4b78-a060-b2a8d983e.jpg?v=1798447161
+  Price: $14.44 USD
+- [Crest-Shaped Real Bacon Dog Treats – 6 oz](https://tailkindco.com/products/beggin-us-soccer-crest-shaped-bacon-dog-treats-6-oz): Soft bacon-flavored treats shaped like the U.S. Soccer crest. Made with real meat as the first ingredient and designed for rewarding  dogs.6 oz resealable pouchReal bacon flavor and crest-shaped piecesNo artificial flavors or FD&C colorsFeed as a treat, not a meal. Follow the package's feeding instructions and offer fresh water.
+  Updated: 2026-12-28T21:29:38Z
+  Vendor: Tailkindco
+  Product Type: Dog Treats
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/5381309.jpg?v=1798447164
+  Price: $8.19 USD
+- [Holiday Santa Penguin Squeaky Dog Toy – Small](https://tailkindco.com/products/kong-holiday-snuzzles-santa-penguin-small): A festive blue penguin in a Santa hat, with a dense, squishy body and full-body squeaker. The soft, velvety outside is designed for gentle play and downtime.Small size, one plush toyFull-body squeakerFlat, easy-to-grab shapeFor supervised light chewing, carrying and gentle tuggingNot designed for aggressive chewing. Supervise use and remove if damaged.
+  Updated: 2026-12-28T21:29:28Z
+  Vendor: Tailkindco
+  Product Type: Dog Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/1378b412-231a-4d31-bb6c-b82864661d05_large__06469.1798439206.jpg?v=1798447168
+  Price: $21.19 USD
+- [Smart Litter Box Monitor System](https://tailkindco.com/products/purina-petivity-smart-litter-box-monitor-system): A smart monitoring platform that fits underneath a compatible existing litter box and tracks weight and litter box activity through the Petivity app.Tracks weight and urination or defecation eventsApp charts and changes in activitySupports up to five cats, with training for individual profilesFits most standard rectangular litter boxes up to 21 × 16 inchesConnects via Wi-Fi; app setup requiredMonitor only; litter box sold separately. Not compatible with self-cleaning or triangular litter boxes. It is not a diagnostic device and does not replace veterinary care.
+  Updated: 2026-12-28T21:29:28Z
+  Vendor: Tailkindco
+  Product Type: Cat Litter Box Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/SLM_model_3d-desktop.jpg?v=1798447172
+  Price: $171.99 USD
+- [Immune Support Lickable Cat Treats – Chicken & Tuna (8 Tubes)](https://tailkindco.com/products/purina-one-immune-support-purees-chicken-tuna-8-tubes): A two-sleeve variety set of immune support purées featuring chicken and tuna flavors. These smooth, lickable cat treats are made for serving directly from the tube, on a dish, or as a food topper.Chicken and tuna flavorsTwo 4-count sleeves, 8 tubes totalContains vitamin E and omega-3 fatty acidsServe as a treat according to the package directions
+  Updated: 2026-12-28T21:29:27Z
+  Vendor: Tailkindco
+  Product Type: Cat Treats
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/GUEST_e164c4aa-dd25-4961-a263-7eced59fe119.jpg?v=1798448208
+  Price: $12.07 USD
+- [3-Piece Cat Play Bundle – Teaser Wand, Kicker Toy & Catnip Spray](https://tailkindco.com/products/kong-cat-pounce-play-bundle): Keep playtime varied with this three-piece cat play bundle. This three-piece set combines a springy teaser wand, textured kicker toy and catnip spray.Curled teaser wand for interactive chase and pounce playPlush kicker toy for kicking, batting and cuddlingCatnip spray pump bottle for refreshing cat toysSupervise play and remove damaged toys; follow the directions on the spray label.
+  Updated: 2026-12-30T15:54:25Z
+  Vendor: Tailkindco
+  Product Type: Cat Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/3093396-center-3.jpg?v=1798449134
+  Price: $40.69 USD
+- [Durable Rubber Treat-Dispensing Dog Ball – Black, Large (3.5 in)](https://tailkindco.com/products/kong-extreme-stuff-a-ball-black-large): A textured black natural rubber treat-dispensing ball for dogs that enjoy active play. Add suitable treats or kibble into the grooves for an engaging foraging challenge.Large: 3.5 inches in diameterBlack natural rubberFor supervised chewing, fetching and treat dispensingTreats sold separately. Choose an appropriate size and remove the toy if damaged.
+  Updated: 2026-12-28T21:29:27Z
+  Vendor: Tailkindco
+  Product Type: Dog Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/035585357379.jpg?v=1798449402
+  Price: $16.99 USD
+- [Cat Grass Crunchy Salmon Biscuits – 130 g (4.6 oz)](https://tailkindco.com/products/pawfirst-cat-grass-crunchy-salmon-biscuits-130g): Give your cat a crunchy snack with fish-shaped cat grass biscuits. The baked treats combine salmon flavor, chicken ingredients and plant-based cat grass fiber.130 g (4.6 oz) jarFish-shaped, baked crunchy biscuitsSalmon flavor with chicken ingredients and cat grassFor cats over 3 months old; offer as a treat according to the package directions
+  Updated: 2026-12-28T21:29:27Z
+  Vendor: Tailkindco
+  Product Type: Cat Treats
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/Cat-Grass-Treats-Cats-Salmon-Flavor-Crunchy-Biscuits-Chicken-Natural-Cat-Snack-Cat-Grass-Fiber-Baked-Cat-Treats-Daily-Reward-4-6-oz_cb9c9f61-dfaa-40fb-807c-abc5d85f2fac.d8ac8511a6403c.jpg?v=1798449586
+  Price: $16.98 USD
+- [Outdoor Cat Shelter for Stray Cats | Tailkindco](https://tailkindco.com/products/foldable-outdoor-cat-house): Give stray and community cats a sheltered resting spot on cold, rainy days. Raised stand, weather-resistant fabric and reflective thermal lining.
+  Updated: 2026-12-31T20:35:45Z
+  Vendor: Tailkindco
+  Product Type: Outdoor Cat Houses
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/2b4b98d5-a80e-45da-8748-a17cf693e7b9.png?v=1798522328
+  - [Dark Green / M](https://tailkindco.com/products/foldable-outdoor-cat-house?variant=69368641355925)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/2b4b98d5-a80e-45da-8748-a17cf693e7b9.png?v=1798522328
+    Price: $35.99 USD
+  - [Dark Green / L](https://tailkindco.com/products/foldable-outdoor-cat-house?variant=69368804016277)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/2b4b98d5-a80e-45da-8748-a17cf693e7b9.png?v=1798522328
+    Price: $39.88 USD
+  - [Black / M](https://tailkindco.com/products/foldable-outdoor-cat-house?variant=69368641454229)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/07570ccb-fdb9-446d-a05e-ff46a4850540.jpg?v=1798522328
+    Price: $35.99 USD
+  - [Black / L](https://tailkindco.com/products/foldable-outdoor-cat-house?variant=69368804212885)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/07570ccb-fdb9-446d-a05e-ff46a4850540.jpg?v=1798522328
+    Price: $39.88 USD
+  - [Dark Gray / M](https://tailkindco.com/products/foldable-outdoor-cat-house?variant=69368641552533)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/a276d24d-3c43-4882-a745-3e33ef39ec3a.jpg?v=1798522329
+    Price: $35.99 USD
+  - [Dark Gray / L](https://tailkindco.com/products/foldable-outdoor-cat-house?variant=69368804409493)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/a276d24d-3c43-4882-a745-3e33ef39ec3a.jpg?v=1798522329
+    Price: $39.88 USD
+- [XXL Foldable Stainless Steel Cat Litter Box](https://tailkindco.com/products/xxl-foldable-stainless-steel-cat-litter-box): A stainless steel litter box with a foldable flip-top lid, high-sided splash guard and removable scoop. Switch between enclosed and open-top configurations for convenient daily cleaning.
+  Updated: 2026-12-31T02:26:01Z
+  Vendor: Tailkindco
+  Product Type: Cat Litter Boxes
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/93b175d8c4c34331ab01a349a9b17f9d_tplv-fhlh96nyum-resize-webp_800_800.webp?v=1798613356
+  Price: $68.89 USD
+- [3-Tier Plush Cat Window Perch with Suction Cups](https://tailkindco.com/products/suction-cup-plush-cat-window-perch): A cozy window perch with a plush, removable seat pad and suction-cup mounting. Offers an elevated resting and viewing area for indoor cats. Follow installation instructions and confirm the mounting surface is secure.
+  Updated: 2026-12-30T06:51:50Z
+  Vendor: Tailkindco
+  Product Type: Cat Beds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/9d3f1dbb018e4496882e86130b05eba9_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798613353
+  - [White](https://tailkindco.com/products/suction-cup-plush-cat-window-perch?variant=69403539800213)
+    Availability: Available
+    Price: $35.99 USD
+  - [Gray](https://tailkindco.com/products/suction-cup-plush-cat-window-perch?variant=69403539832981)
+    Availability: Available
+    Price: $35.99 USD
+- [Clamp-On Cat Window Hammock with Washable Mat](https://tailkindco.com/products/clamp-on-cat-window-hammock): A no-drill window hammock with a wood and metal frame and soft removable washable mat. Provides a comfortable resting spot for indoor cats. Check window compatibility before mounting.
+  Updated: 2026-12-31T14:26:03Z
+  Vendor: Tailkindco
+  Product Type: Cat Beds
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/9fb4eb25176349ba85d0545837c6d411_tplv-fhlh96nyum-crop-webp_800_800.webp?v=1798613354
+  Price: $26.26 USD
+- [3-in-1 Interactive Laser Tumbler Cat Toy | Tailkindco](https://tailkindco.com/products/3-in-1-interactive-laser-tumbler-cat-toy): Bring new ways to play to your indoor cat with a rechargeable laser toy, self-righting wobble base and fluttering teaser wand.
+  Updated: 2026-12-31T01:19:00Z
+  Vendor: tailkindco
+  Product Type: Cat Toys
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0811/5381/8773/files/381C9F76-3376-480D-94FC-70BB8CEF91CC.png?v=1798636888
+  Price: $39.99 USD
+[List Continued](https://tailkindco.com/a/llms-agent/llms.txt?shop=1jvr86-n2.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTcwMjM0ODgyNDcyNSwibGFzdF92YWx1ZSI6IjE1NzAyMzQ4ODI0NzI1In0%3D)
 
 ## Collections
 
@@ -2708,54 +3047,54 @@
   Updated: 2026-12-16T22:48:48Z
   Total Products: 1
 - [Best Sellers](https://tailkindco.com/collections/best-sellers): Discover Tailkindco Best Sellers, including customer-favorite walking gear, travel accessories, feeding essentials and interactive toys for dogs.
-  Updated: 2026-12-18T12:20:18Z
+  Updated: 2026-12-30T12:19:49Z
   Total Products: 7
 - [Play & Enrichment](https://tailkindco.com/collections/play-enrichment)
-  Updated: 2026-12-18T07:12:46Z
-  Total Products: 9
+  Updated: 2026-12-31T16:53:08Z
+  Total Products: 62
 - [Walk & Explore](https://tailkindco.com/collections/walk-explore)
-  Updated: 2026-12-18T12:20:18Z
-  Total Products: 4
+  Updated: 2026-12-31T09:40:25Z
+  Total Products: 16
 - [Food & Water](https://tailkindco.com/collections/food-water)
-  Updated: 2026-12-20T12:16:29Z
-  Total Products: 3
+  Updated: 2026-12-31T16:42:58Z
+  Total Products: 16
 - [Rest & Recharge](https://tailkindco.com/collections/rest-recharge)
-  Updated: 2026-12-16T22:48:48Z
-  Total Products: 4
+  Updated: 2026-12-31T09:40:28Z
+  Total Products: 10
 - [Cat Toys](https://tailkindco.com/collections/cat-toys)
-  Updated: 2026-12-18T07:12:46Z
-  Total Products: 6
+  Updated: 2026-12-31T16:47:45Z
+  Total Products: 33
 - [Dog Toys](https://tailkindco.com/collections/dog-toys)
-  Updated: 2026-12-16T22:48:49Z
-  Total Products: 3
+  Updated: 2026-12-31T16:53:08Z
+  Total Products: 28
 - [Shop Cats](https://tailkindco.com/collections/shop-cats)
-  Updated: 2026-12-23T12:20:02Z
-  Total Products: 22
+  Updated: 2026-12-31T16:47:45Z
+  Total Products: 96
 - [Shop Dogs](https://tailkindco.com/collections/shop-dogs)
-  Updated: 2026-12-23T12:20:02Z
-  Total Products: 20
+  Updated: 2026-12-31T16:53:08Z
+  Total Products: 101
 - [Groom & Care](https://tailkindco.com/collections/groom-care): Everyday grooming, litter care and oral care essentials for cats and dogs.
-  Updated: 2026-12-23T02:40:54Z
-  Total Products: 8
+  Updated: 2026-12-31T15:54:16Z
+  Total Products: 40
 - [Celebrate & Dress Up](https://tailkindco.com/collections/celebrate-dress-up): Playful accessories and costumes for supervised celebrations and special occasions.
-  Updated: 2026-12-23T12:20:02Z
-  Total Products: 4
+  Updated: 2026-12-31T09:40:32Z
+  Total Products: 9
 
 ## Store Pages
 
 - [Contact](https://tailkindco.com/pages/contact)
   Updated: 2026-10-16T11:33:12Z
 - [Your Privacy Choices](https://tailkindco.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
-  Updated: 2026-10-16T11:33:14Z
+  Updated: 2026-12-24T01:32:16Z
 
 ## Policies
 
 - [Privacy Policy](https://tailkindco.com/policies/privacy-policy)
-  Updated: 2026-12-15T21:19:14Z
+  Updated: 2026-12-24T01:32:17Z
 - [Shipping Policy](https://tailkindco.com/policies/shipping-policy)
-  Updated: 2026-11-24T10:20:10Z
+  Updated: 2026-12-24T01:42:51Z
 - [Refund Policy](https://tailkindco.com/policies/refund-policy)
-  Updated: 2026-12-14T03:58:10Z
+  Updated: 2026-12-24T09:23:50Z
 - [Terms of Service](https://tailkindco.com/policies/terms-of-service)
   Updated: 2026-11-23T14:32:28Z
 - [Contact Information](https://tailkindco.com/policies/contact-information)
