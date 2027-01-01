@@ -10,28 +10,21 @@
 - Contact Email: info@wheelwiz.ca
 - Contact Phone: 866-935-9493
 - Address: 2113A St-Regis, Dollard-des-Ormeaux, QC H9B 2M9
-- Updated At: 2026-12-25T01:11:26.681Z
+- Updated At: 2027-01-01T01:29:28.338Z
 
 Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packages, based in Dollard-des-Ormeaux, Quebec, shipping across Canada. The catalog covers about 70,000 products from major wheel and tire brands, searchable by vehicle, by size and by brand. Prices are in Canadian dollars. The site is available in English and French.
 
 ## Products
 
 - [Fast Wheels Innovation Gloss Black 18x8 +42 5x112mm 66.5mm](https://wheelwiz.ca/products/f219-1880-44bn-42r665): Buy Fast Wheels Innovation 18x8.0 5x112mm +42 66.5mm BLK (SKU: F219-1880-44BN+42R665) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-17T02:33:50Z
+  Updated: 2026-12-30T18:34:05Z
   Vendor: Fast Wheels
   Product Type: Wheels
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/F219-INNOVATION-BLACK_72ce6ce5-0d71-4d0b-baf1-0e7aebc7969b.jpg?v=1771875512
   Price: $234.49 CAD
-- [DAI TARGET Gloss Black 15x6.5 +38 4x100mm 54.1mm](https://wheelwiz.ca/products/dw3415002): Buy DAI TARGET Gloss Black 15x6.5 38 4x100mm 54.1mm Conical (SKU: DW3415002) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-22T18:34:18Z
-  Vendor: DAI
-  Product Type: Wheels
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/657172-21030-thickbox.png?v=1752120606
-  Price: $144.80 CAD
 - [DAI TARGET Silver 15x6.5 +38 4x100mm 54.1mm](https://wheelwiz.ca/products/dw3415004): Buy DAI TARGET Silver 15x6.5 38 4x100mm 54.1mm Conical (SKU: DW3415004) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-21T02:32:51Z
+  Updated: 2026-12-31T19:01:35Z
   Vendor: DAI
   Product Type: Wheels
   Availability: Available
@@ -206,7 +199,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/3497647-21449-thickbox.png?v=1752120610
   Price: $0.00 CAD
 - [DAI BARRETT Gloss Black 18x9 +20 6x135mm 87.1mm](https://wheelwiz.ca/products/dw9818002): Buy DAI BARRETT Gloss Black 18x9 20 6x135mm 87.1mm Conical (SKU: DW9818002) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-17T18:33:01Z
+  Updated: 2026-12-30T18:32:55Z
   Vendor: DAI
   Product Type: Wheels
   Availability: Available
@@ -241,7 +234,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/3497654-21444-thickbox.png?v=1752120613
   Price: $0.00 CAD
 - [ART Replica REPLICA 105 Gloss Black 18x7.5 +31 5x110mm 65.1mm](https://wheelwiz.ca/products/r10518001): Buy ART REPLICA 105 Gloss Black 18x7.5 31 5x110mm 65.1mm Conical (SKU: R10518001) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-09T07:50:42Z
+  Updated: 2026-12-30T14:33:50Z
   Vendor: ART Replica
   Product Type: Wheels
   Availability: Available
@@ -255,14 +248,21 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/947446-31226-thickbox.png?v=1757708645
   Price: $164.98 CAD
 - [ART Replica REPLICA 28 Gunmetal  17x7.5 +35 5x114.3mm 60.1mm](https://wheelwiz.ca/products/r281771593560): Buy ART Replica 28 Gunmetal  17x7.5 35 5x114.3mm 60.1mm Flat OE (SKU: R281771593560) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-17T02:32:40Z
+  Updated: 2026-12-31T02:32:56Z
   Vendor: ART Replica
   Product Type: Wheels
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/482504-31220-thickbox.png?v=1757708645
   Price: $164.98 CAD
+- [ART Replica REPLICA 29 Hyper Black 20x9 +34 5x127mm 71.5mm](https://wheelwiz.ca/products/r2920001): Buy ART Replica 29 Hyper Black 20x9 34 5x127mm 71.5mm Conical (SKU: R2920001) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T18:33:16Z
+  Vendor: ART Replica
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/2927319-23928-thickbox.png?v=1752120641
+  Price: $0.00 CAD
 - [ART Replica REPLICA 29 Satin Black 20x9 +34 5x127mm 71.5mm](https://wheelwiz.ca/products/r2920002): Buy ART Replica 29 Satin Black 20x9 34 5x127mm 71.5mm Conical (SKU: R2920002) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-19T18:32:47Z
+  Updated: 2026-12-29T18:32:55Z
   Vendor: ART Replica
   Product Type: Wheels
   Availability: Available
@@ -304,7 +304,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/919220-19555-thickbox.png?v=1714096389
   Price: $0.00 CAD
 - [ART Replica REPLICA 48 Gloss Black 17x7.5 +35 5x127mm 71.5mm](https://wheelwiz.ca/products/r4817006): Buy ART Replica 48 Gloss Black 17x7.5 35 5x127mm 71.5mm Conical (SKU: R4817006) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-14T23:29:26Z
+  Updated: 2026-12-29T02:33:01Z
   Vendor: ART Replica
   Product Type: Wheels
   Availability: Available
@@ -353,7 +353,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/2883487-31238-thickbox.png?v=1757708645
   Price: $164.98 CAD
 - [ART Replica REPLICA 75 Dark Gunmetal 18x8 +45 5x112mm 57.1mm](https://wheelwiz.ca/products/r7518001): Buy ART Replica 75 Dark Gunmetal 18x8 45 5x112mm 57.1mm Radius R13 (SKU: R7518001) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-15T00:34:13Z
+  Updated: 2026-12-31T18:33:07Z
   Vendor: ART Replica
   Product Type: Wheels
   Availability: Available
@@ -395,7 +395,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/657666-15025-thickbox.png?v=1752120666
   Price: $249.17 CAD
 - [Ruffino BOSS Gloss Black 19x8.5 +40 5x114.3mm 73.1mm](https://wheelwiz.ca/products/ruf2119001): Buy Ruffino Boss Gloss Black 19x8.5 40 5x114.3mm 73.1mm Conical (SKU: RUF2119001) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-16T18:32:39Z
+  Updated: 2026-12-31T18:33:09Z
   Vendor: Ruffino
   Product Type: Wheels
   Availability: Available
@@ -416,7 +416,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/1439562-9279-thickbox.png?v=1752120665
   Price: $331.49 CAD
 - [Ruffino TEKNIK Graphite 19x8.5 +45 5x112mm 66.6mm](https://wheelwiz.ca/products/ruf3519001): Buy Ruffino Teknik Graphite 19x8.5 45 5x112mm 66.6mm Conical (SKU: RUF3519001) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-14T10:15:53Z
+  Updated: 2026-12-31T18:33:16Z
   Vendor: Ruffino
   Product Type: Wheels
   Availability: Available
@@ -444,14 +444,14 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION134MB1_63ccb6ba-a2e6-4352-95f8-8cf88f312730.png?v=1718289898
   Price: $370.44 CAD
 - [ION 134 Matte black 20x9 +18 6x135mm 87mm](https://wheelwiz.ca/products/134-2936mb18): Buy ION 134 Matte Black/black Beadlock 20x9 6x135mm 87.0mm (SKU: 134-2936MB18) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-09T07:50:50Z
+  Updated: 2026-12-31T11:16:27Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION134MB1_434544fb-0546-450a-8969-8428bfbdda5b.png?v=1718289899
   Price: $328.45 CAD
 - [ION 134 Matte gunmetal 20x9 0 6x135mm 87mm](https://wheelwiz.ca/products/134-2936mg): Buy ION 134 Matte Gunmetal/black Beadlock 20x9 6x135mm 87.0mm (SKU: 134-2936MG) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-09T07:50:50Z
+  Updated: 2026-12-31T11:16:25Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -465,14 +465,14 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION134MG1_f0e3b164-37c8-4eb5-be71-6c36f0e328f4.png?v=1718289897
   Price: $361.40 CAD
 - [ION 134 Matte gunmetal 20x9 +18 5x150mm 110mm](https://wheelwiz.ca/products/134-2950mg18): Buy ION 134 Matte Gunmetal/black Beadlock 20x9 5x150mm 110.0mm (SKU: 134-2950MG18) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-09T07:50:51Z
+  Updated: 2026-12-31T11:16:26Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION134MG1_6915d2bd-79b6-4fe0-8428-bcf57f65e741.png?v=1794053750
   Price: $333.45 CAD
 - [ION 134 Matte black 20x9 0 8x170mm 130.8mm](https://wheelwiz.ca/products/134-2970mb): Buy ION 134 Matte Black/black Beadlock 20x9 8x170mm 130.8mm (SKU: 134-2970MB) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-09T07:50:52Z
+  Updated: 2026-12-31T11:16:25Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -493,7 +493,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION134MG1_50a169f5-2e27-4aef-a36d-e4a32e335645.png?v=1718289899
   Price: $212.32 CAD
 - [ION 134 Matte gunmetal 17x8.5 +6 5x127mm 83.82mm](https://wheelwiz.ca/products/134-7873mg): Buy ION 134 Matte Gunmetal/black Beadlock 17x8.5 5x127mm 83.8mm (SKU: 134-7873MG) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-09T07:50:53Z
+  Updated: 2026-12-31T11:16:26Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -507,7 +507,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION134MG1_b2762dba-ec01-42d4-bd01-21e72555a8e9.png?v=1794053747
   Price: $212.57 CAD
 - [ION 134 Matte gunmetal 17x8.5 -6 6x139.7mm 106mm](https://wheelwiz.ca/products/134-7883mg6): Buy ION 134 Matte Gunmetal/black Beadlock 17x8.5 6x139.7mm 106.0mm (SKU: 134-7883MG6) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-09T07:50:54Z
+  Updated: 2026-12-31T11:16:26Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -528,7 +528,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION134MG1_fd5b2ad8-7b08-4938-a085-95f0a93f4ad6.png?v=1718289897
   Price: $229.25 CAD
 - [ION 134 Matte gunmetal 18x9 +18 8x165.1mm 130.8mm](https://wheelwiz.ca/products/134-8981mg18): Buy ION 134 Matte Gunmetal/black Beadlock 18x9 8x165.1mm 130.8mm (SKU: 134-8981MG18) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-09T07:50:55Z
+  Updated: 2026-12-31T11:16:25Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -542,7 +542,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION134MG1_9b99e211-2c04-4003-99ba-bab501a98d99.png?v=1718289900
   Price: $250.09 CAD
 - [ION 134 Matte gunmetal 18x9 +18 5x139.7mm 108mm](https://wheelwiz.ca/products/134-8985mg18): Buy ION 134 Matte Gunmetal/black Beadlock 18x9 5x139.7mm 108.0mm (SKU: 134-8985MG18) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-09T07:50:56Z
+  Updated: 2026-12-31T11:16:25Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -659,13 +659,13 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Availability: Available
   Price: $365.00 CAD
 - [ION 167 Polished 16x6 +102 8x165.1mm 130.18mm](https://wheelwiz.ca/products/167-6681fp): Buy ION 167 Polished 16x6 8x165.1mm 130.2mm (SKU: 167-6681FP) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-24T02:35:45Z
+  Updated: 2026-12-29T10:35:55Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
   Price: $365.00 CAD
 - [ION 167 Polished 16x6 -125 8x165.1mm 130.18mm](https://wheelwiz.ca/products/167-6681rp): Buy ION 167 Polished 16x6 8x165.1mm 130.2mm (SKU: 167-6681RP) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-24T02:35:45Z
+  Updated: 2026-12-29T10:35:55Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -832,7 +832,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION171MB1_cf4b3210-cf0b-4f28-96c8-a3f825537412.png?v=1794053779
   Price: $230.00 CAD
 - [ION 171 Polished 16x8 -5 8x165.1mm 130.8mm](https://wheelwiz.ca/products/171-6881p): Buy ION 171 Polished 16x8 8x165.1mm 130.8mm (SKU: 171-6881P) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-23T02:36:16Z
+  Updated: 2026-12-30T02:35:56Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -846,7 +846,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION171MB1_e9751560-0b6a-4389-8e13-819d458e7386.png?v=1794053776
   Price: $230.00 CAD
 - [ION 171 Polished 16x8 -5 6x139.7mm 106mm](https://wheelwiz.ca/products/171-6883p): Buy ION 171 Polished 16x8 6x139.7mm 108.0mm (SKU: 171-6883P) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-23T02:36:20Z
+  Updated: 2026-12-30T03:06:27Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -859,13 +859,6 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION171P1_d815191c-5e63-42b6-92e3-7d0f71a2667b.png?v=1794053776
   Price: $250.00 CAD
-- [ION 171 Gloss black machined 17x9 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/171-7965b): Buy ION 171 Black/machined Lip 17x9 5x114.3mm 83.8mm (SKU: 171-7965B) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-09T07:51:13Z
-  Vendor: ION
-  Product Type: Wheels
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION171B1_44207647-7367-4fbf-86ee-7bb8c8677c8c.png?v=1794053778
-  Price: $260.00 CAD
 - [ION 171 Polished 17x9 0 6x135mm 87mm](https://wheelwiz.ca/products/171-7936p): Buy ION 171 Polished 17x9 6x135mm 87.0mm (SKU: 171-7936P) wheels online, shipped straight to your door anywhere in Canada.
   Updated: 2026-12-09T07:51:14Z
   Vendor: ION
@@ -901,15 +894,8 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION171P1_36014628-aada-4443-b8ca-d2cbb26a6c6f.png?v=1794053779
   Price: $280.00 CAD
-- [ION 171 Gloss black machined 17x9 0 5x127mm 83.82mm](https://wheelwiz.ca/products/171-7973b): Buy ION 171 Black/machined Lip 17x9 5x127mm 83.8mm (SKU: 171-7973B) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-09T07:51:16Z
-  Vendor: ION
-  Product Type: Wheels
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION171B1_e7448026-e164-4ae8-a460-76cb5aa13968.png?v=1794053777
-  Price: $216.74 CAD
 - [ION 171 Matte black 17x9 0 5x127mm 83.82mm](https://wheelwiz.ca/products/171-7973mb): Buy ION 171 Matte Black 17x9 5x127mm 83.8mm (SKU: 171-7973MB) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-17T02:36:10Z
+  Updated: 2026-12-29T03:00:29Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -923,7 +909,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION171MB1_df37ba34-0e71-499b-bc24-297a8d9193f7.png?v=1794053782
   Price: $260.00 CAD
 - [ION 171 Polished 17x9 0 5x127mm 83.82mm](https://wheelwiz.ca/products/171-7973p): Buy ION 171 Polished 17x9 5x127mm 83.8mm (SKU: 171-7973P) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-12T03:20:27Z
+  Updated: 2026-12-30T03:11:57Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -937,7 +923,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION171B1_44895ea5-0e64-4771-900a-ce858fd8e627.png?v=1794053779
   Price: $260.00 CAD
 - [ION 171 Polished 17x9 0 8x165.1mm 130.8mm](https://wheelwiz.ca/products/171-7981p): Buy ION 171 Polished 17x9 8x165.1mm 130.8mm (SKU: 171-7981P) wheels online, shipped straight to your door anywhere in Canada.
-  Updated: 2026-12-23T02:36:11Z
+  Updated: 2026-12-30T02:36:06Z
   Vendor: ION
   Product Type: Wheels
   Availability: Available
@@ -1090,3241 +1076,2554 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION174B1_ba350aa8-3d0a-4fe1-96b0-1b5908cd191f.png?v=1794053786
   Price: $230.00 CAD
-[List Continued](https://wheelwiz.ca/a/llms-agent/llms.txt?shop=wheelwiz.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo2NzIwNjExOTc1MjM0LCJsYXN0X3ZhbHVlIjoiNjcyMDYxMTk3NTIzNCJ9)
-
-## Collections
-
-- [All Wheels](https://wheelwiz.ca/collections/wheels): Get rolling on a new set of car wheels engineered for style and performance. Browse wheels online to find the perfect fit. Fast CA delivery. Finance options available.
-  Updated: 2026-12-24T18:51:40Z
-  Total Products: 233572
-- [Accessories](https://wheelwiz.ca/collections/accessories): Buy your accessories in Canada from WheelWiz
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 35
-- [Tires](https://wheelwiz.ca/collections/tires): Upgrade your vehicle with a fresh set of tires that suit your driving needs and style. Buy new quality tires online Canada wide. Fast delivery. Finance options available.
-  Updated: 2026-12-24T18:39:39Z
-  Total Products: 84843
-- [Advanti](https://wheelwiz.ca/collections/advanti): Get your Advanti parts in Canada from WheelWiz
-  Updated: 2026-12-16T18:50:00Z
-  Total Products: 1396
-- [Apex](https://wheelwiz.ca/collections/apex): Get your Apex parts in Canada from WheelWiz
-  Updated: 2026-09-09T11:16:41Z
-  Total Products: 2559
-- [American Truxx](https://wheelwiz.ca/collections/american-truxx): Get your American Truxx parts in Canada from WheelWiz
-  Updated: 2026-12-01T12:43:09Z
-  Total Products: 1145
-- [American Racing](https://wheelwiz.ca/collections/american-racing): Get your American Racing parts in Canada from WheelWiz
-  Updated: 2026-12-24T02:42:42Z
-  Total Products: 10363
-- [Asanti Black](https://wheelwiz.ca/collections/asanti-black): Get your Asanti Black parts in Canada from WheelWiz
-  Updated: 2026-12-01T12:43:14Z
-  Total Products: 2358
-- [ART Replica](https://wheelwiz.ca/collections/art-replica): ART Replica rims are a thing of beauty and function. Discover various ART Replica wheel styles online at WheelWiz and upgrade your vehicle today. Fast CA delivery.
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 879
-- [Asanti Off Road](https://wheelwiz.ca/collections/asanti-off-road): Get your Asanti Off Road parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:46:26Z
-  Total Products: 379
-- [Asanti Forged](https://wheelwiz.ca/collections/asanti-forged): Get your Asanti Forged parts in Canada from WheelWiz
-  Updated: 2026-12-01T12:43:15Z
-  Total Products: 1354
-- [BBS](https://wheelwiz.ca/collections/bbs): Get your BBS parts in Canada from WheelWiz
-  Updated: 2026-12-21T18:48:42Z
-  Total Products: 1648
-- [AVID.1](https://wheelwiz.ca/collections/avid-1): Get your AVID.1 parts in Canada from WheelWiz
-  Updated: 2026-12-22T12:21:25Z
-  Total Products: 732
-- [ATX Series](https://wheelwiz.ca/collections/atx-series): Get your ATX Series parts in Canada from WheelWiz
-  Updated: 2026-12-01T12:43:22Z
-  Total Products: 559
-- [720Form](https://wheelwiz.ca/collections/720form): Get your 720Form parts in Canada from WheelWiz
-  Updated: 2026-12-21T18:36:23Z
-  Total Products: 137
-- [Black Rhino](https://wheelwiz.ca/collections/black-rhino): Get your Black Rhino parts in Canada from WheelWiz
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 7007
-- [Beyern](https://wheelwiz.ca/collections/beyern): Get your Beyern parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:45:55Z
-  Total Products: 700
-- [BFGoodrich](https://wheelwiz.ca/collections/bfgoodrich): Get your BFGoodrich parts in Canada from WheelWiz
-  Updated: 2026-12-24T02:40:05Z
-  Total Products: 1804
-- [Cray](https://wheelwiz.ca/collections/cray): Get your Cray parts in Canada from WheelWiz
-  Updated: 2026-12-01T12:43:52Z
-  Total Products: 250
-- [Braelin](https://wheelwiz.ca/collections/braelin): Get your Braelin parts in Canada from WheelWiz
-  Updated: 2026-12-23T02:33:54Z
-  Total Products: 6931
-- [Cooper](https://wheelwiz.ca/collections/cooper): Get your Cooper parts in Canada from WheelWiz
-  Updated: 2026-12-24T03:01:39Z
-  Total Products: 2904
-- [DAI](https://wheelwiz.ca/collections/dai): Get your DAI parts in Canada from WheelWiz
-  Updated: 2026-12-19T18:51:56Z
-  Total Products: 352
-- [Coventry](https://wheelwiz.ca/collections/coventry): Get your Coventry parts in Canada from WheelWiz
-  Updated: 2026-05-19T19:34:08Z
-  Total Products: 117
-- [Bridgestone](https://wheelwiz.ca/collections/bridgestone): Get your Bridgestone parts in Canada from WheelWiz
-  Updated: 2026-12-24T18:39:14Z
-  Total Products: 3381
-- [Continental](https://wheelwiz.ca/collections/continental): Get your Continental parts in Canada from WheelWiz
-  Updated: 2026-12-24T18:39:15Z
-  Total Products: 3675
-- [Cali Off-road](https://wheelwiz.ca/collections/cali-off-road): Get your Cali Off-road parts in Canada from WheelWiz
-  Updated: 2026-12-06T02:36:42Z
-  Total Products: 1240
-- [Dirty Life](https://wheelwiz.ca/collections/dirty-life): Get your Dirty Life parts in Canada from WheelWiz
-  Updated: 2026-12-06T02:36:56Z
-  Total Products: 749
-- [ESR Wheels](https://wheelwiz.ca/collections/esr-wheels): Shop the latest collection of ESR Wheels in Canada - browse a wide selection of high-quality ESR rims and find the perfect set for your vehicle.
-  Updated: 2026-12-19T12:19:55Z
-  Total Products: 10585
-- [Enkei](https://wheelwiz.ca/collections/enkei): Get your Enkei parts in Canada from WheelWiz
-  Updated: 2026-12-19T12:19:55Z
-  Total Products: 3316
-- [DUB](https://wheelwiz.ca/collections/dub): Get your DUB parts in Canada from WheelWiz
-  Updated: 2026-12-01T12:44:00Z
-  Total Products: 1108
-- [Euro Design](https://wheelwiz.ca/collections/euro-design): Get your Euro Design parts in Canada from WheelWiz
-  Updated: 2026-12-01T18:48:32Z
-  Total Products: 1086
-- [Farroad](https://wheelwiz.ca/collections/farroad): Get your Farroad parts in Canada from WheelWiz
-  Updated: 2026-12-01T12:44:16Z
-  Total Products: 318
-- [Falken](https://wheelwiz.ca/collections/falken): Get your Falken parts in Canada from WheelWiz
-  Updated: 2026-12-24T02:39:44Z
-  Total Products: 2879
-- [Fast HD](https://wheelwiz.ca/collections/fast-hd): Get your Fast HD parts in Canada from WheelWiz
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 658
-- [Fast Wheels](https://wheelwiz.ca/collections/fast-wheels): Get your Fast Wheels parts in Canada from WheelWiz
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 4232
-- [Fifteen52](https://wheelwiz.ca/collections/fifteen52): Get your Fifteen52 parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:38:04Z
-  Total Products: 205
-- [Fittipaldi](https://wheelwiz.ca/collections/fittipaldi): Get your Fittipaldi parts in Canada from WheelWiz
-  Updated: 2026-12-11T10:39:27Z
-  Total Products: 2696
-- [Foose](https://wheelwiz.ca/collections/foose): Get your Foose parts in Canada from WheelWiz
-  Updated: 2026-12-01T12:44:31Z
-  Total Products: 329
-- [Firestone](https://wheelwiz.ca/collections/firestone): Get your Firestone parts in Canada from WheelWiz
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 2217
-- [Genius](https://wheelwiz.ca/collections/genius): Get your Genius parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:38:33Z
-  Total Products: 17
-- [General Tire](https://wheelwiz.ca/collections/general-tire): Get your General Tire parts in Canada from WheelWiz
-  Updated: 2026-12-24T18:39:13Z
-  Total Products: 1401
-- [Helo](https://wheelwiz.ca/collections/helo): Get your Helo parts in Canada from WheelWiz
-  Updated: 2026-10-17T17:50:38Z
-  Total Products: 1300
-- [Fuel Offroad](https://wheelwiz.ca/collections/fuel-offroad): Get your vehicle adventure-ready with our Fuel Offroad wheels for . Go big and bold with Fuel Offroad rims and lend a mean, rugged edge to your ride. Shop now.
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 23974
-- [Hankook](https://wheelwiz.ca/collections/hankook): Get your Hankook parts in Canada from WheelWiz
-  Updated: 2026-12-24T18:39:15Z
-  Total Products: 6135
-- [Goodyear](https://wheelwiz.ca/collections/goodyear): Get your Goodyear parts in Canada from WheelWiz
-  Updated: 2026-12-24T02:40:07Z
-  Total Products: 5130
-- [Hostile](https://wheelwiz.ca/collections/hostile): Get your Hostile parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:39:01Z
-  Total Products: 0
-- [HRE](https://wheelwiz.ca/collections/hre): Get your HRE parts in Canada from WheelWiz
-  Updated: 2026-10-16T17:49:38Z
-  Total Products: 630
-- [Krank](https://wheelwiz.ca/collections/krank): Get your Krank parts in Canada from WheelWiz
-  Updated: 2026-11-12T18:49:41Z
-  Total Products: 313
-- [ION](https://wheelwiz.ca/collections/ion): Get your ION parts in Canada from WheelWiz
-  Updated: 2026-12-19T02:36:06Z
-  Total Products: 1837
-- [Kapsen](https://wheelwiz.ca/collections/kapsen): Get your Kapsen parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:39:19Z
-  Total Products: 0
-- [Kraze](https://wheelwiz.ca/collections/kraze): Get your Kraze parts in Canada from WheelWiz
-  Updated: 2026-12-19T02:36:05Z
-  Total Products: 667
-- [Lanvigator](https://wheelwiz.ca/collections/lanvigator): Get your Lanvigator parts in Canada from WheelWiz
-  Updated: 2026-11-25T02:22:00Z
-  Total Products: 40
-- [Level 8](https://wheelwiz.ca/collections/level-8): Get your Level 8 parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:45:30Z
-  Total Products: 554
-- [Laufenn](https://wheelwiz.ca/collections/laufenn): Get your Laufenn parts in Canada from WheelWiz
-  Updated: 2026-12-24T02:40:01Z
-  Total Products: 595
-- [Landsail](https://wheelwiz.ca/collections/landsail): Get your Landsail parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:39:32Z
-  Total Products: 12
-- [Konig](https://wheelwiz.ca/collections/konig): Get your Konig parts in Canada from WheelWiz
-  Updated: 2026-12-17T12:15:36Z
-  Total Products: 1485
-- [Lumarai](https://wheelwiz.ca/collections/lumarai): Get your Lumarai parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:40:08Z
-  Total Products: 0
-- [KMC](https://wheelwiz.ca/collections/kmc): Get your KMC parts in Canada from WheelWiz
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 4028
-- [Mandrus](https://wheelwiz.ca/collections/mandrus): Get your Mandrus parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:45:55Z
-  Total Products: 813
-- [Michelin](https://wheelwiz.ca/collections/michelin): Get your Michelin parts in Canada from WheelWiz
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 4474
-- [Mazzini](https://wheelwiz.ca/collections/mazzini): Get your Mazzini parts in Canada from WheelWiz
-  Updated: 2026-12-23T18:39:27Z
-  Total Products: 432
-- [Mazzi](https://wheelwiz.ca/collections/mazzi): Get your Mazzi parts in Canada from WheelWiz
-  Updated: 2026-09-14T17:38:19Z
-  Total Products: 683
-- [Mayhem](https://wheelwiz.ca/collections/mayhem): Get your Mayhem parts in Canada from WheelWiz
-  Updated: 2026-12-23T17:19:56Z
-  Total Products: 2221
-- [Milanni](https://wheelwiz.ca/collections/milanni): Get your Milanni parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:40:42Z
-  Total Products: 0
-- [Moto Metal](https://wheelwiz.ca/collections/moto-metal): Get your Moto Metal parts in Canada from WheelWiz
-  Updated: 2026-12-24T18:41:48Z
-  Total Products: 3587
-- [Motegi](https://wheelwiz.ca/collections/motegi): Get your Motegi parts in Canada from WheelWiz
-  Updated: 2026-12-11T12:22:43Z
-  Total Products: 1614
-- [Niche](https://wheelwiz.ca/collections/niche): Get your Niche parts in Canada from WheelWiz
-  Updated: 2026-12-17T12:15:36Z
-  Total Products: 2845
-- [Nexen](https://wheelwiz.ca/collections/nexen): Get your Nexen parts in Canada from WheelWiz
-  Updated: 2026-12-24T18:39:12Z
-  Total Products: 4186
-- [Nankang](https://wheelwiz.ca/collections/nankang): Get your Nankang parts in Canada from WheelWiz
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 1643
-- [Nitto](https://wheelwiz.ca/collections/nitto): Get your Nitto parts in Canada from WheelWiz
-  Updated: 2026-12-24T18:39:16Z
-  Total Products: 1338
-- [Ohtsu](https://wheelwiz.ca/collections/ohtsu): Get your Ohtsu parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:41:43Z
-  Total Products: 115
-- [Nokian Tyres](https://wheelwiz.ca/collections/nokian-tyres): Get your Nokian Tyres parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:41:26Z
-  Total Products: 1185
-- [OHM](https://wheelwiz.ca/collections/ohm): Get your OHM parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:46:06Z
-  Total Products: 98
-- [Petrol](https://wheelwiz.ca/collections/petrol): Get your Petrol parts in Canada from WheelWiz
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 986
-- [Pirelli](https://wheelwiz.ca/collections/pirelli): Get your Pirelli parts in Canada from WheelWiz
-  Updated: 2026-12-24T10:39:11Z
-  Total Products: 6428
-- [OZ Racing](https://wheelwiz.ca/collections/oz-racing): Get your OZ Racing parts in Canada from WheelWiz
-  Updated: 2026-12-22T12:21:25Z
-  Total Products: 5950
-- [RedBourne](https://wheelwiz.ca/collections/redbourne): Get your RedBourne parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:42:39Z
-  Total Products: 117
-- [Replika](https://wheelwiz.ca/collections/replika): Get your Replika parts in Canada from WheelWiz
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 589
-- [Ridler](https://wheelwiz.ca/collections/ridler): Get your Ridler parts in Canada from WheelWiz
-  Updated: 2026-12-06T02:36:21Z
-  Total Products: 537
-- [Rotiform](https://wheelwiz.ca/collections/rotiform): Get your Rotiform parts in Canada from WheelWiz
-  Updated: 2026-12-01T12:24:18Z
-  Total Products: 2503
-- [RTX](https://wheelwiz.ca/collections/rtx): Get your RTX parts in Canada from WheelWiz
-  Updated: 2026-12-22T12:21:25Z
-  Total Products: 1425
-- [Ruff](https://wheelwiz.ca/collections/ruff): Get your Ruff parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:43:00Z
-  Total Products: 416
-- [Ruffino](https://wheelwiz.ca/collections/ruffino): Get your Ruffino parts in Canada from WheelWiz
-  Updated: 2026-12-24T18:51:40Z
-  Total Products: 121
-- [Ruffino HARD](https://wheelwiz.ca/collections/ruffino-hard): Get your Ruffino HARD parts in Canada from WheelWiz
-  Updated: 2026-12-21T18:36:22Z
-  Total Products: 96
-- [RWC](https://wheelwiz.ca/collections/rwc): Get your RWC parts in Canada from WheelWiz
-  Updated: 2026-12-24T02:38:41Z
-  Total Products: 2221
-- [Status](https://wheelwiz.ca/collections/status): Get your Status parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:56:04Z
-  Total Products: 511
-- [Steel](https://wheelwiz.ca/collections/steel): Get your Steel parts in Canada from WheelWiz
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 973
-- [Superspeed](https://wheelwiz.ca/collections/superspeed): Get your Superspeed parts in Canada from WheelWiz
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 417
-- [TIS Wheels](https://wheelwiz.ca/collections/tis-wheels): Get your TIS Wheels parts in Canada from WheelWiz
-  Updated: 2026-12-21T18:36:23Z
-  Total Products: 212
-- [Touren](https://wheelwiz.ca/collections/touren): Get your Touren parts in Canada from WheelWiz
-  Updated: 2026-12-19T02:36:07Z
-  Total Products: 1387
-- [TSW](https://wheelwiz.ca/collections/tsw): Get your TSW parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:45:58Z
-  Total Products: 4964
-- [Tuff](https://wheelwiz.ca/collections/tuff): Get your Tuff parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:46:07Z
-  Total Products: 1005
-- [Uniroyal](https://wheelwiz.ca/collections/uniroyal): Get your Uniroyal parts in Canada from WheelWiz
-  Updated: 2026-12-24T02:40:04Z
-  Total Products: 970
-- [US MAG](https://wheelwiz.ca/collections/us-mag): Get your US MAG parts in Canada from WheelWiz
-  Updated: 2026-12-05T12:18:22Z
-  Total Products: 2671
-- [Vision Wheel](https://wheelwiz.ca/collections/vision-wheel): Get your Vision Wheel parts in Canada from WheelWiz
-  Updated: 2026-10-18T10:11:20Z
-  Total Products: 4600
-- [Victor Equipment](https://wheelwiz.ca/collections/victor-equipment): Get your Victor Equipment parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:45:15Z
-  Total Products: 366
-- [VMR](https://wheelwiz.ca/collections/vmr): Get your VMR parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:45:36Z
-  Total Products: 0
-- [Vossen](https://wheelwiz.ca/collections/vossen): Get your Vossen parts in Canada from WheelWiz
-  Updated: 2026-12-16T18:51:54Z
-  Total Products: 2829
-- [XD Series](https://wheelwiz.ca/collections/xd-series): Get your XD Series parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:57:27Z
-  Total Products: 5045
-- [XO Luxury](https://wheelwiz.ca/collections/xo-luxury): Get your XO Luxury parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:45:55Z
-  Total Products: 967
-- [XXR Wheels](https://wheelwiz.ca/collections/xxr-wheels): Get your XXR Wheels parts in Canada from WheelWiz
-  Updated: 2026-12-16T12:18:14Z
-  Total Products: 971
-- [Yokohama](https://wheelwiz.ca/collections/yokohama): Get your Yokohama parts in Canada from WheelWiz
-  Updated: 2026-12-24T18:39:16Z
-  Total Products: 2218
-- [Zeta](https://wheelwiz.ca/collections/zeta): Get your Zeta parts in Canada from WheelWiz
-  Updated: 2026-12-23T18:39:28Z
-  Total Products: 364
-- [Products with $0 Price](https://wheelwiz.ca/collections/products-with-0-price): Admin collection. Keep unpublished. Don't delete.
-  Updated: 2026-12-24T18:52:20Z
-  Total Products: 120561
-- [ FEATURED COLLECTION](https://wheelwiz.ca/collections/-featured-collection)
-  Updated: 2026-11-06T21:15:39Z
-  Total Products: 5
-- [AMP](https://wheelwiz.ca/collections/amp): Get your AMP parts in Canada from WheelWiz
-  Updated: 2026-12-23T02:40:24Z
-  Total Products: 57
-- [Gislaved](https://wheelwiz.ca/collections/gislaved): Get your Gislaved parts in Canada from WheelWiz
-  Updated: 2026-12-16T02:40:19Z
-  Total Products: 115
-- [Habilead](https://wheelwiz.ca/collections/habilead): Get your Habilead parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:38:48Z
-  Total Products: 0
-- [RBP Tires](https://wheelwiz.ca/collections/rbp-tires): Get your RBP Tires parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:42:29Z
-  Total Products: 0
-- [Starfire](https://wheelwiz.ca/collections/starfire): Get your Starfire parts in Canada from WheelWiz
-  Updated: 2026-12-07T18:53:06Z
-  Total Products: 535
-- [Vredestein](https://wheelwiz.ca/collections/vredestein): Get your Vredestein parts in Canada from WheelWiz
-  Updated: 2026-12-08T12:18:32Z
-  Total Products: 2896
-- [Wheel Pros](https://wheelwiz.ca/collections/wheelpros)
-  Updated: 2026-12-24T18:41:48Z
-  Total Products: 103964
-- [Cart Abandonment Wheels](https://wheelwiz.ca/collections/cart-abandonment-wheels)
-  Updated: 2026-12-24T18:55:59Z
-  Total Products: 40926
-- [Parts - Lighting](https://wheelwiz.ca/collections/parts-lighting): Get your lighting parts in Canada from WheelWiz
-  Updated: 2026-12-18T18:30:34Z
-  Total Products: 3381
-- [Parts - Suspension](https://wheelwiz.ca/collections/parts-suspension): Get your suspension parts in Canada from WheelWiz
-  Updated: 2026-12-18T18:33:11Z
-  Total Products: 2208
-- [Parts](https://wheelwiz.ca/collections/parts): Discover our vast collection of aftermarket parts for your vehicle. From lighting to suspension to leveling kits, we offer a multitude of parts to fit you and your cars needs.&nbsp;
-  Updated: 2026-12-18T18:33:11Z
-  Total Products: 5588
-- [ReadyLift](https://wheelwiz.ca/collections/readylift): Get your ReadyLift parts in Canada from WheelWiz
-  Updated: 2026-12-18T18:33:11Z
-  Total Products: 2208
-- [Blackhorn Offroad](https://wheelwiz.ca/collections/blackhorn-offroad): Get your Blackhorn Offroad parts in Canada from WheelWiz
-  Updated: 2026-12-01T12:43:38Z
-  Total Products: 79
-- [Morimoto](https://wheelwiz.ca/collections/morimoto): Get your Morimoto parts in Canada from WheelWiz
-  Updated: 2026-12-18T18:30:34Z
-  Total Products: 3381
-- [Toyo](https://wheelwiz.ca/collections/toyo): Get your Toyo parts in Canada from WheelWiz
-  Updated: 2026-12-24T18:39:16Z
-  Total Products: 4410
-- [Mickey Thompson](https://wheelwiz.ca/collections/mickey-thompson): Get your Mickey Thompson parts in Canada from WheelWiz
-  Updated: 2026-12-24T18:39:19Z
-  Total Products: 608
-- [OEPlus](https://wheelwiz.ca/collections/oeplus): Get your OEPlus parts in Canada from WheelWiz
-  Updated: 2026-12-20T12:16:45Z
-  Total Products: 397
-- [OE Creations](https://wheelwiz.ca/collections/oe-creations): Get your OE Creations parts in Canada from WheelWiz
-  Updated: 2026-12-22T18:42:25Z
-  Total Products: 1034
-- [American Force](https://wheelwiz.ca/collections/american-force): Get your American Force parts in Canada from WheelWiz
-  Updated: 2026-12-20T18:33:48Z
-  Total Products: 24566
-- [Bravado](https://wheelwiz.ca/collections/bravado): Get your Bravado parts in Canada from WheelWiz
-  Updated: 2026-05-19T19:34:13Z
-  Total Products: 10
-- [Fairway Alloys](https://wheelwiz.ca/collections/fairway-alloys): Get your Fairway Alloys parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:50:14Z
-  Total Products: 16
-- [Mamba](https://wheelwiz.ca/collections/mamba): Get your Mamba parts in Canada from WheelWiz
-  Updated: 2026-10-16T17:50:18Z
-  Total Products: 257
-- [Maxxim](https://wheelwiz.ca/collections/maxxim): Get your Maxxim parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:40:24Z
-  Total Products: 0
-- [MSA Offroad Wheels](https://wheelwiz.ca/collections/msa-offroad-wheels): Get your MSA Offroad Wheels parts in Canada from WheelWiz
-  Updated: 2026-12-01T10:54:02Z
-  Total Products: 701
-- [MSW](https://wheelwiz.ca/collections/msw): Get your MSW parts in Canada from WheelWiz
-  Updated: 2026-12-16T18:49:45Z
-  Total Products: 2399
-- [Sacchi](https://wheelwiz.ca/collections/sacchi): Get your Sacchi parts in Canada from WheelWiz
-  Updated: 2026-06-06T06:43:08Z
-  Total Products: 202
-- [Sparco](https://wheelwiz.ca/collections/sparco): Get your Sparco parts in Canada from WheelWiz
-  Updated: 2026-12-16T18:49:50Z
-  Total Products: 556
-- [MAK](https://wheelwiz.ca/collections/mak)
-  Updated: 2026-11-12T18:53:30Z
-  Total Products: 10924
-- [Wildland](https://wheelwiz.ca/collections/wildland)
-  Updated: 2026-11-12T18:49:43Z
-  Total Products: 81
-- [Predator](https://wheelwiz.ca/collections/predator)
-  Updated: 2026-12-19T02:40:17Z
-  Total Products: 461
-- [Fondmetal](https://wheelwiz.ca/collections/fondmetal)
-  Updated: 2026-08-14T09:40:48Z
-  Total Products: 174
-- [EV Wheels](https://wheelwiz.ca/collections/ev-tesla-wheels): Wheels For Electric and Tesla Vehicles In Canada Delivered To Your Door. Available for Model 3, Model X, Model Y, Model S and More. Multiple Designs, Finishes and Colors.
-  Updated: 2026-12-15T18:34:37Z
-  Total Products: 4
-- [Tesla Wheels](https://wheelwiz.ca/collections/tesla-wheels)
-  Updated: 2026-12-21T20:29:10Z
-  Total Products: 217
-- [OrderlyEmails - Recommended Products](https://wheelwiz.ca/collections/orderlyemails-recommended-products): This collection is used by the OrderlyEmails app, to make product recommendations in your notification emails, which automatically update over time. This service is currenty provided for FREE, with any theme purchase. Recommended products shown in your email are automatically updated every 4 hours, to match this collection. By default, your Best- products (that are in stock & not already purchased) will be recommended. You can modify the rules below to change which products are recommended. Products at the top of the list are more likely to be shown. To enable/disable recommendations in your emails, login to the OrderlyEmails app (Shopify Admin -> Apps) and add the "Recommended products" section to an email in the editor. Note: This collection is "hidden", it is not be visible on your website.
-  Updated: 2026-12-24T18:56:00Z
-  Total Products: 82028
-- [Grid Off-Road](https://wheelwiz.ca/collections/grid-off-road)
-  Updated: 2026-06-06T06:38:43Z
-  Total Products: 0
-- [Abandonment Tire Collection](https://wheelwiz.ca/collections/abandonment-tire-collection)
-  Updated: 2026-12-24T18:39:16Z
-  Total Products: 39271
-- [Lock Nuts](https://wheelwiz.ca/collections/lock-nuts)
-  Updated: 2026-12-06T12:20:47Z
-  Total Products: 5
-- [Lug Nuts](https://wheelwiz.ca/collections/lug-nuts)
-  Updated: 2026-11-17T12:19:57Z
-  Total Products: 13
-- [Lug Bolts](https://wheelwiz.ca/collections/lug-bolts)
-  Updated: 2026-06-06T06:40:06Z
-  Total Products: 0
-- [TPMS](https://wheelwiz.ca/collections/tpms)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 2
-- [12 x 1.25 Muteki](https://wheelwiz.ca/collections/12-x-1-25-muteki)
-  Updated: 2026-05-10T05:05:08Z
-  Total Products: 7
-- [Muteki 12 x 1.50](https://wheelwiz.ca/collections/muteki-12-x-1-50)
-  Updated: 2026-06-06T06:41:02Z
-  Total Products: 7
-- [Muteki Open Ended](https://wheelwiz.ca/collections/muteki-open-ended)
-  Updated: 2026-06-06T06:41:05Z
-  Total Products: 10
-- [Muteki Close Ended](https://wheelwiz.ca/collections/muteki-close-ended)
-  Updated: 2026-06-06T06:41:03Z
-  Total Products: 4
-- [Installation kits](https://wheelwiz.ca/collections/generic-installation-kit)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 3
-- [Muteki Hardware](https://wheelwiz.ca/collections/muteki-hardware)
-  Updated: 2026-06-06T06:41:04Z
-  Total Products: 12
-- [Lock Nuts/Bolts](https://wheelwiz.ca/collections/lock-nuts-bolts)
-  Updated: 2026-12-06T12:20:47Z
-  Total Products: 5
-- [BMW Wheels Tires](https://wheelwiz.ca/collections/bmw-wheels-tires): Your reliable source for aftermarket BMW rims and tires in Canada. Shop BMW wheels online at competitive prices with fast delivery and flexible payment options.
-  Updated: 2026-06-06T06:47:15Z
-  Total Products: 0
-- [Fuel wheels](https://wheelwiz.ca/collections/fuel-wheels)
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 23974
-- [Tesla (Klaviyo)](https://wheelwiz.ca/collections/tesla-klaviyo)
-  Updated: 2026-12-18T03:09:54Z
-  Total Products: 7
-- [Black Rhino + Fuel](https://wheelwiz.ca/collections/black-rhino-fuel)
-  Updated: 2026-05-19T19:34:14Z
-  Total Products: 0
-- [RSSW](https://wheelwiz.ca/collections/rssw)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 1154
-- [Max Sensors](https://wheelwiz.ca/collections/max-sensors)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 1
-- [Muteki](https://wheelwiz.ca/collections/muteki)
-  Updated: 2026-06-29T12:01:44Z
-  Total Products: 14
-- [Tesla](https://wheelwiz.ca/collections/tesla): Here at Wheelwiz, we know about Tesla wheels and tire fitment really well! Since the Model S came out in 2014, we have sold thousands of wheels, tires and wheel and tire kits with TPMS for both summer and winter. With the Tesla Model 3 and Model Y gaining popularity in recent years, Tesla has actually become the number one manufacturer we  for!Some of our most popular offerings for Tesla include the Replika R241 made by Fastco. The Tesla Turbine style wheels are offered in a variety of sizes from 18" to 20" and popular colors such as Satin Black, Gloss Silver and Space Grey, there's definitely a variant of the Replika R241 that will fit your needs. Its flow-formed construction offers a lightweight wheel to keep your range optimized without sacrificing structural rigidity too!Fast EVs EV01 and EV01(+) are another popular option not just for Teslas, but for all other electric vehicles (EVs) including the Volkswagen ID.4, Kia EV6, Ford Mustang Mach E, Hyundai Ioniq 5, Hyundai Kona Electric and the Chevrolet Bolt/Volt too! The EV01(+) offers a futuristic design with Aero inserts that has been proven to optimize range by minimizing weight and increasing aerodynamics.We know that range is of utmost importance for our Tesla customers, so choosing the best-suited tires is important! Some of our popular summer choices include the Michelin Primacy MXM4, Michelin Energy Saver A/S, Continental PureContact LS, Continental EcoContact 6 and Pirelli P7 All Season Plus III.We're also conscious that winter tires are equally or even more important to keep you safe during winter. Some of our top picks and best- winter tires for all Teslas include the Michelin X-Ice Snow, Continental Viking Contact 7, Pirelli Winter Sottozero 3, Yokohama BlueEarth Winter V905 and the Pirelli Scorpion Winter.Wheelwiz is proud to offer the widest selection of Tesla wheels in Canada at competitive prices. Whether you are downsizing for winter, or looking to upsize for summer, we've got you covered! On top of having a lot of experience with Teslas and all other EVs, Wheelwiz is also committed to offering the best customer service, a 100% fitment guarantee and fast transit Canada-wide.
-  Updated: 2026-12-17T12:15:36Z
-  Total Products: 1
-- [Wheelwiz](https://wheelwiz.ca/collections/wheelwiz)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 25
-- [Vorsteiner](https://wheelwiz.ca/collections/vorsteiner)
-  Updated: 2026-06-06T06:45:39Z
-  Total Products: 515
-- [A2Z](https://wheelwiz.ca/collections/a2z)
-  Updated: 2026-09-08T19:48:00Z
-  Total Products: 1
-- [](https://wheelwiz.ca/collections/): Discover premium wheels at unbeatable prices! Our  collection features top brands like Replika, Fast Wheels, and ART Replica at significant savings. With winter- options and Canadian fitment guarantee, you'll find the perfect wheels for your vehicle without breaking the bank. Limited quantities available—upgrade your ride today!
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 1455
-- [Shop Mounted Packages](https://wheelwiz.ca/collections/shop-mounted-packages)
-  Updated: 2026-12-24T19:08:29Z
-  Total Products: 41254
-- [American Off-Road](https://wheelwiz.ca/collections/american-off-road): Discover premium American Off-Road wheels built for extreme durability. Our collection features rugged designs engineered to withstand the toughest trails while enhancing your vehicle's appearance. With  fitment and Canadian customer service, find the perfect off-road wheels to elevate your adventure-ready ride.
-  Updated: 2026-12-01T12:42:09Z
-  Total Products: 11
-- [ARC](https://wheelwiz.ca/collections/arc)
-  Updated: 2026-05-19T19:34:15Z
-  Total Products: 0
-- [MRR](https://wheelwiz.ca/collections/mrr)
-  Updated: 2026-12-17T02:51:26Z
-  Total Products: 3640
-- [Vors](https://wheelwiz.ca/collections/vors)
-  Updated: 2026-12-17T02:51:43Z
-  Total Products: 2253
-- [Buick Wheels Tires](https://wheelwiz.ca/collections/buick-wheels-tires)
-  Updated: 2026-06-06T06:47:17Z
-  Total Products: 0
-- [Cadillac Wheels Tires](https://wheelwiz.ca/collections/cadillac-wheels-tires)
-  Updated: 2026-06-06T06:47:20Z
-  Total Products: 0
-- [Chevrolet Wheels Tires](https://wheelwiz.ca/collections/chevrolet-wheels-tires)
-  Updated: 2026-10-27T20:39:25Z
-  Total Products: 1
-- [Chrysler Wheels Tires](https://wheelwiz.ca/collections/chrysler-wheels-tires)
-  Updated: 2026-06-06T06:47:29Z
-  Total Products: 0
-- [Alloy Wheels](https://wheelwiz.ca/collections/alloy-wheels)
-  Updated: 2026-05-19T19:34:15Z
-  Total Products: 0
-- [Steel Wheels](https://wheelwiz.ca/collections/steel-wheels)
-  Updated: 2026-12-21T18:49:23Z
-  Total Products: 44
-- [Dodge Wheels Tires](https://wheelwiz.ca/collections/dodge-wheels-tires)
-  Updated: 2026-06-06T06:47:37Z
-  Total Products: 0
-- [Chrome Wheels](https://wheelwiz.ca/collections/chrome-wheels)
-  Updated: 2026-12-21T18:36:12Z
-  Total Products: 1680
-- [Off Road Wheels](https://wheelwiz.ca/collections/off-road-wheels)
-  Updated: 2026-12-01T10:49:58Z
-  Total Products: 390
-- [Winter Wheels](https://wheelwiz.ca/collections/winter-wheels)
-  Updated: 2026-10-18T10:08:09Z
-  Total Products: 26
-- [Summer Wheels](https://wheelwiz.ca/collections/summer-wheels)
-  Updated: 2026-12-24T18:51:40Z
-  Total Products: 233546
-- [All Season Wheels](https://wheelwiz.ca/collections/all-season-wheels)
-  Updated: 2026-05-19T19:34:16Z
-  Total Products: 0
-- [All Weather Wheels](https://wheelwiz.ca/collections/all-weather-wheels)
-  Updated: 2026-05-19T19:34:16Z
-  Total Products: 0
-- [Summer Tires](https://wheelwiz.ca/collections/summer-tires): Discover high-performance summer tires for  sourced from popular brands in the industry. Buy summer tires online at competitive prices with fast delivery.
-  Updated: 2026-06-06T06:44:07Z
-  Total Products: 0
-- [Winter Tires](https://wheelwiz.ca/collections/winter-tires): Stay safe and stay in control on the road with our range of winter tires for . Enjoy superior traction, stability, and durability. Buy winter tires now at WheelWiz.
-  Updated: 2026-12-24T18:39:39Z
-  Total Products: 5411
-- [All Season Tires](https://wheelwiz.ca/collections/all-season-tires): Enjoy superior performance year-round with our quality all season tires for . Browse all season tires online to find the perfect fit for your car and driving style.
-  Updated: 2026-12-24T02:39:42Z
-  Total Products: 1615
-- [All Weather Tires](https://wheelwiz.ca/collections/all-weather-tires)
-  Updated: 2026-12-24T03:01:39Z
-  Total Products: 58
-- [Commercial Tires](https://wheelwiz.ca/collections/commercial-tires)
-  Updated: 2026-12-02T02:43:38Z
-  Total Products: 27
-- [Off-road Tires](https://wheelwiz.ca/collections/off-road-tires): Save time and money on your next off-road tire purchase with WheelWiz - Canada's leading online source for aftermarket wheels and tires. Fast shipping. Finance available.
-  Updated: 2026-06-06T06:41:38Z
-  Total Products: 0
-- [Touring Tires](https://wheelwiz.ca/collections/touring-tires)
-  Updated: 2026-12-24T02:39:21Z
-  Total Products: 1394
-- [Cross Country Tires](https://wheelwiz.ca/collections/cross-country-tires)
-  Updated: 2026-09-10T21:55:05Z
-  Total Products: 48
-- [Trail Tires](https://wheelwiz.ca/collections/trail-tires)
-  Updated: 2026-12-24T18:39:16Z
-  Total Products: 943
-- [All Terrain Tires](https://wheelwiz.ca/collections/all-terrain-tires): Unleash your vehicle's full potential with our range of all terrain tires for . Buy all terrain tires from WheelWiz and explore farther with confidence. Fast delivery.
-  Updated: 2026-12-11T02:40:45Z
-  Total Products: 48
-- [Mud Terrain Tires](https://wheelwiz.ca/collections/mud-terrain-tires)
-  Updated: 2026-12-03T18:40:39Z
-  Total Products: 17
-- [Multi-purpose Tires](https://wheelwiz.ca/collections/multi-purpose-tires)
-  Updated: 2026-06-06T06:40:58Z
-  Total Products: 0
-- [TPMS Sensors](https://wheelwiz.ca/collections/tpms-sensors)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 3
-- [Car Suspensions](https://wheelwiz.ca/collections/car-suspensions)
-  Updated: 2026-05-19T19:34:16Z
-  Total Products: 1
-- [Truck Suspensions](https://wheelwiz.ca/collections/truck-suspensions)
-  Updated: 2026-06-06T06:44:57Z
-  Total Products: 0
-- [Lift Kits](https://wheelwiz.ca/collections/lift-kits)
-  Updated: 2026-12-11T18:32:51Z
-  Total Products: 265
-- [Big Lift Kits](https://wheelwiz.ca/collections/big-lift-kits)
-  Updated: 2026-11-06T21:16:39Z
-  Total Products: 38
-- [Rear Block Kits](https://wheelwiz.ca/collections/rear-block-kits)
-  Updated: 2026-09-08T18:03:48Z
-  Total Products: 33
-- [Leveling Kits](https://wheelwiz.ca/collections/leveling-kits)
-  Updated: 2026-11-27T18:30:19Z
-  Total Products: 111
-- [Leveling Kit Control Arms](https://wheelwiz.ca/collections/leveling-kit-control-arms)
-  Updated: 2026-06-06T06:39:44Z
-  Total Products: 0
-- [Spring Leveling Kits](https://wheelwiz.ca/collections/spring-leveling-kits)
-  Updated: 2026-09-08T18:03:58Z
-  Total Products: 1
-- [Track Bars](https://wheelwiz.ca/collections/track-bars)
-  Updated: 2026-09-23T00:01:01Z
-  Total Products: 38
-- [Front Track Bars](https://wheelwiz.ca/collections/front-track-bars)
-  Updated: 2026-09-23T00:01:01Z
-  Total Products: 6
-- [Rear Track Bars](https://wheelwiz.ca/collections/rear-track-bars)
-  Updated: 2026-09-08T18:02:16Z
-  Total Products: 12
-- [Heavy Duty Track Bars](https://wheelwiz.ca/collections/heavy-duty-track-bars)
-  Updated: 2026-09-08T18:02:16Z
-  Total Products: 1
-- [Track Bar Brackets](https://wheelwiz.ca/collections/track-bar-brackets)
-  Updated: 2026-09-23T00:01:01Z
-  Total Products: 12
-- [Coilovers](https://wheelwiz.ca/collections/coilovers)
-  Updated: 2026-10-27T20:39:21Z
-  Total Products: 26
-- [Shock Absorbers](https://wheelwiz.ca/collections/shock-absorbers)
-  Updated: 2026-06-06T06:43:41Z
-  Total Products: 0
-- [Front Shocks](https://wheelwiz.ca/collections/front-shocks)
-  Updated: 2026-06-06T06:38:19Z
-  Total Products: 6
-- [Rear Shocks](https://wheelwiz.ca/collections/rear-shocks)
-  Updated: 2026-09-08T18:02:19Z
-  Total Products: 40
-- [Shock Extensions](https://wheelwiz.ca/collections/shock-extensions)
-  Updated: 2026-09-08T18:02:08Z
-  Total Products: 9
-- [Leveling Kit Shock Extensions](https://wheelwiz.ca/collections/leveling-kit-shock-extensions)
-  Updated: 2026-06-06T06:46:50Z
-  Total Products: 0
-- [Shock Absorber Kits](https://wheelwiz.ca/collections/shock-absorber-kits)
-  Updated: 2026-06-06T06:43:40Z
-  Total Products: 0
-- [Spring Kits](https://wheelwiz.ca/collections/spring-kits)
-  Updated: 2026-09-23T00:01:07Z
-  Total Products: 7
-- [Lowering Springs](https://wheelwiz.ca/collections/lowering-springs)
-  Updated: 2026-06-06T06:39:58Z
-  Total Products: 0
-- [Steering Stabilizers](https://wheelwiz.ca/collections/steering-stabilizers)
-  Updated: 2026-06-06T06:44:04Z
-  Total Products: 8
-- [Sway Bar Links](https://wheelwiz.ca/collections/sway-bar-links)
-  Updated: 2026-09-08T18:00:51Z
-  Total Products: 3
-- [Front Sway Bar Links](https://wheelwiz.ca/collections/front-sway-bar-links)
-  Updated: 2026-06-06T06:38:21Z
-  Total Products: 0
-- [Rear Sway Bar Links](https://wheelwiz.ca/collections/rear-sway-bar-links)
-  Updated: 2026-06-06T06:42:36Z
-  Total Products: 0
-- [Suspension Bushings](https://wheelwiz.ca/collections/suspension-bushings)
-  Updated: 2026-06-06T06:44:20Z
-  Total Products: 2
-- [Suspension Bushing Kits](https://wheelwiz.ca/collections/suspension-bushing-kits)
-  Updated: 2026-06-06T06:44:19Z
-  Total Products: 0
-- [Arm Bushings](https://wheelwiz.ca/collections/arm-bushings)
-  Updated: 2026-05-19T19:34:18Z
-  Total Products: 6
-- [Control Arms](https://wheelwiz.ca/collections/control-arms)
-  Updated: 2026-09-08T18:02:08Z
-  Total Products: 55
-- [Suspension Arm Kits](https://wheelwiz.ca/collections/suspension-arm-kits)
-  Updated: 2026-06-06T06:44:18Z
-  Total Products: 0
-- [Upper Control Arms](https://wheelwiz.ca/collections/upper-control-arms)
-  Updated: 2026-09-08T18:02:08Z
-  Total Products: 52
-- [Steering And Suspension](https://wheelwiz.ca/collections/steering-and-suspension)
-  Updated: 2026-09-23T00:20:54Z
-  Total Products: 29
-- [Steering Kits](https://wheelwiz.ca/collections/steering-kits)
-  Updated: 2026-09-23T00:20:54Z
-  Total Products: 4
-- [Suspension Spacers](https://wheelwiz.ca/collections/suspension-spacers)
-  Updated: 2026-06-06T06:44:21Z
-  Total Products: 0
-- [Front Suspension Spacers](https://wheelwiz.ca/collections/front-suspension-spacers)
-  Updated: 2026-06-06T06:38:20Z
-  Total Products: 0
-- [Rear Suspension Spacers](https://wheelwiz.ca/collections/rear-suspension-spacers)
-  Updated: 2026-06-06T06:42:35Z
-  Total Products: 0
-- [Air Bag Spacers](https://wheelwiz.ca/collections/air-bag-spacers)
-  Updated: 2026-09-08T18:01:59Z
-  Total Products: 1
-- [Strut Spacers](https://wheelwiz.ca/collections/strut-spacers)
-  Updated: 2026-09-08T18:02:02Z
-  Total Products: 11
-- [Coil Spring Spacers](https://wheelwiz.ca/collections/coil-spring-spacers)
-  Updated: 2026-09-23T00:26:39Z
-  Total Products: 15
-- [Wheel Nuts](https://wheelwiz.ca/collections/wheel-nuts)
-  Updated: 2026-09-23T11:20:18Z
-  Total Products: 1
-- [Wheel Bolts](https://wheelwiz.ca/collections/wheel-bolts)
-  Updated: 2026-06-06T06:45:46Z
-  Total Products: 1
-- [Offroad Lighting](https://wheelwiz.ca/collections/offroad-lighting)
-  Updated: 2026-06-06T06:41:39Z
-  Total Products: 0
-- [Driving Lights](https://wheelwiz.ca/collections/driving-lights)
-  Updated: 2026-05-19T19:34:19Z
-  Total Products: 0
-- [LED Driving Lights](https://wheelwiz.ca/collections/led-driving-lights)
-  Updated: 2026-06-06T06:39:38Z
-  Total Products: 0
-- [Halogen Driving Lights](https://wheelwiz.ca/collections/halogen-driving-lights)
-  Updated: 2026-12-05T02:31:43Z
-  Total Products: 7
-- [Infrared Driving Lights](https://wheelwiz.ca/collections/infrared-driving-lights)
-  Updated: 2026-06-06T06:39:07Z
-  Total Products: 0
-- [HID Driving Lights](https://wheelwiz.ca/collections/hid-driving-lights)
-  Updated: 2026-06-06T06:38:59Z
-  Total Products: 0
-- [Headlights](https://wheelwiz.ca/collections/headlights)
-  Updated: 2026-12-05T02:31:28Z
-  Total Products: 25
-- [Headlight Lenses](https://wheelwiz.ca/collections/headlight-lenses)
-  Updated: 2026-06-06T06:38:54Z
-  Total Products: 0
-- [Sealed Beam Headlights](https://wheelwiz.ca/collections/sealed-beam-headlights)
-  Updated: 2026-06-06T06:43:10Z
-  Total Products: 0
-- [Super Duty Headlights](https://wheelwiz.ca/collections/super-duty-headlights)
-  Updated: 2026-08-26T17:32:52Z
-  Total Products: 0
-- [Fog Lights](https://wheelwiz.ca/collections/fog-lights)
-  Updated: 2026-10-27T20:39:30Z
-  Total Products: 11
-- [Flood Beam Lights](https://wheelwiz.ca/collections/flood-beam-lights)
-  Updated: 2026-06-06T06:38:09Z
-  Total Products: 0
-- [Drls](https://wheelwiz.ca/collections/drls)
-  Updated: 2026-05-19T19:34:19Z
-  Total Products: 0
-- [Side Marker Lights](https://wheelwiz.ca/collections/side-marker-lights)
-  Updated: 2026-06-06T06:43:46Z
-  Total Products: 0
-- [Tail Lights](https://wheelwiz.ca/collections/tail-lights)
-  Updated: 2026-06-06T06:44:24Z
-  Total Products: 1
-- [Light Bars](https://wheelwiz.ca/collections/light-bars)
-  Updated: 2026-06-06T06:39:50Z
-  Total Products: 0
-- [Brake Lights](https://wheelwiz.ca/collections/brake-lights)
-  Updated: 2026-12-05T02:32:04Z
-  Total Products: 12
-- [Car Wiring Harness](https://wheelwiz.ca/collections/car-wiring-harness)
-  Updated: 2026-05-19T19:34:19Z
-  Total Products: 0
-- [Pod Lights](https://wheelwiz.ca/collections/pod-lights)
-  Updated: 2026-06-06T06:42:18Z
-  Total Products: 0
-- [Car Light Brackets](https://wheelwiz.ca/collections/car-light-brackets)
-  Updated: 2026-05-19T19:34:20Z
-  Total Products: 0
-- [Pillar Brackets](https://wheelwiz.ca/collections/pillar-brackets)
-  Updated: 2026-12-05T02:32:20Z
-  Total Products: 19
-- [Fog Light Brackets](https://wheelwiz.ca/collections/fog-light-brackets)
-  Updated: 2026-06-06T06:38:11Z
-  Total Products: 0
-- [Light Bar Brackets](https://wheelwiz.ca/collections/light-bar-brackets)
-  Updated: 2026-06-06T06:39:49Z
-  Total Products: 0
-- [Car Light Resistors](https://wheelwiz.ca/collections/car-light-resistors)
-  Updated: 2026-05-19T19:34:20Z
-  Total Products: 0
-- [Led Reverse Light Bars](https://wheelwiz.ca/collections/led-reverse-light-bars)
-  Updated: 2026-06-06T06:39:39Z
-  Total Products: 0
-- [License Plate Lights](https://wheelwiz.ca/collections/license-plate-lights)
-  Updated: 2026-09-23T00:01:29Z
-  Total Products: 15
-- [Led Side Mirrors](https://wheelwiz.ca/collections/led-side-mirrors)
-  Updated: 2026-12-05T02:31:55Z
-  Total Products: 12
-- [Puddle Lights](https://wheelwiz.ca/collections/puddle-lights)
-  Updated: 2026-09-23T00:01:18Z
-  Total Products: 4
-- [Parking Lights](https://wheelwiz.ca/collections/parking-lights)
-  Updated: 2026-12-05T02:31:11Z
-  Total Products: 1
-- [Car Light Accessories](https://wheelwiz.ca/collections/car-light-accessories)
-  Updated: 2026-05-19T19:34:20Z
-  Total Products: 0
-- [Pod Light Covers](https://wheelwiz.ca/collections/pod-light-covers)
-  Updated: 2026-06-06T06:42:16Z
-  Total Products: 0
-- [Relay Harnesses](https://wheelwiz.ca/collections/relay-harnesses)
-  Updated: 2026-09-08T18:05:05Z
-  Total Products: 1
-- [Dielectric Grease](https://wheelwiz.ca/collections/dielectric-grease)
-  Updated: 2026-09-23T00:01:06Z
-  Total Products: 1
-- [Car Grilles](https://wheelwiz.ca/collections/car-grilles)
-  Updated: 2026-05-19T19:34:20Z
-  Total Products: 0
-- [Fiat Wheels Tires](https://wheelwiz.ca/collections/fiat-wheels-tires)
-  Updated: 2026-06-06T06:47:44Z
-  Total Products: 0
-- [Ferrari Wheels Tires](https://wheelwiz.ca/collections/ferrari-wheels-tires)
-  Updated: 2026-06-06T06:47:42Z
-  Total Products: 0
-- [Honda Wheels Tires](https://wheelwiz.ca/collections/honda-wheels-tires): Get the look and performance you want with our aftermarket Honda wheels for . Buy Honda tires and rims online with fast delivery and flexible payment.
-  Updated: 2026-10-27T20:39:25Z
-  Total Products: 1
-- [Genesis Wheels Tires](https://wheelwiz.ca/collections/genesis-wheels-tires)
-  Updated: 2026-06-06T06:47:48Z
-  Total Products: 0
-- [GMC Wheels Tires](https://wheelwiz.ca/collections/gmc-wheels-tires)
-  Updated: 2026-10-27T20:39:25Z
-  Total Products: 1
-- [Infiniti Wheels Tires](https://wheelwiz.ca/collections/infiniti-wheels-tires)
-  Updated: 2026-06-06T06:47:57Z
-  Total Products: 0
-- [Hyundai Wheels Tires](https://wheelwiz.ca/collections/hyundai-wheels-tires): We have a huge range of aftermarket Hyundai tires and rims sourced from leading brands in the industry. Browse our Hyundai wheels for  and upgrade today.
-  Updated: 2026-06-06T06:47:56Z
-  Total Products: 0
-- [Jaguar Wheels Tires](https://wheelwiz.ca/collections/jaguar-wheels-tires)
-  Updated: 2026-06-06T06:48:01Z
-  Total Products: 0
-- [Alfa Romeo Wheels Tires](https://wheelwiz.ca/collections/alfa-romeo-wheels-tires)
-  Updated: 2026-06-06T06:46:53Z
-  Total Products: 0
-- [Audi Wheels Tires](https://wheelwiz.ca/collections/audi-wheels-tires): Upgrade to top-quality aftermarket Audi rims and tires and enjoy improved looks and ride quality. Browse our Audi wheels for  to find the perfect fit.
-  Updated: 2026-06-06T06:47:02Z
-  Total Products: 0
-- [Aston Martin Wheels Tires](https://wheelwiz.ca/collections/aston-martin-wheels-tires)
-  Updated: 2026-06-06T06:46:59Z
-  Total Products: 0
-- [Bentley Wheels Tires](https://wheelwiz.ca/collections/bentley-wheels-tires)
-  Updated: 2026-06-06T06:47:05Z
-  Total Products: 0
-- [Bugatti Wheels Tires](https://wheelwiz.ca/collections/bugatti-wheels-tires)
-  Updated: 2026-06-06T06:47:16Z
-  Total Products: 0
-- [Acura Wheels Tires](https://wheelwiz.ca/collections/acura-wheels-tires): Discover perfect fitment for your Acura with our extensive wheel collection. From sleek MDX options to sporty Integra styles, we offer Canadian-crafted quality with  compatibility. Elevate your vehicle's performance and appearance with wheels specifically designed for Acura models. Shop with confidence backed by our 100% fitment guarantee.
-  Updated: 2026-12-01T12:42:06Z
-  Total Products: 0
-- [Jeep Wheels Tires](https://wheelwiz.ca/collections/jeep-wheels-tires): Canada's most trusted online source for aftermarket Jeep rims and tires. Explore our extensive range of Jeep wheels for  and upgrade your vehicle today.
-  Updated: 2026-10-27T20:39:25Z
-  Total Products: 1
-- [Karma Wheels Tires](https://wheelwiz.ca/collections/karma-wheels-tires)
-  Updated: 2026-06-06T06:48:03Z
-  Total Products: 0
-- [Kia Wheels Tires](https://wheelwiz.ca/collections/kia-wheels-tires)
-  Updated: 2026-06-06T06:48:04Z
-  Total Products: 0
-- [Lexus Wheels Tires](https://wheelwiz.ca/collections/lexus-wheels-tires): Shop high-quality aftermarket Lexus tires and rims at competitive prices. Our range of Lexus wheels for  caters to various makes and models. Find the perfect fit now.
-  Updated: 2026-06-06T06:48:11Z
-  Total Products: 0
-- [Lincoln Wheels Tires](https://wheelwiz.ca/collections/lincoln-wheels-tires)
-  Updated: 2026-06-06T06:48:13Z
-  Total Products: 0
-- [Land Rover Wheels Tires](https://wheelwiz.ca/collections/land-rover-wheels-tires)
-  Updated: 2026-06-06T06:48:09Z
-  Total Products: 0
-- [Lotus Wheels Tires](https://wheelwiz.ca/collections/lotus-wheels-tires)
-  Updated: 2026-06-06T06:48:14Z
-  Total Products: 0
-- [Mazda Wheels Tires](https://wheelwiz.ca/collections/mazda-wheels-tires): Dominate any terrain with top-quality Mazda tires and rims built with style and performance in mind. Our range of Mazda rims for  caters to various models. Shop now.
-  Updated: 2026-06-06T06:48:18Z
-  Total Products: 0
-- [Lucid Wheels](https://wheelwiz.ca/collections/lucid-wheels)
-  Updated: 2026-06-06T06:48:15Z
-  Total Products: 0
-- [Maserati Wheels Tires](https://wheelwiz.ca/collections/maserati-wheels-tires)
-  Updated: 2026-06-06T06:48:16Z
-  Total Products: 0
-- [McLaren Wheels Tires](https://wheelwiz.ca/collections/mclaren)
-  Updated: 2026-06-06T06:48:20Z
-  Total Products: 0
-- [Mini Wheels Tires](https://wheelwiz.ca/collections/mini-wheels-tires)
-  Updated: 2026-06-06T06:48:25Z
-  Total Products: 0
-- [Mercedes-Benz Wheels Tires](https://wheelwiz.ca/collections/mercedes-benz-wheels-tires): Explore premium Mercedes-Benz rims and tires for your specific make and model. Buy new Mercedes wheels now for an effortless upgrade in style and ride quality.
-  Updated: 2026-06-06T06:48:21Z
-  Total Products: 0
-- [Ram Wheels Tires](https://wheelwiz.ca/collections/ram-wheels-tires)
-  Updated: 2026-06-06T06:48:43Z
-  Total Products: 0
-- [Mitsubishi Wheels Tires](https://wheelwiz.ca/collections/mitsubishi-wheels-tires)
-  Updated: 2026-06-06T06:48:26Z
-  Total Products: 0
-- [Rivian Wheels Tires](https://wheelwiz.ca/collections/rivian-wheels-tires)
-  Updated: 2026-06-06T06:48:45Z
-  Total Products: 0
-- [Rolls Royce Wheels Tires](https://wheelwiz.ca/collections/rolls-royce-wheels-tires)
-  Updated: 2026-06-06T06:48:46Z
-  Total Products: 0
-- [Nissan Wheels Tires](https://wheelwiz.ca/collections/nissan-wheels-tires): Fast CA delivery of Nissan tires and rims. Upgrade your ride with our Nissan wheels for  and enjoy enhanced looks and performance. Finance options available.
-  Updated: 2026-06-06T06:48:31Z
-  Total Products: 0
-- [Subaru Wheels Tires](https://wheelwiz.ca/collections/subaru-wheels-tires): For quality aftermarket Subaru rims and tires with fast delivery, look no further than WheelWiz. Buy Subaru wheels for your make and model with a 100% fitment guarantee.
-  Updated: 2026-06-06T06:49:00Z
-  Total Products: 0
-- [Polestar Wheels Tires](https://wheelwiz.ca/collections/polestar-wheels-tires)
-  Updated: 2026-06-06T06:48:38Z
-  Total Products: 0
-- [Tesla Wheels Tires](https://wheelwiz.ca/collections/tesla-wheels-tires): Fast delivery of new aftermarket Tesla wheels Canada wide. Buy Tesla wheels online and save time, money, and effort. 100% fitment guarantee for peace of mind.
-  Updated: 2026-06-06T06:49:03Z
-  Total Products: 0
-- [Porsche Wheels Tires](https://wheelwiz.ca/collections/porsche-wheels-tires): Explore our Porsche wheels for  online and find the perfect fit for your vehicle model and driving style. Buy Porsche rims with fast CA delivery. We price match!
-  Updated: 2026-06-06T06:48:41Z
-  Total Products: 0
-- [Toyota Wheels Tires](https://wheelwiz.ca/collections/toyota-wheels-tires): Your one-stop shop for aftermarket Toyota rims and tires in Canada. Explore our Toyota wheels for  to find the perfect fit for your make and model. We price match!
-  Updated: 2026-06-06T06:49:09Z
-  Total Products: 0
-- [Volkswagen Wheels Tires](https://wheelwiz.ca/collections/volkswagen-wheels-tires): Find a fresh new upgrade for your old Volkswagen wheels. Get a great  on sleek VW rims and durable tires online. 100% fitment guarantee. Fast CA shipping.
-  Updated: 2026-06-06T06:49:12Z
-  Total Products: 0
-- [Volvo Wheels Tires](https://wheelwiz.ca/collections/volvo-wheels-tires)
-  Updated: 2026-06-06T06:49:14Z
-  Total Products: 0
-- [Saab Wheels](https://wheelwiz.ca/collections/saab-wheels)
-  Updated: 2026-06-06T06:48:47Z
-  Total Products: 0
-- [Suzuki Wheels Tires](https://wheelwiz.ca/collections/suzuki-wheels-tires)
-  Updated: 2026-06-06T06:49:02Z
-  Total Products: 0
-- [Think Wheels Tires](https://wheelwiz.ca/collections/think-wheels)
-  Updated: 2026-06-06T06:49:06Z
-  Total Products: 0
-- [Hummer Wheels](https://wheelwiz.ca/collections/hummer-wheels)
-  Updated: 2026-06-06T06:47:54Z
-  Total Products: 0
-- [Saturn Wheels](https://wheelwiz.ca/collections/saturn-wheels)
-  Updated: 2026-06-06T06:48:50Z
-  Total Products: 0
-- [Isuzu Wheels](https://wheelwiz.ca/collections/isuzu-wheels)
-  Updated: 2026-06-06T06:48:00Z
-  Total Products: 0
-- [Freightliner Wheels Tires](https://wheelwiz.ca/collections/freightliner-wheels-tires)
-  Updated: 2026-06-06T06:47:47Z
-  Total Products: 0
-- [Morgan Wheels](https://wheelwiz.ca/collections/morgan-wheels)
-  Updated: 2026-06-06T06:48:29Z
-  Total Products: 0
-- [Saleen Wheels](https://wheelwiz.ca/collections/saleen-wheels)
-  Updated: 2026-06-06T06:48:48Z
-  Total Products: 0
-- [Oldsmobile Wheels](https://wheelwiz.ca/collections/oldsmobile-wheels)
-  Updated: 2026-06-06T06:48:32Z
-  Total Products: 0
-- [Daewoo Wheels](https://wheelwiz.ca/collections/daewoo-wheels)
-  Updated: 2026-06-06T06:47:33Z
-  Total Products: 0
-- [Am General Wheels](https://wheelwiz.ca/collections/am-general-wheels)
-  Updated: 2026-06-06T06:46:54Z
-  Total Products: 0
-- [Plymouth Wheels](https://wheelwiz.ca/collections/plymouth-wheels)
-  Updated: 2026-06-06T06:48:36Z
-  Total Products: 0
-- [Lamborghini Wheels Tires](https://wheelwiz.ca/collections/lamborghini-wheels-tires)
-  Updated: 2026-06-06T06:48:07Z
-  Total Products: 0
-- [Panoz Wheels](https://wheelwiz.ca/collections/panoz-wheels)
-  Updated: 2026-06-06T06:48:34Z
-  Total Products: 0
-- [Eagle Wheels](https://wheelwiz.ca/collections/eagle-wheels)
-  Updated: 2026-06-06T06:47:38Z
-  Total Products: 0
-- [Geo Wheels](https://wheelwiz.ca/collections/geo-wheels)
-  Updated: 2026-06-06T06:47:50Z
-  Total Products: 0
-- [Lada Wheels](https://wheelwiz.ca/collections/lada-wheels)
-  Updated: 2026-06-06T06:48:06Z
-  Total Products: 0
-- [Asuna Wheels](https://wheelwiz.ca/collections/asuna-wheels)
-  Updated: 2026-06-06T06:47:01Z
-  Total Products: 0
-- [Daihatsu Wheels](https://wheelwiz.ca/collections/daihatsu-wheels)
-  Updated: 2026-06-06T06:47:34Z
-  Total Products: 0
-- [Yugo Wheels Tires](https://wheelwiz.ca/collections/yugo-wheels-tires)
-  Updated: 2026-06-06T06:49:25Z
-  Total Products: 0
-- [Peugeot Wheels](https://wheelwiz.ca/collections/peugeot-wheels)
-  Updated: 2026-06-06T06:48:35Z
-  Total Products: 0
-- [Sterling Wheels](https://wheelwiz.ca/collections/sterling-wheels)
-  Updated: 2026-06-06T06:48:58Z
-  Total Products: 0
-- [Merkur Wheels](https://wheelwiz.ca/collections/merkur-wheels)
-  Updated: 2026-06-06T06:48:23Z
-  Total Products: 0
-- [American Motors Wheels Tires](https://wheelwiz.ca/collections/american-motors-wheels-tires)
-  Updated: 2026-06-06T06:46:55Z
-  Total Products: 0
-- [Mercury Wheels Tires](https://wheelwiz.ca/collections/mercury-wheels-tires)
-  Updated: 2026-06-06T06:48:22Z
-  Total Products: 0
-- [Smart Wheels Tires](https://wheelwiz.ca/collections/smart-wheels-tires)
-  Updated: 2026-06-06T06:48:55Z
-  Total Products: 0
-- [Spyker Wheels Tires](https://wheelwiz.ca/collections/spyker-wheels-tires)
-  Updated: 2026-06-06T06:48:56Z
-  Total Products: 0
-- [Mobility Ventures Wheels Tires](https://wheelwiz.ca/collections/mobility-ventures-wheels-tires)
-  Updated: 2026-06-06T06:48:28Z
-  Total Products: 0
-- [Renault Wheels](https://wheelwiz.ca/collections/renault-wheels)
-  Updated: 2026-06-06T06:48:44Z
-  Total Products: 0
-- [Scion Wheels Tires](https://wheelwiz.ca/collections/scion-wheels-tires)
-  Updated: 2026-06-06T06:48:51Z
-  Total Products: 0
-- [Bertone Wheels](https://wheelwiz.ca/collections/bertone-wheels)
-  Updated: 2026-06-06T06:47:07Z
-  Total Products: 0
-- [DeLorean Wheels](https://wheelwiz.ca/collections/delorean-wheels)
-  Updated: 2026-06-06T06:47:35Z
-  Total Products: 0
-- [SRT Wheels Tires](https://wheelwiz.ca/collections/srt-wheels-tires)
-  Updated: 2026-06-06T06:48:57Z
-  Total Products: 0
-- [Lancia Wheels](https://wheelwiz.ca/collections/lancia-wheels)
-  Updated: 2026-06-06T06:48:08Z
-  Total Products: 0
-- [Triumph Wheels Tires](https://wheelwiz.ca/collections/triumph-wheels)
-  Updated: 2026-06-06T06:49:10Z
-  Total Products: 0
-- [MG Wheels](https://wheelwiz.ca/collections/mg-wheels)
-  Updated: 2026-06-06T06:48:24Z
-  Total Products: 0
-- [Opel Wheels](https://wheelwiz.ca/collections/opel-wheels)
-  Updated: 2026-06-06T06:48:33Z
-  Total Products: 0
-- [Coda](https://wheelwiz.ca/collections/coda)
-  Updated: 2026-06-06T06:47:30Z
-  Total Products: 0
-- [Shelby Wheels](https://wheelwiz.ca/collections/shelby-wheels)
-  Updated: 2026-06-06T06:48:54Z
-  Total Products: 0
-- [Avanti Wheels](https://wheelwiz.ca/collections/avanti-wheels)
-  Updated: 2026-06-06T06:47:03Z
-  Total Products: 0
-- [Studebaker Wheels](https://wheelwiz.ca/collections/studebaker-wheels)
-  Updated: 2026-06-06T06:48:59Z
-  Total Products: 0
-- [Fisker Wheels Tires](https://wheelwiz.ca/collections/fisker-wheels-tires)
-  Updated: 2026-06-06T06:47:45Z
-  Total Products: 0
-- [Pontiac Wheels](https://wheelwiz.ca/collections/pontiac-wheels)
-  Updated: 2026-06-06T06:48:39Z
-  Total Products: 0
-- [Maybach Wheels Tires](https://wheelwiz.ca/collections/maybach-wheels-tires)
-  Updated: 2026-06-06T06:48:17Z
-  Total Products: 0
-- [WinGuard Sport 2 Wheels Tires](https://wheelwiz.ca/collections/winguard-sport-2-wheels-tires)
-  Updated: 2026-06-06T06:49:24Z
-  Total Products: 0
-- [CP671 Wheels Tires](https://wheelwiz.ca/collections/cp671-wheels-tires)
-  Updated: 2026-06-06T06:47:31Z
-  Total Products: 0
-- [VPG Wheels Tires](https://wheelwiz.ca/collections/vpg-wheels-tires)
-  Updated: 2026-06-06T06:49:15Z
-  Total Products: 0
-- [AVID S34F Wheels Tires](https://wheelwiz.ca/collections/avid-s34f-wheels-tires)
-  Updated: 2026-06-06T06:47:04Z
-  Total Products: 0
-- [Ford Wheels Tires](https://wheelwiz.ca/collections/ford-wheels-tires): Discover a huge range of Ford rims and tires at WheelWiz. We source the greatest brands and provide exceptional service. Get a great  on a new set of wheels today.
-  Updated: 2026-10-27T20:39:25Z
-  Total Products: 3
-- [VinFast Wheels Tires](https://wheelwiz.ca/collections/vinfast-wheels-tires)
-  Updated: 2026-06-06T06:49:11Z
-  Total Products: 0
-- [International Wheels Tires](https://wheelwiz.ca/collections/international-wheels-tires)
-  Updated: 2026-06-06T06:47:59Z
-  Total Products: 0
-- [Lionhart](https://wheelwiz.ca/collections/lionhart)
-  Updated: 2026-12-24T18:39:18Z
-  Total Products: 239
-- [Greentrac](https://wheelwiz.ca/collections/greentrac)
-  Updated: 2026-12-18T18:46:33Z
-  Total Products: 318
-- [Versatyre](https://wheelwiz.ca/collections/versatyre)
-  Updated: 2026-08-27T18:03:35Z
-  Total Products: 209
-- [Venom Power](https://wheelwiz.ca/collections/venom-power-1)
-  Updated: 2026-12-24T18:39:19Z
-  Total Products: 852
-- [Haida](https://wheelwiz.ca/collections/haida)
-  Updated: 2026-10-07T22:34:12Z
-  Total Products: 1611
-- [DIM](https://wheelwiz.ca/collections/dim): Discover premium DIM wheels with sleek designs and exceptional durability. Our collection features stylish Black Silver Lip and Hyber Black finishes in various sizes from 17" to 18" with multiple bolt patterns. Enjoy fast shipping, 100% fitment guarantee, and Canadian customer service excellence.
-  Updated: 2026-12-01T12:43:57Z
-  Total Products: 22
-- [XF Off-Road](https://wheelwiz.ca/collections/xf-off-road)
-  Updated: 2026-12-17T18:46:55Z
-  Total Products: 1250
-- [GT Off-Road](https://wheelwiz.ca/collections/gt-off-road)
-  Updated: 2026-12-18T18:53:33Z
-  Total Products: 943
-- [Sentali](https://wheelwiz.ca/collections/sentali)
-  Updated: 2026-12-24T18:46:12Z
-  Total Products: 7874
-- [Fast Wheels Collection July 2023](https://wheelwiz.ca/collections/fast-wheels-collection-july-2023): Get an Extra 10% Off a set of Fast, Fast HD, Braelin or Replika Wheels. Offer valid from June 30th to July 7. See offers and coupons for additional details.
-  Updated: 2026-11-06T21:15:40Z
-  Total Products: 6
-- [Fast wheels (Low Value Klaviyo)](https://wheelwiz.ca/collections/fast-wheels-low-value-kalviyo)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 2159
-- [Fast Wheels (High Value Klaviyo)](https://wheelwiz.ca/collections/fast-wheels-high-value-klaviyo)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 1937
-- [Replika (Low Value Klaviyo)](https://wheelwiz.ca/collections/replika-low-value-klaviyo)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 561
-- [Replika (High value Klaviyo)](https://wheelwiz.ca/collections/replika-high-value-klaviyo)
-  Updated: 2026-12-16T02:34:25Z
-  Total Products: 28
-- [Braelin (Low Value Klaviyo)](https://wheelwiz.ca/collections/braelin-low-value-klaviyo)
-  Updated: 2026-12-23T02:34:30Z
-  Total Products: 1922
-- [Braelin (High Value Klaviyo)](https://wheelwiz.ca/collections/braelin-high-value-klaviyo)
-  Updated: 2026-12-23T02:34:30Z
-  Total Products: 5009
-- [Fast HD (Low Value Klaviyo)](https://wheelwiz.ca/collections/fast-hd-low-value-klaviyo)
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 509
-- [Fast HD (High Value Klaviyo)](https://wheelwiz.ca/collections/fast-hd-high-value-klaviyo)
-  Updated: 2026-12-15T18:35:17Z
-  Total Products: 149
-- [Fast Wheels Collection](https://wheelwiz.ca/collections/fast-wheels-collection): A collection of all Fast Wheels models with their respective brands.
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 12410
-- [Sentali & GT-Offroad Wheels Collection](https://wheelwiz.ca/collections/sentali-gt-offroad-wheels-collection): Browse our selection of Sentali & GT-Offroad wheels.
-  Updated: 2026-12-24T18:46:12Z
-  Total Products: 8817
-- [Sentali & GT Off-Road Wheels Aug 2023](https://wheelwiz.ca/collections/sentali-gt-offroad-july-2023): Get an Extra 10% Off a set of Sentali & GT Off-road wheels. Offer valid from Aug 2 - Aug 9, 2023. See offers and coupons for additional details.
-  Updated: 2026-11-14T13:01:20Z
-  Total Products: 6
-- [Method Race Wheels](https://wheelwiz.ca/collections/method-race-wheels)
-  Updated: 2026-12-24T18:47:10Z
-  Total Products: 1571
-- [GMZ Race Products](https://wheelwiz.ca/collections/gmz-race-products)
-  Updated: 2026-06-06T06:38:39Z
-  Total Products: 0
-- [Gift Cards](https://wheelwiz.ca/collections/gift-cards): Shop Wheelwiz Gift Cards. Our gift cards are the perfect choice to send to your friends or family to help them save on their next purchase of wheels, tires or accessories.
-  Updated: 2026-06-06T06:38:36Z
-  Total Products: 1
-- [Dunlop](https://wheelwiz.ca/collections/dunlop): Discover exceptional performance with Dunlop tires. From winter-ready SJ8 models to high-performance SPORT MAXX options, our premium selection offers superior traction, durability and reliability for every driving condition. Find the perfect fit for your vehicle with our extensive range of sizes and specialized designs.
-  Updated: 2026-12-18T18:46:40Z
-  Total Products: 2583
-- [Forged Offroad](https://wheelwiz.ca/collections/forged-offroad): Shop Forged Offroad Wheels at Wheelwiz today and get your truck ready for it's next offroad adventure.
-  Updated: 2026-12-22T12:21:25Z
-  Total Products: 61
-- [All wheels except RWC](https://wheelwiz.ca/collections/all-wheels-except-rwc)
-  Updated: 2026-12-24T18:51:40Z
-  Total Products: 231351
-- [Fuel Tires](https://wheelwiz.ca/collections/fuel-tires)
-  Updated: 2026-12-05T18:39:11Z
-  Total Products: 94
-- [Vision Wheels  - Feb 2024](https://wheelwiz.ca/collections/vision-wheels--feb-2024): Enjoy 15% off select Vision Wheels only for a limited time. No  code necessary and wheels must be in stock at time of purchase. Hurry, while quantities last.
-  Updated: 2026-06-06T06:45:35Z
-  Total Products: 0
-- [Azara](https://wheelwiz.ca/collections/azara): Discover premium Azara wheels for your vehicle. From sleek black machined finishes to striking gold accents, our collection offers superior quality and  fitment. Available in multiple sizes from 18" to 22" with various bolt patterns, these Canadian- wheels combine style and performance for the perfect upgrade.
-  Updated: 2026-12-04T18:47:15Z
-  Total Products: 86
-- [Spec-1](https://wheelwiz.ca/collections/spec-1)
-  Updated: 2026-12-18T18:53:33Z
-  Total Products: 359
-- [Vortek](https://wheelwiz.ca/collections/vortek)
-  Updated: 2026-12-15T18:48:30Z
-  Total Products: 609
-- [MPW](https://wheelwiz.ca/collections/mpw)
-  Updated: 2026-06-06T06:40:52Z
-  Total Products: 124
-- [Veloche](https://wheelwiz.ca/collections/veloche)
-  Updated: 2026-06-06T06:45:23Z
-  Total Products: 201
-- [Baccarat](https://wheelwiz.ca/collections/baccarat)
-  Updated: 2026-05-19T19:34:27Z
-  Total Products: 125
-- [Detroit](https://wheelwiz.ca/collections/detroit)
-  Updated: 2026-05-19T19:34:27Z
-  Total Products: 48
-- [Akita](https://wheelwiz.ca/collections/akita)
-  Updated: 2026-05-19T19:34:27Z
-  Total Products: 93
-- [Oversize Tires](https://wheelwiz.ca/collections/oversize-tires)
-  Updated: 2026-12-24T02:39:40Z
-  Total Products: 1060
-- [Ghost Wheels](https://wheelwiz.ca/collections/ghost-wheels)
-  Updated: 2026-10-18T11:18:45Z
-  Total Products: 7
-- [4Play](https://wheelwiz.ca/collections/4play): Discover exceptional craftsmanship with 4Play's custom wheel collection. Each wheel features precision engineering and stylish designs including gloss black with brushed face and tinted clear finishes. Perfect for trucks and SUVs with 5x127 and 6x139.7 bolt patterns, these wheels combine durability with eye-catching aesthetics for the ultimate vehicle upgrade.
-  Updated: 2026-12-17T18:44:55Z
-  Total Products: 417
-- [Defiant](https://wheelwiz.ca/collections/defiant): Discover premium Defiant wheels for your vehicle. From sleek matte black finishes to bold bronze designs, our collection offers superior quality and style. Available in multiple sizes from 17" to 22" with various offsets to fit your specific vehicle. Canadian-owned with 100% fitment guarantee.
-  Updated: 2026-12-13T02:44:39Z
-  Total Products: 85
-- [OE Wheels](https://wheelwiz.ca/collections/oe-wheels)
-  Updated: 2026-12-19T18:44:14Z
-  Total Products: 718
-- [Sentali Luxx](https://wheelwiz.ca/collections/sentali-luxx)
-  Updated: 2026-06-06T06:43:15Z
-  Total Products: 0
-- [YKW Replica](https://wheelwiz.ca/collections/ykw-replica)
-  Updated: 2026-11-12T18:53:20Z
-  Total Products: 171
-- [Wheelwiz Summer  2024](https://wheelwiz.ca/collections/summer--2024)
-  Updated: 2026-12-24T18:46:12Z
-  Total Products: 12084
-- [True Low Profit Wheels (>$60) Only](https://wheelwiz.ca/collections/low-true-profit-wheels-60)
-  Updated: 2026-12-24T18:47:27Z
-  Total Products: 6601
-- [True Medium Profit Wheels ($60-$80) Only](https://wheelwiz.ca/collections/true-medium-profit-wheels-60-80)
-  Updated: 2026-12-24T18:55:59Z
-  Total Products: 5769
-- [True High Profit Wheels ($80-$120) excluding BBS, OZ, Sparco, MSW](https://wheelwiz.ca/collections/true-high-profit-wheels-80-120)
-  Updated: 2026-12-24T18:47:10Z
-  Total Products: 12218
-- [True Huge Profit Wheels ($120+) Only](https://wheelwiz.ca/collections/true-huge-profit-wheels-120-only)
-  Updated: 2026-12-24T18:47:48Z
-  Total Products: 17225
-- [True Medium Profit Tires ($60-$80) Only](https://wheelwiz.ca/collections/true-medium-profit-tires-60-80-only)
-  Updated: 2026-12-24T19:05:24Z
-  Total Products: 2646
-- [True Large Profit Tires ($80 - $120) Only](https://wheelwiz.ca/collections/true-large-profit-tires-60-80-only)
-  Updated: 2026-12-24T19:05:24Z
-  Total Products: 3065
-- [True Huge Profit Tires ($120+) Only](https://wheelwiz.ca/collections/true-huge-profit-tires-60-80-only)
-  Updated: 2026-12-24T18:40:02Z
-  Total Products: 2044
-- [True Low Profit Tires (<$60) Only](https://wheelwiz.ca/collections/true-low-profit-tires-60-80-only)
-  Updated: 2026-12-24T19:05:23Z
-  Total Products: 5784
-- [In Stock Wheels](https://wheelwiz.ca/collections/in-stock-wheels)
-  Updated: 2026-12-24T18:56:00Z
-  Total Products: 58951
-- [All In Stock MSRP Tires](https://wheelwiz.ca/collections/all-in-stock-msrp-tires)
-  Updated: 2026-12-24T18:40:12Z
-  Total Products: 20446
-- [True Huge Profit Wheels ($120+) excluding BBS, OZ, Sparco, MSW](https://wheelwiz.ca/collections/true-huge-profit-wheels-120-excluding-bbs)
-  Updated: 2026-12-24T18:47:39Z
-  Total Products: 15505
-- [Parts V2](https://wheelwiz.ca/collections/parts-1): Discover our vast collection of aftermarket parts for your vehicle. From lighting to suspension to leveling kits, we offer a multitude of parts to fit you and your cars needs.
-  Updated: 2026-12-18T18:33:11Z
-  Total Products: 5588
-- [Wheelwiz Products](https://wheelwiz.ca/collections/wheelwiz-products)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 6
-- [September Flash ](https://wheelwiz.ca/collections/september-flash-)
-  Updated: 2026-12-24T18:42:34Z
-  Total Products: 2649
-- [Continental VikingContact 7](https://wheelwiz.ca/collections/continental-vikingcontact-7)
-  Updated: 2026-12-23T18:39:32Z
-  Total Products: 138
-- [Michelin X-Ice Snow](https://wheelwiz.ca/collections/michelin-x-ice-snow)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 276
-- [Bridgestone Blizzak WS90](https://wheelwiz.ca/collections/bridgestone-blizzak-ws90)
-  Updated: 2026-12-24T02:39:11Z
-  Total Products: 53
-- [Yokohama IceGUARD iG53](https://wheelwiz.ca/collections/yokohama-iceguard-ig53)
-  Updated: 2026-12-22T02:39:52Z
-  Total Products: 36
-- [Continental IceContact XTRM](https://wheelwiz.ca/collections/continental-icecontact-xtrm)
-  Updated: 2026-12-24T10:39:11Z
-  Total Products: 186
-- [Falken WINTERPEAK F-ICE 1](https://wheelwiz.ca/collections/falken-winterpeak-f-ice-1)
-  Updated: 2026-12-24T02:39:43Z
-  Total Products: 80
-- [Nankang ESSN-1](https://wheelwiz.ca/collections/nankang-essn-1)
-  Updated: 2026-12-21T12:15:55Z
-  Total Products: 116
-- [Nexen WinGuard Sport 2](https://wheelwiz.ca/collections/nexen-winguard-sport-2)
-  Updated: 2026-12-22T18:39:12Z
-  Total Products: 122
-- [Michelin X-Ice Snow SUV](https://wheelwiz.ca/collections/michelin-x-ice-snow-suv)
-  Updated: 2026-09-22T23:28:08Z
-  Total Products: 0
-- [Bridgestone BLIZZAK DM-V2](https://wheelwiz.ca/collections/bridgestone-blizzak-dm-v2)
-  Updated: 2026-12-18T18:46:04Z
-  Total Products: 70
-- [Yokohama IceGUARD G075](https://wheelwiz.ca/collections/yokohama-iceguard-g075)
-  Updated: 2026-12-18T02:39:34Z
-  Total Products: 55
-- [Bridgestone BLIZZAK LT](https://wheelwiz.ca/collections/bridgestone-blizzak-lt)
-  Updated: 2026-12-21T18:39:15Z
-  Total Products: 11
-- [Falken Eurowinter HS01](https://wheelwiz.ca/collections/falken-eurowinter-hs01)
-  Updated: 2026-12-24T02:39:44Z
-  Total Products: 44
-- [Nankang ICE-2](https://wheelwiz.ca/collections/nankang-ice-2)
-  Updated: 2026-12-12T12:27:44Z
-  Total Products: 17
-- [Falken Espia EPZ II SUV](https://wheelwiz.ca/collections/falken-espia-epz-ii-suv)
-  Updated: 2026-12-23T18:39:19Z
-  Total Products: 15
-- [Nexen WinGuard WINSPIKE 3](https://wheelwiz.ca/collections/nexen-winguard-winspike-3)
-  Updated: 2026-12-23T18:39:13Z
-  Total Products: 318
-- [Falken Espia EPZ II](https://wheelwiz.ca/collections/falken-espia-epz-ii)
-  Updated: 2026-12-24T02:39:43Z
-  Total Products: 27
-- [Nexen WinGuard Sport 2 SUV](https://wheelwiz.ca/collections/nexen-winguard-sport-2-suv)
-  Updated: 2026-12-16T02:37:44Z
-  Total Products: 9
-- [Nankang SV-4](https://wheelwiz.ca/collections/nankang-sv-4)
-  Updated: 2026-11-27T12:21:07Z
-  Total Products: 30
-- [Tier 1 Winter  Products](https://wheelwiz.ca/collections/tier-1-winter--products)
-  Updated: 2026-06-06T06:49:07Z
-  Total Products: 0
-- [Tier 2 Winter  Products](https://wheelwiz.ca/collections/tier-2-winter--products)
-  Updated: 2026-06-06T06:49:08Z
-  Total Products: 0
-- [Tier 1 Wheel Merchandising - Winter 2024/5](https://wheelwiz.ca/collections/tier-1-wheel-merchandising-winter-2024-5)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 7415
-- [Tier 2 Wheel Merchandising - Winter 2024/5](https://wheelwiz.ca/collections/tier-2-wheel-merchandising-winter-2024-5)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 533
-- [BZ4X](https://wheelwiz.ca/collections/bz4x)
-  Updated: 2026-12-19T18:51:54Z
-  Total Products: 7
-- [Zmax](https://wheelwiz.ca/collections/zmax)
-  Updated: 2026-12-24T18:39:14Z
-  Total Products: 475
-- [Kumho](https://wheelwiz.ca/collections/kumho)
-  Updated: 2026-12-24T18:39:14Z
-  Total Products: 238
-- [Oversize Tires Fastco](https://wheelwiz.ca/collections/oversized-tires-fastco)
-  Updated: 2026-12-24T03:04:49Z
-  Total Products: 48
-- [Thanksgiving  2024](https://wheelwiz.ca/collections/thanksgiving--2024): Shop our Thanksgiving  and get up to 10% Off select products. Limited time only!
-  Updated: 2026-12-24T18:51:40Z
-  Total Products: 35482
-- [Shit Margin](https://wheelwiz.ca/collections/shit-margin)
-  Updated: 2026-12-24T19:05:23Z
-  Total Products: 12912
-- [New Year  2025](https://wheelwiz.ca/collections/new-year--2025)
-  Updated: 2026-12-24T19:05:23Z
-  Total Products: 180770
-- [Kelly](https://wheelwiz.ca/collections/kelly)
-  Updated: 2026-12-24T02:40:07Z
-  Total Products: 789
-- [Delmax](https://wheelwiz.ca/collections/delmax)
-  Updated: 2026-08-17T01:17:01Z
-  Total Products: 1
-- [Fronway](https://wheelwiz.ca/collections/fronway): Discover exceptional Fronway tires with  performance for all Canadian driving conditions. From the rugged ICEMASTER II for harsh winters to the versatile ICEPOWER 868 for everyday reliability, our selection offers superior traction and durability. Find your perfect tire match with our 100% fitment guarantee today!
-  Updated: 2026-12-08T18:40:52Z
-  Total Products: 65
-- [Pace](https://wheelwiz.ca/collections/pace)
-  Updated: 2026-11-04T18:40:31Z
-  Total Products: 27
-- [Sailun](https://wheelwiz.ca/collections/sailun)
-  Updated: 2026-12-24T18:39:30Z
-  Total Products: 2230
-- [Canadian Owned Wheel Brands](https://wheelwiz.ca/collections/canadian-brands): Support local and shop our collection of Canadian owned wheel brands.
-  Updated: 2026-12-24T18:51:40Z
-  Total Products: 30157
-- [DTD](https://wheelwiz.ca/collections/dtd)
-  Updated: 2026-11-14T12:57:19Z
-  Total Products: 290
-- [Tire Weight Collection](https://wheelwiz.ca/collections/tire-weight-collection): Collection of tires that have a weight attributed to them
-  Updated: 2026-12-24T18:40:12Z
-  Total Products: 17336
-- [DAI Eligible](https://wheelwiz.ca/collections/dai-eligible)
-  Updated: 2026-05-19T19:34:30Z
-  Total Products: 0
-- [Wheel-1 Wheels](https://wheelwiz.ca/collections/wheel-1-wheels)
-  Updated: 2026-12-23T17:19:56Z
-  Total Products: 11259
-- [Oversize Tires: Diameter & Prefix](https://wheelwiz.ca/collections/oversized-tires-25)
-  Updated: 2026-12-24T18:40:06Z
-  Total Products: 14868
-- [Tire ](https://wheelwiz.ca/collections/tire-)
-  Updated: 2026-11-18T02:41:34Z
-  Total Products: 3
-- [Oversize Tires: Weight](https://wheelwiz.ca/collections/oversized-tires-weight)
-  Updated: 2026-12-24T18:39:18Z
-  Total Products: 13077
-- [Oversized Tires: Diameter Fastco](https://wheelwiz.ca/collections/oversized-tires-diameter-fastco)
-  Updated: 2026-12-24T02:40:31Z
-  Total Products: 198
-- [Oversized Tires: Diameter TDG](https://wheelwiz.ca/collections/oversized-tires-diameter-tdg)
-  Updated: 2026-12-24T18:40:03Z
-  Total Products: 837
-- [EV Forged](https://wheelwiz.ca/collections/ev-forged): Discover premium EV Forged wheels engineered for electric vehicles. Our collection features sleek black finishes, precise fitment, and durable construction. Available in multiple sizes from 7.5" to 9.5" with various offsets to perfectly complement your vehicle. Canadian-owned with 100% fitment guarantee.
-  Updated: 2026-12-21T18:36:18Z
-  Total Products: 11
-- [Pro Comp Alloys](https://wheelwiz.ca/collections/pro-comp-alloys)
-  Updated: 2026-12-18T12:20:45Z
-  Total Products: 501
-- [Method Race Wheels](https://wheelwiz.ca/collections/method-race-wheels-1)
-  Updated: 2026-12-24T18:47:10Z
-  Total Products: 1571
-- [Extra Freight - Group 1](https://wheelwiz.ca/collections/extra-freight-group-1): All wheels that require extra freight charges. This means alternative WP warehouses, OZ Racing Italy, MRR and OE.
-  Updated: 2026-12-24T18:42:35Z
-  Total Products: 4427
-- [Oversized Tires: Diameter Auto Country](https://wheelwiz.ca/collections/oversize-tire-diameter-auto-country)
-  Updated: 2026-12-24T18:40:02Z
-  Total Products: 756
-- [Oversized Tires: Diameter Wheel-1](https://wheelwiz.ca/collections/oversized-tires-diameter-wheel-1)
-  Updated: 2026-12-23T02:41:02Z
-  Total Products: 38
-- [Oversized Tires: Diameter DAI](https://wheelwiz.ca/collections/oversized-tires-diameter-dai)
-  Updated: 2026-12-23T18:40:12Z
-  Total Products: 71
-- [All Products - Wheelwiz Mounting](https://wheelwiz.ca/collections/wheelwiz-mounting-all-products): Mounting eligible products (wheels & tires)
-  Updated: 2026-12-24T19:08:29Z
-  Total Products: 28261
-- [Requires Freight Group 1](https://wheelwiz.ca/collections/requires-freight)
-  Updated: 2026-12-24T18:42:35Z
-  Total Products: 4427
-- [Extra Freight - Group 2](https://wheelwiz.ca/collections/extra-freight-group-2)
-  Updated: 2026-12-22T12:21:25Z
-  Total Products: 2159
-- [Extra Freight - Group 3](https://wheelwiz.ca/collections/extra-freight-group-3)
-  Updated: 2026-12-17T18:45:38Z
-  Total Products: 5839
-- [Extra Freight - Group 4](https://wheelwiz.ca/collections/extra-freight-group-4)
-  Updated: 2026-12-23T02:40:25Z
-  Total Products: 329
-- [Supplier: MRR](https://wheelwiz.ca/collections/supplier-mrr)
-  Updated: 2026-12-17T02:51:43Z
-  Total Products: 5904
-- [Avix](https://wheelwiz.ca/collections/avix): Discover premium off-road capability with Avix TRAILTEK R/T tires. Engineered for exceptional traction on challenging terrain, these rugged tires feature aggressive tread patterns that conquer mud, rocks, and trails with ease. Available in multiple sizes from 17" to 22" to fit your vehicle perfectly.
-  Updated: 2026-12-23T02:40:24Z
-  Total Products: 28
-- [18 inch Wheels](https://wheelwiz.ca/collections/18-inch-wheels): Shop our extensive collection of 18 inch wheels. All popular wheel brands shown below. Use the vehicle configurator to get a curated selection for your car.
-  Updated: 2026-12-24T18:56:00Z
-  Total Products: 11641
-- [20 inch Wheels](https://wheelwiz.ca/collections/20-inch-wheels): Shop our extensive collection of 20 inch wheels. All popular wheel brands shown below. Use the vehicle configurator to get a curated selection for your car.
-  Updated: 2026-12-24T18:55:58Z
-  Total Products: 17731
-- [Winter Wheel Collection](https://wheelwiz.ca/collections/winter-wheel-collection)
-  Updated: 2026-12-24T02:38:48Z
-  Total Products: 167
-- [EV Wheels](https://wheelwiz.ca/collections/ev-wheels): Explore our wide range of wheels designed for electric vehicles. Our EV wheels are lightweight, flow-formed, and built to extend your range.
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 1797
-- [Tuner Wheels](https://wheelwiz.ca/collections/tuner-wheels): Shop our tuner wheels collection and find the perfect set of lightweight alloy wheels in 16" – 22" sizes, staggered fitments available in gloss, satin or matte finishes. Improve your cars handling, reduce weight, and get the look you always wanted. Discover our vast collection from all popular brands.
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 29892
-- [Maxtrek](https://wheelwiz.ca/collections/maxtrek)
-  Updated: 2026-12-23T18:35:21Z
-  Total Products: 1346
-- [Minerva](https://wheelwiz.ca/collections/minerva)
-  Updated: 2026-12-08T02:41:15Z
-  Total Products: 1307
-- [Ferrada Wheels](https://wheelwiz.ca/collections/ferrada-wheels): Elevate your ride with Ferrada's premium luxury wheels. From sleek matte black finishes to striking chrome lips, our extensive collection offers unparalleled style and performance. Featuring multiple sizes from 19" to 24" with various offsets, these high-quality wheels deliver both stunning aesthetics and exceptional durability for discerning drivers.
-  Updated: 2026-12-01T12:44:27Z
-  Total Products: 3424
-- [Mileking](https://wheelwiz.ca/collections/mileking)
-  Updated: 2026-12-12T18:39:13Z
-  Total Products: 391
-- [Rydanz](https://wheelwiz.ca/collections/rydanz)
-  Updated: 2026-12-24T18:39:19Z
-  Total Products: 250
-- [Arvano](https://wheelwiz.ca/collections/arvano): Discover premium Arvano wheels with fast shipping and 100% fitment guarantee. Our collection features the popular ART-3 model in gloss black finish, available in various sizes from 20" to 24". Perfect for enhancing your vehicle's appearance with Canadian-owned expertise and winter- durability.
-  Updated: 2026-12-01T12:43:12Z
-  Total Products: 50
-- [Fastco Products (wheels and tires)](https://wheelwiz.ca/collections/fastco-products-wheels-and-tires)
-  Updated: 2026-12-24T18:39:56Z
-  Total Products: 17418
-- [WW and DAI Package Products](https://wheelwiz.ca/collections/ww-and-dai-packages)
-  Updated: 2026-12-24T19:08:30Z
-  Total Products: 28661
-- [Solutionist Car Care](https://wheelwiz.ca/collections/solutionist-car-care): Discover the Solutionist car care and cleaning products brand. Owned and operated by two Canadian brothers from Montreal, Solutionist is driven by a shared passion for automotive care, performance, and precision. Discover Solutionist's high-quality, effective products that are safe to use, utilize greener chemicals whenever possible, and are intelligently designed to prevent a bloated product line. Every formula meets the exacting standards we have for our own vehicles
-  Updated: 2026-10-14T11:27:29Z
-  Total Products: 8
-- [DAI Transbec Wheels](https://wheelwiz.ca/collections/dai-transbec-wheels)
-  Updated: 2026-12-24T18:51:40Z
-  Total Products: 2071
-- [Packages Fastco](https://wheelwiz.ca/collections/packages-fastco)
-  Updated: 2026-12-24T18:59:55Z
-  Total Products: 13507
-- [Popular Winter Wheels](https://wheelwiz.ca/collections/popular-winter-wheels): Shop our best- winter wheels.
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 10
-- [BFCM Big Hitters 1](https://wheelwiz.ca/collections/bfcm-big-hitters-1)
-  Updated: 2026-12-23T02:43:41Z
-  Total Products: 173
-- [BFCM Big Hitters 2](https://wheelwiz.ca/collections/bfcm-big-hitters-1-copy)
-  Updated: 2026-12-01T11:24:51Z
-  Total Products: 0
-- [Steel Wheels 2025](https://wheelwiz.ca/collections/steel-wheels-1)
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 1210
-- [Fast Wheels Black Friday Deals](https://wheelwiz.ca/collections/fast-wheels-black-friday-deals): Shop Black Friday Deals on Fast Wheels, Fast HD and Replika Wheels. Save up to 25% Off select products for a limited time only!
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 1192
-- [Mandatory Fees (Old)](https://wheelwiz.ca/collections/mandatory-fees)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 8
-- [Mandatory Fees (new)](https://wheelwiz.ca/collections/mandatory-fees-old-copy)
-  Updated: 2026-06-06T06:40:17Z
-  Total Products: 0
-- [BBS 5x100](https://wheelwiz.ca/collections/bbs-copy): Get your BBS parts in Canada from WheelWiz
-  Updated: 2026-07-08T01:56:15Z
-  Total Products: 32
-- [requires_freight-6 Collection](https://wheelwiz.ca/collections/requires_freight-6-collection)
-  Updated: 2026-12-19T18:44:14Z
-  Total Products: 699
-- [requires_freight-7 Collection](https://wheelwiz.ca/collections/requires_freight-6-collection-copy)
-  Updated: 2026-10-14T11:27:29Z
-  Total Products: 4
-- [Mandatory Fees](https://wheelwiz.ca/collections/mandatory-fees-old-copy-1)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 8
-- [Fury](https://wheelwiz.ca/collections/fury)
-  Updated: 2026-12-21T18:40:29Z
-  Total Products: 235
-- [Interco](https://wheelwiz.ca/collections/interco)
-  Updated: 2026-12-24T18:39:18Z
-  Total Products: 1120
-- [Kanati](https://wheelwiz.ca/collections/kanati)
-  Updated: 2026-12-22T18:39:45Z
-  Total Products: 253
-- [Toledo](https://wheelwiz.ca/collections/toledo)
-  Updated: 2026-12-24T18:39:13Z
-  Total Products: 55
-- [Transeagle](https://wheelwiz.ca/collections/transeagle)
-  Updated: 2026-12-02T18:40:25Z
-  Total Products: 150
-- [Teraflex](https://wheelwiz.ca/collections/teraflex)
-  Updated: 2026-10-26T17:44:05Z
-  Total Products: 37
-- [Twisted Off-road](https://wheelwiz.ca/collections/twisted-off-road)
-  Updated: 2026-12-13T18:46:10Z
-  Total Products: 96
-- [Packages-DAI](https://wheelwiz.ca/collections/packages-dai)
-  Updated: 2026-12-24T18:59:57Z
-  Total Products: 13108
-- [GT Radial](https://wheelwiz.ca/collections/gt-radial)
-  Updated: 2026-12-23T10:45:52Z
-  Total Products: 731
-- [Ovation](https://wheelwiz.ca/collections/ovation)
-  Updated: 2026-12-24T18:39:19Z
-  Total Products: 395
-- [Kenda](https://wheelwiz.ca/collections/kenda)
-  Updated: 2026-12-07T18:53:07Z
-  Total Products: 2216
-- [MV Forged](https://wheelwiz.ca/collections/mv-forged)
-  Updated: 2026-10-19T22:41:12Z
-  Total Products: 1299
-- [Distribution Stox Tires](https://wheelwiz.ca/collections/distribution-stox-tires)
-  Updated: 2026-12-24T18:40:12Z
-  Total Products: 5423
-- [AL13](https://wheelwiz.ca/collections/al13)
-  Updated: 2026-12-04T02:53:17Z
-  Total Products: 1
-- [Brada](https://wheelwiz.ca/collections/brada)
-  Updated: 2026-09-15T09:52:33Z
-  Total Products: 0
-- [Coker](https://wheelwiz.ca/collections/coker)
-  Updated: 2026-12-23T18:39:48Z
-  Total Products: 141
-- [DDC](https://wheelwiz.ca/collections/ddc)
-  Updated: 2026-12-21T18:48:19Z
-  Total Products: 276
-- [Icon Alloys](https://wheelwiz.ca/collections/icon-alloys)
-  Updated: 2026-12-21T18:48:49Z
-  Total Products: 440
-- [Factory Reproductions](https://wheelwiz.ca/collections/factory-reproductions)
-  Updated: 2026-12-16T18:49:25Z
-  Total Products: 443
-- [Reika](https://wheelwiz.ca/collections/reika)
-  Updated: 2026-12-22T10:52:24Z
-  Total Products: 142
-- [Dolce Luxury](https://wheelwiz.ca/collections/dolce-luxury)
-  Updated: 2026-11-12T12:17:17Z
-  Total Products: 423
-- [Dolce Performance](https://wheelwiz.ca/collections/dolce-performance)
-  Updated: 2026-09-25T11:20:01Z
-  Total Products: 275
-- [Lock Offroad](https://wheelwiz.ca/collections/lock-offroad)
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 1200
-- [Buckshot](https://wheelwiz.ca/collections/buckshot)
-  Updated: 2026-12-03T18:40:39Z
-  Total Products: 22
-- [Fortune Tires](https://wheelwiz.ca/collections/fortune-tires)
-  Updated: 2026-12-22T02:40:38Z
-  Total Products: 180
-- [Samson](https://wheelwiz.ca/collections/samson)
-  Updated: 2026-08-27T00:18:10Z
-  Total Products: 67
-- [Arroyo](https://wheelwiz.ca/collections/arroyo)
-  Updated: 2026-12-05T12:18:22Z
-  Total Products: 596
-- [Aodhan](https://wheelwiz.ca/collections/aodhan)
-  Updated: 2026-12-13T02:59:12Z
-  Total Products: 814
-- [Armed Wheels](https://wheelwiz.ca/collections/armed-wheels)
-  Updated: 2026-12-10T18:38:53Z
-  Total Products: 2197
-- [Bearway](https://wheelwiz.ca/collections/bearway)
-  Updated: 2026-12-24T18:39:34Z
-  Total Products: 111
-- [Galaxia](https://wheelwiz.ca/collections/galaxia)
-  Updated: 2026-10-22T17:48:56Z
-  Total Products: 8
-- [Gladiator](https://wheelwiz.ca/collections/gladiator)
-  Updated: 2026-12-23T18:39:57Z
-  Total Products: 538
-- [Grenlander](https://wheelwiz.ca/collections/grenlander)
-  Updated: 2026-10-22T17:49:03Z
-  Total Products: 508
-- [iLink](https://wheelwiz.ca/collections/ilink)
-  Updated: 2026-12-24T18:39:39Z
-  Total Products: 479
-- [Roadcruza](https://wheelwiz.ca/collections/roadcruza)
-  Updated: 2026-12-20T18:39:16Z
-  Total Products: 178
-- [Suretrac](https://wheelwiz.ca/collections/suretrac)
-  Updated: 2026-12-24T18:39:24Z
-  Total Products: 320
-- [Tesche](https://wheelwiz.ca/collections/tesche)
-  Updated: 2026-12-18T18:46:41Z
-  Total Products: 48
-- [Transmate](https://wheelwiz.ca/collections/transmate)
-  Updated: 2026-12-24T18:39:22Z
-  Total Products: 99
-- [Katana](https://wheelwiz.ca/collections/katana)
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 848
-- [Atlas Tires](https://wheelwiz.ca/collections/atlas-tires)
-  Updated: 2026-12-06T02:40:11Z
-  Total Products: 9
-- [Yusta](https://wheelwiz.ca/collections/yusta)
-  Updated: 2026-11-28T18:39:35Z
-  Total Products: 48
-- [Requires Freight](https://wheelwiz.ca/collections/requires-freight-1)
-  Updated: 2026-12-24T18:42:35Z
-  Total Products: 22274
-- [True High Profit Wheels ($80-$120) Only](https://wheelwiz.ca/collections/true-high-profit-wheels-80-120-only)
-  Updated: 2026-12-24T18:47:10Z
-  Total Products: 31697
-- [Fastco Winter Wheels](https://wheelwiz.ca/collections/fastco-winter-wheels)
-  Updated: 2026-12-24T18:34:21Z
-  Total Products: 7023
-- [DAI Winter Wheels](https://wheelwiz.ca/collections/fastco-winter-wheels-copy)
-  Updated: 2026-12-24T18:52:20Z
-  Total Products: 1035
-- [RSSW Winter Wheels](https://wheelwiz.ca/collections/fastco-winter-wheels-copy-1)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 583
-- [OE Plus Winter Wheels](https://wheelwiz.ca/collections/rssw-winter-wheels-copy)
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 525
-- [RWC Winter Wheels](https://wheelwiz.ca/collections/oe-plus-winter-wheels-copy)
-  Updated: 2026-12-24T02:39:24Z
-  Total Products: 286
-- [EVERYDAY Child - 05% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-5pct)
-  Updated: 2026-12-24T18:34:21Z
-  Total Products: 176
-- [EVERYDAY Child - 15% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 2
-- [EVERYDAY Child - 10% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-10pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 40
-- [EVERYDAY Child - 12% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-20pct)
-  Updated: 2026-12-24T02:55:36Z
-  Total Products: 657
-- [EVERYDAY Child - 15% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 34
-- [EVERYDAY Child - 10% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-10pct)
-  Updated: 2026-12-24T02:43:49Z
-  Total Products: 397
-- [EVERYDAY Child - 15% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 134
-- [EVERYDAY Child - 05% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-5pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 118
-- [EVERYDAY Child - 08% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-8pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 12
-- [EVERYDAY Child - 15% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 75
-- [EVERYDAY Child - 15% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-15pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 92
-- [EVERYDAY Child - 05% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-5pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 37
-- [EVERYDAY Child - 10% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-10pct)
-  Updated: 2026-12-24T18:46:53Z
-  Total Products: 1204
-- [EVERYDAY Child - 06% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-6pct)
-  Updated: 2026-12-24T18:47:40Z
-  Total Products: 707
-- [EVERYDAY Child - 15% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 15% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 190
-- [EVERYDAY Child - 10% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-10pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 1
-- [EVERYDAY Child - 06% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-6pct)
-  Updated: 2026-12-24T10:52:55Z
-  Total Products: 1280
-- [EVERYDAY Child - 12% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-20pct)
-  Updated: 2026-12-24T18:46:46Z
-  Total Products: 35
-- [EVERYDAY Child - 12% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-20pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 106
-- [EVERYDAY Child - 15% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 112
-- [EVERYDAY Child - 12% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-20pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 57
-- [EVERYDAY Child - 10% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-10pct)
-  Updated: 2026-12-24T18:42:27Z
-  Total Products: 310
-- [EVERYDAY Child - 08% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-8pct)
-  Updated: 2026-12-24T18:42:30Z
-  Total Products: 788
-- [EVERYDAY Child - 06% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-6pct)
-  Updated: 2026-12-24T18:47:38Z
-  Total Products: 1553
-- [EVERYDAY Child - 05% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-5pct)
-  Updated: 2026-12-24T18:47:34Z
-  Total Products: 173
-- [EVERYDAY Child - 05% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-5pct)
-  Updated: 2026-12-24T10:52:49Z
-  Total Products: 351
-- [EVERYDAY Child - 08% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-8pct)
-  Updated: 2026-12-24T18:47:36Z
-  Total Products: 373
-- [EVERYDAY Child - 10% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-10pct)
-  Updated: 2026-12-24T18:33:34Z
-  Total Products: 153
-- [EVERYDAY Child - 06% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-6pct)
-  Updated: 2026-12-24T18:42:32Z
-  Total Products: 2637
-- [EVERYDAY Child - 10% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-10pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 244
-- [EVERYDAY Child - 08% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-8pct)
-  Updated: 2026-12-24T14:14:38Z
-  Total Products: 494
-- [EVERYDAY Child - 12% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-20pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 17
-- [EVERYDAY Child - 06% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-6pct)
-  Updated: 2026-12-24T18:42:30Z
-  Total Products: 2108
-- [EVERYDAY Child - 06% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-6pct)
-  Updated: 2026-12-24T18:47:26Z
-  Total Products: 44
-- [EVERYDAY Child - 05% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-5pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 124
-- [EVERYDAY Child - 10% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-10pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 58
-- [EVERYDAY Child - 08% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-8pct)
-  Updated: 2026-12-24T10:52:56Z
-  Total Products: 926
-- [EVERYDAY Child - 05% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-5pct)
-  Updated: 2026-12-24T18:42:24Z
-  Total Products: 880
-- [EVERYDAY Child - 12% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-20pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 101
-- [EVERYDAY Child - 06% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-6pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 220
-- [EVERYDAY Child - 05% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-5pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 4
-- [EVERYDAY Child - 12% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-20pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 136
-- [EVERYDAY Child - 08% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-8pct)
-  Updated: 2026-12-24T18:52:20Z
-  Total Products: 355
-- [EVERYDAY Child - 08% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-8pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 77
-- [EVERYDAY Child - 08% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-8pct)
-  Updated: 2026-12-24T18:46:50Z
-  Total Products: 2473
-- [EVERYDAY Child - 12% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-20pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 59
-- [EVERYDAY Child - 06% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-6pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 16
-- [EVERYDAY Child - 12% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-20pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 2
-- [EVERYDAY Child - 15% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 08% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-8pct)
-  Updated: 2026-12-24T18:40:02Z
-  Total Products: 38
-- [EVERYDAY Child - 08% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-8pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 57
-- [EVERYDAY Child - 06% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-6pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 06% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-6pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 18
-- [EVERYDAY Child - 10% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-10pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 61
-- [EVERYDAY Child - 05% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-5pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 3
-- [EVERYDAY Child - 06% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-6pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 15
-- [EVERYDAY Child - 05% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-5pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 22
-- [EVERYDAY Child - 06% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-6pct)
-  Updated: 2026-12-24T18:40:02Z
-  Total Products: 1
-- [EVERYDAY Child - 15% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-15pct)
-  Updated: 2026-12-24T19:01:58Z
-  Total Products: 30
-- [EVERYDAY Child - 06% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-6pct)
-  Updated: 2026-12-24T18:40:09Z
-  Total Products: 65
-- [EVERYDAY Child - 15% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-15pct)
-  Updated: 2026-12-24T03:03:13Z
-  Total Products: 11
-- [EVERYDAY Child - 12% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-20pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 23
-- [EVERYDAY Child - 15% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-15pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 14
-- [EVERYDAY Child - 10% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-10pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 2
-- [EVERYDAY Child - 12% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-20pct)
-  Updated: 2026-12-24T19:01:58Z
-  Total Products: 100
-- [EVERYDAY Child - 15% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 4
-- [EVERYDAY Child - 08% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-8pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 8
-- [EVERYDAY Child - 12% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-20pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 0
-- [EVERYDAY Child - 08% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-8pct)
-  Updated: 2026-12-24T19:01:55Z
-  Total Products: 63
-- [EVERYDAY Child - 10% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-10pct)
-  Updated: 2026-12-24T19:02:00Z
-  Total Products: 25
-- [EVERYDAY Child - 15% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 1
-- [EVERYDAY Child - 12% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-20pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 80
-- [EVERYDAY Child - 12% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-20pct)
-  Updated: 2026-12-24T19:01:54Z
-  Total Products: 12
-- [EVERYDAY Child - 06% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-6pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 3
-- [EVERYDAY Child - 08% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-8pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 66
-- [EVERYDAY Child - 12% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-20pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 2
-- [EVERYDAY Child - 06% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-6pct)
-  Updated: 2026-12-24T19:02:01Z
-  Total Products: 183
-- [EVERYDAY Child - 05% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-5pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 3
-- [EVERYDAY Child - 05% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-5pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 13
-- [EVERYDAY Child - 08% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-8pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 4
-- [EVERYDAY Child - 10% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-10pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 38
-- [EVERYDAY Child - 10% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-10pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 1
-- [EVERYDAY Child - 10% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-10pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 14
-- [EVERYDAY Child - 10% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-10pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 46
-- [EVERYDAY Child - 08% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-8pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 18
-- [EVERYDAY Child - 06% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-6pct)
-  Updated: 2026-12-24T18:39:59Z
-  Total Products: 26
-- [EVERYDAY Child - 15% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 4
-- [EVERYDAY Child - 05% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-5pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 14
-- [EVERYDAY Child - 12% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-20pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 15
-- [EVERYDAY Child - 05% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-5pct)
-  Updated: 2026-12-24T19:02:01Z
-  Total Products: 49
-- [EVERYDAY Child - 05% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-5pct)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 0
-- [EVERYDAY Child - 05% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-5pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 4
-- [EVERYDAY Child - 08% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-8pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 15% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-15pct)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 2
-- [EVERYDAY Child - 10% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-10pct)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 12
-- [Discounts Generic Tier 05% - Wheels - (below floor, HELLO5 parity)](https://wheelwiz.ca/collections/discounts-2026-wheels-below-floor-5pct)
-  Updated: 2026-12-24T18:47:50Z
-  Total Products: 15246
-- [Discounts Generic Tier 05% - Tires - (below floor, HELLO5 parity)](https://wheelwiz.ca/collections/discounts-2026-tires-below-floor-5pct)
-  Updated: 2026-12-24T19:01:59Z
-  Total Products: 10527
-- [Discounts Generic Tier 05% - Wheels - (negative AP)](https://wheelwiz.ca/collections/discounts-2026-wheels-negative-ap-5pct)
-  Updated: 2026-12-24T18:42:25Z
-  Total Products: 858
-- [Discounts Generic Tier 05% - Tires - (negative AP)](https://wheelwiz.ca/collections/discounts-2026-tires-negative-ap-5pct)
-  Updated: 2026-12-24T19:01:59Z
-  Total Products: 4089
-- [EVERYDAY Child - 12% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-12pct-fastco)
-  Updated: 2026-12-24T02:34:36Z
-  Total Products: 119
-- [EVERYDAY Child - 10% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-10pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 3
-- [EVERYDAY Child - 08% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-8pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 05% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-5pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 10% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-10pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 15% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-15pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 23
-- [EVERYDAY Child - 06% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-6pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 05% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-5pct-fastco)
-  Updated: 2026-12-24T03:09:22Z
-  Total Products: 45
-- [EVERYDAY Child - 08% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-8pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 12
-- [EVERYDAY Child - 12% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-12pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 1218
-- [EVERYDAY Child - 12% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-12pct-fastco)
-  Updated: 2026-12-24T02:34:42Z
-  Total Products: 828
-- [EVERYDAY Child - 10% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-10pct-fastco)
-  Updated: 2026-12-24T03:09:27Z
-  Total Products: 54
-- [EVERYDAY Child - 15% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-15pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 08% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-8pct-fastco)
-  Updated: 2026-12-24T03:09:27Z
-  Total Products: 108
-- [EVERYDAY Child - 12% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-12pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 0
-- [EVERYDAY Child - 12% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-12pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 46
-- [EVERYDAY Child - 10% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-10pct-fastco)
-  Updated: 2026-12-24T03:09:16Z
-  Total Products: 22
-- [EVERYDAY Child - 15% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-15pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 06% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-6pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 06% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-6pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 10
-- [EVERYDAY Child - 05% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-5pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 06% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-6pct-fastco)
-  Updated: 2026-12-24T02:40:01Z
-  Total Products: 5
-- [EVERYDAY Child - 06% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-6pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 2
-- [EVERYDAY Child - 15% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-15pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 7
-- [EVERYDAY Child - 05% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-5pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 0
-- [EVERYDAY Child - 12% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-12pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 260
-- [EVERYDAY Child - 08% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-8pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 15% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-15pct-fastco)
-  Updated: 2026-12-24T03:09:16Z
-  Total Products: 5
-- [EVERYDAY Child - 06% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-6pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 10% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-10pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 3
-- [EVERYDAY Child - 06% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-6pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 28
-- [EVERYDAY Child - 05% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-5pct-fastco)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 76
-- [EVERYDAY Child - 10% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-10pct-fastco)
-  Updated: 2026-12-24T02:34:49Z
-  Total Products: 21
-- [EVERYDAY Child - 12% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-12pct-fastco)
-  Updated: 2026-12-24T03:09:14Z
-  Total Products: 14
-- [EVERYDAY Child - 15% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-15pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 08% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-8pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 30
-- [EVERYDAY Child - 05% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-5pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 2
-- [EVERYDAY Child - 12% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-12pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 2
-- [EVERYDAY Child - 08% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-8pct-fastco)
-  Updated: 2026-12-24T03:09:14Z
-  Total Products: 30
-- [EVERYDAY Child - 08% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-8pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 15% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-15pct-fastco)
-  Updated: 2026-12-24T18:34:16Z
-  Total Products: 185
-- [EVERYDAY Child - 05% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-5pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 05% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-5pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 15% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-15pct-fastco)
-  Updated: 2026-12-24T03:09:27Z
-  Total Products: 5
-- [EVERYDAY Child - 10% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-10pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 0
-- [EVERYDAY Child - 12% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-12pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 08% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-8pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 1
-- [EVERYDAY Child - 08% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-8pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 107
-- [EVERYDAY Child - 12% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-12pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 23
-- [EVERYDAY Child - 06% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-6pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 18
-- [EVERYDAY Child - 06% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-6pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 06% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-6pct-fastco)
-  Updated: 2026-12-24T03:09:26Z
-  Total Products: 80
-- [EVERYDAY Child - 05% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-5pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 0
-- [EVERYDAY Child - 06% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-6pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 2
-- [EVERYDAY Child - 08% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-8pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 1
-- [EVERYDAY Child - 08% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-8pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 10
-- [EVERYDAY Child - 15% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-15pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 10% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-10pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 52
-- [EVERYDAY Child - 10% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-10pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 12
-- [EVERYDAY Child - 06% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-6pct-fastco)
-  Updated: 2026-12-24T03:09:14Z
-  Total Products: 56
-- [EVERYDAY Child - 05% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-5pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 13
-- [EVERYDAY Child - 08% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-8pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 7
-- [EVERYDAY Child - 10% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-10pct-fastco)
-  Updated: 2026-12-24T19:07:48Z
-  Total Products: 0
-- [EVERYDAY Child - 12% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-12pct-fastco)
-  Updated: 2026-12-24T02:34:55Z
-  Total Products: 111
-- [EVERYDAY Child - 06% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-6pct-fastco)
-  Updated: 2026-12-24T19:07:49Z
-  Total Products: 161
-- [EVERYDAY Child - 05% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-5pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 17
-- [EVERYDAY Child - 12% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-12pct-fastco)
-  Updated: 2026-12-24T03:09:15Z
-  Total Products: 10
-- [EVERYDAY Child - 10% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-10pct-fastco)
-  Updated: 2026-12-24T02:34:38Z
-  Total Products: 74
-- [EVERYDAY Child - 06% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-6pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 12% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-12pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 9
-- [EVERYDAY Child - 10% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-10pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 218
-- [EVERYDAY Child - 12% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-12pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 3
-- [EVERYDAY Child - 08% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-8pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 4
-- [EVERYDAY Child - 15% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-15pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 3
-- [EVERYDAY Child - 10% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-10pct-fastco)
-  Updated: 2026-12-24T19:07:52Z
-  Total Products: 4
-- [EVERYDAY Child - 12% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-12pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 8
-- [EVERYDAY Child - 05% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-5pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 0
-- [EVERYDAY Child - 15% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-15pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 3
-- [EVERYDAY Child - 08% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-8pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 10
-- [EVERYDAY Child - 08% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-8pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 47
-- [EVERYDAY Child - 15% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-15pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 05% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-5pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 8
-- [EVERYDAY Child - 06% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-6pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 227
-- [EVERYDAY Child - 05% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-5pct-fastco)
-  Updated: 2026-12-24T02:40:22Z
-  Total Products: 83
-- [EVERYDAY Child - 05% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-5pct-fastco)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 37
-- [EVERYDAY Child - 05% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-5pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [EVERYDAY Child - 15% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-15pct-fastco)
-  Updated: 2026-12-24T03:09:25Z
-  Total Products: 6
-- [EVERYDAY Child - 15% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-15pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 12
-- [EVERYDAY Child - 08% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-8pct-fastco)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 3
-- [EVERYDAY Child - 15% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-15pct-fastco)
-  Updated: 2026-12-24T02:34:40Z
-  Total Products: 868
-- [EVERYDAY Child - 10% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-10pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 26
-- [EVERYDAY Child - 10% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-10pct-fastco)
-  Updated: 2026-12-24T02:34:54Z
-  Total Products: 697
-- [EVERYDAY Child - 15% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-15pct-fastco)
-  Updated: 2026-12-24T18:34:21Z
-  Total Products: 283
-- [EVERYDAY Child - 10% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-10pct-fastco)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 16
-- [EVERYDAY Child - 12% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-12pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 3
-- [EVERYDAY Child - 06% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-6pct-fastco)
-  Updated: 2026-12-24T03:09:12Z
-  Total Products: 102
-- [Winter Wheel Pricing (manually priced from TWG, WP)](https://wheelwiz.ca/collections/winter-wheel-pricing-manually-priced-from-twg-wp)
-  Updated: 2026-12-24T18:41:48Z
-  Total Products: 148
-- [RAC Replica](https://wheelwiz.ca/collections/rac-replica)
-  Updated: 2026-12-21T18:36:26Z
-  Total Products: 202
-- [YKW Tires](https://wheelwiz.ca/collections/ykw-tires)
-  Updated: 2026-12-24T19:03:21Z
-  Total Products: 2760
-- [Sparco Terra Collection](https://wheelwiz.ca/collections/sparco-terra)
-  Updated: 2026-12-16T12:18:14Z
-  Total Products: 30
-- [2026 DAI Winter Collection](https://wheelwiz.ca/collections/2026-dai-winter-collection)
-  Updated: 2026-12-20T18:33:29Z
-  Total Products: 126
-- [2026 RSSW Winter Collection](https://wheelwiz.ca/collections/2026-rssw-winter-collection)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 437
-- [2026 ART Replica Winter Collection](https://wheelwiz.ca/collections/2026-art-replica-winter-collection)
-  Updated: 2026-12-24T18:33:29Z
-  Total Products: 448
-- [2026 RAC Replica Winter Collection](https://wheelwiz.ca/collections/2026-rac-replica-winter-collection)
-  Updated: 2026-12-24T18:33:34Z
-  Total Products: 113
-- [2026 Fast HD Winter Collection](https://wheelwiz.ca/collections/2026-fast-hd-winter-collection)
-  Updated: 2026-12-24T02:34:34Z
-  Total Products: 317
-- [2026 Braelin Winter Collection](https://wheelwiz.ca/collections/2026-braelin-winter-collection)
-  Updated: 2026-12-24T02:34:40Z
-  Total Products: 3780
-- [2026 Sparco Winter Collection](https://wheelwiz.ca/collections/2026-sparco-winter-collection)
-  Updated: 2026-12-22T02:49:32Z
-  Total Products: 261
-- [2026 Replika Winter Collection](https://wheelwiz.ca/collections/2026-replika-winter-collection)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 265
-- [2026 Fast Wheels Winter Collection](https://wheelwiz.ca/collections/2026-fast-wheels-winter-collection)
-  Updated: 2026-12-24T18:34:21Z
-  Total Products: 2662
-- [2026 RWC Winter Collection](https://wheelwiz.ca/collections/2026-rwc-winter-collection)
-  Updated: 2026-12-24T02:39:24Z
-  Total Products: 286
-- [2026 Touren Winter Collection](https://wheelwiz.ca/collections/2026-touren-winter-collection)
-  Updated: 2026-12-24T18:36:23Z
-  Total Products: 181
-- [2026 RTX Winter Collection](https://wheelwiz.ca/collections/2026-rtx-winter-collection)
-  Updated: 2026-12-24T02:38:59Z
-  Total Products: 397
-- [2026 Sentali Winter Collection](https://wheelwiz.ca/collections/2026-sentali-winter-collection)
-  Updated: 2026-12-24T18:46:53Z
-  Total Products: 677
-- [2026 Ruffino Winter Collection](https://wheelwiz.ca/collections/2026-ruffino-winter-collection)
-  Updated: 2026-12-24T18:52:20Z
-  Total Products: 71
-- [2026 Steel Winter Collection](https://wheelwiz.ca/collections/2026-steel-winter-collection)
-  Updated: 2026-12-24T02:34:35Z
-  Total Products: 505
-- [2026 Kraze Winter Collection](https://wheelwiz.ca/collections/2026-kraze-winter-collection)
-  Updated: 2026-12-16T12:18:14Z
-  Total Products: 22
-- [2026 Ghost Winter Collection](https://wheelwiz.ca/collections/2026-ghost-winter-collection)
-  Updated: 2026-11-17T04:20:29Z
-  Total Products: 7
-- [2026 OE Plus Winter Collection](https://wheelwiz.ca/collections/2026-oe-plus-winter-collection)
-  Updated: 2026-12-20T12:16:45Z
-  Total Products: 241
-- [2026 Ruffino HARD Winter Collection](https://wheelwiz.ca/collections/2026-ruffino-hard-winter-collection)
-  Updated: 2026-12-21T18:36:22Z
-  Total Products: 25
-- [2026 Spec-1 Winter Collection](https://wheelwiz.ca/collections/2026-spec-1-winter-collection)
-  Updated: 2026-12-22T18:47:25Z
-  Total Products: 74
-- [2026 Niche Winter Collection](https://wheelwiz.ca/collections/2026-niche-winter-collection)
-  Updated: 2026-12-24T18:42:35Z
-  Total Products: 452
-- [2026 American Racing Winter Collection](https://wheelwiz.ca/collections/2026-american-racing-winter-collection)
-  Updated: 2026-12-24T02:43:15Z
-  Total Products: 274
-- [2026 Moto Metal Winter Collection](https://wheelwiz.ca/collections/2026-moto-metal-winter-collection)
-  Updated: 2026-12-24T18:41:48Z
-  Total Products: 119
-- [2026 RAC Winter Collection](https://wheelwiz.ca/collections/2026-rac-winter-collection)
-  Updated: 2026-12-23T18:33:16Z
-  Total Products: 34
-- [2026 ION Winter Collection](https://wheelwiz.ca/collections/2026-ion-winter-collection)
-  Updated: 2026-12-01T02:37:02Z
-  Total Products: 39
-- [2026 Superspeed Winter Collection](https://wheelwiz.ca/collections/2026-superspeed-winter-collection)
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 225
-- [2026 720Form Winter Collection](https://wheelwiz.ca/collections/2026-720form-winter-collection)
-  Updated: 2026-12-23T18:33:30Z
-  Total Products: 73
-- [2026 Winter Wheel List 2](https://wheelwiz.ca/collections/2026-winter-wheel-list-2)
-  Updated: 2026-12-24T18:46:55Z
-  Total Products: 3572
-- [2026 Winter Wheel List 1](https://wheelwiz.ca/collections/2026-winter-wheel-list-1)
-  Updated: 2026-12-24T18:52:26Z
-  Total Products: 8539
-- [Tercelo](https://wheelwiz.ca/collections/tercelo)
-  Updated: 2026-12-23T12:23:43Z
-  Total Products: 51
-- [Powerclaw](https://wheelwiz.ca/collections/powerclaw)
-  Updated: 2026-11-17T04:20:52Z
-  Total Products: 1
-- [Koko Kuture](https://wheelwiz.ca/collections/koko-kuture)
-  Updated: 2026-11-17T04:20:48Z
-  Total Products: 170
-- [Giovanna](https://wheelwiz.ca/collections/giovanna)
-  Updated: 2026-11-17T04:20:47Z
-  Total Products: 256
-- [Gianelle](https://wheelwiz.ca/collections/gianelle)
-  Updated: 2026-11-17T04:20:46Z
-  Total Products: 120
-- [Forgiato](https://wheelwiz.ca/collections/forgiato)
-  Updated: 2026-11-17T04:20:46Z
-  Total Products: 19
-- [Carmello](https://wheelwiz.ca/collections/carmello)
-  Updated: 2026-11-17T04:20:33Z
-  Total Products: 6
-- [Savini](https://wheelwiz.ca/collections/savini)
-  Updated: 2026-11-17T04:20:53Z
-  Total Products: 128
-- [EVERYDAY Child - 20% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 20% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 41
-- [EVERYDAY Child - 20% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-tier20)
-  Updated: 2026-12-24T02:36:21Z
-  Total Products: 33
-- [EVERYDAY Child - 20% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 3
-- [EVERYDAY Child - 20% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 38
-- [EVERYDAY Child - 20% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 19
-- [EVERYDAY Child - 20% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 3
-- [EVERYDAY Child - 20% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 1
-- [EVERYDAY Child - 20% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 20% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 20% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 20% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 20% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 2
-- [EVERYDAY Child - 20% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-20pct-fastco)
-  Updated: 2026-12-24T02:39:58Z
-  Total Products: 1
-- [EVERYDAY Child - 20% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 3
-- [EVERYDAY Child - 20% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-20pct-fastco)
-  Updated: 2026-12-23T19:22:42Z
-  Total Products: 0
-- [EVERYDAY Child - 20% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 4
-- [EVERYDAY Child - 20% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 20% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 20% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 11
-- [EVERYDAY Child - 20% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 1
-- [EVERYDAY Child - 20% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 1
-- [EVERYDAY Child - 20% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 20% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 3
-- [EVERYDAY Child - 20% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 1
-- [EVERYDAY Child - 20% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 5
-- [EVERYDAY Child - 20% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 20% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 18
-- [EVERYDAY Child - 20% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 1
-- [EVERYDAY Child - 20% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-tier20)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 3
-- [EVERYDAY Child - 20% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [EVERYDAY Child - 20% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-20pct-fastco)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 0
-- [American Tourer](https://wheelwiz.ca/collections/american-tourer)
-  Updated: 2026-12-13T09:40:50Z
-  Total Products: 40
-- [Fortuna](https://wheelwiz.ca/collections/fortuna)
-  Updated: 2026-12-22T02:40:37Z
-  Total Products: 19
-- [Patriot](https://wheelwiz.ca/collections/patriot)
-  Updated: 2026-12-19T02:40:21Z
-  Total Products: 25
-- [Radar](https://wheelwiz.ca/collections/radar)
-  Updated: 2026-12-19T02:40:12Z
-  Total Products: 143
-- [Royal Black](https://wheelwiz.ca/collections/royal-black)
-  Updated: 2026-12-13T09:41:47Z
-  Total Products: 36
-- [Saferich](https://wheelwiz.ca/collections/saferich)
-  Updated: 2026-12-13T09:41:47Z
-  Total Products: 17
-- [Kalon Wheels](https://wheelwiz.ca/collections/kalon-wheels)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 82
-- [Thret Offroad](https://wheelwiz.ca/collections/thret-offroad)
-  Updated: 2026-12-13T09:41:54Z
-  Total Products: 80
-- [Alloy Creations](https://wheelwiz.ca/collections/alloy-creations)
-  Updated: 2026-12-13T09:40:50Z
-  Total Products: 10
-- [Itaro](https://wheelwiz.ca/collections/itaro)
-  Updated: 2026-12-13T09:41:37Z
-  Total Products: 9
-- [Praxent](https://wheelwiz.ca/collections/praxent)
-  Updated: 2026-12-23T18:39:53Z
-  Total Products: 15
-- [BFCM Child - 06% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-6pct-bfcm)
-  Updated: 2026-12-24T02:43:42Z
-  Total Products: 592
-- [BFCM Child - 06% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-6pct-bfcm)
-  Updated: 2026-12-24T18:42:25Z
-  Total Products: 1000
-- [BFCM Child - 15% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-15pct-bfcm)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 13
-- [BFCM Child - 06% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-6pct-bfcm)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 335
-- [BFCM Child - 20% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-tier20-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 184
-- [BFCM Child - 08% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-8pct-bfcm)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 53
-- [BFCM Child - 20% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-tier20-bfcm)
-  Updated: 2026-12-24T18:46:46Z
-  Total Products: 54
-- [BFCM Child - 08% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-8pct-bfcm)
-  Updated: 2026-12-24T18:34:17Z
-  Total Products: 756
-- [BFCM Child - 10% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-10pct-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 26
-- [BFCM Child - 15% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-15pct-bfcm)
-  Updated: 2026-12-24T18:52:20Z
-  Total Products: 331
-- [BFCM Child - 08% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-8pct-bfcm)
-  Updated: 2026-12-24T18:47:33Z
-  Total Products: 1566
-- [BFCM Child - 10% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-10pct-bfcm)
-  Updated: 2026-12-24T10:52:55Z
-  Total Products: 1280
-- [BFCM Child - 05% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-5pct-bfcm)
-  Updated: 2026-12-24T18:36:24Z
-  Total Products: 388
-- [BFCM Child - 06% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-6pct-bfcm)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 138
-- [BFCM Child - 15% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-15pct-bfcm)
-  Updated: 2026-12-24T18:46:53Z
-  Total Products: 1728
-- [BFCM Child - 05% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-5pct-bfcm)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 253
-- [BFCM Child - 20% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-tier20-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 31
-- [BFCM Child - 05% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-5pct-bfcm)
-  Updated: 2026-12-24T10:42:29Z
-  Total Products: 54
-- [BFCM Child - 20% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-tier20-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 98
-- [BFCM Child - 15% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-15pct-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 93
-- [BFCM Child - 06% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-6pct-bfcm)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 542
-- [BFCM Child - 10% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-10pct-bfcm)
-  Updated: 2026-12-24T18:47:40Z
-  Total Products: 706
-- [BFCM Child - 05% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-5pct-bfcm)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 55
-- [BFCM Child - 10% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-10pct-bfcm)
-  Updated: 2026-12-24T18:47:38Z
-  Total Products: 1741
-- [BFCM Child - 10% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-10pct-bfcm)
-  Updated: 2026-12-24T18:34:21Z
-  Total Products: 414
-- [BFCM Child - 12% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-20pct-bfcm)
-  Updated: 2026-12-24T10:52:56Z
-  Total Products: 1142
-- [BFCM Child - 08% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-8pct-bfcm)
-  Updated: 2026-12-24T10:52:56Z
-  Total Products: 470
-- [BFCM Child - 06% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-6pct-bfcm)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 752
-- [BFCM Child - 12% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-20pct-bfcm)
-  Updated: 2026-12-24T18:42:30Z
-  Total Products: 1017
-- [BFCM Child - 05% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-5pct-bfcm)
-  Updated: 2026-12-24T02:43:28Z
-  Total Products: 161
-- [BFCM Child - 15% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-15pct-bfcm)
-  Updated: 2026-12-24T02:43:49Z
-  Total Products: 299
-- [BFCM Child - 20% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-tier20-bfcm)
-  Updated: 2026-12-24T02:36:21Z
-  Total Products: 120
-- [BFCM Child - 12% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-20pct-bfcm)
-  Updated: 2026-12-24T18:46:50Z
-  Total Products: 2738
-- [BFCM Child - 15% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-15pct-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 202
-- [BFCM Child - 12% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-20pct-bfcm)
-  Updated: 2026-12-24T18:47:36Z
-  Total Products: 200
-- [BFCM Child - 15% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-15pct-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 24
-- [BFCM Child - 12% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-20pct-bfcm)
-  Updated: 2026-12-24T14:14:38Z
-  Total Products: 843
-- [BFCM Child - 05% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-5pct-bfcm)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 0
-- [BFCM Child - 05% - Wheels - below floor (HELLO5 parity)](https://wheelwiz.ca/collections/discounts-2026-wheels-below-floor-5pct-bfcm)
-  Updated: 2026-12-24T18:47:28Z
-  Total Products: 6288
-- [BFCM Child - 05% - Wheels - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-5pct-bfcm)
-  Updated: 2026-12-24T18:47:50Z
-  Total Products: 591
-- [BFCM Child - 12% - Wheels - ($0-$199)](https://wheelwiz.ca/collections/discounts-2026-wheels-0-199-20pct-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 60
-- [BFCM Child - 12% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-20pct-bfcm)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 70
-- [BFCM Child - 06% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-6pct-bfcm)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 210
-- [BFCM Child - 15% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-15pct-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 107
-- [BFCM Child - 20% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-tier20-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 116
-- [BFCM Child - 12% - Wheels - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-wheels-200-299-20pct-bfcm)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 460
-- [BFCM Child - 05% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-5pct-bfcm)
-  Updated: 2026-12-24T18:47:49Z
-  Total Products: 275
-- [BFCM Child - 20% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-tier20-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 81
-- [BFCM Child - 08% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-8pct-bfcm)
-  Updated: 2026-12-23T19:22:40Z
-  Total Products: 427
-- [BFCM Child - 08% - Wheels - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-wheels-700-999-8pct-bfcm)
-  Updated: 2026-12-24T18:47:40Z
-  Total Products: 277
-- [BFCM Child - 06% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-6pct-bfcm)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 17
-- [BFCM Child - 10% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-10pct-bfcm)
-  Updated: 2026-12-24T18:47:26Z
-  Total Products: 89
-- [BFCM Child - 10% - Wheels - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-10pct-bfcm)
-  Updated: 2026-12-24T18:42:30Z
-  Total Products: 2108
-- [BFCM Child - 08% - Wheels - ($1500+)](https://wheelwiz.ca/collections/discounts-2026-wheels-1500-plus-8pct-bfcm)
-  Updated: 2026-12-23T19:22:39Z
-  Total Products: 14
-- [BFCM Child - 10% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-10pct-bfcm)
-  Updated: 2026-12-24T18:42:32Z
-  Total Products: 2665
-- [BFCM Child - 08% - Wheels - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-8pct-bfcm)
-  Updated: 2026-12-24T18:42:27Z
-  Total Products: 1294
-- [BFCM Child - 20% - Wheels - ($1000-$1499)](https://wheelwiz.ca/collections/discounts-2026-wheels-1000-1499-tier20-bfcm)
-  Updated: 2026-12-23T19:22:41Z
-  Total Products: 1
-- [BFCM Child - 05% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 05% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 05% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-5pct-fastco-bfcm)
-  Updated: 2026-12-24T02:40:22Z
-  Total Products: 83
-- [BFCM Child - 08% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:30Z
-  Total Products: 10
-- [BFCM Child - 06% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-6pct-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 3
-- [BFCM Child - 08% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:05Z
-  Total Products: 7
-- [BFCM Child - 06% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-6pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:34Z
-  Total Products: 28
-- [BFCM Child - 06% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-6pct-fastco-bfcm)
-  Updated: 2026-12-24T02:40:02Z
-  Total Products: 5
-- [BFCM Child - 08% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 06% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-6pct-bfcm)
-  Updated: 2026-12-24T18:39:59Z
-  Total Products: 26
-- [BFCM Child - 08% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 05% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-5pct-bfcm)
-  Updated: 2026-12-23T19:24:09Z
-  Total Products: 3
-- [BFCM Child - 06% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-6pct-bfcm)
-  Updated: 2026-12-24T18:40:02Z
-  Total Products: 1
-- [BFCM Child - 06% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-6pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 05% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 08% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:30Z
-  Total Products: 107
-- [BFCM Child - 08% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-8pct-bfcm)
-  Updated: 2026-12-23T19:26:41Z
-  Total Products: 57
-- [BFCM Child - 06% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-6pct-bfcm)
-  Updated: 2026-12-23T19:25:03Z
-  Total Products: 18
-- [BFCM Child - 06% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-6pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:18Z
-  Total Products: 18
-- [BFCM Child - 05% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:28:19Z
-  Total Products: 13
-- [BFCM Child - 05% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-5pct-bfcm)
-  Updated: 2026-12-23T19:23:53Z
-  Total Products: 4
-- [BFCM Child - 08% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-8pct-bfcm)
-  Updated: 2026-12-23T19:25:48Z
-  Total Products: 66
-- [BFCM Child - 05% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-5pct-bfcm)
-  Updated: 2026-12-23T19:25:03Z
-  Total Products: 14
-- [BFCM Child - 06% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-6pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 08% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:25:01Z
-  Total Products: 1
-- [BFCM Child - 05% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-5pct-bfcm)
-  Updated: 2026-12-23T19:26:01Z
-  Total Products: 13
-- [BFCM Child - 05% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 08% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:55Z
-  Total Products: 3
-- [BFCM Child - 05% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-5pct-bfcm)
-  Updated: 2026-12-24T19:02:02Z
-  Total Products: 49
-- [BFCM Child - 05% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:22Z
-  Total Products: 2
-- [BFCM Child - 05% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-5pct-bfcm)
-  Updated: 2026-12-23T19:25:19Z
-  Total Products: 22
-- [BFCM Child - 08% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:51Z
-  Total Products: 47
-- [BFCM Child - 06% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-6pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:12Z
-  Total Products: 102
-- [BFCM Child - 05% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-5pct-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 08% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-8pct-bfcm)
-  Updated: 2026-12-23T19:26:10Z
-  Total Products: 8
-- [BFCM Child - 05% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 05% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 06% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-6pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:42Z
-  Total Products: 2
-- [BFCM Child - 06% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-6pct-bfcm)
-  Updated: 2026-12-23T19:27:21Z
-  Total Products: 15
-- [BFCM Child - 06% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-6pct-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 05% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:03Z
-  Total Products: 0
-- [BFCM Child - 08% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-8pct-bfcm)
-  Updated: 2026-12-24T18:40:02Z
-  Total Products: 38
-- [BFCM Child - 06% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-6pct-bfcm)
-  Updated: 2026-12-24T18:40:09Z
-  Total Products: 65
-- [BFCM Child - 08% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:26:30Z
-  Total Products: 10
-- [BFCM Child - 06% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-6pct-fastco-bfcm)
-  Updated: 2026-12-23T19:26:45Z
-  Total Products: 2
-- [BFCM Child - 05% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-5pct-bfcm)
-  Updated: 2026-12-23T19:27:51Z
-  Total Products: 3
-- [BFCM Child - 05% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:45Z
-  Total Products: 8
-- [BFCM Child - 10% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-10pct-bfcm)
-  Updated: 2026-12-23T19:24:35Z
-  Total Products: 46
-- [BFCM Child - 06% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-6pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:04Z
-  Total Products: 0
-- [BFCM Child - 06% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-6pct-fastco-bfcm)
-  Updated: 2026-12-23T19:27:28Z
-  Total Products: 10
-- [BFCM Child - 08% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-8pct-bfcm)
-  Updated: 2026-12-23T19:23:28Z
-  Total Products: 4
-- [BFCM Child - 06% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-6pct-bfcm)
-  Updated: 2026-12-24T19:02:02Z
-  Total Products: 183
-- [BFCM Child - 08% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-8pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:15Z
-  Total Products: 30
-- [BFCM Child - 05% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-5pct-fastco-bfcm)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 37
-- [BFCM Child - 06% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-6pct-fastco-bfcm)
-  Updated: 2026-12-24T19:07:49Z
-  Total Products: 161
-- [BFCM Child - 10% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-10pct-bfcm)
-  Updated: 2026-12-23T19:24:36Z
-  Total Products: 14
-- [BFCM Child - 05% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:27:42Z
-  Total Products: 17
-- [BFCM Child - 05% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-5pct-fastco-bfcm)
-  Updated: 2026-12-24T12:21:59Z
-  Total Products: 76
-- [BFCM Child - 10% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-10pct-bfcm)
-  Updated: 2026-12-23T19:23:50Z
-  Total Products: 12
-- [BFCM Child - 10% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-10pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:28Z
-  Total Products: 218
-- [BFCM Child - 06% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-6pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:04Z
-  Total Products: 0
-- [BFCM Child - 10% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-10pct-bfcm)
-  Updated: 2026-12-23T19:28:24Z
-  Total Products: 38
-- [BFCM Child - 08% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-8pct-bfcm)
-  Updated: 2026-12-23T19:24:55Z
-  Total Products: 18
-- [BFCM Child - 06% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-6pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:27Z
-  Total Products: 80
-- [BFCM Child - 08% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:28Z
-  Total Products: 30
-- [BFCM Child - 08% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:43Z
-  Total Products: 1
-- [BFCM Child - 12% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-12pct-fastco-bfcm)
-  Updated: 2026-12-23T19:28:27Z
-  Total Products: 2
-- [BFCM Child - 10% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-10pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:04Z
-  Total Products: 0
-- [BFCM Child - 05% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-5pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:04Z
-  Total Products: 0
-- [BFCM Child - 08% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:04Z
-  Total Products: 0
-- [BFCM Child - 12% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-12pct-bfcm)
-  Updated: 2026-12-23T19:22:04Z
-  Total Products: 0
-- [BFCM Child - 12% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-12pct-fastco-bfcm)
-  Updated: 2026-12-23T19:27:48Z
-  Total Products: 9
-- [BFCM Child - 15% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-15pct-bfcm)
-  Updated: 2026-12-23T19:22:04Z
-  Total Products: 0
-- [BFCM Child - 10% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-10pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:17Z
-  Total Products: 22
-- [BFCM Child - 06% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-6pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:13Z
-  Total Products: 227
-- [BFCM Child - 15% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-15pct-bfcm)
-  Updated: 2026-12-24T19:01:59Z
-  Total Products: 30
-- [BFCM Child - 05% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-5pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:23Z
-  Total Products: 45
-- [BFCM Child - 10% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-10pct-fastco-bfcm)
-  Updated: 2026-12-24T02:34:55Z
-  Total Products: 697
-- [BFCM Child - 15% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-15pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:05Z
-  Total Products: 0
-- [BFCM Child - 12% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-12pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:30Z
-  Total Products: 260
-- [BFCM Child - 10% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-10pct-fastco-bfcm)
-  Updated: 2026-12-23T19:27:05Z
-  Total Products: 16
-- [BFCM Child - 20% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:50Z
-  Total Products: 2
-- [BFCM Child - 10% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-10pct-fastco-bfcm)
-  Updated: 2026-12-24T02:34:38Z
-  Total Products: 74
-- [BFCM Child - 12% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-12pct-bfcm)
-  Updated: 2026-12-24T19:01:54Z
-  Total Products: 12
-- [BFCM Child - 10% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-10pct-bfcm)
-  Updated: 2026-12-23T19:26:21Z
-  Total Products: 2
-- [BFCM Child - 10% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-10pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:42Z
-  Total Products: 3
-- [BFCM Child - 08% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-8pct-bfcm)
-  Updated: 2026-12-24T19:01:55Z
-  Total Products: 63
-- [BFCM Child - 20% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:28:18Z
-  Total Products: 3
-- [BFCM Child - 10% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-10pct-fastco-bfcm)
-  Updated: 2026-12-24T19:07:48Z
-  Total Products: 0
-- [BFCM Child - 15% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-15pct-bfcm)
-  Updated: 2026-12-23T19:27:36Z
-  Total Products: 14
-- [BFCM Child - 20% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 15% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-15pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:28Z
-  Total Products: 3
-- [BFCM Child - 05% - Wheels - negative profit](https://wheelwiz.ca/collections/discounts-2026-wheels-negative-ap-5pct-bfcm)
-  Updated: 2026-12-24T18:42:26Z
-  Total Products: 858
-- [BFCM Child - 10% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-10pct-fastco-bfcm)
-  Updated: 2026-12-24T19:07:52Z
-  Total Products: 4
-- [BFCM Child - 15% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-15pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:50Z
-  Total Products: 3
-- [BFCM Child - 20% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 20% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-20pct-bfcm)
-  Updated: 2026-12-23T19:24:37Z
-  Total Products: 3
-- [BFCM Child - 08% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-8pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:28Z
-  Total Products: 108
-- [BFCM Child - 06% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-6pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 12% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-12pct-fastco-bfcm)
-  Updated: 2026-12-23T19:26:37Z
-  Total Products: 3
-- [BFCM Child - 20% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 12% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-12pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 15% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-15pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 20% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 15% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-15pct-fastco-bfcm)
-  Updated: 2026-12-24T18:34:17Z
-  Total Products: 185
-- [BFCM Child - 08% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:38Z
-  Total Products: 12
-- [BFCM Child - 12% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-12pct-fastco-bfcm)
-  Updated: 2026-12-23T19:28:21Z
-  Total Products: 1218
-- [BFCM Child - 10% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-10pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:36Z
-  Total Products: 12
-- [BFCM Child - 20% - Tires - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 05% - Tires - negative profit](https://wheelwiz.ca/collections/discounts-2026-tires-negative-ap-5pct-bfcm)
-  Updated: 2026-12-24T19:01:59Z
-  Total Products: 4089
-- [BFCM Child - 10% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-10pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 06% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-6pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:15Z
-  Total Products: 56
-- [BFCM Child - 12% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-12pct-fastco-bfcm)
-  Updated: 2026-12-23T19:26:14Z
-  Total Products: 3
-- [BFCM Child - 20% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-20pct-bfcm)
-  Updated: 2026-12-23T19:23:53Z
-  Total Products: 1
-- [BFCM Child - 10% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-10pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:30Z
-  Total Products: 3
-- [BFCM Child - 20% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-20pct-bfcm)
-  Updated: 2026-12-23T19:27:33Z
-  Total Products: 3
-- [BFCM Child - 20% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-20pct-bfcm)
-  Updated: 2026-12-23T19:26:44Z
-  Total Products: 1
-- [BFCM Child - 20% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-20pct-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 12% - Wheels - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-200-249-12pct-fastco-bfcm)
-  Updated: 2026-12-24T02:34:55Z
-  Total Products: 111
-- [BFCM Child - 15% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-15pct-fastco-bfcm)
-  Updated: 2026-12-24T18:34:21Z
-  Total Products: 283
-- [BFCM Child - 20% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 15% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-15pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:24Z
-  Total Products: 23
-- [BFCM Child - 08% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-8pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:44Z
-  Total Products: 4
-- [BFCM Child - 12% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-12pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 20% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:06Z
-  Total Products: 0
-- [BFCM Child - 15% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-15pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:26Z
-  Total Products: 6
-- [BFCM Child - 20% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-20pct-bfcm)
-  Updated: 2026-12-23T19:24:26Z
-  Total Products: 4
-- [BFCM Child - 15% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-15pct-bfcm)
-  Updated: 2026-12-23T19:25:09Z
-  Total Products: 2
-- [BFCM Child - 10% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-10pct-fastco-bfcm)
-  Updated: 2026-12-24T02:34:50Z
-  Total Products: 21
-- [BFCM Child - 12% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-12pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:15Z
-  Total Products: 10
-- [BFCM Child - 12% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-12pct-bfcm)
-  Updated: 2026-12-23T19:24:59Z
-  Total Products: 2
-- [BFCM Child - 20% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:07Z
-  Total Products: 0
-- [BFCM Child - 12% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-12pct-bfcm)
-  Updated: 2026-12-23T19:23:51Z
-  Total Products: 80
-- [BFCM Child - 15% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-15pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:07Z
-  Total Products: 0
-- [BFCM Child - 10% - Tires - ($200-$299)](https://wheelwiz.ca/collections/discounts-2026-tires-200-299-10pct-bfcm)
-  Updated: 2026-12-24T19:02:01Z
-  Total Products: 25
-- [BFCM Child - 15% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-15pct-bfcm)
-  Updated: 2026-12-23T19:27:28Z
-  Total Products: 1
-- [BFCM Child - 12% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-12pct-fastco-bfcm)
-  Updated: 2026-12-23T19:27:13Z
-  Total Products: 46
-- [BFCM Child - 15% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-15pct-fastco-bfcm)
-  Updated: 2026-12-24T02:34:41Z
-  Total Products: 868
-- [BFCM Child - 10% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-10pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:28Z
-  Total Products: 54
-- [BFCM Child - 20% - Tires - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:26:59Z
-  Total Products: 5
-- [BFCM Child - 20% - Wheels - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-400-499-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:07Z
-  Total Products: 0
-- [BFCM Child - 12% - Wheels - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-300-399-12pct-fastco-bfcm)
-  Updated: 2026-12-24T02:34:42Z
-  Total Products: 828
-- [BFCM Child - 10% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-10pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:12Z
-  Total Products: 52
-- [BFCM Child - 12% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-12pct-bfcm)
-  Updated: 2026-12-23T19:24:32Z
-  Total Products: 23
-- [BFCM Child - 12% - Wheels - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-250-299-12pct-fastco-bfcm)
-  Updated: 2026-12-24T02:34:37Z
-  Total Products: 119
-- [BFCM Child - 15% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-15pct-bfcm)
-  Updated: 2026-12-23T19:25:25Z
-  Total Products: 4
-- [BFCM Child - 15% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-15pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:16Z
-  Total Products: 5
-- [BFCM Child - 20% - Tires - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-700-plus-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:11Z
-  Total Products: 1
-- [BFCM Child - 20% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:07Z
-  Total Products: 0
-- [BFCM Child - 15% - Tires - ($300-$399)](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-15pct-bfcm)
-  Updated: 2026-12-24T03:03:14Z
-  Total Products: 11
-- [BFCM Child - 15% - Wheels - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-150-199-15pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:27Z
-  Total Products: 12
-- [BFCM Child - 12% - Tires - ($1000+)](https://wheelwiz.ca/collections/discounts-2026-tires-1000-plus-12pct-bfcm)
-  Updated: 2026-12-23T19:23:32Z
-  Total Products: 2
-- [BFCM Child - 20% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-20pct-fastco-bfcm)
-  Updated: 2026-12-24T02:39:58Z
-  Total Products: 1
-- [BFCM Child - 12% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-12pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:14Z
-  Total Products: 14
-- [BFCM Child - 12% - Tires - ($250-$299) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-250-299-12pct-fastco-bfcm)
-  Updated: 2026-12-23T19:27:18Z
-  Total Products: 23
-- [BFCM Child - 05% - Tires - below floor (HELLO5 parity)](https://wheelwiz.ca/collections/discounts-2026-tires-below-floor-5pct-bfcm)
-  Updated: 2026-12-24T19:01:59Z
-  Total Products: 10527
-- [BFCM Child - 20% - Tires - ($700-$999)](https://wheelwiz.ca/collections/discounts-2026-tires-700-999-20pct-bfcm)
-  Updated: 2026-12-23T19:26:48Z
-  Total Products: 1
-- [BFCM Child - 15% - Tires - ($200-$249) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-200-249-15pct-fastco-bfcm)
-  Updated: 2026-12-24T03:09:28Z
-  Total Products: 5
-- [BFCM Child - 10% - Tires - ($300-$399) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-300-399-10pct-fastco-bfcm)
-  Updated: 2026-12-23T19:23:51Z
-  Total Products: 26
-- [BFCM Child - 20% - Tires - ($400-$499) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-20pct-fastco-bfcm)
-  Updated: 2026-12-23T19:28:20Z
-  Total Products: 3
-- [BFCM Child - 15% - Wheels - ($700+) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-700-plus-15pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:08Z
-  Total Products: 0
-- [BFCM Child - 10% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-10pct-bfcm)
-  Updated: 2026-12-23T19:24:20Z
-  Total Products: 1
-- [BFCM Child - 15% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-15pct-bfcm)
-  Updated: 2026-12-23T19:24:19Z
-  Total Products: 4
-- [BFCM Child - 08% - Tires - ($0-$149)](https://wheelwiz.ca/collections/discounts-2026-tires-0-149-8pct-bfcm)
-  Updated: 2026-12-23T19:22:08Z
-  Total Products: 0
-- [BFCM Child - 15% - Wheels - ($0-$149) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-0-149-15pct-fastco-bfcm)
-  Updated: 2026-12-23T19:24:11Z
-  Total Products: 7
-- [BFCM Child - 20% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-20pct-bfcm)
-  Updated: 2026-12-23T19:23:34Z
-  Total Products: 1
-- [BFCM Child - 12% - Tires - ($150-$199)](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-12pct-bfcm)
-  Updated: 2026-12-24T19:01:59Z
-  Total Products: 100
-- [BFCM Child - 12% - Wheels - ($500-$699) - FastCo](https://wheelwiz.ca/collections/discounts-2026-wheels-500-699-12pct-fastco-bfcm)
-  Updated: 2026-12-23T19:25:14Z
-  Total Products: 8
-- [BFCM Child - 10% - Tires - ($400-$499)](https://wheelwiz.ca/collections/discounts-2026-tires-400-499-10pct-bfcm)
-  Updated: 2026-12-23T19:24:10Z
-  Total Products: 61
-- [BFCM Child - 15% - Tires - ($150-$199) - FastCo](https://wheelwiz.ca/collections/discounts-2026-tires-150-199-15pct-fastco-bfcm)
-  Updated: 2026-12-23T19:22:08Z
-  Total Products: 0
-- [BFCM Child - 12% - Tires - ($500-$699)](https://wheelwiz.ca/collections/discounts-2026-tires-500-699-12pct-bfcm)
-  Updated: 2026-12-23T19:26:17Z
-  Total Products: 15
-- [EVERYDAY PARENT - 12% Off](https://wheelwiz.ca/collections/everyday-parent-12pct)
-  Updated: 2026-12-24T19:01:55Z
-  Total Products: 4065
-- [BFCM PARENT - 15% Off](https://wheelwiz.ca/collections/bfcm-parent-15pct)
-  Updated: 2026-12-24T19:01:55Z
-  Total Products: 4258
-- [BFCM PARENT - 12% Off](https://wheelwiz.ca/collections/bfcm-parent-12pct)
-  Updated: 2026-12-24T19:01:55Z
-  Total Products: 8804
-- [EVERYDAY PARENT - 06% Off](https://wheelwiz.ca/collections/everyday-parent-06pct)
-  Updated: 2026-12-24T19:07:52Z
-  Total Products: 9557
-- [BFCM PARENT - 20% Off](https://wheelwiz.ca/collections/bfcm-parent-20pct)
-  Updated: 2026-12-24T18:46:49Z
-  Total Products: 710
-- [BFCM PARENT - 08% Off](https://wheelwiz.ca/collections/bfcm-parent-08pct)
-  Updated: 2026-12-24T19:01:55Z
-  Total Products: 5480
-- [EVERYDAY PARENT - 08% Off](https://wheelwiz.ca/collections/everyday-parent-08pct)
-  Updated: 2026-12-24T19:01:50Z
-  Total Products: 6125
-- [BFCM PARENT - 10% Off](https://wheelwiz.ca/collections/bfcm-parent-10pct)
-  Updated: 2026-12-24T19:07:52Z
-  Total Products: 10197
-- [BFCM PARENT - 06% Off](https://wheelwiz.ca/collections/bfcm-parent-06pct)
-  Updated: 2026-12-24T19:08:05Z
-  Total Products: 4589
-- [EVERYDAY PARENT - 20% Off](https://wheelwiz.ca/collections/everyday-parent-20pct)
-  Updated: 2026-12-24T02:36:25Z
-  Total Products: 188
-- [EVERYDAY PARENT - 15% Off](https://wheelwiz.ca/collections/everyday-parent-15pct)
-  Updated: 2026-12-24T19:02:06Z
-  Total Products: 2106
-- [EVERYDAY PARENT - 10% Off](https://wheelwiz.ca/collections/everyday-parent-10pct)
-  Updated: 2026-12-24T19:07:57Z
-  Total Products: 3811
-- [BFCM PARENT - 05% Off](https://wheelwiz.ca/collections/bfcm-parent-05pct)
-  Updated: 2026-12-24T19:01:59Z
-  Total Products: 23648
-- [EVERYDAY PARENT - 05% Off](https://wheelwiz.ca/collections/everyday-parent-05pct)
-  Updated: 2026-12-24T19:02:01Z
-  Total Products: 32692
+- [ION 174 Gloss black machined 16x8 -5 6x139.7mm 106mm](https://wheelwiz.ca/products/174-6883b): Buy ION 174 Black/machined Lip 16x8 6x139.7mm 108.0mm (SKU: 174-6883B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-19T02:36:16Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION174B1_d78f5db3-df6e-4abe-b089-f41432193ece.png?v=1794053784
+  Price: $230.00 CAD
+- [ION 174 Gloss black machined 16x8 -5 5x139.7mm 106mm](https://wheelwiz.ca/products/174-6885b): Buy ION 174 Black/machined Lip 16x8 5x139.7mm 108.0mm (SKU: 174-6885B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-21T19:09:27Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION174B1_bcbb960b-abad-49a8-bfa8-e038b0fdb156.png?v=1794053781
+  Price: $230.00 CAD
+- [ION 174 Gloss black machined 17x9 0 8x170mm 130.8mm](https://wheelwiz.ca/products/174-7970b): Buy ION 174 Black/machined Lip 17x9 8x170mm 130.8mm (SKU: 174-7970B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:27Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION174B1_b188eb11-0bf5-43c3-a498-b342b63fb73c.png?v=1794053784
+  Price: $260.00 CAD
+- [ION 174 Gloss black machined 17x9 0 6x139.7mm 106mm](https://wheelwiz.ca/products/174-7983b): Buy ION 174 Black/machined Lip 17x9 6x139.7mm 108.0mm (SKU: 174-7983B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:27Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION174B1_d590b315-db1e-4704-97fe-93453be0fd6e.png?v=1794053784
+  Price: $260.00 CAD
+- [ION 174 Gloss black machined 17x9 0 8x165.1mm 130.8mm](https://wheelwiz.ca/products/174-7981b): Buy ION 174 Black/machined Lip 17x9 8x165.1mm 130.8mm (SKU: 174-7981B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:28Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION174B1_6baf889c-5a74-440c-94e1-e0bb53851dd7.png?v=1794053783
+  Price: $260.00 CAD
+- [ION 179 Matte black 20x9 +12 6x139.7mm 108mm](https://wheelwiz.ca/products/179-2983mb): Buy ION 179 Matte Black 20x9 6x139.7mm 108.0mm (SKU: 179-2983MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179MB1_093dac69-190e-4d55-b9a7-8fff6b4c843e.png?v=1794053786
+  Price: $279.26 CAD
+- [ION 179 Satin black machined 20x9 +12 5x139.7mm 108mm](https://wheelwiz.ca/products/179-2985b): Buy ION 179 Black/machined Face/machined Lip 20x9 5x139.7mm 108.0mm (SKU: 179-2985B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179B1_bd8054ef-c8a7-4ec5-a5f3-44ab11ee574a.png?v=1794053785
+  Price: $254.26 CAD
+- [ION 179 Satin black machined 16x8 +10 8x165.1mm 130.8mm](https://wheelwiz.ca/products/179-6881b): Buy ION 179 Black/machined Face/machined Lip 16x8 8x165.1mm 130.8mm (SKU: 179-6881B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T11:07:43Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179B1_542feba9-8065-4ff5-aebd-0fa022b022f8.png?v=1794053785
+  Price: $240.00 CAD
+- [ION 179 Satin black machined 16x8 +10 6x139.7mm 108mm](https://wheelwiz.ca/products/179-6883b): Buy ION 179 Black/machined Face/machined Lip 16x8 6x139.7mm 108.0mm (SKU: 179-6883B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:29Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179B1_309f23ad-1f30-4127-a1d2-ca022fe92743.png?v=1794053790
+  Price: $240.00 CAD
+- [ION 179 Matte black 16x8 +10 8x165.1mm 130.8mm](https://wheelwiz.ca/products/179-6881mb): Buy ION 179 Matte Black 16x8 8x165.1mm 130.8mm (SKU: 179-6881MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:30Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179MB1_212f9d33-75f2-4402-8271-e0d1b863ab87.png?v=1794053785
+  Price: $240.00 CAD
+- [ION 179 Matte black 16x8 +10 6x139.7mm 108mm](https://wheelwiz.ca/products/179-6883mb): Buy ION 179 Matte Black 16x8 6x139.7mm 108.0mm (SKU: 179-6883MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:30Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179MB1_2650ae1e-de07-447d-bf56-116a4af72b4b.png?v=1794053784
+  Price: $240.00 CAD
+- [ION 179 Satin black machined 16x8 +10 6x114.3mm 83.82mm](https://wheelwiz.ca/products/179-6886b): Buy ION 179 Black/machined Face/machined Lip 16x8 6x114.3mm 83.8mm (SKU: 179-6886B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:30Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179B1_1c32ee52-f3f9-49bb-828a-8fd67d2ec243.png?v=1794053783
+  Price: $240.00 CAD
+- [ION 179 Matte black 16x8 +10 6x114.3mm 83.82mm](https://wheelwiz.ca/products/179-6886mb): Buy ION 179 Matte Black 16x8 6x114.3mm 83.8mm (SKU: 179-6886MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:31Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179MB1_0fe4757b-a01c-478a-b1bd-e582eb1dfda2.png?v=1794053787
+  Price: $240.00 CAD
+- [ION 179 Matte black 17x8 +10 6x135mm 87mm](https://wheelwiz.ca/products/179-7836mb): Buy ION 179 Matte Black 17x8 6x135mm 87.0mm (SKU: 179-7836MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-22T02:36:17Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179MB1_9e9bdbef-1286-40d5-9eb2-014298293f2d.png?v=1794053789
+  Price: $250.00 CAD
+- [ION 179 Matte black 17x8 +10 7x150mm 87mm](https://wheelwiz.ca/products/179-7872mb): Buy ION 179 Matte Black 17x8 7x150mm 87.0mm (SKU: 179-7872MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-10T10:36:14Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179MB1_6ffe99b8-7a8e-4b14-a728-c82aa57a523d.png?v=1794053788
+  Price: $250.00 CAD
+- [ION 179 Satin black machined 17x8 +10 6x139.7mm 108mm](https://wheelwiz.ca/products/179-7883b): Buy ION 179 Black/machined Face/machined Lip 17x8 6x139.7mm 108.0mm (SKU: 179-7883B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:32Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179B1_13ede49e-b09c-455e-8206-bf528324d8fc.png?v=1794053785
+  Price: $250.00 CAD
+- [ION 179 Matte black 17x8 +10 6x139.7mm 108mm](https://wheelwiz.ca/products/179-7883mb): Buy ION 179 Matte Black 17x8 6x139.7mm 108.0mm (SKU: 179-7883MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-24T02:35:46Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION179MB1_8a02d9d3-00b0-4a24-9644-2943cba8036b.png?v=1794053788
+  Price: $250.00 CAD
+- [ION 181 Satin black milled 17x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/181-7937m18): Buy ION 181 Satin Black/milled Spokes 17x9 6x135,6x139.7mm 106.0mm (SKU: 181-7937M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION181M1_17269cc6-0bc2-4e60-96e5-38f11b40e808.png?v=1718290063
+  Price: $254.26 CAD
+- [ION 181 Satin black milled 17x9 -12 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/181-7956m12): Buy ION 181 Satin Black/milled Spokes 17x9 5x114.3,5x127mm 87.0mm (SKU: 181-7956M12) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION181M1_ae041d0b-afc1-4379-b58d-e430410101d0.png?v=1794053789
+  Price: $254.26 CAD
+- [ION 184 Satin black milled 20x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/184-2937m18): Buy ION 184 Satin Black/milled Spokes 20x9 6x135,6x139.7mm 106.0mm (SKU: 184-2937M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION184M1_d894aee0-9c9c-447d-b3d1-19732be26150.png?v=1718290067
+  Price: $325.11 CAD
+- [ION 184 Satin black milled 20x9 +18 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/184-2997m18): Buy ION 184 Satin Black/milled Spokes 20x9 5x139.7,5x150mm 110.0mm (SKU: 184-2997M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:27Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION184M1_11d2f57f-4588-4bde-8c98-061cc115e6d5.png?v=1718290069
+  Price: $337.62 CAD
+- [Touren TR3 Gloss black machined 15x7 +40 4x100|4x114.3mm 67.1mm](https://wheelwiz.ca/products/3130-5701m): Buy Touren TR3 Black/machined Face/machined Lip 15x7 4x100,4x114.3mm 67.1mm (SKU: 3130-5701M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:35Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3130M1_0e0c6162-3078-4651-b7d4-07222ebf0069.png?v=1794053787
+  Price: $180.00 CAD
+- [Touren TR3 Gloss black machined 15x7 +40 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3130-5703m): Buy Touren TR3 Black/machined Face/machined Lip 15x7 5x100,5x114.3mm 72.6mm (SKU: 3130-5703M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:36Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3130M1_86c68b3f-5692-4556-8c92-b8dc7fa504df.png?v=1794053789
+  Price: $180.00 CAD
+- [Touren TR3 Gloss black machined 15x7 +40 5x112|5x115mm 72.62mm](https://wheelwiz.ca/products/3130-5706m): Buy Touren TR3 Black/machined Face/machined Lip 15x7 5x112,5x115mm 72.6mm (SKU: 3130-5706M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:36Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3130M1_0db5e1ee-078c-4bdb-a7e7-315c609c33ed.png?v=1794053792
+  Price: $180.00 CAD
+- [Touren TR3 Gloss black machined 16x7 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3130-6703m): Buy Touren TR3 Black/machined Face/machined Lip 16x7 5x100,5x114.3mm 72.6mm (SKU: 3130-6703M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:36Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3130M1_5ef991af-6714-4b0d-a07c-7c4db869bc65.png?v=1794053789
+  Price: $200.00 CAD
+- [Touren TR3 Gloss black machined 16x7 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3130-6709m): Buy Touren TR3 Black/machined Face/machined Lip 16x7 5x112,5x120mm 72.6mm (SKU: 3130-6709M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T02:35:57Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3130M1_fc6caf94-b5d4-4546-b848-a446f89f3f3f.png?v=1794053790
+  Price: $200.00 CAD
+- [Touren TR3 Gloss black machined 16x7 +40 5x105|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3130-6727m): Buy Touren TR3 Black/machined Face/machined Lip 16x7 5x105,5x114.3mm 72.6mm (SKU: 3130-6727M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:37Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3130M1_913d663d-5923-448f-96ee-e0f66aa4fded.png?v=1794053794
+  Price: $200.00 CAD
+- [Touren TR3 Gloss black machined 17x7 +40 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3130-7703m): Buy Touren TR3 Black/machined Face/machined Lip 17x7 5x100,5x114.3mm 72.6mm (SKU: 3130-7703M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:38Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3130M1_74a02c94-94eb-4c12-a05d-e7d7759246c2.png?v=1794053787
+  Price: $220.00 CAD
+- [Touren TR3 Gloss black machined 17x7 +40 5x105|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3130-7727m): Buy Touren TR3 Black/machined Face/machined Lip 17x7 5x105,5x114.3mm 72.6mm (SKU: 3130-7727M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:38Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3130M1_0eb6948c-c0a5-424b-b300-b3f2d55741da.png?v=1794053790
+  Price: $220.00 CAD
+- [Touren TR3 Gloss black machined 18x8 +40 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3130-8803m): Buy Touren TR3 Black/machined Face/machined Lip 18x8 5x100,5x114.3mm 72.6mm (SKU: 3130-8803M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:38Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3130M1_5e8309c0-b9d1-43e8-8d63-cbea594b2a2d.png?v=1794053791
+  Price: $260.00 CAD
+- [Touren TR3 Gloss black machined 18x8 +40 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3130-8809m): Buy Touren TR3 Black/machined Face/machined Lip 18x8 5x112,5x120mm 72.6mm (SKU: 3130-8809M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T03:06:27Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3130M1_34d9b6b7-a428-4230-ab4e-a8e159ab4b0e.png?v=1794053791
+  Price: $260.00 CAD
+- [Touren TR3 Gloss black machined 18x8 +40 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3130-8811m): Buy Touren TR3 Black/machined Face/machined Lip 18x8 5x110,5x115mm 72.6mm (SKU: 3130-8811M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:39Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3130M1_a90391c3-a9c7-4909-b014-4b5daf04e2c1.png?v=1794053790
+  Price: $260.00 CAD
+- [Touren TR9 Gloss hyper silver 16x7 +42 4x100|4x114.3mm 67.1mm](https://wheelwiz.ca/products/3190-6701s): Buy Touren TR9 Hypersilver 16x7 4x100,4x114.3mm 67.1mm (SKU: 3190-6701S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:40Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_32a4355d-6302-4ee3-95de-15f2b2b55b03.png?v=1794053797
+  Price: $190.00 CAD
+- [Touren TR9 Matte black 16x7 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3190-6703mb): Buy Touren TR9 Matte Black 16x7 5x100,5x114.3mm 72.6mm (SKU: 3190-6703MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-23T02:36:11Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_31cb27d9-fefc-4b3e-9350-8033e10f4390.png?v=1794053791
+  Price: $172.33 CAD
+- [Touren TR9 Gloss hyper silver 16x7 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3190-6703s): Buy Touren TR9 Hypersilver 16x7 5x100,5x114.3mm 72.6mm (SKU: 3190-6703S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-16T02:36:12Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_261031fd-577b-43bd-af85-75db698f534a.png?v=1794053795
+  Price: $172.33 CAD
+- [Touren TR9 Gloss hyper silver 16x7 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3190-6709s): Buy Touren TR9 Hypersilver 16x7 5x112,5x120mm 72.6mm (SKU: 3190-6709S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:41Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_f7441b07-ab84-43da-9468-a1378f9c3f48.png?v=1794053796
+  Price: $172.33 CAD
+- [Touren TR9 Matte black 16x7 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3190-6711mb): Buy Touren TR9 Matte Black 16x7 5x110,5x115mm 72.6mm (SKU: 3190-6711MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:41Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_a3f3c202-0783-4ac3-b1ba-865e89e9f509.png?v=1794053791
+  Price: $172.33 CAD
+- [Touren TR9 Gloss hyper silver 16x7 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3190-6711s): Buy Touren TR9 Hypersilver 16x7 5x110,5x115mm 72.6mm (SKU: 3190-6711S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-17T03:05:16Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_84e2c9ff-b57b-455f-bacf-315e857e4545.png?v=1794053797
+  Price: $172.33 CAD
+- [Touren TR9 Matte black 16x7 +42 5x105|5x108mm 72.62mm](https://wheelwiz.ca/products/3190-6728mb): Buy Touren TR9 Matte Black 16x7 5x105,5x108mm 72.6mm (SKU: 3190-6728MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-29T18:35:55Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_7ee1046b-58b5-479f-8016-69ad08c84f74.png?v=1794053791
+  Price: $172.33 CAD
+- [Touren TR9 Gloss hyper silver 16x7 +42 5x105|5x108mm 72.62mm](https://wheelwiz.ca/products/3190-6728s): Buy Touren TR9 Hypersilver 16x7 5x105,5x108mm 72.6mm (SKU: 3190-6728S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:42Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_ef76a628-456b-4049-8b56-f71cd4eac456.png?v=1794053798
+  Price: $172.33 CAD
+- [Touren TR9 Gloss black machined 16x7 +42 5x127mm 72.62mm](https://wheelwiz.ca/products/3190-6773m): Buy Touren TR9 Black/machined Face/machined Lip 16x7 5x127mm 72.6mm (SKU: 3190-6773M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190M1_fe3543f2-97d3-4bb1-957e-11063e9af125.png?v=1794053792
+  Price: $178.50 CAD
+- [Touren TR9 Gloss hyper silver 16x7 +42 5x127mm 72.62mm](https://wheelwiz.ca/products/3190-6773s): Buy Touren TR9 Hypersilver 16x7 5x127mm 72.6mm (SKU: 3190-6773S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:43Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_086c3440-9924-4828-8a3d-17c39b38937c.png?v=1794053798
+  Price: $172.33 CAD
+- [Touren TR9 Gloss black machined 17x7 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3190-7703m): Buy Touren TR9 Black/machined Face/machined Lip 17x7 5x100,5x114.3mm 72.6mm (SKU: 3190-7703M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:44Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190M1_7b2c4f35-f079-4d9f-aa82-c6d0532bb191.png?v=1794053791
+  Price: $220.00 CAD
+- [Touren TR9 Matte black 17x7 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3190-7703mb): Buy Touren TR9 Matte Black 17x7 5x100,5x114.3mm 72.6mm (SKU: 3190-7703MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-15T18:37:04Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_82125059-363b-4d1d-9e46-dfd6be7ac230.png?v=1794053791
+  Price: $187.76 CAD
+- [Touren TR9 Gloss hyper silver 17x7 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3190-7703s): Buy Touren TR9 Hypersilver 17x7 5x100,5x114.3mm 72.6mm (SKU: 3190-7703S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T18:36:31Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_602e95f5-1622-4d46-99b3-ecc6f04f542b.png?v=1794053800
+  Price: $187.76 CAD
+- [Touren TR9 Gloss hyper silver 17x7 +20 5x114.3|5x120mm 72.62mm](https://wheelwiz.ca/products/3190-7704s20): Buy Touren TR9 Hypersilver 17x7 5x114.3,5x120mm 72.6mm (SKU: 3190-7704S20) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:45Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_d6f11dea-96f0-47d7-a378-0e7ce46ef3d7.png?v=1752122300
+  Price: $181.75 CAD
+- [Touren TR9 Matte black 17x7 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3190-7709mb): Buy Touren TR9 Matte Black 17x7 5x112,5x120mm 72.6mm (SKU: 3190-7709MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-29T18:36:06Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_31085a82-a853-4122-96db-332ebeb208c9.png?v=1794053794
+  Price: $187.76 CAD
+- [Touren TR9 Gloss hyper silver 17x7 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3190-7709s): Buy Touren TR9 Hypersilver 17x7 5x112,5x120mm 72.6mm (SKU: 3190-7709S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:46Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_456e721e-0697-4639-a0af-3bba94d395d2.png?v=1794053796
+  Price: $187.76 CAD
+- [Touren TR9 Gloss black machined 17x7 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3190-7711m): Buy Touren TR9 Black/machined Face/machined Lip 17x7 5x110,5x115mm 72.6mm (SKU: 3190-7711M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:46Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190M1_edfd82fc-8cc7-4c58-acfc-91877e0e127a.png?v=1794053794
+  Price: $220.00 CAD
+- [Touren TR9 Matte black 17x7 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3190-7711mb): Buy Touren TR9 Matte Black 17x7 5x110,5x115mm 72.6mm (SKU: 3190-7711MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:47Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_0afe2843-7975-4bb6-806c-263ffeef114d.png?v=1794053794
+  Price: $187.76 CAD
+- [Touren TR9 Gloss hyper silver 17x7 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3190-7711s): Buy Touren TR9 Hypersilver 17x7 5x110,5x115mm 72.6mm (SKU: 3190-7711S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-19T03:09:11Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_44d95519-a556-4667-b995-51a332f12d13.png?v=1794053799
+  Price: $187.76 CAD
+- [Touren TR9 Gloss hyper silver 17x7 +42 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3190-7714s): Buy Touren TR9 Hypersilver 17x7 5x108,5x114.3mm 72.6mm (SKU: 3190-7714S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-12T10:36:11Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_acc5cbc7-fc69-419a-a673-59ab2745357a.png?v=1794053796
+  Price: $187.76 CAD
+- [Touren TR9 Matte black 17x7 +42 5x105|5x108mm 72.62mm](https://wheelwiz.ca/products/3190-7728mb): Buy Touren TR9 Matte Black 17x7 5x105,5x108mm 72.6mm (SKU: 3190-7728MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-19T02:36:16Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_51f6d401-7f40-4001-a318-c34d84f5548c.png?v=1794053796
+  Price: $187.76 CAD
+- [Touren TR9 Matte black 17x7 +42 5x127mm 72.62mm](https://wheelwiz.ca/products/3190-7773mb): Buy Touren TR9 Matte Black 17x7 5x127mm 72.6mm (SKU: 3190-7773MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T03:06:28Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_54807cec-e228-45d3-858f-db8b4ee76d0b.png?v=1794053793
+  Price: $187.76 CAD
+- [Touren TR9 Gloss hyper silver 17x7 +42 5x127mm 72.62mm](https://wheelwiz.ca/products/3190-7773s): Buy Touren TR9 Hypersilver 17x7 5x127mm 72.6mm (SKU: 3190-7773S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-24T18:35:41Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_b775355b-37cc-4e52-b8ff-075810b9f78a.png?v=1794053797
+  Price: $187.76 CAD
+- [Touren TR9 Gloss black machined 18x8 +40 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3190-8803m): Buy Touren TR9 Black/machined Face/machined Lip 18x8 5x100,5x114.3mm 72.6mm (SKU: 3190-8803M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:49Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190M1_85990775-4281-400d-94f5-8cd42da66303.png?v=1794053793
+  Price: $260.00 CAD
+- [Touren TR9 Matte black 18x8 +20 5x114.3|5x120mm 74.1mm](https://wheelwiz.ca/products/3190-8804mb): Buy Touren TR9 Matte Black 18x8 5x114.3,5x120mm 74.1mm (SKU: 3190-8804MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-19T03:09:10Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_b523a549-7db0-4e9b-a253-b1aa3f2fa4eb.png?v=1794053794
+  Price: $209.38 CAD
+- [Touren TR9 Matte black 18x8 +40 5x112|5x120mm 74.1mm](https://wheelwiz.ca/products/3190-8809mb): Buy Touren TR9 Matte Black 18x8 5x112,5x120mm 74.1mm (SKU: 3190-8809MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-10T18:39:36Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_096d72e6-7448-4dac-9285-bcbe84e54877.png?v=1794053794
+  Price: $209.38 CAD
+- [Touren TR9 Gloss hyper silver 18x8 +40 5x112|5x120mm 74.1mm](https://wheelwiz.ca/products/3190-8809s): Buy Touren TR9 Hypersilver 18x8 5x112,5x120mm 74.1mm (SKU: 3190-8809S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-15T02:36:17Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_2a82a19e-b656-494c-b4e9-57d9448761ae.png?v=1794053796
+  Price: $209.38 CAD
+- [Touren TR9 Matte black 18x8 +40 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3190-8811mb): Buy Touren TR9 Matte Black 18x8 5x110,5x115mm 72.6mm (SKU: 3190-8811MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-19T03:09:11Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_d8cd9959-0c17-4582-a618-b2a1d99a9d66.png?v=1794053795
+  Price: $209.38 CAD
+- [Touren TR9 Gloss hyper silver 18x8 +40 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3190-8811s): Buy Touren TR9 Hypersilver 18x8 5x110,5x115mm 72.6mm (SKU: 3190-8811S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-19T03:08:41Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_8cac5658-51a8-46eb-96c5-c716bff0b01f.png?v=1794053800
+  Price: $209.38 CAD
+- [Touren TR9 Gloss black machined 18x8 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3190-8814m): Buy Touren TR9 Black/machined Face/machined Lip 18x8 5x108,5x114.3mm 72.6mm (SKU: 3190-8814M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:51Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190M1_13a67714-b519-4d93-9853-48506d49e44e.png?v=1752122288
+  Price: $206.45 CAD
+- [Touren TR9 Matte black 18x8 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3190-8814mb): Buy Touren TR9 Matte Black 18x8 5x108,5x114.3mm 72.6mm (SKU: 3190-8814MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-17T02:36:09Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_0b381968-5daf-40f5-8e31-8c4141d5912d.png?v=1794053798
+  Price: $209.38 CAD
+- [Touren TR9 Gloss hyper silver 18x8 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3190-8814s): Buy Touren TR9 Hypersilver 18x8 5x108,5x114.3mm 72.6mm (SKU: 3190-8814S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-18T18:42:36Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_bac4ab08-e7bb-4f84-b0ba-f5b4271d5e76.png?v=1794053797
+  Price: $209.38 CAD
+- [Touren TR9 Matte black 18x8 +40 5x127mm 72.62mm](https://wheelwiz.ca/products/3190-8873mb): Buy Touren TR9 Matte Black 18x8 5x127mm 72.6mm (SKU: 3190-8873MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:53Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_983a09c9-fd90-4c08-b1ec-6b8a1aa1726f.png?v=1794053795
+  Price: $209.38 CAD
+- [Touren TR9 Gloss hyper silver 18x8 +40 5x127mm 72.62mm](https://wheelwiz.ca/products/3190-8873s): Buy Touren TR9 Hypersilver 18x8 5x127mm 72.6mm (SKU: 3190-8873S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190S1_af49a75b-6ddc-4097-a5a8-b6f8d84a9031.png?v=1794053808
+  Price: $192.09 CAD
+- [Touren TR9 Matte black 19x8.5 +40 6x132mm 74.5mm](https://wheelwiz.ca/products/3190-9862mb): Buy Touren TR9 Matte Black 19x8.5 6x132mm 74.5mm (SKU: 3190-9862MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:54Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3190MB1_7c96c263-7689-4d0b-81c8-a607f4098143.png?v=1752122292
+  Price: $217.50 CAD
+- [Touren TR20 Matte black machined 19x9.5 +35 5x114.3mm 72.62mm](https://wheelwiz.ca/products/3220-9965m35): Buy Touren TR20 Matte Black/machined Face/machined Undercut 19x9.5 5x114.3mm 72.6mm (SKU: 3220-9965M35) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:54Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3220MACHINED-MAIN_7a5347cc-cb2e-41a1-9c9e-437bf9ed0b54.jpg?v=1697125771
+  Price: $207.52 CAD
+- [Touren TR60 Gloss black machined 20x8.5 +20 5x114.3|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-2804b): Buy Touren TR60 Black/machined Face/black Ring 20x8.5 5x114.3,5x120mm 74.1mm (SKU: 3260-2804B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_ef885806-0f8f-4c59-a1ff-d24f5a226750.png?v=1794053804
+  Price: $279.23 CAD
+- [Touren TR60 Gloss black machined 20x8.5 +40 5x112|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-2809b): Buy Touren TR60 Black/machined Face/black Ring 20x8.5 5x112,5x120mm 74.1mm (SKU: 3260-2809B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:55Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_49deca07-c2f6-4c29-90ec-0e43b3240b58.png?v=1794053806
+  Price: $340.00 CAD
+- [Touren TR60 Gloss black with red ring 20x8.5 +40 5x112|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-2809br): Buy Touren TR60 Black/red Ring 20x8.5 5x112,5x120mm 74.1mm (SKU: 3260-2809BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:56Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_a9b7aff9-f95a-4982-94bb-054598faadf3.png?v=1794053811
+  Price: $325.00 CAD
+- [Touren TR60 Matte black 20x8.5 +40 5x112|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-2809fmb): Buy Touren TR60 Full Matte Black 20x8.5 5x112,5x120mm 74.1mm (SKU: 3260-2809FMB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T10:35:49Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TR60_3260_Matte_Black_1001_68da2b53-78e1-4481-984f-26e650125928.jpg?v=1794053800
+  Price: $266.91 CAD
+- [Touren TR60 Matte gunmetal 20x8.5 +40 5x112|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-2809g): Buy Touren TR60 Gunmetal 20x8.5 5x112,5x120mm 74.1mm (SKU: 3260-2809G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T10:36:52Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_81e96dc8-4c4a-43d7-947f-69d355fa829d.png?v=1794053804
+  Price: $266.91 CAD
+- [Touren TR60 Gloss black machined 20x8.5 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-2814b): Buy Touren TR60 Black/machined Face/black Ring 20x8.5 5x108,5x114.3mm 72.6mm (SKU: 3260-2814B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:57Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_6b2e56c6-d723-4935-a905-13dfc384e8cf.png?v=1794053806
+  Price: $340.00 CAD
+- [Touren TR60 Gloss black with red ring 20x8.5 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-2814br): Buy Touren TR60 Black/red Ring 20x8.5 5x108,5x114.3mm 72.6mm (SKU: 3260-2814BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T02:36:07Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_77db0edc-713b-4ae4-9d68-aace4f2e0167.png?v=1794053813
+  Price: $325.00 CAD
+- [Touren TR60 Matte black 20x8.5 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-2814fmb): Buy Touren TR60 Full Matte Black 20x8.5 5x108,5x114.3mm 72.6mm (SKU: 3260-2814FMB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-24T02:35:41Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TR60_3260_Matte_Black_1001_bf737c90-4791-4e3b-83e2-ebbc93e614ab.jpg?v=1794053801
+  Price: $266.91 CAD
+- [Touren TR60 Matte gunmetal 20x8.5 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-2814g): Buy Touren TR60 Gunmetal 20x8.5 5x108,5x114.3mm 72.6mm (SKU: 3260-2814G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T02:36:06Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_a110a3bb-82f4-42d7-9cea-e51fcdf0cfc9.png?v=1794053806
+  Price: $266.91 CAD
+- [Touren TR60 Matte black machined 20x8.5 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-2814mb): Buy Touren TR60 Matte Black/machined Ring 20x8.5 5x108,5x114.3mm 72.6mm (SKU: 3260-2814MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:59Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_b770e74b-c0c0-4d41-aabc-ac6016f9d509.png?v=1794053805
+  Price: $340.00 CAD
+- [Touren TR60 Gloss black machined 20x8.5 +20 5x115|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-2818b): Buy Touren TR60 Black/machined Face/black Ring 20x8.5 5x115,5x120mm 74.1mm (SKU: 3260-2818B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:51:59Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_7fbeea99-6521-4444-a062-9c3d6c8c078e.png?v=1794053804
+  Price: $340.00 CAD
+- [Touren TR60 Gloss black with red ring 20x8.5 +20 5x115|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-2818br): Buy Touren TR60 Black/red Ring 20x8.5 5x115,5x120mm 74.1mm (SKU: 3260-2818BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-29T03:00:29Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_47b05c94-f4de-4871-be0d-b08fe5ed58f8.png?v=1794053811
+  Price: $325.00 CAD
+- [Touren TR60 Matte gunmetal 20x8.5 +20 5x115|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-2818g): Buy Touren TR60 Gunmetal 20x8.5 5x115,5x120mm 74.1mm (SKU: 3260-2818G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:00Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_1ba9b169-c3cd-4456-8fe4-b0c5c8fc5e6d.png?v=1794053805
+  Price: $325.00 CAD
+- [Touren TR60 Matte black 20x8.5 +40 5x127mm 72.62mm](https://wheelwiz.ca/products/3260-2873fmb): Buy Touren TR60 Full Matte Black 20x8.5 5x127mm 72.6mm (SKU: 3260-2873FMB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:00Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TR60_3260_Matte_Black_1001_29adaef6-78e5-47f1-92fb-5c63d8638f8c.jpg?v=1794053800
+  Price: $266.91 CAD
+- [Touren TR60 Matte black machined 20x8.5 +40 5x127mm 72.62mm](https://wheelwiz.ca/products/3260-2873mb): Buy Touren TR60 Matte Black/machined Ring 20x8.5 5x127mm 72.6mm (SKU: 3260-2873MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-11T11:03:07Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_2780ec3b-8706-4c2b-87c6-156c771e7d65.png?v=1794053805
+  Price: $340.00 CAD
+- [Touren TR60 Gloss black machined 16x7 +42 4x100|4x114.3mm 67.1mm](https://wheelwiz.ca/products/3260-6701b): Buy Touren TR60 Black/machined Face/black Ring 16x7 4x100,4x114.3mm 67.1mm (SKU: 3260-6701B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:01Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_2e36d3a9-fb65-4ef9-9c72-95a2835f1081.png?v=1794053807
+  Price: $205.00 CAD
+- [Touren TR60 Gloss black machined 16x7 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-6703b): Buy Touren TR60 Black/machined Face/black Ring 16x7 5x100,5x114.3mm 72.6mm (SKU: 3260-6703B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:01Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_53a4e95d-de8b-4f51-8ce3-ad4cce3d05fa.png?v=1794053804
+  Price: $205.00 CAD
+- [Touren TR60 Gloss black with red ring 16x7 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-6703br): Buy Touren TR60 Black/red Ring 16x7 5x100,5x114.3mm 72.6mm (SKU: 3260-6703BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-19T02:36:17Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_ddc6cba4-3064-477e-9044-8f46d3b1e0ce.png?v=1794053810
+  Price: $200.00 CAD
+- [Touren TR60 Matte gunmetal 16x7 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-6703g): Buy Touren TR60 Gunmetal 16x7 5x100,5x114.3mm 72.6mm (SKU: 3260-6703G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-23T02:36:10Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_53f6b51a-bf0e-471b-bda3-8ab234e3c260.png?v=1794053807
+  Price: $178.50 CAD
+- [Touren TR60 Gloss black machined 16x7 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3260-6709b): Buy Touren TR60 Black/machined Face/black Ring 16x7 5x112,5x120mm 72.6mm (SKU: 3260-6709B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:03Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_511e7b08-58e9-4dad-b708-a3afdcbbe28e.png?v=1794053806
+  Price: $205.00 CAD
+- [Touren TR60 Gloss black with red ring 16x7 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3260-6709br): Buy Touren TR60 Black/red Ring 16x7 5x112,5x120mm 72.6mm (SKU: 3260-6709BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:03Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_f6e63cec-c376-4489-b94e-708ebf6c2a41.png?v=1794053812
+  Price: $200.00 CAD
+- [Touren TR60 Matte gunmetal 16x7 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3260-6709g): Buy Touren TR60 Gunmetal 16x7 5x112,5x120mm 72.6mm (SKU: 3260-6709G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T03:06:27Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_43984aa8-a78b-4eb0-9a46-0b5c27521a72.png?v=1794053813
+  Price: $178.50 CAD
+- [Touren TR60 Gloss black machined 16x7 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-6711b): Buy Touren TR60 Black/machined Face/black Ring 16x7 5x110,5x115mm 72.6mm (SKU: 3260-6711B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:03Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_9173afba-d02a-44c7-826b-4371c26699c4.png?v=1794053806
+  Price: $205.00 CAD
+- [Touren TR60 Matte gunmetal 16x7 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-6711g): Buy Touren TR60 Gunmetal 16x7 5x110,5x115mm 72.6mm (SKU: 3260-6711G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:04Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_b54238f3-0234-4874-9a88-64fe6d8a3d57.png?v=1794053805
+  Price: $178.50 CAD
+- [Touren TR60 Matte black machined 16x7 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-6711mb): Buy Touren TR60 Matte Black/machined Ring 16x7 5x110,5x115mm 72.6mm (SKU: 3260-6711MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:04Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_9e54f7d5-8a3a-4ae6-924f-4375165119a5.png?v=1794053813
+  Price: $205.00 CAD
+- [Touren TR60 Gloss black machined 17x7.5 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-7703b): Buy Touren TR60 Black/machined Face/black Ring 17x7.5 5x100,5x114.3mm 72.6mm (SKU: 3260-7703B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:05Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_d685d1d5-d46b-45a8-aa76-e77e6ad3adf3.png?v=1794053807
+  Price: $230.00 CAD
+- [Touren TR60 Gloss black with red ring 17x7.5 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-7703br): Buy Touren TR60 Black/red Ring 17x7.5 5x100,5x114.3mm 72.6mm (SKU: 3260-7703BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-19T02:36:11Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_de8b5ea4-ec74-459b-9876-2382902cc8a1.png?v=1794053814
+  Price: $220.00 CAD
+- [Touren TR60 Matte black 17x7.5 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-7703fmb): Buy Touren TR60 Full Matte Black 17x7.5 5x100,5x114.3mm 72.6mm (SKU: 3260-7703FMB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:05Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TR60_3260_Matte_Black_1001_b0803b20-1769-431e-b4ca-5778aabc18f4.jpg?v=1794053808
+  Price: $190.85 CAD
+- [Touren TR60 Matte gunmetal 17x7.5 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-7703g): Buy Touren TR60 Gunmetal 17x7.5 5x100,5x114.3mm 72.6mm (SKU: 3260-7703G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-22T02:36:26Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_fd8cf509-fc0b-414c-a3c1-9b35bf285741.png?v=1794053812
+  Price: $190.85 CAD
+- [Touren TR60 Matte black machined 17x7.5 +42 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-7703mb): Buy Touren TR60 Matte Black/machined Ring 17x7.5 5x100,5x114.3mm 72.6mm (SKU: 3260-7703MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:06Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_87a20f50-15a7-41a1-b7c7-613c6cd2f5d8.png?v=1794053815
+  Price: $230.00 CAD
+- [Touren TR60 Gloss black machined 17x7.5 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3260-7709b): Buy Touren TR60 Black/machined Face/black Ring 17x7.5 5x112,5x120mm 72.6mm (SKU: 3260-7709B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-15T03:10:22Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_1ba8f7c5-0e99-497c-bf10-c3edfa64ee81.png?v=1794053811
+  Price: $230.00 CAD
+- [Touren TR60 Gloss black with red ring 17x7.5 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3260-7709br): Buy Touren TR60 Black/red Ring 17x7.5 5x112,5x120mm 72.6mm (SKU: 3260-7709BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-14T19:10:45Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_3ce75123-00d5-4e70-8375-47d404e30dee.png?v=1794053813
+  Price: $220.00 CAD
+- [Touren TR60 Matte black 17x7.5 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3260-7709fmb): Buy Touren TR60 Full Matte Black 17x7.5 5x112,5x120mm 72.6mm (SKU: 3260-7709FMB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T02:36:05Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TR60_3260_Matte_Black_1001_c9016c7c-aec3-48e2-9c08-eb2c5e9fdecc.jpg?v=1794053808
+  Price: $190.85 CAD
+- [Touren TR60 Matte gunmetal 17x7.5 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3260-7709g): Buy Touren TR60 Gunmetal 17x7.5 5x112,5x120mm 72.6mm (SKU: 3260-7709G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T10:36:56Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_0f8ae6f0-fd5b-4e37-b723-a40d04e59094.png?v=1794053816
+  Price: $190.85 CAD
+- [Touren TR60 Matte black machined 17x7.5 +42 5x112|5x120mm 72.62mm](https://wheelwiz.ca/products/3260-7709mb): Buy Touren TR60 Matte Black/machined Ring 17x7.5 5x112,5x120mm 72.6mm (SKU: 3260-7709MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:08Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_70b1506e-9ae6-4c65-8abc-077150986f3c.png?v=1794053812
+  Price: $230.00 CAD
+- [Touren TR60 Gloss black with red ring 17x7.5 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-7711br): Buy Touren TR60 Black/red Ring 17x7.5 5x110,5x115mm 72.6mm (SKU: 3260-7711BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T02:35:59Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_155518ce-e2af-4bb9-9e5c-df20ffe8ca22.png?v=1794053811
+  Price: $220.00 CAD
+- [Touren TR60 Gloss black machined 17x7.5 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-7711b): Buy Touren TR60 Black/machined Face/black Ring 17x7.5 5x110,5x115mm 72.6mm (SKU: 3260-7711B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:09Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_2db42b99-015e-435a-9adf-fb0c45a932f3.png?v=1794053808
+  Price: $230.00 CAD
+- [Touren TR60 Matte black 17x7.5 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-7711fmb): Buy Touren TR60 Full Matte Black 17x7.5 5x110,5x115mm 72.6mm (SKU: 3260-7711FMB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:10Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TR60_3260_Matte_Black_1001_46a1cf78-3f87-419a-89af-7bc14dff7300.jpg?v=1794053808
+  Price: $190.85 CAD
+- [Touren TR60 Matte gunmetal 17x7.5 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-7711g): Buy Touren TR60 Gunmetal 17x7.5 5x110,5x115mm 72.6mm (SKU: 3260-7711G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:10Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_b215f8a2-3a83-4628-8c78-96a0bb5d4537.png?v=1794053812
+  Price: $190.85 CAD
+- [Touren TR60 Matte black machined 17x7.5 +42 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-7711mb): Buy Touren TR60 Matte Black/machined Ring 17x7.5 5x110,5x115mm 72.6mm (SKU: 3260-7711MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:11Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_72d358bc-3fe1-4ff9-a195-855162d36bbb.png?v=1794053816
+  Price: $230.00 CAD
+- [Touren TR60 Gloss black machined 17x7.5 +42 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-7714b): Buy Touren TR60 Black/machined Face/black Ring 17x7.5 5x108,5x114.3mm 72.6mm (SKU: 3260-7714B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:11Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_9e1840b5-f44a-4890-9057-9343b30b6779.png?v=1794053813
+  Price: $230.00 CAD
+- [Touren TR60 Matte black 17x7.5 +42 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-7714fmb): Buy Touren TR60 Full Matte Black 17x7.5 5x108,5x114.3mm 72.6mm (SKU: 3260-7714FMB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:11Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TR60_3260_Matte_Black_1001_decb85ec-7e62-46d5-8a57-ae185b6a05d2.jpg?v=1794053810
+  Price: $190.85 CAD
+- [Touren TR60 Matte gunmetal 17x7.5 +42 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-7714g): Buy Touren TR60 Gunmetal 17x7.5 5x108,5x114.3mm 72.6mm (SKU: 3260-7714G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:12Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_3aa3f44a-1aca-4af3-92f0-dea5fbe2a042.png?v=1794053815
+  Price: $190.85 CAD
+- [Touren TR60 Matte black 17x7.5 +42 5x127mm 72.62mm](https://wheelwiz.ca/products/3260-7773fmb): Buy Touren TR60 Full Matte Black 17x7.5 5x127mm 72.6mm (SKU: 3260-7773FMB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-24T03:03:46Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TR60_3260_Matte_Black_1001_54128fa5-27cf-4ea2-9fac-cb78b057f98f.jpg?v=1794053808
+  Price: $190.85 CAD
+- [Touren TR60 Matte gunmetal 17x7.5 +42 5x127mm 72.62mm](https://wheelwiz.ca/products/3260-7773g): Buy Touren TR60 Gunmetal 17x7.5 5x127mm 72.6mm (SKU: 3260-7773G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:13Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_c9ddcd95-ecdc-4b66-9947-9ed6d3262070.png?v=1794053814
+  Price: $177.88 CAD
+- [Touren TR60 Matte black machined 17x7.5 +42 5x127mm 72.62mm](https://wheelwiz.ca/products/3260-7773mb): Buy Touren TR60 Matte Black/machined Ring 17x7.5 5x127mm 72.6mm (SKU: 3260-7773MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:13Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_1b51b82c-17a5-4cdf-9c18-db71a8d12fc0.png?v=1794053817
+  Price: $230.00 CAD
+- [Touren TR60 Gloss black with red ring 18x8 +40 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-8803br): Buy Touren TR60 Black/red Ring 18x8 5x100,5x114.3mm 72.6mm (SKU: 3260-8803BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:13Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_01a7903b-5b22-4572-bc64-5dbfdfda3c91.png?v=1794053816
+  Price: $260.00 CAD
+- [Touren TR60 Gloss black machined 18x8 +40 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-8803b): Buy Touren TR60 Black/machined Face/black Ring 18x8 5x100,5x114.3mm 72.6mm (SKU: 3260-8803B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-10T02:37:19Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_f1f725d9-4d67-4525-8480-5230a50d55e1.png?v=1794053814
+  Price: $270.00 CAD
+- [Touren TR60 Matte black 18x8 +40 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-8803fmb): Buy Touren TR60 Full Matte Black 18x8 5x100,5x114.3mm 72.6mm (SKU: 3260-8803FMB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-16T02:36:10Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TR60_3260_Matte_Black_1001_b79b6fb4-9791-47b0-959c-6f4f8c46258a.jpg?v=1794053813
+  Price: $215.55 CAD
+- [Touren TR60 Matte gunmetal 18x8 +40 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-8803g): Buy Touren TR60 Gunmetal 18x8 5x100,5x114.3mm 72.6mm (SKU: 3260-8803G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:15Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_7484c739-0ec3-45ea-8fec-82b44b5e90b8.png?v=1794053813
+  Price: $215.55 CAD
+- [Touren TR60 Gloss black machined 18x8 +20 5x114.3|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-8804b): Buy Touren TR60 Black/machined Face/black Ring 18x8 5x114.3,5x120mm 74.1mm (SKU: 3260-8804B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_12c241bc-a8af-454e-a271-5e4d66beae0a.png?v=1794053816
+  Price: $206.29 CAD
+- [Touren TR60 Matte gunmetal 18x8 +20 5x114.3|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-8804g): Buy Touren TR60 Gunmetal 18x8 5x114.3,5x120mm 74.1mm (SKU: 3260-8804G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:15Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_e16bea86-7d02-4bac-9d36-234b8287e4d6.png?v=1752122306
+  Price: $205.15 CAD
+- [Touren TR60 Matte black machined 18x8 +20 5x114.3|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-8804mb): Buy Touren TR60 Matte Black/machined Ring 18x8 5x114.3,5x120mm 74.1mm (SKU: 3260-8804MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:16Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_eb55c058-d9eb-44fb-b1a1-4b10978c70c2.png?v=1752122300
+  Price: $209.70 CAD
+- [Touren TR60 Gloss black machined 18x8 +40 5x112|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-8809b): Buy Touren TR60 Black/machined Face/black Ring 18x8 5x112,5x120mm 74.1mm (SKU: 3260-8809B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-23T02:36:25Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_1b44b982-d18b-430a-927f-23683068ed56.png?v=1794053816
+  Price: $270.00 CAD
+- [Touren TR60 Gloss black with red ring 18x8 +40 5x112|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-8809br): Buy Touren TR60 Black/red Ring 18x8 5x112,5x120mm 74.1mm (SKU: 3260-8809BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T02:35:56Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_37145212-9342-4c5a-8f81-ce74d079110b.png?v=1794053818
+  Price: $260.00 CAD
+- [Touren TR60 Matte black 18x8 +40 5x112|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-8809fmb): Buy Touren TR60 Full Matte Black 18x8 5x112,5x120mm 74.1mm (SKU: 3260-8809FMB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T02:35:56Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TR60_3260_Matte_Black_1001_81124c99-ab03-4b35-b3e7-8e0dc332a68d.jpg?v=1794053817
+  Price: $215.55 CAD
+- [Touren TR60 Matte black machined 18x8 +40 5x112|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-8809mb): Buy Touren TR60 Matte Black/machined Ring 18x8 5x112,5x120mm 74.1mm (SKU: 3260-8809MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:18Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_ab2edd2c-70dc-4d35-81e1-7661efcfec89.png?v=1794053819
+  Price: $270.00 CAD
+- [Touren TR60 Gloss black machined 18x8 +40 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-8811b): Buy Touren TR60 Black/machined Face/black Ring 18x8 5x110,5x115mm 72.6mm (SKU: 3260-8811B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:18Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_fb349f0d-9fd3-42e9-9ef8-860895891969.png?v=1794053817
+  Price: $270.00 CAD
+- [Touren TR60 Gloss black with red ring 18x8 +40 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-8811br): Buy Touren TR60 Black/red Ring 18x8 5x110,5x115mm 72.6mm (SKU: 3260-8811BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:19Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_3f801226-2a46-4ab6-b25f-add1882fa59e.png?v=1794053818
+  Price: $260.00 CAD
+- [Touren TR60 Matte gunmetal 18x8 +40 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-8811g): Buy Touren TR60 Gunmetal 18x8 5x110,5x115mm 72.6mm (SKU: 3260-8811G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:19Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_1195e690-5ffb-4aab-8d1e-f9dc37086384.png?v=1794053820
+  Price: $215.55 CAD
+- [Touren TR60 Matte black machined 18x8 +40 5x110|5x115mm 72.62mm](https://wheelwiz.ca/products/3260-8811mb): Buy Touren TR60 Matte Black/machined Ring 18x8 5x110,5x115mm 72.6mm (SKU: 3260-8811MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:20Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_35f2e9d7-9cf9-4afb-9f50-0a4a10676286.png?v=1794053819
+  Price: $270.00 CAD
+- [Touren TR60 Gloss black machined 18x8 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-8814b): Buy Touren TR60 Black/machined Face/black Ring 18x8 5x108,5x114.3mm 72.6mm (SKU: 3260-8814B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:20Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_a135dbab-6423-4b92-bf67-063c6ebe2eca.png?v=1794053820
+  Price: $270.00 CAD
+- [Touren TR60 Gloss black with red ring 18x8 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-8814br): Buy Touren TR60 Black/red Ring 18x8 5x108,5x114.3mm 72.6mm (SKU: 3260-8814BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:20Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_a0df6964-72a9-4583-bd2b-28ae75faf240.png?v=1794053820
+  Price: $260.00 CAD
+- [Touren TR60 Matte black 18x8 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-8814fmb): Buy Touren TR60 Full Matte Black 18x8 5x108,5x114.3mm 72.6mm (SKU: 3260-8814FMB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T03:03:35Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TR60_3260_Matte_Black_1001_0c1d0e6a-a595-4c63-b0e0-5ff06b85096b.jpg?v=1794053816
+  Price: $215.55 CAD
+- [Touren TR60 Matte gunmetal 18x8 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-8814g): Buy Touren TR60 Gunmetal 18x8 5x108,5x114.3mm 72.6mm (SKU: 3260-8814G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:21Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_6eb971bd-0b7f-4caa-967e-8f1a05cea2a1.png?v=1794053820
+  Price: $215.55 CAD
+- [Touren TR60 Matte black machined 18x8 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3260-8814mb): Buy Touren TR60 Matte Black/machined Ring 18x8 5x108,5x114.3mm 72.6mm (SKU: 3260-8814MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:22Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_c4a76f89-ade1-42b7-b233-b7c65bea2202.png?v=1794053820
+  Price: $270.00 CAD
+- [Touren TR60 Gloss black machined 18x8 +20 5x115|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-8818b): Buy Touren TR60 Black/machined Face/black Ring 18x8 5x115,5x120mm 74.1mm (SKU: 3260-8818B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:23Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260B1_97f356db-d941-453d-8e87-c117fb05a79e.png?v=1794053820
+  Price: $270.00 CAD
+- [Touren TR60 Gloss black with red ring 18x8 +20 5x115|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-8818br): Buy Touren TR60 Black/red Ring 18x8 5x115,5x120mm 74.1mm (SKU: 3260-8818BR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-24T02:35:45Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260BR1_92abd517-995f-4520-96e7-70e88965d8c1.png?v=1794053824
+  Price: $260.00 CAD
+- [Touren TR60 Matte gunmetal 18x8 +20 5x115|5x120mm 74.1mm](https://wheelwiz.ca/products/3260-8818g): Buy Touren TR60 Gunmetal 18x8 5x115,5x120mm 74.1mm (SKU: 3260-8818G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:24Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_ef7e59a9-02b8-4949-b84e-b1c5c1849f1e.png?v=1794053820
+  Price: $215.55 CAD
+- [Touren TR60 Matte gunmetal 18x8 +40 5x127mm 72.62mm](https://wheelwiz.ca/products/3260-8873g): Buy Touren TR60 Gunmetal 18x8 5x127mm 72.6mm (SKU: 3260-8873G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-24T02:35:42Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3260G1_58194691-bae9-493c-80e0-cf85576b78ea.png?v=1794053821
+  Price: $215.55 CAD
+- [Touren TR62 Gloss hyper silver machined 16x7 +40 5x100|5x114.3mm 72.62mm](https://wheelwiz.ca/products/3262-6703s): Buy Touren TR62 Hypersilver/machined Face/machined Lip 16x7 5x100,5x114.3mm 72.6mm (SKU: 3262-6703S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:24Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3262S1.png?v=1752122304
+  Price: $176.55 CAD
+- [Touren TR70 Gloss black milled 17x7.5 +40 5x112mm 66.56mm](https://wheelwiz.ca/products/3270-7745b): Buy Touren TR70 Black/milled Spokes 17x7.5 5x112mm 66.6mm (SKU: 3270-7745B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3270B1_810c5234-2e22-420b-b188-03586a57cfb4.png?v=1794053824
+  Price: $218.64 CAD
+- [Touren TR70 Gloss black milled 18x8 +35 5x100mm 72.62mm](https://wheelwiz.ca/products/3270-8844b35): Buy Touren TR70 Black/milled Spokes 18x8 5x100mm 72.6mm (SKU: 3270-8844B35) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:25Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3270B1_54d5e633-1e3b-4b5a-9ace-4f2689989cb4.png?v=1794053824
+  Price: $254.60 CAD
+- [Touren TR71 Gloss black machined 20x10 +20 5x120mm 74.1mm](https://wheelwiz.ca/products/3271-2112b20): Buy Touren TR71 Gloss Black/machined Face 20x10 5x120mm 74.1mm (SKU: 3271-2112B20) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:26Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/products/TOUREN3271B1_6b9821e7-e6d3-48dc-88e0-e4633cfdd732.png?v=1666019776
+  Price: $253.30 CAD
+- [Touren TR71 Gloss black machined 20x10 +40 5x120mm 74.1mm](https://wheelwiz.ca/products/3271-2112b40): Buy Touren TR71 Gloss Black/machined Face 20x10 5x120mm 74.1mm (SKU: 3271-2112B40) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:26Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/products/TOUREN3271B1_25944115-052e-47e1-bf6e-288d1062d20e.png?v=1666019776
+  Price: $253.30 CAD
+- [Touren TR71 Gloss silver machined 20x10 +20 5x120mm 74.1mm](https://wheelwiz.ca/products/3271-2112s20): Buy Touren TR71 Gloss Silver/machined Face 20x10 5x120mm 74.1mm (SKU: 3271-2112S20) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:26Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/products/TOUREN3271S1_3a24e969-6dc0-4ce4-aefc-424a1653b500.png?v=1666019777
+  Price: $253.30 CAD
+- [Touren TR71 Gloss silver machined 20x10 +40 5x120mm 74.1mm](https://wheelwiz.ca/products/3271-2112s40): Buy Touren TR71 Gloss Silver/machined Face 20x10 5x120mm 74.1mm (SKU: 3271-2112S40) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:27Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/products/TOUREN3271S1_af68d702-2187-4f73-873f-13621860fbdc.png?v=1666019777
+  Price: $77.75 CAD
+- [Touren TR71 Gloss silver machined 20x10 +40 5x112mm 66.56mm](https://wheelwiz.ca/products/3271-2145s40): Buy Touren TR71 Gloss Silver/machined Face 20x10 5x112mm 66.6mm (SKU: 3271-2145S40) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:27Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/products/TOUREN3271S1_5d7f37ed-d4f0-4092-a2dc-646d208c817c.png?v=1666019777
+  Price: $240.63 CAD
+- [Touren TR71 Gloss silver machined 20x8.5 +30 5x112mm 66.56mm](https://wheelwiz.ca/products/3271-2845s30): Buy Touren TR71 Gloss Silver/machined Face 20x8.5 5x112mm 66.6mm (SKU: 3271-2845S30) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:28Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/products/TOUREN3271S1.png?v=1666019782
+  Price: $253.30 CAD
+- [Touren TR71 Gloss silver machined 18x8 +35 5x120mm 74.1mm](https://wheelwiz.ca/products/3271-8812s35): Buy Touren TR71 Gloss Silver/machined Face 18x8 5x120mm 74.1mm (SKU: 3271-8812S35) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:28Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/products/TOUREN3271S1_dc7023a4-54d1-4b99-8a7c-adcbf205029c.png?v=1666019783
+  Price: $185.00 CAD
+- [Touren TR72 Gloss black machined 20x10 +20 5x120mm 74.1mm](https://wheelwiz.ca/products/3272-2112b20): Buy Touren TR72 Gloss Black/machined Face 20x10 5x120mm 74.1mm (SKU: 3272-2112B20) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:29Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3272B1_cde5f70b-ce8d-4217-b3da-ceed66f2c2d0.png?v=1718290147
+  Price: $270.59 CAD
+- [Touren TR72 Gloss black machined 20x10 +40 5x120mm 74.1mm](https://wheelwiz.ca/products/3272-2112b40): Buy Touren TR72 Gloss Black/machined Face 20x10 5x120mm 74.1mm (SKU: 3272-2112B40) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:29Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3272B1_045910b3-1ab1-47df-8bb0-8713472f16fa.png?v=1718290148
+  Price: $270.59 CAD
+- [Touren TR72 Gloss black machined 20x10 +40 5x114.3mm 72.62mm](https://wheelwiz.ca/products/3272-2165b40): Buy Touren TR72 Gloss Black/machined Face 20x10 5x114.3mm 72.6mm (SKU: 3272-2165B40) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:29Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3272B1_93e0daeb-430f-493f-9921-3e6763864d0a.png?v=1718290145
+  Price: $270.59 CAD
+- [Touren TR72 Gloss silver machined 20x10 +40 5x114.3mm 72.62mm](https://wheelwiz.ca/products/3272-2165s40): Buy Touren TR72 Gloss Silver/machined Face 20x10 5x114.3mm 72.6mm (SKU: 3272-2165S40) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:30Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3272S1_e03ad076-601a-4dfc-ab73-02e2f3f33baa.png?v=1718290142
+  Price: $270.59 CAD
+- [Touren TR72 Gloss silver machined 20x8.5 +30 5x112mm 66.56mm](https://wheelwiz.ca/products/3272-2845s30): Buy Touren TR72 Gloss Silver/machined Face 20x8.5 5x112mm 66.6mm (SKU: 3272-2845S30) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3272S1_2c3c16ce-d7e7-4abb-a5de-46546b9a1da5.png?v=1718290149
+  Price: $249.67 CAD
+- [Touren TR73 Gloss black/milled spokes 20x10 +40 5x120mm 74.1mm](https://wheelwiz.ca/products/3273-2112b40): Buy Touren TR73 Gloss Black/milled Spokes 20x10 5x120mm 74.1mm (SKU: 3273-2112B40) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-09-12T18:21:33Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3273B1_d1e5a4ef-b416-42f9-a996-29a61b66764c.png?v=1697125853
+  Price: $0.00 CAD
+- [Touren TR73 Gloss black/milled spokes 20x10 +40 5x114.3mm 72.62mm](https://wheelwiz.ca/products/3273-2165b40): Buy Touren TR73 Gloss Black/milled Spokes 20x10 5x114.3mm 72.6mm (SKU: 3273-2165B40) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-09-12T18:21:31Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3273B1_b5d7b774-8b0d-4145-b824-84aef1a99b84.png?v=1697125855
+  Price: $0.00 CAD
+- [Touren TR73 Gloss silver/milled spokes 18x8 +35 5x112mm 66.56mm](https://wheelwiz.ca/products/3273-8845s35): Buy Touren TR73 Gloss Silver/milled Spokes 18x8 5x112mm 66.6mm (SKU: 3273-8845S35) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-09-12T18:21:34Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3273S1_e2d1300b-a93d-47b1-9d63-e79251ac3b3c.png?v=1697125861
+  Price: $0.00 CAD
+- [Touren TR73 Gloss silver/milled spokes 18x8 +35 5x114.3mm 72.62mm](https://wheelwiz.ca/products/3273-8865s35): Buy Touren TR73 Gloss Silver/milled Spokes 18x8 5x114.3mm 72.6mm (SKU: 3273-8865S35) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-09-12T18:21:31Z
+  Vendor: Touren
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/TOUREN3273S1_54b03e5e-0c48-4f77-9c28-0c7d42a15eed.png?v=1697125861
+  Price: $0.00 CAD
+- [Mazzi ESSENCE Chrome 22x9.5 +18 5x115|5x120mm 74.1mm](https://wheelwiz.ca/products/364-22918c): Buy Mazzi ESSENCE Chrome 22x9.5 5x115,5x120mm 74.1mm (SKU: 364-22918C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:31Z
+  Vendor: Mazzi
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAZZI364C1_d0c681ce-7c97-4807-a73b-ac4c3e481c0f.png?v=1718290252
+  Price: $496.93 CAD
+- [Ridler 645 Chrome 20x10 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/645-2165c): Buy Ridler 645 Chrome 20x10 5x114.3mm 83.8mm (SKU: 645-2165C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645C1_50e1ac94-6661-412c-847d-85a65140ffc2.png?v=1718290323
+  Price: $480.66 CAD
+- [Ridler 645 Gloss grey machined and polish 20x10 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/645-2165gp): Buy Ridler 645 Grey/machined Face/polished Lip 20x10 5x114.3mm 83.8mm (SKU: 645-2165GP) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:32Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645GP1_564b57af-61bd-47aa-8661-c977f19e4b25.png?v=1718290321
+  Price: $315.01 CAD
+- [Ridler 645 Matte black machined and polis 20x10 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/645-2165mbp): Buy Ridler 645 Matte Black/machined Face/polished Lip 20x10 5x114.3mm 83.8mm (SKU: 645-2165MBP) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:32Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645MBP1.png?v=1718290322
+  Price: $315.01 CAD
+- [Ridler 645 Chrome 20x10 0 5x127mm 83.82mm](https://wheelwiz.ca/products/645-2173c): Buy Ridler 645 Chrome 20x10 5x127mm 83.8mm (SKU: 645-2173C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:32Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645C1_fe5e43e2-73aa-461a-ba1f-519bf2656947.png?v=1718290323
+  Price: $434.58 CAD
+- [Ridler 645 Gloss grey machined and polish 20x8.5 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/645-2861gp): Buy Ridler 645 Grey/machined Face/polished Lip 20x8.5 5x120.65mm 83.8mm (SKU: 645-2861GP) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645GP1_f187f85b-f727-4681-b801-adeac3b7480a.png?v=1718290325
+  Price: $302.13 CAD
+- [Ridler 645 Matte black machined and polis 20x8.5 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/645-2861mbp): Buy Ridler 645 Matte Black/machined Face/polished Lip 20x8.5 5x120.65mm 83.8mm (SKU: 645-2861MBP) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:33Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645MBP1_0d74f338-a6c4-493a-93c8-05987c17097e.png?v=1718290324
+  Price: $302.13 CAD
+- [Ridler 645 Chrome 20x8.5 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/645-2865c): Buy Ridler 645 Chrome 20x8.5 5x114.3mm 83.8mm (SKU: 645-2865C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645C1_2f9efa9d-d62c-4b0d-93a0-f189ea5837df.png?v=1718290322
+  Price: $459.20 CAD
+- [Ridler 645 Gloss grey machined and polish 20x8.5 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/645-2865gp): Buy Ridler 645 Grey/machined Face/polished Lip 20x8.5 5x114.3mm 83.8mm (SKU: 645-2865GP) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-18T10:35:56Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645GP1_3571f557-d80e-414c-82b8-b552652d9263.png?v=1718290325
+  Price: $351.91 CAD
+- [Ridler 645 Gloss grey machined and polish 17x7 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/645-7761gp): Buy Ridler 645 Grey/machined Face/polished Lip 17x7 5x120.65mm 83.8mm (SKU: 645-7761GP) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:34Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645GP1_0c06aea2-da2d-436b-adab-07cdc495a46e.png?v=1718290324
+  Price: $212.32 CAD
+- [Ridler 645 Chrome 17x7 0 5x127mm 83.82mm](https://wheelwiz.ca/products/645-7773c): Buy Ridler 645 Chrome 17x7 5x127mm 83.8mm (SKU: 645-7773C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:35Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645C1_7ae0b14c-aef3-4a66-a4fd-cda6389909ea.png?v=1697126591
+  Price: $343.33 CAD
+- [Ridler 645 Gloss grey machined and polish 17x7 0 5x127mm 83.82mm](https://wheelwiz.ca/products/645-7773gp): Buy Ridler 645 Grey/machined Face/polished Lip 17x7 5x127mm 83.8mm (SKU: 645-7773GP) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:35Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645GP1_39f3ffc1-61fb-4edf-8fdf-a8f548e1c66c.png?v=1718290329
+  Price: $212.32 CAD
+- [Ridler 645 Chrome 17x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/645-7861c): Buy Ridler 645 Chrome 17x8 5x120.65mm 83.8mm (SKU: 645-7861C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645C1_889f9c85-2364-4b78-bb7d-1865d8e3c14a.png?v=1718290325
+  Price: $321.87 CAD
+- [Ridler 645 Matte black machined and polis 18x8 0 5x127mm 83.82mm](https://wheelwiz.ca/products/645-8873mbp): Buy Ridler 645 Matte Black/machined Face/polished Lip 18x8 5x127mm 83.8mm (SKU: 645-8873MBP) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645MBP1_8f80e13e-9798-46ae-b22b-fcc3ef7b0b8f.png?v=1718290325
+  Price: $236.04 CAD
+- [Ridler 645 Chrome 18x9.5 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/645-8965c): Buy Ridler 645 Chrome 18x9.5 5x114.3mm 83.8mm (SKU: 645-8965C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645C1_b39fe320-9c64-4cd5-8c50-e3233d9f5c58.png?v=1718290328
+  Price: $343.33 CAD
+- [Ridler 645 Gloss grey machined and polish 18x9.5 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/645-8965gp): Buy Ridler 645 Grey/machined Face/polished Lip 18x9.5 5x114.3mm 83.8mm (SKU: 645-8965GP) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:37Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645GP1_73288306-d60c-40a5-84c5-5da561c9c688.png?v=1718290325
+  Price: $247.20 CAD
+- [Ridler 645 Matte black machined and polis 18x9.5 0 5x139.7mm 108mm](https://wheelwiz.ca/products/645-8985mbp): Buy Ridler 645 Matte Black/machined Face/polished Lip 18x9.5 5x139.7mm 108.0mm (SKU: 645-8985MBP) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:27Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER645MBP1_6b4a375d-7c25-4fe8-b2e3-0b30e60caaaf.png?v=1718290328
+  Price: $247.20 CAD
+- [Ridler 650 Chrome 20x10 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/650-2161c): Buy Ridler 650 Chrome 20x10 5x120.65mm 83.8mm (SKU: 650-2161C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:38Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_3aba27f1-ef88-4013-bf99-14939dfde50d.png?v=1794053905
+  Price: $525.00 CAD
+- [Ridler 650 Chrome 20x10 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-2165c): Buy Ridler 650 Chrome 20x10 5x114.3mm 83.8mm (SKU: 650-2165C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:38Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_95c929b0-afab-41bf-8897-48dcdbd4e74d.png?v=1794053905
+  Price: $450.62 CAD
+- [Ridler 650 Chrome 20x10 +38 5x114.3mm 70.5mm](https://wheelwiz.ca/products/650-2165c38): Buy Ridler 650 Chrome 20x10 5x114.3mm 70.5mm (SKU: 650-2165C38) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:38Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_0d996d57-5587-4ac4-ae51-779b056c8ee1.png?v=1752122378
+  Price: $480.97 CAD
+- [Ridler 650 Matte black polished 20x10 0 5x127mm 83.82mm](https://wheelwiz.ca/products/650-2173mb): Buy Ridler 650 Matte Black/polished Lip 20x10 5x127mm 83.8mm (SKU: 650-2173MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:39Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650MBP1_64ba1f71-6eb7-4e4c-b6c8-1f62500b3e78.png?v=1794053894
+  Price: $395.00 CAD
+- [Ridler 650 Matte black polished 20x8.5 +30 5x120mm 72.62mm](https://wheelwiz.ca/products/650-2812mb30): Buy Ridler 650 Matte Black/polished Lip 20x8.5 5x120mm 72.6mm (SKU: 650-2812MB30) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:27Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650MBP1_ead7ff43-ef29-4a3b-b56d-be655d0e5980.png?v=1794053895
+  Price: $296.12 CAD
+- [Ridler 650 Chrome 20x8.5 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/650-2861c): Buy Ridler 650 Chrome 20x8.5 5x120.65mm 83.8mm (SKU: 650-2861C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:40Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_6105d5dd-e5b2-4c52-b280-0e3d1ee6e92c.png?v=1794053904
+  Price: $500.00 CAD
+- [Ridler 650 Matte black polished 20x8.5 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/650-2861mb): Buy Ridler 650 Matte Black/polished Lip 20x8.5 5x120.65mm 83.8mm (SKU: 650-2861MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-23T22:42:32Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650MBP1_90b8bdac-71c4-41ac-9aaf-eeaa8d21a056.png?v=1794053896
+  Price: $375.00 CAD
+- [Ridler 650 Chrome 20x8.5 +30 5x114.3mm 72.62mm](https://wheelwiz.ca/products/650-2865c30): Buy Ridler 650 Chrome 20x8.5 5x114.3mm 72.6mm (SKU: 650-2865C30) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:40Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_020e59e6-4a85-4752-ab81-fe1e6510a347.png?v=1794053906
+  Price: $460.00 CAD
+- [Ridler 650 Gloss grey polished 20x8.5 +30 5x114.3mm 72.62mm](https://wheelwiz.ca/products/650-2865g30): Buy Ridler 650 Grey/polished Lip 20x8.5 5x114.3mm 72.6mm (SKU: 650-2865G30) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:41Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650G1_2e0aab18-54a0-4c9f-b320-1fa4700c727b.png?v=1772221096
+  Price: $338.81 CAD
+- [Ridler 650 Matte black polished 20x8.5 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-2865mb): Buy Ridler 650 Matte Black/polished Lip 20x8.5 5x114.3mm 83.8mm (SKU: 650-2865MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650MBP1_fdf7046d-281c-42aa-8009-5c4d5e41d3b7.png?v=1794053896
+  Price: $321.87 CAD
+- [Ridler 650 Gloss grey polished 20x8.5 0 5x127mm 83.82mm](https://wheelwiz.ca/products/650-2873g): Buy Ridler 650 Grey/polished Lip 20x8.5 5x127mm 83.8mm (SKU: 650-2873G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-23T22:42:32Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650G1_fd50171d-1ca9-4afe-843f-365acddfbd1b.png?v=1794053897
+  Price: $375.00 CAD
+- [Ridler 650 Matte black polished 20x8.5 0 5x127mm 83.82mm](https://wheelwiz.ca/products/650-2873mb): Buy Ridler 650 Matte Black/polished Lip 20x8.5 5x127mm 83.8mm (SKU: 650-2873MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:42Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650MBP1_3b399dce-9de6-40f7-bc61-0054443cc640.png?v=1794053898
+  Price: $375.00 CAD
+- [Ridler 650 Chrome 15x7 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-5765c): Buy Ridler 650 Chrome 15x7 5x114.3mm 83.8mm (SKU: 650-5765C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:43Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_5bc43d2c-c43c-49b3-9cb0-9e957e864118.png?v=1752122381
+  Price: $271.05 CAD
+- [Ridler 650 Chrome 17x7 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/650-7761c): Buy Ridler 650 Chrome 17x7 5x120.65mm 83.8mm (SKU: 650-7761C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:43Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_9c6a7211-33fd-43ed-9d46-a1f429da8d6d.png?v=1794053906
+  Price: $360.00 CAD
+- [Ridler 650 Chrome 17x7 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-7765c): Buy Ridler 650 Chrome 17x7 5x114.3mm 83.8mm (SKU: 650-7765C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:44Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_c1fd4051-535a-4f6d-a6b6-5e656f14280f.png?v=1794053906
+  Price: $360.00 CAD
+- [Ridler 650 Matte black polished 17x7 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-7765mb): Buy Ridler 650 Matte Black/polished Lip 17x7 5x114.3mm 83.8mm (SKU: 650-7765MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:44Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650MBP1_5510bd7d-e8ef-4f65-9593-55b5d751bee1.png?v=1794053897
+  Price: $255.00 CAD
+- [Ridler 650 Chrome 17x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/650-7861c): Buy Ridler 650 Chrome 17x8 5x120.65mm 83.8mm (SKU: 650-7861C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:44Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_5a71ddb2-7ebc-449d-bba3-0ae1ff2f857e.png?v=1794053905
+  Price: $380.00 CAD
+- [Ridler 650 Gloss grey polished 17x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/650-7861g): Buy Ridler 650 Grey/polished Lip 17x8 5x120.65mm 83.8mm (SKU: 650-7861G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:45Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650G1_980ddd21-b08d-4d6c-a830-8fb910692259.png?v=1794053897
+  Price: $265.00 CAD
+- [Ridler 650 Chrome 17x8 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-7865c): Buy Ridler 650 Chrome 17x8 5x114.3mm 83.8mm (SKU: 650-7865C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:45Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_de73a75b-40eb-4a2d-83de-63ce7c7007d1.png?v=1794053906
+  Price: $380.00 CAD
+- [Ridler 650 Matte black polished 17x8 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-7865mb): Buy Ridler 650 Matte Black/polished Lip 17x8 5x114.3mm 83.8mm (SKU: 650-7865MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:46Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650MBP1_1b88435c-7a78-45a5-a0d1-69686306a312.png?v=1794053898
+  Price: $265.00 CAD
+- [Ridler 650 Chrome 18x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/650-8861c): Buy Ridler 650 Chrome 18x8 5x120.65mm 83.8mm (SKU: 650-8861C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:46Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_136f21de-6a50-44ed-914c-eb964ea7730d.png?v=1794053907
+  Price: $415.00 CAD
+- [Ridler 650 Gloss grey polished 18x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/650-8861g): Buy Ridler 650 Grey/polished Lip 18x8 5x120.65mm 83.8mm (SKU: 650-8861G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:46Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650G1_fe23190b-48c1-4234-a9d3-3311fd8abaaa.png?v=1794053899
+  Price: $290.00 CAD
+- [Ridler 650 Chrome 18x8 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-8865c): Buy Ridler 650 Chrome 18x8 5x114.3mm 83.8mm (SKU: 650-8865C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:47Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_682fc443-a41c-4f46-bd14-2c7d89e2b327.png?v=1794053904
+  Price: $415.00 CAD
+- [Ridler 650 Gloss grey polished 18x8 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-8865g): Buy Ridler 650 Grey/polished Lip 18x8 5x114.3mm 83.8mm (SKU: 650-8865G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:47Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650G1_562c6f0c-6d47-4ee0-a7a8-50550e836ebc.png?v=1794053897
+  Price: $290.00 CAD
+- [Ridler 650 Matte black polished 18x8 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-8865mb): Buy Ridler 650 Matte Black/polished Lip 18x8 5x114.3mm 83.8mm (SKU: 650-8865MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-22T02:36:21Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650MBP1_9d74d674-713e-47ea-8ccb-a258662b5c6f.png?v=1794053899
+  Price: $290.00 CAD
+- [Ridler 650 Chrome 18x8 0 5x127mm 83.82mm](https://wheelwiz.ca/products/650-8873c): Buy Ridler 650 Chrome 18x8 5x127mm 83.8mm (SKU: 650-8873C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-14T19:18:36Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_89d6683b-0606-49b8-aa0e-03da71becaba.png?v=1794053905
+  Price: $415.00 CAD
+- [Ridler 650 Chrome 18x9.5 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/650-8961c): Buy Ridler 650 Chrome 18x9.5 5x120.65mm 83.8mm (SKU: 650-8961C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:48Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_506ab91d-45f2-461a-8602-f7e01006c5e2.png?v=1794053907
+  Price: $430.00 CAD
+- [Ridler 650 Gloss grey polished 18x9.5 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/650-8961g): Buy Ridler 650 Grey/polished Lip 18x9.5 5x120.65mm 83.8mm (SKU: 650-8961G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:48Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650G1_a6b30751-850f-40af-aabe-b9660001bcd3.png?v=1794053898
+  Price: $305.00 CAD
+- [Ridler 650 Matte black polished 18x9.5 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/650-8961mb): Buy Ridler 650 Matte Black/polished Lip 18x9.5 5x120.65mm 83.8mm (SKU: 650-8961MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:49Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650MBP1_8e8daf66-cf55-420b-82f2-d9a81d69d214.png?v=1794053898
+  Price: $305.00 CAD
+- [Ridler 650 Chrome 18x9.5 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-8965c): Buy Ridler 650 Chrome 18x9.5 5x114.3mm 83.8mm (SKU: 650-8965C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:49Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650C1_d400d00c-77ea-4af5-80ae-b9933eaeec4b.png?v=1794053905
+  Price: $430.00 CAD
+- [Ridler 650 Gloss grey polished 18x9.5 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/650-8965g): Buy Ridler 650 Grey/polished Lip 18x9.5 5x114.3mm 83.8mm (SKU: 650-8965G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:50Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER650G1_c834be69-d3b0-42ac-a52b-99300aed77bc.png?v=1794053898
+  Price: $305.00 CAD
+- [Ridler 675 Chrome 15x7 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/675-5761c): Buy Ridler 675 Chrome 15x7 5x120.65mm 83.8mm (SKU: 675-5761C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER675C1_17904a65-10a9-4a59-b8dc-9dd7de591259.png?v=1794053912
+  Price: $257.50 CAD
+- [Ridler 675 Polished 15x7 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/675-5761p): Buy Ridler 675 Polished 15x7 5x120.65mm 83.8mm (SKU: 675-5761P) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-25T02:59:40Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER675P1_2982c7c6-c9eb-4dc9-8cec-e11ce717f1eb.png?v=1794053908
+  Price: $220.00 CAD
+- [Ridler 675 Polished 15x8 -12 5x120.65mm 83.82mm](https://wheelwiz.ca/products/675-5861p): Buy Ridler 675 Polished 15x8 5x120.65mm 83.8mm (SKU: 675-5861P) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-24T10:35:45Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER675P1_c0183a55-9caf-4ff9-8113-c773b85597f7.png?v=1794053909
+  Price: $240.00 CAD
+- [Ridler 675 Satin silver machined 15x8 -12 5x114.3mm 83.82mm](https://wheelwiz.ca/products/675-5865s): Buy Ridler 675 Silver/machined Lip 15x8 5x114.3mm 83.8mm (SKU: 675-5865S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER675S1_0587c9b2-115a-45a6-9535-3e6e97d6e232.png?v=1794053911
+  Price: $190.85 CAD
+- [Ridler 675 Matte black machined 17x7 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/675-7761mb): Buy Ridler 675 Matte Black/machined Lip 17x7 5x120.65mm 83.8mm (SKU: 675-7761MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:52Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER675MB1_79ea90fb-db13-4200-b659-617d1a9286de.png?v=1772221098
+  Price: $183.98 CAD
+- [Ridler 675 Polished 17x7 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/675-7761p): Buy Ridler 675 Polished 17x7 5x120.65mm 83.8mm (SKU: 675-7761P) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:52Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER675P1_e5460441-6a58-4915-8445-e8dfc77df2da.png?v=1794053909
+  Price: $255.00 CAD
+- [Ridler 675 Polished 17x7 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/675-7765p): Buy Ridler 675 Polished 17x7 5x114.3mm 83.8mm (SKU: 675-7765P) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER675P1_174f654d-9126-4c77-9fe7-920a371b5bbb.png?v=1794053909
+  Price: $218.87 CAD
+- [Ridler 675 Satin silver machined 17x7 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/675-7765s): Buy Ridler 675 Silver/machined Lip 17x7 5x114.3mm 83.8mm (SKU: 675-7765S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER675S1_cf899845-e9ec-4e0a-bd02-0acddabc992a.png?v=1794053911
+  Price: $197.41 CAD
+- [Ridler 675 Matte black machined 17x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/675-7861mb): Buy Ridler 675 Matte Black/machined Lip 17x8 5x120.65mm 83.8mm (SKU: 675-7861MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER675MB1_d5e42eaa-b163-443f-8908-82bed968e74e.png?v=1795691245
+  Price: $193.94 CAD
+- [Ridler 675 Satin silver machined 17x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/675-7861s): Buy Ridler 675 Silver/machined Lip 17x8 5x120.65mm 83.8mm (SKU: 675-7861S) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER675S1_756416d0-ccb1-480f-bcce-b1bf0f693bea.png?v=1794053910
+  Price: $206.00 CAD
+- [Ridler 695 Chrome 20x10 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-2161c): Buy Ridler 695 Chrome 20x10 5x120.65mm 83.8mm (SKU: 695-2161C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:54Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_b27db424-627b-4eea-bf20-9ef745efcb9b.png?v=1794053903
+  Price: $525.00 CAD
+- [Ridler 695 Chrome 20x10 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/695-2165c): Buy Ridler 695 Chrome 20x10 5x114.3mm 83.8mm (SKU: 695-2165C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:55Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_2e851343-090f-4fd7-9eb3-31425dccee92.png?v=1794053904
+  Price: $525.00 CAD
+- [Ridler 695 Chrome 20x10 0 5x127mm 83.82mm](https://wheelwiz.ca/products/695-2173c): Buy Ridler 695 Chrome 20x10 5x127mm 83.8mm (SKU: 695-2173C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-23T22:42:33Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_404ecf61-f9d6-4f3f-9cdd-c6f5b85c116f.png?v=1794053903
+  Price: $525.00 CAD
+- [Ridler 695 Chrome 20x8.5 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-2861c): Buy Ridler 695 Chrome 20x8.5 5x120.65mm 83.8mm (SKU: 695-2861C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:55Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_b3c07191-42bd-4a08-910f-bb2f1d54d1f3.png?v=1794053905
+  Price: $500.00 CAD
+- [Ridler 695 Matte black machined 20x8.5 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-2861mb): Buy Ridler 695 Matte Black/machined Lip 20x8.5 5x120.65mm 83.8mm (SKU: 695-2861MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-21T19:09:37Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695MB1_665dec71-116f-42b7-bca7-b79e220cafdb.png?v=1794053907
+  Price: $340.00 CAD
+- [Ridler 695 Chrome 20x8.5 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/695-2865c): Buy Ridler 695 Chrome 20x8.5 5x114.3mm 83.8mm (SKU: 695-2865C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:56Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_18d8d9a6-6ded-4620-afeb-97b72b57b7ef.png?v=1794053905
+  Price: $500.00 CAD
+- [Ridler 695 Chrome 20x8.5 0 5x127mm 83.82mm](https://wheelwiz.ca/products/695-2873c): Buy Ridler 695 Chrome 20x8.5 5x127mm 83.8mm (SKU: 695-2873C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-23T22:42:32Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_79d803f3-1b07-4510-a092-100309abf8c9.png?v=1794053905
+  Price: $500.00 CAD
+- [Ridler 695 Gloss grey machined 20x8.5 0 5x127mm 83.82mm](https://wheelwiz.ca/products/695-2873g): Buy Ridler 695 Grey/machined Lip 20x8.5 5x127mm 83.8mm (SKU: 695-2873G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:57Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695G1_b02b45a2-619f-430f-8e06-7ce52f89ef35.png?v=1794053905
+  Price: $340.00 CAD
+- [Ridler 695 Chrome 17x7 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-7761c): Buy Ridler 695 Chrome 17x7 5x120.65mm 83.8mm (SKU: 695-7761C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:57Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_e65bad2e-e66a-4efd-a749-3954e1d00951.png?v=1794053905
+  Price: $360.00 CAD
+- [Ridler 695 Matte black machined 20x8.5 0 5x127mm 83.82mm](https://wheelwiz.ca/products/695-2873mb): Buy Ridler 695 Matte Black/machined Lip 20x8.5 5x127mm 83.8mm (SKU: 695-2873MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-10T18:36:51Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695MB1_e0014743-82bd-485d-8ac0-c13de58b067e.png?v=1794053908
+  Price: $340.00 CAD
+- [Ridler 695 Gloss grey machined 17x7 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-7761g): Buy Ridler 695 Grey/machined Lip 17x7 5x120.65mm 83.8mm (SKU: 695-7761G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:58Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695G1_c6f690b1-057a-4bea-84db-013ee8d7ab76.png?v=1794053906
+  Price: $230.00 CAD
+- [Ridler 695 Matte black machined 17x7 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-7761mb): Buy Ridler 695 Matte Black/machined Lip 17x7 5x120.65mm 83.8mm (SKU: 695-7761MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:58Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695MB1_4ae76b7c-7c35-4b5f-9159-8331c358d936.png?v=1794053908
+  Price: $230.00 CAD
+- [Ridler 695 Chrome 17x7 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/695-7765c): Buy Ridler 695 Chrome 17x7 5x114.3mm 83.8mm (SKU: 695-7765C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-16T18:36:38Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_34000a1b-43a9-4004-aad0-e0d3ee57facd.png?v=1794053907
+  Price: $360.00 CAD
+- [Ridler 695 Matte black machined 17x7 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/695-7765mb): Buy Ridler 695 Matte Black/machined Lip 17x7 5x114.3mm 83.8mm (SKU: 695-7765MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:52:59Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695MB1_2c203568-1b94-4c1e-b862-947448bbb284.png?v=1794053909
+  Price: $230.00 CAD
+- [Ridler 695 Chrome 17x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-7861c): Buy Ridler 695 Chrome 17x8 5x120.65mm 83.8mm (SKU: 695-7861C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:00Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_7f83c09a-15cb-4dcc-a835-a55efeb11ef5.png?v=1794053907
+  Price: $380.00 CAD
+- [Ridler 695 Gloss grey machined 17x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-7861g): Buy Ridler 695 Grey/machined Lip 17x8 5x120.65mm 83.8mm (SKU: 695-7861G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:00Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695G1_1c33265d-7130-4b93-8f91-77803e2651be.png?v=1794053906
+  Price: $240.00 CAD
+- [Ridler 695 Matte black machined 17x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-7861mb): Buy Ridler 695 Matte Black/machined Lip 17x8 5x120.65mm 83.8mm (SKU: 695-7861MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:00Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695MB1_c3d769ef-65c6-49ba-97a0-c43821e33be4.png?v=1794053910
+  Price: $240.00 CAD
+- [Ridler 695 Chrome 17x8 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/695-7865c): Buy Ridler 695 Chrome 17x8 5x114.3mm 83.8mm (SKU: 695-7865C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:01Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_413aadbe-96b2-423a-91ec-88ba629b7e9c.png?v=1794053909
+  Price: $380.00 CAD
+- [Ridler 695 Gloss grey machined 17x8 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/695-7865g): Buy Ridler 695 Grey/machined Lip 17x8 5x114.3mm 83.8mm (SKU: 695-7865G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:01Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695G1_9ce26631-d617-4fa2-84b4-3ade21035ecc.png?v=1794053909
+  Price: $240.00 CAD
+- [Ridler 695 Matte black machined 17x8 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/695-7865mb): Buy Ridler 695 Matte Black/machined Lip 17x8 5x114.3mm 83.8mm (SKU: 695-7865MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:02Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695MB1_80cafe10-8c9b-4730-a865-2224a8992aee.png?v=1794053911
+  Price: $240.00 CAD
+- [Ridler 695 Chrome 18x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-8861c): Buy Ridler 695 Chrome 18x8 5x120.65mm 83.8mm (SKU: 695-8861C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:03Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_d7073be0-df33-43a8-85ee-2929485f39a0.png?v=1794053908
+  Price: $415.00 CAD
+- [Ridler 695 Gloss grey machined 18x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-8861g): Buy Ridler 695 Grey/machined Lip 18x8 5x120.65mm 83.8mm (SKU: 695-8861G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-10T02:37:10Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695G1_fc56a5d1-d894-4581-b061-a8192a44c883.png?v=1794053907
+  Price: $265.00 CAD
+- [Ridler 695 Matte black machined 18x8 0 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-8861mb): Buy Ridler 695 Matte Black/machined Lip 18x8 5x120.65mm 83.8mm (SKU: 695-8861MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:04Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695MB1_9cf5f173-580c-439d-ba7e-75f735c11da7.png?v=1794053909
+  Price: $265.00 CAD
+- [Ridler 695 Chrome 18x8 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/695-8865c): Buy Ridler 695 Chrome 18x8 5x114.3mm 83.8mm (SKU: 695-8865C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:04Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_c108603e-13b8-4050-bcae-ec80cb6ef31c.png?v=1794053907
+  Price: $415.00 CAD
+- [Ridler 695 Gloss grey machined 18x8 0 5x114.3mm 83.82mm](https://wheelwiz.ca/products/695-8865g): Buy Ridler 695 Grey/machined Lip 18x8 5x114.3mm 83.8mm (SKU: 695-8865G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:04Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695G1_7970696b-d92c-4452-a0d2-87fa795ad82a.png?v=1794053907
+  Price: $265.00 CAD
+- [Ridler 695 Chrome 18x8 0 5x127mm 83.82mm](https://wheelwiz.ca/products/695-8873c): Buy Ridler 695 Chrome 18x8 5x127mm 83.8mm (SKU: 695-8873C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:05Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_633ee422-d534-42ac-9074-657c2c18833b.png?v=1794053907
+  Price: $415.00 CAD
+- [Ridler 695 Gloss grey machined 18x8 0 5x127mm 83.82mm](https://wheelwiz.ca/products/695-8873g): Buy Ridler 695 Grey/machined Lip 18x8 5x127mm 83.8mm (SKU: 695-8873G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-29T18:36:07Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695G1_561e5c17-748f-4fb6-8b87-b510f9df75f4.png?v=1794053907
+  Price: $265.00 CAD
+- [Ridler 695 Matte black machined 18x8 0 5x127mm 83.82mm](https://wheelwiz.ca/products/695-8873mb): Buy Ridler 695 Matte Black/machined Lip 18x8 5x127mm 83.8mm (SKU: 695-8873MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T03:11:58Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695MB1_2ae4a4c2-7c5e-4159-9691-e3bdbde358ff.png?v=1794053909
+  Price: $265.00 CAD
+- [Ridler 695 Chrome 18x9.5 +6 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-8961c): Buy Ridler 695 Chrome 18x9.5 5x120.65mm 83.8mm (SKU: 695-8961C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:06Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_e467d59c-164d-49d7-acf2-7d543c8ea630.png?v=1794053907
+  Price: $430.00 CAD
+- [Ridler 695 Gloss grey machined 18x9.5 +6 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-8961g): Buy Ridler 695 Grey/machined Lip 18x9.5 5x120.65mm 83.8mm (SKU: 695-8961G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:06Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695G1_02ab7b9d-f6fc-40b8-b76a-c674064d8b5c.png?v=1794053909
+  Price: $275.00 CAD
+- [Ridler 695 Matte black machined 18x9.5 +6 5x120.65mm 83.82mm](https://wheelwiz.ca/products/695-8961mb): Buy Ridler 695 Matte Black/machined Lip 18x9.5 5x120.65mm 83.8mm (SKU: 695-8961MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:07Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695MB1_cb19f44c-3a80-4ad8-9851-c6b626bcc104.png?v=1794053909
+  Price: $275.00 CAD
+- [Ridler 695 Chrome 18x9.5 +6 5x114.3mm 83.82mm](https://wheelwiz.ca/products/695-8965c): Buy Ridler 695 Chrome 18x9.5 5x114.3mm 83.8mm (SKU: 695-8965C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:07Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_1f8c4d3f-fa31-4f21-a639-166a47b0de23.png?v=1794053907
+  Price: $430.00 CAD
+- [Ridler 695 Gloss grey machined 18x9.5 +6 5x114.3mm 83.82mm](https://wheelwiz.ca/products/695-8965g): Buy Ridler 695 Grey/machined Lip 18x9.5 5x114.3mm 83.8mm (SKU: 695-8965G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:08Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695G1_94fa5d6f-b4a5-455b-a6ed-4d4ad46a4f5f.png?v=1794053908
+  Price: $275.00 CAD
+- [Ridler 695 Gloss grey machined 18x9.5 +6 5x127mm 83.82mm](https://wheelwiz.ca/products/695-8973g): Buy Ridler 695 Grey/machined Lip 18x9.5 5x127mm 83.8mm (SKU: 695-8973G) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-21T19:09:34Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695G1_8392e72f-791f-4d0e-bbb3-868370c11add.png?v=1794053908
+  Price: $275.00 CAD
+- [Ridler 695 Chrome 18x9.5 +6 5x127mm 83.82mm](https://wheelwiz.ca/products/695-8973c): Buy Ridler 695 Chrome 18x9.5 5x127mm 83.8mm (SKU: 695-8973C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:08Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695C1_e0cf9af9-6c9c-4dcf-8e08-ff49dc567a22.png?v=1794053909
+  Price: $430.00 CAD
+- [Ridler 695 Matte black machined 18x9.5 +6 5x127mm 83.82mm](https://wheelwiz.ca/products/695-8973mb): Buy Ridler 695 Matte Black/machined Lip 18x9.5 5x127mm 83.8mm (SKU: 695-8973MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:09Z
+  Vendor: Ridler
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/RIDLER695MB1_743ae7fc-7418-4f23-b0f5-108a5fa98892.png?v=1794053910
+  Price: $255.00 CAD
+- [ION 71 Machined 15x7 -6 5x114.3mm 83.06mm](https://wheelwiz.ca/products/71-5765): Buy ION 71 Machined 15x7 5x114.3mm 83.1mm (SKU: 71-5765) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:09Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION71M1_b8adc5e6-dd75-412e-969d-890d1c6d5f43.png?v=1794053909
+  Price: $200.00 CAD
+- [ION 71 Machined 15x8 -19 6x139.7mm 107.5mm](https://wheelwiz.ca/products/71-5883): Buy ION 71 Machined 15x8 6x139.7mm 107.5mm (SKU: 71-5883) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:09Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION71M1_d5e934a1-19fa-41ca-968b-af75c45ff020.png?v=1794053908
+  Price: $210.00 CAD
+- [ION 71 Machined 16x7 -8 8x165.1mm 130.8mm](https://wheelwiz.ca/products/71-6781): Buy ION 71 Machined 16x7 8x165.1mm 130.8mm (SKU: 71-6781) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-29T03:04:22Z
+  Vendor: ION
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/ION71M1_cc7a5b0b-540f-4bee-9960-c7c07e6f3bad.png?v=1794053909
+  Price: $215.00 CAD
+- [Mayhem WARRIOR Gloss black milled 20x10 -25 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-2137m): Buy Mayhem WARRIOR Black/milled Spokes 20x10 6x135,6x139.7mm 106.0mm (SKU: 8015-2137M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $420.00 CAD
+- [Mayhem WARRIOR Matte black 20x10 -25 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-2137mb): Buy Mayhem WARRIOR Matte Black 20x10 6x135,6x139.7mm 106.0mm (SKU: 8015-2137MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $385.00 CAD
+- [Mayhem WARRIOR Gloss black milled 20x10 -25 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8015-2152m): Buy Mayhem WARRIOR Black/milled Spokes 20x10 5x127,5x139.7mm 87.0mm (SKU: 8015-2152M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:27Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $420.00 CAD
+- [Mayhem WARRIOR Matte black 20x10 -25 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8015-2152mb): Buy Mayhem WARRIOR Matte Black 20x10 5x127,5x139.7mm 87.0mm (SKU: 8015-2152MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:27Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $385.00 CAD
+- [Mayhem WARRIOR Gloss black milled 20x10 -25 8x165.1|8x170mm 130.8mm](https://wheelwiz.ca/products/8015-2176m): Buy Mayhem WARRIOR Black/milled Spokes 20x10 8x165.1,8x170mm 130.8mm (SKU: 8015-2176M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $348.48 CAD
+- [Mayhem WARRIOR Gloss black machined 22x12 -44 8x165.1|8x170mm 130.8mm](https://wheelwiz.ca/products/8015-22276b): Buy Mayhem WARRIOR Black/machined Face 22x12 8x165.1,8x170mm 130.8mm (SKU: 8015-22276B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:10Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8015B1.png?v=1752122396
+  Price: $509.97 CAD
+- [Mayhem WARRIOR Gloss black machined 20x9 0 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-2937b): Buy Mayhem WARRIOR Black/machined Face 20x9 6x135,6x139.7mm 106.0mm (SKU: 8015-2937B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:27Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $365.00 CAD
+- [Mayhem WARRIOR Gloss black machined 20x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-2937b18): Buy Mayhem WARRIOR Black/machined Face 20x9 6x135,6x139.7mm 106.0mm (SKU: 8015-2937B18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $365.00 CAD
+- [Mayhem WARRIOR Gloss black milled 20x9 0 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-2937m): Buy Mayhem WARRIOR Black/milled Spokes 20x9 6x135,6x139.7mm 106.0mm (SKU: 8015-2937M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $400.00 CAD
+- [Mayhem WARRIOR Gloss black milled 20x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-2937m18): Buy Mayhem WARRIOR Black/milled Spokes 20x9 6x135,6x139.7mm 106.0mm (SKU: 8015-2937M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T02:35:56Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $400.00 CAD
+- [Mayhem WARRIOR Matte black 20x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-2937mb18): Buy Mayhem WARRIOR Matte Black 20x9 6x135,6x139.7mm 106.0mm (SKU: 8015-2937MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-15T18:37:02Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $365.00 CAD
+- [Mayhem WARRIOR Gloss black milled 20x9 0 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8015-2952m): Buy Mayhem WARRIOR Black/milled Spokes 20x9 5x127,5x139.7mm 87.0mm (SKU: 8015-2952M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $400.00 CAD
+- [Mayhem WARRIOR Gloss black milled 20x9 0 8x165.1|8x170mm 130.8mm](https://wheelwiz.ca/products/8015-2976m): Buy Mayhem WARRIOR Black/milled Spokes 20x9 8x165.1,8x170mm 130.8mm (SKU: 8015-2976M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:11Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8015M1_344c33b7-8a30-40cc-94bd-6e47b732c8f7.png?v=1752122397
+  Price: $333.39 CAD
+- [Mayhem WARRIOR Gloss black milled 20x9 +18 8x165.1|8x170mm 130.8mm](https://wheelwiz.ca/products/8015-2976m18): Buy Mayhem WARRIOR Black/milled Spokes 20x9 8x165.1,8x170mm 130.8mm (SKU: 8015-2976M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:11Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8015M1_91939ad4-ca49-405b-822f-70043cf41fc8.png?v=1752122400
+  Price: $361.40 CAD
+- [Mayhem WARRIOR Matte black 20x9 +18 8x165.1|8x170mm 130.8mm](https://wheelwiz.ca/products/8015-2976mb18): Buy Mayhem WARRIOR Matte Black 20x9 8x165.1,8x170mm 130.8mm (SKU: 8015-2976MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-01T11:49:23Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $313.29 CAD
+- [Mayhem WARRIOR Gloss black milled 20x9 0 8x180mm 124.1mm](https://wheelwiz.ca/products/8015-2978m): Buy Mayhem WARRIOR Black/milled Spokes 20x9 8x180mm 124.1mm (SKU: 8015-2978M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:28Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $400.00 CAD
+- [Mayhem WARRIOR Gloss black milled 20x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8015-2978m18): Buy Mayhem WARRIOR Black/milled Spokes 20x9 8x180mm 124.1mm (SKU: 8015-2978M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:28Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $400.00 CAD
+- [Mayhem WARRIOR Matte black 20x9 0 8x180mm 124.1mm](https://wheelwiz.ca/products/8015-2978mb): Buy Mayhem WARRIOR Matte Black 20x9 8x180mm 124.1mm (SKU: 8015-2978MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T02:42:53Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $365.00 CAD
+- [Mayhem WARRIOR Matte black 20x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8015-2978mb18): Buy Mayhem WARRIOR Matte Black 20x9 8x180mm 124.1mm (SKU: 8015-2978MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-22T02:36:16Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $365.00 CAD
+- [Mayhem WARRIOR Gloss black milled 20x9 +18 6x120|6x139.7mm 78.1mm](https://wheelwiz.ca/products/8015-2994m18): Buy Mayhem WARRIOR Black/milled Spokes 20x9 6x120,6x139.7mm 78.1mm (SKU: 8015-2994M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-24T03:03:45Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $400.00 CAD
+- [Mayhem WARRIOR Matte black 20x9 +18 6x120|6x139.7mm 78.1mm](https://wheelwiz.ca/products/8015-2994mb18): Buy Mayhem WARRIOR Matte Black 20x9 6x120,6x139.7mm 78.1mm (SKU: 8015-2994MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T02:42:38Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $365.00 CAD
+- [Mayhem WARRIOR Gloss black milled 20x9 0 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8015-2997m): Buy Mayhem WARRIOR Black/milled Spokes 20x9 5x150,5x139.7mm 110.0mm (SKU: 8015-2997M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:28Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $400.00 CAD
+- [Mayhem WARRIOR Gloss black milled 20x9 +18 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8015-2997m18): Buy Mayhem WARRIOR Black/milled Spokes 20x9 5x150,5x139.7mm 110.0mm (SKU: 8015-2997M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T02:35:57Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $400.00 CAD
+- [Mayhem WARRIOR Matte black 20x9 +18 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8015-2997mb18): Buy Mayhem WARRIOR Matte Black 20x9 5x150,5x139.7mm 110.0mm (SKU: 8015-2997MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-23T02:36:12Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $365.00 CAD
+- [Mayhem WARRIOR Matte black 17x7.5 +40 5x108|5x114.3mm 72.62mm](https://wheelwiz.ca/products/8015-7714mb): Buy Mayhem WARRIOR Matte Black 17x7.5 5x108,5x114.3mm 72.6mm (SKU: 8015-7714MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:10:33Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $280.00 CAD
+- [Mayhem WARRIOR Matte black 17x7.5 +30 5x110|5x127mm 72.62mm](https://wheelwiz.ca/products/8015-7760mb30): Buy Mayhem WARRIOR Matte Black 17x7.5 5x110,5x127mm 72.6mm (SKU: 8015-7760MB30) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-19T10:35:57Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $280.00 CAD
+- [Mayhem WARRIOR Gloss black machined 17x9 -12 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-7937b): Buy Mayhem WARRIOR Black/machined Face 17x9 6x135,6x139.7mm 106.0mm (SKU: 8015-7937B) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-01T11:49:23Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $285.00 CAD
+- [Mayhem WARRIOR Gloss black machined 17x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-7937b18): Buy Mayhem WARRIOR Black/machined Face 17x9 6x135,6x139.7mm 106.0mm (SKU: 8015-7937B18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:27Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $300.00 CAD
+- [Mayhem WARRIOR Gloss black milled 17x9 -12 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-7937m): Buy Mayhem WARRIOR Black/milled Spokes 17x9 6x135,6x139.7mm 106.0mm (SKU: 8015-7937M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:27Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $315.00 CAD
+- [Mayhem WARRIOR Gloss black milled 17x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-7937m18): Buy Mayhem WARRIOR Black/milled Spokes 17x9 6x135,6x139.7mm 106.0mm (SKU: 8015-7937M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $315.00 CAD
+- [Mayhem WARRIOR Matte black 17x9 -12 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-7937mb): Buy Mayhem WARRIOR Matte Black 17x9 6x135,6x139.7mm 106.0mm (SKU: 8015-7937MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:27Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $300.00 CAD
+- [Mayhem WARRIOR Matte black 17x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-7937mb18): Buy Mayhem WARRIOR Matte Black 17x9 6x135,6x139.7mm 106.0mm (SKU: 8015-7937MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:10:30Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $300.00 CAD
+- [Mayhem WARRIOR Gloss black milled 17x9 -12 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8015-7952m): Buy Mayhem WARRIOR Black/milled Spokes 17x9 5x127,5x139.7mm 87.0mm (SKU: 8015-7952M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:10:30Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $315.00 CAD
+- [Mayhem WARRIOR Gloss black milled 17x9 +18 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8015-7952m18): Buy Mayhem WARRIOR Black/milled Spokes 17x9 5x127,5x139.7mm 87.0mm (SKU: 8015-7952M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-08T11:07:12Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $315.00 CAD
+- [Mayhem WARRIOR Matte black 17x9 -12 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8015-7952mb): Buy Mayhem WARRIOR Matte Black 17x9 5x127,5x139.7mm 87.0mm (SKU: 8015-7952MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $300.00 CAD
+- [Mayhem WARRIOR Matte black 17x9 +18 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8015-7952mb18): Buy Mayhem WARRIOR Matte Black 17x9 5x127,5x139.7mm 87.0mm (SKU: 8015-7952MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:10:30Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $300.00 CAD
+- [Mayhem WARRIOR Gloss black milled 17x9 -12 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8015-7956m): Buy Mayhem WARRIOR Black/milled Spokes 17x9 5x114.3,5x127mm 87.0mm (SKU: 8015-7956M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:27Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $315.00 CAD
+- [Mayhem WARRIOR Gloss black milled 17x9 +18 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8015-7956m18): Buy Mayhem WARRIOR Black/milled Spokes 17x9 5x114.3,5x127mm 87.0mm (SKU: 8015-7956M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T03:06:27Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $315.00 CAD
+- [Mayhem WARRIOR Matte black 17x9 -12 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8015-7956mb): Buy Mayhem WARRIOR Matte Black 17x9 5x114.3,5x127mm 87.0mm (SKU: 8015-7956MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-19T03:09:11Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $300.00 CAD
+- [Mayhem WARRIOR Matte black 17x9 +18 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8015-7956mb18): Buy Mayhem WARRIOR Matte Black 17x9 5x114.3,5x127mm 87.0mm (SKU: 8015-7956MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:10:33Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $300.00 CAD
+- [Mayhem WARRIOR Gloss black milled 17x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8015-7978m18): Buy Mayhem WARRIOR Black/milled Spokes 17x9 8x180mm 124.1mm (SKU: 8015-7978M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:10:30Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $315.00 CAD
+- [Mayhem WARRIOR Gloss black milled 17x9 +18 6x114.3|6x139.7mm 78.3mm](https://wheelwiz.ca/products/8015-7992m18): Buy Mayhem WARRIOR Black/milled Spokes 17x9 6x114.3,6x139.7mm 78.3mm (SKU: 8015-7992M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:10:30Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $315.00 CAD
+- [Mayhem WARRIOR Matte black 17x9 +18 6x114.3|6x139.7mm 78.3mm](https://wheelwiz.ca/products/8015-7992mb18): Buy Mayhem WARRIOR Matte Black 17x9 6x114.3,6x139.7mm 78.3mm (SKU: 8015-7992MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:32Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $300.00 CAD
+- [Mayhem WARRIOR Gloss black machined 18x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-8937b18): Buy Mayhem WARRIOR Black/machined Face 18x9 6x135,6x139.7mm 106.0mm (SKU: 8015-8937B18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $330.00 CAD
+- [Mayhem WARRIOR Gloss black milled 18x9 -12 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-8937m): Buy Mayhem WARRIOR Black/milled Spokes 18x9 6x135,6x139.7mm 106.0mm (SKU: 8015-8937M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T02:35:57Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $330.00 CAD
+- [Mayhem WARRIOR Gloss black milled 18x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-8937m18): Buy Mayhem WARRIOR Black/milled Spokes 18x9 6x135,6x139.7mm 106.0mm (SKU: 8015-8937M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-15T18:37:05Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $330.00 CAD
+- [Mayhem WARRIOR Matte black 18x9 -12 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8015-8937mb): Buy Mayhem WARRIOR Matte Black 18x9 6x135,6x139.7mm 106.0mm (SKU: 8015-8937MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $310.00 CAD
+- [Mayhem WARRIOR Gloss black milled 18x9 +18 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8015-8956m18): Buy Mayhem WARRIOR Black/milled Spokes 18x9 5x114.3,5x127mm 87.0mm (SKU: 8015-8956M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $330.00 CAD
+- [Mayhem WARRIOR Matte black 18x9 -12 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8015-8956mb): Buy Mayhem WARRIOR Matte Black 18x9 5x114.3,5x127mm 87.0mm (SKU: 8015-8956MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:27Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $310.00 CAD
+- [Mayhem WARRIOR Matte black 18x9 +18 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8015-8956mb18): Buy Mayhem WARRIOR Matte Black 18x9 5x114.3,5x127mm 87.0mm (SKU: 8015-8956MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-15T03:01:53Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $310.00 CAD
+- [Mayhem WARRIOR Gloss black machined 18x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8015-8978b18): Buy Mayhem WARRIOR Black/machined Face 18x9 8x180mm 124.1mm (SKU: 8015-8978B18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $330.00 CAD
+- [Mayhem WARRIOR Gloss black milled 18x9 -12 8x180mm 124.1mm](https://wheelwiz.ca/products/8015-8978m): Buy Mayhem WARRIOR Black/milled Spokes 18x9 8x180mm 124.1mm (SKU: 8015-8978M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $330.00 CAD
+- [Mayhem WARRIOR Gloss black milled 18x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8015-8978m18): Buy Mayhem WARRIOR Black/milled Spokes 18x9 8x180mm 124.1mm (SKU: 8015-8978M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $330.00 CAD
+- [Mayhem WARRIOR Matte black 18x9 -12 8x180mm 124.1mm](https://wheelwiz.ca/products/8015-8978mb): Buy Mayhem WARRIOR Matte Black 18x9 8x180mm 124.1mm (SKU: 8015-8978MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-19T02:36:18Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $310.00 CAD
+- [Mayhem WARRIOR Matte black 18x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8015-8978mb18): Buy Mayhem WARRIOR Matte Black 18x9 8x180mm 124.1mm (SKU: 8015-8978MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $310.00 CAD
+- [Mayhem WARRIOR Gloss black milled 18x9 +18 6x120|6x139.7mm 78.1mm](https://wheelwiz.ca/products/8015-8994m18): Buy Mayhem WARRIOR Black/milled Spokes 18x9 6x120,6x139.7mm 78.1mm (SKU: 8015-8994M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:28Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $330.00 CAD
+- [Mayhem WARRIOR Matte black 18x9 +18 6x120|6x139.7mm 78.1mm](https://wheelwiz.ca/products/8015-8994mb18): Buy Mayhem WARRIOR Matte Black 18x9 6x120,6x139.7mm 78.1mm (SKU: 8015-8994MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-30T19:02:55Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $310.00 CAD
+- [Mayhem WARRIOR Gloss black milled 18x9 +18 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8015-8997m18): Buy Mayhem WARRIOR Black/milled Spokes 18x9 5x150,5x139.7mm 110.0mm (SKU: 8015-8997M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:09:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $330.00 CAD
+- [Mayhem WARRIOR Matte black 18x9 -12 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8015-8997mb): Buy Mayhem WARRIOR Matte Black 18x9 5x150,5x139.7mm 110.0mm (SKU: 8015-8997MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-06T03:10:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $310.00 CAD
+- [Mayhem WARRIOR Matte black 18x9 +18 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8015-8997mb18): Buy Mayhem WARRIOR Matte Black 18x9 5x150,5x139.7mm 110.0mm (SKU: 8015-8997MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-11T18:36:08Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Price: $310.00 CAD
+- [Mayhem CHAOS Matte black 20x9 -12 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8030-2952mb): Buy Mayhem CHAOS Matte Black 20x9 5x127,5x139.7mm 87.0mm (SKU: 8030-2952MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:11Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8030MB1_d497a004-45d7-44b4-8021-bf4a8e0cf225.png?v=1718290416
+  Price: $383.99 CAD
+- [Mayhem CHAOS Matte black 20x9 -12 5x127|5x135mm 87mm](https://wheelwiz.ca/products/8030-2953mb): Buy Mayhem CHAOS Matte Black 20x9 5x127,5x135mm 87.0mm (SKU: 8030-2953MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:27Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8030MB1_51c70835-803f-4c29-b3e7-e9e4ceb4f36f.png?v=1718290418
+  Price: $364.79 CAD
+- [Mayhem CHAOS Matte black 18x9 +18 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8030-8952mb18): Buy Mayhem CHAOS Matte Black 18x9 5x127,5x139.7mm 87.0mm (SKU: 8030-8952MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:27Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8030MB1_6f687b6c-c295-48cd-844e-f051e24e24fc.png?v=1794053922
+  Price: $283.25 CAD
+- [Mayhem CHAOS Matte black 18x9 -12 5x114.3|5x127mm 78.3mm](https://wheelwiz.ca/products/8030-8956mb12): Buy Mayhem CHAOS Matte Black 18x9 5x114.3,5x127mm 78.3mm (SKU: 8030-8956MB12) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:13Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8030MB1_f86e0f3b-57a4-4547-853d-69339730e547.png?v=1718290423
+  Price: $298.16 CAD
+- [Mayhem CHAOS Matte black 18x9 +18 6x139.7mm 108mm](https://wheelwiz.ca/products/8030-8983mb): Buy Mayhem CHAOS Matte Black 18x9 6x139.7mm 108.0mm (SKU: 8030-8983MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:13Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8030MB1_d3e6af75-e57c-4abc-8626-74afd4ae2935.png?v=1718290423
+  Price: $329.97 CAD
+- [Mayhem CHAOS Chrome 18x9 +18 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8030-8997c): Buy Mayhem CHAOS Chrome 18x9 5x150,5x139.7mm 110.0mm (SKU: 8030-8997C) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:13Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8030C1_a6363ad5-a275-4d72-9955-4394b3bbcfbd.png?v=1718290423
+  Price: $553.97 CAD
+- [Mayhem RAMPAGE Gloss black milled 20x10 -25 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8090-2152m): Buy Mayhem RAMPAGE Black/milled Spokes 20x10 5x127,5x139.7mm 87.0mm (SKU: 8090-2152M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_2c5460da-9463-4dad-a3a9-f821d2efefff.png?v=1794053924
+  Price: $369.08 CAD
+- [Mayhem RAMPAGE Gloss black milled 20x10 -25 8x180mm 124.1mm](https://wheelwiz.ca/products/8090-2178m): Buy Mayhem RAMPAGE Black/milled Spokes 20x10 8x180mm 124.1mm (SKU: 8090-2178M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_8eafdf5a-9eab-4ae1-8b79-b061ea4a00ea.png?v=1794053923
+  Price: $369.08 CAD
+- [Mayhem RAMPAGE Gloss black milled 20x9 0 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8090-2937m): Buy Mayhem RAMPAGE Black/milled Spokes 20x9 6x135,6x139.7mm 106.0mm (SKU: 8090-2937M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:15Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_d7851512-d6b5-480e-9c01-898a989d61c1.png?v=1794053922
+  Price: $405.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 20x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8090-2937m18): Buy Mayhem RAMPAGE Black/milled Spokes 20x9 6x135,6x139.7mm 106.0mm (SKU: 8090-2937M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:15Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_d76bcf7f-a662-4c71-9d5a-6f5c96b562e9.png?v=1794053923
+  Price: $405.00 CAD
+- [Mayhem RAMPAGE Matte black 20x9 0 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8090-2937mb): Buy Mayhem RAMPAGE Matte Black 20x9 6x135,6x139.7mm 106.0mm (SKU: 8090-2937MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:16Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_51a57024-c507-49e2-9e8e-a100e5b35d38.png?v=1794053923
+  Price: $375.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 20x9 0 8x180mm 124.1mm](https://wheelwiz.ca/products/8090-2978m): Buy Mayhem RAMPAGE Black/milled Spokes 20x9 8x180mm 124.1mm (SKU: 8090-2978M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-23T02:36:15Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_f5e81c4f-12f1-40fa-97e0-d69d88bd7846.png?v=1794053924
+  Price: $405.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 20x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8090-2978m18): Buy Mayhem RAMPAGE Black/milled Spokes 20x9 8x180mm 124.1mm (SKU: 8090-2978M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:17Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_a4b542a9-ebf1-4139-b4a4-fef21721280e.png?v=1794053923
+  Price: $405.00 CAD
+- [Mayhem RAMPAGE Matte black 20x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8090-2978mb18): Buy Mayhem RAMPAGE Matte Black 20x9 8x180mm 124.1mm (SKU: 8090-2978MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:17Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_9d191bf8-49a2-430e-a5ab-87e51d2698d2.png?v=1794053924
+  Price: $375.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 20x9 +18 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8090-2997m18): Buy Mayhem RAMPAGE Black/milled Spokes 20x9 5x150,5x139.7mm 110.0mm (SKU: 8090-2997M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:17Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_c74700db-8c8a-40cf-b258-b7f003492070.png?v=1794053925
+  Price: $347.62 CAD
+- [Mayhem RAMPAGE Matte black 20x9 0 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8090-2997mb): Buy Mayhem RAMPAGE Matte Black 20x9 5x150,5x139.7mm 110.0mm (SKU: 8090-2997MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_638b15fa-0b20-4758-871e-3048d67e1558.png?v=1794053924
+  Price: $321.87 CAD
+- [Mayhem RAMPAGE Matte black 20x9 +18 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8090-2997mb18): Buy Mayhem RAMPAGE Matte Black 20x9 5x150,5x139.7mm 110.0mm (SKU: 8090-2997MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:18Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_966ca3a9-31aa-498e-8073-915bd4042486.png?v=1794053927
+  Price: $375.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 17x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8090-7937m18): Buy Mayhem RAMPAGE Black/milled Spokes 17x9 6x135,6x139.7mm 106.0mm (SKU: 8090-7937M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:19Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_2a0f59f1-c0d2-4cb1-b48f-54126977749d.png?v=1794053924
+  Price: $335.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 17x9 -12 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8090-7937m): Buy Mayhem RAMPAGE Black/milled Spokes 17x9 6x135,6x139.7mm 106.0mm (SKU: 8090-7937M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:19Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_a090f7f8-04f8-4c0e-a2a1-deaa2e13a024.png?v=1794053926
+  Price: $335.00 CAD
+- [Mayhem RAMPAGE Matte black 17x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8090-7937mb18): Buy Mayhem RAMPAGE Matte Black 17x9 6x135,6x139.7mm 106.0mm (SKU: 8090-7937MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:19Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_2d599a99-25f5-4cef-9a5a-0060debd661a.png?v=1794053927
+  Price: $305.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 17x9 -12 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8090-7952m): Buy Mayhem RAMPAGE Black/milled Spokes 17x9 5x127,5x139.7mm 87.0mm (SKU: 8090-7952M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:20Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_99ad4318-a132-41ec-aa86-6601af8240f6.png?v=1794053928
+  Price: $335.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 17x9 +18 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8090-7952m18): Buy Mayhem RAMPAGE Black/milled Spokes 17x9 5x127,5x139.7mm 87.0mm (SKU: 8090-7952M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:20Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_2587c82e-705b-471f-9fd0-ce9b6b8c9ecf.png?v=1794053927
+  Price: $335.00 CAD
+- [Mayhem RAMPAGE Matte black 17x9 +18 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8090-7952mb18): Buy Mayhem RAMPAGE Matte Black 17x9 5x127,5x139.7mm 87.0mm (SKU: 8090-7952MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:21Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_d758acee-607d-4509-aaa1-cf2862206e7d.png?v=1794053925
+  Price: $305.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 17x9 -12 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8090-7956m): Buy Mayhem RAMPAGE Black/milled Spokes 17x9 5x114.3,5x127mm 87.0mm (SKU: 8090-7956M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_89a1d5f2-5328-4e36-bacf-6f1de4a4fa56.png?v=1794053927
+  Price: $232.61 CAD
+- [Mayhem RAMPAGE Matte black 17x9 +18 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8090-7956mb18): Buy Mayhem RAMPAGE Matte Black 17x9 5x114.3,5x127mm 87.0mm (SKU: 8090-7956MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-21T19:09:38Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_36365081-9c95-4f00-8bfa-21570de85ff2.png?v=1794053926
+  Price: $305.00 CAD
+- [Mayhem RAMPAGE Matte black 17x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8090-7978mb18): Buy Mayhem RAMPAGE Matte Black 17x9 8x180mm 124.1mm (SKU: 8090-7978MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:22Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_d55e7ed2-2db8-476e-81fe-12e7a140106c.png?v=1794053928
+  Price: $305.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 17x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8090-7978m18): Buy Mayhem RAMPAGE Black/milled Spokes 17x9 8x180mm 124.1mm (SKU: 8090-7978M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:22Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_cd729bde-d7b6-41ab-b4e2-4cc00a0cd7c6.png?v=1794053925
+  Price: $335.00 CAD
+- [Mayhem RAMPAGE Matte black 18x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8090-8937mb18): Buy Mayhem RAMPAGE Matte Black 18x9 6x135,6x139.7mm 106.0mm (SKU: 8090-8937MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-22T03:09:21Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_0b7b23b4-866e-4792-b435-78bf77b64536.png?v=1794053925
+  Price: $335.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 18x9 -12 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8090-8956m): Buy Mayhem RAMPAGE Black/milled Spokes 18x9 5x114.3,5x127mm 87.0mm (SKU: 8090-8956M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_b595ca47-bab8-4ae3-9c27-c15ca2c86bc8.png?v=1794053927
+  Price: $291.83 CAD
+- [Mayhem RAMPAGE Matte black 18x9 -12 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8090-8956mb): Buy Mayhem RAMPAGE Matte Black 18x9 5x114.3,5x127mm 87.0mm (SKU: 8090-8956MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_59c7ec98-eb0f-444e-8479-0310be426798.png?v=1794053927
+  Price: $266.08 CAD
+- [Mayhem RAMPAGE Matte black 18x9 +18 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8090-8956mb18): Buy Mayhem RAMPAGE Matte Black 18x9 5x114.3,5x127mm 87.0mm (SKU: 8090-8956MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:24Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_e628aafb-a569-46cf-bf2e-19cb2629bdb0.png?v=1794053927
+  Price: $335.00 CAD
+- [Mayhem RAMPAGE Matte black 18x9 -12 8x180mm 124.1mm](https://wheelwiz.ca/products/8090-8978mb): Buy Mayhem RAMPAGE Matte Black 18x9 8x180mm 124.1mm (SKU: 8090-8978MB) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:24Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_876e933d-5546-48b6-8e9e-8f68fa27e137.png?v=1772221131
+  Price: $222.40 CAD
+- [Mayhem RAMPAGE Gloss black milled 18x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8090-8978m18): Buy Mayhem RAMPAGE Black/milled Spokes 18x9 8x180mm 124.1mm (SKU: 8090-8978M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-10T02:37:49Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_3062019d-2527-4c4f-8579-e4de33a07775.png?v=1794053927
+  Price: $365.00 CAD
+- [Mayhem RAMPAGE Matte black 18x9 +18 8x180mm 124.1mm](https://wheelwiz.ca/products/8090-8978mb18): Buy Mayhem RAMPAGE Matte Black 18x9 8x180mm 124.1mm (SKU: 8090-8978MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_0bf74c87-56a6-4fd0-a076-d2653ceb52c4.png?v=1794053928
+  Price: $296.00 CAD
+- [Mayhem RAMPAGE Gloss black milled 18x9 +18 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8090-8997m18): Buy Mayhem RAMPAGE Black/milled Spokes 18x9 5x150,5x139.7mm 110.0mm (SKU: 8090-8997M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090M1_f4f5d88e-803b-4bef-96bb-53532c2dafd4.png?v=1752122417
+  Price: $303.58 CAD
+- [Mayhem RAMPAGE Matte black 18x9 +18 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8090-8997mb18): Buy Mayhem RAMPAGE Matte Black 18x9 5x150,5x139.7mm 110.0mm (SKU: 8090-8997MB18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8090MB1_41810d1f-6b93-44e5-8272-4a50fa624add.png?v=1794053930
+  Price: $335.00 CAD
+- [Mayhem MONSTIR Gloss black milled 20x10 -12 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8100-2197m): Buy Mayhem MONSTIR Gloss Black/milled Spokes 20x10 5x139.7,5x150mm 110.0mm (SKU: 8100-2197M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8100M1_1b131111-ba2a-4565-a191-89313a580ce2.png?v=1718290453
+  Price: $416.29 CAD
+- [Mayhem MONSTIR Gloss black milled 20x9 +18 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8100-2952m18): Buy Mayhem MONSTIR Gloss Black/milled Spokes 20x9 5x127,5x139.7mm 87.0mm (SKU: 8100-2952M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8100M1_c2e40ad5-5c64-4446-9538-50ace21db906.png?v=1718290458
+  Price: $317.58 CAD
+- [Mayhem MONSTIR Gloss black milled 20x9 0 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8100-2952m): Buy Mayhem MONSTIR Gloss Black/milled Spokes 20x9 5x127,5x139.7mm 87.0mm (SKU: 8100-2952M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8100M1_ec2b8e06-6b16-497f-928f-c1a449fe6a36.png?v=1718290453
+  Price: $317.58 CAD
+- [Mayhem MONSTIR Gloss black milled 20x9 0 8x165.1|8x170mm 130.8mm](https://wheelwiz.ca/products/8100-2976m): Buy Mayhem MONSTIR Gloss Black/milled Spokes 20x9 8x165.1,8x170mm 130.8mm (SKU: 8100-2976M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8100M1_0e60eeeb-5b38-4278-869a-66f980f9080e.png?v=1718290452
+  Price: $316.72 CAD
+- [Mayhem MONSTIR Gloss black milled 20x9 +18 8x165.1|8x170mm 130.8mm](https://wheelwiz.ca/products/8100-2976m18): Buy Mayhem MONSTIR Gloss Black/milled Spokes 20x9 8x165.1,8x170mm 130.8mm (SKU: 8100-2976M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:28Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8100M1_0dd99324-6b6b-43cf-aaa0-76d6eea862d9.png?v=1718290456
+  Price: $369.97 CAD
+- [Mayhem MONSTIR Gloss black milled 20x9 0 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8100-2997m): Buy Mayhem MONSTIR Gloss Black/milled Spokes 20x9 5x139.7,5x150mm 110.0mm (SKU: 8100-2997M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:29Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8100M1_5de895c2-9dc9-4a15-beea-57bc503035d2.png?v=1718290455
+  Price: $334.30 CAD
+- [Mayhem MONSTIR Gloss black milled 17x9 -12 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8100-7937m): Buy Mayhem MONSTIR Gloss Black/milled Spokes 17x9 6x135,6x139.7mm 106.0mm (SKU: 8100-7937M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8100M1_510ba617-41de-4657-bb5c-3641ae1cc934.png?v=1718290460
+  Price: $224.02 CAD
+- [Mayhem MONSTIR Gloss black milled 17x9 +18 5x114.3|5x127mm 87mm](https://wheelwiz.ca/products/8100-7956m18): Buy Mayhem MONSTIR Gloss Black/milled Spokes 17x9 5x114.3,5x127mm 87.0mm (SKU: 8100-7956M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:29Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8100M1_20fc401b-8c70-49d1-93cf-e4d22f2bdc3a.png?v=1718290456
+  Price: $313.51 CAD
+- [Mayhem MONSTIR Chrome 22x8.25 -160 8x210mm 154.2mm](https://wheelwiz.ca/products/8101-22879cr): Buy Mayhem MONSTIR Chrome | Rear Chrome 22x8.25 8x210mm 154.2mm (SKU: 8101-22879CR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:30Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8101CF1_59d21f4b-8950-45c1-9c9a-fd56c64f2765.png?v=1718290462
+  Price: $889.95 CAD
+- [Mayhem MONSTIR Gloss black milled 22x8.25 +127 8x210mm 154.2mm](https://wheelwiz.ca/products/8101-22879mf): Buy Mayhem MONSTIR Front Black/milled Spokes 22x8.25 8x210mm 154.2mm (SKU: 8101-22879MF) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:30Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8101BI1_5a77cbdf-d786-44fe-85b1-9c02dfea8ca7.png?v=1718290463
+  Price: $527.87 CAD
+- [Mayhem MONSTIR Gloss black milled 22x8.25 -160 8x210mm 154.2mm](https://wheelwiz.ca/products/8101-22879mr): Buy Mayhem MONSTIR Rear Black/milled Spokes 22x8.25 8x210mm 154.2mm (SKU: 8101-22879MR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8101BI1_b88a35ed-404e-43d5-9b40-ea638cdacee4.png?v=1718290463
+  Price: $677.63 CAD
+- [Mayhem MONSTIR Chrome 22x8.25 -160 8x165.1mm 121.3mm](https://wheelwiz.ca/products/8101-22881cr121): Buy Mayhem MONSTIR Chrome | Rear Chrome 22x8.25 8x165.1mm 121.3mm (SKU: 8101-22881CR121) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:31Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8101CF1_2186842f-f10f-48cc-b989-e7c37bf04147.png?v=1718290471
+  Price: $843.73 CAD
+- [Mayhem MONSTIR Gloss black milled 22x8.25 +127 8x165.1mm 116.7mm](https://wheelwiz.ca/products/8101-22881mf116): Buy Mayhem MONSTIR Front Black/milled Spokes 22x8.25 8x165.1mm 116.7mm (SKU: 8101-22881MF116) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8101BI1_e9e72bbc-0a3b-4de3-8c16-623c6001623d.png?v=1718290459
+  Price: $527.87 CAD
+- [Mayhem MONSTIR Gloss black milled 22x8.25 +127 8x165.1mm 121.3mm](https://wheelwiz.ca/products/8101-22881mf121): Buy Mayhem MONSTIR Front Black/milled Spokes 22x8.25 8x165.1mm 121.3mm (SKU: 8101-22881MF121) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:32Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8101BI1_54fa82e7-d6cc-48f3-aa16-ddfda7471065.png?v=1718290459
+  Price: $643.74 CAD
+- [Mayhem MONSTIR Gloss black milled 20x8.25 -160 8x200mm 142mm](https://wheelwiz.ca/products/8101-2877mr): Buy Mayhem MONSTIR Rear Black/milled Spokes 20x8.25 8x200mm 142.0mm (SKU: 8101-2877MR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:32Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8101BI1_5ecd1b01-d466-4d7c-bd6b-741b6b805255.png?v=1718290468
+  Price: $583.66 CAD
+- [Mayhem MONSTIR Gloss black milled 20x8.25 -160 8x210mm 154.2mm](https://wheelwiz.ca/products/8101-2879mr): Buy Mayhem MONSTIR Rear Black/milled Spokes 20x8.25 8x210mm 154.2mm (SKU: 8101-2879MR) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8101BI1_24b38152-884d-4974-8f35-a9a1cd7e6b23.png?v=1718290466
+  Price: $583.66 CAD
+- [Mayhem MONSTIR Chrome 20x8.25 +127 8x165.1mm 121.3mm](https://wheelwiz.ca/products/8101-2881ci121): Buy Mayhem MONSTIR Chrome | Inner Chrome 20x8.25 8x165.1mm 121.3mm (SKU: 8101-2881CI121) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:33Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8101CF1_0a9bf2ec-8450-465b-b0f3-d2039781f4f8.png?v=1718290468
+  Price: $738.16 CAD
+- [Mayhem MONSTIR Gloss black milled 20x8.25 +127 8x165.1mm 121.3mm](https://wheelwiz.ca/products/8101-2881mf121): Buy Mayhem MONSTIR Front Black/milled Spokes 20x8.25 8x165.1mm 121.3mm (SKU: 8101-2881MF121) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:26Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8101BI1_f974a960-9f73-4a2d-bf7e-ac847b4c07bd.png?v=1718290468
+  Price: $583.66 CAD
+- [Mayhem FIERCE Gloss black milled 20x10 -19 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8103-2137m): Buy Mayhem FIERCE Gloss Black/milled Spokes 20x10 6x135,6x139.7mm 106.0mm (SKU: 8103-2137M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8103M1_ec85a1de-622e-4b9d-bc64-13252cb43935.png?v=1794053929
+  Price: $360.50 CAD
+- [Mayhem FIERCE Gloss black milled 20x9 +18 6x135|6x139.7mm 106mm](https://wheelwiz.ca/products/8103-2937m18): Buy Mayhem FIERCE Gloss Black/milled Spokes 20x9 6x135,6x139.7mm 106.0mm (SKU: 8103-2937M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8103M1_653353c9-aadb-42e8-9985-6956f381508c.png?v=1794053928
+  Price: $316.72 CAD
+- [Mayhem FIERCE Gloss black milled 20x9 0 5x127|5x139.7mm 87mm](https://wheelwiz.ca/products/8103-2952m): Buy Mayhem FIERCE Gloss Black/milled Spokes 20x9 5x127,5x139.7mm 87.0mm (SKU: 8103-2952M) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-31T11:16:25Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8103M1_c07dadd4-dca1-462f-8e25-42fd80f51ab3.png?v=1794053929
+  Price: $316.72 CAD
+- [Mayhem FIERCE Gloss black milled 20x9 +18 5x139.7|5x150mm 110mm](https://wheelwiz.ca/products/8103-2997m18): Buy Mayhem FIERCE Gloss Black/milled Spokes 20x9 5x139.7,5x150mm 110.0mm (SKU: 8103-2997M18) wheels online, shipped straight to your door anywhere in Canada.
+  Updated: 2026-12-09T07:53:35Z
+  Vendor: Mayhem
+  Product Type: Wheels
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0254/2977/0306/files/MAYHEM8103M1_6335af3e-023e-4588-a4e1-e16f4a8f42a1.png?v=1752122422
+  Price: $368.97 CAD
+[List Continued](https://wheelwiz.ca/a/llms-agent/llms.txt?shop=wheelwiz.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo2NzIwNjY2NzYzMzMwLCJsYXN0X3ZhbHVlIjoiNjcyMDY2Njc2MzMzMCJ9)
 
 ## Blogs
 
@@ -4415,7 +3714,7 @@ Wheelwiz is a Canadian online retailer of wheels, tires and wheel-and-tire packa
 ## Policies
 
 - [Privacy Policy](https://wheelwiz.ca/policies/privacy-policy)
-  Updated: 2026-12-11T00:32:48Z
+  Updated: 2026-12-27T18:15:05Z
 - [Shipping Policy](https://wheelwiz.ca/policies/shipping-policy)
   Updated: 2026-12-22T23:14:13Z
 - [Refund Policy](https://wheelwiz.ca/policies/refund-policy)
