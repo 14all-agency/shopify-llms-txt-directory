@@ -13,7 +13,7 @@ Kurzprofil & Sortiment
 - Contact Email: info@kf-handel.net
 - Contact Phone: +49 5834 9898160
 - Address: Im Rietendorf 6a, 29379 Wittingen (Germany)
-- Updated At: 2026-12-24T00:28:42.729Z
+- Updated At: 2027-01-01T00:23:57.233Z
 
 ## Products
 
@@ -25,7 +25,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/Set-Spengler-Sinus.jpg?v=1765438934
   Price: 14,99 € EUR
 - [Wellplatten Abstandhalter Set - V2A Schrauben günstig kaufen](https://stegplatten-guenstig.de/products/abstandhalter-set-sinus-76-18-wellplatten-4-5x55mm-v2a-schrauben-100-stuck): Abstandhalter-Set Sinus 76/18: Perfekte Befestigung für Wellplatten aus Polycarbonat, PVC & Acrylglas. Jetzt günstig bei stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:41:02Z
+  Updated: 2026-12-30T00:40:50Z
   Vendor: kf-handel.net GmbH
   Product Type: Befestigungssets Sinus
   Availability: Available
@@ -39,7 +39,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/Set-Spengler-Trapez.jpg?v=1765438908
   Price: 14,99 € EUR
 - [Abstandhalter-Set Trapez 70/18 für Wellplatten Montage](https://stegplatten-guenstig.de/products/abstandhalter-set-trapez-70-18-wellplatten-4-5x55mm-v2a-schrauben-100-stuck): Abstandhalter-Set für Wellplatten: Rostfreie V2A-Schrauben & Dichtscheiben. Ideal für Polycarbonat, PVC & Acrylglas. Einfach online bestellen!
-  Updated: 2026-12-17T03:41:03Z
+  Updated: 2026-12-30T00:40:29Z
   Vendor: kf-handel.net GmbH
   Product Type: Befestigungssets Trapez
   Availability: Available
@@ -67,7 +67,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/Kalotten-abstandhalter-spengler45x45.jpg?v=1765438700
   Price: 28,99 € EUR
 - [Kalotten-Set für Sinusprofil 76/18 mit Abstandhaltern und Schrauben](https://stegplatten-guenstig.de/products/kalotten-abstandhalter-55mm-schrauben-set-sinus): Stabile Wellplatten-Befestigung: Reisser Kalotten mit V2A Spenglerschrauben und Abstandhaltern! Perfekt fürs Sinusprofil 76/18. Günstig stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:41:04Z
+  Updated: 2026-12-30T00:39:58Z
   Vendor: kf-handel.net GmbH
   Product Type: Befestigungssets Sinus
   Availability: Available
@@ -88,7 +88,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/Kalotte-TRAPEZ-spengler45x55.jpg?v=1765438629
   Price: 28,99 € EUR
 - [Kalotten-Set mit Abstandhalter Trapezplatten 76/18 ink. Schrauben 45mm](https://stegplatten-guenstig.de/products/kalotten-abstandhalter-45mm-spenglerschrauben-set-trapez): Langlebige Kalotten-Spenglerschrauben für Trapezprofile 76/18 mit Abstandhaltern: Wasserdichte, einfache Montage für Polycarbonat, PVC und Acrylglas.
-  Updated: 2026-12-17T03:41:06Z
+  Updated: 2026-12-30T00:39:31Z
   Vendor: kf-handel.net GmbH
   Product Type: Befestigungssets Trapez
   Availability: Available
@@ -109,21 +109,21 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/74019.jpg?v=1765438256
   Price: 2,49 € EUR
 - [Rippenunterlegeband schwarz 80mm Breit zur Verlegung von Glas - VSG](https://stegplatten-guenstig.de/products/rippenunterlegeband-schwarz-80mm): 80mm Rippenunterlegeband C1185 Farbe schwarz für die Montage von Glas auf Sparren: Sichern Sie Ihre VSG-Glasprojekte mit Stabilität und einfacher Installation.
-  Updated: 2026-12-17T03:41:07Z
+  Updated: 2026-12-24T03:00:58Z
   Vendor: Tetzner-Jentzsch
   Product Type: Auflagegummi
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/74017_1.jpg?v=1765438354
   Price: 3,99 € EUR
 - [Rippenunterlegeband Schwarz 60mm speziell für VSG - Glasprofil Dach](https://stegplatten-guenstig.de/products/rippenunterlegeband-schwarz-60mm): Rippenunterlegeband SCHWARZ 60 mm Breite für VSG-Glas: Selbstklebend, Stabilität, einfache Montage, witterungsbeständig. Jetzt bei stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:41:07Z
+  Updated: 2026-12-24T03:00:56Z
   Vendor: Tetzner-Jentzsch
   Product Type: Auflagegummi
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/74020_1_754093d9-d14b-41b5-903b-c6a01a2783bf.jpg?v=1765438298
   Price: 3,19 € EUR
 - [Weichgummiprofilband 80mm Grau - für Doppelstegplatten und Glas](https://stegplatten-guenstig.de/products/weichgummiprofilband-80mm-grau): Weichgummiprofilband 80mm Grau C1177 für die Montage auf Sparren: Perfekte Dämpfung für Bauprojekte. Flexibel bestellbar, innen/außen einsetzbar.
-  Updated: 2026-12-17T03:41:08Z
+  Updated: 2026-12-30T00:38:49Z
   Vendor: Tetzner-Jentzsch
   Product Type: Auflagegummi
   Availability: Available
@@ -137,14 +137,14 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/74015.jpg?v=1765438189
   Price: 1,99 € EUR
 - [U-Abschlussprofil Weiß 3000mm - Passend für VP200/250 Paneele](https://stegplatten-guenstig.de/products/u-abschlussprofil-farbe-weiss-lange-3000-mm-fur-vp200-250): U-Abschlussprofil weiß 3000mm, optimal für VP200/250 Paneele. Schützt Kanten, einfache Montage, perfekt für Bauprojekte. Jetzt günstig kaufen!
-  Updated: 2026-12-17T03:41:09Z
+  Updated: 2026-12-24T03:00:55Z
   Vendor: Tetzner-Jentzsch
   Product Type: Profile PVC-Paneele
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/80756-1.png?v=1765438134
   Price: 6,87 € EUR
 - [H-Profil Weiß für Stegplatten - Tetzner-Jentzsch kaufen](https://stegplatten-guenstig.de/products/h-profil-farbe-weiss-lange-3000-mm-fur-vp200-250): H-Profil Weiß von Tetzner-Jentzsch: Verbindet Stegplatten sicher & UV-beständig. Ideal für Terrassen & Carports. Jetzt günstig kaufen!
-  Updated: 2026-12-17T03:41:09Z
+  Updated: 2026-12-30T00:38:23Z
   Vendor: Tetzner-Jentzsch
   Product Type: Profile PVC-Paneele
   Availability: Available
@@ -179,7 +179,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/80762-1.png?v=1765437918
   Price: 19,80 € EUR
 - [Rostfreie Edelstahlschrauben 3,5x25 für VP200/250 Paneele](https://stegplatten-guenstig.de/products/edelstahlschrauben-3-5x25-100-stuck-fur-vp200-250): Rostfreie Edelstahlschrauben 3,5x25 für VP200/250 Paneele von Tetzner-Jentzsch. Langlebig, wetterfest & ideale Holzmontage. 100 Stück Paket!
-  Updated: 2026-12-17T03:41:11Z
+  Updated: 2026-12-24T03:00:56Z
   Vendor: Tetzner-Jentzsch
   Product Type: Befestigung PVC-Paneele
   Availability: Available
@@ -193,7 +193,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/80660_1.jpg?v=1765437791
   Price: 38,97 € EUR
 - [U-Abschlussprofil Weiß 3000 mm - Tetzner-Jentzsch kaufen](https://stegplatten-guenstig.de/products/u-abschlussprofil-farbe-weiss-lange-3000-mm-fur-tj100): U-Abschlussprofil Weiß von Tetzner-Jentzsch: Ideal für saubere, langlebige Abschlüsse an TJ100-Platten. Perfekte Passform, leichte Montage!
-  Updated: 2026-12-17T03:41:12Z
+  Updated: 2026-12-24T03:00:56Z
   Vendor: Tetzner-Jentzsch
   Product Type: Profile PVC-Paneele
   Availability: Available
@@ -207,7 +207,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/80693.jpg?v=1765437635
   Price: 11,25 € EUR
 - [Tetzner-Jentzsch Außen-Eckprofil weiß 3000mm bestellen](https://stegplatten-guenstig.de/products/aussen-eckprofil-farbe-weiss-lange-3000-mm-fur-tj100): Stabiles, weißes Außen-Eckprofil von Tetzner-Jentzsch, perfektioniert für DIY & Bauprojekte. Langlebig, einfach montierbar, ideal für Dach & Verkleidungen.
-  Updated: 2026-12-17T03:41:13Z
+  Updated: 2026-12-24T03:00:54Z
   Vendor: Tetzner-Jentzsch
   Product Type: Profile PVC-Paneele
   Availability: Available
@@ -228,7 +228,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/80716_1.jpg?v=1765436656
   Price: 35,99 € EUR
 - [Kunststoffreiniger 500ml - Stark, Schonend, Vielseitig!](https://stegplatten-guenstig.de/products/kunststoffspezialreiniger-500-ml-fur-tj100-vp200-vp250-36906): Effektiver Kunststoffreiniger für strahlend saubere Paneele. Perfekt für TJ100, VP200, VP250 Serien. Jetzt bei Stegplatten-günstig.de kaufen!
-  Updated: 2026-12-17T03:41:14Z
+  Updated: 2026-12-24T03:01:00Z
   Vendor: Tetzner-Jentzsch
   Product Type: Befestigung PVC-Paneele
   Availability: Available
@@ -291,7 +291,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/AD4500_afgerold.jpg?v=1765436169
   Price: 12,99 € EUR
 - [Anti-Dust Kantenband 50mm - Klebeband für Stegplatten günstig kaufen](https://stegplatten-guenstig.de/products/kantenabschlussband-50mm): Effektiver Schutz für Stegplatten: 50mm Kantenabschlußband für 25mm oder 32mm Doppelstegplatten, verhindert Staub & Schmutz. Originalware, einfache Montage.
-  Updated: 2026-12-17T03:41:18Z
+  Updated: 2026-12-25T02:13:21Z
   Vendor: kf-handel.net GmbH
   Product Type: Klebebänder
   Availability: Available
@@ -305,21 +305,21 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/74058_1.jpg?v=1765435969
   Price: 9,99 € EUR
 - [Hellgraue Querpfettendichtung 1200mm für Doppelstegplatten / Platten](https://stegplatten-guenstig.de/products/querpfettendichtung-1200mm): Querpfettendichtung für 1200mm breite Stegplatten: Hellgrau, selbstklebend, einfache Montage. Ideal für Wintergärten. Jetzt günstig bestellen!
-  Updated: 2026-12-17T03:41:19Z
+  Updated: 2026-12-24T03:00:54Z
   Vendor: kf-handel.net GmbH
   Product Type: Querpfettendichtung
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/74059.jpg?v=1765435884
   Price: 5,99 € EUR
 - [Hellgraue Querpfettendichtung 980mm für Stegplatten - selbstklebend](https://stegplatten-guenstig.de/products/querpfettendichtung-980mm-hellgrau): Querpfettendichtung für 980mm Platten in Hellgrau: Effektive Abdichtung von Doppelstegplatten für Wintergärten. Einfacher Einbau, optimaler Schutz!
-  Updated: 2026-12-17T03:41:19Z
+  Updated: 2026-12-24T03:00:54Z
   Vendor: kf-handel.net GmbH
   Product Type: Querpfettendichtung
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/74059.jpg?v=1765435884
   Price: 4,99 € EUR
 - [8mm Stecknuß für Edelstahlschrauben – Werkzeug - ohne Magnet - günstig](https://stegplatten-guenstig.de/products/stecknuss-8mm-65mm-lang): Hochwertige 8mm Stecknuß von Aztec Poland. Perfekt für Edelstahlschrauben ohne Magnetismus, präzise und sicher. Jetzt bei stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:41:20Z
+  Updated: 2026-12-30T00:35:21Z
   Vendor: Aztec Poland
   Product Type: Werkzeug
   Availability: Available
@@ -396,7 +396,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/DSH-3-A.jpg?v=1765434707
   Price: 42,99 € EUR
 - [ALU Abschlusswinkel 60mm für Stegplatten-Profilsysteme aus Aliminium](https://stegplatten-guenstig.de/products/alu-abschluss-haltewinkel-pressblank-60mm): ALU Abschlusswinkel 60mm: Für stabile Stegplatten Bauprojekte mit 60mm Aluminium-Profilsystemen. Vielseitig und preiswert bei www.stegplatten-guenstig.de!
-  Updated: 2026-12-20T08:07:46Z
+  Updated: 2026-12-30T00:34:06Z
   Vendor: kf-handel.net GmbH
   Product Type: Haltewinkel
   Availability: Available
@@ -417,7 +417,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/74043.jpg?v=1765380612
   Price: 3,21 € EUR
 - [Edelstahlschrauben 4,0x35mm TX20 - Montage Unterprofil Stegplatten](https://stegplatten-guenstig.de/products/35mm-edelstahlschraube-rundkopf): 4,0x35mm Edelstahlschraube TX20 für die Montage vom Unterprofil bei der Stegplattenmontage: Korrosionsbeständig, einfach montierbar. Perfekte Bau-Lösung!
-  Updated: 2026-12-17T03:41:26Z
+  Updated: 2026-12-24T03:00:53Z
   Vendor: kf-handel.net GmbH
   Product Type: Schrauben Profilsystem
   Availability: Available
@@ -445,7 +445,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/55x70.jpg?v=1765379728
   Price: 29,99 € EUR
 - [5,5x58mm Edelstahlschrauben mit Bohrspitze und Dichtscheibe V2A kaufen](https://stegplatten-guenstig.de/products/58mm-edelstahlschraube-mit-bohrspitze-dichtung): Robuste 5,5x58mm Edelstahlschrauben mit Bohrspitze & Neoprendichtung online kaufen. Ideal für Weichmetall-Projekte. Langlebig & witterungsbeständig!
-  Updated: 2026-12-23T08:54:16Z
+  Updated: 2026-12-24T03:00:53Z
   Vendor: kf-handel.net GmbH
   Product Type: Schrauben Profilsystem
   Availability: Available
@@ -466,7 +466,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/3410413_Schraube_easy_click.jpg?v=1765379381
   Price: 16,95 € EUR
 - [Unterlegscheiben für Hohlkammerpaneele – Tetzner-Jentzsch](https://stegplatten-guenstig.de/products/unterlegscheibe-kunststoff-fur-paneele-100-stuck): Kunststoff-Unterlegscheiben für stabile Polycarbonat-Paneele von Tetzner-Jentzsch. Transparent, universell einsetzbar, jetzt günstig bestellen!
-  Updated: 2026-12-17T03:41:29Z
+  Updated: 2026-12-30T00:32:55Z
   Vendor: Tetzner-Jentzsch
   Product Type: Befestigung PC-Paneele
   Availability: Available
@@ -560,7 +560,7 @@ Kurzprofil & Sortiment
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/80753_VP200_grau_Detail.jpg?v=1779267030
   Price: 101,97 € EUR
 - [VP 250 Verkleidungspaneele in Weiß - Langlebig & Günstig](https://stegplatten-guenstig.de/products/vp-250-verkleidungspaneele-weiss-nut-und-feder): VP 250 Verkleidungspaneele: Langlebige, wetterfeste und UV-beständige Wandverkleidung in elegantem Weiß. Perfekt für einfache Montage!
-  Updated: 2026-12-23T18:44:57Z
+  Updated: 2026-12-30T00:31:33Z
   Vendor: Tetzner-Jentzsch
   Product Type: PVC-Paneele
   Availability: Available
@@ -689,7 +689,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 184,72 € EUR
 - [16mm Bronze Stegdreifachplatten - Polycarbonat 3-fach - longlife](https://stegplatten-guenstig.de/products/16mm-stegdreifachplatten-bronce-polycarbonat): 16mm Stegdreifachplatten / Stegplatten aus Polycarbonat im Farbton Bronce für lichtdurchlässige, robuste Terrassendächer & Carports. Jetzt günstig bestellen!
-  Updated: 2026-12-17T03:41:35Z
+  Updated: 2026-12-24T02:56:02Z
   Vendor: kf-handel.net GmbH
   Product Type: 16mm Stegplatte Polycarbonat BRONCE
   Availability: Available
@@ -743,121 +743,121 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 193,12 € EUR
 - [16mm Polycarbonat Stegplatten Blueline glasklar recycling preiswert](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar): 16mm Stegdreifachplatten klar, Polycarbonat Blueline - aus Recycling-Material: langlebig, hagelsicher. Jetzt nachhaltig bauen bei stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:41:35Z
+  Updated: 2026-12-31T22:59:03Z
   Vendor: Gutta Plastics
   Product Type: 16mm Stegplatte Polycarbonat KLAR
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/blueline1.jpg?v=1765378066
   - [980x2000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758075739)
     Availability: Available
-    Price: 27,98 € EUR
+    Price: 34,97 € EUR
   - [980x2500mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758108507)
     Availability: Available
-    Price: 34,97 € EUR
+    Price: 43,71 € EUR
   - [980x3000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758141275)
     Availability: Available
-    Price: 41,96 € EUR
+    Price: 52,45 € EUR
   - [980x3500mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758174043)
     Availability: Available
-    Price: 48,95 € EUR
+    Price: 61,19 € EUR
   - [980x4000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758206811)
     Availability: Available
-    Price: 55,94 € EUR
+    Price: 69,93 € EUR
   - [980x4500mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758600027)
     Availability: Available
-    Price: 62,94 € EUR
+    Price: 78,68 € EUR
   - [980x5000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758239579)
     Availability: Available
-    Price: 69,93 € EUR
+    Price: 87,41 € EUR
   - [980x6000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758272347)
     Availability: Available
-    Price: 83,92 € EUR
+    Price: 104,90 € EUR
   - [980x7000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758305115)
     Availability: Available
-    Price: 97,90 € EUR
+    Price: 122,38 € EUR
   - [1200x2000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758337883)
     Availability: Available
-    Price: 34,26 € EUR
+    Price: 42,82 € EUR
   - [1200x2500mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758370651)
     Availability: Available
-    Price: 42,82 € EUR
+    Price: 53,52 € EUR
   - [1200x3000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758403419)
     Availability: Available
-    Price: 51,38 € EUR
+    Price: 64,22 € EUR
   - [1200x3500mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758436187)
     Availability: Available
-    Price: 59,94 € EUR
+    Price: 74,93 € EUR
   - [1200x4000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758468955)
     Availability: Available
-    Price: 68,50 € EUR
+    Price: 85,63 € EUR
   - [1200x5000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758501723)
     Availability: Available
-    Price: 85,63 € EUR
+    Price: 107,04 € EUR
   - [1200x6000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758534491)
     Availability: Available
-    Price: 102,76 € EUR
+    Price: 128,45 € EUR
   - [1200x7000mm](https://stegplatten-guenstig.de/products/16mm-blueline-recycling-stegplatten-klar?variant=51832758567259)
     Availability: Available
-    Price: 119,89 € EUR
+    Price: 149,86 € EUR
 - [16mm Doppelstegplatten Blueline opal-weiß Polycarbonat Recycling](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling): 16mm Stegdreifachplatten opal-weiß, recycelte Polycarbonat Stegplatten. Langlebig, umweltfreundlich, hagelsicher. Perfekte Doppelstegplatten fürs Dach. Günstig!
-  Updated: 2026-12-17T03:41:35Z
+  Updated: 2026-12-31T22:59:04Z
   Vendor: Gutta Plastics
   Product Type: 16mm Stegplatte Polycarbonat OPAL
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/blueline1-weiss.jpg?v=1765378048
   - [980x2000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832758665563)
     Availability: Available
-    Price: 31,26 € EUR
+    Price: 39,08 € EUR
   - [980x2500mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832758698331)
     Availability: Available
-    Price: 39,09 € EUR
+    Price: 48,86 € EUR
   - [980x3000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832758731099)
     Availability: Available
-    Price: 46,90 € EUR
+    Price: 58,62 € EUR
   - [980x3500mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832758763867)
     Availability: Available
-    Price: 54,72 € EUR
+    Price: 68,40 € EUR
   - [980x4000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832758796635)
     Availability: Available
-    Price: 62,53 € EUR
+    Price: 78,16 € EUR
   - [980x4500mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832759189851)
     Availability: Available
-    Price: 70,35 € EUR
+    Price: 87,94 € EUR
   - [980x5000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832758829403)
     Availability: Available
-    Price: 78,16 € EUR
+    Price: 97,70 € EUR
   - [980x6000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832758862171)
     Availability: Available
-    Price: 93,79 € EUR
+    Price: 117,24 € EUR
   - [980x7000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832758894939)
     Availability: Available
-    Price: 109,42 € EUR
+    Price: 136,78 € EUR
   - [1200x2000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832758927707)
     Availability: Available
-    Price: 38,29 € EUR
+    Price: 47,86 € EUR
   - [1200x2500mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832758960475)
     Availability: Available
-    Price: 47,86 € EUR
+    Price: 59,82 € EUR
   - [1200x3000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832758993243)
     Availability: Available
-    Price: 57,42 € EUR
+    Price: 71,78 € EUR
   - [1200x3500mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832759026011)
     Availability: Available
-    Price: 67,00 € EUR
+    Price: 83,75 € EUR
   - [1200x4000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832759058779)
     Availability: Available
-    Price: 76,57 € EUR
+    Price: 95,71 € EUR
   - [1200x5000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832759091547)
     Availability: Available
-    Price: 95,71 € EUR
+    Price: 119,64 € EUR
   - [1200x6000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832759124315)
     Availability: Available
-    Price: 114,86 € EUR
+    Price: 143,57 € EUR
   - [1200x7000mm](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-opal-weiss-recycling?variant=51832759157083)
     Availability: Available
-    Price: 134,00 € EUR
+    Price: 167,50 € EUR
 - [16mm Marlon X-Wall Doppelstegplatten klar - Stabil & UV-beständig](https://stegplatten-guenstig.de/products/16mm-x-stegplatten-x-wall-klar): Hochwertige 16mm Marlon X-Wall Klar Hohlkammerplatten von Wilkes, ideal für Bauprojekte. Schlagfest, UV-beständig, lichtdurchlässig. Jetzt online bestellen!
-  Updated: 2026-12-17T03:41:36Z
+  Updated: 2026-12-30T00:30:52Z
   Vendor: Wilkes
   Product Type: 16mm Stegplatte Polycarbonat KLAR
   Availability: Available
@@ -917,7 +917,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 155,32 € EUR
 - [16mm Marlon ® Premium Stegplatten klar - UV- & hagelsicher kaufen](https://stegplatten-guenstig.de/products/16mm-marlon-premium-stegdoppelplatten-klar): 16mm Marlon® Premium Stegdoppelplatten klar: Bruchsicher, UV-beständig & lichtdurchlässig. Ideal für Terrassen & Carports! Bestellen bei stegplatten-guenstig.de.
-  Updated: 2026-12-17T03:41:36Z
+  Updated: 2026-12-24T02:56:04Z
   Vendor: Wilkes
   Product Type: 16mm Stegplatte Marlon KLAR
   Availability: Available
@@ -971,7 +971,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 403,12 € EUR
 - [16mm Marlon® Doppelstegplatten opal-weiß Premium - hagelbeständig](https://stegplatten-guenstig.de/products/16mm-marlon-premium-stegdoppelplatten-opal-weiss): 16mm Marlon® Premium Stegplatten in opal-weiß: robust, hagelsicher & lichtdurchlässig. Optimal für Terrassendach & Carports. Jetzt bestellen mit Lieferung!
-  Updated: 2026-12-17T03:41:37Z
+  Updated: 2026-12-24T02:56:03Z
   Vendor: Wilkes
   Product Type: 16mm Stegplatte Marlon OPAL
   Availability: Available
@@ -1025,7 +1025,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 419,92 € EUR
 - [16mm Polycarbonat Stegplatten Marlon Premium Graphit - hagelfest - Neu](https://stegplatten-guenstig.de/products/16mm-stegplatten-marlon-premium-graphit): 16mm Marlon® Premium Longlife Stegplatten in Graphit: Langlebig, bruchsicher, mit UV-Schutz. Perfekt für Bauprojekte! Jetzt bei Stegplatten-günstig.de kaufen!
-  Updated: 2026-12-17T03:41:37Z
+  Updated: 2026-12-24T02:56:02Z
   Vendor: Wilkes
   Product Type: 16mm Stegplatte Marlon GRAPHIT
   Availability: Available
@@ -1055,7 +1055,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 356,65 € EUR
 - [16mm Polycarbonat Stegplatten X IQ-Relax Stegplatten hitzeabweisend](https://stegplatten-guenstig.de/products/16mm-iq-relax-stegplatten-polycarbonat-perlmutt): 16mm IQ-Relax Doppelstegplatten Polycarbonat opal-weiß Platten von Scobalit: Optimale Wärme & Licht für Terrassdach & Wintergärten. Jetzt bei günstig bestellen!
-  Updated: 2026-12-17T03:41:38Z
+  Updated: 2026-12-24T02:56:04Z
   Vendor: Scobalit
   Product Type: 16mm Stegplatte Polycarbonat HEATBLOC
   Availability: Available
@@ -1085,7 +1085,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 187,20 € EUR
 - [16mm X-Hohlkammerplatten Polycarbonat Weiß-Opal - Stegplatten shoppen](https://stegplatten-guenstig.de/products/16mm-x-struktur-doppelstegplatten-weiss-opal-fachwerkplatte): 16mm X-Struktur Doppelstegplatten -  Hohlkammerplatten online kaufen: Bruch- und witterungsfest, UV-Schutz, exzellente Wärmedämmung. für Carports & Terrasse!
-  Updated: 2026-12-17T03:41:38Z
+  Updated: 2026-12-24T02:56:01Z
   Vendor: kf-handel.net GmbH
   Product Type: 16mm Stegplatte Polycarbonat OPAL
   Availability: Available
@@ -1145,7 +1145,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 159,52 € EUR
 - [25mm Thermo X Stegplatten Polycarbonat wärmedämmend – glasklar](https://stegplatten-guenstig.de/products/25mm-hohlkammerplatten-klar-thermo-x-struktur): 25mm THERMO X Hohlkammerplatten / Doppelstegplatten: energieeffizient, bruchsicher & lichtdurchlässig. Ideal für Wintergärten & Freisitz. Jetzt entdecken!
-  Updated: 2026-12-17T03:41:39Z
+  Updated: 2026-12-24T02:56:01Z
   Vendor: Tetzner-Jentzsch
   Product Type: 25mm Stegplatte Polycarbonat KLAR
   Availability: Available
@@ -1196,7 +1196,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 215,93 € EUR
 - [25mm Hohlkammerplatten Opal-Weiß HeatStop X-Struktur - Sonnenschutz](https://stegplatten-guenstig.de/products/25mm-hohlkammerplatten-opal-weiss-heatbloc-x-struktur): Entdecke opal-weiße 25mm Hohlkammerplatten / Stegplatten mit Sonnenschutz aus Polycarbonat bei stegplatten-guenstig.de für effektive Wärmedämmung. Wintergarten
-  Updated: 2026-12-17T03:41:39Z
+  Updated: 2026-12-24T02:56:01Z
   Vendor: Tetzner-Jentzsch
   Product Type: 25mm Stegplatte Polycarbonat HEATBLOC
   Availability: Available
@@ -1343,7 +1343,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 271,24 € EUR
 - [16mm Stegdoppelplatten Weiß-Opal | Doppelstegplatten Breitkammer opal](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-weiss-opal-breitkammer-polycarbonat): 16mm Stegdoppelplatten aus robustem Polycarbonat weiß-opal mit breiten Kammern für mehr Lichtdurchlässigkeit. 32mm Stegabstand. Perfekt für Überdachungen!
-  Updated: 2026-12-17T03:41:40Z
+  Updated: 2026-12-24T02:56:01Z
   Vendor: Tetzner-Jentzsch
   Product Type: 16mm Stegplatte Polycarbonat OPAL
   Availability: Available
@@ -1376,7 +1376,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 253,75 € EUR
 - [4mm Polycarbonat Gewächshausplatten – Klar - Stegplatten für Treibhaus](https://stegplatten-guenstig.de/products/4mm-gewachshausplatten-polycarbonat-klar): 4mm Polycarbonat-Gewächshausplatten / Treibhausplatten: flexibel, UV-geschützt, ideal für Gartenprojekte. Jetzt günstig bei www.stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:41:41Z
+  Updated: 2026-12-24T02:56:01Z
   Vendor: Tetzner-Jentzsch
   Product Type: 4mm Gewächshausplatten
   Availability: Available
@@ -1412,7 +1412,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 14,39 € EUR
 - [6mm Gewächshausplatten - 6mm Stegplatten klar jetzt günstig kaufen](https://stegplatten-guenstig.de/products/6mm-gewachshausplatten-polycarbonat-klar): 6mm Polycarbonat Gewächshausplatten mit UV-Schutz von Tetzner-Jentzsch. Diese Doppelstegplatten sind ideal für Gewächshäuser und mehr. Robust und flexibel!
-  Updated: 2026-12-17T03:41:41Z
+  Updated: 2026-12-24T02:56:01Z
   Vendor: Tetzner-Jentzsch
   Product Type: 6mm Gewächshausplatten
   Availability: Available
@@ -1460,7 +1460,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 17,68 € EUR
 - [10mm Stegplatten Polycarbonat Gewächshausplatten - Klar & Robust!](https://stegplatten-guenstig.de/products/10mm-gewachshausplatten-polycarbonat-klar): 10mm Polycarbonat Gewächshausplatten - 10mm Stegplatten: robust, UV-beständig & biegbar für DIY-Gartenprojekte. Jetzt bei Stegplatten-Günstig bestellen!
-  Updated: 2026-12-17T03:41:42Z
+  Updated: 2026-12-30T00:29:20Z
   Vendor: Tetzner-Jentzsch
   Product Type: 10mm Gewächshausplatten
   Availability: Available
@@ -1493,7 +1493,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 19,43 € EUR
 - [16mm Doppelstegplatten gestreift klar / weiss - Stegplatten günstig](https://stegplatten-guenstig.de/products/16mm-hohlkammerplatten-klar-weiss-gestreift): 16mm Hohlkammerplatten / Doppelstegplatten gestreift 16 weiss / klar von Scobalit: robuste, UV-beständige Polycarbonatplatten mit moderner Streifenoptik.
-  Updated: 2026-12-17T03:41:42Z
+  Updated: 2026-12-24T02:56:01Z
   Vendor: Scobalit
   Product Type: 16mm Stegplatte Polycarbonat OPAL
   Availability: Available
@@ -1517,7 +1517,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 244,83 € EUR
 - [16mm Stegplatten klar/anthrazit gestreift Zebra - Langlebig & Stilvoll](https://stegplatten-guenstig.de/products/16mm-stegplatten-klar-anthrazit-gestreift): 16mm Polycarbonat Hohlkammerplatten anthrazit / klar gestreift: langlebig, hitzereduzierend und im modernen Design. Ideal für Carports & Gewächshäuser. Kaufen!
-  Updated: 2026-12-17T03:41:42Z
+  Updated: 2026-12-24T02:56:00Z
   Vendor: Scobalit
   Product Type: 16mm Stegplatte Polycarbonat ANTHRAZIT
   Availability: Available
@@ -1541,7 +1541,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 252,03 € EUR
 - [16mm Stegplatten Breitkammer Graphit 16/32 Polycarbonat - Esthetics](https://stegplatten-guenstig.de/products/16mm-doppelstegplatten-graphit-esthetics): 16mm Stegdoppelplatten Esthetics Graphit von Scobalit: robust, elegant und UV-beständig. Für Terrasse & Wintergärten. Jetzt kaufen bei stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:41:43Z
+  Updated: 2026-12-24T02:56:01Z
   Vendor: Scobalit
   Product Type: 16mm Stegplatte Polycarbonat GRAPHIT
   Availability: Available
@@ -1691,7 +1691,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 142,36 € EUR
 - [16 mm Stegdreifachplatten B-Ware Klar – Polycarbonat 3-fach Stegplatte](https://stegplatten-guenstig.de/products/stegplatten-b-ware-klar-2-wahl): Klare 16 mm Stegdreifachplatten aus Polycarbonat als B-Ware (2. Wahl), 980 mm breit. Für Gewächshäuser und Holzunterstände. Stegplatten jetzt entdecken!
-  Updated: 2026-12-17T03:41:44Z
+  Updated: 2026-12-24T02:56:00Z
   Vendor: kf-handel.net GmbH
   Product Type: 16mm Stegplatte Polycarbonat KLAR
   Availability: Available
@@ -1724,7 +1724,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 95,97 € EUR
 - [16 mm Polyclear Stegdreifachplatten Anthrazit kaufen](https://stegplatten-guenstig.de/products/16mm-stegdreifachplatten-anthrazit-polyclear): Anthrazitfarbene 16 mm Polyclear Stegdreifachplatten aus Polycarbonat von Tetzner-Jentzsch mit ca. 42 % Lichtdurchlässigkeit und 20 mm Stegabstand.
-  Updated: 2026-12-17T03:41:45Z
+  Updated: 2026-12-24T02:55:59Z
   Vendor: Tetzner-Jentzsch
   Product Type: 16mm Stegplatte Polycarbonat GRAPHIT
   Availability: Available
@@ -1784,7 +1784,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 193,12 € EUR
 - [16 mm Acrylglas Stegdoppelplatten SDP16 Klar 16/32](https://stegplatten-guenstig.de/products/16mm-stegdoppelplatten-klar-acrylglas): Klare 16 mm SDP16 Stegdoppelplatten aus Acrylglas von Gutta Plastics mit 32 mm Stegabstand, ca. 84 % Lichtdurchlässigkeit und beidseitigem UV-Schutz.
-  Updated: 2026-12-17T03:41:45Z
+  Updated: 2026-12-24T02:55:59Z
   Vendor: Gutta Plastics
   Product Type: 16mm Stegplatte Acrylglas KLAR
   Availability: Available
@@ -1844,7 +1844,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 419,90 € EUR
 - [16 mm HIGHLUX® Stegplatten Klar – Acrylglas 16/32](https://stegplatten-guenstig.de/products/highlux-doppelstegplatten-klar-acrylglas): Klare HIGHLUX® Stegplatten aus schlagzähem Acrylglas, 16 mm stark, mit 32 mm Stegabstand und ca. 84 % Lichtdurchlässigkeit. Für Terrassendächer. Jetzt kaufen!
-  Updated: 2026-12-17T03:41:46Z
+  Updated: 2026-12-30T00:27:48Z
   Vendor: HIGHLUX®
   Product Type: 16mm Stegplatte Acrylglas KLAR
   Availability: Available
@@ -1901,7 +1901,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 403,12 € EUR
 - [Doppelstegplatten 16mm opal weiß - Acrylglas - NEU - günstig kaufen](https://stegplatten-guenstig.de/products/doppelstegplatten-opal-weiss-acrylglas): 16mm Stegdoppelplatten aus Acrylglas mit 75% Lichtdurchlässigkeit in opal-weiß. Robust, UV-beständig – ideal für Terrassen, Carports & Gewächshäuser!
-  Updated: 2026-12-17T03:41:46Z
+  Updated: 2026-12-24T02:55:59Z
   Vendor: Gutta Plastics
   Product Type: 16mm Stegplatte Acrylglas OPAL
   Availability: Available
@@ -1955,7 +1955,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 451,40 € EUR
 - [16 mm HIGHLUX® Stegplatten Opal-Weiß – Acrylglas 16/32](https://stegplatten-guenstig.de/products/highlux-stegplatten-16mm-opal-weiss-acrylglas): Opal-weiße 16 mm HIGHLUX® Doppelstegplatten aus schlagzähem Acrylglas mit 32 mm Stegabstand, ca. 76 % Lichtdurchlässigkeit und beidseitigem UV-Schutz.
-  Updated: 2026-12-17T03:41:47Z
+  Updated: 2026-12-24T02:55:58Z
   Vendor: HIGHLUX®
   Product Type: 16mm Stegplatte Acrylglas OPAL
   Availability: Available
@@ -2009,37 +2009,37 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 419,92 € EUR
 - [16mm Acrylglas Doppelstegplatten 64mm Kammern - Klar & UV-beständig kaufen](https://stegplatten-guenstig.de/products/16mm-stegdoppelplatten-16-64-klar): 16mm Stegdoppelplatte 16/64 aus klarem Acrylglas, UV-beständig, No-Drip-Technologie – ideal für Wintergärten und Terrassen, jetzt bestellen!
-  Updated: 2026-12-17T03:41:49Z
+  Updated: 2026-12-31T22:59:03Z
   Vendor: Gutta Plastics
   Product Type: 16mm Stegplatte Acrylglas KLAR
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/2630503_01_Acryl_Stegplatte_16-64_klar_frei.jpg?v=1765369612
   - [980x2000mm](https://stegplatten-guenstig.de/products/16mm-stegdoppelplatten-16-64-klar?variant=51832771739995)
     Availability: Available
-    Price: 112,88 € EUR
+    Price: 125,42 € EUR
   - [980x2500mm](https://stegplatten-guenstig.de/products/16mm-stegdoppelplatten-16-64-klar?variant=51832771772763)
     Availability: Available
-    Price: 141,10 € EUR
+    Price: 156,78 € EUR
   - [980x3000mm](https://stegplatten-guenstig.de/products/16mm-stegdoppelplatten-16-64-klar?variant=51832771805531)
     Availability: Available
-    Price: 169,32 € EUR
+    Price: 188,13 € EUR
   - [980x3500mm](https://stegplatten-guenstig.de/products/16mm-stegdoppelplatten-16-64-klar?variant=51832771838299)
     Availability: Available
-    Price: 197,54 € EUR
+    Price: 219,49 € EUR
   - [980x4000mm](https://stegplatten-guenstig.de/products/16mm-stegdoppelplatten-16-64-klar?variant=51832771871067)
     Availability: Available
-    Price: 225,76 € EUR
+    Price: 250,84 € EUR
   - [980x5000mm](https://stegplatten-guenstig.de/products/16mm-stegdoppelplatten-16-64-klar?variant=51832771903835)
     Availability: Available
-    Price: 282,20 € EUR
+    Price: 313,55 € EUR
   - [980x6000mm](https://stegplatten-guenstig.de/products/16mm-stegdoppelplatten-16-64-klar?variant=51832771936603)
     Availability: Available
-    Price: 338,63 € EUR
+    Price: 376,26 € EUR
   - [980x7000mm](https://stegplatten-guenstig.de/products/16mm-stegdoppelplatten-16-64-klar?variant=51832771969371)
     Availability: Available
-    Price: 395,06 € EUR
+    Price: 438,96 € EUR
 - [16 mm climablue Stegdoppelplatten Heatstop Acrylglas](https://stegplatten-guenstig.de/products/doppelstegplatten-climablue-heatstop-acrylglas): 16 mm climablue Acrylglas-Stegplatten von Gutta Plastics mit 32 mm Stegabstand, Heatstop-Schicht und ca. 20 % Lichtdurchlässigkeit. Jetzt kaufen!
-  Updated: 2026-12-17T03:41:49Z
+  Updated: 2026-12-24T02:55:58Z
   Vendor: Gutta Plastics
   Product Type: 16mm Stegplatte Acrylglas OPAL
   Availability: Available
@@ -2069,7 +2069,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 555,57 € EUR
 - [Alu-Kantenschutz 16 mm – 2100 mm mit/ohne Tropfnase](https://stegplatten-guenstig.de/products/alu-kantenschutz-pressblank-2100mm): Pressblankes Alu-U-Profil als Kantenschutz für 16 mm Stegplatten aus Acrylglas oder Polycarbonat. Länge 2100 mm, mit oder ohne Tropfnase. Jetzt kaufen!
-  Updated: 2026-12-17T03:41:50Z
+  Updated: 2026-12-24T03:00:51Z
   Vendor: kf-handel.net GmbH
   Product Type: U-Profile 16mm Stegplatten
   Availability: Available
@@ -2083,7 +2083,7 @@ Kurzprofil & Sortiment
     Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/u-profil-ohne-S.jpg?v=1765369161
     Price: 11,75 € EUR
 - [Alu-Kantenschutz 32 mm – 1230 mm mit Tropfnase](https://stegplatten-guenstig.de/products/alu-kantenschutz-pressblank-32mm-1230mm-mit-tropfnase): Pressblanker Aluminium-Kantenschutz für 32 mm Stegplatten, 1230 mm lang und mit integrierter Tropfnase. Für Carports und Gewächshäuser. Jetzt kaufen!
-  Updated: 2026-12-17T03:41:50Z
+  Updated: 2026-12-24T03:00:51Z
   Vendor: kf-handel.net GmbH
   Product Type: U-Profile 32mm Stegplatten
   Availability: Available
@@ -2097,7 +2097,7 @@ Kurzprofil & Sortiment
     Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/u-profil-ohne-S.jpg?v=1765369161
     Price: 4,25 € EUR
 - [16mm Polycarbonat Hohlkammerpaneele - Langlebig & Klar - günstig](https://stegplatten-guenstig.de/products/hohlkammerpaneele-klar-polycarbonat-230mm): 16mm Scobalit Polycarbonat-Paneele: robust, lichtdurchlässig, wärmedämmend. Ideal für Dächer, Vordächer, Wintergärten. Jetzt günstig online kaufen!
-  Updated: 2026-12-17T03:41:51Z
+  Updated: 2026-12-24T02:55:57Z
   Vendor: Scobalit
   Product Type: Hohlkammerpaneele-PC
   Availability: Available
@@ -2124,7 +2124,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 49,67 € EUR
 - [3mm Acrylglas-Wellplatte glasklar Wabe- günstig für Terrasse & Carport](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-klar-wabe): 3mm Acrylglas-Wellplatte klar mit Wabenstruktur, robust & UV-beständig. Ideal für Terrassen & Carports. Hohe Lichtdurchlässigkeit. Jetzt günstig bestellen!
-  Updated: 2026-12-17T03:41:51Z
+  Updated: 2026-12-25T02:13:19Z
   Vendor: kf-handel.net GmbH
   Product Type: 3mm Acrylglas KLAR
   Availability: Available
@@ -2157,7 +2157,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 204,75 € EUR
 - [3mm Acrylglas-Wellplatten klar C-Struktur – UV-sicher & hagelfest](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-klar-c-struktur): 3mm Acrylglas-Wellplatten mit C-Struktur in GLASKLAR: Robust, UV-geschützt für Terrassen und Überdachungen. Jetzt bei preiswert stegplatten-guenstig.de kaufen!
-  Updated: 2026-12-17T03:41:52Z
+  Updated: 2026-12-25T02:13:18Z
   Vendor: kf-handel.net GmbH
   Product Type: 3mm Acrylglas KLAR
   Availability: Available
@@ -2187,7 +2187,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 269,11 € EUR
 - [Acrylglas-Wellplatten klar beiseitig GLATT 3mm - günstig bestellen](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-klar-beidseitig-glatt): 3mm Acrylglas-Wellplatten SINUS klar beidseitig glatt kaufen: hohe Langlebigkeit, UV-Schutz, 92% Lichtdurchlässigkeit. Perfekt für Terrassen, Carports & mehr!
-  Updated: 2026-12-17T03:41:53Z
+  Updated: 2026-12-25T02:13:16Z
   Vendor: kf-handel.net GmbH
   Product Type: 3mm Acrylglas KLAR
   Availability: Available
@@ -2217,7 +2217,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 269,11 € EUR
 - [3mm Acrylglas Wellplatten Bronce Wabenstruktur - Wetterfest - günstig](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-bronze-wabe): 3mm Acrylglas-Wellplatten als Sinuswelle: wetterbeständig, UV-Schutz, moderne Optik in Bronze. Ideal für Carports und Terrassen. Jetzt preiswert online kaufen!
-  Updated: 2026-12-17T03:41:54Z
+  Updated: 2026-12-24T02:55:56Z
   Vendor: kf-handel.net GmbH
   Product Type: 3mm Acrylglas BRONCE
   Availability: Available
@@ -2247,35 +2247,35 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 212,06 € EUR
 - [3mm Acrylglas-Wellplatten Graphit | Witterungsbeständig & UV-Schutz](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-graphit-wabe): 3mm Sinusprofil 76/18 ACRYLGLAS-Wellplatten in Graphit: Witterungsbeständig, langlebig, lichtdurchlässig. Perfekt für Terrassen. Jetzt günstig online kaufen!
-  Updated: 2026-12-17T03:41:54Z
+  Updated: 2026-12-31T22:59:04Z
   Vendor: kf-handel.net GmbH
   Product Type: 3mm Acrylglas GRAPHIT
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/64820.jpg?v=1771939897
   - [2000mm](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-graphit-wabe?variant=51832774230363)
     Availability: Available
-    Price: 60,17 € EUR
+    Price: 66,86 € EUR
   - [2500mm](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-graphit-wabe?variant=51832774263131)
     Availability: Available
-    Price: 75,21 € EUR
+    Price: 83,57 € EUR
   - [3000mm](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-graphit-wabe?variant=51832774295899)
     Availability: Available
-    Price: 90,26 € EUR
+    Price: 100,29 € EUR
   - [3500mm](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-graphit-wabe?variant=51832774328667)
     Availability: Available
-    Price: 105,30 € EUR
+    Price: 117,00 € EUR
   - [4000mm](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-graphit-wabe?variant=51832774361435)
     Availability: Available
-    Price: 120,35 € EUR
+    Price: 133,72 € EUR
   - [5000mm](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-graphit-wabe?variant=51832774394203)
     Availability: Available
-    Price: 150,44 € EUR
+    Price: 167,15 € EUR
   - [6000mm](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-graphit-wabe?variant=51832774426971)
     Availability: Available
-    Price: 180,52 € EUR
+    Price: 200,58 € EUR
   - [7000mm](https://stegplatten-guenstig.de/products/acrylglas-wellplatten-graphit-wabe?variant=51832774459739)
     Availability: Available
-    Price: 210,61 € EUR
+    Price: 234,01 € EUR
 - [3mm Acrylglas Wellplatten Weiß Sunstop – UV-Schutz & Witterungsfest](https://stegplatten-guenstig.de/products/3mm-acrylglas-wellplatten-sunstop): 3mm ACRYLGLAS-Wellplatten 76/18 SINUS - opal-weiß mit Sunstop-Beschichtung: robust, witterungsbeständig, UV-Schutz, ideal für Dächer. Jetzt online bestellen!
   Updated: 2026-12-17T03:41:55Z
   Vendor: kf-handel.net GmbH
@@ -2307,7 +2307,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 378,47 € EUR
 - [Polycarbonat Lichtplatte 0,8mm klar Sinus Wellplatte - UV-geschützt](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-sinuswelle-farblos-klar): Robuste, UV-beständige Polycarbonat Lichtplatte 0,8mm von Scobalit mit Sinuswelle: Ideal für Carports & Terrassen mit hoher Lichtdurchlässigkeit! Jetzt kaufen!
-  Updated: 2026-12-17T03:41:55Z
+  Updated: 2026-12-24T02:55:55Z
   Vendor: Scobalit
   Product Type: 0,8mm Polycarbonat
   Availability: Available
@@ -2337,7 +2337,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 91,65 € EUR
 - [Polycarbonat Lichtplatte TRAPEZ 76/18 glasklar – UV-Stabil & Flexibel](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-trapez-farblos-klar): Polycarbonat Lichtplatte 0,8mm TRAPEZ 76/18 in klar / farblos: Flexibel, UV-stabil, leicht zu montieren. Ideal für Überdachungen, Carports und mehr!
-  Updated: 2026-12-17T03:41:56Z
+  Updated: 2026-12-24T02:55:56Z
   Vendor: Scobalit
   Product Type: 0,8mm Polycarbonat
   Availability: Available
@@ -2367,7 +2367,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 91,65 € EUR
 - [Trapez - Polycarbonat Lichtplatten Bronze 0,8mm - Preiswert & Stilvoll](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-trapez-bronze): 0,8mm Polycarbonat Lichtplatte in Bronze - Trapezprofil: UV-Schutz & flexibles Design ideal für Carports, Terrassen & mehr. Jetzt bei stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:41:57Z
+  Updated: 2026-12-24T02:55:55Z
   Vendor: Scobalit
   Product Type: 0,8mm Polycarbonat
   Availability: Available
@@ -2397,7 +2397,7 @@ Kurzprofil & Sortiment
     Availability: Available
     Price: 99,30 € EUR
 - [Polycarbonat Lichtplatten 76/18 Sinuswelle - Jetzt günstig bestellen!](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatten-sinuswelle-klar): Polycarbonat Lichtplatten Sinus 76/18 farblos / glasklar: UV-stabil, 90% lichtdurchlässig, flexibel, ideal für Terrassendächer. Bei stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:41:57Z
+  Updated: 2026-12-24T02:55:56Z
   Vendor: Scobalit
   Product Type: 1,3mm Polycarbonat
   Availability: Available
@@ -2426,100 +2426,7 @@ Kurzprofil & Sortiment
   - [7000mm](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatten-sinuswelle-klar?variant=51832775934299)
     Availability: Available
     Price: 138,91 € EUR
-- [1,3 mm Polycarbonat Lichtplatte Trapez 76/18 Klar](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-trapez-76-18-farblos): Klare 1,3 mm Polycarbonat-Lichtplatte Trapez 76/18 von Scobalit mit ca. 90 % Lichtdurchlässigkeit und 1045 mm Breite. Für Dächer und Carports. Jetzt kaufen!
-  Updated: 2026-12-17T03:41:58Z
-  Vendor: Scobalit
-  Product Type: 1,3mm Polycarbonat
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/2802403_02_Polycarbonat_Profilplatte_08_Trapez_klar.jpg?v=1765366610
-  - [2000mm](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-trapez-76-18-farblos?variant=51832775999835)
-    Availability: Available
-    Price: 39,69 € EUR
-  - [2500mm](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-trapez-76-18-farblos?variant=51832776032603)
-    Availability: Available
-    Price: 49,61 € EUR
-  - [3000mm](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-trapez-76-18-farblos?variant=51832776065371)
-    Availability: Available
-    Price: 59,53 € EUR
-  - [3500mm](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-trapez-76-18-farblos?variant=51832776098139)
-    Availability: Available
-    Price: 69,46 € EUR
-  - [4000mm](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-trapez-76-18-farblos?variant=51832776130907)
-    Availability: Available
-    Price: 79,38 € EUR
-  - [5000mm](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-trapez-76-18-farblos?variant=51832776163675)
-    Availability: Available
-    Price: 99,22 € EUR
-  - [6000mm](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-trapez-76-18-farblos?variant=51832776196443)
-    Availability: Available
-    Price: 119,07 € EUR
-  - [7000mm](https://stegplatten-guenstig.de/products/polycarbonat-lichtplatte-trapez-76-18-farblos?variant=51832776229211)
-    Availability: Available
-    Price: 138,91 € EUR
-- [Polycarbonat-Wellplatten glasklar Wabenstruktur 2,8mm - Hagelsicher](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-klar-wabe): 2,8mm Polycarbonat-Lichtplatten KLAR WABE: robust, UV-beständig, lichtstreuend. Ideal für Terrassen, Carports & Gewächshäuser. Jetzt günstig online bestellen!
-  Updated: 2026-12-17T03:41:58Z
-  Vendor: Tetzner-Jentzsch
-  Product Type: 2,8mm Polycarbonat
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/62920.jpg?v=1771939553
-  - [2000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-klar-wabe?variant=51832776294747)
-    Availability: Available
-    Price: 52,23 € EUR
-  - [2500mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-klar-wabe?variant=51832776327515)
-    Availability: Available
-    Price: 65,29 € EUR
-  - [3000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-klar-wabe?variant=51832776360283)
-    Availability: Available
-    Price: 78,34 € EUR
-  - [3500mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-klar-wabe?variant=51832776393051)
-    Availability: Available
-    Price: 91,40 € EUR
-  - [4000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-klar-wabe?variant=51832776425819)
-    Availability: Available
-    Price: 104,46 € EUR
-  - [5000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-klar-wabe?variant=51832776458587)
-    Availability: Available
-    Price: 130,57 € EUR
-  - [6000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-klar-wabe?variant=51832776491355)
-    Availability: Available
-    Price: 156,69 € EUR
-  - [7000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-sinus-klar-wabe?variant=51832776524123)
-    Availability: Available
-    Price: 182,80 € EUR
-- [Klar Polycarbonat-Wellplatten 2,6mm - Wabenstruktur Sinuswelle AKTION](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-klar-wabe-aktion): Robuste 2,6mm Polycarbonat-Wellplatten mit Wabe in glasklar von Gutta: Witterungsbeständig, UV-beständig, ideal für Überdachungen. Jetzt günstig bestellen!
-  Updated: 2026-12-17T03:41:59Z
-  Vendor: Gutta Plastics
-  Product Type: 2,6mm Polycarbonat
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0971/2081/3403/files/2806303_02_Polycarbonat_Profilplatte_Wabe_klar_frei.jpg?v=1765366239
-  - [2000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-klar-wabe-aktion?variant=51832776589659)
-    Availability: Available
-    Price: 54,84 € EUR
-  - [2500mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-klar-wabe-aktion?variant=51832776622427)
-    Availability: Available
-    Price: 68,55 € EUR
-  - [3000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-klar-wabe-aktion?variant=51832776655195)
-    Availability: Available
-    Price: 82,26 € EUR
-  - [3500mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-klar-wabe-aktion?variant=51832776687963)
-    Availability: Available
-    Price: 95,97 € EUR
-  - [4000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-klar-wabe-aktion?variant=51832776720731)
-    Availability: Available
-    Price: 109,68 € EUR
-  - [4500mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-klar-wabe-aktion?variant=51832776753499)
-    Availability: Available
-    Price: 123,40 € EUR
-  - [5000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-klar-wabe-aktion?variant=51832776786267)
-    Availability: Available
-    Price: 137,10 € EUR
-  - [6000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-klar-wabe-aktion?variant=51832776819035)
-    Availability: Available
-    Price: 164,52 € EUR
-  - [7000mm](https://stegplatten-guenstig.de/products/polycarbonat-wellplatten-klar-wabe-aktion?variant=51832776851803)
-    Availability: Available
-    Price: 191,94 € EUR
-[List Continued](https://stegplatten-guenstig.de/a/llms-agent/llms.txt?shop=yfjpd0-0c.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDIzNDAxNDQ2NjM5NSwibGFzdF92YWx1ZSI6IjEwMjM0MDE0NDY2Mzk1In0%3D)
+[List Continued](https://stegplatten-guenstig.de/a/llms-agent/llms.txt?shop=yfjpd0-0c.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDIzNDAxNDM2ODA5MSwibGFzdF92YWx1ZSI6IjEwMjM0MDE0MzY4MDkxIn0%3D)
 
 ## Collections
 
@@ -2527,16 +2434,16 @@ Kurzprofil & Sortiment
   Updated: 2026-12-17T03:35:24Z
   Total Products: 0
 - [Stegplatten](https://stegplatten-guenstig.de/collections/stegplatten): Stegplatten günstig kaufen: Hochwertige Lösungen für Dächer, Wände & mehr. Passendes Zubehör in unseren günstigen Komplettsets - Doppelstegplatten bestellen
-  Updated: 2026-12-23T12:23:47Z
+  Updated: 2026-12-31T22:59:05Z
   Total Products: 93
 - [Stegplatten Polycarbonat (Makrolon®)](https://stegplatten-guenstig.de/collections/polycarbonat-stegplatten): Kaufe Polycarbonat Doppelstegplatten: robust, lichtdurchlässig, langlebig. Stegplatten für Terrassen & Wintergärten. Top Qualität bei stegplatten-guenstig.de.
-  Updated: 2026-12-17T03:35:24Z
+  Updated: 2026-12-31T22:59:05Z
   Total Products: 26
 - [Stegplatten Polycarbonat (Makrolon®) Klar](https://stegplatten-guenstig.de/collections/stegplatten-polycarbonat-klar): Kaufe hochwertige, klare Polycarbonat Stegplatten online. Ideal für helle Projekte. Doppelstegplatten günstig bei stegplatten-guenstig.de bestellen!
-  Updated: 2026-12-17T03:35:24Z
+  Updated: 2026-12-31T22:59:04Z
   Total Products: 8
 - [Stegplatten Polycarbonat (Makrolon®) opal-weiß](https://stegplatten-guenstig.de/collections/stegplatten-polycarbonat-opal-weiss): 16mm oder 25mm Polycarbonat Stegplatten opal-weiß: Blendfreie Lichtstreuung, robust, UV-beständig. Perfekt für Terrassen, Carports & mehr - günstig bestellen
-  Updated: 2026-12-17T03:35:24Z
+  Updated: 2026-12-31T22:59:05Z
   Total Products: 10
 - [Stegplatten Polycarbonat (Makrolon®) graphit/bronce](https://stegplatten-guenstig.de/collections/stegplatten-polycarbonat-graphit-bronce): Stegplatten für modernen Hitzeschutz: graphit/bronce 16mm Polycarbonat. Vielseitig einsetzbar, UV-beständig. Jetzt günstig online bei stegplatten-guenstig.de!
   Updated: 2026-12-17T03:35:25Z
@@ -2545,7 +2452,7 @@ Kurzprofil & Sortiment
   Updated: 2026-12-17T03:35:25Z
   Total Products: 3
 - [Stegplatten Acrylglas/Plexiglas® Klar](https://stegplatten-guenstig.de/collections/stegplatten-acrylglas-klar): Kristallklare 16mm Acrylglas - Stegplatten für brillante Transparenz. Ideal für Wintergärten & mehr. Jetzt günstig kaufen bei stegplatten-guenstig.de.
-  Updated: 2026-12-17T03:35:25Z
+  Updated: 2026-12-31T22:59:04Z
   Total Products: 4
 - [Stegplatten Acrylglas/Plexiglas® opal-weiß](https://stegplatten-guenstig.de/collections/stegplatten-acrylglas-opal-weiss): Stegplatten 16 mm aus Acrylglas opal-weiß: Blendfreier Lichtschutz, UV-beständig & langlebig. Perfekt für Terrassen & Wintergärten. Jetzt günstig kaufen!
   Updated: 2026-12-17T03:35:25Z
@@ -2554,7 +2461,7 @@ Kurzprofil & Sortiment
   Updated: 2026-12-17T03:35:25Z
   Total Products: 1
 - [Stegplatten Acrylglas/Plexiglas®](https://stegplatten-guenstig.de/collections/stegplatten-acrylglas): Kaufe hochwertige 16mm Acrylglas-Stegplatten für elegante Überdachungen und mehr. Entdecke beste Qualität zum günstigen Preis bei stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:35:25Z
+  Updated: 2026-12-31T22:59:04Z
   Total Products: 8
 - [Stegplatten Profilsysteme & Zubehör](https://stegplatten-guenstig.de/collections/stegplatten-profilsysteme-zubehor): Hochwertige Stegplatten-Profilsysteme & Zubehör für langlebige Montagen. Bestelle jetzt bei stegplatten-guenstig.de! Alles komplett aus einer Hand!
   Updated: 2026-12-23T12:23:47Z
@@ -2572,16 +2479,16 @@ Kurzprofil & Sortiment
   Updated: 2026-12-23T12:23:47Z
   Total Products: 21
 - [Wellplatten / Lichtplatten](https://stegplatten-guenstig.de/collections/wellplatten-lichtplatten): Kunststoff-Wellplatten für Lichtdurchlässigkeit und Strapazierfähigkeit. Ideale Wahl für Carports und mehr, günstig bei stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:35:26Z
+  Updated: 2026-12-31T22:59:05Z
   Total Products: 40
 - [PVC Wellplatten / Lichtplatten](https://stegplatten-guenstig.de/collections/pvc-wellplatten-lichtplatten): PVC Wellplatten: ideal für Dächer & Verkleidungen. UV-beständig, leicht, witterungsfest, günstig bei stegplatten-guenstig.de. Jetzt bestellen!
   Updated: 2026-12-17T03:35:26Z
   Total Products: 10
 - [Polycarbonat (Makrolon®) Wellplatten / Lichtplatten](https://stegplatten-guenstig.de/collections/polycarbonat-wellplatten): Robuste, lichtdurchlässige Polycarbonat-Wellplatten für Carports & Terrassen. Jetzt bei stegplatten-guenstig.de bestellen – hohe Qualität, fairer Preis!
-  Updated: 2026-12-17T03:35:27Z
+  Updated: 2026-12-26T12:17:46Z
   Total Products: 20
 - [Acrylglas/Plexiglas® Wellplatten / Lichtplatten](https://stegplatten-guenstig.de/collections/acrylglas-wellplatten-lichtplatten): Kaufe günstige Acrylglas Wellplatten mit hoher Lichtdurchlässigkeit und Stabilität für Terrassen, Carports oder Wintergärten bei stegplatten-guenstig.de!
-  Updated: 2026-12-17T03:35:27Z
+  Updated: 2026-12-31T22:59:05Z
   Total Products: 7
 - [Komplettsets Wellplatten](https://stegplatten-guenstig.de/collections/komplettsets-wellplatten): Wellplatten Komplettsets günstig kaufen! Acrylglas und Polycarbonat inklusive Befestigungsmaterial und Zubehör für Terrassen, Carports und Überdachungen.
   Updated: 2026-12-17T03:35:27Z
@@ -2596,7 +2503,7 @@ Kurzprofil & Sortiment
   Updated: 2026-12-17T03:35:27Z
   Total Products: 2
 - [Polycarbonat (Makrolon®) Wellplatten 2,5 - 3,0 mm](https://stegplatten-guenstig.de/collections/polycarbonat-lichtplatten): Robuste, lichtdurchlässige Polycarbonat Wellplatten und Lichtplatten  für Carports & Terrassen. Hohe Schlagfestigkeit & UV-Schutz. Jetzt günstig bestellen!
-  Updated: 2026-12-17T03:35:27Z
+  Updated: 2026-12-26T12:17:46Z
   Total Products: 8
 - [Polycarbonat (Makrolon®) Wellplatten 0,8 - 1,5 mm](https://stegplatten-guenstig.de/collections/polycarbonat-lichtplatten-0-8-1-5-mm): Polycarbonat-Wellplatten: Leicht Lichtplatten, robust, UV-beständig. Ideal für Überdachungen & Wände. Jetzt günstig bei stegplatten-guenstig.de bestellen!
   Updated: 2026-12-17T03:35:28Z
@@ -2611,7 +2518,7 @@ Kurzprofil & Sortiment
   Updated: 2026-12-17T03:35:28Z
   Total Products: 1
 - [Acrylglas/Plexiglas® Wellplatten graphit/bronce](https://stegplatten-guenstig.de/collections/acrylglas-wellplatten-graphit-bronce): Acrylglas 3mm Wellplatten in Graphit/Bronce für Carport/Terrasse: UV-beständig, lichtdurchlässig, elegant. Jetzt bei stegplatten-guenstig.de bestellen!
-  Updated: 2026-12-17T03:35:28Z
+  Updated: 2026-12-31T22:59:05Z
   Total Products: 2
 - [Holz Baustoffe / WPC](https://stegplatten-guenstig.de/collections/holz-baustoffe-wpc): Nachhaltige Holz- und WPC-Lösungen für Terrassen, Zäune, Sichtschutz und mehr bei stegplatten-guenstig.de – langlebig, pflegeleicht & stilvoll.
   Updated: 2026-12-17T03:35:28Z
@@ -2680,7 +2587,7 @@ Kurzprofil & Sortiment
   Updated: 2026-12-17T03:35:31Z
   Total Products: 10
 - [Zubehör - Stegplatten / Wellplatten](https://stegplatten-guenstig.de/collections/zubehor): Zubehör für Stegplatten und Lichtplatten: Hochwertiges Zubehör für einfache Montage und Lebensdauer. Jetzt online bestellen bei stegplatten-guenstig.de!
-  Updated: 2026-12-23T12:23:47Z
+  Updated: 2026-12-31T22:59:06Z
   Total Products: 74
 - [Zubehör für Wellplatten](https://stegplatten-guenstig.de/collections/zubehor-wellplatten-lichtplatten): Hochwertiges Zubehör für Wellplatten: Befestigung, Dichtung & mehr. Sicher, langlebig, preiswert. Jetzt bei stegplatten-guenstig.de bestellen!
   Updated: 2026-12-17T03:35:32Z
@@ -2689,7 +2596,7 @@ Kurzprofil & Sortiment
   Updated: 2026-12-23T12:23:47Z
   Total Products: 27
 - [Zubehör Aluminium - Profilsysteme](https://stegplatten-guenstig.de/collections/zubehor-aluminium-profilsysteme): Aluminium-Zubehör für Stegplatten und Glas Profilsysteme: Hochwertig, langlebig und vielfältig einsetzbar für kreative Projekte - günstig und schnell geliefert!
-  Updated: 2026-12-23T12:23:47Z
+  Updated: 2026-12-31T22:59:06Z
   Total Products: 33
 - [Wellplatten Befestigungssets](https://stegplatten-guenstig.de/collections/wellplatten-befestigungssets): Hochwertige Wellplatten Befestigungssets für Terrassen, Carports & mehr. Langlebigkeit garantiert! Jetzt bei stegplatten-guenstig.de online bestellen!
   Updated: 2026-12-17T03:35:32Z
@@ -2713,7 +2620,7 @@ Kurzprofil & Sortiment
   Updated: 2026-12-17T12:37:33Z
   Total Products: 20
 - [Zubehör für 8 / 10 mm Material / Glas](https://stegplatten-guenstig.de/collections/zubehor-fur-8-10-mm-material-glas): Zubehör für 8/10 mm Glasprofile. Hochwertige Bauteile für sichere Montage & Abdichtung. Jetzt günstig bei stegplatten-guenstig.de bestellen!
-  Updated: 2026-12-23T12:23:47Z
+  Updated: 2026-12-31T22:59:06Z
   Total Products: 15
 - [Zubehör für 16mm Stegplatten](https://stegplatten-guenstig.de/collections/zubehor-fur-16mm-stegplatten): Hochwertiges Zubehör für 16mm Stegplatten: langlebig, perfekt abgestimmt, einfach zu installieren. Jetzt bei stegplatten-guenstig.de bestellen!
   Updated: 2026-12-17T03:35:33Z
@@ -2725,13 +2632,13 @@ Kurzprofil & Sortiment
   Updated: 2026-12-18T12:40:45Z
   Total Products: 28
 - [Unsere Bestseller](https://stegplatten-guenstig.de/collections/bestseller): Entdecke Bestseller Doppelstegplatten - langlebig, vielseitig und UV-beständig. Perfekt für dein Projekt. Jetzt auf stegplatten-guenstig.de bestellen!
-  Updated: 2026-12-17T03:35:34Z
+  Updated: 2026-12-31T22:59:05Z
   Total Products: 9
 - [Profile Glas 60mm breite](https://stegplatten-guenstig.de/collections/profile-glas-60mm): Glasprofile 60 mm breit günstig kaufen! Aluminium-Mittelprofile und Randprofile für 8 mm und 10 mm Glas. Ideal für Terrassenüberdachungen und Vordächer.
-  Updated: 2026-12-20T12:25:01Z
+  Updated: 2026-12-31T22:59:06Z
   Total Products: 9
 - [Profile Glas 80mm breite](https://stegplatten-guenstig.de/collections/profile-glas-80mm-breite): Glasprofile 80 mm breit günstig kaufen: Aluminium-Mittelprofile und Randprofile für 8 mm und 10 mm Glas. Jetzt online bei stegplatten-guenstig.de bestellen!
-  Updated: 2026-12-23T12:23:47Z
+  Updated: 2026-12-31T22:59:06Z
   Total Products: 6
 - [Stegplatten Komplettset Acryl klar](https://stegplatten-guenstig.de/collections/stegplatten-komplettset-acryl-klar): Stegplatten Komplettset Acrylglas klar günstig kaufen! 16 mm Acryl-Stegplatten inklusive Aluminiumprofile und Zubehör für lichtdurchlässige Terrassendächer.
   Updated: 2026-12-17T03:35:34Z
@@ -3478,6 +3385,47 @@ Kurzprofil & Sortiment
   - [SOLLUX Lichtplatte: Wie die Sinuswelle 7618 Ihr Bauprojekt erhellt](https://stegplatten-guenstig.de/blogs/news/sollux-lichtplatte-wie-die-sinuswelle-7618-ihr-bauprojekt-erhellt): SOLLUX Lichtplatte: Wie die Sinuswelle 7618 Ihr Bauprojekt erhellt
     Updated: 2026-12-23T12:00:41Z
     Author: kf-handel.net GmbH
+  - [So montieren Sie Stegplatten richtig: Schritt für Schritt](https://stegplatten-guenstig.de/blogs/news/stegplatten-montage-so-montieren-sie-stegplatten-richtig): So montieren Sie Stegplatten richtig: Schritt für Schritt
+    Updated: 2026-12-27T08:59:04Z
+    Author: Editorial Team
+    Tags: stegplatten montage, stegplatten montage anleitung, stegplatten richtig befestigen, stegplatten zuschneiden
+  - [Polycarbonat 6 mm: Welche Platte passt zu Ihrem Projekt?](https://stegplatten-guenstig.de/blogs/news/polycarbonat-6-mm-platte-projekt): Polycarbonat 6 mm: Welche Platte passt zu Ihrem Projekt?
+    Updated: 2026-12-27T09:00:04Z
+    Author: Editorial Team
+    Tags: polycarbonat 6 mm, polycarbonat massivplatten 6 mm, polycarbonat stegplatten 6 mm, polycarbonatplatten 6 mm montage, polycarbonatplatten 6 mm zuschnitt
+  - [16mm Stegplatten Komplettset Polycarbonat X-Struktur opal-weiss mit Alu-Gummi-Profil: Ihre langlebige Lösung für moderne Bauprojekte](https://stegplatten-guenstig.de/blogs/news/16mm-stegplatten-komplettset-polycarbonat-x-struktur-opal-weiss-mit-alu-gummi-profil-ihre-langlebige-losung-fur-moderne-bauprojekte): 16mm Stegplatten Komplettset Polycarbonat X-Struktur opal-weiss mit Alu-Gummi-Profil: Ihre langlebige Lösung für moderne Bauprojekte
+    Updated: 2026-12-25T12:01:04Z
+    Author: kf-handel.net GmbH
+  - [Welche Alternativen gibt es für Lichtplatten?](https://stegplatten-guenstig.de/blogs/news/lichtplatten-alternative-acrylshop24): Welche Alternativen gibt es für Lichtplatten?
+    Updated: 2026-12-27T09:01:14Z
+    Author: Editorial Team
+    Tags: acrylshop24 alternative für hochwertige lichtplatten, lichtplatten alternative, lichtplatten auf maß, lichtplatten für terrassenüberdachung, lichtplatten online kaufen, wellplatten aus acryl oder polycarbonat
+  - [So planen Sie Stegplatten-Stärke und Montage richtig](https://stegplatten-guenstig.de/blogs/news/stegplatten-preise-staerke-montage-richtig-planen): So planen Sie Stegplatten-Stärke und Montage richtig
+    Updated: 2026-12-27T09:02:19Z
+    Author: Editorial Team
+    Tags: stegplatten montage, stegplatten preise, stegplatten stärke, stegplatten zubehör
+  - [So wählen Sie Acrylglas nach Maß für Ihr Projekt](https://stegplatten-guenstig.de/blogs/news/so-waehlen-sie-acrylglas-nach-mass): So wählen Sie Acrylglas nach Maß für Ihr Projekt
+    Updated: 2026-12-28T10:54:41Z
+    Author: Editorial Team
+    Tags: acrylglas nach maß, acrylglas oder polycarbonat, acrylglas stärke, acrylglas zuschnitt, acrylglasplatten nach maß
+  - [SOLLUX Lichtplatte Trapez 7018 rauchfarben: Essential Insights für Ihren Bauprojekt-Erfolg](https://stegplatten-guenstig.de/blogs/news/sollux-lichtplatte-trapez-7018-rauchfarben-essential-insights-fur-ihren-bauprojekt-erfolg): SOLLUX Lichtplatte Trapez 7018 rauchfarben: Essential Insights für Ihren Bauprojekt-Erfolg
+    Updated: 2026-12-28T12:01:17Z
+    Author: kf-handel.net GmbH
+  - [So schneiden Sie Acrylglas nach Maß richtig zu](https://stegplatten-guenstig.de/blogs/news/acrylglas-zuschnitt-richtig-planen-und-schneiden): So schneiden Sie Acrylglas nach Maß richtig zu
+    Updated: 2026-12-29T07:14:18Z
+    Author: Editorial Team
+    Tags: acrylglas schneiden, acrylglas stärke, acrylglas zuschnitt
+  - [Stegplatten-Versand als Alternative: Vergleich der](https://stegplatten-guenstig.de/blogs/news/7-gruende-stegplatten-versand-alternative-terrassenueberdachung): Stegplatten-Versand als Alternative: Vergleich der
+    Updated: 2026-12-30T02:01:51Z
+    Author: kf-handel.net GmbH
+    Tags: polycarbonat oder acrylglas terrassendach, stegplatten komplettset terrassendach, stegplatten nach maß kaufen, stegplatten oder wellplatten, stegplatten versand, stegplattenversand alternative für terrassenüberdachung
+  - [Transparente Schönheit: Alles über das 16 mm Stegplatten Komplettset aus Marlon® Premium Polycarbonat mit Alu-Alu-Profil](https://stegplatten-guenstig.de/blogs/news/transparente-schonheit-alles-uber-das-16-mm-stegplatten-komplettset-aus-marlon®-premium-polycarbonat-mit-alu-alu-profil): Transparente Schönheit: Alles über das 16 mm Stegplatten Komplettset aus Marlon® Premium Polycarbonat mit Alu-Alu-Profil
+    Updated: 2026-12-30T12:01:02Z
+    Author: kf-handel.net GmbH
+  - [So bauen Sie Stegplatten selbst richtig ein](https://stegplatten-guenstig.de/blogs/news/stegplatten-montage-so-bauen-sie-stegplatten-selbst-richtig-ein): So bauen Sie Stegplatten selbst richtig ein
+    Updated: 2026-12-31T02:35:22Z
+    Author: kf-handel.net GmbH
+    Tags: stegplatten acrylglas, stegplatten komplettset, stegplatten montage, stegplatten polycarbonat
 - [Produktvorstellungen - Stegplatten - Wellplatten - Alu-Profilsysteme](https://stegplatten-guenstig.de/blogs/produktvorstellungen-stegplatten-wellplatten-alu-profilsysteme): Stegplatten, Wellplatten, Alu-Profilsysteme & Glas-Profile im Überblick – Produktvorstellungen, Tipps und Vergleiche für Ihr Projekt - Online bestellen
   - [16mm Stegplatte aus Polycarbonat (klar) mit X-Struktur – Die perfekte Lösung für langlebige Überdachungen](https://stegplatten-guenstig.de/blogs/produktvorstellungen-stegplatten-wellplatten-alu-profilsysteme/16mm-stegplatte-aus-polycarbonat-klar-mit-x-struktur-die-perfekte-losung-fur-langlebige-uberdachungen)
     Updated: 2026-03-20T07:54:25Z
