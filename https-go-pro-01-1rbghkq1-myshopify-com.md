@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-04-20T04:18:55Z
 - Contact Email: gfeed.app@gmail.com
-- Updated At: 2026-12-25T00:29:26.055Z
+- Updated At: 2027-01-01T00:35:18.280Z
 
 ## Products
 
@@ -142,7 +142,7 @@
 
 - [News](https://go-pro-01-1rbghkq1.myshopify.com/blogs/news)
   - [Test](https://go-pro-01-1rbghkq1.myshopify.com/blogs/news/test)
-    Updated: 2026-11-02T03:02:06Z
+    Updated: 2026-12-26T13:14:33Z
     Author: Tay Nguyen
 
 ## Store Pages
@@ -157,7 +157,7 @@
 ## Policies
 
 - [Privacy Policy](https://go-pro-01-1rbghkq1.myshopify.com/policies/privacy-policy)
-  Updated: 2026-12-15T19:58:43Z
+  Updated: 2026-12-30T12:16:05Z
 
 ## Optional
 
