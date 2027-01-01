@@ -6,12 +6,12 @@
 - Timezone: America/Phoenix
 - Created At: 2020-08-27T05:02:46Z
 - Contact Email: support@buccisimo.com
-- Updated At: 2026-12-24T00:43:04.341Z
+- Updated At: 2027-01-01T00:45:01.707Z
 
 ## Products
 
 - [5MM TENNIS BRACELET - WHITE GOLD](https://buccisimo.com/products/5mm-tennis-bracelet-white-gold): Wrap your wrist in the luxe look of this impressive lab-created diamond tennis bracelet. Crafted in 18k white gold plating, this anytime dazzler will catch light from all angles. You will be catching looks all-day long. This bracelet features a row of shimmering 5mm prong-set lab-created diamonds. Buffed to a bright luster, this style secures with a box clasp.Gold Plating: 18K Stones: Lab-Created
-  Updated: 2026-12-23T23:19:14Z
+  Updated: 2026-12-31T21:11:37Z
   Vendor: Buccisimo
   Product Type: Bracelet
   Availability: Available
@@ -112,7 +112,7 @@
     Availability: Available
     Price: $229.00 USD
 - [14MM DIAMOND PRONG LINK CHAIN - WHITE GOLD](https://buccisimo.com/products/14mm-diamond-prong-link-chain): Wrap your neck in the luxe look of this impressive Diamond Prong Link chain. Crafted in 18k white gold and 316L Stainless Steel, this dazzler will catch light from all angles. Buffed to a bright luster, this style will set you apart.Gold: 18K GP
-  Updated: 2026-12-17T09:24:20Z
+  Updated: 2026-12-24T22:16:51Z
   Vendor: Buccisimo
   Product Type: Chain
   Availability: Available
