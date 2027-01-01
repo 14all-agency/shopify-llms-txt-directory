@@ -9,12 +9,12 @@
 - Created At: 2025-12-15T18:58:27Z
 - Contact Email: online@tamos.ro
 - Contact Phone: +40745171717
-- Updated At: 2026-12-24T01:19:03.843Z
+- Updated At: 2027-01-01T01:08:10.402Z
 
 ## Products
 
 - [Saltea LUX Ortopedica 140x200 | Tamos](https://www.tamos.ro/products/saltea-lux-ortopedica-140x200): Saltea 140x200 LUX Ortopedică, disponibilă în grosimi de 21 și 23 cm. Confort mediu-ferm, suport echilibrat și livrare gratuită.
-  Updated: 2026-12-23T13:38:16Z
+  Updated: 2026-12-30T13:36:51Z
   Vendor: Tamos
   Product Type: Saltele Ortopedice
   Availability: Available
@@ -28,7 +28,7 @@
     Image: https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-LUX-Ortopedica-grosime-24-cm-op.jpg?v=1796908800
     Price: 887,00 lei RON
 - [Saltea LUX Ortopedica 160x200 | Tamos](https://www.tamos.ro/products/saltea-lux-ortopedica-160x200): Saltea 160x200 LUX Ortopedică, disponibilă în grosimi de 21 și 23 cm. Confort mediu-ferm, suport echilibrat și livrare gratuită.
-  Updated: 2026-12-22T11:57:29Z
+  Updated: 2026-12-29T17:28:06Z
   Vendor: Tamos
   Product Type: Saltele
   Availability: Available
@@ -42,7 +42,7 @@
     Image: https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-LUX-Ortopedica-grosime-24-cm-op.jpg?v=1796908800
     Price: 968,00 lei RON
 - [Saltea SuperLux Ortopedica 40x200 | Tamos](https://www.tamos.ro/products/saltea-superlux-ortopedica-140x200): Saltea 140x200 SuperLUX Ortopedica, disponibilă în grosimi de 25 si 30 cm. Fermitate medie, suport echilibrat și livrare gratuită.
-  Updated: 2026-12-22T11:57:29Z
+  Updated: 2026-12-29T15:26:08Z
   Vendor: Tamos
   Product Type: Saltele
   Availability: Available
@@ -56,7 +56,7 @@
     Image: https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-grosime-24-cm-op.jpg?v=1796976940
     Price: 1.288,00 lei RON
 - [Saltea SuperLux Ortopedica 160x200 | Tamos](https://www.tamos.ro/products/saltea-superlux-ortopedica-160x200): Saltea 160x200 SuperLUX Ortopedica, disponibilă în grosimi de 25 si 30 cm. Fermitate medie, suport echilibrat și livrare gratuită.
-  Updated: 2026-12-23T13:51:59Z
+  Updated: 2026-12-29T10:37:05Z
   Vendor: Tamos
   Product Type: Saltele
   Availability: Available
@@ -175,7 +175,7 @@
   Image: https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Dulap-superior-usi-culisante-Linea-150cm-wenge.jpg?v=1793264191
   Price: 590,00 lei RON
 - [Pat matrimonial cu sertar frontal AMBRO | Tamos](https://www.tamos.ro/products/pat-cu-sertar-frontal-ambro): Pat AMBRO cu sertar frontal disponibil în dimensiuni 140x200 și 160x200. Spațiu suplimentar pentru depozitare, suport de saltea inclus, transport gratuit și garanție 24 luni.
-  Updated: 2026-12-23T22:53:36Z
+  Updated: 2026-12-31T07:14:15Z
   Vendor: Tamos
   Product Type: PATURI
   Availability: Available
@@ -414,7 +414,7 @@
   Image: https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Scaun-birou-TUNY-3-Stofa-opt.jpg?v=1793264541
   Price: 442,00 lei RON
 - [Saltea LUX Ortopedica 120x200 | Tamos](https://www.tamos.ro/products/saltea-lux-ortopedica-120x200): Saltea 120x200 LUX Ortopedică, disponibilă în grosimi de 21 și 23 cm. Confort mediu-ferm, suport echilibrat și livrare gratuită.
-  Updated: 2026-12-22T11:57:29Z
+  Updated: 2026-12-31T21:16:57Z
   Vendor: Tamos
   Product Type: Saltele
   Availability: Available
@@ -470,7 +470,7 @@
     Image: https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Saltea-SuperLUX-Ortopedica-grosime-24-cm-op.jpg?v=1796976940
     Price: 1.208,00 lei RON
 - [Saltea SuperLux Ortopedica 180x200 | Tamos](https://www.tamos.ro/products/saltea-superlux-ortopedica-180x200): Saltea 180x200 SuperLUX Ortopedica, disponibilă în grosimi de 25 si 30 cm. Fermitate medie, suport echilibrat și livrare gratuită.
-  Updated: 2026-12-22T11:57:29Z
+  Updated: 2026-12-27T18:14:54Z
   Vendor: Tamos
   Product Type: Saltele
   Availability: Available
@@ -708,7 +708,7 @@
   Image: https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Etajera-suspendata-ARONA-Asi-Oak.jpg?v=1793264900
   Price: 169,00 lei RON
 - [Dulap haine AMBRO 40, A52, H180, 1U, Sonoma, Alb | Tamos](https://www.tamos.ro/products/dulap-haine-ambro-40-a52-h180-1u-sonoma-alb): Preturi avantajoase direct din Fabrica pe Tamos.ro. Beneficiezi de Livrare Gratuita si Garantie Producator 24 de luni! Descopera Dulap haine AMBRO 40, A52, H180, 1U, Sonoma, Alb
-  Updated: 2026-12-22T11:58:11Z
+  Updated: 2026-12-25T13:27:06Z
   Vendor: Tamos
   Product Type: DULAPURI
   Availability: Available
@@ -791,7 +791,7 @@
     Image: https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Noptiera-LINEA-45-2S-Antracit-Alb-op.jpg?v=1793265127
     Price: 326,00 lei RON
 - [Dulap cu sertare LINEA 90, 2 Usi, 2 Sertare | Tamos](https://www.tamos.ro/products/dulap-cu-sertare-linea-90-2-usi-2-sertare): Preturi avantajoase direct din Fabrica pe Tamos.ro. Beneficiezi de Livrare Gratuita si Garantie Producator 24 de luni! Descopera Dulap cu sertare LINEA 90, 2 Usi, 2 Sertare
-  Updated: 2026-12-23T03:18:52Z
+  Updated: 2026-12-28T22:03:34Z
   Vendor: Tamos
   Product Type: DULAPURI
   Availability: Available
@@ -1146,7 +1146,7 @@
     Image: https://cdn.shopify.com/s/files/1/0972/7049/7623/files/Dormitor-colt-AMBRO-12-cu-birou-Stejar-Pesto1_duqv-if.jpg?v=1793265400
     Price: 4.022,00 lei RON
 - [Mobila bucatarie STYLE A225, Alb Lucios | Tamos](https://www.tamos.ro/products/mobila-bucatarie-style-a225-alb-lucios): Preturi avantajoase direct din Fabrica pe Tamos.ro. Beneficiezi de Livrare Gratuita si Garantie Producator 24 de luni! Descopera Mobila bucatarie STYLE A225, Alb Lucios
-  Updated: 2026-12-22T11:58:13Z
+  Updated: 2026-12-30T11:54:03Z
   Vendor: Tamos
   Product Type: BUCATARIE
   Availability: Available
@@ -1795,19 +1795,19 @@
   Updated: 2026-12-08T12:41:21Z
   Total Products: 8
 - [Dormitoare](https://www.tamos.ro/collections/dormitoare): Dormitoare – gamă completă de mobilă pentru dormitor
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 48
 - [PATURI](https://www.tamos.ro/collections/paturi): Descoperă gama completă de paturi pentru dormitor: tapitate, matrimoniale, pentru copii, de o persoană, cu sertar sau cu somieră rabatabilă. Alege modelul potrivit spațiului tău.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 105
 - [Scaune ergonomice birou](https://www.tamos.ro/collections/scaune-ergonomice-birou): Alege un scaun ergonomic de la Tamos! Scaune de birou special proiectate pentru ore de lucru indelungate. Comanda online si ai livrare gratuita oriunde in tara.
   Updated: 2026-11-27T05:47:37Z
   Total Products: 0
 - [Mobilier hol](https://www.tamos.ro/collections/mobilier-hol): Cuierele pentru hol de la Tamos sunt un accesoriu elegant pentru orice casa. Comanda acum si beneficiaza de preturi accesibile si garantie 24 de luni.
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-24T12:26:50Z
   Total Products: 8
 - [BIROU](https://www.tamos.ro/collections/birou): Amenajeaza-ti biroul cu mobila pentru birou de la tamos.ro. Modele multiple. Preturi accesibile. Garantie 2 ani. Livrare gratuita! Cumpara acum!
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 29
 - [Comode](https://www.tamos.ro/collections/comode): Descoperă gama de comode Tamos: comode TV, cu sertare, pentru living, dormitor sau hol. Modele moderne, soluții eficiente de depozitare, fabricate în România.
   Updated: 2026-12-23T12:27:35Z
@@ -1816,19 +1816,19 @@
   Updated: 2026-11-27T05:47:37Z
   Total Products: 0
 - [BUCATARIE](https://www.tamos.ro/collections/bucatarie): Mobila de bucatarie de la Tamos este de cea mai buna calitate. Modele de bucatarii moderne la preturi extraordinare. Comanda acum ai livrare gratuita la nivel national!
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 47
 - [Birouri cu depozitare](https://www.tamos.ro/collections/birouri-cu-depozitare): Cumpara Birouri cu depozitare si bucura-te de mai mult spatiu si comoditate in timpul muncii sau studiilor la calculator. Livrare gratuita! Garantie 2 ani!
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 7
 - [Coltare bucatarie](https://www.tamos.ro/collections/coltare-bucatarie): Tamos ofera o gama variata de coltare de bucatarie tapitate cu un design modern sau clasic. Materiale rezistente in timp. Oferim livrare la nivel national!
   Updated: 2026-12-11T15:24:47Z
   Total Products: 2
 - [Bucatarii complete](https://www.tamos.ro/collections/bucatarii-complete): Alege o bucătărie completă gata configurată și personalizeaz-o ușor. Seturi moderne, livrare rapidă și configurator intuitiv pentru dimensiuni, culori și accesorii.
-  Updated: 2026-12-16T13:02:06Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 15
 - [Dormitoare complete](https://www.tamos.ro/collections/dormitoare-complete): Descoperă dormitoare complete în 5–6 piese: pat, dulap, noptiere și comodă, disponibile cu sau fără saltea inclusă. Alege un set dormitor complet și scapă de combinații complicate.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 17
 - [Scaune directoriale](https://www.tamos.ro/collections/scaune-directoriale): Scaune directoriale de calitate garantata! Cumpara de la Tamos scaune tapitate cu imitatie piele sau piele. Design modern si elegant. Livrare la nivel national!
   Updated: 2026-11-27T05:47:37Z
@@ -1843,58 +1843,58 @@
   Updated: 2026-12-21T12:34:29Z
   Total Products: 3
 - [Dulapuri bucatarie](https://www.tamos.ro/collections/dulapuri-bucatarie): Descopera gama noastra variata de dulapuri de bucatarie de la Tamos. Calitate garantata, design functional si preturi accesibile!
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-25T12:17:34Z
   Total Products: 24
 - [Mese bucatarie](https://www.tamos.ro/collections/mese-bucatarie): Cumpara o masa de bucatarie moderna la pret accesibil, cu livrare gratuita. Modele din lemn, sticla, metal. Dimensiuni diferite. Calitate garantata!
   Updated: 2026-12-15T13:07:29Z
   Total Products: 4
 - [DULAPURI](https://www.tamos.ro/collections/dulapuri): Descoperă gama completă de dulapuri Tamos: dulapuri pentru dormitor, modele pentru haine și depozitare. Livrare gratuită direct de la producător.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 60
 - [Fotolii](https://www.tamos.ro/collections/fotolii): Cauti un fotoliu nou? Descopera gama de fotolii extensbile si fixe de la Tamos. Alege fotoliul potrivit pentru confortul tau. Livrare rapida si gratuita.
   Updated: 2026-12-11T15:31:42Z
   Total Products: 4
 - [Mobila TINERET](https://www.tamos.ro/collections/mobila-tineret): Mobila de tineret fabrica de Tamos. Descopera o colectie completa de camere pentru copii si adolescenti.
-  Updated: 2026-12-21T12:34:29Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 36
 - [Saltele](https://www.tamos.ro/collections/saltele): Salteaua pentru pat trebuie sa ofere maxim confort in timpul somnului. Cumpara saltea ortopedica sau superortopedica pentru nopti linistite.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 25
 - [Dulapuri usi glisante](https://www.tamos.ro/collections/dulapuri-usi-glisante): Alege dulapuri cu uși glisante ideale pentru spații compacte. Modele moderne, cu oglindă sau finisaje premium, livrare direct din fabrică. Descoperă gama Tamos.
   Updated: 2026-12-18T12:41:22Z
   Total Products: 5
 - [Paturi tapitate](https://www.tamos.ro/collections/paturi-tapitate): Descoperă paturi tapitate moderne, cu tăblie tapitata și finisaje premium. Modele pentru copii , pentru o persoana sau matrimoniale, direct din fabrică.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 23
 - [Biblioteci living](https://www.tamos.ro/collections/biblioteci-living): Descopera selectia noastra de biblioteci pentru living, ideale pentru a-ti organiza cartile si a-ti infrumuseta casa. Calitate superioara, la Tamos!
   Updated: 2026-11-28T14:25:17Z
   Total Products: 3
 - [Paturi copii](https://www.tamos.ro/collections/paturi-copii): Descoperă paturi pentru copii sigure și confortabile, în dimensiuni adaptate celor mici. Modele de colt, cu depozitare, ideale pentru camera copilului.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 23
 - [Corpuri inferioare bucatarie](https://www.tamos.ro/collections/corpuri-inferioare-bucatarie): Corpurile inferioare de bucatarie disponibile pe tamos.ro reprezinta baza pentru toate bucatariile. Varietate de produse de calitate. Comanda acum online!
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-25T12:17:34Z
   Total Products: 15
 - [Corpuri suspendate bucatarie](https://www.tamos.ro/collections/corpuri-suspendate-bucatarie): Preturi direct de la fabrica si livrare gratuita! Exploreaza colectia noastra de corpuri suspendate pentru bucatarie, cu un design elegant, calitate superioara.
   Updated: 2026-12-11T15:31:43Z
   Total Products: 12
 - [Corpuri incastrabile](https://www.tamos.ro/collections/corpuri-incastrabile): Corpuri pentru cuptoare incorporabile pentru bucatarie, de cea mai buna calitate de la Tamos.ro. Diverse modele. Comanda acum si ai livrare la nivel national.
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-24T12:26:50Z
   Total Products: 1
 - [Blaturi bucatarie](https://www.tamos.ro/collections/blaturi-bucatarie): Descopera gama de blaturi de bucatarie de cea mai buna calitate de la Tamos. ⋅ Preturi mici! Comanda online si beneficiaza de livrare gratuita oriunde in tara.
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-24T12:26:50Z
   Total Products: 1
 - [Bucatarii mici, chicinete](https://www.tamos.ro/collections/bucatarii-mici-chicinete): Descoperă bucătării mici și chicinete ideale pentru garsoniere sau spații compacte. Seturi configurabile, până în 150 cm, livrare rapidă și prețuri accesibile.
-  Updated: 2026-12-16T13:02:06Z
+  Updated: 2026-12-27T12:23:05Z
   Total Products: 7
 - [Bucatarii electrocasnice incorporabile](https://www.tamos.ro/collections/bucatarii-electrocasnice-incorporabile): Descopera mobila de bucatarie pentru electrocasnice incorporabile si corpuri suspendate de la Tamos. Comanda online si ai livrare gratuita oriunde in tara!
   Updated: 2026-12-11T15:31:43Z
   Total Products: 0
 - [Paturi tapitate 180x200](https://www.tamos.ro/collections/paturi-tapitate-180x200): Alege un pat tapitat 180x200 – spațiu generos și design modern pentru un somn fără compromisuri. Produse în România, livrare gratuită.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 11
 - [Dormitoare colt](https://www.tamos.ro/collections/dormitoare-colt): Descoperă dormitoare colț concepute pentru utilizarea eficientă a spațiului. Configurații adaptate camerelor atipice, cu dulap colț și proporții echilibrate.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 11
 - [Dormitoare usi glisante](https://www.tamos.ro/collections/dormitoare-usi-glisante): Descoperă dormitoare cu uși glisante. Mobilă dormitor actuală, proporții echilibrate și finisaje în tendințe.
   Updated: 2026-12-17T12:40:40Z
@@ -1915,34 +1915,34 @@
   Updated: 2026-11-27T05:47:39Z
   Total Products: 0
 - [Saltele Ortopedice](https://www.tamos.ro/collections/saltele-ortopedice): Saltelele ortopedice de la Tamos iti asigura un somn odihnitor, fiind extrem de confortabile si moi. Cele mai bune oferte la super preturi. Comanda online!
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 10
 - [Saltele Superortopedice](https://www.tamos.ro/collections/saltele-superortopedice): Saltelele superortopedice de la Tamos iti asigura un somn odihnitor, fiind extrem de confortabile. Cele mai bune oferte la super preturi. Comanda acum online!
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 10
 - [Saltele Ortopedice Arcuri](https://www.tamos.ro/collections/saltele-ortopedice-arcuri): Saltele ortopedice cu arcuri de la Tamos. Cele mai bune oferte la super preturi. Livrare la nivel national.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 5
 - [Saltele Ortopedice Spuma](https://www.tamos.ro/collections/saltele-ortopedice-spuma): Descopera saltelele ortopedice cu spuma de la Tamos. Durabile! Silentioase! Anatomice! ⋅ Preturi mici! Comanda online si ai livrare gratuita oriunde in tara!
   Updated: 2026-12-14T13:23:22Z
   Total Products: 5
 - [Saltele Superortopedice cu Arcuri](https://www.tamos.ro/collections/saltele-superortopedice-cu-arcuri): Saltele superortopedice cu arcuri de la Tamos. Cele mai bune oferte la super preturi. Livrare la nivel national.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 5
 - [Saltele Superortopedice cu Memory](https://www.tamos.ro/collections/saltele-superortopedice-cu-memory): Saltele superortopedice cu memory de la Tamos. Cele mai bune oferte la super preturi. Livrare la nivel national.
   Updated: 2026-12-23T12:27:35Z
   Total Products: 5
 - [Dressing](https://www.tamos.ro/collections/dressing): Descoperă dressing modular pentru organizare eficientă – dulap mare, configurabil și personalizabil. Alege soluția ideală pentru spații atipice, direct de la producător.
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 7
 - [Paturi colt](https://www.tamos.ro/collections/paturi-colt): Alege paturi colț ideale pentru apartamente și camere mici. Modele compacte, eficiente și accesibile, concepute pentru optimizarea spațiului și bugete echilibrate.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 33
 - [Paturi tapitate 120x200 – modele de o persoana](https://www.tamos.ro/collections/paturi-tapitate-120x200-modele-de-o-persoana): Descoperă paturi tapitate 120x200, ideale pentru o persoană. Confort sporit, design modern și modele cu ladă de depozitare. Livrare direct din fabrică Tamos.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 3
 - [Paturi matrimoniale](https://www.tamos.ro/collections/paturi-matrimoniale): Descoperă paturi matrimoniale pentru confort în doi, disponibile în dimensiuni 140x200, 160x200 și 180x200. Modele moderne, cu sau fără spațiu de depozitare, direct din fabrică.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 34
 - [Dormitoare de lux](https://www.tamos.ro/collections/dormitoare-de-lux): Descoperă dormitoare de lux cu design sofisticat, paturi tapițate, dulapuri glisante și finisaje premium. Mobilier cu impact vizual puternic și proporții elegante.
   Updated: 2026-12-11T15:34:16Z
@@ -1954,10 +1954,10 @@
   Updated: 2026-12-11T15:34:16Z
   Total Products: 3
 - [Dormitoare tineret](https://www.tamos.ro/collections/dormitoare-tineret): Descoperă dormitoare tineret cu design modern, spațiu pentru studiu și depozitare eficientă. Mobilier adaptat adolescenților și camerelor multifuncționale.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 13
 - [Perne si pilote](https://www.tamos.ro/collections/perne-si-pilote): Comanda perne si pilote ieftine la preturi promotionale de la Tamos. Calitate garantata. Alege din gama completa de perne si pilote pentru somn linistit.
-  Updated: 2026-12-18T12:41:22Z
+  Updated: 2026-12-27T12:23:05Z
   Total Products: 8
 - [Trash category](https://www.tamos.ro/collections/trash-category): When a product is deleted from the last category in the store, it will be moved to this category.
   Updated: 2026-12-16T07:04:34Z
@@ -1990,76 +1990,76 @@
   Updated: 2026-11-27T05:47:40Z
   Total Products: 0
 - [Dormitoare copii](https://www.tamos.ro/collections/dormitoare-copii): Descoperă dormitoare copii cu dimensiuni adaptate, compartimentare eficientă și design prietenos. Mobilier sigur și funcțional pentru camera celor mici.
-  Updated: 2026-12-21T12:34:29Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 6
 - [Dulapuri birou](https://www.tamos.ro/collections/dulapuri-birou): Alege dulapuri birou pentru documente și bibliorafturi. Modele moderne, cu rafturi și sertare, ideale pentru home office. Livrare rapidă.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 9
 - [Cadre pat](https://www.tamos.ro/collections/cadre-pat): Cadre pat fabricate de Tamos! ⭐ Alege decorul de material, dimensiunea si tablia care ti se potriveste! ⭐Garantie de producator 24 luni. ⭐Livrare la nivel national!
-  Updated: 2026-12-19T12:32:10Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 2
 - [Paturi tapitate 140x200](https://www.tamos.ro/collections/paturi-tapitate-140x200): Descoperă paturi tapitate 140x200, ideale pentru cuplu și camere medii. Modele moderne, cu sau fără ladă de depozitare. Livrare gratuită direct din fabrică Tamos.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 11
 - [Bucatarii pe colt](https://www.tamos.ro/collections/bucatarii-pe-colt): Descoperă bucătării pe colț ideale pentru optimizarea spațiului. Modele configurabile, potrivite pentru apartamente și bucătării moderne.
   Updated: 2026-12-11T15:34:16Z
   Total Products: 1
 - [Noptiere](https://www.tamos.ro/collections/noptiere): Cauti noptiere moderne, cu suficient spatiu de depozitare? Intra pe tamos.ro si consulta toate produsele! Modele elegante, potrivite pentru casa ta.
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 20
 - [Birouri calculator](https://www.tamos.ro/collections/birouri-calculator): Descoperă birouri calculator moderne pentru lucru și gaming. Modele compacte, cu sertare sau structură metalică, ideale pentru acasă. Livrare rapidă.
-  Updated: 2026-12-21T12:34:29Z
+  Updated: 2026-12-27T12:23:05Z
   Total Products: 8
 - [Paturi 90x200](https://www.tamos.ro/collections/paturi-90x200): Descoperă paturi 90x200 pentru dormitor, ideale pentru camere compacte sau utilizare individuală. Modele cu sau fără sertar, direct din fabrică.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 16
 - [Paturi 120x200](https://www.tamos.ro/collections/paturi-120x200): Descoperă paturi 120x200 pentru dormitor, ideale pentru camere compacte sau pentru mai mult confort individual. Modele moderne, cu sau fără spațiu de depozitare.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 14
 - [Paturi 140x200](https://www.tamos.ro/collections/paturi-140x200): Descoperă paturi 140x200 pentru dormitor – dimensiune matrimonială compactă, ideală pentru camere medii. Modele moderne, cu sau fără spațiu de depozitare.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 29
 - [Paturi 160x200](https://www.tamos.ro/collections/paturi-160x200): Descoperă paturi 160x200 pentru dormitor – dimensiunea matrimonială standard, ideală pentru confort în doi. Modele moderne, cu sau fără spațiu de depozitare.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 23
 - [Paturi 180x200](https://www.tamos.ro/collections/paturi-180x200): Descoperă paturi 180x200 pentru dormitor – dimensiune ideală pentru spații generoase și confort în doi. Modele moderne, cu sau fără spațiu de depozitare.
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 4
 - [Paturi de o persoana](https://www.tamos.ro/collections/paturi-de-o-persoana): Descoperă paturi de o persoană 90x200 sau 120x200 pentru dormitor – modele compacte, cu sau fără sertar, ideale pentru camere mici, copii sau oaspeți.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 16
 - [Paturi ieftine](https://www.tamos.ro/collections/paturi-ieftine): Descoperă paturi ieftine pentru dormitor la preț corect. Fabricate in Romania. Modele accesibile, livrare rapidă și garanție direct din fabrică.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 28
 - [Paturi moderne](https://www.tamos.ro/collections/paturi-moderne): Cumpara paturi moderne, tapitate, cu lazi pentru depozitare si de marimi diferite. Calitate inalta. Livrare gratuita direct acasa!
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 5
 - [Paturi lux](https://www.tamos.ro/collections/paturi-lux): Descoperă paturi de lux cu design sofisticat, tapițerii premium, finisaje elegante și detalii moderne. Alege un pat statement pentru un dormitor rafinat, direct din fabrică Tamos.
   Updated: 2026-12-11T15:35:31Z
   Total Products: 0
 - [Bucatarii ieftine](https://www.tamos.ro/collections/bucatarii-ieftine): Descoperă bucătării ieftine, ideale pentru orice buget. Seturi configurabile, livrare rapidă și soluții eficiente pentru spații mici sau standard.
-  Updated: 2026-11-28T10:56:07Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 4
 - [Bucatarii cu insula](https://www.tamos.ro/collections/bucatarii-cu-insula): Descoperă bucătării cu insulă ideale pentru spații deschise. Modele moderne, configurabile, cu design funcțional și spațiu extins de lucru.
   Updated: 2026-12-11T15:35:31Z
   Total Products: 0
 - [Bucatarii dupa dimensiune – 160, 200, 240, 260 cm](https://www.tamos.ro/collections/bucatarii-dupa-dimensiune-160-200-240-260-cm): Alege bucătăria potrivită în funcție de spațiu. Modele de 160, 200, 240 sau 260 cm, configurabile rapid și optimizate pentru orice locuință.
-  Updated: 2026-12-11T15:35:32Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 6
 - [Dormitoare ieftine](https://www.tamos.ro/collections/dormitoare-ieftine): Descoperă dormitoare ieftine și mobilă dormitor la preț accesibil. Modele clasice, funcționale și bine proporționate, ideale pentru bugete echilibrate.
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 24
 - [Dormitoare moderne](https://www.tamos.ro/collections/dormitoare-moderne): Descoperă dormitoare moderne cu design contemporan, dulapuri cu uși glisante și paturi tapitate. Mobilă dormitor actuală, proporții echilibrate și finisaje în tendințe.
   Updated: 2026-12-23T12:27:35Z
   Total Products: 10
 - [Set dormitoare](https://www.tamos.ro/collections/set-dormitoare): Cumpara set dormitor cu sertar, dulap, noptiere la preturi accesibile. Mobila pentru dormitor este de calitate inalta. Livrare gratuita!
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 24
 - [Dulapuri ieftine](https://www.tamos.ro/collections/dulapuri-ieftine): Descoperă dulapuri ieftine pentru dormitor, hol sau birou, la prețuri accesibile și livrare rapidă. Modele simple, moderne sau compacte, direct de la producător.
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 1
 - [Dulapuri hol](https://www.tamos.ro/collections/dulapuri-hol): Descopera dulapuri pentru hol inguste si practice, ideale pentru organizarea hainelor, incaltamintei si accesoriilor. Livrare gratuita din stoc.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-27T12:23:05Z
   Total Products: 3
 - [Seturi canapea si fotolii](https://www.tamos.ro/collections/seturi-canapea-si-fotolii): Seturi canapea și fotolii pentru living: combinații echilibrate de canapea și fotoliu sau două fotolii, create pentru confort și design coerent.
   Updated: 2026-12-13T12:38:07Z
@@ -2083,7 +2083,7 @@
   Updated: 2026-12-11T15:36:46Z
   Total Products: 0
 - [Mobila dormitor tineret](https://www.tamos.ro/collections/mobila-dormitor-tineret): Creati un spatiu plin de energie si stil cu mobila dormitor pentru tineret din catalogul nostru. Designuri moderne, culori vibrante si solutii inteligente de stocare.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 1
 - [Mobila tineret fete](https://www.tamos.ro/collections/mobila-tineret-fete): Cauti mobila pentru fete? Alege mobilier tineret pentru fete de pe tamos.ro. Modele diverse. Preturi accesibile. Livrare gratuita! Cumpara acum!
   Updated: 2026-12-11T15:36:46Z
@@ -2098,10 +2098,10 @@
   Updated: 2026-12-21T12:34:29Z
   Total Products: 3
 - [Seturi mobilier hol](https://www.tamos.ro/collections/seturi-mobilier-hol): Esti in cautare de set de mobilier pentru hol? Acceseaza magazinul nostru si alege din diversitatea de seturi mobilier pentru hol. Livrare gratuita! Calitate garantata!
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-24T12:26:50Z
   Total Products: 4
 - [Pantofare](https://www.tamos.ro/collections/pantofare): Pantofare moderne pentru hol – dulapuri pentru pantofi compacte și elegante. Modele modulare fabricate în România. Livrare rapidă.
-  Updated: 2026-12-21T12:34:29Z
+  Updated: 2026-12-24T12:26:50Z
   Total Products: 1
 - [Comode TV](https://www.tamos.ro/collections/comode-tv): Comode TV pentru organizarea echipamentelor multimedia. Modele cu sertare, suspendate sau compacte, concepute pentru funcționalitate și stabilitate.
   Updated: 2026-12-15T13:07:29Z
@@ -2113,13 +2113,13 @@
   Updated: 2026-12-11T15:37:58Z
   Total Products: 2
 - [Colectia ARONA](https://www.tamos.ro/collections/colectia-arona): Formele si designul italian sunt de neegalat. Forme simple, accesorii moderne realizate din materiale deosebite, sunt detaliile care personalizează colectia ARONA in stil Italian.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 231
 - [Paturi cu somiera rabatabila](https://www.tamos.ro/collections/paturi-cu-somiera-rabatabila): Descoperă paturi cu somieră rabatabilă și ladă de depozitare. Soluția ideală pentru organizarea eficientă a dormitorului, cu acces facil și spațiu generos.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 5
 - [Dulapuri suspendate](https://www.tamos.ro/collections/dulapuri-suspendate): Descoperă dulapuri suspendate moderne, ideale pentru economisirea spațiului și design aerisit. Modele pentru living, dormitor sau hol, livrare rapidă direct de la producător.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 6
 - [Bucatarii albe](https://www.tamos.ro/collections/bucatarii-albe): Modele bucatarii albe direct din Fabrica. Seturi de mobila bucatarie de culoare alba, mata sau lucioasa. Livrare gratuita la nivel national.
   Updated: 2026-12-11T15:39:14Z
@@ -2128,7 +2128,7 @@
   Updated: 2026-11-27T05:47:42Z
   Total Products: 0
 - [Paturi albe](https://www.tamos.ro/collections/paturi-albe): Modele paturi albe tapitate direct din Fabrica. Pat alb, lucios sau mat, cu stofa, catifea sau MDF lucios. Livrare gratuita la nivel national.
-  Updated: 2026-12-14T13:23:22Z
+  Updated: 2026-12-28T12:29:09Z
   Total Products: 1
 - [Paturi gri](https://www.tamos.ro/collections/paturi-gri): Modele paturi gri tapitate direct din Fabrica. Pat gri, lucios sau mat, cu stofa, catifea sau MDF lucios. Livrare gratuita la nivel national.
   Updated: 2026-12-11T15:39:14Z
@@ -2143,37 +2143,37 @@
   Updated: 2026-12-23T12:27:35Z
   Total Products: 17
 - [Paturi cu sertar](https://www.tamos.ro/collections/paturi-cu-sertar): Descoperă paturi cu sertar pentru dormitor, ideale pentru depozitare practică și organizare eficientă. Modele cu sertare integrate.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 25
 - [Saltea 90x200](https://www.tamos.ro/collections/saltea-90x200): Saltea 90x200 cm pentru pat de copii sau de o persoana ofera maxim confort. Cumpara saltea 90x200 ortopedica sau superortopedica pentru nopti linistite.
   Updated: 2026-12-18T12:41:22Z
   Total Products: 4
 - [Saltea 120x200](https://www.tamos.ro/collections/saltea-120x200): Saltea 120x200 cm pentru pat de copii sau de o persoana ofera maxim confort. Cumpara saltea 120x200 ortopedica sau superortopedica pentru nopti linistite.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 4
 - [Saltea 140x200](https://www.tamos.ro/collections/saltea-140x200): Saltea 140x200 cm pentru pat matrimonial, de 2 persoane, ofera maxim confort. Cumpara saltea 140x200 ortopedica sau superortopedica pentru nopti linistite.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 4
 - [Saltea 160x200](https://www.tamos.ro/collections/saltea-160x200): Saltea 160x200 cm pentru pat matrimonial, de 2 persoane, ofera maxim confort. Cumpara saltea 160x200 ortopedica sau superortopedica pentru nopti linistite.
-  Updated: 2026-12-18T12:41:22Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 4
 - [Saltea 180x200](https://www.tamos.ro/collections/saltea-180x200): Saltea 180x200 cm pentru pat matrimonial, de 2 persoane, ofera maxim confort. Cumpara saltea 180x200 ortopedica sau superortopedica pentru nopti linistite.
-  Updated: 2026-12-20T12:26:27Z
+  Updated: 2026-12-28T12:29:09Z
   Total Products: 4
 - [Dulapuri dormitor](https://www.tamos.ro/collections/dulapuri-dormitor): Descoperă dulapuri pentru dormitor moderne, cu oglindă, sertare și compartimentare practică. Modele elegante, adaptate amenajărilor actuale, direct de la producător.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 19
 - [Tabureti](https://www.tamos.ro/collections/tabureti): Gama variată de tabureți pentru hol și living de la Tamos.ro. Livrare gratuită, prețuri de producător. Alege calitatea Tamos!
   Updated: 2026-12-12T12:40:05Z
   Total Products: 14
 - [Paturi cu saltea inclusa](https://www.tamos.ro/collections/paturi-cu-saltea-inclusa): Alege paturi cu saltea inclusă – paturi copii si matrimoniale livrate complet, gata de utilizare. Economisești timp și bani cu un pat cu saltea potrivită inclusă.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 41
 - [Paturi tapitate copii 90x200](https://www.tamos.ro/collections/paturi-tapitate-copii-90x200): Alege paturi tapitate pentru copii 90x200, ideale pentru confort zilnic și somn liniștit. Modele cu ladă de depozitare, ușor de întreținut, produse în România. Livrare direct din fabrică.
   Updated: 2026-12-17T12:40:40Z
   Total Products: 3
 - [Noptiere dormitor](https://www.tamos.ro/collections/noptiere-dormitor)
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 10
 - [Noptiere suspendate](https://www.tamos.ro/collections/noptiere-suspendate): Noptiere suspendate din MDF riflat vopsit. Mobilier calitativ pentru dormitor, pret accesibil, livrare gratuita oriunde in tara!
   Updated: 2026-12-12T12:40:05Z
@@ -2182,7 +2182,7 @@
   Updated: 2026-12-02T11:22:11Z
   Total Products: 1
 - [Dulapuri colț](https://www.tamos.ro/collections/dulapuri-colț): Descoperă dulapuri colț moderne, ideale pentru optimizarea spațiului. Modele funcționale, compartimentare eficientă și design adaptat locuințelor actuale.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 3
 - [Comode dormitor](https://www.tamos.ro/collections/comode-dormitor): Comode pentru dormitor – modele moderne pentru organizarea hainelor și accesoriilor. Soluții practice de depozitare, ușor de integrat în orice dormitor.
   Updated: 2026-12-22T12:30:46Z
@@ -2194,7 +2194,7 @@
   Updated: 2026-12-22T12:30:46Z
   Total Products: 10
 - [Birouri copii](https://www.tamos.ro/collections/birouri-copii): Alege birouri copii ergonomice și practice pentru teme și studiu. Modele compacte, cu sertare și spații de depozitare. Livrare rapidă.
-  Updated: 2026-12-21T12:34:29Z
+  Updated: 2026-12-27T12:23:05Z
   Total Products: 4
 - [Canapele 2 locuri](https://www.tamos.ro/collections/canapele-2-locuri): Canapele 2 locuri pentru living sau spații compacte. Descoperă canapele fixe cu 2 locuri, confortabile și ușor de integrat în apartamente sau camere mici.
   Updated: 2026-12-19T12:32:10Z
@@ -2212,28 +2212,28 @@
   Updated: 2026-11-27T05:47:43Z
   Total Products: 0
 - [Paturi tapitate 160x200](https://www.tamos.ro/collections/paturi-tapitate-160x200): Paturi tapitate 160x200 ideale pentru dormitoare moderne. Modele cu ladă, configurabile, direct de la producător. Livrare gratuită și garanție 24 luni.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 11
 - [Pat Ambro](https://www.tamos.ro/collections/pat-ambro): Descoperă paturile AMBRO: modele de colț și matrimoniale, cu opțiuni de sertare sau saltea inclusă, pentru un dormitor practic și bine organizat.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 71
 - [Colectia AMBRO](https://www.tamos.ro/collections/colectia-ambro)
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 17
 - [Colectia LINEA](https://www.tamos.ro/collections/colectia-linea)
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 315
 - [Paturi LINEA](https://www.tamos.ro/collections/paturi-linea): Descoperă paturile LINEA: paturi matrimoniale și cadre de pat cu design simplu, disponibile pentru saltele de 140 × 200 și 160 × 200 cm.
-  Updated: 2026-12-21T11:38:04Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 3
 - [Pat ARONA](https://www.tamos.ro/collections/pat-arona): Descoperă paturile ARONA în dimensiuni matrimoniale de 140 × 200, 160 × 200 și 180 × 200 cm, inclusiv variante cu sertare pentru depozitare.
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 4
 - [Pat ARISA](https://www.tamos.ro/collections/pat-arisa): Descoperă paturile ARISA: modele tapițate pentru dormitoare matrimoniale și camere de copii, cu variante disponibile cu saltea inclusă.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 8
 - [Pat GEORGIA](https://www.tamos.ro/collections/pat-georgia): Paturi GEORGIA Paturile GEORGIA sunt modele tapițate disponibile în mai multe configurații, de la variante matrimoniale și pentru copii la paturi de colț. În funcție de model, poți alege și o variantă cu saltea inclusă sau cu somieră rabatabilă și ladă de depozitare. În categoria Paturi dormitor găsești modele pentru diferite camere și nevoi. Aici sunt reunite paturile GEORGIA, cu opțiuni de dimensiune și configurație. De ce să alegi un pat GEORGIA găsești variante tapițate pentru adulți și copii poți alege între modele matrimoniale și de colț unele variante includ saltea anumite modele au somieră rabatabilă și spațiu de depozitare Pentru mai multe modele tapițate, explorează categoria Paturi tapițate. Dacă amenajezi un dormitor matrimonial, vezi Paturi matrimoniale. Pentru configurații care includ salteaua, consultă Paturi cu saltea inclusă, iar pentru camera celor mici, explorează Paturi copii. Poți compara și variantele cu spațiu de depozitare din categoria Paturi cu somieră rabatabilă. Cui i se potrivește un pat GEORGIA ✔ celor care caută un pat tapițat✔ persoanelor care amenajează un dormitor matrimonial sau o cameră de copil✔ celor care au nevoie de saltea inclusă sau spațiu de depozitare, în funcție de model Alege patul GEORGIA în funcție de dimensiunea saltelei, configurația camerei și funcțiile dorite. Opțiunile diferă de la un model la altul.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 14
 - [Dormitoare ARONA](https://www.tamos.ro/collections/dormitor-arona): Descoperă dormitoarele ARONA: modele complete, pe colț sau cu pat încadrat, cu mobilier coordonat și soluții practice de depozitare.
   Updated: 2026-12-23T12:27:35Z
@@ -2248,16 +2248,16 @@
   Updated: 2026-12-11T15:41:43Z
   Total Products: 2
 - [Bucatarie DOMINO](https://www.tamos.ro/collections/bucatarie-domino): Descoperă bucătăriile DOMINO: seturi modulare și corpuri individuale pe care le poți combina în funcție de spațiul disponibil.
-  Updated: 2026-12-16T13:02:06Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 8
 - [Bucatarie MODUS](https://www.tamos.ro/collections/bucatarie-modus): Descoperă setul de bucătărie MODUS, cu corpuri inferioare și suspendate, blat inclus și decoruri configurabile. Poate fi completat cu module compatibile.
   Updated: 2026-11-28T11:05:00Z
   Total Products: 1
 - [Dulapuri LINEA](https://www.tamos.ro/collections/dulapuri-linea): Descoperă dulapurile LINEA: modele de haine, de colț și cu sertare, alături de dressinguri pentru organizarea eficientă a spațiului.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 19
 - [Dulapuri ARONA](https://www.tamos.ro/collections/dulapuri-arona): Descoperă dulapurile ARONA cu uși clasice, glisante sau în variantă de colț. Alege configurația potrivită pentru organizarea dormitorului, la Tamos.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-31T12:27:46Z
   Total Products: 13
 - [Colectia MATERA](https://www.tamos.ro/collections/colectia-matera)
   Updated: 2026-12-19T12:32:10Z
@@ -2266,13 +2266,13 @@
   Updated: 2026-12-22T12:30:46Z
   Total Products: 11
 - [Noptiere LINEA](https://www.tamos.ro/collections/noptiere-linea)
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-27T12:23:05Z
   Total Products: 4
 - [Etajere LINEA](https://www.tamos.ro/collections/etajere-linea)
   Updated: 2026-11-27T05:47:44Z
   Total Products: 0
 - [Dulapuri AMBRO](https://www.tamos.ro/collections/dulapuri-ambro): Descoperă dulapul AMBRO, o soluție compactă și practică pentru organizarea hainelor în dormitor. Vezi dimensiunile și oferta disponibilă la Tamos.
-  Updated: 2026-12-22T12:30:46Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 27
 - [Canapele MAGIS](https://www.tamos.ro/collections/canapele-magis): Descoperă canapelele MAGIS: modele extensibile, colțare și fotolii pentru zona de relaxare. Alege varianta potrivită pentru livingul tău, la Tamos.
   Updated: 2026-12-23T12:27:35Z
@@ -2287,13 +2287,13 @@
   Updated: 2026-12-07T12:35:23Z
   Total Products: 6
 - [Birouri LINEA](https://www.tamos.ro/collections/birouri-linea): Descoperă birourile LINEA cu sertare și seturile cu dulap suspendat, potrivite pentru studiu sau lucru acasă. Alege modelul potrivit la Tamos.
-  Updated: 2026-12-21T12:34:29Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 3
 - [Birouri AMBRO](https://www.tamos.ro/collections/birouri-ambro): Descoperă colecția de birouri AMBRO și găsește modelul potrivit pentru spațiul tău de lucru. Comandă online de pe Tamos.ro.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-29T12:30:24Z
   Total Products: 12
 - [Dormitoare AMBRO](https://www.tamos.ro/collections/dormitoare-ambro): Descoperă dormitoarele AMBRO: modele complete și pe colț, cu spații de depozitare integrate și configurații practice pentru amenajarea dormitorului.
-  Updated: 2026-12-23T12:27:35Z
+  Updated: 2026-12-30T12:35:36Z
   Total Products: 15
 - [Paturi MONTELLO](https://www.tamos.ro/collections/paturi-montello)
   Updated: 2026-12-11T12:48:12Z
@@ -2807,7 +2807,7 @@
 - [Shipping Policy](https://www.tamos.ro/policies/shipping-policy)
   Updated: 2026-12-01T10:02:17Z
 - [Refund Policy](https://www.tamos.ro/policies/refund-policy)
-  Updated: 2026-11-30T09:49:25Z
+  Updated: 2026-12-26T17:37:02Z
 - [Terms of Service](https://www.tamos.ro/policies/terms-of-service)
   Updated: 2026-11-30T09:58:51Z
 - [Contact Information](https://www.tamos.ro/policies/contact-information)
