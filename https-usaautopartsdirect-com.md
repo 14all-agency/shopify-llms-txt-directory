@@ -6,7 +6,7 @@
 - Timezone: Pacific/Auckland
 - Created At: 2026-09-05T01:22:31Z
 - Contact Email: usaautopartsdirect@gmail.com
-- Updated At: 2026-12-24T01:18:27.351Z
+- Updated At: 2027-01-01T01:04:54.602Z
 
 ## Products
 
@@ -1206,14 +1206,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0748/5961/0200/files/s-l1600_0dbcb30f-76d8-4e15-9d92-d52a47b5b6cb.webp?v=1788996749
   Price: $4,285.00 USD
-- [4 Dynamics ID1050-XDS Fuel Injectors for Infiniti G20 1999-2002 1050.60.14.14.4](https://usaautopartsdirect.com/products/set-of-4-dynamics-id1050-xds-injectors-for-infiniti-g20-19992002-10506014144-188503998367): 4 Dynamics ID1050-XDS Fuel Injectors for Infiniti G20 1999-2002 1050.60.14.14.4. Supplied product details follow. Specifications and fitment Includes: - Set of 4 Dynamics ID1050-XDS Injectors Fits Models: - Infiniti G20 Model Years: - 1999–2002 Submodels: - Base, Touring, Chassis Code: P11, Body Style: Sedan Engine Options: - 2.0L I4 (SR20DE) Description: Upgrade your Infiniti G20 with a set of 4 Dynamics ID1050-XDS Injectors, designed for enhanced fuel delivery and performance. These high-flow injectors are ideal for those looking to improve their vehicle's power and efficiency, especially in modified applications. Features: - High-flow design for improved performance - Direct fit for Infiniti G20 (1999–2002) - Precision-engineered for optimal fuel atomization - Durable construction for long-lasting reliability - Easy installation with no modifications required Part Number: 1050.60.14.14.4
-  Updated: 2026-11-24T10:30:37Z
-  Vendor: Usa Autoparts Direct
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0748/5961/0200/files/s-l1600_98e85c15-d938-414f-9aaa-da01e13add40.webp?v=1788996748
-  Price: $1,985.00 USD
-[List Continued](https://usaautopartsdirect.com/a/llms-agent/llms.txt?shop=fg6grr-b1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTczMzM0ODM5Mzg0LCJsYXN0X3ZhbHVlIjoiODk3MzMzNDgzOTM4NCJ9)
+[List Continued](https://usaautopartsdirect.com/a/llms-agent/llms.txt?shop=fg6grr-b1.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4OTczMzM0ODA2NjE2LCJsYXN0X3ZhbHVlIjoiODk3MzMzNDgwNjYxNiJ9)
 
 ## Collections
 
@@ -1221,8 +1214,8 @@
   Updated: 2026-10-02T02:32:46Z
   Total Products: 0
 - [master](https://usaautopartsdirect.com/collections/master)
-  Updated: 2026-12-23T12:24:56Z
-  Total Products: 1859757
+  Updated: 2027-01-01T00:06:26Z
+  Total Products: 1859756
 
 ## Blogs
 
@@ -1393,6 +1386,18 @@
     Author: USA Auto Parts Direct
   - [Finding Quality Car Parts Online: An Insider's Guide to Smart Shopping](https://usaautopartsdirect.com/blogs/news/finding-quality-car-parts-online-an-insiders-guide-to-smart-shopping): Finding Quality Car Parts Online: An Insider's Guide to Smart Shopping
     Updated: 2026-12-21T01:03:27Z
+    Author: USA Auto Parts Direct
+  - [OEM vs. Aftermarket Auto Parts What You Need to Know](https://usaautopartsdirect.com/blogs/news/oem-vs-aftermarket-auto-parts-what-you-need-to-know): OEM vs. Aftermarket Auto Parts What You Need to Know
+    Updated: 2026-12-25T00:03:35Z
+    Author: USA Auto Parts Direct
+  - [Choosing the Perfect Vehicle Replacement Parts for Adventure Seekers](https://usaautopartsdirect.com/blogs/news/choosing-the-perfect-vehicle-replacement-parts-for-adventure-seekers): Choosing the Perfect Vehicle Replacement Parts for Adventure Seekers
+    Updated: 2026-12-27T00:07:48Z
+    Author: USA Auto Parts Direct
+  - [An Explainer of Auto Parts Functions in Modern Vehicles](https://usaautopartsdirect.com/blogs/news/an-explainer-of-auto-parts-functions-in-modern-vehicles): An Explainer of Auto Parts Functions in Modern Vehicles
+    Updated: 2026-12-28T01:12:13Z
+    Author: USA Auto Parts Direct
+  - [A Close Look at Vehicle Replacement Parts: Ensuring Quality and Longevity](https://usaautopartsdirect.com/blogs/news/a-close-look-at-vehicle-replacement-parts-ensuring-quality-and-longevity): A Close Look at Vehicle Replacement Parts: Ensuring Quality and Longevity
+    Updated: 2027-01-01T00:03:27Z
     Author: USA Auto Parts Direct
 
 ## Store Pages
