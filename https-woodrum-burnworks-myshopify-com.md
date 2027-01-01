@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-10-29T17:46:10Z
 - Contact Email: woodrumburnworks@gmail.com
-- Updated At: 2026-12-24T15:24:45.825Z
+- Updated At: 2027-01-01T01:03:24.613Z
 
 ## Products
 
@@ -145,14 +145,14 @@
     Image: https://cdn.shopify.com/s/files/1/0824/0542/5393/files/West_Virginia_Sunset_Tumbler_Display_de3b5621-f8c6-4762-a1ab-d048eab5c7fd.png?v=1795304422
     Price: $14.00 USD
 - [She's From WV 20 oz Mountaineer Tumbler | Woodrum Burnworks](https://woodrum-burnworks.myshopify.com/products/shes-from-wv-mountaineer-tumbler): Show your West Virginia pride with this 20 oz She's From WV Mountaineer tumbler. A rustic WVU-inspired gift for Mountaineer fans.
-  Updated: 2026-12-22T17:10:08Z
+  Updated: 2026-12-28T02:32:04Z
   Vendor: Woodrum Burnworks
   Product Type: Tumbler
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0824/0542/5393/files/IMG_7028.jpg?v=1795913035
   Price: $16.00 USD
 - [20 oz West Virginia Mountain Tumbler | Appalachian Gift](https://woodrum-burnworks.myshopify.com/products/west-virginia-mountain-tumbler): Show your Mountain State pride with a 20 oz West Virginia tumbler featuring rustic woodgrain and Appalachian mountain artwork.
-  Updated: 2026-12-22T17:16:52Z
+  Updated: 2026-12-28T02:32:09Z
   Vendor: Woodrum Burnworks
   Product Type: Tumbler
   Availability: Available
@@ -810,6 +810,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0824/0542/5393/files/IMG_7418.jpg?v=1797957409
   Price: $30.00 USD
+- [Faith in the Mountains | Psalm 121:1 Slate Board & Coaster Set](https://woodrum-burnworks.myshopify.com/products/faith-in-the-mountains-psalm-121-1-slate-board-coaster-set): “I will lift up mine eyes unto the hills, from whence cometh my help.” Psalm 121:1 (KJV)On this natural slate board, Jesus looks out over a winding river and the ridges of Appalachia. I made this set in Clendenin, West Virginia, to give God the glory for the opportunity to do this work.All three pieces are includedOne rectangular slate charcuterie board engraved with Psalm 121:1One FAITH coaster with three crosses on a hilltopOne GRACE coaster with Jesus holding a lambEach piece has a natural, uncoated finish. The texture and edges vary slightly from set to set.Use parchment under food when serving. Hand wash gently and dry thoroughly.
+  Updated: 2026-12-29T22:46:44Z
+  Vendor: Woodrum Burnworks
+  Product Type: Slate Gift Set
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/0824/0542/5393/files/Faith-in-the-Mountains.png?v=1798584393
+  Price: $44.99 USD
 
 ## Collections
 
@@ -858,12 +865,39 @@
 - [Personalized Cutting Boards](https://woodrum-burnworks.myshopify.com/collections/personalized-cutting-boards): Choose a favorite photo of a couple, a family recipe in a loved one’s handwriting, or a portrait of your pet. We engrave each board in Clendenin, West Virginia.
   Updated: 2026-12-22T16:37:12Z
   Total Products: 3
+- [Faith in the Mountains](https://woodrum-burnworks.myshopify.com/collections/faith-in-the-mountains): Here in Clendenin, West Virginia, the hills are part of everyday life. I started this collection to give God the glory for the work I get to do. Each handmade piece pairs a reminder from Scripture with a view of the Appalachian mountains I call home.
+  Updated: 2026-12-29T22:46:44Z
+  Total Products: 1
 
 ## Blogs
 
 - [News](https://woodrum-burnworks.myshopify.com/blogs/news)
   - [How the Appalachian Whitetail Lantern Adds a Flickering Woodland Glow to Your Home](https://woodrum-burnworks.myshopify.com/blogs/news/how-the-appalachian-whitetail-lantern-adds-a-flickering-woodland-glow-to-your-home): How the Appalachian Whitetail Lantern Adds a Flickering Woodland Glow to Your Home
     Updated: 2026-12-24T15:13:40Z
+    Author: Woodrum Burnworks
+  - [How a Personalized Pet Portrait Bamboo Cutting Board Makes Every Meal More Memorable](https://woodrum-burnworks.myshopify.com/blogs/news/how-a-personalized-pet-portrait-bamboo-cutting-board-makes-every-meal-more-memorable): How a Personalized Pet Portrait Bamboo Cutting Board Makes Every Meal More Memorable
+    Updated: 2026-12-25T01:10:26Z
+    Author: Woodrum Burnworks
+  - [How Custom Wood-Burned Signs Add Warmth and Character to Your Home](https://woodrum-burnworks.myshopify.com/blogs/news/how-custom-wood-burned-signs-add-warmth-and-character-to-your-home): How Custom Wood-Burned Signs Add Warmth and Character to Your Home
+    Updated: 2026-12-26T01:04:15Z
+    Author: Woodrum Burnworks
+  - [How to Create a Meaningful Family Keepsake with a Custom Wood-Burned Grandparents Sign](https://woodrum-burnworks.myshopify.com/blogs/news/how-to-create-a-meaningful-family-keepsake-with-a-custom-wood-burned-grandparents-sign): How to Create a Meaningful Family Keepsake with a Custom Wood-Burned Grandparents Sign
+    Updated: 2026-12-27T01:06:27Z
+    Author: Woodrum Burnworks
+  - [How to Choose a Personalized Couples Photo Cutting Board for a Wedding or Anniversary Gift](https://woodrum-burnworks.myshopify.com/blogs/news/how-to-choose-a-personalized-couples-photo-cutting-board-for-a-wedding-or-anniversary-gift): How to Choose a Personalized Couples Photo Cutting Board for a Wedding or Anniversary Gift
+    Updated: 2026-12-28T01:06:58Z
+    Author: Woodrum Burnworks
+  - [How to Choose a Personalized Pet Portrait Bamboo Cutting Board for a Thoughtful Gift](https://woodrum-burnworks.myshopify.com/blogs/news/how-to-choose-a-personalized-pet-portrait-bamboo-cutting-board-for-a-thoughtful-gift): How to Choose a Personalized Pet Portrait Bamboo Cutting Board for a Thoughtful Gift
+    Updated: 2026-12-29T01:04:25Z
+    Author: Woodrum Burnworks
+  - [How to Personalize a Wood-Burned Grandparents Sign with Names and Birthdays](https://woodrum-burnworks.myshopify.com/blogs/news/how-to-personalize-a-wood-burned-grandparents-sign-with-names-and-birthdays): How to Personalize a Wood-Burned Grandparents Sign with Names and Birthdays
+    Updated: 2026-12-30T01:02:11Z
+    Author: Woodrum Burnworks
+  - [How to Turn a Favorite Couple Photo into a Lasting Wedding or Anniversary Keepsake](https://woodrum-burnworks.myshopify.com/blogs/news/how-to-turn-a-favorite-couple-photo-into-a-lasting-wedding-or-anniversary-keepsake): How to Turn a Favorite Couple Photo into a Lasting Wedding or Anniversary Keepsake
+    Updated: 2026-12-31T01:03:03Z
+    Author: Woodrum Burnworks
+  - [Why a Personalized Pet Portrait Bamboo Cutting Board Makes a Heartfelt Gift for Pet Lovers](https://woodrum-burnworks.myshopify.com/blogs/news/why-a-personalized-pet-portrait-bamboo-cutting-board-makes-a-heartfelt-gift-for-pet-lovers): Why a Personalized Pet Portrait Bamboo Cutting Board Makes a Heartfelt Gift for Pet Lovers
+    Updated: 2027-01-01T01:01:59Z
     Author: Woodrum Burnworks
 
 ## Store Pages
