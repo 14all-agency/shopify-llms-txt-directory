@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2023-07-05T10:38:43Z
 - Contact Email: hdmans@yahoo.com
-- Updated At: 2026-12-24T01:27:50.029Z
+- Updated At: 2027-01-01T01:15:37.128Z
 
 ## Products
 
@@ -2215,14 +2215,7 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0789/5302/1744/files/Hb1140dda863c46ccab55aeefd1e720a0Z.jpg?v=1696886125
     Price: $49.97 USD
-- [Vintage Western Antique Flower Necklace For Women](https://surazy.com/products/vintage-western-antique-flower-necklace-for-women): Make A Statement With History Draped Around Your Neck: "Captivate onlookers with the grace of our Vintage Western Antique Flower Necklace for Women. Each petal and detail tells a story of a bygone era, allowing you to wear a piece of history with every step you take." Discover timeless elegance with our Vintage Western Antique Flower Necklace for Women. Crafted with meticulous attention to detail, this exquisite piece seamlessly blends classic Western charm with antique allure. Adorned with intricate flower motifs, this necklace is a statement of refined taste and a perfect accessory to elevate your style. Embrace the allure of vintage fashion with this stunning necklace, designed to capture the essence of the Old West in a modern, sophisticated way.  Process: Dripping oil Color: Bright Blue Material: Copper Shape: Geometry Popular Elements: Petals Style: Retro Packaging list: Necklace * 1
-  Updated: 2026-12-21T00:34:08Z
-  Vendor: SURAZY
-  Product Type: JEWELLERY
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0789/5302/1744/files/3b5b986d-bc26-4c49-a6ef-966a6d780023.jpg?v=1698010753
-  Price: $95.99 USD
-[List Continued](https://surazy.com/a/llms-agent/llms.txt?shop=hassan-mansaray-gk.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4Nzg0OTI5ODQ5NjQ4LCJsYXN0X3ZhbHVlIjoiODc4NDkyOTg0OTY0OCJ9)
+[List Continued](https://surazy.com/a/llms-agent/llms.txt?shop=hassan-mansaray-gk.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo4NzU2MDAzNjY4MjcyLCJsYXN0X3ZhbHVlIjoiODc1NjAwMzY2ODI3MiJ9)
 
 ## Collections
 
@@ -2233,7 +2226,7 @@
   Updated: 2026-12-08T08:00:15Z
   Total Products: 218
 - [Clothing](https://surazy.com/collections/clothing)
-  Updated: 2026-12-15T08:00:31Z
+  Updated: 2026-12-25T08:00:22Z
   Total Products: 444
 - [Shoes](https://surazy.com/collections/shoes)
   Updated: 2026-12-04T08:41:27Z
@@ -2260,7 +2253,7 @@
   Updated: 2026-07-10T15:22:29Z
   Total Products: 82
 - [Women's Clothing](https://surazy.com/collections/womens-clothing)
-  Updated: 2026-12-23T08:00:24Z
+  Updated: 2026-12-25T08:00:22Z
   Total Products: 265
 - [Hobbies & Creative Arts](https://surazy.com/collections/hobbies-creative-arts)
   Updated: 2026-07-10T15:18:21Z
@@ -2332,7 +2325,7 @@
   Updated: 2026-07-10T15:20:22Z
   Total Products: 1
 - [Apparel & Accessories](https://surazy.com/collections/apparel-accessories)
-  Updated: 2026-12-15T08:00:31Z
+  Updated: 2026-12-25T08:00:22Z
   Total Products: 113
 - [Electronics](https://surazy.com/collections/electronics)
   Updated: 2026-07-10T15:21:28Z
@@ -3087,6 +3080,15 @@
     Author: Surazy.com
   - [Inviting Warmth into Your Winter Wardrobe with a Long Men's Faux Fur Coat](https://surazy.com/blogs/news/inviting-warmth-into-your-winter-wardrobe-with-a-long-mens-faux-fur-coat): Inviting Warmth into Your Winter Wardrobe with a Long Men's Faux Fur Coat
     Updated: 2026-12-23T00:44:46Z
+    Author: Surazy.com
+  - [Effortlessly Stylish Summer Looks with the Men's Plus Size Outfit Collection](https://surazy.com/blogs/news/effortlessly-stylish-summer-looks-with-the-mens-plus-size-outfit-collection): Effortlessly Stylish Summer Looks with the Men's Plus Size Outfit Collection
+    Updated: 2026-12-26T00:07:03Z
+    Author: Surazy.com
+  - [Exploring Practical Style Tips for Men's Plus Size Button Up Long Sleeve Coats](https://surazy.com/blogs/news/exploring-practical-style-tips-for-mens-plus-size-button-up-long-sleeve-coats): Exploring Practical Style Tips for Men's Plus Size Button Up Long Sleeve Coats
+    Updated: 2026-12-28T01:01:32Z
+    Author: Surazy.com
+  - [Transform Your Beauty Routine with AOLISSI Vanity Makeup Mirror with Lights](https://surazy.com/blogs/news/transform-your-beauty-routine-with-aolissi-vanity-makeup-mirror-with-lights): Transform Your Beauty Routine with AOLISSI Vanity Makeup Mirror with Lights
+    Updated: 2026-12-30T00:43:09Z
     Author: Surazy.com
 
 ## Store Pages
