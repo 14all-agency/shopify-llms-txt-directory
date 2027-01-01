@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-09-21T15:57:18Z
 - Contact Email: kimberlydwain0@gmail.com
-- Updated At: 2026-12-24T01:37:45.871Z
+- Updated At: 2027-01-01T01:15:25.864Z
 
 ## Products
 
@@ -1550,7 +1550,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Sabita_Runner_Sand_1.jpg?v=1795058959
     Price: $326.99 USD
 - [Palm Leaf Bowl - Coiled Palm Texture | Ardelune](https://ardelune.co.uk/products/woven-palm-leaf-bowl): Ardelune palm leaf bowl: coiled palm texture. Woven palm leaves. Coiled ridge texture. Medium or large. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:34Z
+  Updated: 2026-12-24T03:11:31Z
   Vendor: Ardelune
   Product Type: Decorative Bowls
   Availability: Available
@@ -1582,14 +1582,14 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Tikal_Wood_Serving_Board_Round_Mahogany_Large_2.jpg?v=1795058962
     Price: $177.99 USD
 - [Ceramic Vase - Glazed Interior | Ardelune](https://ardelune.co.uk/products/slip-cast-ceramic-vase-sculptural): Ardelune ceramic vase: glazed interior. Slip cast ceramic. Textured exterior and glazed interior. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:35Z
+  Updated: 2026-12-24T03:21:48Z
   Vendor: Ardelune
   Product Type: Vases
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Terranova_Vase_Abstract_2.jpg?v=1795058964
   Price: $218.99 USD
 - [Curved Glass Vase - Soft Curved Shape | Ardelune](https://ardelune.co.uk/products/curved-glass-vase): Ardelune curved glass vase: soft curved shape. Glass. Medium, large or a set of 2. Handcrafted near Delhi, India. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:35Z
+  Updated: 2026-12-24T03:11:35Z
   Vendor: Ardelune
   Product Type: Vases
   Availability: Available
@@ -1607,7 +1607,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Sitara_Vase_Large_2.jpg?v=1795058966
     Price: $90.99 USD
 - [White Matte Ceramic Vase - Arch Silhouette | Ardelune](https://ardelune.co.uk/products/arched-white-matte-ceramic-vase): Ardelune white matte ceramic vase: arch silhouette. Ceramic with white matte finish. Arched form in tall or wide. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:35Z
+  Updated: 2026-12-24T03:11:40Z
   Vendor: Ardelune
   Product Type: Vases
   Availability: Available
@@ -1628,7 +1628,7 @@
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Eshana_Sandstone_Coasters_Set_1.jpg?v=1795058969
   Price: $51.99 USD
 - [Taper Candle Holders - Set of 2 | Ardelune](https://ardelune.co.uk/products/rainbow-sandstone-taper-candle-holders-set-of-2): Ardelune taper candle holders: set of 2. Set of 2 holders. Fits standard 3/4 inch taper candles. Handcrafted in India. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:36Z
+  Updated: 2026-12-24T03:12:30Z
   Vendor: Ardelune
   Product Type: Candle Holders
   Availability: Available
@@ -1754,7 +1754,7 @@
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/2610_CZ_LS_CANDLE_GROUP_SQ01_LORES.jpg?v=1795058988
   Price: $45.99 USD
 - [Leather Catchall Tray - Made from Leather Scraps | Ardelune](https://ardelune.co.uk/products/leather-catchall-tray): Ardelune leather catchall tray: made from leather scraps. Leather made from workshop scraps. Black or natural. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:40Z
+  Updated: 2026-12-24T03:11:35Z
   Vendor: Ardelune
   Product Type: Decorative Trays
   Availability: Available
@@ -1784,14 +1784,14 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Azad_Leather_Tray_Natural_Large_2.jpg?v=1795058989
     Price: $85.99 USD
 - [Sandstone Tray - Natural Stone | Ardelune](https://ardelune.co.uk/products/oval-rainbow-sandstone-tray): Ardelune sandstone tray: natural stone. Natural rainbow sandstone. Oval shape. No two trays are alike. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:40Z
+  Updated: 2026-12-28T03:52:26Z
   Vendor: Ardelune
   Product Type: Decorative Trays
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Eshana_Sandstone_Tray_Oval_1.jpg?v=1795058991
-  Price: $60.99 USD
+  Price: $4.99 USD
 - [Volcanic Finish Ceramic Vase - Volcanic Texture | Ardelune](https://ardelune.co.uk/products/textured-volcanic-finish-ceramic-vase): Ardelune volcanic finish ceramic vase: volcanic texture. Ceramic with volcanic style texture. Round, short or tall shape. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:40Z
+  Updated: 2026-12-24T03:11:40Z
   Vendor: Ardelune
   Product Type: Vases
   Availability: Available
@@ -1821,7 +1821,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Alameda_Vase_Talll_Ecru_3_27132fba-ccf9-43c9-8c53-2f967a39669c.jpg?v=1795058994
     Price: $139.99 USD
 - [Cream Ceramic Bowl - Sand Texture | Ardelune](https://ardelune.co.uk/products/footed-cream-ceramic-bowl): Ardelune cream ceramic bowl: sand texture. Hand cast, fired and glazed ceramic. Cream color with sand texture. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:40Z
+  Updated: 2026-12-24T03:11:45Z
   Vendor: Ardelune
   Product Type: Decorative Bowls
   Availability: Available
@@ -1835,7 +1835,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/holidaycrop2.034.jpg?v=1795058995
     Price: $94.99 USD
 - [Marble Sculpture - Dark Emperador Marble | Ardelune](https://ardelune.co.uk/products/dark-emperador-marble-sculpture): Ardelune marble sculpture: dark emperador marble. Natural veining, each piece unique. Handcrafted in India. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:41Z
+  Updated: 2026-12-24T03:26:29Z
   Vendor: Ardelune
   Product Type: Sculptures
   Availability: Available
@@ -1872,7 +1872,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Tikal_Wood_Vase_White_Teak_Large_3.jpg?v=1795058998
     Price: $172.99 USD
 - [Clay Table Vase - Marbled Texture | Ardelune](https://ardelune.co.uk/products/marbled-clay-table-vases): Ardelune clay table vase: marbled texture. Hand pigmented, thrown and glazed clay. Open or tapered shape, or a set. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:41Z
+  Updated: 2026-12-24T03:11:39Z
   Vendor: Ardelune
   Product Type: Vases
   Availability: Available
@@ -1890,7 +1890,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Loma_Table_Vase_Round_3.jpg?v=1795059000
     Price: $218.99 USD
 - [Sandstone Decorative Bowl - Natural Veining | Ardelune](https://ardelune.co.uk/products/rainbow-sandstone-decorative-bowl): Ardelune sandstone decorative bowl: natural veining. Rainbow sandstone. Small, large or a set of 2. Handcrafted in India. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:41Z
+  Updated: 2026-12-24T03:11:44Z
   Vendor: Ardelune
   Product Type: Decorative Bowls
   Availability: Available
@@ -1926,14 +1926,14 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/Sundak_Storage_Basket_Medium_2.jpg?v=1795059004
     Price: $207.99 USD
 - [Marble Bookends - Set of 2 | Ardelune](https://ardelune.co.uk/products/beige-marble-bookends-set-of-2): Ardelune marble bookends: set of 2. Beige marble. Handcrafted in India. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:42Z
+  Updated: 2026-12-24T03:11:47Z
   Vendor: Ardelune
   Product Type: Bookends
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/TheCitizenry_PrestonHollow_0210_Final.jpg?v=1795059006
   Price: $45.99 USD
 - [Stone and Wood Sculpture - Marble and Travertine | Ardelune](https://ardelune.co.uk/products/stone-and-wood-sculpture): Ardelune stone and wood sculpture: marble and travertine. Dark emperador marble, acacia wood and beige travertine. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:42Z
+  Updated: 2026-12-24T03:14:05Z
   Vendor: Ardelune
   Product Type: Sculptures
   Availability: Available
@@ -1961,7 +1961,7 @@
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/TheCitizenry_PrestonHollow_275_Final_10f2b2e2-b422-47b3-a66a-b951eea048ae.jpg?v=1795059012
   Price: $254.99 USD
 - [Brass Incense Holder - Solid Brass | Ardelune](https://ardelune.co.uk/products/solid-brass-incense-holder): Ardelune brass incense holder: solid brass. Holder only or with incense. Handcrafted in Pune, India. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:43Z
+  Updated: 2026-12-24T03:11:45Z
   Vendor: Ardelune
   Product Type: Incense Holders
   Availability: Available
@@ -2069,7 +2069,7 @@
     Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/AvonDresser_Black.jpg?v=1795059028
     Price: $2,211.99 USD
 - [Travertine Side Table - Natural Veining | Ardelune](https://ardelune.co.uk/products/travertine-side-table-rounded-edges): Ardelune travertine side table: natural veining. Travertine stone. Rounded edges. Handcrafted in Jodhpur, India. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:46Z
+  Updated: 2026-12-24T21:09:55Z
   Vendor: Ardelune
   Product Type: Side Tables
   Availability: Available
@@ -2104,7 +2104,7 @@
   Image: https://cdn.shopify.com/s/files/1/1026/4877/5022/files/San_Pedro_Nightstand_1.jpg?v=1795059033
   Price: $840.99 USD
 - [Travertine Coffee Table - Smooth Stone Top | Ardelune](https://ardelune.co.uk/products/travertine-coffee-table-rounded-edges): Ardelune travertine coffee table: smooth stone top. Travertine stone. Rounded edges. Handcrafted in Jodhpur, India. Shop now with free US shipping.
-  Updated: 2026-12-16T23:19:47Z
+  Updated: 2026-12-24T21:09:55Z
   Vendor: Ardelune
   Product Type: Coffee Tables
   Availability: Available
@@ -3196,7 +3196,7 @@
   Updated: 2026-12-16T20:18:01Z
   Total Products: 54
 - [Home Decor](https://ardelune.co.uk/collections/home-decor)
-  Updated: 2026-12-16T20:18:01Z
+  Updated: 2026-12-28T03:52:28Z
   Total Products: 17
 - [Best Sellers](https://ardelune.co.uk/collections/best-sellers)
   Updated: 2026-12-16T20:18:01Z
@@ -3252,6 +3252,15 @@
     Author: Ardelune
   - [How to Style Ardelune Bordered Medallion Handwoven Area Rug for a Natural Home Decor Look with Solid Wood Furniture Handmade Rugs and More](https://ardelune.co.uk/blogs/news/how-to-style-ardelune-bordered-medallion-handwoven-area-rug-for-a-natural-home-decor-look-with-solid-wood-furniture-handmade-rugs-and-more): How to Style Ardelune Bordered Medallion Handwoven Area Rug for a Natural Home Decor Look with Solid Wood Furniture Handmade Rugs and More
     Updated: 2026-12-23T11:05:50Z
+    Author: Ardelune
+  - [Creating a Unique Aesthetic: Decorating with Ardelune Two Tone Geometric Hand Knotted Area Rug Among Handmade Rugs and Solid Wood Furniture](https://ardelune.co.uk/blogs/news/creating-a-unique-aesthetic-decorating-with-ardelune-two-tone-geometric-hand-knotted-area-rug-among-handmade-rugs-and-solid-wood-furniture): Creating a Unique Aesthetic: Decorating with Ardelune Two Tone Geometric Hand Knotted Area Rug Among Handmade Rugs and Solid Wood Furniture
+    Updated: 2026-12-28T11:04:45Z
+    Author: Ardelune
+  - [Master the Art of Natural Home Decor with Ardelune Plush Neutral Handwoven Wool Area Rug and a Symphony of Solid Wood Furniture Throw Pillows and Handmade Rugs](https://ardelune.co.uk/blogs/news/master-the-art-of-natural-home-decor-with-ardelune-plush-neutral-handwoven-wool-area-rug-and-a-symphony-of-solid-wood-furniture-throw-pillows-and-handmade-rugs): Master the Art of Natural Home Decor with Ardelune Plush Neutral Handwoven Wool Area Rug and a Symphony of Solid Wood Furniture Throw Pillows and Handmade Rugs
+    Updated: 2026-12-29T11:03:00Z
+    Author: Ardelune
+  - [Unveiling the Charm of the Ardelune Center Stripe Hand Knotted Area Rug Amid Solid Wood Furniture and Distinct Handmade Rugs Blend](https://ardelune.co.uk/blogs/news/unveiling-the-charm-of-the-ardelune-center-stripe-hand-knotted-area-rug-amid-solid-wood-furniture-and-distinct-handmade-rugs-blend): Unveiling the Charm of the Ardelune Center Stripe Hand Knotted Area Rug Amid Solid Wood Furniture and Distinct Handmade Rugs Blend
+    Updated: 2026-12-30T11:06:06Z
     Author: Ardelune
 
 ## Store Pages
