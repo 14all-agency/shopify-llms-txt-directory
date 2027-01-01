@@ -6,12 +6,12 @@
 - Timezone: Europe/Copenhagen
 - Created At: 2026-05-31T11:13:18Z
 - Contact Email: svalcph@hotmail.com
-- Updated At: 2026-12-24T00:39:13.081Z
+- Updated At: 2027-01-01T00:38:05.645Z
 
 ## Products
 
 - [Minimalist Dome Cap - Unisex København Style - SVAL CPH](https://svalcph.com/products/flat-bill-cap-embroidery): Buy Minimalist Dome Cap - Unisex København Style for only DKK320.00 at SVAL CPH!
-  Updated: 2026-12-18T00:27:16Z
+  Updated: 2026-12-24T03:15:49Z
   Vendor: SVAL CPH
   Product Type: Hats
   Availability: Available
@@ -25,7 +25,7 @@
     Image: https://cdn.shopify.com/s/files/1/1080/1322/4274/files/minimalist-dome-cap-unisex-koebenhavn-styleminimalist-dome-cap-unisex-koebenhavn-styleone-sizeredhatssval-cph1611034734374103373-204827739649074745041724sval-cp-5090223.jpg?v=1781111015
     Price: kr 249.00 DKK
 - [Classic Danish Cap: Five Panel Minimalist Style - SVAL CPH](https://svalcph.com/products/5-panel-cap-embroidery): Buy Classic Danish Cap: Five Panel Minimalist Style for only DKK350.00 at SVAL CPH!
-  Updated: 2026-12-18T00:27:16Z
+  Updated: 2026-12-24T03:15:52Z
   Vendor: SVAL CPH
   Product Type: Hats
   Availability: Available
@@ -361,7 +361,7 @@
     Image: https://cdn.shopify.com/s/files/1/1080/1322/4274/files/nordic-crewneck-sweater-sval-cphnordic-crewneck-sweater-sval-cphsnavylong-sleevesval-cph6473041531566160157-204819631603344328881490sval-cph-8069419.jpg?v=1781111005
     Price: kr 349.00 DKK
 - [SVAL Classic Tee – Unisex Jersey T-Shirt - SVAL CPH](https://svalcph.com/products/unisex-jersey-short-sleeve-tee): Buy SVAL Classic Tee – Unisex Jersey T-Shirt for only DKK330.00 at SVAL CPH!
-  Updated: 2026-12-18T00:27:19Z
+  Updated: 2026-12-25T02:33:38Z
   Vendor: SVAL CPH
   Product Type: T-Shirt
   Availability: Available
@@ -399,7 +399,7 @@
     Image: https://cdn.shopify.com/s/files/1/1080/1322/4274/files/sval-classic-tee-unisex-jersey-t-shirtsval-classic-tee-unisex-jersey-t-shirtblackxst-shirtsval-cph11416550091995077935-204833495833873447102770sval-cph-6688772.jpg?v=1781815036
     Price: kr 330.00 DKK
 - [SVAL Classic Hustle Hoodie – Unisex Heavy Blend Sweatshirt - SVAL CPH](https://svalcph.com/products/unisex-heavy-blend™-hooded-sweatshirt-1): Buy SVAL Classic Hustle Hoodie – Unisex Heavy Blend Sweatshirt for only DKK449.00 at SVAL CPH!
-  Updated: 2026-12-18T00:27:19Z
+  Updated: 2026-12-25T02:33:40Z
   Vendor: SVAL CPH
   Product Type: Hoodie
   Availability: Available
@@ -437,7 +437,7 @@
     Image: https://cdn.shopify.com/s/files/1/1080/1322/4274/files/sval-classic-hustle-hoodie-unisex-heavy-blend-sweatshirtsval-classic-hustle-hoodie-unisex-heavy-blend-sweatshirtblackshoodiesval-cph1885322660664433355-20482106-7353369.jpg?v=1781908640
     Price: kr 449.00 DKK
 - [SVAL Heavy Cotton Tee Hour Glass – Unisex - SVAL CPH](https://svalcph.com/products/unisex-heavy-cotton-tee): Buy SVAL Heavy Cotton Tee Hour Glass – Unisex for only DKK330.00 at SVAL CPH!
-  Updated: 2026-12-18T00:27:20Z
+  Updated: 2026-12-25T02:33:41Z
   Vendor: SVAL CPH
   Product Type: T-Shirt
   Availability: Available
