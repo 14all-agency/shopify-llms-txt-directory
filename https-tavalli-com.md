@@ -6,12 +6,42 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-11-11T07:27:26Z
 - Contact Email: support@tavalli.com
-- Updated At: 2026-12-25T00:23:07.187Z
+- Updated At: 2027-01-01T00:24:50.854Z
 
 ## Collections
 
 - [Home page](https://tavalli.com/collections/frontpage)
   Updated: 2026-12-01T07:05:17Z
+  Total Products: 0
+- [Harnesses](https://tavalli.com/collections/harnesses)
+  Updated: 2026-12-29T09:03:57Z
+  Total Products: 0
+- [Collars](https://tavalli.com/collections/collars)
+  Updated: 2026-12-29T09:04:11Z
+  Total Products: 0
+- [Leashes](https://tavalli.com/collections/leashes)
+  Updated: 2026-12-29T09:04:48Z
+  Total Products: 0
+- [Dog Coats](https://tavalli.com/collections/dog-coats)
+  Updated: 2026-12-29T09:05:06Z
+  Total Products: 0
+- [Amble](https://tavalli.com/collections/amble)
+  Updated: 2026-12-29T09:05:18Z
+  Total Products: 0
+- [Terra](https://tavalli.com/collections/terra)
+  Updated: 2026-12-29T09:05:30Z
+  Total Products: 0
+- [Walk Sets](https://tavalli.com/collections/walk-sets)
+  Updated: 2026-12-29T09:05:45Z
+  Total Products: 0
+- [The Essentials](https://tavalli.com/collections/the-essentials)
+  Updated: 2026-12-29T09:06:03Z
+  Total Products: 0
+- [New Arrivals](https://tavalli.com/collections/new-arrivals)
+  Updated: 2026-12-29T09:08:03Z
+  Total Products: 0
+- [Best Sellers](https://tavalli.com/collections/best-sellers)
+  Updated: 2026-12-29T09:08:14Z
   Total Products: 0
 
 ## Store Pages
@@ -20,19 +50,25 @@
   Updated: 2026-11-16T07:22:02Z
 - [Your Privacy Choices](https://tavalli.com/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-11-16T07:25:51Z
+- [Frequently Asked Questions](https://tavalli.com/pages/faq): Need help with sizing or an order? Email support@tavalli.com. We aim to reply within 1–2 business days, Monday through Friday. 01. Size & Fit How d...
+  Updated: 2026-12-29T06:44:42Z
+- [Our Story](https://tavalli.com/pages/our-story)
+  Updated: 2026-12-29T07:56:41Z
+- [Size Guide](https://tavalli.com/pages/size-guide)
+  Updated: 2026-12-30T06:34:44Z
 
 ## Policies
 
 - [Privacy Policy](https://tavalli.com/policies/privacy-policy)
-  Updated: 2026-11-16T07:00:37Z
+  Updated: 2026-12-29T06:21:53Z
 - [Shipping Policy](https://tavalli.com/policies/shipping-policy)
-  Updated: 2026-11-16T07:01:16Z
+  Updated: 2026-12-29T05:54:04Z
 - [Refund Policy](https://tavalli.com/policies/refund-policy)
-  Updated: 2026-11-16T07:00:10Z
+  Updated: 2026-12-29T05:43:51Z
 - [Terms of Service](https://tavalli.com/policies/terms-of-service)
-  Updated: 2026-11-16T07:00:55Z
+  Updated: 2026-12-29T06:30:04Z
 - [Contact Information](https://tavalli.com/policies/contact-information)
-  Updated: 2026-11-16T07:01:39Z
+  Updated: 2026-12-29T06:01:14Z
 
 ## Optional
 
