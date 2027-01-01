@@ -6,12 +6,12 @@
 - Timezone: America/New_York
 - Created At: 2026-07-30T15:42:18Z
 - Contact Email: teodorobgarcia@yahoo.com
-- Updated At: 2026-12-24T00:24:05.695Z
+- Updated At: 2027-01-01T00:22:16.302Z
 
 ## Products
 
 - [Heavyweight Hoodie P2016](https://andrea10-store.myshopify.com/products/heavyweight-hoodie-p2016): Your everyday layer for cooler days. This heavyweight pullover hoodie combines warm cotton-blend fleece with a standard fit, pre-shrunk fabric, and reinforced seams. Wear it with jeans for an easy everyday look or layer it up when the temperature drops. Its substantial fleece and structured construction make it a dependable wardrobe staple. Heavyweight cotton/polyester 3-end fleece, approximately 10 oz (330 g) Standard fit for easy everyday wear Pre-shrunk fabric to help maintain a consistent fit Split-stitch double-needle seams for durability Ribbed cuffs and waistband for a snug feel Back neck tape and a tear-away label for added comfort Side-seamed construction for structure and flexibility
-  Updated: 2026-12-23T22:45:11Z
+  Updated: 2026-12-31T21:57:05Z
   Vendor: SpectraUSA
   Product Type: Fleece
   Availability: Available
@@ -341,7 +341,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/2a27b788b26c1050_c128390c-c03c-4d66-a38c-c46f36582d4f.jpg?v=1794800463
     Price: $54.99 USD
 - [Justin Men's Faux Leather Bomber Jacket](https://andrea10-store.myshopify.com/products/justin-mens-faux-leather-bomber-jacket): A classic bomber silhouette gives this faux leather jacket a clean, versatile profile. Traditional bomber jacket with single snap and center front zip closure, two buttoned hand pockets and Ribbed collar, cuffs, and hem complete the design. Traditional bomber jacket with single snap and center front zip closure Two buttoned hand pockets Ribbed collar, cuffs, and hem One interior snap pocket on the left side One interior phone pocket on the left side Product code: WBM-2007VGL ✦ Care Instructions Wipe surface marks gently with a microfiber cloth dampened with warm water. Allow the garment to air-dry naturally.
-  Updated: 2026-12-23T20:51:21Z
+  Updated: 2026-12-29T06:34:46Z
   Vendor: Whet Blu NYC
   Product Type: Men's Vegan Faux Leather jacket
   Availability: Available
@@ -550,7 +550,7 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/S5936e521f2a74ce68328f20980a7cccaB.jpg?v=1794807793
   Price: $169.99 USD
 - [100 ml Glass Oil Spray Bottle for Cooking & BBQ](https://andrea10-store.myshopify.com/products/oil-spray-bottle-dispenser-sprayer-olive-kitchen-accessories-gadget-cooking-bbq-barbeque-tools-utensils-sets-oil-spritzer-for-salad-bbq-retro-portable-cooking-frying-barbeque-oil-spray-meat-grilling-spray-bottle-for-bbq): Keep your favorite cooking oil close at hand for everyday meal prep. This 100 ml glass spray bottle is designed for adding oil to salads and food prepared for baking, roasting, grilling, and frying. 100 ml capacity: A compact bottle for your kitchen routine. Glass bottle with PP spray head: Dispense oil using the push-button sprayer. Refilling funnel included: Helps guide oil into the bottle. Versatile use: Suitable for cooking oils and vinegar. Usage note: Spray performance varies with the thickness of the liquid. Oil may spray differently from water; adjust the distance from your food as needed.
-  Updated: 2026-12-17T00:27:02Z
+  Updated: 2026-12-25T19:08:06Z
   Vendor: Stevvex
   Product Type: HM78BB753FJN
   Availability: Available
@@ -622,7 +622,7 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/8091134-S3.jpg?v=1794808905
   Price: $40.00 USD
 - [5/6/7 Feet Artificial Christmas Tree Hinged Xmas Tree with 7 Lighting Modes](https://andrea10-store.myshopify.com/products/5-6-7-feet-artificial-christmas-tree-hinged-xmas-tree-with-7-lighting-modes): DirectDeals 5/6/7 Feet Artificial Christmas Tree with 7 Lighting ModesCelebrate the holidays with a stunning, lifelike Christmas tree designed for easy assembly and brilliant illumination. This artificial tree captures the classic charm of real pines with the convenience of durable, fireproof materials and customizable lighting to create the perfect festive atmosphere.Features & Benefits 510 to 990 vibrant, high-quality PVC branch tips mimic natural pine needles Fireproof, anti-fading, non-allergic, and odorless leaves ensure safety and longevity Equipped with 400 to 1000 warm white LED lights offering 7 selectable lighting modes Memory function restores your last chosen lighting mode automatically for convenience Includes a light controller and UL  power adapter for safe, easy use Automatically expands branches via hinged connections for quick setup Two or three-section design enables effortless assembly and compact storage Folding metal stand provides sturdy support and protects flooring with foot pads Versatile decoration for family gatherings, holiday parties, and school events Material & BuildThis tree is crafted from premium PVC that is fireproof, resistant to fading, hypoallergenic, and odor-free, ensuring both safety and durability. Its hinged branch design and folding metal stand facilitate easy setup and stable positioning on any floor.Use Cases / ApplicationsIdeal for enhancing holiday décor in your home, office, or event space, this artificial Christmas tree brings festive light and warmth to any gathering. Its multiple sizes (5, 6, and 7 feet) and versatile lighting options suit various room sizes and styles.Care and ShippingAssembly is required but straightforward thanks to the hinged branches and sectional design. Protective foot pads avoid floor scratches. The tree ships securely packaged to ensure it arrives in perfect condition. ⚠️ California Proposition 65 WARNING: This product contains chemicals known to the State of California to cause cancer and birth defects or other reproductive harm. See www.P65Warnings.ca.gov.
-  Updated: 2026-12-23T12:00:06Z
+  Updated: 2026-12-31T12:03:26Z
   Vendor: DirectDeals
   Product Type: 
   Availability: Available
@@ -640,7 +640,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/5_6_7_Feet_Artificia_1760668729394122_194827.jpg?v=1794809017
     Price: $229.83 USD
 - [ECCJ LED String Lights 3*AA Battery Operated Waterproof Fairy Christmas For Holiday Party](https://andrea10-store.myshopify.com/products/eccj-led-string-lights-3-aa-battery-operated-waterproof-fairy-christmas-for-holiday-party): Add a festive glow to windows, doorways, walls, or your Christmas tree with ECCJ LED string lights. Choose the color and length that suit your decorating plans. Brand: ECCJ Colors: Multicolor, White, or Warm White Length and LED options: 1 m with 10 LEDs, 2 m with 20 LEDs, 4 m with 40 LEDs, 10 m with 80 LEDs, or 20 m with 160 LEDs Select your preferred color and length from the product options before adding to cart.
-  Updated: 2026-12-17T07:24:51Z
+  Updated: 2026-12-30T07:19:14Z
   Vendor: Living Perfectly You
   Product Type: 
   Availability: Available
@@ -705,338 +705,6 @@
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/S826a1cc552e84ffdb8c6e866ec8e6ec33.webp?v=1794809036
     Price: $12.95 USD
-- [Foudy Women's Longsleeve Workout Top](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top): Channeling the spirit of one of the greatest champions of women's football, two time World Cup and Olympic champion Julie Foudy, we carefully contoured this luxuriously soft long sleeve so you can move masterfully on the field...and own it in a women's long sleeve workout top. Not too tight, it’s fitted through the chest with a longer hem to fall just right, and comes with low profile thumbholes when you want more coverage. The captain’s seaming on the upper arm adds a little authority as we honor the leader in you.
-  Updated: 2026-12-17T00:27:04Z
-  Vendor: Goal Five
-  Product Type: Training
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/FOUDY-LS-TRAINING-TOP_WHITE_2141.jpg?v=1794813843
-  - [White / XS](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238406437)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_White.jpg?v=1794813843
-    Price: $82.83 USD
-  - [White / S](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238439205)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_White.jpg?v=1794813843
-    Price: $82.83 USD
-  - [White / M](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238471973)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_White.jpg?v=1794813843
-    Price: $82.83 USD
-  - [White / L](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238504741)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_White.jpg?v=1794813843
-    Price: $82.83 USD
-  - [White / XL](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238537509)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_White.jpg?v=1794813843
-    Price: $82.83 USD
-  - [Ash Heather / XS](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238570277)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_Ash_Heather.jpg?v=1794813843
-    Price: $82.83 USD
-  - [Ash Heather / S](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238603045)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_Ash_Heather.jpg?v=1794813843
-    Price: $82.83 USD
-  - [Ash Heather / M](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238635813)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_Ash_Heather.jpg?v=1794813843
-    Price: $82.83 USD
-  - [Ash Heather / L](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238668581)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_Ash_Heather.jpg?v=1794813843
-    Price: $82.83 USD
-  - [Ash Heather / XL](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238701349)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_Ash_Heather.jpg?v=1794813843
-    Price: $82.83 USD
-  - [Black / XS](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238734117)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_Black.jpg?v=1794813843
-    Price: $82.83 USD
-  - [Black / S](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238766885)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_Black.jpg?v=1794813843
-    Price: $82.83 USD
-  - [Black / M](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238799653)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_Black.jpg?v=1794813843
-    Price: $82.83 USD
-  - [Black / L](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238832421)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_Black.jpg?v=1794813843
-    Price: $82.83 USD
-  - [Black / XL](https://andrea10-store.myshopify.com/products/foudy-womens-longsleeve-workout-top?variant=54527238865189)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Foudy_Longsleeve_-_Black.jpg?v=1794813843
-    Price: $82.83 USD
-- [Advance Women's Training Top](https://andrea10-store.myshopify.com/products/advance-womens-training-top): Whether you’re training on the field or in the gym, the Advance Women's Training Top is designed for comfort. Its moisture-wicking, super-soft fabric keeps you dry and feels great against your body when competing with your teammates to reach next level greatness. You won’t want to train (or relax) in anything else.
-  Updated: 2026-12-19T17:34:01Z
-  Vendor: Goal Five
-  Product Type: Training
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Advance-Training-Top-Ash-Heather_a6ed0820-2dcb-4352-8657-09458b056924.jpg?v=1794813861
-  - [Ash/Heather / XS](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239553317)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Ash_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Ash/Heather / S](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239586085)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Ash_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Ash/Heather / M](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239618853)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Ash_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Ash/Heather / L](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239651621)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Ash_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Ash/Heather / XL](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239684389)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Ash_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Melon Heather / XS](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239717157)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Melon_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Melon Heather / S](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239749925)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Melon_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Melon Heather / M](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239782693)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Melon_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Melon Heather / L](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239815461)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Melon_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Melon Heather / XL](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239848229)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Melon_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Turquoise Heather / XS](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239880997)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Turquoise_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Turquoise Heather / S](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239913765)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Turquoise_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Turquoise Heather / M](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239946533)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Turquoise_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Turquoise Heather / L](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527239979301)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Turquoise_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Turquoise Heather / XL](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527240012069)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Turquoise_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [White / XS](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527240044837)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_White.jpg?v=1794813861
-    Price: $51.38 USD
-  - [White / S](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527240077605)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_White.jpg?v=1794813861
-    Price: $51.38 USD
-  - [White / M](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527240110373)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_White.jpg?v=1794813861
-    Price: $51.38 USD
-  - [White / L](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527240143141)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_White.jpg?v=1794813861
-    Price: $51.38 USD
-  - [White / XL](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527240175909)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_White.jpg?v=1794813861
-    Price: $51.38 USD
-  - [Grey Heather / XS](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527240208677)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Grey_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Grey Heather / S](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527240241445)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Grey_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Grey Heather / M](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527240274213)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Grey_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Grey Heather / L](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527240306981)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Grey_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-  - [Grey Heather / XL](https://andrea10-store.myshopify.com/products/advance-womens-training-top?variant=54527240339749)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Advanced_Training_Top_-_Grey_Heather.jpg?v=1794813861
-    Price: $26.18 USD
-- [G5 Everyday Women's Performance Workout Top](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top): When we say everyday we mean everyday. You will live in this top. It’s roomy, but not oversized and it’s built for literally any and every activity. The G5 Everyday Performance Top is so soft; like your favorite-old-worn-in-tee soft. Wear it on a run or just out and about. It’s the only top you need.
-  Updated: 2026-12-17T00:27:05Z
-  Vendor: Goal Five
-  Product Type: Training
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/everyday-performance-top-white-side.jpg?v=1794813870
-  - [White / XS](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527240798501)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_White.jpg?v=1794813870
-    Price: $72.34 USD
-  - [White / S](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527240831269)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_White.jpg?v=1794813870
-    Price: $72.34 USD
-  - [White / M](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527240864037)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_White.jpg?v=1794813870
-    Price: $72.34 USD
-  - [White / L](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527240896805)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_White.jpg?v=1794813870
-    Price: $72.34 USD
-  - [White / XL](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527240929573)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_White.jpg?v=1794813870
-    Price: $72.34 USD
-  - [White / XXL](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527240962341)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_White.jpg?v=1794813870
-    Price: $72.34 USD
-  - [Nectar / XS](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527240995109)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_Nectar.jpg?v=1794813870
-    Price: $72.34 USD
-  - [Nectar / S](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527241027877)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_Nectar.jpg?v=1794813870
-    Price: $72.34 USD
-  - [Nectar / M](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527241060645)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_Nectar.jpg?v=1794813870
-    Price: $72.34 USD
-  - [Nectar / L](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527241093413)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_Nectar.jpg?v=1794813870
-    Price: $72.34 USD
-  - [Nectar / XL](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527241126181)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_Nectar.jpg?v=1794813870
-    Price: $72.34 USD
-  - [Nectar / XXL](https://andrea10-store.myshopify.com/products/g5-everyday-womens-performance-workout-top?variant=54527241158949)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Tops_-_Everyday_Performance_-_Nectar.jpg?v=1794813870
-    Price: $72.34 USD
-- [Sheva Women's High Rise Running Shorts](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts): Whether you’re training with your team or hitting your PR mile time, the Sheva is fit to support you on your road to greatness. This style brings silky soft fabric along with a higher rise, built-in brief liner, and a secure zip side pocket. With a body-skimming fit designed for maximum mobility and comfort, the Sheva women's running short is set to be the go-to running short of the season (and every season).Attention to detail is why the Sheva running short is built different for women. The flattering, pleated construction gives you just enough room to breathe while the knit waistband stays flat in place. Chase your goals in shorts that keep you zeroed in on the road ahead.
-  Updated: 2026-12-18T22:55:46Z
-  Vendor: Goal Five
-  Product Type: Training
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/SHEVA-TRAINING-SHORT_LIMELIGHT_3587.jpg?v=1794813936
-  - [Hot Coral / XS](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527244894501)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Hot_Coral.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Hot Coral / S](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527244927269)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Hot_Coral.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Hot Coral / M](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527244960037)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Hot_Coral.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Hot Coral / L](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527244992805)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Hot_Coral.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Hot Coral / XL](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245025573)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Hot_Coral.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Black / XS](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245058341)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Black_1.jpg?v=1794813936
-    Price: $56.62 USD
-  - [Black / S](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245091109)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Black_1.jpg?v=1794813936
-    Price: $56.62 USD
-  - [Black / M](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245123877)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Black_1.jpg?v=1794813936
-    Price: $56.62 USD
-  - [Black / L](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245156645)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Black_1.jpg?v=1794813936
-    Price: $56.62 USD
-  - [Black / XL](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245189413)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Black_1.jpg?v=1794813936
-    Price: $56.62 USD
-  - [Malachite / XS](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245222181)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Malachite.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Malachite / S](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245254949)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Malachite.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Malachite / M](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245287717)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Malachite.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Malachite / L](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245320485)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Malachite.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Malachite / XL](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245353253)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Malachite.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Dark Moss / XS](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245386021)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Dark_Moss.jpg?v=1794813936
-    Price: $56.62 USD
-  - [Dark Moss / S](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245418789)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Dark_Moss.jpg?v=1794813936
-    Price: $56.62 USD
-  - [Dark Moss / M](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245451557)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Dark_Moss.jpg?v=1794813936
-    Price: $56.62 USD
-  - [Dark Moss / L](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245484325)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Dark_Moss.jpg?v=1794813936
-    Price: $56.62 USD
-  - [Dark Moss / XL](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245517093)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Dark_Moss.jpg?v=1794813936
-    Price: $56.62 USD
-  - [Limelight / XS](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245549861)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Limelight.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Limelight / S](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245582629)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Limelight.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Limelight / M](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245615397)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Limelight.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Limelight / L](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245648165)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Limelight.jpg?v=1794813935
-    Price: $56.62 USD
-  - [Limelight / XL](https://andrea10-store.myshopify.com/products/sheva-womens-high-rise-running-shorts?variant=54527245680933)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Goal5_-_Shorts_-_Sheva_High_Rise_-_Limelight.jpg?v=1794813935
-    Price: $56.62 USD
 - [Men's Wrinkle-Resistant Non-Iron Formal Business Casual Premium Ice Silk Dress Shirt](https://andrea10-store.myshopify.com/products/mens-wrinkle-resistant-non-iron-formal-business-casual-premium-ice-silk-dress-shirt): Style: European and American stylePattern Type: Solid colorSleeve Length: Long sleeveNeckline: Flip collarFabric: Polyester (polyester fiber)Color: White, Light blue, Black, Dark gray, Dark blue, Lake green, Khaki, Burgundy, Hazy blueSize: M, L, XL, 2XL, 3XL, 4XLMaterial: Blended synthetic fiberUnit:Cm Size Bust(cm) Waist(cm) Hip(cm) Shoulder Width(cm) Sleeve Length(cm) Neck Circumference(cm) Garment Length(cm) 37 94 86 92 42.4 58.5 37 70.5 38 98 90 96 43.6 60 38 72 39 102 94 100 44.8 61 39 73 40 106 98 104 46 62 40 74 41 110 102 108 47.2 63 41 75 42 114 106 112 48.4 64 42 76 43 118 110 116 49.6 64.5 43 77 44 122 114 120 50.8 65 44 78 45 126 118 124 52 65.5 45 79 46 130 122 128 53.2 66 46 79.5
   Updated: 2026-12-17T00:27:06Z
   Vendor: American Smart
@@ -1224,7 +892,7 @@
     Availability: Available
     Price: $26.30 USD
 - [OMEGA ITALY Men’s Long-Sleeve Dress Shirt](https://andrea10-store.myshopify.com/products/mens-omega-italy-long-sleeve-dress-shirts-s-l-rn153145): Dress for work or special occasions in this OMEGA ITALY long-sleeve shirt. Made from a 60% cotton and 40% polyester blend, it features a classic point collar, double-button cuffs, a seven-button front, and a single chest pocket. Available in sizes S–L.
-  Updated: 2026-12-18T23:53:41Z
+  Updated: 2026-12-30T23:42:26Z
   Vendor: Oly's Home Fashion
   Product Type: 
   Availability: Available
@@ -1430,7 +1098,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/71BppZhE5UL._AC_SY550_4bb58f7f-43c7-42f8-97ed-e1cf7febc27f.jpg?v=1794814948
     Price: $28.78 USD
 - [Compression Packing Cube Set](https://andrea10-store.myshopify.com/products/compression-packing-cube-set): Take your travel game to the next level with the NEW Compression Packing Cube Set. Now with premium YKK Zippers! Skip the extra fees of a checked bag- eliminate the bulk and use a carry-on instead! Compression packing cubes that fit perfectly in the Island Hopper Travel Backpack. The cubes have the option to unzip and open up to 3.5 inches thick, or you can compress them down, zip the sides and reduce the thickness to 2 inches to save space. Dimensions: Medium Compression Packing Cube: 10.5" (L) x 7.5" Large Size Compression Cube:15" (L) x 10" (W) One Large Laundry/Shoe Bag: 17" (L) x 12.5" (W) 3-Pack: 1 Large, 1 Small Compression Packing Cube and 1 Laundry/Shoe Bag 5-Pack: 2 Large, 2 Small Compression Packing Cube and 1 Laundry/Shoe Bag 6-Pack: 2 Large, 2 Small Compression Packing Cube and 1 Laundry/Shoe Bag and 1 Rectangular Packing Cube that does not compress (perfect for socks, underwear and electronics Compression packing cubes help you with packaging your clothes for upcoming trips by compressing the air out of them. These are not your typical vacuum bags-these expandable cubes use a two zipper system to help eliminate the extra bulk when packing your luggage. The zippers literally compress your clothes together and eliminate wasted space. Compression packing cubes help you with packaging your clothes for upcoming trips by compressing the air out of them. These are not your typical vacuum bags-these expandable cubes use a two zipper system to help eliminate the extra bulk when packing your luggage. The zippers literally compress your clothes together and eliminate wasted space. Our ripstop Polyurethane fabric stands up to nonstop travel. It is ultra lightweight and durable and as well as being more reliable than even nylon alternatives for packing cubes. Polyurethane fabric is water resistant to help keep moisture out of your clothes wherever they’re packed. Zipper on the packing cubes all have reinforced zipper stops. Zippers used for expanding/compressing function of bags have been reinforced with double stitching as well. Use our laundry bag as a shoe bag or to pack dirty laundry in and keep your suitcase or backpack organized.
-  Updated: 2026-12-21T02:51:16Z
+  Updated: 2026-12-31T13:52:26Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1448,7 +1116,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/compression-packing-cube-5pack.png?v=1794841057
     Price: $34.99 USD
 - [The Island Hopper Travel Backpack 28L](https://andrea10-store.myshopify.com/products/the-island-hopper-travel-backpack-28l): Meet the Island Hopper 28L Travel Backpack, built to keep your short-trip essentials organized and easy to reach.The suitcase-style opening makes packing straightforward, while a padded compartment holds a laptop up to 16 inches. Dedicated pockets help separate your documents, chargers, and smaller essentials.A water-resistant exterior helps protect against light moisture. Padded shoulder straps and an adjustable chest strap help keep the bag comfortable and secure on the move.With 28 liters of capacity and dimensions of 19 × 11.5 × 9 inches, it’s a practical choice for weekend trips and everyday travel. Check your airline’s baggage limits before flying.Pack with a plan. Spend less time digging through your bag.
-  Updated: 2026-12-23T16:35:06Z
+  Updated: 2026-12-29T20:00:36Z
   Vendor: COR Surf
   Product Type: Backpacks
   Availability: Available
@@ -1484,7 +1152,7 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Photo_-_Kayak_Sling_1.jpg?v=1794843168
   Price: $34.99 USD
 - [Changing Towel Poncho | Solid Colors | Medium and Large](https://andrea10-store.myshopify.com/products/changing-towel-poncho-solid-colors-medium-and-large): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, stays light and soft when wet Remains Odor Free unlike a soggy wet Towel. Unisex Poncho - Anyone can wear it! Now Available in 2 sizes - New Medium Size for Smaller Adults and Big Kids! Warm Front POCKETS Roomy hood allows you to dry your hair and stay warm on windy mornings. Dimensions: Large: 41" x 35" (145 x 80cm) Medium: 36" X 25" (91.5 X 63.5) Small: Check the Kids Page Dimensions: Length: 40" - Width: 32" - Neckline: 11.5" READ MORE about our ponchos!
-  Updated: 2026-12-24T00:23:51Z
+  Updated: 2026-12-31T19:33:47Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -1529,7 +1197,7 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/change_poncho_surfer_large_adult_desert_sand_corsurf_cor.jpg?v=1794843168
   Price: $39.99 USD
 - [Aero Roof Rack Pads 19" or 28" - For Large Aero Bars](https://andrea10-store.myshopify.com/products/aero-roof-rack-pads-19-or-28-for-large-aero-bars): Large Size for Wide, Aero Style Cross-Bars COR Surf Roof Car and Truck Rack Pads are the answer to a more aerodynamic foam pad for your existing roof rack crossbars. These rack pads fit most large Aero Style car racks like Thule, Yakima, Rhino and more. Protect your surfboards, paddleboards or kayak while driving out to your spot. Set of two rack pads Durable 600D oxford fabric with PVC coating. With 50+ anti-UV to keep the color from fading in the sun. Only pads on top of bar for sleek fit Fits Wide Aero style bars - Perfect with Thule or Yakima Super strong velcro fastening 5 Year Limited Warranty
-  Updated: 2026-12-23T15:26:56Z
+  Updated: 2026-12-30T02:08:26Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1559,7 +1227,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/aero_rack_pad_19_corsurf.png?v=1794843168
     Price: $34.99 USD
 - [Round Roof Rack Pads for Surf and SUP | Long 28" or Short 19"](https://andrea10-store.myshopify.com/products/round-roof-rack-pads-for-surf-and-sup-long-28-or-short-19): Durable 600D oxford fabric with PVC coating. With 50+ anti-UV to keep the color from fading in the sun. ROBUST 2/3" FOAM CORE combines with Outer which is Hardwearing, Tough, and Water Resistant - with nylon sleeve inner FITS ALL standard round and square fixed crossbars [not compatible with oval / aero style crossbars] DISCREET BRANDING logos are less than 5" - so you don't feel like a moving billboard!
-  Updated: 2026-12-17T00:27:11Z
+  Updated: 2026-12-30T21:56:07Z
   Vendor: COR Surf
   Product Type: Surf Racks
   Availability: Available
@@ -1573,14 +1241,14 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Round_Rack_Pad_19_cor_surf.jpg?v=1794843168
     Price: $36.99 USD
 - [Tribal Tech Changing Poncho - Medium (Small Adults/Big Kids)](https://andrea10-store.myshopify.com/products/tribal-tech-changing-poncho-medium-small-adults-big-kids): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. ONE SIZE FITS ALL but recommended for anyone 5ft - 6"3 Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Medium: 47 x 29.5(119 x 75cm) READ MORE about our ponchos!
-  Updated: 2026-12-22T01:22:03Z
+  Updated: 2026-12-30T20:04:26Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/change_poncho_surfer_large_medium_tribal_corsurf_cor.jpg?v=1794843168
   Price: $17.97 USD
 - [Knight Rider Changing Poncho -  Large](https://andrea10-store.myshopify.com/products/knight-rider-changing-poncho--large): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. New from COR Surf, the Knight-Rider Poncho has that retro look with a hint of 80's style stone-wash mixed-in Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. ONE SIZE FITS ALL but recommended for anyone 5ft - 6"3 Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Large Dimensions: 57 x 31.5" (145 x 80cm) READ MORE about our ponchos!
-  Updated: 2026-12-17T00:27:13Z
+  Updated: 2026-12-28T05:13:25Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -1675,15 +1343,8 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/change_poncho_surfer_large_adult_tribal_corsurf_cor.jpg?v=1794843168
   Price: $19.45 USD
-- [Wetsuit Changing Mat](https://andrea10-store.myshopify.com/products/wetsuit-changing-mat): Super tough, perfect for changing out of your wetsuit and leaving in your car. Can be washed down - Won't leak if a damp wetsuit is left inside Doubles as a Bag, Draw String and Barrel Lock Closure Converts to Wet bag. Protects Wetsuit from Sand and Dirt. Built to Last. Strong PVC-Poly Fabric Dimensions: Laying flat, the Changing Mat measures over 38" in diameter.
-  Updated: 2026-12-22T17:00:07Z
-  Vendor: COR Surf
-  Product Type: Accessories
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/wetsuit-changing-bag-mat-surfing-waterproof-corsurf_9eb37507-149b-445c-a1b0-8aec45fdf2c7.jpg?v=1794843168
-  Price: $24.99 USD
 - [Dry Bags: 3L, 5L, 10L or 15L](https://andrea10-store.myshopify.com/products/dry-bags-3l-5l-10l-or-15l): NOW AVAILABLE IN 4 SIZES! Lightweight Compact and Durable: Made from ripstop tarpaulin with sturdy welded seam which is designed for years usage, tear, rip and puncture proof. Perfect for almost any extreme adventure you imagine. Shoulder Strap Included with all Dry Bags. Easily removable and adjustable. Waterproof Guarantee: Solid roll-top closure system provides secure watertight seal. Keep your gear dry in any wet situation where the bag is not fully submerged. Protect your valuables from water, snow, mud and sand. Easy Operation and Cleaning: Just put your gear in bag, grab top woven tape and roll down tightly 3 to 5 times and then plug buckle to complete seal, whole process is very quick. Dry sack is easy to wipe clean due to its smooth surface. Versatility: The dry sack can float on water after rolled and buckled, so you can track your gear easily. Perfect for boating, kayaking, paddling, sailing, canoeing, surfing or having fun on the beach. A nice Holiday Gift for families and friends. Dimensions (Not expanded) Length x Width x Depth: 3L: 12.5" x 9" x 5"5L: 16" x 11" x 6.5"10L: 18" x 12.5" x 6"15L: 19.5" x 13.5" x 8"
-  Updated: 2026-12-21T20:54:26Z
+  Updated: 2026-12-28T17:25:18Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1721,7 +1382,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Blue-Hawaii.png?v=1794843169
     Price: $19.45 USD
 - [Quick-Dry  Eco Travel Towels](https://andrea10-store.myshopify.com/products/quick-dry-eco-travel-towels): Exceptional Absorption & Rapid Drying - Absorbs an impressive 4 times its weight in water and dries 2 times as fast as traditional cotton towels, Environmentally Friendly - Crafted from 100% post-consumer waste, mainly recycled plastic bottles. Approximately 13 plastic bottles were repurposed to create this product,  by the Global Recycled Standard. Practical Lightweight Design - Microsuede Material is super soft and wicks-away sand and dirt NEW Larger Size - Over 5 ft., allows you to lay-out on the beach in comfort and wrap yourself dry. Now even lighter and more compact - Comes with a carrying case for easy travel or hiking. Dimensions: 62" x 30" (155 x 75cm)
-  Updated: 2026-12-17T00:27:16Z
+  Updated: 2026-12-25T19:47:32Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1735,7 +1396,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/eco-travel-beach-towel-sand-resistant-kailua.png?v=1794843169
     Price: $28.88 USD
 - [Triple Surfboard Wall Rack | Bamboo Rack Perfect for Surf, Wakeboards, Snowboards, Skateboards](https://andrea10-store.myshopify.com/products/triple-surfboard-wall-rack-bamboo-rack-perfect-for-surf-wakeboards-snowboards-skateboards): The number one  board rack for over 20 years Fits Any Board: Perfect for surfboards, longboards, wakeboards, snowboards, and kiteboards of all sizes. Flexible Display Options: Use the center arm for a single board, or remove it to display two boards side-by-side. Secure Notch Design: Each arm features notches on the ends that keep your boards firmly in place without slipping. Eco-Friendly & Durable: Crafted from solid, sustainably sourced wood with a protective rubber strip to prevent scratches. Easy Installation: Includes all necessary mounting hardware for quick and hassle-free setup. Dimensions: 23.5" in height. Arms are 14" in length and the distance between each arm is 7" Recommended distance apart is 3-5 ft depending on length of board
-  Updated: 2026-12-22T21:43:46Z
+  Updated: 2026-12-30T15:32:37Z
   Vendor: COR Surf
   Product Type: Surf Racks
   Availability: Available
@@ -1749,7 +1410,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/surfboard_wall_storage_rack_dark_wood.jpg?v=1794843168
     Price: $79.99 USD
 - [Kids Changing Towel Poncho - Solid Colors](https://andrea10-store.myshopify.com/products/kids-changing-towel-poncho-solid-colors): NEW Medium Size for Bigger Kids and Petite Adults! COR Surf changing poncho towel for kids - a must-have when your little one hits the beach or pool. COR Surf poncho towels make it easy for your little one to dry off when he or she gets out of the water while keeping warm at the same time. The microfiber material is lighter and softer than pure cotton makes changing in and out of your wetsuit easy, comfortable, and warm. Lightweight Microfiber material that dries fast and stays odor free. Kids can easily change into dry clothes Soft front pocket for keeping hands warm. After hundreds of washes the color will be vibrant and the material will be soft and cozy. Sizes: One size fits all (3 to 8 years old) Dimensions: 29 x 19" (73.5 x 48cm) Medium(Teen): 36" X 25" (91.5 X 63.5) - New Medium Size is great for bigger kids, teens and smaller adults! READ MORE about our ponchos! COR SURF is a family run company of Surfers and Paddle Boarders that's been around since 2003. Our products work because we designed them all with our family and friends in mind. We are constantly testing them ourselves. We are so confident that you will like our products, that if you return them within 60 days, we will give you a full refund no questions asked.
-  Updated: 2026-12-18T00:50:38Z
+  Updated: 2026-12-28T21:39:32Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -1809,7 +1470,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/aero-combo-green.png?v=1794843175
     Price: $68.99 USD
 - [Round Rack Pad and "No-Scratch" Tie Down Combo](https://andrea10-store.myshopify.com/products/round-rack-pad-and-no-scratch-tie-down-combo): Everything you need to get your boards to the beach! Set of two rack pads, Durable 600D oxford fabric with PVC coating With 50+ anti-UV to keep the color from fading in the sun Fits Wide Round of Square style bars - Super strong velcro fastening 10' Silicone Buckle "No Scratch" Tie down Strap with carrying case Made with 1.5mm thick dura soft nylon so your boards stay scratch free without sacrificing strength. The oversized stainless steel cam has been designed so large or small fingers can access it easily and we wrapped it in silicone sleeve to make sure your cars paint job doesn't pick up dings 250 lb. 1" Soft Nylon. WORKING LOAD LIMIT 700 lb. BREAK STRENGTH
-  Updated: 2026-12-17T00:27:18Z
+  Updated: 2026-12-27T17:42:26Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1823,14 +1484,14 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/roundcombo28.png?v=1794843175
     Price: $59.99 USD
 - [Bamboo Surfboard Display Stand | Longboards or Shortboards](https://andrea10-store.myshopify.com/products/bamboo-surfboard-display-stand-longboards-or-shortboards): A beautiful, eco-friendly piece to display your prized possession. Product Highlights Works with ANY Size Board - Longboards and Shortboards Protective rubber base plate will protect the rail Beautiful bamboo polished wood grain Adjustable arms will customize to your boards size Easy to assemble, no additional hardware required Product Dimensions Height - 32” Width - 16" to 26.5” Base - 12” x 18” Show off your board in style!
-  Updated: 2026-12-17T00:27:18Z
+  Updated: 2026-12-31T16:42:47Z
   Vendor: COR Surf
   Product Type: Surf Racks
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/corsurf_bamboo_surfboard_stand.png?v=1794843175
   Price: $110.99 USD
 - [Aero Roof Rack Pads Two Sizes 28" and 19" - Narrow Flat Bars](https://andrea10-store.myshopify.com/products/aero-roof-rack-pads-two-sizes-28-and-19-narrow-flat-bars): NEW Smaller Size for Small and Narrow Plank Style Factory Sized Crossbars! COR Surf Roof Rack Pads are the answer to a more aerodynamic foam pad for your existing roof rack crossbars. Our rack pads fit most factory car racks. Protect your surfboards, paddleboards or kayak while driving out to your spot. Set of two rack pads Durable 600D oxford fabric with PVC coating. With 50+ anti-UV to keep the color from fading in the sun. Only pads on top of bar for sleek fit Fits, flat bars that come on most stock, factory racks. Super strong velcro fastening 5 Year Limited Warranty
-  Updated: 2026-12-17T00:27:18Z
+  Updated: 2026-12-28T16:56:53Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1844,7 +1505,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/aero_rack_pad_28_9fb845ad-cc7d-491e-a0a5-b39f8c05f925.png?v=1794843176
     Price: $39.99 USD
   - [28" / Green](https://andrea10-store.myshopify.com/products/aero-roof-rack-pads-two-sizes-28-and-19-narrow-flat-bars?variant=54535592968485)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/aero-roof-rack-pads-surf-paddle-kayak-28-small-green-hawaiian-corsurf_bdc597e8-c15e-42b5-b258-4739a594ce8e.png?v=1794843177
     Price: $39.99 USD
 - [Freestanding Surfboard Floor Stand](https://andrea10-store.myshopify.com/products/freestanding-surfboard-floor-stand): A Sleek, Minimalist Design to Easily Store your Board! NO Center Fin Required. The tail of the board just slides in. The pressure from the two side will hold the board in place. EASY to take on and off STURDY RACK capable of holding ANY size surfboard The COR Surfboard Floor Stand works with Longboards and select Paddleboards The Perfect Gift for Any Boarder, STORE YOUR BOARD IN STYLE! EASY ASSEMBLY no additional hardware required.
@@ -1855,7 +1516,7 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/corsurf_surfboard_stand_metal.png?v=1794843179
   Price: $89.99 USD
 - [Scratch Resistant Silicone Tie Down Straps 10 & 15 ft](https://andrea10-store.myshopify.com/products/scratch-resistant-silicone-tie-down-straps-10-15-ft): Won't Scratch or Dent your Car! Secure your boards on your car without worrying about the buckle getting dropped breaking your windows or scratching your paint. Made with 1.5mm thick dura soft nylon so your boards stay scratch free without sacrificing strength. The oversized stainless steel cam has been designed so large or small fingers can access it easily and we wrapped it in silicone sleeve to make sure your cars paint job doesn't pick up dings while you are playing. Storage bag included so your tie downs stay dry and organized in your car. Holds 1-5 boards on your car securely. SUPERIOR TIE DOWNS, SECURES GEAR FAST & EASY: These tie downs are designed to ensure that they hold your cargo in place and prevent damage. The premium cam buckle loop tie down straps are designed to hold any load fast, safely and securely. Spend less time securing your equipment and more time having fun! Our tie downs are  not to scratch and damage your boards or vehicle. With the soft silicone buckle cover innovative design, you won’t have to worry about any hooks or metal damaging your precious cargo. 250 lb. 1" Soft Nylon. WORKING LOAD LIMIT 700 lb. BREAK STRENGTH
-  Updated: 2026-12-18T22:07:26Z
+  Updated: 2026-12-26T23:50:21Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -1869,7 +1530,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/scratch-resistant-tie_downstraps.png?v=1794843179
     Price: $32.99 USD
 - [Kids Changing Towel Poncho - Sarape](https://andrea10-store.myshopify.com/products/kids-changing-towel-poncho-sarape): COR Surf changing poncho towel for kids - a must-have when your little one hits the beach or pool. The microfiber material is lighter and softer than pure cotton makes changing in and out of your wetsuit easy, comfortable, and warm. Lightweight Microfiber material that dries fast and stays odor free. Kids can easily change into dry clothes Soft front pocket for keeping hands warm. After hundreds of washes the color will be vibrant and the material will be soft and cozy Sizes: Small (3 to 8 years old) Medium (Teenagers, Big Kids and Smaller Adults) Small Dimensions: 29 x 19" (73.5 x 48cm) Medium Dimensions: 47 x 29.5" (119 x 75cm) READ MORE about our ponchos!
-  Updated: 2026-12-17T00:27:19Z
+  Updated: 2026-12-28T16:57:37Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -1928,7 +1589,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/3hawaiianbluedrybags.jpg?v=1794843229
     Price: $19.45 USD
 - [The Island Hopper 40L — Carry-On Backpack for 1–2 Week Trips](https://andrea10-store.myshopify.com/products/the-island-hopper-40l-carry-on-backpack-for-1-2-week-trips): Most $250–350 carry-on backpacks are built from the same category of materials you'll find here: weather-resistant TPU-coated fabric, YKK zippers, and a padded, ergonomic harness designed to carry real weight comfortably. The Island Hopper 40L gives you that build quality starting under $140, with enough space for 1–2 weeks of clothes, tech, and gear, sized to stay within most airlines' carry-on limits so you skip the checked-bag fee and the gate-check gamble. Need a smaller travel backpack? Check out our 28L Island Hopper, 34L Hopper 2.0 or the Island Hopper Travel Bundle. NOW With Premium YKK water-resistant zippers, with extra long toggle pulls. Easy access, shock-resistant padded laptop side pocket(up to 17"), makes clearing TSA a breeze, additional pocket for documents, kindle etc next to the laptop sleeve. Clamshell, luggage style opening. Padded waist belt to distribute heavy loads off your shoulders. Waist belt features small zipper pockets on each side Wide, padded, ergonomic shoulder straps with air-vented mesh to wick-away sweat and evenly distribute heavy loads Adjustable chest strap 40L - Well within carry-on size allowance Weather-resistant TPU exterior Two (2) hidden pockets on the back-panel for travel documents. One zipper is hidden under the carry-on luggage handle strap and not visible to the eye. Duffel Bag handle and TPU Coated Top handle for comfortable hand carrying options. Multiple pockets for sunglasses, chargers, snacks etc. Only 3.2 lbs - Super lightweight for all the features Carabiner attachments Dimensions: 19.25h" x 12.25d" x 12.5w" Massive space on the inside for shoes and weeks of travel. READ MORE to find out which travel backpack is right for you. Simply the best carry on backpack for one-bag travelers.
-  Updated: 2026-12-19T23:01:17Z
+  Updated: 2026-12-31T17:02:28Z
   Vendor: COR Surf
   Product Type: Backpacks
   Availability: Available
@@ -1990,14 +1651,14 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Bambooskateboardwallrackwithhelmet.png?v=1794843235
   Price: $19.99 USD
 - [Changing Towel Poncho (Sarape) Medium Size](https://andrea10-store.myshopify.com/products/changing-towel-poncho-sarape-medium-size): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. ONE SIZE FITS ALL but recommended for anyone 5ft - 6"3 Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Medium: 47 x 29.5(119 x 75cm) READ MORE about our ponchos!
-  Updated: 2026-12-17T00:27:23Z
+  Updated: 2026-12-28T05:13:26Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/change_poncho_surfer_medium_sarape_corsurf_cor_8e088445-33ff-4e06-a40e-eb864db3e4dd.jpg?v=1794843235
   Price: $37.99 USD
 - [COR Surf Compact Hanging Toiletry Travel Bag](https://andrea10-store.myshopify.com/products/compact-toiletry-travel-bag): Pack light and keep your daily essentials neatly organized with the COR Surf Compact Hanging Toiletry Travel Bag. Its compact design, easy-access compartments, and hanging buckle make it a practical companion for weekends away and carry-on travel. Organized essentials: A clamshell opening, two front mesh pockets, and elastic bands help keep bottles and toiletries in place. Separate dental storage: A dedicated middle compartment keeps your toothbrush and dental items apart from your other essentials. Extra room: A back pocket provides space for shaving supplies, deodorant, shampoo, and other travel necessities. Easy access: Two-way zippers on the front compartment make it simple to reach what you need. Hang it within reach: Use the hanging buckle to attach the bag to a towel rail. Water-resistant construction: Durable water-repellent nylon helps protect against splashes. Dimensions: 10.04 × 3.54 × 5.12 inches (25.5 × 9 × 13 cm).
-  Updated: 2026-12-17T02:48:39Z
+  Updated: 2026-12-27T17:19:41Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -2007,15 +1668,15 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/toiletry-travelbag-kit-dropp-black_3085a7e9-c65e-4ca3-9723-97eb24d1956f.png?v=1794843236
     Price: $26.45 USD
   - [Dark Blue](https://andrea10-store.myshopify.com/products/compact-toiletry-travel-bag?variant=54535600963877)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/2.1-invideo-anon_bob_2-2.png?v=1794843235
     Price: $26.45 USD
   - [Dark Green](https://andrea10-store.myshopify.com/products/compact-toiletry-travel-bag?variant=54535600996645)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/toiletry-bag-green.png?v=1794843235
     Price: $26.45 USD
 - [Bamboo Guitar Stand](https://andrea10-store.myshopify.com/products/bamboo-guitar-stand): Store your guitar in style with the bamboo guitar stand! Made with Premium Sustainably Sourced Bamboo, our Guitar Stand will hold any type of guitar. Easily holds full size electric guitars and bass, as well as acoustic. Simple to assemble with just three steps! 41" from the Neck to the Base
-  Updated: 2026-12-17T00:27:24Z
+  Updated: 2026-12-28T16:58:26Z
   Vendor: COR Surf
   Product Type: Accessories
   Availability: Available
@@ -2044,7 +1705,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/air-freshener-wave-surfer-4_pack.png?v=1794843241
     Price: $19.95 USD
 - [Waterproof Swim Parka (Pink)](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-pink): Soft, Absorbent and Warm for Chilly, Windy Days Unlike most swim jackets that have a fleece lining which doesn't absorb water, we added a thick, soft terry-towel lining on the inside to help absorb water. (sizes run big) The COR Surf Swim Jacket has an oversize design so you can wear over your wetsuit or clothes and remain comfortable Large hood for keeping your head dry and protected from the wind Premium YKK Zippers extend the life of your jacket and allow for water and wind to stay out Long, over-size sleeves with heavy-duty velcro sleeve cuffs to trap in the heat. Inside chest pocket for cell phone Two extra large, fleece lined zippered front pockets Whether your are swimmer, surfer, triathlete, water polo, you want to stay warm when you get out of the water. Never be cold again with the COR Surf Swim Jacket! 5 Year Warranty READ MORE about our Swim Parkas! HOW TO WEAR + CARE: How to Wear: 1. Adjust the Fit: The parka is designed to be oversized, making it easy to wear over your wetsuit or clothing. Simply slip it on and adjust the oversized hood and velcro cuffs for a snug and secure fit to keep the wind and water out. 2. Use the Pockets: Take advantage of the inside chest pocket to store your cell phone and the large fleece-lined pockets to carry a water bottle or extra towel. These convenient features help you stay organized while keeping your hands free. 3. Stay Warm and Protected: The long sleeves with adjustable cuffs trap heat, while the large hood provides extra protection from wind and rain, keeping you warm and dry. How to Care: 1. Washing Instructions: - Machine Wash: Wash your swim parka inside out in cold water. Avoid using fabric softeners as they can damage the water-repellent coating. - Air Dry: Do not tumble dry. Lay the parka flat or hang it to dry inside out to preserve its shape and fabric. 2. Avoid Regular Washing: To extend the lifespan of your swim parka, try not to wash it frequently. Regular washing can wear down the fabric and affect the waterproof coating. Note: Because this is a microfiber robe we recommend air drying inside-out after each use. This will ensure the fabric dries before the next use. 3. Protect from the Elements: When not in use, store your swim parka in a cool, dry place away from direct sunlight to prevent any fading or degradation of the material. By following these simple care instructions, your swim parka will stay in excellent condition, ensuring you remain comfortable and dry for many adventures to come!
-  Updated: 2026-12-18T01:55:22Z
+  Updated: 2026-12-24T00:52:55Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2083,7 +1744,7 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/sup-wall-mount-bamboo-4.png?v=1794843235
   Price: $34.99 USD
 - [Island Hopper Travel Bundle](https://andrea10-store.myshopify.com/products/island-hopper-travel-bundle): Bundle and Save! THE ULTIMATE CARRY ON TRAVEL BACKPACK for the serious traveler. For anyone that likes to travel light, the Island Hopper is for you. The backpack, folds-out like a suitcase so you can carry all your clothes, extra pair of shoes, toiletries, electronics and charges all while staying organized. The perfect backpack for your carry-on luggage or for a weekend trip. EVERYTHING YOU NEED TO MAKE TRAVELING EASY AND PAINLESS: Set includes The Island Hopper Luggage style carry on travel backpack, our new Compact, water resistant toiletry bag, plus our new set of compression packing cubes, plus an additional laundry bag that doubles as a shoe bag. THE ISLAND HOPPER TRAVEL BACKPACK is built for premium comfort: Wide, padded, ergonomic shoulder straps to evenly distribute heavy loads, with adjustable chest strap. Durable: Built Tough with double stitching and a lifetime guarantee COMPACT TOILETRY BAG: Designed for the serious traveler, the COR Surf toiletry bag is a lightweight, compact toiletry kit that will keep all your essentials organized. Made with a water-resistant exterior with premium waterproof zippers, you can keep your COR Surf toiletry bag in any wet bathroom environment. COMPRESSION PACKING CUBES: Compression packing cubes help you with packaging your clothes for upcoming trips by compressing the air out of them. These are not your typical vacuum bags-these expandable cubes use a two zipper system to help eliminate the extra bulk when packing your luggage. The zippers literally compress your clothes together and eliminate wasted space. THE ISLAND HOPPER BACKPACK HAS: Two hidden pockets on the back panel for travel documents, money, credit cards, or whatever you don’t want the pick-pockets to find. One zipper is hidden under the carry-on luggage handle sleeve and not visible to the eye. READ MORE to find out which travel backpack is right for you.
-  Updated: 2026-12-23T17:43:47Z
+  Updated: 2026-12-31T07:54:52Z
   Vendor: COR Surf
   Product Type: Backpacks
   Availability: Available
@@ -2137,7 +1798,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/travel-2nd-genbackpack-bundle-packing-cube-toiletry-kit-bag-dopp-40L-3-pack-pink.png?v=1794843235
     Price: $144.99 USD
 - [Waterproof Swim Parka (COR Green)](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-cor-green): Stay Warm in any condition with our NEW Heavy-Duty Waterproof Surf Parka. The microfiber towel absorbs moisture and allows you to dry fast in harsh conditions. The outer layer is a water and windproof to protect you from the elements. Never be cold again! The COR Surf Swim Jacket has an oversize design so you can wear over your wetsuit or clothes and remain comfortable Large hood with side adjustments to tighten-down when you need to keep the wind out. Premium YKK Zippers extend the life of your jacket and allow for water and wind to stay out Long, over-size sleeves with heavy-duty velcro sleeve cuffs to trap in the heat. Inside chest pocket for cell phone Two extra large, fleece lined zippered front pockets Whether your are swimmer, surfer, triathlete, water polo, you want to stay warm when you get out of the water. Never be cold again with the COR Surf Swim Jacket! 5 Year Warranty READ MORE about our Swim Parkas! HOW TO WEAR + CARE: How to Wear: 1. Adjust the Fit: The parka is designed to be oversized, making it easy to wear over your wetsuit or clothing. Simply slip it on and adjust the oversized hood and velcro cuffs for a snug and secure fit to keep the wind and water out. 2. Use the Pockets: Take advantage of the inside chest pocket to store your cell phone and the large fleece-lined pockets to carry a water bottle or extra towel. These convenient features help you stay organized while keeping your hands free. 3. Stay Warm and Protected: The long sleeves with adjustable cuffs trap heat, while the large hood provides extra protection from wind and rain, keeping you warm and dry. How to Care: 1. Washing Instructions: - Machine Wash: Wash your swim parka inside out in cold water. Avoid using fabric softeners as they can damage the water-repellent coating. - Air Dry: Do not tumble dry. Lay the parka flat or hang it to dry inside out to preserve its shape and fabric. 2. Avoid Regular Washing: To extend the lifespan of your swim parka, try not to wash it frequently. Regular washing can wear down the fabric and affect the waterproof coating. Note: Because this is a microfiber robe we recommend air drying inside-out after each use. This will ensure the fabric dries before the next use. 3. Protect from the Elements: When not in use, store your swim parka in a cool, dry place away from direct sunlight to prevent any fading or degradation of the material. By following these simple care instructions, your swim parka will stay in excellent condition, ensuring you remain comfortable and dry for many adventures to come!
-  Updated: 2026-12-23T23:34:17Z
+  Updated: 2026-12-31T20:56:16Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2170,7 +1831,7 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/fanny-pack-8L-waterproof.png?v=1794843238
   Price: $69.99 USD
 - [Waterproof Swim Parka (Navy Blue)](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-navy-blue): Soft, Absorbent and Warm for Chilly, Windy Days Unlike most swim jackets that have a fleece lining which doesn't absorb water, we added a thick, soft terry-towel lining on the inside to help absorb water. (sizes run big) The COR Surf Swim Jacket has an oversize design so you can wear over your wetsuit or clothes and remain comfortable Large hood for keeping your head dry and protected from the wind Premium YKK Zippers extend the life of your jacket and allow for water and wind to stay out Long, over-size sleeves with heavy-duty velcro sleeve cuffs to trap in the heat. Inside chest pocket for cell phone Two extra large, fleece lined zippered front pockets Whether your are swimmer, surfer, triathlete, water polo, you want to stay warm when you get out of the water. Never be cold again with the COR Surf Swim Jacket! 5 Year Warranty READ MORE about our Swim Parkas! HOW TO WEAR + CARE: How to Wear: 1. Adjust the Fit: The parka is designed to be oversized, making it easy to wear over your wetsuit or clothing. Simply slip it on and adjust the oversized hood and velcro cuffs for a snug and secure fit to keep the wind and water out. 2. Use the Pockets: Take advantage of the inside chest pocket to store your cell phone and the large fleece-lined pockets to carry a water bottle or extra towel. These convenient features help you stay organized while keeping your hands free. 3. Stay Warm and Protected: The long sleeves with adjustable cuffs trap heat, while the large hood provides extra protection from wind and rain, keeping you warm and dry. How to Care: 1. Washing Instructions: - Machine Wash: Wash your swim parka inside out in cold water. Avoid using fabric softeners as they can damage the water-repellent coating. - Air Dry: Do not tumble dry. Lay the parka flat or hang it to dry inside out to preserve its shape and fabric. 2. Avoid Regular Washing: To extend the lifespan of your swim parka, try not to wash it frequently. Regular washing can wear down the fabric and affect the waterproof coating. Note: Because this is a microfiber robe we recommend air drying inside-out after each use. This will ensure the fabric dries before the next use. 3. Protect from the Elements: When not in use, store your swim parka in a cool, dry place away from direct sunlight to prevent any fading or degradation of the material. By following these simple care instructions, your swim parka will stay in excellent condition, ensuring you remain comfortable and dry for many adventures to come!
-  Updated: 2026-12-23T22:54:15Z
+  Updated: 2026-12-31T20:05:02Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2188,7 +1849,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/swim-parka-jacket-women-men-green-small_copy.png?v=1794843235
     Price: $79.99 USD
   - [Medium / Navy Blue](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-navy-blue?variant=54535602241829)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/swim-jacket-men-green-large-hood-main_copy_03b29f50-a4ce-4514-8123-d74eab6661dc.jpg?v=1794843235
     Price: $89.99 USD
 - [Stay Covered Trucker Hat](https://andrea10-store.myshopify.com/products/stay-covered-trucker-hat): A poly blend cap features a custom fit, curved brim, adjustable back and the COR Surf Stay Covered patch front and center! 80% Nylon 20% Cotton so it dries fast and is breathable in hot weather Air Mesh Back Adjustable 6-Panel Two-Tone Stay Covered Logo
@@ -2210,7 +1871,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/trucker-hat-snapback-baseball-cap-grey.jpg?v=1794843242
     Price: $17.99 USD
 - [Kids and Youth Swim Parka Ages 4-12](https://andrea10-store.myshopify.com/products/kids-and-youth-swim-parka-ages-4-12): Soft, Absorbent and Warm for Chilly, Windy Days Unlike most swim jackets that have a fleece lining which doesn't absorb water, we added a thick, soft terry-towel lining on the inside to help absorb water. The microfiber towel absorbs moisture and allows you to dry fast in harsh conditions. The outer layer is a water and windproof nylon shell that will protect you from the elements. Never be cold again! Now with premium YKK Zippers Oversize design so you can wear over your wetsuit or clothes and remain comfortable Large hood for keeping your head dry and protected from the wind Long, over-size sleeves with heavy-duty velcro sleeve cuffs to trap in the heat. Inside chest pocket. Two extra large, fleece lined zippered front pockets Whether your are swimmer, surfer, triathlete, water polo, you want to stay warm when you get out of the water. Never be cold again with the COR Surf Swim Jacket! READ MORE about our Swim Parkas! HOW TO WEAR + CARE: How to Wear: 1. Adjust the Fit: The parka is designed to be oversized, making it easy to wear over your wetsuit or clothing. Simply slip it on and adjust the oversized hood and velcro cuffs for a snug and secure fit to keep the wind and water out. 2. Use the Pockets: Take advantage of the inside chest pocket to store your cell phone and the large fleece-lined pockets to carry a water bottle or extra towel. These convenient features help you stay organized while keeping your hands free. 3. Stay Warm and Protected: The long sleeves with adjustable cuffs trap heat, while the large hood provides extra protection from wind and rain, keeping you warm and dry. How to Care: 1. Washing Instructions: - Machine Wash: Wash your swim parka inside out in cold water. Avoid using fabric softeners as they can damage the water-repellent coating. - Air Dry: Do not tumble dry. Lay the parka flat or hang it to dry inside out to preserve its shape and fabric. 2. Avoid Regular Washing: To extend the lifespan of your swim parka, try not to wash it frequently. Regular washing can wear down the fabric and affect the waterproof coating. Note: Because this is a microfiber robe we recommend air drying inside-out after each use. This will ensure the fabric dries before the next use. 3. Protect from the Elements: When not in use, store your swim parka in a cool, dry place away from direct sunlight to prevent any fading or degradation of the material. By following these simple care instructions, your swim parka will stay in excellent condition, ensuring you remain comfortable and dry for many adventures to come!
-  Updated: 2026-12-21T19:13:17Z
+  Updated: 2026-12-26T00:47:51Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2287,7 +1948,7 @@
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/bamboo-wax-and-surf-fin-key_53734830-11d5-41a2-8531-250e4eecb649.png?v=1794843249
   Price: $9.99 USD
 - [Bamboo Skateboard Floor Stand](https://andrea10-store.myshopify.com/products/bamboo-skateboard-floor-stand): NO MORE TRIPPING OVER BOARDS and DIRTY WALLS! Made from sustainable bamboo Holds your board by the nose or tail so the artwork is displayed in full view. Easy to assemble and no hardware needed as the three pieces easily connect together like a puzzle Display Your Board in Style!
-  Updated: 2026-12-21T20:38:44Z
+  Updated: 2026-12-24T04:07:40Z
   Vendor: COR Surf
   Product Type: SkateBoard Racks
   Availability: Available
@@ -2308,7 +1969,7 @@
     Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/straw-sun-hat-men-women-beach-lifeguard-kailua.png?v=1794843291
     Price: $35.99 USD
 - [Straw Beach Sun Lifeguard Sun Hat- Kailua](https://andrea10-store.myshopify.com/products/straw-beach-sun-lifeguard-sun-hat-kailua): Protect your face from the elements and enjoy your day in the Sun with the COR Surf Straw Sun Hat CLOTH PRINTED Under Brim Extends the Life of the Straw Hat and Provides Anti-Glare Under-Visor Adjustable Chin Strap Natural Premium Straw of the Highest Quality Extra wide brim that provides added sun protection and keeps you cool in the heat and warm weather. Size M-L fits head sizes 23" - 24" and L-XL fits head sizes 23 3/4" - 24 1/2"
-  Updated: 2026-12-17T00:27:31Z
+  Updated: 2026-12-30T19:41:28Z
   Vendor: COR Surf
   Product Type: Apparel & Accessories
   Availability: Available
@@ -2410,7 +2071,194 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/changing-towel-poncho-kailua-large.jpg?v=1794843291
   Price: $37.99 USD
-[List Continued](https://andrea10-store.myshopify.com/a/llms-agent/llms.txt?shop=qm0jcj-pa.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDc5OTgzMDY2MzQ2MSwibGFzdF92YWx1ZSI6IjEwNzk5ODMwNjYzNDYxIn0%3D)
+- [Changing Towel Poncho (Kailua) Medium Size](https://andrea10-store.myshopify.com/products/changing-towel-poncho-kailua-medium-size): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Dimensions: 47 x 29.5(119 x 75cm) READ MORE about our ponchos!
+  Updated: 2026-12-24T09:11:47Z
+  Vendor: COR Surf
+  Product Type: Apparel & Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Changing-towel-poncho-kailua-medium.jpg?v=1794843291
+  Price: $35.99 USD
+- [Waterproof Swim Parka (Red)](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-red): Stay Warm in any condition with our NEW Heavy-Duty Waterproof Surf Parka. The microfiber towel absorbs moisture and allows you to dry fast in harsh conditions. The outer layer is a water and windproof to protect you from the elements. Never be cold again! The COR Surf Swim Jacket has an oversize design so you can wear over your wetsuit or clothes and remain comfortable Large hood with side adjustments to tighten-down when you need to keep the wind out. Premium YKK Zippers extend the life of your jacket and allow for water and wind to stay out Long, over-size sleeves with heavy-duty velcro sleeve cuffs to trap in the heat. Inside chest pocket for cell phone Two extra large, fleece lined zippered front pockets Whether your are swimmer, surfer, triathlete, water polo, you want to stay warm when you get out of the water. Never be cold again with the COR Surf Swim Jacket! 5 Year Warranty READ MORE about our Swim Parkas! HOW TO WEAR + CARE: How to Wear: 1. Adjust the Fit: The parka is designed to be oversized, making it easy to wear over your wetsuit or clothing. Simply slip it on and adjust the oversized hood and velcro cuffs for a snug and secure fit to keep the wind and water out. 2. Use the Pockets: Take advantage of the inside chest pocket to store your cell phone and the large fleece-lined pockets to carry a water bottle or extra towel. These convenient features help you stay organized while keeping your hands free. 3. Stay Warm and Protected: The long sleeves with adjustable cuffs trap heat, while the large hood provides extra protection from wind and rain, keeping you warm and dry. How to Care: 1. Washing Instructions: - Machine Wash: Wash your swim parka inside out in cold water. Avoid using fabric softeners as they can damage the water-repellent coating. - Air Dry: Do not tumble dry. Lay the parka flat or hang it to dry inside out to preserve its shape and fabric. 2. Avoid Regular Washing: To extend the lifespan of your swim parka, try not to wash it frequently. Regular washing can wear down the fabric and affect the waterproof coating. Note: Because this is a microfiber robe we recommend air drying inside-out after each use. This will ensure the fabric dries before the next use. 3. Protect from the Elements: When not in use, store your swim parka in a cool, dry place away from direct sunlight to prevent any fading or degradation of the material. By following these simple care instructions, your swim parka will stay in excellent condition, ensuring you remain comfortable and dry for many adventures to come!
+  Updated: 2026-12-30T23:27:39Z
+  Vendor: COR Surf
+  Product Type: Apparel & Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/swimming-parka-jacket-youth-kids-teens-xs-red-lifeguard.png?v=1794843292
+  - [XS / Red](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-red?variant=54535617511717)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/swimming-parka-jacket-youth-kids-teens-xs-red-lifeguard.png?v=1794843292
+    Price: $69.99 USD
+  - [Small / Red](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-red?variant=54535617544485)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/swim-parka-jacket-small-men-women-youth.png?v=1794843291
+    Price: $69.99 USD
+  - [Medium / Red](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-red?variant=54535617577253)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/swim-parka-jacket-l-m-red-men.png?v=1794843292
+    Price: $69.99 USD
+  - [Large / Red](https://andrea10-store.myshopify.com/products/waterproof-swim-parka-red?variant=54535617610021)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/swim-parka-jacket-l-m-red-men.png?v=1794843292
+    Price: $79.99 USD
+- [Changing Towel Poncho (Kona) Large Size](https://andrea10-store.myshopify.com/products/changing-towel-poncho-kona-large-size): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Male or female.. Anyone can wear this towel poncho. Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Dimensions: 57 x 31.5" (145 x 80cm) READ MORE about our ponchos!
+  Updated: 2026-12-31T19:33:06Z
+  Vendor: COR Surf
+  Product Type: Apparel & Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/changing_-towel-poncho-kona_a5762a0e-db02-4a9f-84a6-2726671f1cde.png?v=1794843292
+  Price: $37.99 USD
+- [Changing Towel Poncho (Kailua) Kids Size](https://andrea10-store.myshopify.com/products/changing-towel-poncho-kailua-kids-size): COR Surf Changing Towel Ponchos are made from soft and highly absorbent microfiber that dries fast. Made from soft and highly absorbent microfiber that dries fast. Unlike Cotton Towels, this stays light and soft when wet. Remains ODOR FREE unlike a soggy wet towel. Unisex - Any kids can wear this towel poncho. Warm Front pockets! Roomy hood allows you to dry your hair and stay warm on windy mornings. Sizes: Small (3 to 8 years old) Dimensions: 29 x 19" (73.5 x 48cm) READ MORE about our ponchos!
+  Updated: 2026-12-17T00:27:35Z
+  Vendor: COR Surf
+  Product Type: Apparel & Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/kids-changing-towel-poncho-2.png?v=1794843291
+  Price: $29.99 USD
+- [Waterproof Waist Pack 2.5L](https://andrea10-store.myshopify.com/products/waterproof-waist-pack-2-5l): The 2.5L Waterproof Waist Pack is the perfect size for any outdoor adventure. Have faith your gear will stay dry! 100% waterproof, fully submersible bag you can take with you any where! The ultimate fanny pack to keep your gear dry! Perfect for boating, fishing, paddleboarding and travel! Built with tough and flexible 840D Double Sided Waterproof TPU Coating RF-welded seams for lasting integrity Breathable, padded lumbar air-mesh pad and extra-wide waist belt for added comfort. Multiple molle hook loops on front to attached fishing gear, hat, etc. Interior water-resistant zip pocket for credit cards, money, essentials Waterproof zippered pocket for main compartment Water-resistant exterior pocket Soft, nylon, adjustable waist belt. Dimensions: 11" x5" x 6.5" Strap Length: 60"
+  Updated: 2026-12-31T04:11:10Z
+  Vendor: COR Surf
+  Product Type: Fanny Packs
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/waterproof-hip-pack-waist-fanny-pack-2.5L-Blue-front.png?v=1794843291
+  - [Blue](https://andrea10-store.myshopify.com/products/waterproof-waist-pack-2-5l?variant=54535617216805)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/waterproof-hip-pack-waist-fanny-pack-2.5L-Blue-front.png?v=1794843291
+    Price: $79.99 USD
+  - [Black](https://andrea10-store.myshopify.com/products/waterproof-waist-pack-2-5l?variant=54535617249573)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/waterproof-hip-pack-waist-fanny-pack-2.5L-Black-front.png?v=1794843291
+    Price: $79.99 USD
+- [Straw Lifeguard Sun Hats for Adults - Patriotic](https://andrea10-store.myshopify.com/products/straw-lifeguard-sun-hats-for-adults-patriotic): Protect your face from the elements and enjoy your day in the Sun with the COR Surf Straw Sun Hat CLOTH PRINTED Under Brim Extends the Life of the Straw Hat and Provides Anti-Glare Under-Visor Adjustable Chin Strap Natural Premium Straw of the Highest Quality Extra wide brim that provides added sun protection and keeps you cool in the heat and warm weather. Size M-L fits head sizes 23" - 24" and L-XL fits head sizes 23 3/4" - 24 1/2"
+  Updated: 2026-12-17T00:27:36Z
+  Vendor: COR Surf
+  Product Type: Apparel & Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/american-flag-4thofjulyhat-staw-men-women.png?v=1794843291
+  - [Extra large (XL)](https://andrea10-store.myshopify.com/products/straw-lifeguard-sun-hats-for-adults-patriotic?variant=54535617380645)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/american-flag-4thofjulyhat-staw-men-women.png?v=1794843291
+    Price: $35.99 USD
+  - [Medium-Large](https://andrea10-store.myshopify.com/products/straw-lifeguard-sun-hats-for-adults-patriotic?variant=54535617413413)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/american-flag-4thofjulyhat-staw-men-women.png?v=1794843291
+    Price: $35.99 USD
+- [Eco Slim Passport Travel Sleeve](https://andrea10-store.myshopify.com/products/eco-slim-passport-travel-sleeve): Keep your passport safe while traveling Compact and minimalist design saves space Quick access pull strap to easily access passport and documents Side card pockets which can hold up to 6 cards Made from waterproof RPET (recycled plastic bottles). RFID Blocking Comes in a premium gift box 5 year warranty
+  Updated: 2026-12-20T09:08:29Z
+  Vendor: COR Surf
+  Product Type: Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Passport-travel-sleeve-GRN-main_c24d0db8-23ca-4034-af7d-0548f4da21d8.jpg?v=1794843291
+  - [Dark Green](https://andrea10-store.myshopify.com/products/eco-slim-passport-travel-sleeve?variant=54535617741093)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Passport-travel-sleeve-GRN-main_c24d0db8-23ca-4034-af7d-0548f4da21d8.jpg?v=1794843291
+    Price: $36.99 USD
+  - [Turquoise](https://andrea10-store.myshopify.com/products/eco-slim-passport-travel-sleeve?variant=54535617773861)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Passport-Travel-sleeve-Turq-main.jpg?v=1794843291
+    Price: $36.99 USD
+- [Eco Bifold Cash Wallet with Magnetic Closure](https://andrea10-store.myshopify.com/products/eco-bifold-cash-wallet-with-magnetic-closure): The COR Bifold Cash Wallet delivers refined functionality in a streamlined silhouette. Crafted from our custom-developed RPET fabric, this weather-resistant wallet slides easily into any pocket. Made from recycled plastic, it's also good for the environment. A dedicated cash sleeve holds flat bills, while an intuitive pull tab provides quick access to stacked card storage. There’s also a magnetic closure to keep your contents secure on the go. Perfect for those who appreciate considered everyday carry that performs well and looks great. Eco Friendly Waterproof RPET (Recycled) Fabric RFID Blocking Technology Intuitive Pull Strap Provides Quick Access to Cards Fits 8-12 Cards Comes in a premium gift box 5 Year Warranty Dimensions: Height: 4.1" Width (Closed): 3.7" Width (opened): 7.1"
+  Updated: 2026-12-31T11:14:26Z
+  Vendor: COR Surf
+  Product Type: Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/bi-fold-wall-etrfid-open-cash.jpg?v=1794843292
+  - [Black](https://andrea10-store.myshopify.com/products/eco-bifold-cash-wallet-with-magnetic-closure?variant=54535617675557)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/bifold-cash-wallet-magnetic-closure-black.png?v=1794843292
+    Price: $34.99 USD
+  - [Green](https://andrea10-store.myshopify.com/products/eco-bifold-cash-wallet-with-magnetic-closure?variant=54535617708325)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/bifold-cash-wallet-magnetic-closure-green.png?v=1794843292
+    Price: $34.99 USD
+- [Travel Bundle Gift Box](https://andrea10-store.myshopify.com/products/travel-bundle-gift-box): COMPLETE TRAVEL SET: Bundle includes premium waterproof toiletry bag, compression packing cube set, and quick-dry microfiber towel for efficient travel organization MICROFIBER TOWEL SIZE: Large 62 x 30 inch towel absorbs 4x its weight in water and dries twice as fast as cotton towels, perfect for beach or travel use. Made from recycled materials, this eco travel towel is equally soft and absorbent. TOILETRY BAG FEATURES: Water-resistant nylon construction with waterproof zippers, multiple compartments, and hanging buckle, measuring 10.04 x 3.54 x 5.12 inches SMART ORGANIZATION: Toiletry bag includes mesh pockets with elastic bands for bottles, dedicated middle compartment for dental items, and extra back pocket for additional storage like electronics, shaving, etc. COMPRESSION PACKING CUBE SYSTEM: Set includes large and small packing cubes that compress from 3.5 to 2 inches thick, plus a separate laundry/shoe bag for versatile packing
+  Updated: 2026-12-30T17:30:13Z
+  Vendor: COR Surf
+  Product Type: Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/travel-gift-boxe-bundle-set-for-men-women-kona.png?v=1794843292
+  - [Kailua](https://andrea10-store.myshopify.com/products/travel-bundle-gift-box?variant=54535617806629)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/travel-gift-boxe-bundle-set-for-men-women-kailua.png?v=1794843292
+    Price: $64.99 USD
+  - [Kona](https://andrea10-store.myshopify.com/products/travel-bundle-gift-box?variant=54535617839397)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/travel-gift-boxe-bundle-set-for-men-women-kona_97b46cb7-5c43-4ec6-81ff-632d3c62cd85.png?v=1794843291
+    Price: $79.99 USD
+- [Island Hopper 2.0 Travel Backpack – New Matte Black | Lightweight Waterproof 28L & 34L](https://andrea10-store.myshopify.com/products/island-hopper-2-0-travel-backpack-new-matte-black-lightweight-waterproof-28l-34l): Now in Matte Black - Save with our Travel Bundle! 34L has a new hide-away waist belt - just tuck the waist straps away when you don’t need them. Free S Clip 28L does not have a waist belt, only the adjustable chest clip New water resistant front access zipper - perfect for easy-access while traveling for essentials like charging cables and phone. New Gear Loops added at the top to attach hats and neck pillows. Re-designed Ergonomic Shoulder Straps New Waterproof Ripstop Exterior encompasses the entire backpack. This material is stronger and lighter Added cushioning on the laptop sleeve to withstand drops New Increased Size Water Bottle Holder, 34L holds up to a 34 oz water bottle. 28L will hold a slimmer 24 oz. Luggage style opening Two (2) hidden pockets on the back-panel for travel documents. One zipper is hidden under the carry-on luggage handle wrap and not visible to the eye. Multiple Pockets for sunglasses, chargers, snacks etc. 34L only 2.5 lbs - 28L only 2.0 lbs.- nearly half the weight of comparable travel backpacks! Massive space on the inside for shoes and multiple days on the road. Dimensions of 34L: 19.15" X 11.25" wide X 9.75" deep Dimensions of 28L: 19" X 11" X 9.25" (Yes it will fit under the seat on most airlines) Interested in the Original Island Hopper, Check them out: 28L and 40L READ MORE on our blog. READ MORE to find out which travel backpack is right for you. Simply the best waterproof travel backpack to keep your gear dry.
+  Updated: 2026-12-31T13:52:22Z
+  Vendor: COR Surf
+  Product Type: Backpacks
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Island-hopper-2.0-28L-matte-black.png?v=1794843291
+  - [34L / Black](https://andrea10-store.myshopify.com/products/island-hopper-2-0-travel-backpack-new-matte-black-lightweight-waterproof-28l-34l?variant=54535617872165)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Island-hopper-2.0-28L-matte-black.png?v=1794843291
+    Price: $127.49 USD
+  - [34L / Black with Black Zipper](https://andrea10-store.myshopify.com/products/island-hopper-2-0-travel-backpack-new-matte-black-lightweight-waterproof-28l-34l?variant=54535617904933)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/island-hopper-2-open-matte-carryon-travel-backpack.png?v=1794843291
+    Price: $127.49 USD
+  - [28L / Black](https://andrea10-store.myshopify.com/products/island-hopper-2-0-travel-backpack-new-matte-black-lightweight-waterproof-28l-34l?variant=54535617937701)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Island-hopper-2.0-28L-matte-black.png?v=1794843291
+    Price: $118.45 USD
+  - [28L / Black with Black Zipper](https://andrea10-store.myshopify.com/products/island-hopper-2-0-travel-backpack-new-matte-black-lightweight-waterproof-28l-34l?variant=54535617970469)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/island-hopper-2-open-matte-carryon-travel-backpack.png?v=1794843291
+    Price: $118.49 USD
+- [Island Hopper 2.0 TriCor Carry On Travel Backpack (NEW)](https://andrea10-store.myshopify.com/products/island-hopper-2-0-tricor-carry-on-travel-backpack-new): New Limited Edition Run! A carefully balanced construction, ultralight, tear-resistant, and logo-free by design. Built to hold up when travel plans and the weather don't go as expected Lifetime Warranty New weatherproof TriCor material — stronger, lighter, and built to last. TriCor™ fabric takes cues from sailcloth built to survive powerful winds and open water, engineered to resist rips and abrasion. Constructed from a 210d nylon face with a DWR water-repellent finish, a 65D diamond ripstop grid, PET film, and a 50d polyester taffeta backer. 34L only 2.4 lbs., one the lightest in it's class 28L only 1.9 lbs. Low-profile, logo-free style, no big branding, so you can travel smarter, blend in, and keep the focus on function. 34L has a hideaway waist belt, tuck the hip straps away when you don't need them — plus a sternum strap. 28L has an adjustable sternum strap. Water-resistant front access zipper, quick reach for essentials like charging cables and your phone. Water-resistant YKK zipper on the laptop sleeve with a storm flap to keep water out. Gear loops at the top to attach hats and neck pillows. Redesigned ergonomic shoulder straps for a more comfortable carry. Cushioned, false-bottom laptop sleeve to withstand drops. Larger water bottle holder — fits up to 34 oz (34L) or 24 oz (28L). Luggage-style, clamshell opening. Two hidden pockets on the back panel for travel documents — one concealed under the carry-on handle wrap. Multiple pockets for sunglasses, chargers, snacks, and more. Plenty of interior space for shoes and multiple days on the road. 34L dimensions: 19.15" x 11.25" x 9.75" — carry-on , fits under the seat on some airlines. 28L dimensions: 19" x 11" x 9.25" — fits under the seat on most airlines. Lifetime warranty: covers manufacturing defects in materials and workmanship, including zippers, stitching, straps, and hardware (does not cover normal wear and tear).
+  Updated: 2026-12-27T17:19:47Z
+  Vendor: COR Surf
+  Product Type: Backpacks
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Island-hopper-carryon-travel-backpack.png?v=1794843291
+  - [28L / Desert Sand](https://andrea10-store.myshopify.com/products/island-hopper-2-0-tricor-carry-on-travel-backpack-new?variant=54535618003237)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Island-hopper-carryon-travel-backpack.png?v=1794843291
+    Price: $143.99 USD
+  - [34L / Desert Sand](https://andrea10-store.myshopify.com/products/island-hopper-2-0-tricor-carry-on-travel-backpack-new?variant=54535618036005)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/Island-hopper-carryon-travel-backpack.png?v=1794843291
+    Price: $153.99 USD
+- [The Huakai Travel Rain Jacket - Black](https://andrea10-store.myshopify.com/products/the-huakai-travel-rain-jacket-black): Minimalist Design = Maximum Function. All-Season Jacket with Secret Pockets and So Much More! Finally, a jacket that is both functional and stylish. The Huakai is a jacket you can take to the mountains, or for a night on the town. Wherever you go, you'll be warm, dry and stylish Made with 150D mechanical stretch fabric and a soft interior lining for ultimate comfort. This travel jacket has hidden secret pockets for passport and valuables complete with a waterproof exterior shell. Constructed of lightweight, 10K, PFC Free DWR waterproof stretch fabric, PFC-free DWR finish (durable water repellent coating that does not contain perfluorinated chemicals) that gives you freedom of movement and comfort. Hidden Pockets on the sleeve for credit cards, money or other small items. Large Hidden Pocket on the back for passport or money. Two- inside chest pockets Exterior chest pocket that will easily hold a large cell phone with a water resistant zipper Soft polyester lining for ultimate comfort when wearing a short sleeve shirt. Carrying Pouch for compact travel Water resistant front zipper Waist and Hood cord adjustment Breathable Dropped Hem in the Back Fully Taped Seams Velcro wrist closures Articulated fit that is longer in the back, so if you bend over, water does not go down your back-side. Limited lifetime warranty (see terms below) READ MORE about the Huakai Jacket. What This Limited Lifetime Warranty Covers. This Limited Lifetime Warranty covers defects in materials and workmanship for the practical lifetime of COR Surf brand products. Only original, unaltered, and unmodified materials and workmanship are covered by this policy. This limited lifetime warranty does not cover damage caused by normal wear and tear, improper care, misuse, accident, neglect, or the natural breakdown of materials over time. Products should be returned to us for evaluation. Items with defects in materials and workmanship will be repaired or a Virtual Merchandise Credit will be issued. This policy is applicable to United States customers only. How Long This Limited Warranty Lasts. This Limited Lifetime Warranty lasts for the practical life of the product. Coverage ends if you  or transfer the product. Proof of purchase may be required. Voted best waterproof rain travel jacket for 2025Voted the best travel jacket for 2024
+  Updated: 2026-12-31T15:39:36Z
+  Vendor: COR Surf
+  Product Type: Apparel & Accessories
+  Availability: Available
+  Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/rain-jacket-men-waterproof-hood-packable-Black-Black.png?v=1794843293
+  - [XS](https://andrea10-store.myshopify.com/products/the-huakai-travel-rain-jacket-black?variant=54535618068773)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/rain-jacket-men-waterproof-hood-packable-Black-Black.png?v=1794843293
+    Price: $89.99 USD
+  - [Small](https://andrea10-store.myshopify.com/products/the-huakai-travel-rain-jacket-black?variant=54535618101541)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/rain-jacket-men-waterproof-hood-packable-Black-Black.png?v=1794843293
+    Price: $94.99 USD
+  - [Medium](https://andrea10-store.myshopify.com/products/the-huakai-travel-rain-jacket-black?variant=54535618134309)
+    Availability: Not Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/rain-jacket-men-waterproof-hood-packable-Black-Black.png?v=1794843293
+    Price: $94.99 USD
+  - [Large](https://andrea10-store.myshopify.com/products/the-huakai-travel-rain-jacket-black?variant=54535618167077)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/rain-jacket-men-waterproof-hood-packable-Black-Black.png?v=1794843293
+    Price: $94.99 USD
+  - [XL](https://andrea10-store.myshopify.com/products/the-huakai-travel-rain-jacket-black?variant=54535618199845)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/rain-jacket-men-waterproof-hood-packable-Black-Black.png?v=1794843293
+    Price: $99.99 USD
+  - [2XL](https://andrea10-store.myshopify.com/products/the-huakai-travel-rain-jacket-black?variant=54535618232613)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/rain-jacket-men-waterproof-hood-packable-Black-Black.png?v=1794843293
+    Price: $109.99 USD
+  - [2XL Wide](https://andrea10-store.myshopify.com/products/the-huakai-travel-rain-jacket-black?variant=54535618265381)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/rain-jacket-men-waterproof-hood-packable-Black-Black.png?v=1794843293
+    Price: $109.99 USD
+  - [3XL Wide](https://andrea10-store.myshopify.com/products/the-huakai-travel-rain-jacket-black?variant=54535618298149)
+    Availability: Available
+    Image: https://cdn.shopify.com/s/files/1/1013/6852/9189/files/rain-jacket-men-waterproof-hood-packable-Black-Black.png?v=1794843293
+    Price: $109.99 USD
+[List Continued](https://andrea10-store.myshopify.com/a/llms-agent/llms.txt?shop=qm0jcj-pa.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxMDc5OTgzMTA4OTQ0NSwibGFzdF92YWx1ZSI6IjEwNzk5ODMxMDg5NDQ1In0%3D)
 
 ## Collections
 
