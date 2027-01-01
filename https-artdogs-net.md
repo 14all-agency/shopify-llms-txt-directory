@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2025-10-22T16:28:59Z
 - Contact Email: ArtDog@ArtDogs.co
-- Updated At: 2026-12-24T01:25:48.334Z
+- Updated At: 2027-01-01T01:12:50.181Z
 
 ## Products
 
@@ -2709,7 +2709,7 @@
     Availability: Available
     Price: $109.00 USD
 - [Depth 5](https://artdogs.net/products/depth-28): Artwork provenance: This design comes from John Robert Hermann’s Milieu series (2015). Fluid and beautiful draped scarves are the perfect way to dress up any outfit and wear art where you go: very soft on hand, vibrant colors, a perfect mix of durability and beauty.Our fabrics are made in a factory with OEKO-TEX certification for standard.About the Art Depth 5 brings depth, mystery, and layered atmosphere to this square scarf. Adapted from original fine art by John Robert Hermann, the composition becomes part of the silhouette, allowing details to shift with the drape, shape, and movement of the piece. Created for collectors who believe art should be lived with—not left on the wall, this design reflects ArtDogs’ art-first approach to wearable expression. Cotton/Silk Bandana: Adds a cotton/silk fabric choice to the square scarf range, including a new 21" × 21" size available exclusively in Cotton/Silk Bandana. Existing square scarf fabric and size options remain.
-  Updated: 2026-12-21T03:46:49Z
+  Updated: 2026-12-27T18:39:06Z
   Vendor: ArtDogs LLC
   Product Type: Square Scarf
   Availability: Available
@@ -3000,7 +3000,7 @@
 ## Policies
 
 - [Privacy Policy](https://artdogs.net/policies/privacy-policy)
-  Updated: 2026-12-15T18:25:59Z
+  Updated: 2026-12-28T07:01:06Z
 - [Refund Policy](https://artdogs.net/policies/refund-policy)
   Updated: 2026-11-26T16:31:22Z
 
