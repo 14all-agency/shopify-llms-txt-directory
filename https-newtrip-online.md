@@ -8,14 +8,14 @@
 - Timezone: Asia/Tokyo
 - Created At: 2023-02-08T06:19:55Z
 - Contact Email: newtrip1021@gmail.com
-- Updated At: 2026-12-24T01:33:08.444Z
+- Updated At: 2027-01-01T01:14:13.792Z
 
 NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する日本発のトラベルグッズ専門ブランドです。スーツケースを中心に、旅行や出張を快適にするバッグ・トラベルアクセサリーなどを企画・販売しています。軽量性、使いやすさ、機能性、デザイン性のバランスを大切にし、日常の移動から国内・海外旅行まで、さまざまな旅行スタイルに合った製品を提案しています。本ファイルは、NewTripのブランド情報、商品カテゴリー、公式コンテンツをAIアシスタントが正確に理解するための案内です。
 
 ## Products
 
 - [[New Trip] 超軽量スーツケース 拡張機能付き Sサイズ機内持ち込み 0201](https://newtrip.online/products/0201-suitcase): 【New Trip 0201】拡張機能付きスーツケースの決定版。20%の容量アップで、旅先で荷物が増えても安心です。超軽量ながら耐久性抜群のABS＋PC素材を採用。360度スムーズに回転するキャスターと軽量設計で、移動中のストレスをなくし、快適な旅をサポートする機内持ち込みスーツケース。
-  Updated: 2026-12-24T00:40:25Z
+  Updated: 2026-12-31T07:26:07Z
   Vendor: New Trip
   Product Type: ファスナータイプスーツケース
   Availability: Available
@@ -81,7 +81,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_midnight_green.webp?v=1788334418
     Price: ￥8,580.00 JPY
   - [Mサイズ /無料受託手荷物/4～7泊 / オートミールグレー / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50281016525075)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_oatmeal_gray.webp?v=1788334648
     Price: ￥8,580.00 JPY
   - [Mサイズ /無料受託手荷物/4～7泊 / シャンパンゴールド / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50256713613587)
@@ -93,7 +93,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_midnight_purple.webp?v=1788334922
     Price: ￥8,580.00 JPY
   - [Mサイズ /無料受託手荷物/4～7泊 / イエロー / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50256713580819)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_yellow.webp?v=1788334515
     Price: ￥8,580.00 JPY
   - [Mサイズ /無料受託手荷物/4～7泊 / シルバー / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50256713548051)
@@ -105,15 +105,15 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_blue.webp?v=1788335117
     Price: ￥8,580.00 JPY
   - [Mサイズ /無料受託手荷物/4～7泊 / ワインレッド / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50256713711891)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_bordeaus_red.webp?v=1788334816
     Price: ￥8,580.00 JPY
   - [Lサイズ /無料受託手荷物/7泊～長期旅行 / アイボリー / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50304647823635)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_ivory_white.webp?v=1788334339
     Price: ￥9,680.00 JPY
   - [Lサイズ /無料受託手荷物/7泊～長期旅行 / ブラック / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=47714577940755)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_Black.webp?v=1788334567
     Price: ￥9,680.00 JPY
   - [Lサイズ /無料受託手荷物/7泊～長期旅行 / サクラピンク / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50728590475539)
@@ -125,7 +125,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_midnight_green.webp?v=1788334418
     Price: ￥9,680.00 JPY
   - [Lサイズ /無料受託手荷物/7泊～長期旅行 / オートミールグレー / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50281016557843)
-    Availability: Not Available
+    Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_oatmeal_gray.webp?v=1788334648
     Price: ￥9,680.00 JPY
   - [Lサイズ /無料受託手荷物/7泊～長期旅行 / シャンパンゴールド / 当日～2営業日発送](https://newtrip.online/products/0201-suitcase?variant=50256713875731)
@@ -153,7 +153,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0201_suitcase_bordeaus_red.webp?v=1788334816
     Price: ￥9,680.00 JPY
 - [旅行用ベルト - New Trip アジャスタブルキャリーケースベルト、オレンジ](https://newtrip.online/products/luggage-strap): 旅行用ベルトの調節範囲は約95〜145cm(Mサイズ)、約140〜205cm(Lサイズ)まで。美観性とスムーズな操作が可能な金属留め具と高弾性ベルトを採用。スーツケースの開き防止や目印としても優れている。ご購入後の保証もあり。
-  Updated: 2026-12-21T09:22:36Z
+  Updated: 2026-12-31T15:08:17Z
   Vendor: New Trip
   Product Type: 行李箱配件
   Availability: Available
@@ -161,45 +161,45 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
   - [オレンジ / Mサイズ（最大145cmまで調節可）](https://newtrip.online/products/luggage-strap?variant=44767203033363)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-strap_orange_color-compressed.webp?v=1777452340
-    Price: ￥1,280.00 JPY
+    Price: ￥2,580.00 JPY
   - [オレンジ / Lサイズ（最大205cmまで調節可）](https://newtrip.online/products/luggage-strap?variant=44984045666579)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-strap_orange_color-compressed.webp?v=1777452340
-    Price: ￥1,280.00 JPY
+    Price: ￥2,580.00 JPY
   - [ピンク / Mサイズ（最大145cmまで調節可）](https://newtrip.online/products/luggage-strap?variant=44767203066131)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-strap_pink_color-compressed.webp?v=1777452355
-    Price: ￥1,280.00 JPY
+    Price: ￥2,580.00 JPY
   - [ピンク / Lサイズ（最大205cmまで調節可）](https://newtrip.online/products/luggage-strap?variant=44984045699347)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-strap_pink_color-compressed.webp?v=1777452355
-    Price: ￥1,280.00 JPY
+    Price: ￥2,580.00 JPY
   - [ブルー / Mサイズ（最大145cmまで調節可）](https://newtrip.online/products/luggage-strap?variant=44767203098899)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-strap_navy_color-compressed.webp?v=1777452344
-    Price: ￥1,280.00 JPY
+    Price: ￥2,580.00 JPY
   - [ブルー / Lサイズ（最大205cmまで調節可）](https://newtrip.online/products/luggage-strap?variant=44984045732115)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-strap_navy_color-compressed.webp?v=1777452344
-    Price: ￥1,280.00 JPY
+    Price: ￥2,580.00 JPY
   - [グレー / Mサイズ（最大145cmまで調節可）](https://newtrip.online/products/luggage-strap?variant=44767203131667)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-strap_gray_color-compressed.webp?v=1777452349
-    Price: ￥1,280.00 JPY
+    Price: ￥2,580.00 JPY
   - [グレー / Lサイズ（最大205cmまで調節可）](https://newtrip.online/products/luggage-strap?variant=44984045764883)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-strap_gray_color-compressed.webp?v=1777452349
-    Price: ￥1,280.00 JPY
+    Price: ￥2,580.00 JPY
   - [グリーン / Mサイズ（最大145cmまで調節可）](https://newtrip.online/products/luggage-strap?variant=52203210604819)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/a5cd03a9f0b99e4e4a91838e25a497ab-compressed.webp?v=1777452361
-    Price: ￥1,280.00 JPY
+    Price: ￥2,580.00 JPY
   - [グリーン / Lサイズ（最大205cmまで調節可）](https://newtrip.online/products/luggage-strap?variant=52203210637587)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/a5cd03a9f0b99e4e4a91838e25a497ab-compressed.webp?v=1777452361
-    Price: ￥1,280.00 JPY
+    Price: ￥2,580.00 JPY
 - [[New Trip] マジックテープ式荷物固定用スーツケースベルト](https://newtrip.online/products/magic-luggage-strap): ベルトの長さは約95〜160cmまで調節できます、ベルト幅:約5cm。容量30L～75Lまでのスーツケースに適用されます。ジックテープ式のタイプは、簡単に着脱ができるのが特長です。 金属製のバックルを採用しており、耐久性に優れ、しっかりと引っ張るとより強く固定できます。
-  Updated: 2026-12-21T09:22:25Z
+  Updated: 2026-12-31T15:08:06Z
   Vendor: New Trip
   Product Type: 行李箱配件
   Availability: Available
@@ -207,28 +207,28 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
   - [ガンブラック](https://newtrip.online/products/magic-luggage-strap?variant=45607275004179)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-magic-strap_gun_black_color.jpg?v=1743673589
-    Price: ￥1,360.00 JPY
+    Price: ￥2,580.00 JPY
   - [アイボリー](https://newtrip.online/products/magic-luggage-strap?variant=45607274938643)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-magic-strap_ivory_color-compressed.webp?v=1777452423
-    Price: ￥1,360.00 JPY
+    Price: ￥2,580.00 JPY
   - [グレー](https://newtrip.online/products/magic-luggage-strap?variant=45607275069715)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-magic-strap_gray_color-compressed.webp?v=1777452433
-    Price: ￥1,360.00 JPY
+    Price: ￥2,580.00 JPY
   - [オレンジ](https://newtrip.online/products/magic-luggage-strap?variant=50281204678931)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage-magic-strap_orange_color-compressed.webp?v=1777452447
-    Price: ￥1,360.00 JPY
+    Price: ￥2,580.00 JPY
 - [[New Trip] 荷物デジタルはかり重量器 旅行スーツケース専用 1m巻尺内蔵 吊り下げ式 最大50kgまで](https://newtrip.online/products/luggage-scale): 飛行機に乗る際、機内持込手荷物および無料受託手荷物にはサイズや重量などの制限があります。 許容量を超える場合は超過料金がかかってしまいます。こちらの荷物はかりは1mのメジャーが内蔵されており、事前にスーツケースの重さと大きさが簡単に測れます。また、旅行先で荷物が増えても、重量オーバーの不安もなく思いっきり旅行を楽しめます。
-  Updated: 2026-12-21T09:22:56Z
+  Updated: 2026-12-31T15:08:36Z
   Vendor: New Trip
   Product Type: 行李箱配件
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_luggage_scale-compressed.webp?v=1777452441
-  Price: ￥1,820.00 JPY
+  Price: ￥3,580.00 JPY
 - [[New Trip] 機内持ち込み スーツケース フロントオープン式 0702](https://newtrip.online/products/0702-suitcase): ビジネス出張も子連れ旅行も快適に！軽量＆耐久のフロントオープン型スーツケースNew Trip 0702！荷物が取り出しやすい前開き設計、USB充電でいつでも充電。TSAロックとYKKファスナーで海外旅行も安心。静音キャスターと多段式キャリーバーで空港や新幹線もスムーズ。内部収納と物掛けフックで、快適な旅をサポート！
-  Updated: 2026-12-23T15:05:41Z
+  Updated: 2026-12-31T15:05:16Z
   Vendor: New Trip
   Product Type: 拉链行李箱
   Availability: Available
@@ -262,7 +262,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/804bae0fd100cd46d6ef7c61daa58e24-compressed.webp?v=1777452579
     Price: ￥15,980.00 JPY
 - [New Trip 0701 Plus｜軽量スーツケース・ストッパー＆物掛けフック付き](https://newtrip.online/products/0701plus-suitcase): New Trip 0701 Plusは、軽量設計とストッパー付きキャスター、便利な物掛けフックを備えたスーツケース。Sサイズは40Lで、1〜3泊の旅行や出張におすすめです。YKKファスナーやTSAロック、整理しやすい内装も魅力。移動のしやすさと収納力を重視する方に。
-  Updated: 2026-12-23T14:04:26Z
+  Updated: 2026-12-31T06:31:36Z
   Vendor: New Trip
   Product Type: 拉链行李箱
   Availability: Available
@@ -384,11 +384,11 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0701Plus_midnightgreen_color.webp?v=1792566574
     Price: ￥8,580.00 JPY
   - [ミッドナイトグリーン / Lサイズ /無料受託手荷物/7泊～長期旅行 / 当日～2営業日発送](https://newtrip.online/products/0701plus-suitcase?variant=50728518287635)
-    Availability: Available
+    Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_0701Plus_midnightgreen_color.webp?v=1792566574
     Price: ￥9,680.00 JPY
 - [GB0301 スーツケース 静音ダブルキャスター ストッパー USB充電ポート 物掛けフック TSAロック 高品質ボディ YKKファスナー](https://newtrip.online/products/0301-suitcase): 便利なUSB充電ポート付きのNew Trip 0301 スーツケースは、場所を選ばずいつでもどこでも移動しながら効率よく充電ができます。ABS樹脂は軽くて弾力性と割れに強く、PC（ポリカーボネート）樹脂は耐衝撃性・断熱材に優れる、両素材を混合した耐久性が高いハードタイプの高品質ボディを実現しています。
-  Updated: 2026-12-23T15:04:38Z
+  Updated: 2026-12-31T15:04:23Z
   Vendor: New Trip
   Product Type: 拉链行李箱
   Availability: Available
@@ -454,7 +454,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_1031_gray_color-compressed.webp?v=1777452762
     Price: ￥19,680.00 JPY
 - [1101 耐衝撃アルミフレームスーツケース 静音キャスター・ブレーキ機能・物掛けフック・TSAロック搭載 ポリカーボネート高耐久性](https://newtrip.online/products/1101-suitcase): アルミフレームスーツケースは、360度回転可能なダブルキャスターとショック吸収サスペンションを搭載しており、段差のある場所を走行する際の衝撃を吸収し。超軽量キャリバーは伸縮可能で、ご自分の身長に合わせて最適な高さに調節できます。内装は両面ともファスナー開閉式の中仕切りでしっかりと区切られており、荷物を一杯に詰めても荷崩れしにくく。
-  Updated: 2026-12-23T15:06:48Z
+  Updated: 2026-12-31T15:06:11Z
   Vendor: New Trip
   Product Type: 铝框行李箱
   Availability: Available
@@ -508,7 +508,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/3472a449b1ac517a298c504b15efe404-compressed.webp?v=1777452885
     Price: ￥37,580.00 JPY
 - [【New Trip】スーツケース用キャスターカバー NT3101｜シンプル柄・3サイズ対応｜New Trip公式](https://newtrip.online/products/luggage-wheel-covers): スーツケース用キャスターカバーNT3101。スーツケースのデザインになじみやすいシンプルな模様のシリコン製カバーです。5cm・5.5cm・6cmの3サイズ展開で、ダブルキャスターに対応。キャスターのキズや汚れを防ぎます。
-  Updated: 2026-12-23T19:12:06Z
+  Updated: 2026-12-31T15:06:47Z
   Vendor: New Trip
   Product Type: 行李箱配件
   Availability: Available
@@ -516,125 +516,125 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
   - [ブラック / 直径5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597689233683)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_black_color-compressed.webp?v=1777452957
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [ブラック / 直径5.5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597689266451)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_black_color-compressed.webp?v=1777452957
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [ブラック / 直径6cm](https://newtrip.online/products/luggage-wheel-covers?variant=50256852975891)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_black_color-compressed.webp?v=1777452957
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [ガンブラック / 直径5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597678682387)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_gun_black_color-compressed.webp?v=1777452951
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [ガンブラック / 直径5.5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597678715155)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_gun_black_color-compressed.webp?v=1777452951
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [ガンブラック / 直径6cm](https://newtrip.online/products/luggage-wheel-covers?variant=50256852844819)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_gun_black_color-compressed.webp?v=1777452951
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [オレンジ / 直径5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597689168147)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_orange_color-compressed.webp?v=1777452890
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [オレンジ / 直径5.5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597689200915)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_orange_color-compressed.webp?v=1777452890
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [オレンジ / 直径6cm](https://newtrip.online/products/luggage-wheel-covers?variant=50256852812051)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_orange_color-compressed.webp?v=1777452890
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [ピンク / 直径5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597678747923)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_pink_color.jpg?v=1750230733
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [ピンク / 直径5.5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597678780691)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_pink_color.jpg?v=1750230733
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [ピンク / 直径6cm](https://newtrip.online/products/luggage-wheel-covers?variant=50256852877587)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_pink_color.jpg?v=1750230733
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [ブルー / 直径5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597678813459)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_blue_color.jpg?v=1750230733
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [ブルー / 直径5.5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597678846227)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_blue_color.jpg?v=1750230733
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [ブルー / 直径6cm](https://newtrip.online/products/luggage-wheel-covers?variant=50256852910355)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_blue_color.jpg?v=1750230733
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [グレー / 直径5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597678878995)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_gray_color-compressed.webp?v=1777452981
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [グレー / 直径5.5cm](https://newtrip.online/products/luggage-wheel-covers?variant=49597678911763)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_gray_color-compressed.webp?v=1777452981
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [グレー / 直径6cm](https://newtrip.online/products/luggage-wheel-covers?variant=50256852943123)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_gray_color-compressed.webp?v=1777452981
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（赤オレンジ） / 直径5cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801218323)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_red-orange_color_Light-storing_type-compressed.webp?v=1777452986
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（赤オレンジ） / 直径5.5cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801251091)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_red-orange_color_Light-storing_type-compressed.webp?v=1777452986
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（赤オレンジ） / 直径6cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801283859)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_red-orange_color_Light-storing_type-compressed.webp?v=1777452986
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（グリーン） / 直径5cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801316627)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_green_color_Light-storing_type-compressed.webp?v=1777453006
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（グリーン） / 直径5.5cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801349395)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_green_color_Light-storing_type-compressed.webp?v=1777453006
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（グリーン） / 直径6cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801382163)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_green_color_Light-storing_type-compressed.webp?v=1777453006
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（ピンク） / 直径5cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801414931)
     Availability: Not Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_pink_color_Light-storing_type-compressed.webp?v=1777453000
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（ピンク） / 直径5.5cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801447699)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_pink_color_Light-storing_type-compressed.webp?v=1777453000
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（ピンク） / 直径6cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801480467)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_pink_color_Light-storing_type-compressed.webp?v=1777453000
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（オレンジ） / 直径5cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801513235)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_orange_color_Light-storing_type-compressed.webp?v=1777452994
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（オレンジ） / 直径5.5cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801546003)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_orange_color_Light-storing_type-compressed.webp?v=1777452994
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
   - [蓄光タイプ（オレンジ） / 直径6cm](https://newtrip.online/products/luggage-wheel-covers?variant=50717801578771)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/NT3101_caster_orange_color_Light-storing_type-compressed.webp?v=1777452994
-    Price: ￥899.00 JPY
+    Price: ￥1,280.00 JPY
 - [New Trip 0201Plus｜機内持ち込みスーツケース USB＆拡張付き 軽量](https://newtrip.online/products/0201plus-suitcase): New Trip 0201Plus 軽量スーツケースは、100％PCボディとYKKファスナーで耐衝撃性抜群。容量20％拡張、USB/Type-C充電ポート、カップホルダー、隠しフックを搭載し、ビジネスやレジャーに最適。TSAロックとキャスターロックで安全・快適な旅をサポート。整理しやすい内部設計で荷物をスマートに収納。
-  Updated: 2026-12-23T19:12:08Z
+  Updated: 2026-12-30T14:38:12Z
   Vendor: New Trip
   Product Type: 拉链行李箱
   Availability: Available
@@ -700,7 +700,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/2adaa317ba69f670f4d1eb501b6c4457-compressed.webp?v=1777453122
     Price: ￥17,980.00 JPY
 - [New Trip 2201｜30L拡張ビジネスリュック 3WAY 防水 PC収納・USB充電](https://newtrip.online/products/business-travel-backpack): New Trip 2201は、通勤から1〜2泊の出張・旅行まで活躍する30L拡張対応の3WAYビジネスリュック。15.6インチPC収納、USB・Type-Cポート、スーツケースのように開く収納構造を備え、荷物をすっきり整理できます。
-  Updated: 2026-12-23T15:08:50Z
+  Updated: 2026-12-28T09:08:45Z
   Vendor: New Trip
   Product Type: 背包
   Availability: Available
@@ -708,278 +708,152 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
   - [ブラック](https://newtrip.online/products/business-travel-backpack?variant=50211750674707)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_2201_backpack_black_color-compressed.webp?v=1777453117
-    Price: ￥16,980.00 JPY
+    Price: ￥8,980.00 JPY
   - [ネイビー](https://newtrip.online/products/business-travel-backpack?variant=50211750641939)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_2201_backpack_navy_color-compressed.webp?v=1777453162
-    Price: ￥16,980.00 JPY
-- [[New Trip] 高弾力PVC素材スーツケース防水保護カバー](https://newtrip.online/products/luggage-suitcase-cover): 雨の日でも安心！穴から水が入りやすい従来カバーと違い、このNew Trip スーツケース防水カバーは、ハンドル用の穴を自由に覆える仕様で、完全防水を実現。高弾力PVC素材で傷や衝撃からもしっかり保護。サイズ選びも簡単、取り付けは上から被せて面ファスナーで留めるだけ。旅行や出張時の急な雨にも頼れる一枚です。
-  Updated: 2026-12-21T14:44:41Z
-  Vendor: New Trip
-  Product Type: 行李箱配件
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_transparent_color-compressed.webp?v=1777453161
-  - [Sサイズ：高さ44.0x幅35.0x奥行23.0cm (車輪の高さは含まれていません) / HB4101 / 透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260561756435)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_transparent_color-compressed.webp?v=1777453161
-    Price: ￥1,280.00 JPY
-  - [Sサイズ：高さ44.0x幅35.0x奥行23.0cm (車輪の高さは含まれていません) / HB4101 / 半透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260561789203)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_semi-transparent_color-compressed.webp?v=1777453226
-    Price: ￥1,280.00 JPY
-  - [Sサイズ：高さ44.0x幅35.0x奥行23.0cm (車輪の高さは含まれていません) / HB4101 / オレンジ](https://newtrip.online/products/luggage-suitcase-cover?variant=50260571554067)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_orange_color-compressed.webp?v=1777453230
-    Price: ￥1,280.00 JPY
-  - [Sサイズ：高さ44.0x幅35.0x奥行23.0cm (車輪の高さは含まれていません) / HB4101 / グリーン](https://newtrip.online/products/luggage-suitcase-cover?variant=50260571586835)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_green_color-compressed.webp?v=1777453233
-    Price: ￥1,280.00 JPY
-  - [Sサイズ：高さ44.0x幅35.0x奥行23.0cm (車輪の高さは含まれていません) / HB4101 / ブルー](https://newtrip.online/products/luggage-suitcase-cover?variant=50260571619603)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_blue_color-compressed.webp?v=1777453237
-    Price: ￥1,280.00 JPY
-  - [Sサイズ：高さ44.0x幅35.0x奥行23.0cm (車輪の高さは含まれていません) / HB4102 / 透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260561821971)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_transparent_color-compressed.webp?v=1777453287
-    Price: ￥1,280.00 JPY
-  - [Sサイズ：高さ44.0x幅35.0x奥行23.0cm (車輪の高さは含まれていません) / HB4102 / 半透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260561854739)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_semi-transparent_color-compressed.webp?v=1777453243
-    Price: ￥1,280.00 JPY
-  - [Sサイズ：高さ44.0x幅35.0x奥行23.0cm (車輪の高さは含まれていません) / HB4102 / オレンジ](https://newtrip.online/products/luggage-suitcase-cover?variant=50260571652371)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_orange_color-compressed.webp?v=1777453240
-    Price: ￥1,280.00 JPY
-  - [Sサイズ：高さ44.0x幅35.0x奥行23.0cm (車輪の高さは含まれていません) / HB4102 / グリーン](https://newtrip.online/products/luggage-suitcase-cover?variant=50260571685139)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_green_color-compressed.webp?v=1777453247
-    Price: ￥1,280.00 JPY
-  - [Sサイズ：高さ44.0x幅35.0x奥行23.0cm (車輪の高さは含まれていません) / HB4102 / ブルー](https://newtrip.online/products/luggage-suitcase-cover?variant=50260571717907)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_blue_color-compressed.webp?v=1777453281
-    Price: ￥1,280.00 JPY
-  - [Mサイズ：高さ51.5x幅42.0x奥行25.5cm (車輪の高さは含まれていません) / HB4101 / 透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573454611)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_transparent_color-compressed.webp?v=1777453161
-    Price: ￥1,480.00 JPY
-  - [Mサイズ：高さ51.5x幅42.0x奥行25.5cm (車輪の高さは含まれていません) / HB4101 / 半透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573520147)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_semi-transparent_color-compressed.webp?v=1777453226
-    Price: ￥1,480.00 JPY
-  - [Mサイズ：高さ51.5x幅42.0x奥行25.5cm (車輪の高さは含まれていません) / HB4101 / オレンジ](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573585683)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_orange_color-compressed.webp?v=1777453230
-    Price: ￥1,480.00 JPY
-  - [Mサイズ：高さ51.5x幅42.0x奥行25.5cm (車輪の高さは含まれていません) / HB4101 / グリーン](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573651219)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_green_color-compressed.webp?v=1777453233
-    Price: ￥1,480.00 JPY
-  - [Mサイズ：高さ51.5x幅42.0x奥行25.5cm (車輪の高さは含まれていません) / HB4101 / ブルー](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573716755)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_blue_color-compressed.webp?v=1777453237
-    Price: ￥1,480.00 JPY
-  - [Mサイズ：高さ51.5x幅42.0x奥行25.5cm (車輪の高さは含まれていません) / HB4102 / 透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573782291)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_transparent_color-compressed.webp?v=1777453287
-    Price: ￥1,480.00 JPY
-  - [Mサイズ：高さ51.5x幅42.0x奥行25.5cm (車輪の高さは含まれていません) / HB4102 / 半透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573847827)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_semi-transparent_color-compressed.webp?v=1777453243
-    Price: ￥1,480.00 JPY
-  - [Mサイズ：高さ51.5x幅42.0x奥行25.5cm (車輪の高さは含まれていません) / HB4102 / オレンジ](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573913363)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_orange_color-compressed.webp?v=1777453240
-    Price: ￥1,480.00 JPY
-  - [Mサイズ：高さ51.5x幅42.0x奥行25.5cm (車輪の高さは含まれていません) / HB4102 / グリーン](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573978899)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_green_color-compressed.webp?v=1777453247
-    Price: ￥1,480.00 JPY
-  - [Mサイズ：高さ51.5x幅42.0x奥行25.5cm (車輪の高さは含まれていません) / HB4102 / ブルー](https://newtrip.online/products/luggage-suitcase-cover?variant=50260574044435)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_blue_color-compressed.webp?v=1777453281
-    Price: ￥1,480.00 JPY
-  - [Lサイズ：高さ65.5x幅48.0x奥行29.5cm (車輪の高さは含まれていません) / HB4101 / 透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573487379)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_transparent_color-compressed.webp?v=1777453161
-    Price: ￥1,680.00 JPY
-  - [Lサイズ：高さ65.5x幅48.0x奥行29.5cm (車輪の高さは含まれていません) / HB4101 / 半透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573552915)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_semi-transparent_color-compressed.webp?v=1777453226
-    Price: ￥1,680.00 JPY
-  - [Lサイズ：高さ65.5x幅48.0x奥行29.5cm (車輪の高さは含まれていません) / HB4101 / オレンジ](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573618451)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_orange_color-compressed.webp?v=1777453230
-    Price: ￥1,680.00 JPY
-  - [Lサイズ：高さ65.5x幅48.0x奥行29.5cm (車輪の高さは含まれていません) / HB4101 / グリーン](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573683987)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_green_color-compressed.webp?v=1777453233
-    Price: ￥1,680.00 JPY
-  - [Lサイズ：高さ65.5x幅48.0x奥行29.5cm (車輪の高さは含まれていません) / HB4101 / ブルー](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573749523)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4101_suitcase_cover_blue_color-compressed.webp?v=1777453237
-    Price: ￥1,680.00 JPY
-  - [Lサイズ：高さ65.5x幅48.0x奥行29.5cm (車輪の高さは含まれていません) / HB4102 / 透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573815059)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_transparent_color-compressed.webp?v=1777453287
-    Price: ￥1,680.00 JPY
-  - [Lサイズ：高さ65.5x幅48.0x奥行29.5cm (車輪の高さは含まれていません) / HB4102 / 半透明](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573880595)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_semi-transparent_color-compressed.webp?v=1777453243
-    Price: ￥1,680.00 JPY
-  - [Lサイズ：高さ65.5x幅48.0x奥行29.5cm (車輪の高さは含まれていません) / HB4102 / オレンジ](https://newtrip.online/products/luggage-suitcase-cover?variant=50260573946131)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_orange_color-compressed.webp?v=1777453240
-    Price: ￥1,680.00 JPY
-  - [Lサイズ：高さ65.5x幅48.0x奥行29.5cm (車輪の高さは含まれていません) / HB4102 / グリーン](https://newtrip.online/products/luggage-suitcase-cover?variant=50260574011667)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_green_color-compressed.webp?v=1777453247
-    Price: ￥1,680.00 JPY
-  - [Lサイズ：高さ65.5x幅48.0x奥行29.5cm (車輪の高さは含まれていません) / HB4102 / ブルー](https://newtrip.online/products/luggage-suitcase-cover?variant=50260574077203)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0718/4171/0355/files/New_Trip_4102_suitcase_cover_blue_color-compressed.webp?v=1777453281
-    Price: ￥1,680.00 JPY
-[List Continued](https://newtrip.online/a/llms-agent/llms.txt?shop=newtrip-travel.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5NzgzMDMyMDIxMjY3LCJsYXN0X3ZhbHVlIjoiOTc4MzAzMjAyMTI2NyJ9)
+    Price: ￥8,980.00 JPY
+[List Continued](https://newtrip.online/a/llms-agent/llms.txt?shop=newtrip-travel.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo5NzY4NzMyODg1MjY3LCJsYXN0X3ZhbHVlIjoiOTc2ODczMjg4NTI2NyJ9)
 
 ## Collections
 
 - [人気商品](https://newtrip.online/collections/best-suitcase): New Trip公式の人気スーツケース・売れ筋モデル一覧。機内持ち込み対応のSサイズからM・L大容量まで、軽量ボディ・静音キャスター・TSAロック・拡張機能など高評価の定番モデルを比較しながらお選びいただけます。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 21
 - [旅行小物](https://newtrip.online/collections/travel-accessory): 荷物固定ベルトコレクションで旅行の安心を手に入れよう。新しい旅行アイテムがたくさん揃っています。オレンジ、ローズレッド、ネイビー、グレーなどの色もあります。
-  Updated: 2026-12-23T15:08:55Z
+  Updated: 2026-12-31T15:09:07Z
   Total Products: 20
 - [新着商品](https://newtrip.online/collections/new-arrival): New Tripの新作コレクションは、旅のニーズに応える実用性と洗練されたデザインを追求しました。軽量で耐久性に優れたスーツケース、多機能収納を備えたバックパック、防水性や快適性にこだわった小物まで、細部にまで配慮したラインナップです。 あなたの旅を、さらにスムーズで特別なものにするためのアイテムをご提案します。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 13
 - [スーツケース一覧](https://newtrip.online/collections/suitcase): New Trip公式のスーツケース一覧。S・M・Lのサイズや重量、フロントオープン、ストッパー、拡張機能などを比較して、旅行日数や使い方に合う一台を見つけましょう。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 43
 - [すべての商品](https://newtrip.online/collections/all-product): New Trip公式オンラインストア。スーツケース・リュックサック、旅行向けの小物など、旅を快適にする全ラインアップを掲載。機能性とデザイン性を両立したアイテムで、あなたの旅をもっと自由に。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 73
 - [Monomiスーツケース](https://newtrip.online/collections/monomi): MonomiはNew Tripのサブブランドで、スーツケースやトラベルバックパックに特化しています。日本ブランドとして、Monomiは製品デザインに日本独自の感性とトレンド美を取り入れ、実用性と融合させることで、若いお客様から広く愛されています。Monomiのスーツケースを使って、快適でおしゃれな旅を楽しんでください。
-  Updated: 2026-12-23T15:08:55Z
+  Updated: 2026-12-31T15:08:43Z
   Total Products: 9
 - [リュックサック](https://newtrip.online/collections/backpack): New Trip公式のリュックサック一覧。通勤・通学・出張・旅行に便利なモデルを紹介。PC収納、USBポート、拡張機能、軽量設計など、用途や荷物の量に合わせて選べます。
-  Updated: 2026-12-23T15:08:55Z
+  Updated: 2026-12-31T15:08:43Z
   Total Products: 4
 - [機内持ち込みスーツケース](https://newtrip.online/collections/carry-on-suitcase): New Trip公式の機内持ち込みスーツケース一覧。軽量モデルから40L前後の大容量タイプ、フロントオープン、ストッパー付きまで幅広くラインナップ。外寸・重量・機能を比較しながら、旅行や出張に合った一台をお選びいただけます。
-  Updated: 2026-12-23T15:06:52Z
+  Updated: 2026-12-31T15:09:12Z
   Total Products: 27
 - [拡張機能付きスーツケース](https://newtrip.online/collections/expandable-suitcases): New Trip公式の拡張機能付きスーツケース一覧。ファスナー操作でマチ幅を広げ、旅行中に増えた荷物やお土産も収納しやすいモデルをラインナップ。容量・重量・機能を比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-23T15:06:15Z
+  Updated: 2026-12-31T15:05:26Z
   Total Products: 15
 - [フロントオープンスーツケース](https://newtrip.online/collections/front-open-suitcases): New Trip公式のフロントオープンスーツケース一覧。前面のポケットからノートPCや小物を取り出しやすく、出張や旅行中の荷物整理にも便利なモデルを紹介。収納構造やサイズ、搭載機能を比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-23T15:06:52Z
+  Updated: 2026-12-31T15:09:12Z
   Total Products: 11
 - [超軽量スーツケース](https://newtrip.online/collections/ultra-light-suitcase): New Trip公式の超軽量スーツケース一覧。旅行や出張で持ち運びやすい軽量モデルを紹介。S・M・Lサイズの容量や本体重量、キャスターなどの機能を比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-23T15:06:35Z
+  Updated: 2026-12-31T15:05:57Z
   Total Products: 19
 - [静音キャスター付きスーツケース](https://newtrip.online/collections/silent-wheels-suitcases): New Trip公式の静音キャスター付きスーツケース一覧。移動中の走行音を抑える設計のモデルを紹介。キャスターの静音性や走行性、サイズ・機能を比較して、旅行や出張に合った一台をお選びいただけます。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 29
 - [USB充電ポート付きスーツケース](https://newtrip.online/collections/usb-port-suitcases): New Trip公式のUSBポート付きスーツケース一覧。モバイルバッテリーを接続して、移動中もスマートフォンなどを充電できる便利なモデルを紹介。旅行や出張に役立つ機能や使いやすさを比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-23T15:08:55Z
+  Updated: 2026-12-31T15:09:12Z
   Total Products: 17
 - [TSAロック搭載スーツケース](https://newtrip.online/collections/tsa-lock-suitcases): New Trip公式のTSAロック付きスーツケース一覧。海外旅行や飛行機での預け入れに便利なTSAロックの仕組みや選び方を紹介。サイズ・容量・キャスターなどの機能も比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 29
 - [1-3泊に適するスーツケース](https://newtrip.online/collections/suitcases-for-1-3-days): 1〜3泊の短期旅行や出張に最適！New Tripの機内持込対応スーツケース特集です。コンパクトながら、着替えやPCを効率よく収納できる設計。軽量で小回りが利くため、混雑した駅や空港でもスムーズに移動できます。コインロッカーにも入りやすく、フットワークの軽い旅をサポート。
-  Updated: 2026-12-23T15:08:55Z
+  Updated: 2026-12-31T15:09:12Z
   Total Products: 34
 - [4-7泊に適するスーツケース](https://newtrip.online/collections/suitcases-for-4-7-days): 4〜7泊の旅行や1週間の海外出張に最適！New TripのMサイズスーツケース特集です。着替えやお土産もたっぷり入る余裕の収納力と、軽量でスムーズな走行性能を両立。荷物が増えても安心の容量拡張機能や、防犯性に優れたTSAロックも完備しています。修学旅行からレジャーまで、幅広いシーンで活躍する理想のサイズ。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 21
 - [7泊以上に適するスーツケース](https://newtrip.online/collections/suitcases-for-over-7-days): 7泊以上の長期旅行や海外留学、家族旅行に！New TripのLサイズ・大容量スーツケース特集です。着替えや厚手の荷物、お土産も余裕で収まる圧倒的な収納力を実現。大型ながら軽量な設計と高耐久キャスターで、長距離の移動もスムーズにサポートします。長期滞在を支える安心の堅牢性と、使いやすさを備えた一台を。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 21
 - [海外旅行におすすめのスーツケース](https://newtrip.online/collections/overseas-travel-suitcase): New Trip公式の海外旅行向けスーツケース一覧。旅行日数や荷物の量に合わせたサイズ選びから、軽量性・TSAロック・拡張機能など、海外旅行に便利な機能まで紹介。自分の旅行スタイルに合った一台をお選びいただけます。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 30
 - [国内旅行におすすめのスーツケース](https://newtrip.online/collections/domestic-travel): 国内旅行におすすめのスーツケースを紹介。1～3泊・3～6泊・7泊以上の旅行日数に合わせたサイズ選びや、新幹線・飛行機・車での移動に便利な機能、軽量性や収納力など、選び方のポイントを解説します。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 29
 - [修学旅行におすすめのスーツケース](https://newtrip.online/collections/school-trip-suitcase): 修学旅行の準備はこれ！スマホ充電ができるUSBポート付きや、荷物の出し入れがスムーズなフロントオープンなど、2026年最新トレンドモデルを特集。New Tripなら、お土産が増えても安心の拡張機能付き。おしゃれで機能的なスーツケースが充実！
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 29
 - [ビジネスにおすすめのスーツケース](https://newtrip.online/collections/business-suitcases): New Trip公式のビジネス用スーツケース一覧。出張日数に合わせたサイズ選びや、ノートPC・書類を取り出しやすいフロントオープン、静音キャスター、ストッパーなど、出張に便利な機能を紹介します。
-  Updated: 2026-12-23T15:06:52Z
+  Updated: 2026-12-31T15:09:12Z
   Total Products: 14
 - [アウトドアにおすすめのスーツケース](https://newtrip.online/collections/outdoor-friendly-suitcases): キャンプやフェス、アウトドア旅行におすすめのスーツケースを紹介。旅行日数に合わせたサイズ選びや、拡張機能・ストッパー・軽量設計など、屋外へのお出かけに便利な機能を解説します。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 23
 - [ストッパー付きスーツケース](https://newtrip.online/collections/suitcases-with-caster-stopper): New Trip公式のストッパー付きスーツケース一覧。電車やバスでの移動中、キャスターの転がりを抑えるストッパー機能を搭載したモデルを紹介。軽量性やキャスターの使いやすさ、便利な機能を比較して、自分に合った一台をお選びいただけます。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 23
 - [Mサイズのスーツケース](https://newtrip.online/collections/mサイズのスーツケース): New Trip公式のMサイズスーツケース・キャリーケース一覧。3〜6泊程度の国内旅行や海外旅行、出張におすすめ。軽量モデルや拡張機能付き、静音キャスター、フロントオープンタイプなど、旅行スタイルに合わせてお選びいただけます。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 22
 - [Lサイズのスーツケース](https://newtrip.online/collections/lサイズのスーツケース): New Trip公式のLサイズスーツケース・キャリーケース一覧。7泊以上の長期旅行や海外旅行、家族旅行におすすめの大容量モデルを取り揃えています。軽量タイプや拡張機能付き、静音キャスター搭載モデルなど、旅行スタイルに合わせてお選びいただけます。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 21
 - [[CloudSearch app] All products](https://newtrip.online/collections/cloud-search-all-products): This collection is used by the Cloud Search & Product Filter app (https://apps.shopify.com/cloudsearch) to query information about products in your store.Please do not edit or delete this collection (unless you've removed the app in which case you can safely delete it).
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 75
 - [Sサイズのスーツケース](https://newtrip.online/collections/sサイズのスーツケース): New Trip公式のSサイズスーツケース一覧。コンパクトで持ち運びやすいモデルを中心に、容量・重量・機能を比較できます。短期旅行や出張など、荷物をすっきりまとめたい方におすすめです。
-  Updated: 2026-12-23T15:06:52Z
+  Updated: 2026-12-31T15:09:12Z
   Total Products: 27
 - [物掛けフック付きスーツケース](https://newtrip.online/collections/suitcases-with-hanging-hook): New Trip公式の物掛けフック付きスーツケース一覧。ショッピングバッグやサブバッグなどを一時的に掛けられる便利なモデルを紹介。フックの使いやすさやサイズ、キャスターなどの機能を比較して、自分の旅行スタイルに合った一台をお選びいただけます。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 24
 - [スーツケースキャスターカバー](https://newtrip.online/collections/suitcase-wheel-cover): スーツケースの走行音が驚くほど静かに！シリコン製「キャスターカバー」のメリットと選び方を解説。傷や汚れから車輪を守るだけでなく、室内を汚さず保管できる衛生面も魅力。New Tripの静音モデルをさらに快適にする、旅の必須アイテムです。
-  Updated: 2026-12-23T12:10:10Z
+  Updated: 2026-12-31T15:07:28Z
   Total Products: 3
 - [総合ランキング](https://newtrip.online/collections/best-sellers): New Tripで今最も選ばれているスーツケースは？フロントオープンで利便性の高い「0501」や、超軽量で頑丈な「0201」など、ユーザー満足度の高い人気モデルをランキング形式でご紹介。サイズや機能で迷ったら、まずはこのベストセラーリストをチェック！あなたの旅を彩る一台が見つかります。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 26
 - [実店舗ランキング](https://newtrip.online/collections/実店舗ランキング): New Tripの実店舗で売れているスーツケース・バックパックの人気ランキングをチェック。実際のお客様に選ばれている売れ筋アイテムを集めました。軽量で頑丈なスーツケースから、通勤や出張に便利なビジネスリュックまで、リアルな支持を集めるおすすめ商品をご紹介します。旅行や日常使いにぴったりの一品を見つけてください。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 21
 - [桜の季節におすすめ](https://newtrip.online/collections/sakura-color-suitcase): 桜の季節がやってきました！ 春の旅行を計画中のあなたにぴったりのアイテムといえば、やっぱりピンク色のスーツケースですよね。 淡いピンクが桜とマッチして、旅の気分を一気に盛り上げてくれるんです。 今回は、桜の季節におすすめのスーツケースと、注目の新商品をご紹介します！
-  Updated: 2026-12-23T15:06:35Z
+  Updated: 2026-12-31T15:08:47Z
   Total Products: 18
 - [サイズから選ぶ](https://newtrip.online/collections/size): New Trip公式のスーツケースをS・M・Lのサイズ別にご紹介。容量・高さの比較表と旅行日数の目安から、短期出張や長期旅行、家族旅行に合ったサイズを選べます。各サイズの商品一覧はこちら。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 32
 - [機能から選ぶ](https://newtrip.online/collections/features): 出し入れ便利な「フロントオープン」、移動を快適にする「超静音キャスター」、PC保護ポケットや拡張機能など、旅の質を高める機能が満載。あなたのこだわりに応える高スペックなモデルをラインナップ。妥協のない機能美で、次の旅をもっとスマートに。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 34
 - [シーンから選ぶ](https://newtrip.online/collections/travel-scenes): 旅行や出張など利用シーンに合わせて最適なスーツケースを選べるコレクションページ。海外旅行や国内旅行、ビジネス出張、アウトドア活動まで、それぞれの用途に特化したスーツケースをご紹介します。軽量・耐久性・サイズ展開・機能性などを比較しながら、あなたにぴったりのキャリーケースを見つけてください。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 45
 - [New Trip スーツケース](https://newtrip.online/collections/new-trip-suitcase): 【New Trip 公式】旅をより快適に、スマートに。大容量で頑丈な0201シリーズから、フロントオープンが人気の0501モデルまで、機能性とデザインを両立したスーツケースが勢揃い。静音キャスターや高耐久素材を採用した日本ブランドならではの品質を、機内持ち込みから大型まで幅広くラインナップ。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 24
 - [New Trip Monthly ](https://newtrip.online/collections/new-trip-monthly-): 月に一度の特別イベント！スーツケース・キャリーケース・バックパック・旅行アクセサリーまで、人気商品が最大47％オフ。盂蘭盆や新学期、年末年始など、季節やイベントに合わせた約3-4日間限定セールを開催します。旅行や出張に欠かせないトラベルアイテムを、この機会にお得に手に入れてください。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 45
 - [New Trip Daily ](https://newtrip.online/collections/new-trip-daily-): 【毎日更新】New Tripの日替わりセール！人気の超軽量スーツケースやビジネスバックパック、旅行アクセサリーが最大47％OFFの特別価格で登場。数量限定・期間限定のタイムセールにつき、早い者勝ちです。旅を快適にする高品質なアイテムを、どこよりもお得に手に入れるチャンス。今すぐ最新のラインナップをチェック！
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 49
 - [ファスナータイプのスーツケース](https://newtrip.online/collections/zipper-suitcase): New Tripのファスナー型スーツケースは、軽量で多機能。PCを取り出しやすいフロントオープンや、荷物が増えても安心な容量拡張モデルを豊富にラインナップ。機内持込Sサイズから大容量Lサイズまで、用途に合わせたサイズとカラーが選べます。耐久性抜群のボディとTSAロックで、安心・快適な旅を楽しみましょう。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 24
 - [フレームタイプのスーツケース](https://newtrip.online/collections/frame-suitcase): 大切な荷物を強固に守る。New Tripのフレームタイプスーツケース特集です。衝撃に強いアルミニウム合金フレームを採用し、高い堅牢性と防犯性を実現。ワンタッチで開閉できるラッチ式で、ファスナー特有の煩わしさがありません。精密機器や割れ物を運ぶ旅にも最適。高級感溢れるデザインと圧倒的な安心感を、あなたの旅に。
-  Updated: 2026-12-23T15:06:52Z
+  Updated: 2026-12-31T15:06:14Z
   Total Products: 5
 - [女性におすすめのスーツケース](https://newtrip.online/collections/女性におすすめのスーツケース): 旅行や出張をもっと楽しく、もっと自分らしく。こちらのページでは、女性におすすめのスーツケースをテーマに、機能性とデザイン性を兼ね備えたラインナップをご紹介します。軽量で使いやすく、収納力も抜群。さらにかわいいキャリーケースや、思わず写真を撮りたくなるおしゃれなスーツケースも豊富に揃っています。カラーやサイズも多彩なので、初めての一台から長く使える相棒まで、きっとあなたにぴったりのスーツケースが見つかります。
-  Updated: 2026-12-23T15:06:50Z
+  Updated: 2026-12-31T15:06:11Z
   Total Products: 10
 - [家族旅行](https://newtrip.online/collections/family-travel-suitcases): 2026年最新｜家族旅行をストレスフリーに！パパ・ママが選ぶ「家族向けスーツケース」特集。子供の着替えやお土産で荷物が増えても安心の拡張機能付きや、片手でスイスイ動く静音キャスター搭載のNew Tripモデルを厳選。人数別の最適サイズを詳しく解説します。
   Updated: 2026-12-16T15:32:56Z
   Total Products: 10
 - [一人旅向けのスーツケース](https://newtrip.online/collections/single-travel-suitcase): 2026年の一人旅を身軽に！旅行のプロが教える「一人旅に最適なスーツケース」の選び方。機内持ち込みOKの超軽量モデルや、荷物の出し入れが楽なフロントオープン型を徹底比較。New Tripの最新モデルなら、自由でスマートな旅がもっと快適に。
-  Updated: 2026-12-23T15:08:55Z
+  Updated: 2026-12-31T15:09:12Z
   Total Products: 18
 - [二人旅行向けのスーツケース](https://newtrip.online/collections/couple-travel-suitcase): 二人旅行をより快適に。New Tripが提案する二人旅行に最適なスーツケース特集です。二人の荷物をまとめて収納できるLサイズから、お揃い（ペア）で持ちたいスタイリッシュな機内持込モデルまで豊富にラインナップ。軽量で丈夫なボディとスムーズな走行性で、大切な人との旅の移動をストレスフリーにサポートします。
-  Updated: 2026-12-23T15:23:13Z
+  Updated: 2026-12-31T15:09:23Z
   Total Products: 7
 - [NewTrip & Monomi 折りたたみ傘特集](https://newtrip.online/collections/newtrip-monomi-umbrella): UVカット・遮熱に優れたNew Tripの日傘特集。182gの超軽量3段折から8本骨の男の日傘まで。紫外線カット100%で日光アレルギーや光線過敏症、ポルフィリン症対策にも。美白・アンチエイジングを支える日本製品質の紫外線防止機能。形状記憶のように畳みやすく、日焼け防止を徹底する究極の遮光日傘。
-  Updated: 2026-12-23T09:09:02Z
+  Updated: 2026-12-31T15:09:07Z
   Total Products: 6
 - [スーツケースベルト](https://newtrip.online/collections/suitcase-luggage-strap)
-  Updated: 2026-12-23T09:08:26Z
+  Updated: 2026-12-31T15:08:31Z
   Total Products: 4
 
 ## Blogs
@@ -1128,7 +1002,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Author: GemPages
     Tags: New Trip, NEW TRIP 0201, New Trip 0201Plus, New Trip 0501, New Trip 0502, NEW TRIP 0701PLUS, New Trip 0702, new trip 0702 plus, NEW TRIP 0702M, NEW TRIP 1101, おすすめ スーツケース, スーツケース おすすめ, スーツケース ブランド おすすめ, スーツケース 選び方
   - [-年末年始-出荷停止のお知らせ](https://newtrip.online/blogs/ニュース/年末年始-出荷停止のお知らせ): -年末年始-出荷停止のお知らせ
-    Updated: 2026-12-15T09:55:51Z
+    Updated: 2026-12-28T08:10:51Z
     Author: NewTrip
   - [New Trip「拡張機能付き0201」Picky’sアワード2025受賞！](https://newtrip.online/blogs/ニュース/pickys-award-2025-newtrip-0201): New Trip「拡張機能付き0201」Picky’sアワード2025受賞！
     Updated: 2026-02-06T09:22:20Z
@@ -1270,9 +1144,9 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2026-12-14T09:44:56Z
     Author: WataribeSamina
     Tags: New Trip, TSAロック, YKKファスナー, おすすめ スーツケース, スーツ ケース mサイズ, スーツ ケース sサイズ, スーツケース, スーツケース サイズ, 旅行 おすすめ, 機内持ち込み スーツケース
-  - [空港で預け入れのスーツケースが紛失・破損した時の対処法](https://newtrip.online/blogs/guides/post-baggage-troubles): 空港で預け入れのスーツケースが紛失・破損した時の対処法
-    Updated: 2025-08-04T10:11:29Z
-    Author: MinaiKarte
+  - [ロストバゲージの対処法｜空港で荷物が出てこないときの追跡方法・補償・手続き](https://newtrip.online/blogs/guides/post-baggage-troubles): ロストバゲージの対処法｜空港で荷物が出てこないときの追跡方法・補償・手続き
+    Updated: 2026-12-25T10:08:05Z
+    Author: WataribeSamina
     Tags: New Trip, TSAロック, YKKファスナー, おすすめ スーツケース, スーツケース, スーツケース カバー, スーツケース 破損, スーツケースキャスター, スーツケースベルト, ハードケース, 旅行 おすすめ, 機内持ち込み スーツケース, 空港 荷物 対処法, 空港 荷物 破損, 軽量スーツケース
   - [スーツケースの寿命を倍に！プロが教える長持ちケアと簡単修理術](https://newtrip.online/blogs/guides/suitcase-care-repair-guide): スーツケースの寿命を倍に！プロが教える長持ちケアと簡単修理術
     Updated: 2025-11-08T08:47:38Z
@@ -1378,9 +1252,9 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2026-01-19T10:15:04Z
     Author: MinaiKarte
     Tags: New Trip, New Trip 1302, YKKファスナー, おすすめ スーツケース, アルミ スーツ ケース, アルミ スーツ ケース デメリット, アルミ スーツ ケース ブランド, キャリー ケース フレーム タイプ, スーツ ケース sサイズ, スーツ ケース フレーム タイプ, スーツケース おすすめ, スーツケースキャスター, 買っ て は いけない スーツ ケース, 静音キャスター
-  - [頑丈なスーツケースの選び方とおすすめスーツケース！2025年最新版](https://newtrip.online/blogs/guides/2025-best-durable-suitcase-new-trip)
-    Updated: 2026-08-21T10:22:15Z
-    Author: GemPages
+  - [頑丈で壊れにくいスーツケースの選び方｜耐久性を左右する5つのポイントとおすすめ4選](https://newtrip.online/blogs/guides/2025-best-durable-suitcase-new-trip): 頑丈で壊れにくいスーツケースの選び方｜耐久性を左右する5つのポイントとおすすめ4選
+    Updated: 2026-12-30T08:20:38Z
+    Author: WataribeSamina
     Tags: New Trip, New Trip 0201Plus, NEW TRIP 1101, New Trip 1302, TSAロック, YKKファスナー, おすすめ スーツケース, アルミ スーツ ケース, キャリー ケース 頑丈, スーツ ケース 壊れ にくい, スーツ ケース 耐久 性, スーツ ケース 頑丈 おすすめ, スーツ ケース 頑丈 最強, スーツケース おすすめ, フレームロック, フロントオープンスーツケース, 丈夫 な スーツ ケース, 旅行 おすすめ, 頑丈 スーツ ケース
   - [おしゃれなスーツケースで旅を彩る！New Tripのおすすめと選び方ガイド](https://newtrip.online/blogs/guides/おしゃれなスーツケースで旅を彩る-new-tripのおすすめと選び方ガイド)
     Updated: 2026-08-21T10:23:55Z
@@ -1414,8 +1288,8 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2025-07-04T09:07:12Z
     Author: MinaiKarte
     Tags: MONOMI, MONOMI 0801, MONOMI 0802, New Trip, NEW TRIP 0201, NEW TRIP 0701PLUS, TSAロック, YKKファスナー, おしゃれ キャリー バッグ, おしゃれ スーツ ケース, おすすめ スーツケース, キャリー ケース おすすめ, キャリー ケース 人気, スーツ ケース sサイズ, スーツ ケース おすすめ, スーツ ケース おすすめ 女性, スーツ ケース かわいい, スーツケース おすすめ, 一人 旅 おすすめ, 一人 旅 おすすめ 女
-  - [2泊3日旅行はバッグ？キャリーケース？タイプ別おすすめ！](https://newtrip.online/blogs/guides/2night3day-bag-or-carry): 2泊3日旅行はバッグ？キャリーケース？タイプ別おすすめ！
-    Updated: 2026-09-24T09:01:08Z
+  - [2泊3日はバッグとキャリーケースどっちがいい？荷物量・移動手段別の選び方](https://newtrip.online/blogs/guides/2night3day-bag-or-carry): 2泊3日はバッグとキャリーケースどっちがいい？荷物量・移動手段別の選び方
+    Updated: 2026-12-29T09:33:06Z
     Author: WataribeSamina
     Tags: 2 泊 3 日 バッグ, 2泊3日 キャリーケース, 2泊3日 スーツケース, New Trip, NEW TRIP 0201, New Trip 0501, おすすめ スーツケース, おすすめ リュックサック, キャリー ケース おすすめ, スーツ ケース sサイズ, ボストン バッグ 旅行, 二 泊 三 日 荷物, 旅行 カバン, 旅行 バッグ, 旅行 用 バッグ
   - [スーツケース用キャスターカバーのおすすめ！選び方と使用時の注意点](https://newtrip.online/blogs/guides/suitcase-caster-cover-guide): スーツケース用キャスターカバーのおすすめ！選び方と使用時の注意点
@@ -1515,7 +1389,7 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Author: WataribeSamina
     Tags: 60l スーツ ケース, MONOMI, MONOMI 0801, MONOMI 0802, New Trip, NEW TRIP 0201, New Trip 0501, おすすめ スーツケース, キャリー ケース おすすめ, キャリー ケース おすすめ 女性, スーツ ケース 60 リットル, スーツケース ｍサイズ
   - [機内持ち込みスーツケースは何リットルまで？サイズ・重量早見表｜ANA・JAL・LCC](https://newtrip.online/blogs/guides/carry-on-suitcase-guide): 機内持ち込みスーツケースは何リットルまで？サイズ・重量早見表｜ANA・JAL・LCC
-    Updated: 2026-12-22T10:05:10Z
+    Updated: 2026-12-29T09:33:16Z
     Author: WataribeSamina
     Tags: キャリー ケース 機内 持ち込み, スーツ ケース 機内 持ち込み サイズ, 国際線 機内持ち込み, 機内 持ち込み サイズ, 機内 持ち込み サイズ スーツ ケース, 機内 持ち込み スーツ ケース, 機内 持ち込み スーツ ケース サイズ, 機内持ち込み, 機内持ち込み スーツケース
   - [スーツケース特集｜軽量・機内持ち込み・おしゃれデザイン｜New Trip公式](https://newtrip.online/blogs/guides/suitcase-osusume): スーツケース特集｜軽量・機内持ち込み・おしゃれデザイン｜New Trip公式
@@ -1620,8 +1494,8 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Updated: 2025-11-05T10:09:41Z
     Author: MinaiKarte
     Tags: 2泊3日 スーツケース, おすすめ スーツケース, ストッパー付き スーツケース, スーツケース tsa, スーツケース usbポート, スーツケース usbポート 仕組み, スーツケース おしゃれ, スーツケース おすすめ, ワーケーション, ワーケーション スーツケース
-  - [二人旅行に最適なスーツケースの選び方｜2点セットがおすすめな理由](https://newtrip.online/blogs/guides/couple-travel-suitcase-guide): 二人旅行に最適なスーツケースの選び方｜2点セットがおすすめな理由
-    Updated: 2026-08-22T08:34:46Z
+  - [2人分のスーツケースは何リットル？夫婦・カップル旅行の1個と2個の選び方](https://newtrip.online/blogs/guides/couple-travel-suitcase-guide): 2人分のスーツケースは何リットル？夫婦・カップル旅行の1個と2個の選び方
+    Updated: 2026-12-31T10:02:18Z
     Author: WataribeSamina
     Tags: カップル 旅行 スーツケース, 二人分 荷物 スーツケース, 二人旅行, 二人旅行 荷物まとめ, 二人用 スーツケース, 友達旅行 スーツケース, 新婚旅行 スーツケース, 軽量 スーツケース おすすめ
   - [機内持ち込みと預け入れの違い｜サイズ・容量・選び方](https://newtrip.online/blogs/guides/carry-on-vs-checked-suitcase-guide): 機内持ち込みと預け入れの違い｜サイズ・容量・選び方
@@ -1639,8 +1513,8 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
   - [サウナ旅に最適なスーツケース特集｜濡れ物OK・軽量・移動しやすいおすすめ4選](https://newtrip.online/blogs/guides/サウナ旅に最適なスーツケースの選び方): サウナ旅に最適なスーツケース特集｜濡れ物OK・軽量・移動しやすいおすすめ4選
     Updated: 2026-08-21T10:24:44Z
     Author: GemPages
-  - [雪国旅行のスーツケース選び｜雪道に強いキャスター・素材・サイズガイド](https://newtrip.online/blogs/guides/snow-travel-suitcase-guide): 雪国旅行のスーツケース選び｜雪道に強いキャスター・素材・サイズガイド
-    Updated: 2026-12-18T03:11:59Z
+  - [雪道でスーツケースは使える？雪国旅行のキャスター選びと北海道での移動対策](https://newtrip.online/blogs/guides/snow-travel-suitcase-guide): 雪道でスーツケースは使える？雪国旅行のキャスター選びと北海道での移動対策
+    Updated: 2026-12-30T06:24:31Z
     Author: WataribeSamina
     Tags: 冬服 スーツケース, 雪国旅行 スーツケース
   - [年末年始旅行に最適なスーツケース｜サイズ・選び方・おすすめモデル](https://newtrip.online/blogs/guides/年末年始旅行に最適なスーツケースの選び方): 年末年始旅行に最適なスーツケース｜サイズ・選び方・おすすめモデル
@@ -1781,6 +1655,18 @@ NewTrip（ニュートリップ）は、Semiro Japan株式会社が展開する�
     Author: WataribeSamina
   - [【実測】スーツケースの重さは何kgから軽い？S・M・Lサイズ別の重量を比較](https://newtrip.online/blogs/guides/suitcase-weight-guide): 【実測】スーツケースの重さは何kgから軽い？S・M・Lサイズ別の重量を比較
     Updated: 2026-12-17T10:03:49Z
+    Author: WataribeSamina
+  - [夜行バス・高速バスのスーツケースサイズ制限｜トランク・2階建てバスの注意点](https://newtrip.online/blogs/guides/night-bus-suitcase-size-guide): 夜行バス・高速バスのスーツケースサイズ制限｜トランク・2階建てバスの注意点
+    Updated: 2026-12-24T10:08:44Z
+    Author: WataribeSamina
+  - [飛行機でスーツケースが破損したら？補償・破損証明書・後日申告の方法](https://newtrip.online/blogs/guides/suitcase-damage-airline-compensation): 飛行機でスーツケースが破損したら？補償・破損証明書・後日申告の方法
+    Updated: 2026-12-25T08:46:36Z
+    Author: WataribeSamina
+  - [LCCの機内持ち込みサイズ・重量比較｜7kg制限と韓国LCCの注意点](https://newtrip.online/blogs/guides/lcc-carry-on-suitcase-comparison): LCCの機内持ち込みサイズ・重量比較｜7kg制限と韓国LCCの注意点
+    Updated: 2026-12-28T08:00:28Z
+    Author: WataribeSamina
+  - [卒業旅行のスーツケースは何L？大学生におすすめのサイズと選び方](https://newtrip.online/blogs/guides/graduation-trip-suitcase-guide): 卒業旅行のスーツケースは何L？大学生におすすめのサイズと選び方
+    Updated: 2026-12-28T10:08:06Z
     Author: WataribeSamina
 - [製品レビューと体験](https://newtrip.online/blogs/reviews): スーツケースの新製品を実際に使ったレビューとリアルな体験談を徹底紹介。旅先での使い心地や耐久性、デザインの感想を詳細にレポートします。写真付きで分かりやすく、あなたに最適なモデルを見つける手助けに。購入前にリアルな声を聞きたい方、スーツケースの実力を知りたい方はぜひこちらをチェックしてください！
   - [New Trip 0201Plus｜100%ポリカーボネート採用の多機能スーツケース](https://newtrip.online/blogs/reviews/new-trip-0201plus-tech-review): New Trip 0201Plus｜100%ポリカーボネート採用の多機能スーツケース
