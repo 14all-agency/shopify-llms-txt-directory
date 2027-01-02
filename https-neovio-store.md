@@ -6,12 +6,12 @@
 - Timezone: Europe/Warsaw
 - Created At: 2026-10-14T22:38:07Z
 - Contact Email: motivationsbreaks@gmail.com
-- Updated At: 2026-12-26T00:17:55.889Z
+- Updated At: 2027-01-02T00:27:46.320Z
 
 ## Products
 
 - [NEØVIØ Glow AirPods Case – Glowing Premium Case](https://neovio.store/products/neovio-blue-case): Shop the NEØVIØ Glow AirPods Case – a sleek, glowing hard shell case compatible with all AirPods models. Free shipping on 2+ items.
-  Updated: 2026-12-17T01:39:38Z
+  Updated: 2026-12-26T23:37:25Z
   Vendor: Neovio
   Product Type: dostawce dodać czy wywalone
   Availability: Available
@@ -35,7 +35,7 @@
     Availability: Available
     Price: zł 99.99 PLN
 - [NEØVIØ Red Glow AirPods Case – Glowing Premium Case](https://neovio.store/products/neovio-red-case): Shop the NEØVIØ Red Glow AirPods Case – a sleek, glowing hard shell case compatible with all AirPods models. Free shipping on 2+ items.
-  Updated: 2026-12-17T01:39:39Z
+  Updated: 2026-12-26T23:38:31Z
   Vendor: Neovio
   Product Type: 
   Availability: Available
@@ -83,7 +83,7 @@
     Availability: Available
     Price: zł 99.99 PLN
 - [White AirPods Case | NEØVIØ WHITE CASE](https://neovio.store/products/neovio-white-case): Meet NEØVIØ WHITE CASE: a white glowing AirPods case with a slim protective shell. Add a clean, bold touch to your everyday carry.
-  Updated: 2026-12-17T01:39:40Z
+  Updated: 2026-12-26T23:39:26Z
   Vendor: Neovio
   Product Type: 
   Availability: Available
@@ -121,7 +121,7 @@
 ## Policies
 
 - [Privacy Policy](https://neovio.store/policies/privacy-policy)
-  Updated: 2026-12-15T19:45:47Z
+  Updated: 2026-12-27T10:27:51Z
 
 ## Optional
 
