@@ -6,7 +6,7 @@
 - Timezone: America/Los_Angeles
 - Created At: 2026-07-23T00:24:20Z
 - Contact Email: youngwilliambrandon15041992@gmail.com
-- Updated At: 2026-12-25T01:40:11.899Z
+- Updated At: 2027-01-02T01:20:18.345Z
 
 ## Products
 
@@ -3368,32 +3368,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PIL235-01.jpg?v=1790156232
   Price: $125.10 USD
-- [FernPaperCo™ Embroidered Pillow Cover - Strawberry Fields Green](https://fernpaperco.shop/products/embroidered-pillow-cover-strawberry-fields-green): Shop the authentic FernPaperCo™ Embroidered Pillow Cover - Strawberry Fields Green. Crafted with exceptional quality, timeless design, and unmatched style....
-  Updated: 2026-12-17T07:31:35Z
-  Vendor: FernPaperCo™
-  Product Type: Home Decor > Throw Pillows
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/PIL231-01.jpg?v=1790156234
-  Price: $125.10 USD
-- [FernPaperCo™ Percale Fitted Sheet - Strawberry Fields Beige](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-beige): Shop the authentic FernPaperCo™ Percale Fitted Sheet - Strawberry Fields Beige. Crafted with exceptional quality, timeless design, and unmatched style. Ord...
-  Updated: 2026-12-17T07:31:35Z
-  Vendor: FernPaperCo™
-  Product Type: Bedding & Bath > Blankets & Throws
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0674/8861/2439/files/BDFL32-01.jpg?v=1790156236
-  - [Strawberry Fields Beige / Twin](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-beige?variant=44332463259735)
-    Availability: Available
-    Price: $48.60 USD
-  - [Strawberry Fields Beige / Full](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-beige?variant=44332463292503)
-    Availability: Available
-    Price: $57.60 USD
-  - [Strawberry Fields Beige / Queen](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-beige?variant=44332463325271)
-    Availability: Available
-    Price: $66.60 USD
-  - [Strawberry Fields Beige / King](https://fernpaperco.shop/products/percale-fitted-sheet-strawberry-fields-beige?variant=44332463358039)
-    Availability: Available
-    Price: $75.60 USD
-[List Continued](https://fernpaperco.shop/a/llms-agent/llms.txt?shop=p6u0g9-gm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzkxMTc0NzQ2MTk5LCJsYXN0X3ZhbHVlIjoiNzc5MTE3NDc0NjE5OSJ9)
+[List Continued](https://fernpaperco.shop/a/llms-agent/llms.txt?shop=p6u0g9-gm.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjo3NzkxMTc0NjgwNjYzLCJsYXN0X3ZhbHVlIjoiNzc5MTE3NDY4MDY2MyJ9)
 
 ## Collections
 
@@ -3524,6 +3499,15 @@
   - [Explore Halloween Magic with FernPaperCo™ Garland Parade: Integrating Botanical Stationery and Illustrated Paper Goods into Your Cozy Home Decor Adventures](https://fernpaperco.shop/blogs/news/explore-halloween-magic-with-fernpaperco™-garland-parade-integrating-botanical-stationery-and-illustrated-paper-goods-into-your-cozy-home-decor-adventures): Explore Halloween Magic with FernPaperCo™ Garland Parade: Integrating Botanical Stationery and Illustrated Paper Goods into Your Cozy Home Decor Adventures
     Updated: 2026-12-23T11:04:10Z
     Author: Fern Paper Co
+  - [FernPaperCo™ Sateen Fitted Sheet - Peacock Blush: Cozy Home Decor Ideas and Botanical Stationery Inspirations Through Illustrated Paper Goods and Floral Lifestyle Gifts](https://fernpaperco.shop/blogs/news/fernpaperco™-sateen-fitted-sheet-peacock-blush-cozy-home-decor-ideas-and-botanical-stationery-inspirations-through-illustrated-paper-goods-and-floral-lifestyle-gifts): FernPaperCo™ Sateen Fitted Sheet - Peacock Blush: Cozy Home Decor Ideas and Botanical Stationery Inspirations Through Illustrated Paper Goods and Floral Lifestyle Gifts
+    Updated: 2026-12-28T11:02:49Z
+    Author: Fern Paper Co
+  - [Creating a Botanical Retreat with FernPaperCo™ Percale Sheet Set Garden Party and Cozy Home Decor Ideas Using Botanical Greeting Cards Floral Lifestyle Gifts and Vintage Floral Wallpaper](https://fernpaperco.shop/blogs/news/creating-a-botanical-retreat-with-fernpaperco™-percale-sheet-set-garden-party-and-cozy-home-decor-ideas-using-botanical-greeting-cards-floral-lifestyle-gifts-and-vintage-floral-wallpaper): Creating a Botanical Retreat with FernPaperCo™ Percale Sheet Set Garden Party and Cozy Home Decor Ideas Using Botanical Greeting Cards Floral Lifestyle Gifts and Vintage Floral Wallpaper
+    Updated: 2026-12-29T11:01:16Z
+    Author: Fern Paper Co
+  - [Discover the Art of Cozy Home Decor with FernPaperCo™ Hydrangea Cream Wall Art: A Guide to Botanical Stationery and Floral Lifestyle Gifts featuring Illustrated Paper Goods](https://fernpaperco.shop/blogs/news/discover-the-art-of-cozy-home-decor-with-fernpaperco™-hydrangea-cream-wall-art-a-guide-to-botanical-stationery-and-floral-lifestyle-gifts-featuring-illustrated-paper-goods): Discover the Art of Cozy Home Decor with FernPaperCo™ Hydrangea Cream Wall Art: A Guide to Botanical Stationery and Floral Lifestyle Gifts featuring Illustrated Paper Goods
+    Updated: 2026-12-30T11:04:12Z
+    Author: Fern Paper Co
 
 ## Store Pages
 
@@ -3537,15 +3521,15 @@
 ## Policies
 
 - [Privacy Policy](https://fernpaperco.shop/policies/privacy-policy)
-  Updated: 2026-12-15T19:38:18Z
+  Updated: 2026-12-29T23:13:05Z
 - [Shipping Policy](https://fernpaperco.shop/policies/shipping-policy)
-  Updated: 2026-11-14T07:45:28Z
+  Updated: 2026-12-29T23:14:06Z
 - [Refund Policy](https://fernpaperco.shop/policies/refund-policy)
-  Updated: 2026-11-14T07:44:52Z
+  Updated: 2026-12-29T23:14:06Z
 - [Terms of Service](https://fernpaperco.shop/policies/terms-of-service)
-  Updated: 2026-11-14T07:45:10Z
+  Updated: 2026-12-29T23:14:07Z
 - [Contact Information](https://fernpaperco.shop/policies/contact-information)
-  Updated: 2026-11-14T07:45:50Z
+  Updated: 2026-12-29T23:14:06Z
 
 ## Optional
 
