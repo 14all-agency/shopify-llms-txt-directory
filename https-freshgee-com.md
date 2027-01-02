@@ -6,7 +6,7 @@
 - Timezone: America/Chicago
 - Created At: 2026-11-14T13:44:03Z
 - Contact Email: support@freshgee.com
-- Updated At: 2026-12-25T04:24:09.757Z
+- Updated At: 2027-01-02T00:18:13.897Z
 
 ## Products
 
@@ -2799,7 +2799,7 @@
 ## Collections
 
 - [Shoes](https://freshgee.com/collections/frontpage)
-  Updated: 2026-12-25T03:10:21Z
+  Updated: 2026-12-25T12:16:02Z
   Total Products: 518
 - [Tops](https://freshgee.com/collections/tops)
   Updated: 2026-12-25T03:00:41Z
@@ -2931,7 +2931,7 @@
   Updated: 2026-12-25T03:00:43Z
   Total Products: 169
 - [Men's Clothing](https://freshgee.com/collections/mens-clothing)
-  Updated: 2026-12-25T03:00:40Z
+  Updated: 2026-12-27T12:19:39Z
   Total Products: 750
 - [Men's T-Shirt](https://freshgee.com/collections/mens-t-shirt)
   Updated: 2026-12-25T03:00:43Z
@@ -2943,10 +2943,10 @@
   Updated: 2026-12-25T03:00:44Z
   Total Products: 71
 - [Men's Bottoms](https://freshgee.com/collections/mens-bottoms)
-  Updated: 2026-12-25T03:00:44Z
+  Updated: 2026-12-27T12:19:39Z
   Total Products: 72
 - [Men's Sets](https://freshgee.com/collections/mens-sets)
-  Updated: 2026-12-25T03:00:44Z
+  Updated: 2026-12-27T12:19:39Z
   Total Products: 230
 - [Baby & Kids](https://freshgee.com/collections/baby-kids)
   Updated: 2026-12-25T03:00:42Z
@@ -3003,13 +3003,13 @@
   Updated: 2026-12-25T03:00:44Z
   Total Products: 93
 - [Men's Bags](https://freshgee.com/collections/mens-bags)
-  Updated: 2026-12-25T03:00:44Z
+  Updated: 2026-12-27T12:19:39Z
   Total Products: 82
 - [Watches](https://freshgee.com/collections/watches)
-  Updated: 2026-12-25T03:00:44Z
+  Updated: 2026-12-27T12:19:39Z
   Total Products: 105
 - [Men's Shoes](https://freshgee.com/collections/mens-shoes)
-  Updated: 2026-12-25T03:00:42Z
+  Updated: 2026-12-25T12:16:02Z
   Total Products: 249
 - [Women's Shoes](https://freshgee.com/collections/womens-shoes)
   Updated: 2026-12-25T03:00:42Z
@@ -3033,7 +3033,7 @@
   Updated: 2026-12-25T03:00:44Z
   Total Products: 208
 - [Glasses](https://freshgee.com/collections/glasses)
-  Updated: 2026-12-25T03:00:44Z
+  Updated: 2026-12-31T12:21:19Z
   Total Products: 186
 
 ## Blogs
@@ -3047,6 +3047,15 @@
     Author: FRESHGEE
   - [Affordable Fashion That Keeps Up With Every Trend](https://freshgee.com/blogs/news/affordable-fashion-that-keeps-up-with-every-trend): Affordable Fashion That Keeps Up With Every Trend
     Updated: 2026-12-25T04:05:42Z
+    Author: FRESHGEE
+  - [How to Build a Timeless Wardrobe for Every Season](https://freshgee.com/blogs/news/how-to-build-a-timeless-wardrobe-for-every-season): How to Build a Timeless Wardrobe for Every Season
+    Updated: 2026-12-28T00:50:21Z
+    Author: FRESHGEE
+  - [How to Choose Quality Fashion for Everyday Life](https://freshgee.com/blogs/news/how-to-choose-quality-fashion-for-everyday-life): How to Choose Quality Fashion for Everyday Life
+    Updated: 2026-12-28T00:51:01Z
+    Author: FRESHGEE
+  - [Explore Trending Styles That Fit Your Budget](https://freshgee.com/blogs/news/explore-trending-styles-that-fit-your-budget): Explore Trending Styles That Fit Your Budget
+    Updated: 2027-01-01T00:03:11Z
     Author: FRESHGEE
 
 ## Store Pages
