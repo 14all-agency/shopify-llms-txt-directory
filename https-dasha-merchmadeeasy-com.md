@@ -83,7 +83,7 @@ your agent can transact everywhere.
 - Timezone: America/Chicago
 - Created At: 2023-07-08T19:27:11Z
 - Contact Email: support@merchmadeeasy.com
-- Updated At: 2026-12-25T01:22:51.780Z
+- Updated At: 2027-01-02T01:10:53.236Z
 
 ## Products
 
@@ -373,8 +373,8 @@ your agent can transact everywhere.
   Updated: 2026-12-19T12:13:35Z
   Total Products: 14
 - [all](https://dasha.merchmadeeasy.com/collections/all)
-  Updated: 2026-12-19T12:13:35Z
-  Total Products: 39
+  Updated: 2026-12-30T21:21:41Z
+  Total Products: 40
 - [What Happens Now?](https://dasha.merchmadeeasy.com/collections/what-happens-now)
   Updated: 2026-12-16T16:39:39Z
   Total Products: 4
@@ -400,11 +400,11 @@ your agent can transact everywhere.
   Updated: 2026-12-19T12:13:35Z
   Total Products: 2
 - [new arrivals](https://dasha.merchmadeeasy.com/collections/new-arrivals)
-  Updated: 2026-12-19T12:13:35Z
-  Total Products: 39
+  Updated: 2026-12-30T21:21:41Z
+  Total Products: 40
 - [best sellers](https://dasha.merchmadeeasy.com/collections/best-sellers)
-  Updated: 2026-12-19T12:13:35Z
-  Total Products: 39
+  Updated: 2026-12-30T21:21:41Z
+  Total Products: 40
 - [](https://dasha.merchmadeeasy.com/collections/)
   Updated: 2026-12-16T16:39:40Z
   Total Products: 2
@@ -418,8 +418,8 @@ your agent can transact everywhere.
   Updated: 2026-12-19T12:13:35Z
   Total Products: 2
 - [$10 & Under](https://dasha.merchmadeeasy.com/collections/10-under)
-  Updated: 2026-12-16T16:39:40Z
-  Total Products: 6
+  Updated: 2026-12-30T21:21:41Z
+  Total Products: 7
 - [$20](https://dasha.merchmadeeasy.com/collections/20)
   Updated: 2026-12-16T16:39:40Z
   Total Products: 1
