@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-07-28T08:45:38Z
 - Contact Email: lutebuther339@gmail.com
-- Updated At: 2026-12-26T01:18:24.578Z
+- Updated At: 2027-01-02T01:44:10.256Z
 
 ## Products
 
@@ -3185,213 +3185,7 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/234883-001.jpg?v=1791276303
   Price: $2,639.40 USD
-- [Clara Linen Upholstered Bed - Bed Frame | Calidora](https://calidora.shop/products/clara-linen-upholstered-bed): Shop the Calidora Clara Linen Upholstered Bed, a linen bed frame for your bedroom. Quality materials and easy, everyday style.
-  Updated: 2026-12-17T18:28:32Z
-  Vendor: Calidora
-  Product Type: Beds & Bed Frames
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Amber_Linen-1.jpg?v=1791276306
-  - [Twin / Amber Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665436803353)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Amber_Linen-1.jpg?v=1791276306
-    Price: $1,234.80 USD
-  - [Twin / Terracotta Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665436836121)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Terracotta_Textured_Linen-1.jpg?v=1791276306
-    Price: $1,234.80 USD
-  - [Twin / Laurel Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665436868889)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Laurel_Linen-1.jpg?v=1791276305
-    Price: $1,234.80 USD
-  - [Twin / Chocolate Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665436901657)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Chocolate_Linen-1.jpg?v=1791276305
-    Price: $1,234.80 USD
-  - [Twin / Olive Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665436934425)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Olive_Classic_Linen-1.jpg?v=1791276306
-    Price: $1,234.80 USD
-  - [Twin / Seaglass Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665436967193)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Seaglass_Classic_Linen-1.jpg?v=1791276305
-    Price: $1,234.80 USD
-  - [Twin / Talc Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665436999961)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Talc_Linen-1.jpg?v=1791276305
-    Price: $1,234.80 USD
-  - [Twin / Linen Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437032729)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Linen_Classic_Linen-1.jpg?v=1791276307
-    Price: $1,234.80 USD
-  - [Twin / Sandstone Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437065497)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Sandstone_Linen-1.jpg?v=1791276305
-    Price: $1,234.80 USD
-  - [Full / Amber Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437098265)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Amber_Linen-1.jpg?v=1791276306
-    Price: $1,318.80 USD
-  - [Full / Terracotta Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437131033)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Terracotta_Textured_Linen-1.jpg?v=1791276306
-    Price: $1,318.80 USD
-  - [Full / Laurel Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437163801)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Laurel_Linen-1.jpg?v=1791276305
-    Price: $1,318.80 USD
-  - [Full / Chocolate Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437196569)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Chocolate_Linen-1.jpg?v=1791276305
-    Price: $1,318.80 USD
-  - [Full / Olive Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437229337)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Olive_Classic_Linen-1.jpg?v=1791276306
-    Price: $1,318.80 USD
-  - [Full / Seaglass Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437262105)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Seaglass_Classic_Linen-1.jpg?v=1791276305
-    Price: $1,318.80 USD
-  - [Full / Talc Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437294873)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Talc_Linen-1.jpg?v=1791276305
-    Price: $1,318.80 USD
-  - [Full / Linen Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437327641)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Linen_Classic_Linen-1.jpg?v=1791276307
-    Price: $1,318.80 USD
-  - [Full / Sandstone Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437360409)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Sandstone_Linen-1.jpg?v=1791276305
-    Price: $1,318.80 USD
-  - [Queen / Amber Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437393177)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Amber_Linen-1.jpg?v=1791276306
-    Price: $1,318.80 USD
-  - [Queen / Terracotta Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437425945)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Terracotta_Textured_Linen-1.jpg?v=1791276306
-    Price: $1,318.80 USD
-  - [Queen / Laurel Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437458713)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Laurel_Linen-1.jpg?v=1791276305
-    Price: $1,318.80 USD
-  - [Queen / Chocolate Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437491481)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Chocolate_Linen-1.jpg?v=1791276305
-    Price: $1,318.80 USD
-  - [Queen / Olive Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437524249)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Olive_Classic_Linen-1.jpg?v=1791276306
-    Price: $1,318.80 USD
-  - [Queen / Seaglass Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437557017)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Seaglass_Classic_Linen-1.jpg?v=1791276305
-    Price: $1,318.80 USD
-  - [Queen / Talc Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437589785)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Talc_Linen-1.jpg?v=1791276305
-    Price: $1,318.80 USD
-  - [Queen / Linen Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437622553)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Linen_Classic_Linen-1.jpg?v=1791276307
-    Price: $1,318.80 USD
-  - [Queen / Sandstone Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437655321)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Sandstone_Linen-1.jpg?v=1791276305
-    Price: $1,318.80 USD
-  - [King / Amber Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437688089)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Amber_Linen-1.jpg?v=1791276306
-    Price: $1,378.80 USD
-  - [King / Terracotta Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437720857)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Terracotta_Textured_Linen-1.jpg?v=1791276306
-    Price: $1,378.80 USD
-  - [King / Laurel Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437753625)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Laurel_Linen-1.jpg?v=1791276305
-    Price: $1,378.80 USD
-  - [King / Chocolate Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437786393)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Chocolate_Linen-1.jpg?v=1791276305
-    Price: $1,378.80 USD
-  - [King / Olive Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437819161)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Olive_Classic_Linen-1.jpg?v=1791276306
-    Price: $1,378.80 USD
-  - [King / Seaglass Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437851929)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Seaglass_Classic_Linen-1.jpg?v=1791276305
-    Price: $1,378.80 USD
-  - [King / Talc Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437884697)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Talc_Linen-1.jpg?v=1791276305
-    Price: $1,378.80 USD
-  - [King / Linen Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437917465)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Linen_Classic_Linen-1.jpg?v=1791276307
-    Price: $1,378.80 USD
-  - [King / Sandstone Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437950233)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Sandstone_Linen-1.jpg?v=1791276305
-    Price: $1,378.80 USD
-  - [California King / Amber Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665437983001)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Amber_Linen-1.jpg?v=1791276306
-    Price: $1,378.80 USD
-  - [California King / Terracotta Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438015769)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Terracotta_Textured_Linen-1.jpg?v=1791276306
-    Price: $1,378.80 USD
-  - [California King / Laurel Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438048537)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Laurel_Linen-1.jpg?v=1791276305
-    Price: $1,378.80 USD
-  - [California King / Chocolate Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438081305)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Chocolate_Linen-1.jpg?v=1791276305
-    Price: $1,378.80 USD
-  - [California King / Olive Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438114073)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Olive_Classic_Linen-1.jpg?v=1791276306
-    Price: $1,378.80 USD
-  - [California King / Seaglass Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438146841)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Seaglass_Classic_Linen-1.jpg?v=1791276305
-    Price: $1,378.80 USD
-  - [California King / Talc Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438179609)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Talc_Linen-1.jpg?v=1791276305
-    Price: $1,378.80 USD
-  - [California King / Linen Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438212377)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Queen-Linen_Classic_Linen-1.jpg?v=1791276307
-    Price: $1,378.80 USD
-  - [California King / Sandstone Classic Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438245145)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Camille_Bed-Queen-Sandstone_Linen-1.jpg?v=1791276305
-    Price: $1,378.80 USD
-  - [Twin / Charcoal Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438277913)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Charcoal_Textured_Linen-1.jpg?v=1791276306
-    Price: $1,234.80 USD
-  - [Full / Charcoal Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438310681)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Charcoal_Textured_Linen-1.jpg?v=1791276306
-    Price: $1,318.80 USD
-  - [Queen / Charcoal Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438343449)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Charcoal_Textured_Linen-1.jpg?v=1791276306
-    Price: $1,318.80 USD
-  - [King / Charcoal Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438376217)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Charcoal_Textured_Linen-1.jpg?v=1791276306
-    Price: $1,378.80 USD
-  - [California King / Charcoal Textured Linen](https://calidora.shop/products/clara-linen-upholstered-bed?variant=67665438408985)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/1018/0902/9401/files/Clara_Bed-Q-Charcoal_Textured_Linen-1.jpg?v=1791276306
-    Price: $1,378.80 USD
-[List Continued](https://calidora.shop/a/llms-agent/llms.txt?shop=1zjew1-dw.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTQxOTIwOTk3NDA0MSwibGFzdF92YWx1ZSI6IjE1NDE5MjA5OTc0MDQxIn0%3D)
+[List Continued](https://calidora.shop/a/llms-agent/llms.txt?shop=1zjew1-dw.myshopify.com&type=PRODUCTS&cursor=eyJsYXN0X2lkIjoxNTQxOTIwOTg0Mjk2OSwibGFzdF92YWx1ZSI6IjE1NDE5MjA5ODQyOTY5In0%3D)
 
 ## Collections
 
@@ -3539,6 +3333,15 @@
     Author: Calidora
   - [Crafting a Timeless Living Room: Integrating the Calidora™ Pressed Floral Ceramic Pitcher into Modern Vintage Home Decor with Luxury Rugs and Vintage Inspired Furniture](https://calidora.shop/blogs/news/crafting-a-timeless-living-room-integrating-the-calidora™-pressed-floral-ceramic-pitcher-into-modern-vintage-home-decor-with-luxury-rugs-and-vintage-inspired-furniture): Crafting a Timeless Living Room: Integrating the Calidora™ Pressed Floral Ceramic Pitcher into Modern Vintage Home Decor with Luxury Rugs and Vintage Inspired Furniture
     Updated: 2026-12-23T11:04:25Z
+    Author: Calidora
+  - [Effortlessly Blend Modern Vintage Home Decor with the Calidora™ Dehydrated Sourdough Starter for Living Room and Kitchen Styling Delight](https://calidora.shop/blogs/news/effortlessly-blend-modern-vintage-home-decor-with-the-calidora™-dehydrated-sourdough-starter-for-living-room-and-kitchen-styling-delight): Effortlessly Blend Modern Vintage Home Decor with the Calidora™ Dehydrated Sourdough Starter for Living Room and Kitchen Styling Delight
+    Updated: 2026-12-28T11:03:06Z
+    Author: Calidora
+  - [Effortlessly Enhance Modern Vintage Home Decor with the Calidora™ French Grey Ruffle Spoon Rest: Timeless Styling Tips from Living Room to Cozy Bedroom Aesthetics](https://calidora.shop/blogs/news/effortlessly-enhance-modern-vintage-home-decor-with-the-calidora™-french-grey-ruffle-spoon-rest-timeless-styling-tips-from-living-room-to-cozy-bedroom-aesthetics): Effortlessly Enhance Modern Vintage Home Decor with the Calidora™ French Grey Ruffle Spoon Rest: Timeless Styling Tips from Living Room to Cozy Bedroom Aesthetics
+    Updated: 2026-12-29T11:01:33Z
+    Author: Calidora
+  - [Transform Your Living Space: Combining Calidora™ Forest Green Baking Dish Set with Modern Vintage Home Decor and Luxurious Area Rugs for Timeless Styling](https://calidora.shop/blogs/news/transform-your-living-space-combining-calidora™-forest-green-baking-dish-set-with-modern-vintage-home-decor-and-luxurious-area-rugs-for-timeless-styling): Transform Your Living Space: Combining Calidora™ Forest Green Baking Dish Set with Modern Vintage Home Decor and Luxurious Area Rugs for Timeless Styling
+    Updated: 2026-12-30T11:04:28Z
     Author: Calidora
 
 ## Store Pages
