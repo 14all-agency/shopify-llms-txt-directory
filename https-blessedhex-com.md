@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2020-09-28T02:47:04Z
 - Contact Email: info@blessedhex.com
-- Updated At: 2026-12-25T00:59:21.256Z
+- Updated At: 2027-01-02T01:10:11.248Z
 
 # Blessèd Hex Candle Company
 
@@ -53,7 +53,7 @@ Email: info@blessedhex.com
 ## Products
 
 - [Haunted Pumpkin — Luxury Horror Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/haunted-pumpkin): Sweet and earthy with creamy clove, nutmeg, cedarwood, and gourd — a Halloween and Samhain fragrance for the harvest season. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz, 4 oz, and 8 oz.
-  Updated: 2026-12-17T03:47:01Z
+  Updated: 2026-12-30T14:42:07Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -68,7 +68,7 @@ Email: info@blessedhex.com
     Availability: Not Available
     Price: $7.00 USD
 - [Library of Alexandria — Luxury Metaphysical Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/library-of-alexandria): Warm and heady with worn leather, vetiver, and nag champa — an ancient-knowledge fragrance for seekers of wisdom. Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-12-17T03:47:02Z
+  Updated: 2026-12-29T14:38:00Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -80,7 +80,7 @@ Email: info@blessedhex.com
     Availability: Not Available
     Price: $7.00 USD
 - [Banish — Luxury Metaphysical Candle | Vegan Soy | Blessèd Hex](https://blessedhex.com/products/banish): A clean, woody blend of pinon pine, white sage, and oak moss for banishing bad juju (or just bad smells). Hand-poured with 100% American soy wax and a lead-free cotton wick in a recyclable tin. 2 oz and 8 oz.
-  Updated: 2026-12-17T03:47:02Z
+  Updated: 2026-12-30T14:42:05Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
@@ -143,7 +143,7 @@ Email: info@blessedhex.com
     Availability: Not Available
     Price: $7.00 USD
 - [Blessed Hex Gift Card](https://blessedhex.com/products/blessed-hex-gift-card): A ghoulishly perfect gift for the person who knows what they like but doesn't always make it obvious to their dearest fiends. Let them choose the scents that they find most magical!
-  Updated: 2026-12-17T03:47:03Z
+  Updated: 2026-12-29T14:37:56Z
   Vendor: Blessed Hex
   Product Type: Gift Card
   Availability: Available
@@ -236,7 +236,7 @@ Email: info@blessedhex.com
     Availability: Available
     Price: $7.00 USD
 - [Mystery Candle Bundle](https://blessedhex.com/products/mystery-candle-bundle): For the fearless. If you're dying to change things up and try out something new, pick up a mystery bundle of six fragrances from across our entire line! Each bundle is hand-selected by a member of the Blessèd Hex team to give you both maximum surprise factor and maximum candle enjoyment.
-  Updated: 2026-12-17T03:47:07Z
+  Updated: 2026-12-28T13:50:48Z
   Vendor: Blessed Hex
   Product Type: Candle
   Availability: Available
