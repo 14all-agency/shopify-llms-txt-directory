@@ -6,7 +6,7 @@
 - Timezone: Australia/Melbourne
 - Created At: 2026-06-28T06:45:04Z
 - Contact Email: support@digicollex.com
-- Updated At: 2026-12-25T01:37:37.886Z
+- Updated At: 2027-01-02T01:11:59.801Z
 
 ## Products
 
@@ -25,7 +25,7 @@
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/Powder-Blue_Ice_Ball_Tea_Cup.png?v=1798085155
   Price: $17.99 USD
 - [Nuvella Collagen Neck Wrinkle Cream](https://naylora.store/products/collagen-scraping-neck-wrinkle-cream): Product information: 💖 Restore Youthful, Firmer & Smoother Skin in Just Minutes a Day Turn your daily skincare routine into a luxurious anti-aging ritual. Our Collagen Neck Wrinkle Cream™ combines a deeply nourishing collagen formula with an innovative built-in Gua Sha massage applicator Ingredients: water, glycerin, mineral oil, glycerol stearate, 1,2- hexanediol, carbomer, arginine, hydrolyzed collagen, DNA sodium. Packing list: Neck cream *1
-  Updated: 2026-12-17T17:16:01Z
+  Updated: 2026-12-31T07:29:25Z
   Vendor: Digi Collex
   Product Type: Neck Wrinkle Cream
   Availability: Available
@@ -450,7 +450,7 @@
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_19_2026_03_21_04_PM_1.png?v=1789795328
     Price: $39.99 USD
 - [Ergonomic Cervical Memory Foam Pillow](https://naylora.store/products/hot--slow-rebound-memory-pillow): Product information: Product dimensions: 60*40*12 cm Manufacturing process: Foaming process Material: Memory foam Filler: Polyurethane Packing list: Pillow*1 Product Image:
-  Updated: 2026-12-24T03:25:54Z
+  Updated: 2027-01-01T22:56:26Z
   Vendor: NAYLORA
   Product Type: neck pillow
   Availability: Available
@@ -458,17 +458,17 @@
   - [Mesh Black And White](https://naylora.store/products/hot--slow-rebound-memory-pillow?variant=54010750501147)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_27_2026_01_50_11_PM.png?v=1790481045
-    Price: $34.99 USD
+    Price: $42.99 USD
   - [Mesh Gray And White](https://naylora.store/products/hot--slow-rebound-memory-pillow?variant=54010750533915)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_27_2026_01_54_53_PM.png?v=1790481309
-    Price: $34.99 USD
+    Price: $42.99 USD
   - [White Mesh Fabric](https://naylora.store/products/hot--slow-rebound-memory-pillow?variant=54010750632219)
     Availability: Available
     Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/ChatGPT_Image_Sep_27_2026_02_01_15_PM.png?v=1790481695
-    Price: $34.99 USD
+    Price: $42.99 USD
 - [Reliva™ Easy-Zip Compression Socks](https://naylora.store/products/mens-and-womens-sports-zipper-elastic-socks): Product information: Pattern: solid color Color: gray, skin color, black, copper skin color, Copper Black, butterfly, stripes Length of socks: Middle calf Size: S/M,L/XL,XXL Thickness: medium Fabric name: Nylon Yarn Main fabric composition: Nylon Inventory Type: entire transaction Function: breathable, shaping, sweat absorption, anti-friction Suitable season: summer, winter, spring, autumn Style: Sports Craft: Jacquard Packing list: Socks*1(Pair) Product Image: Actual Product Photo
-  Updated: 2026-12-23T13:29:26Z
+  Updated: 2026-12-27T21:26:42Z
   Vendor: naylora
   Product Type: zip socks
   Availability: Available
@@ -580,7 +580,7 @@
     Availability: Available
     Price: $98.99 USD
 - [Travora™ 4-in-1 Travel Toiletry Dispenser](https://naylora.store/products/4-in-1-travel-dispenser-portable-travel-bottles-leak-proof-leakproof-travel-container-for-perfume-shampoo-conditioner-lotion): Overview: 1. [4-in-1 Travel Set] This innovative 4-in-1 travel dispenser offers travel convenience. Its compact design cleverly houses four independent refillable bottles, perfectly suited for your cleanser, shower gel, lotion, and makeup remover, making your travel grooming routine easy and convenient. 2. Leak-proof design: The bottle features a safety screw cap and a foldable pump head, providing double-seal protection to effectively prevent leaks and accidental spills. Travel with peace of mind; your toiletries are safely stored and won't soil your luggage. 3. This tranquil green travel dispenser is made from select premium plastic for durability. Measuring approximately 16.5 cm (6.5 inches) high and 5.5 cm (2.2 inches) wide, it's easy to carry and ideal for travel. 4. Easy filling, moderate capacity. Each individual inner bottle holds 30 ml, meeting the carry-on liquid capacity limits of most airlines. The wide opening and easy disassembly design allow you to quickly and easily refill your bottles without any hassle. 5. Compact and portable, with included label stickers. This travel travel bottle features a stylish and compact design, taking up minimal space in your suitcase or handbag. It's the perfect companion for business trips, vacations, camping, or fitness. Each set also includes a label sticker for easy identification of the contents of each bottle. Product information: Specifications: Green (English sticker), Gray (English sticker), Green and Gray (English sticker) Material: Plastic Capacity: 600 Packing list: Dispensing Bottle*1/*2 Product Image:
-  Updated: 2026-12-24T06:26:50Z
+  Updated: 2026-12-31T06:26:42Z
   Vendor: Digi Collex
   Product Type: 1 Hair Growth Cap
   Availability: Available
@@ -665,7 +665,7 @@
   Image: https://cdn.shopify.com/s/files/1/1034/2183/7595/files/cf6bb3a5-0627-4a93-9c05-1f1942d25f91.png?v=1794992105
   Price: $13.00 USD
 - [CloudRest™ Reading Pillow](https://naylora.store/products/backrest-reading-pillow): Product information: Color: Dark gray, green, light gray, gray with pineapple pattern Weaving technique: Sewn Dimensions: 49*70*43 Filling material: Sponge Packing list: 1*Pillow Product Image:
-  Updated: 2026-12-25T01:29:32Z
+  Updated: 2026-12-30T11:25:43Z
   Vendor: NAYLORA
   Product Type: Bed Pillow
   Availability: Available
@@ -732,7 +732,7 @@
   Updated: 2026-12-17T12:29:02Z
   Total Products: 16
 - [Quality Products](https://naylora.store/collections/quality-products)
-  Updated: 2026-12-23T09:04:14Z
+  Updated: 2026-12-31T12:24:22Z
   Total Products: 26
 - [Must Buy](https://naylora.store/collections/must-buy): Key Features ✅ Warm Fleece Lining – Soft 230G fleece keeps you warm and comfortable in cold weather. ✅ High-Waist Support – Stretchy, tummy-control waistband for a secure and flattering fit. ✅ Comfortable & Flexible – 4-way stretch fabric moves with you without slipping. ✅ Stylish Winter Essential – Pairs perfectly with dresses, skirts, shorts, boots, or jeans. ✅ Perfect for Any Occasion – Great for work, travel, shopping, outdoor activities, and everyday wear. ✅ Lightweight Warmth – Keeps your legs cozy without adding bulk.
   Updated: 2026-12-16T21:40:17Z
@@ -741,7 +741,7 @@
   Updated: 2026-12-16T21:40:17Z
   Total Products: 0
 - [Health & Wellness](https://naylora.store/collections/knee-pillow)
-  Updated: 2026-12-22T12:38:27Z
+  Updated: 2026-12-31T12:24:22Z
   Total Products: 13
 - [Waterproof Eyeliner](https://naylora.store/collections/waterproof-eyeliner)
   Updated: 2026-12-16T21:40:17Z
@@ -765,10 +765,10 @@
   Updated: 2026-12-16T21:40:18Z
   Total Products: 1
 - [Home & Living](https://naylora.store/collections/faucet-aerator-removal-wrench)
-  Updated: 2026-12-22T12:38:27Z
+  Updated: 2026-12-31T12:24:22Z
   Total Products: 13
 - [Trending Now](https://naylora.store/collections/best-seller)
-  Updated: 2026-12-22T12:38:27Z
+  Updated: 2026-12-31T12:24:22Z
   Total Products: 23
 - [Beauty & Personal Care](https://naylora.store/collections/swiftchop™-vegetable-chopper)
   Updated: 2026-12-18T12:54:05Z
@@ -777,7 +777,7 @@
   Updated: 2026-12-18T10:08:13Z
   Total Products: 6
 - [TRENDING NOW](https://naylora.store/collections/trending-now)
-  Updated: 2026-12-23T09:40:36Z
+  Updated: 2026-12-31T12:24:22Z
   Total Products: 2
 
 ## Store Pages
@@ -786,6 +786,8 @@
   Updated: 2026-06-28T06:45:07Z
 - [Your Privacy Choices](https://naylora.store/pages/data-sharing-opt-out): As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and s...
   Updated: 2026-06-29T10:11:13Z
+- [Track My Order](https://naylora.store/pages/track-my-order): Sign in with the email address you used at checkout. Select your order to see its status and any available tracking links.View my ordersChecked out...
+  Updated: 2026-12-29T22:10:21Z
 
 ## Policies
 
