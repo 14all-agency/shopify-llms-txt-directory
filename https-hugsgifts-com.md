@@ -8,7 +8,7 @@
 - Timezone: America/New_York
 - Created At: 2025-10-02T05:11:23Z
 - Contact Email: support@hugsgifts.com
-- Updated At: 2026-12-26T00:16:41.751Z
+- Updated At: 2027-01-02T00:19:15.477Z
 
 ## Products
 
@@ -27,7 +27,7 @@
   Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/f17eb77d-0a22-4b10-81c0-37bc8859573c.webp?v=1796693598
   Price: $89.99 USD
 - [Titanium Smart Health Ring](https://hugsgifts.com/products/titanium-smart-health-ring): Discover the Titanium Smart Health Ring for effortless wellness tracking. Monitor heart rate, sleep, and stress in a lightweight design. Shop yours today.
-  Updated: 2026-12-25T22:30:16Z
+  Updated: 2027-01-01T22:30:12Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: 
   Availability: Available
@@ -69,14 +69,14 @@
     Availability: Available
     Price: $49.99 USD
 - [Ergonomic Neck Massager Pillow](https://hugsgifts.com/products/3-in-1-neck-massager-pillow-with-heat): Discover instant relief with the Ergonomic Neck Massager Pillow. Melt away desk tension with heat and memory foam. Shop now for a 30-day money-back guarantee.
-  Updated: 2026-12-25T22:27:12Z
+  Updated: 2027-01-01T22:27:16Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0669/6317/7549/files/1796021519006-o9ohunis92p.webp?v=1796694023
   Price: $79.99 USD
 - [Freestanding Bucket Towel Warmer - Grey](https://hugsgifts.com/products/bucket-towel-warmer): Freestanding Bucket Towel Warmer: Bring consistent warmth and spa-like comfort to your daily routine. Order yours today with our risk-free trial!
-  Updated: 2026-12-25T22:36:16Z
+  Updated: 2027-01-01T22:45:19Z
   Vendor: Holiday Hugs Gift Shop
   Product Type: 
   Availability: Available
@@ -189,6 +189,18 @@
     Updated: 2026-12-25T12:00:28Z
     Author: Holiday Hugs Gift Store
     Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
+  - [Curated Christmas Gifts for Couples Who Have Everything](https://hugsgifts.com/blogs/news/curated-christmas-gifts-for-couples-who-have-everything): Curated Christmas Gifts for Couples Who Have Everything
+    Updated: 2026-12-26T12:01:18Z
+    Author: Holiday Hugs Gift Store
+    Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
+  - [Finding the Perfect Christmas Gift for Him or Her](https://hugsgifts.com/blogs/news/finding-the-perfect-christmas-gift-for-him-or-her): Finding the Perfect Christmas Gift for Him or Her
+    Updated: 2026-12-29T12:02:11Z
+    Author: Holiday Hugs Gift Store
+    Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
+  - [Festive Ideas for Kids Gifts to Celebrate the Holiday](https://hugsgifts.com/blogs/news/festive-ideas-for-kids-gifts-to-celebrate-the-holiday): Festive Ideas for Kids Gifts to Celebrate the Holiday
+    Updated: 2027-01-01T12:00:27Z
+    Author: Holiday Hugs Gift Store
+    Tags: ai printer, christmas, christmas gifts, gift, gift ideas, kids gifts
 
 ## Store Pages
 
@@ -202,13 +214,13 @@
 ## Policies
 
 - [Privacy Policy](https://hugsgifts.com/policies/privacy-policy)
-  Updated: 2026-12-15T18:06:47Z
+  Updated: 2026-12-29T09:10:00Z
 - [Shipping Policy](https://hugsgifts.com/policies/shipping-policy)
-  Updated: 2026-11-02T14:20:18Z
+  Updated: 2026-12-29T09:11:01Z
 - [Refund Policy](https://hugsgifts.com/policies/refund-policy)
-  Updated: 2026-11-02T14:19:19Z
+  Updated: 2026-12-29T09:11:01Z
 - [Terms of Service](https://hugsgifts.com/policies/terms-of-service)
-  Updated: 2026-11-02T14:19:34Z
+  Updated: 2026-12-29T09:11:01Z
 
 ## Optional
 
