@@ -6,7 +6,7 @@
 - Timezone: Europe/London
 - Created At: 2024-12-14T06:52:14Z
 - Contact Email: denham@dccycles.co.uk
-- Updated At: 2026-12-26T00:16:08.784Z
+- Updated At: 2027-01-02T00:16:36.137Z
 
 ## Products
 
@@ -138,7 +138,7 @@
     Availability: Available
     Price: £25.00 GBP
 - [Speed Components 5 Bolt Chainring](https://www.dccycles.co.uk/products/speed-components-5bolt-chainring): SPEED COMPONENT 5BOLT CHAINRING (SKU SCCR5B34T)Offering excellent value for money for young riders new to BMX, the chainring is designed from a
-  Updated: 2026-12-24T02:25:08Z
+  Updated: 2026-12-31T19:26:50Z
   Vendor: SPEED COMPONENTS
   Product Type: 
   Availability: Available
@@ -159,7 +159,7 @@
     Availability: Not Available
     Price: £25.00 GBP
   - [39T](https://www.dccycles.co.uk/products/speed-components-5bolt-chainring?variant=54084456972614)
-    Availability: Available
+    Availability: Not Available
     Price: £25.00 GBP
   - [40T](https://www.dccycles.co.uk/products/speed-components-5bolt-chainring?variant=54084457005382)
     Availability: Available
@@ -1112,7 +1112,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/50355_276a4b56-8ba6-4674-a2d0-0ae5d3e30c72.jpg?v=1767978602
   Price: £39.99 GBP
 - [Excess XLC OS20 Front Rim 36H](https://www.dccycles.co.uk/products/excess-xlc-os20-front-rim-36h): EXCESS XLC OS20 FRONT RIM 36H Made in 6061 Aluminum with an anodized finish, EXCESS XLC rims are specially designed for BMX with 2 different aero rim
-  Updated: 2026-12-13T11:59:09Z
+  Updated: 2026-12-27T16:47:41Z
   Vendor: Excess
   Product Type: Rims
   Availability: Available
@@ -1133,7 +1133,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/shimano-mt201-brake-leaver-1941-p.jpg?v=1738843624
     Price: £19.99 GBP
 - [Shimano MT4100 I-SPEC EV Brake Lever](https://www.dccycles.co.uk/products/shimano-mt4100-i-spec-ev-brake-leaver): SHIMANO MT4100 i-SPEC EV BRAKE LEAVERDeore M4100 brake lever gives you plenty of power at your finger tips, with easy to use hinged designOpening
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-30T16:15:59Z
   Vendor: Shimano
   Product Type: Brake Spares - Disc Brake
   Availability: Available
@@ -1244,14 +1244,14 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/gusset-clench-seat-clamp-black-27984-p.jpg?v=1738843718
     Price: £7.99 GBP
 - [Labour](https://www.dccycles.co.uk/products/labour): Workshop labour DC Cycles is a crucial BMX race, Dirt Jump and alternative bike shop, doing all types of bike repair in store in Southampton for any
-  Updated: 2026-12-24T02:25:28Z
+  Updated: 2026-12-30T16:55:18Z
   Vendor: DC Cycles 
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/DC_cycles_collection_page.png?v=1769174039
   - [Tube fit](https://www.dccycles.co.uk/products/labour?variant=54869721481542)
     Availability: Available
-    Price: £12.50 GBP
+    Price: £15.00 GBP
   - [Wheel Build](https://www.dccycles.co.uk/products/labour?variant=54869721514310)
     Availability: Available
     Price: £50.00 GBP
@@ -1269,10 +1269,10 @@
     Price: £250.00 GBP
   - [Leg Service](https://www.dccycles.co.uk/products/labour?variant=54869721678150)
     Availability: Not Available
-    Price: £40.00 GBP
+    Price: £55.00 GBP
   - [Can Service](https://www.dccycles.co.uk/products/labour?variant=54869721710918)
     Availability: Not Available
-    Price: £40.00 GBP
+    Price: £55.00 GBP
   - [Full Fork Service](https://www.dccycles.co.uk/products/labour?variant=54869721743686)
     Availability: Not Available
     Price: £180.00 GBP
@@ -1292,7 +1292,7 @@
     Availability: Available
     Price: £10.00 GBP
 - [100 Strata Mini Goggles Red / Clear Lens](https://www.dccycles.co.uk/products/100-strata-mini-goggles-red-clear-lens): The Strata Mini Goggle. Ride with the big boys without emptying your parents wallet. The Strata Mini packs the same great features as its full-sized
-  Updated: 2026-12-13T11:59:07Z
+  Updated: 2026-12-27T01:10:08Z
   Vendor: 100%
   Product Type: Goggles
   Availability: Available
@@ -1359,7 +1359,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/speed-components-power-saddle-mini-28892-p.jpg?v=1738843984
   Price: £30.00 GBP
 - [Warm UP Rollers 20](https://www.dccycles.co.uk/products/warm-up-rollers-2-0): The Warmup is a BMX-specific warm-up and recovery stand (for wheels from 18 to 24) which allows riders optimizing their physical capital during a
-  Updated: 2026-12-24T02:25:21Z
+  Updated: 2027-01-01T17:01:26Z
   Vendor: WARM UP
   Product Type: ROLLERS
   Availability: Available
@@ -1610,14 +1610,14 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/speed-components-power-pads-yellow-30542-1-p.jpg?v=1738845440
   Price: £7.00 GBP
 - [Speed Components Power Pads Red](https://www.dccycles.co.uk/products/speed-components-power-pads-red): Speed Components Power pads; the perfect way to style up your ride with colour matching brake pads. 70mm ATB / BMX Race fitting pad. COMES AS A PAIR
-  Updated: 2026-12-13T11:59:09Z
+  Updated: 2026-12-29T16:03:06Z
   Vendor: SPEED COMPONENTS
   Product Type: 
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/speed-components-power-pads-red-30550-1-p.jpg?v=1738845444
   Price: £7.00 GBP
 - [Speed Components Power Pads Blue](https://www.dccycles.co.uk/products/speed-components-power-pads-blue): Speed Components Power pads; the perfect way to style up your ride with colour matching brake pads. 70mm ATB / BMX Race fitting pad. COMES AS A PAIR
-  Updated: 2026-12-13T11:59:07Z
+  Updated: 2026-12-29T16:03:11Z
   Vendor: SPEED COMPONENTS
   Product Type: 
   Availability: Available
@@ -1712,7 +1712,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/odi-vans-lock-on-grips-blue-30832-1-p.webp?v=1738845525
   Price: £29.99 GBP
 - [ODI Vans Lock On Grips Red](https://www.dccycles.co.uk/products/odi-vans-lock-on-grips-red): Introducing the all new Vans v2.1 Lock-On Grips, an updated version of the classic design we all know and love. These amazing grips are made from
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-27T16:47:41Z
   Vendor: ODI
   Product Type: Grips - Lock-on Kits
   Availability: Available
@@ -1782,20 +1782,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/fox-shock-float-rebuild-kit-2000--31058-p.webp?v=1738845639
   Price: £26.95 GBP
-- [Shimano DXR Brake Lever](https://www.dccycles.co.uk/products/shimano-dxr): Easily adjustable DXR brake lever for V-brakes, suited to the most demanding of BMX racingFeatures both reach and cable adjusters to tailor your
-  Updated: 2026-12-13T11:59:08Z
-  Vendor: Shimano
-  Product Type: Brake Levers
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/shimano-dxr-side-left-31075-p.jpg?v=1738845663
-  - [Left Hand](https://www.dccycles.co.uk/products/shimano-dxr?variant=54085141463366)
-    Availability: Not Available
-    Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/shimano-dxr-side-left-31075-p.jpg?v=1738845663
-    Price: £34.99 GBP
-  - [Right Hand](https://www.dccycles.co.uk/products/shimano-dxr?variant=54085141496134)
-    Availability: Available
-    Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/shimano-dxr-side-left-31075-p.jpg?v=1738845663
-    Price: £34.99 GBP
 - [Kids Stabiliser Set](https://www.dccycles.co.uk/products/kids-stabiliser-set): Universal fitting stabiliser wheel set. Key Features For bicycles with 12&quot;-20&quot; wheels Durable construction 30kg max weight Conforms to
   Updated: 2026-12-13T11:59:08Z
   Vendor: DC Cycles 
@@ -1962,7 +1948,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/ice-cr1-7075-aluminum-cnc-chainring-31167-p.jpg?v=1738845787
     Price: £64.99 GBP
 - [ICE Raptor Carbon Frame and Fork with IRC SX System Hot Chili Red](https://www.dccycles.co.uk/products/ice-raptor-carbon-frame-and-fork-with-irc-sx-system-hot-chili-red): PRE ORDERS DUE 11/2024 ICE RAPTOR CARBON BMX Frame Unleash the full potential of your BMX riding with the ICE RAPTOR Carbon BMX Frame. Crafted with
-  Updated: 2026-12-13T11:59:09Z
+  Updated: 2026-12-28T15:23:49Z
   Vendor: ICE
   Product Type: Frames
   Availability: Available
@@ -1984,7 +1970,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/ice-raptor-carbon-frame-and-fork-with-irc-sx-system-hot-chili-red-47007-1-p.jpg?v=1738845801
     Price: £1,749.99 GBP
 - [100 Strata Mini Goggles Yellow / Clear Lens](https://www.dccycles.co.uk/products/100-strata-mini-goggles-yellow-clear-lens): The Strata Mini Goggle. Ride with the big boys without emptying your parents wallet. The Strata Mini packs the same great features as its full-sized
-  Updated: 2026-12-13T11:59:08Z
+  Updated: 2026-12-27T01:10:11Z
   Vendor: 100%
   Product Type: Goggles
   Availability: Available
@@ -2190,13 +2176,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/shimano-cues-rear-derailleur-long-cage-9spd-47365-p.jpg?v=1738846161
   Price: £39.99 GBP
-- [Gusset Components S2 AM Stem 35mm](https://www.dccycles.co.uk/products/gusset-components-s2-am-stem-35mm): No rise, short extension, low stack height stem
-  Updated: 2026-12-13T11:59:08Z
-  Vendor: Gusset Components
-  Product Type: Stems
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/ASGU2A53K-17_2.jpg?v=1739113563
-  Price: £69.99 GBP
 - [Gusset Components EXP Crank Axle](https://www.dccycles.co.uk/products/gusset-components-exp-crank-axle): Cro-Mo 19mm, 8 spline axle
   Updated: 2026-12-13T11:59:08Z
   Vendor: Gusset Components
@@ -2360,7 +2339,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/whhacdkf-210512_78aca6ba-9621-4c44-950d-50d44e8ebc5f.jpg?v=1739115911
   Price: £109.99 GBP
 - [Syndyt SYB185 Junior - BMX Race Frame](https://www.dccycles.co.uk/products/syndyt-syb185-junior-bmx-race-frame): BMX race frame with 18.5” Top Tube
-  Updated: 2026-12-13T11:59:12Z
+  Updated: 2026-12-28T15:23:51Z
   Vendor: Syndyt
   Product Type: Frames
   Availability: Available
@@ -2378,7 +2357,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/FMSYB185X_0d888581-89c4-45e8-b1f3-60f727fdaf2b.jpg?v=1739129146
     Price: £699.99 GBP
 - [Syndyt SYB190 Junior XL - BMX Race Frame](https://www.dccycles.co.uk/products/syndyt-syb190-junior-xl-bmx-race-frame): BMX race frame with 19” Top Tube
-  Updated: 2026-12-13T11:59:12Z
+  Updated: 2026-12-28T15:23:52Z
   Vendor: Syndyt
   Product Type: Frames
   Availability: Available
@@ -2450,7 +2429,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/FMSYB205X_e93a666a-56c8-4dbd-b8bf-a1fb173734a8.jpg?v=1739129172
     Price: £699.99 GBP
 - [Syndyt SYB210 Pro XL - BMX Race Frame](https://www.dccycles.co.uk/products/syndyt-syb210-pro-xl-bmx-race-frame): BMX race frame with 21” Top Tube
-  Updated: 2026-12-13T11:59:12Z
+  Updated: 2026-12-28T15:23:52Z
   Vendor: Syndyt
   Product Type: Frames
   Availability: Available
@@ -2504,7 +2483,7 @@
     Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/FMSYB225B_52ad850c-ee0a-4d83-bacc-83b534dbef08.jpg?v=1739129196
     Price: £699.99 GBP
 - [Syndyt SYB204 Pro - Cruiser BMX Frame](https://www.dccycles.co.uk/products/syndyt-syb204-pro-cruiser-bmx-frame): 24" Wheel BMX Race Frame with 20.5" Top Tube
-  Updated: 2026-12-13T11:59:12Z
+  Updated: 2026-12-28T15:23:53Z
   Vendor: Syndyt
   Product Type: Frames
   Availability: Available
@@ -2636,7 +2615,7 @@
   Image: https://cdn.shopify.com/s/files/1/0909/0288/8774/files/DMR-Tyres-VEE-MOTODJ26-STUDIO-SKINWALL-SIDE_1000x1000_c923c3df-b6c0-46bd-b171-a1621523adde.webp?v=1751900019
   Price: £30.00 GBP
 - [DMR DJ24 Dirt Jump and Street Tyre Black](https://www.dccycles.co.uk/products/dmr-dj24-dirt-jump-and-street-tyre-black): DMR’s Moto DJ tyre is the ultimate companion for dirt jumps, pump tracks, skateparks, and street riding. Building on the legendary Supermoto’s legacy, this fast-rolling, grippy, and lightweight tyre delivers top-notch performance with a fresh, modern edge. Durable and reliable, it’s designed to keep you flying through every trail and trick with confidence. Ready to roll? The Moto DJ’s got you covered. The DMR Moto DJ Tyres Skinwall bring you a perfect rounded profile crafted by DMR riders for speedy rides with maximum control. Their lightweight sidewall keeps you nimble, while the all-terrain tread—an upgraded take on the classic SuperMoto—boosts grip wherever you ride. Whether you’re hitting trails, dirt jumps, pump tracks, skateparks, or the street, these tyres are built to help you go fast and have a blast doing it! Wire Bead: 26” x 2.2”. 72 TPI. 700g per tyre. Max inflation 80 PSI. Available in skinwall and black.
-  Updated: 2026-12-13T11:59:12Z
+  Updated: 2026-12-30T16:16:02Z
   Vendor: DMR
   Product Type: Tyres - Off Road - 26"
   Availability: Available
@@ -2790,17 +2769,17 @@
   Updated: 2026-12-22T12:25:10Z
   Total Products: 104
 - [All Products](https://www.dccycles.co.uk/collections/all-products): Shop race BMX and MTB parts, protection and clothing from top brands at DC Cycles Southampton. UK delivery £5.99 on all orders.
-  Updated: 2026-12-25T12:15:33Z
+  Updated: 2027-01-01T12:16:30Z
   Total Products: 1634
 - [SPEED COMPONENTS](https://www.dccycles.co.uk/collections/speed-components)
-  Updated: 2026-12-09T12:31:33Z
+  Updated: 2027-01-01T12:16:30Z
   Total Products: 59
 - [Digital Goods VAT Tax](https://www.dccycles.co.uk/collections/digital-goods-vat-tax)
   Updated: 2026-11-18T23:33:26Z
   Total Products: 0
 - [MTB & DH](https://www.dccycles.co.uk/collections/mtb-dh)
-  Updated: 2026-12-25T12:15:33Z
-  Total Products: 282
+  Updated: 2027-01-01T20:11:59Z
+  Total Products: 281
 - [Protection](https://www.dccycles.co.uk/collections/protection)
   Updated: 2026-12-25T12:15:33Z
   Total Products: 13
@@ -2811,11 +2790,11 @@
   Updated: 2026-07-01T11:26:55Z
   Total Products: 5
 - [All Things Race BMX](https://www.dccycles.co.uk/collections/all-things-bmx): Race BMX frames, wheels, tyres, cranks and protection from Box, ICE, Tioga, Maxxis and Speed Components. UK delivery or collect trackside at race weekends.
-  Updated: 2026-12-25T12:15:33Z
-  Total Products: 301
+  Updated: 2027-01-01T12:16:30Z
+  Total Products: 300
 - [All Things MTB](https://www.dccycles.co.uk/collections/all-things-mtb): Mountain bike parts and protection from DMR, Leatt, Shimano, Hope and Renthal. Delivered across the UK or fitted in our Southampton workshop.
-  Updated: 2026-12-25T12:15:33Z
-  Total Products: 282
+  Updated: 2027-01-01T20:11:59Z
+  Total Products: 281
 - [Helmets](https://www.dccycles.co.uk/collections/helmets)
   Updated: 2026-12-25T12:15:33Z
   Total Products: 13
@@ -3072,7 +3051,7 @@
   Updated: 2026-11-28T21:30:10Z
   Total Products: 1
 - [ROLLERS](https://www.dccycles.co.uk/collections/rollers)
-  Updated: 2026-12-19T12:25:26Z
+  Updated: 2027-01-01T12:16:30Z
   Total Products: 1
 - [Saddles - BMX & MTB](https://www.dccycles.co.uk/collections/saddles-bmx-mtb)
   Updated: 2026-11-28T20:56:24Z
@@ -3102,7 +3081,7 @@
   Updated: 2026-11-28T21:29:03Z
   Total Products: 2
 - [Stems](https://www.dccycles.co.uk/collections/stems)
-  Updated: 2026-11-25T12:34:00Z
+  Updated: 2026-12-30T12:34:19Z
   Total Products: 16
 - [test](https://www.dccycles.co.uk/collections/test)
   Updated: 2026-11-18T23:26:09Z
@@ -3186,7 +3165,7 @@
   Updated: 2026-11-28T21:28:55Z
   Total Products: 4
 - [DC Cycles](https://www.dccycles.co.uk/collections/dc-cycles)
-  Updated: 2026-12-22T12:25:10Z
+  Updated: 2026-12-31T12:22:13Z
   Total Products: 33
 - [DMR](https://www.dccycles.co.uk/collections/dmr)
   Updated: 2026-12-09T12:31:33Z
@@ -3225,7 +3204,7 @@
   Updated: 2026-12-22T12:25:10Z
   Total Products: 149
 - [Gusset Components](https://www.dccycles.co.uk/collections/gusset-components)
-  Updated: 2026-12-19T12:25:26Z
+  Updated: 2026-12-30T12:34:19Z
   Total Products: 131
 - [Gusset Grips](https://www.dccycles.co.uk/collections/gusset-grips)
   Updated: 2026-11-28T21:29:52Z
@@ -3297,7 +3276,7 @@
   Updated: 2026-11-18T12:26:29Z
   Total Products: 7
 - [Shimano](https://www.dccycles.co.uk/collections/shimano)
-  Updated: 2026-12-20T12:22:56Z
+  Updated: 2026-12-27T12:19:40Z
   Total Products: 64
 - [SRAM](https://www.dccycles.co.uk/collections/sram)
   Updated: 2026-12-09T12:31:33Z
@@ -3324,7 +3303,7 @@
   Updated: 2026-11-28T21:00:19Z
   Total Products: 7
 - [WARM UP](https://www.dccycles.co.uk/collections/warm-up)
-  Updated: 2026-12-19T12:25:26Z
+  Updated: 2027-01-01T12:16:30Z
   Total Products: 1
 - [YST](https://www.dccycles.co.uk/collections/yst)
   Updated: 2026-09-30T11:22:25Z
@@ -3333,7 +3312,7 @@
   Updated: 2026-12-12T12:34:16Z
   Total Products: 76
 - [Parts](https://www.dccycles.co.uk/collections/parts): Frames, forks, cranks, chains, hubs, rims, tyres, brakes and grips for race BMX and mountain bikes, with UK delivery from Southampton.
-  Updated: 2026-12-25T12:15:33Z
+  Updated: 2026-12-30T12:34:19Z
   Total Products: 427
 - [Protection](https://www.dccycles.co.uk/collections/protection-1)
   Updated: 2026-12-25T12:15:33Z
@@ -3366,7 +3345,7 @@
   Updated: 2026-06-07T12:44:22Z
   Total Products: 1
 - [Brake Levers](https://www.dccycles.co.uk/collections/brake-levers)
-  Updated: 2026-11-28T20:59:19Z
+  Updated: 2026-12-27T12:19:40Z
   Total Products: 5
 - [Hubs Front](https://www.dccycles.co.uk/collections/hubs-front)
   Updated: 2026-11-20T12:33:53Z
@@ -3390,7 +3369,7 @@
   Updated: 2026-11-20T12:33:53Z
   Total Products: 12
 - [Race BMX - Braking](https://www.dccycles.co.uk/collections/race-bmx-braking)
-  Updated: 2026-12-22T12:25:10Z
+  Updated: 2026-12-27T12:19:40Z
   Total Products: 56
 - [Race BMX - Frames](https://www.dccycles.co.uk/collections/race-bmx-frames)
   Updated: 2026-11-28T21:00:17Z
@@ -3528,7 +3507,7 @@
   Updated: 2026-06-07T19:51:38Z
   Total Products: 1
 - [Sitewide ](https://www.dccycles.co.uk/collections/on-)
-  Updated: 2026-12-25T12:15:33Z
+  Updated: 2027-01-01T12:16:30Z
   Total Products: 1629
 - [SALT](https://www.dccycles.co.uk/collections/salt)
   Updated: 2026-11-28T20:59:12Z
@@ -3612,7 +3591,7 @@
   Updated: 2026-11-18T23:28:59Z
   Total Products: 1
 - [](https://www.dccycles.co.uk/collections/)
-  Updated: 2026-12-22T12:25:10Z
+  Updated: 2027-01-01T12:16:30Z
   Total Products: 30
 - [BOX MTB](https://www.dccycles.co.uk/collections/box-mtb)
   Updated: 2026-11-19T16:50:29Z
@@ -3633,7 +3612,7 @@
   Updated: 2026-12-06T12:24:09Z
   Total Products: 22
 - [Steering](https://www.dccycles.co.uk/collections/steering)
-  Updated: 2026-12-18T12:36:34Z
+  Updated: 2026-12-30T12:34:19Z
   Total Products: 52
 - [Protection](https://www.dccycles.co.uk/collections/protection-gear)
   Updated: 2026-12-25T12:15:33Z
@@ -3647,13 +3626,19 @@
 - [BMX RACE:3000:True:Discipline](https://www.dccycles.co.uk/collections/bmx-race-3000-true-discipline-1)
   Updated: 2026-11-28T21:30:44Z
   Total Products: 4
+- [Latest In Stock](https://www.dccycles.co.uk/collections/latest-in-stock)
+  Updated: 2027-01-01T19:41:54Z
+  Total Products: 439
+- [BMX Best Offers](https://www.dccycles.co.uk/collections/bmx-best-offers)
+  Updated: 2027-01-01T20:01:54Z
+  Total Products: 15
+- [MTB Best Offers](https://www.dccycles.co.uk/collections/mtb-best-offers)
+  Updated: 2027-01-01T20:12:30Z
+  Total Products: 6
 
 ## Blogs
 
 - [DC Cycles News and Updates](https://www.dccycles.co.uk/blogs/news)
-  - [2023 Dual Champs](https://www.dccycles.co.uk/blogs/news/2023-dual-champs)
-    Updated: 2026-11-19T17:07:39Z
-    Author: Denham Elvin
   - [BMX National Series 2026: DC Cycles Team Manchester Indoor BMX Race Report](https://www.dccycles.co.uk/blogs/news/bmx-national-series-2026-rounds-1-2-race-report): <h4><strong>The 2026 BMX National Series kicked off indoors at the National Cycling Centre in Manchester last weekend. Dusty, fast, and unforgiving. No wind, no rain, just straight racing.</strong></h4>
 <p dir="ltr"><span><strong>DC Cycles National Race Team</strong> rolled in deep across the age groups, and the weekend delivered everything: podiums, finals, crashes, comebacks, and a proper team presence from start to finish.</span></p>
     Updated: 2026-04-18T16:30:06Z
@@ -3671,40 +3656,47 @@
     Updated: 2026-09-07T12:00:03Z
     Author: Denham Elvin
     Tags: BMX National Series 2026, BMX Racing UK, DC Cycles BMX Race Team
+  - [New Bike Workshop in Southampton and Free Bike MOT](https://www.dccycles.co.uk/blogs/news/new-workshop-free-bike-mot): New Bike Workshop in Southampton and Free Bike MOT
+    Updated: 2026-12-30T10:00:02Z
+    Author: Denham Elvin
+    Tags: Bike MOT, Bike Workshop Southampton, DC Cycles News
+  - [BMX Race Upgrades: What's Worth the Money (and What Isn't)](https://www.dccycles.co.uk/blogs/news/bmx-race-upgrades-worth-the-money): <p>What should you upgrade first on an entry-level or second-hand BMX race bike? Honest advice on fit, wheels, forks and the small upgrades that keep kids motivated.</p>
+    Updated: 2026-12-26T18:24:11Z
+    Author: Denham Elvin
 
 ## Store Pages
 
-- [Contact and Find Us in Southampton](https://www.dccycles.co.uk/pages/contact): If you have any questions please get in touch. Phone: 02381845996 (11.00am - 5.00pm) Location: Mobile service covering Southampton and the surround...
-  Updated: 2026-11-27T20:31:59Z
-- [Bike Repair and Servicing in Southampton](https://www.dccycles.co.uk/pages/workshop): DC Cycles: Bike Repair & Service in Southampton Looking for the best bike repair and service in Southampton? Look no further than DC Cycles! Our fr...
-  Updated: 2026-12-22T11:11:07Z
+- [Contact and Find Us in Southampton](https://www.dccycles.co.uk/pages/contact): If you have any questions please get in touch. Phone: 023 8184 5996 (11.00am - 5.00pm) Our new workshop, open from Monday 11 January 2027:Unit 012,...
+  Updated: 2027-01-01T22:01:37Z
+- [Bike Repair and Servicing in Southampton](https://www.dccycles.co.uk/pages/workshop): Bike servicing and repairs in Southampton by Cytech-trained mechanics. Book online and drop your bike off at our workshop, open from Monday 11 Janu...
+  Updated: 2026-12-26T18:18:24Z
 - [Terms and Conditions](https://www.dccycles.co.uk/pages/terms-and-conditions): Terms and Conditions These terms and conditions govern your use of our website. Please read these terms in full before you use this website. If you...
-  Updated: 2024-12-22T13:41:27Z
+  Updated: 2026-12-31T16:07:28Z
 - [Privacy Policy](https://www.dccycles.co.uk/pages/privacy-policy): Privacy Policy This privacy policy sets out how DC Cycles uses and protects any information that you give DC Cycles when you use this website. DC C...
   Updated: 2024-12-22T13:41:50Z
 - [All Brands](https://www.dccycles.co.uk/pages/all-brands)
   Updated: 2025-09-13T20:42:22Z
 - [About DC Cycles](https://www.dccycles.co.uk/pages/about-us): Where it all startedBefore bikes, I was a runner and an athlete. Cycling started as a side quest at about 13, and it quickly became my escape. Most...
   Updated: 2026-12-04T20:51:28Z
-- [Workshop FAQs](https://www.dccycles.co.uk/pages/workshop-faqs): How long does a service take?Nine times out of ten, booked work is done the same day: we collect your bike in the morning and can usually return it...
-  Updated: 2026-12-04T21:16:32Z
+- [Workshop FAQs](https://www.dccycles.co.uk/pages/workshop-faqs): Where are you?From Monday 11 January 2027 you'll find us at Unit 012, Solent Business Centre, 343 Millbrook Road West, Southampton, SO15 0HW. We're...
+  Updated: 2026-12-31T16:08:55Z
 - [Suspension Servicing](https://www.dccycles.co.uk/pages/suspension-servicing): We service almost every fork and shock. Where we can, the work is done in-house by our own mechanics. When parts are limited, many brands now ring-...
-  Updated: 2026-12-04T21:17:50Z
+  Updated: 2026-12-31T16:08:55Z
 - [Custom Wheel Building](https://www.dccycles.co.uk/pages/custom-wheel-building): From an 18-inch race BMX wheel to full downhill wheels for World Cup riders, we hand-build wheels for every kind of riding, including road, cycle s...
-  Updated: 2026-12-04T21:23:44Z
+  Updated: 2026-12-26T22:56:26Z
 
 ## Policies
 
 - [Privacy Policy](https://www.dccycles.co.uk/policies/privacy-policy)
   Updated: 2026-12-24T19:48:29Z
 - [Shipping Policy](https://www.dccycles.co.uk/policies/shipping-policy)
-  Updated: 2026-11-19T16:41:40Z
+  Updated: 2027-01-01T22:03:47Z
 - [Refund Policy](https://www.dccycles.co.uk/policies/refund-policy)
-  Updated: 2025-06-05T10:36:59Z
+  Updated: 2027-01-01T22:07:45Z
 - [Terms of Service](https://www.dccycles.co.uk/policies/terms-of-service)
   Updated: 2025-06-05T10:37:31Z
 - [Contact Information](https://www.dccycles.co.uk/policies/contact-information)
-  Updated: 2025-06-05T10:38:29Z
+  Updated: 2026-12-26T22:44:40Z
 
 ## Optional
 
