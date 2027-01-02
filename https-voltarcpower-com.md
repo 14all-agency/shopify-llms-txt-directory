@@ -6,7 +6,7 @@
 - Timezone: America/Toronto
 - Created At: 2025-09-19T13:59:29Z
 - Contact Email: contact@voltarcpower.com
-- Updated At: 2026-12-26T00:22:43.625Z
+- Updated At: 2027-01-02T00:27:08.931Z
 
 ## Products
 
@@ -2387,6 +2387,10 @@
     Updated: 2026-12-21T15:02:50Z
     Author: Amit Singh
     Tags: Generator, Industrial Generator
+  - [Industrial Generator Load Bank Testing: A Practical Guide](https://voltarcpower.com/blogs/news/industrial-generator-load-bank-testing-power-output): Industrial Generator Load Bank Testing: A Practical Guide
+    Updated: 2026-12-29T14:11:38Z
+    Author: Amit Singh
+    Tags: Generator, Industrial Generator
 
 ## Store Pages
 
@@ -2410,7 +2414,7 @@
 ## Policies
 
 - [Privacy Policy](https://voltarcpower.com/policies/privacy-policy)
-  Updated: 2026-12-15T18:05:14Z
+  Updated: 2026-12-28T02:38:00Z
 
 ## Optional
 
