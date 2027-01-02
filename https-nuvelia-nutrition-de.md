@@ -9,7 +9,7 @@
 - Created At: 2026-08-12T15:20:27Z
 - Contact Email: info@nuvelia-nutrition.de
 - Contact Phone: +4991669965182
-- Updated At: 2026-12-25T01:40:15.405Z
+- Updated At: 2027-01-02T01:21:05.317Z
 
 ## Products
 
