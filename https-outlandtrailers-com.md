@@ -6,7 +6,7 @@
 - Timezone: America/New_York
 - Created At: 2026-02-05T19:48:31Z
 - Contact Email: corbin@outlandtrailers.com
-- Updated At: 2026-12-25T01:05:51.653Z
+- Updated At: 2027-01-02T00:19:09.991Z
 
 ## Products
 
@@ -31,13 +31,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0731/5849/2354/files/NEW_10.png?v=1776441142
   Price: $5,160.00 USD
-- [12x32 Lofted Barn Cabin](https://outlandtrailers.com/products/12x32-lofted-barn-cabin): Rent-To-Own Options 60 Months$564 Down$564/month 48 Months$634 Down$634/month 36 Months$705 Down$705/month 24 Months$976 Down$976/month Features 📦 Loft ⚡ Electrical Package 🪟 3x3 Window 🚪 House Door Video Walkthrough
-  Updated: 2026-12-16T20:07:04Z
-  Vendor: Outland Trailers
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0731/5849/2354/files/NEW_12.png?v=1776457295
-  Price: $13,850.00 USD
 - [28x20x9 Garage](https://outlandtrailers.com/products/28x20x9-garage): 28x20x9 Steel Building with Lean-to▶️ 10x8 Roll Up Garage Door ▶️ One 30x36 Window ▶️ 6 Panel Walk in Door ▶️ 3/12 Roof Pitch ▶️ 8x20x 9/7 Lean-to We can install on Grass, Gravel, Concrete! Fast lead times in South Carolina & North Carolina $1,147 Down & $323/month Total: $8,052
   Updated: 2026-12-16T20:07:08Z
   Vendor: Outland Trailers
@@ -108,13 +101,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0731/5849/2354/files/2efb3b64-5e70-4c73-b56b-d606d48909b8.jpg?v=1787410037
   Price: $5,449.00 USD
-- [14x28 Tiny Home Shell](https://outlandtrailers.com/products/14x28-tiny-home-shell): Rent-To-Own Options 60 Months $581 Down $581/month 48 Months $654 Down $654/month 36 Months $726 Down $726/month 24 Months $1006 Down $1006/month Features ⚡ Electrical Package 🪟 3x3 Window 🚪 House Door Video Walkthrough (function(){var d=document.currentScript.previousElementSibling,m=(d.getAttribute('data-yt')||'').match(/(?:v=|youtu\.be\/|embed\/|shorts\/|live\/)([\w-]{11})/);if(m)d.querySelector('iframe').src='https://www.youtube-nocookie.com/embed/'+m[1]+'?rel=0&modestbranding=1&playsinline=1'})();
-  Updated: 2026-12-16T20:07:23Z
-  Vendor: Outland Trailers
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0731/5849/2354/files/34d2c902-a038-410d-99f9-54a87bff821c.jpg?v=1789423104
-  Price: $14,275.00 USD
 - [10x16 Metal Lofted Garage](https://outlandtrailers.com/products/10x16-metal-lofted-garage): Rent-To-Own Options 60 Months $247 Down $247/month 48 Months $277 Down $277/month 36 Months $308 Down $308/month 24 Months $427 Down $427/month Features ⚡ Electrical Package 📦 Loft 🚪 House Door 🚗 Garage Door Video Walkthrough (function(){var d=document.currentScript.previousElementSibling,m=(d.getAttribute('data-yt')||'').match(/(?:v=|youtu\.be\/|embed\/|shorts\/|live\/)([\w-]{11})/);if(m)d.querySelector('iframe').src='https://www.youtube-nocookie.com/embed/'+m[1]+'?rel=0&modestbranding=1&playsinline=1'})();
   Updated: 2026-12-16T20:07:23Z
   Vendor: Outland Trailers
@@ -171,27 +157,13 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0731/5849/2354/files/5c69038b-a935-468f-9e64-3defddbb7ecb.jpg?v=1794434565
   Price: $7,590.00 USD
-- [10x16 Sloped Studio](https://outlandtrailers.com/products/10x16-sloped-studio): Rent-To-Own Options 60 Months $320 Down $320/month 48 Months $360 Down $360/month 36 Months $401 Down $401/month 24 Months $555 Down $555/month Features ⚡ Electrical Package 🪟 2x3 Window 🚪 House Door Video Walkthrough (function(){var d=document.currentScript.previousElementSibling,m=(d.getAttribute('data-yt')||'').match(/(?:v=|youtu\.be\/|embed\/|shorts\/|live\/)([\w-]{11})/);if(m)d.querySelector('iframe').src='https://www.youtube-nocookie.com/embed/'+m[1]+'?rel=0&modestbranding=1&playsinline=1'})();
-  Updated: 2026-12-16T20:07:28Z
+- [12x20 Garage Shed](https://outlandtrailers.com/products/10x16-sloped-studio): Rent-To-Own Options 60 Months $347 Down $347/month 48 Months $390 Down $390/month 36 Months $433 Down $433/month 24 Months $600 Down $600/month Features ⚡ Electrical Package 🪟 2x3 Window 🚪 House Door 🚗 Garage Door Video Walkthrough (function(){var d=document.currentScript.previousElementSibling,m=(d.getAttribute('data-yt')||'').match(/(?:v=|youtu\.be\/|embed\/|shorts\/|live\/)([\w-]{11})/);if(m)d.querySelector('iframe').src='https://www.youtube-nocookie.com/embed/'+m[1]+'?rel=0&modestbranding=1&playsinline=1'})();
+  Updated: 2026-12-29T11:19:17Z
   Vendor: Outland Trailers
   Product Type: 
   Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0731/5849/2354/files/thumb-960-d103a54b-f44f-4aa3-b78b-487806d52835.jpg?v=1793319079
-  Price: $7,875.00 USD
-- [8x16 Pre-Wired Shed](https://outlandtrailers.com/products/10x16-pre-wired-shed): Rent-To-Own Options 60 Months $207 Down $207/month 48 Months $233 Down $233/month 36 Months $259 Down $259/month 24 Months $359 Down $359/month Features ⚡ Electrical Package 🪟 2x3 Window Video Walkthrough (function(){var d=document.currentScript.previousElementSibling,m=(d.getAttribute('data-yt')||'').match(/(?:v=|youtu\.be\/|embed\/|shorts\/|live\/)([\w-]{11})/);if(m)d.querySelector('iframe').src='https://www.youtube-nocookie.com/embed/'+m[1]+'?rel=0&modestbranding=1&playsinline=1'})();
-  Updated: 2026-12-16T20:07:28Z
-  Vendor: Outland Trailers
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0731/5849/2354/files/f4db3c84-4035-439d-b5bf-0a5ee2925db0.jpg?v=1794434765
-  Price: $5,020.00 USD
-- [10x16 Lofted Barn](https://outlandtrailers.com/products/10x16-lofted-barn-4): Rent-To-Own Options 60 Months $197 Down $197/month 48 Months $221 Down $221/month 36 Months $246 Down $246/month 24 Months $341 Down $341/month Features 🚪 Double Barn Doors VIDEO WALKTHROUGH
-  Updated: 2026-12-16T20:07:28Z
-  Vendor: Outland Trailers
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0731/5849/2354/files/60ed178c-2415-48ba-9bcb-a965a9a88695.jpg?v=1794939981
-  Price: $4,841.00 USD
+  Image: https://cdn.shopify.com/s/files/1/0731/5849/2354/files/thumb-960-dc7ac150-2fd9-47d9-bd0c-70a901bacc0b.jpg?v=1798499776
+  Price: $8,520.00 USD
 - [8x16 Utility Shed](https://outlandtrailers.com/products/8x16-utility-shed-3): Rent-To-Own Options 60 Months $165 Down $165/month 48 Months $186 Down $186/month 36 Months $206 Down $206/month 24 Months $286 Down $286/month Features 🚪 Double Barn Doors VIDEO WALKTHROUGH
   Updated: 2026-12-16T20:07:29Z
   Vendor: Outland Trailers
@@ -199,13 +171,6 @@
   Availability: Available
   Image: https://cdn.shopify.com/s/files/1/0731/5849/2354/files/f4679b76-ef3f-4503-b305-0bb2ccb1d2f0.jpg?v=1794940167
   Price: $4,060.00 USD
-- [10x16 Utility Shed](https://outlandtrailers.com/products/10x16-utility-shed-2): Rent-To-Own Options 60 Months $220 Down $220/month 48 Months $248 Down $248/month 36 Months $275 Down $275/month 24 Months $381 Down $381/month Features 🚪 Double Barn Doors VIDEO WALKTHROUGH
-  Updated: 2026-12-16T20:07:29Z
-  Vendor: Outland Trailers
-  Product Type: 
-  Availability: Available
-  Image: https://cdn.shopify.com/s/files/1/0731/5849/2354/files/0dcc7d22-0479-49c3-867b-b7ca2d8eb81e.jpg?v=1796671634
-  Price: $5,415.00 USD
 - [10x12 Lofted Barn](https://outlandtrailers.com/products/10x12-lofted-barn): Rent-To-Own Options 60 Months $203 Down $203/month 48 Months $228 Down $228/month 36 Months $253 Down $253/month 24 Months $351 Down $351/month Features 🚪 Double Barn Doors VIDEO WALKTHROUGH
   Updated: 2026-12-16T20:07:30Z
   Vendor: Outland Trailers
@@ -326,17 +291,17 @@
   Updated: 2026-12-16T17:55:00Z
   Total Products: 4
 - [Lofted Barns](https://outlandtrailers.com/collections/lofted-barns)
-  Updated: 2026-12-16T17:55:00Z
-  Total Products: 20
+  Updated: 2026-12-28T23:13:41Z
+  Total Products: 18
 - [Utility Sheds](https://outlandtrailers.com/collections/utility-sheds)
-  Updated: 2026-12-16T17:55:00Z
-  Total Products: 21
+  Updated: 2026-12-28T23:12:29Z
+  Total Products: 19
 - [Cabins](https://outlandtrailers.com/collections/playhouses)
-  Updated: 2026-12-16T17:55:00Z
-  Total Products: 8
+  Updated: 2026-12-28T23:14:13Z
+  Total Products: 6
 - [Buildings](https://outlandtrailers.com/collections/buildings): Storage Barns, Workshops, Portable Buildings, Metal Buildings, Tiny Home Shells, Cabins, and more. Rent to Own available with no credit check, free delivery included.
-  Updated: 2026-12-16T17:55:00Z
-  Total Products: 46
+  Updated: 2026-12-28T23:14:13Z
+  Total Products: 41
 - [Steel Buildings](https://outlandtrailers.com/collections/steel-buildings)
   Updated: 2026-12-16T17:55:00Z
   Total Products: 0
@@ -344,26 +309,26 @@
   Updated: 2026-12-16T17:55:00Z
   Total Products: 1
 - [Tiny Home Shells](https://outlandtrailers.com/collections/tiny-home-shells)
-  Updated: 2026-12-16T17:55:01Z
-  Total Products: 6
+  Updated: 2026-12-28T23:14:13Z
+  Total Products: 4
 - [Sold](https://outlandtrailers.com/collections/sold)
-  Updated: 2026-12-16T17:55:01Z
-  Total Products: 55
+  Updated: 2026-12-28T23:14:13Z
+  Total Products: 60
 - [Under $200/Month](https://outlandtrailers.com/collections/under200): Buildings ready to be delivered under $200/month with no credit check! Sizes ranging from 6x10 up to 12x24!
-  Updated: 2026-12-16T17:55:01Z
-  Total Products: 13
+  Updated: 2026-12-28T23:13:41Z
+  Total Products: 12
 - [Custom Steel Buildings](https://outlandtrailers.com/collections/custom-steel-buildings)
   Updated: 2026-12-16T17:55:01Z
   Total Products: 4
 - [Pre-Wired](https://outlandtrailers.com/collections/pre-wired)
-  Updated: 2026-12-16T17:55:01Z
-  Total Products: 10
+  Updated: 2026-12-28T23:14:13Z
+  Total Products: 8
 - [Arriving Soon](https://outlandtrailers.com/collections/arriving-soon)
-  Updated: 2026-12-16T17:55:01Z
+  Updated: 2026-12-28T23:19:13Z
   Total Products: 6
 - [$99 Down](https://outlandtrailers.com/collections/99-down)
-  Updated: 2026-12-16T17:55:01Z
-  Total Products: 13
+  Updated: 2026-12-28T23:13:41Z
+  Total Products: 12
 
 ## Store Pages
 
@@ -383,7 +348,7 @@
 ## Policies
 
 - [Privacy Policy](https://outlandtrailers.com/policies/privacy-policy)
-  Updated: 2026-12-15T19:43:34Z
+  Updated: 2026-12-30T14:43:43Z
 - [Refund Policy](https://outlandtrailers.com/policies/refund-policy)
   Updated: 2026-05-12T14:38:15Z
 - [Terms of Service](https://outlandtrailers.com/policies/terms-of-service)
